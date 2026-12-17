@@ -7,42 +7,148 @@ import path from 'node:path';
 import { fileURLToPath } from 'node:url';
 import { promisify } from 'node:util';
 import { z } from 'zod';
-import type { BoardCommentRecord, BoardManifest, CommentStatus } from '../shared/types.js';
+import type {
+  BoardCommentRecord,
+  BoardManifest,
+  BoardScreen,
+  CommentStatus,
+  ProjectGroupDef,
+  ProjectSummary,
+} from '../shared/types.js';
 
 const execFileAsync = promisify(execFile);
 
 const __dirname = path.dirname(fileURLToPath(import.meta.url));
 const PLUGIN_ROOT = path.resolve(__dirname, '..');
 const APP_URI = 'ui://design-board/app.html';
-const BOARD_DIR = process.env.DESIGN_BOARD_DIR || path.join(os.homedir(), '.kashfiyotchim-board');
-const CAPTURE_SCRIPT =
-  process.env.DESIGN_BOARD_CAPTURE || path.join(PLUGIN_ROOT, 'scripts', 'capture.sh');
+const PROJECTS_CONFIG_PATH = path.join(PLUGIN_ROOT, 'scripts', 'projects.json');
 
-const MANIFEST_PATH = path.join(BOARD_DIR, 'manifest.json');
-const COMMENTS_PATH = path.join(BOARD_DIR, 'comments.json');
-
-// Track previous capturedAt timestamps in-process so re-captures mark screens as "Yangilandi"
-const seenCapturedAt = new Map<string, string>();
-const updatedScreenIds = new Set<string>();
-
-function ensureBoardDir(): void {
-  fs.mkdirSync(BOARD_DIR, { recursive: true });
+interface ProjectConfigEntry {
+  id: string;
+  name: string;
+  tagline: string;
+  status: 'active' | 'planned';
+  accentColor: string;
+  platform: string;
+  boardDir: string;
+  repoPath?: string;
+  fallbackRepoPaths?: string[];
+  screenshotsSubdir?: string;
+  captureScript?: string;
+  syncScript?: string;
+  captureCommandTemplate?: string;
+  codeHint?: string;
+  groups: ProjectGroupDef[];
 }
 
-function readManifest(): { manifest: BoardManifest | null; mtimeMs: number } {
-  try {
-    const stat = fs.statSync(MANIFEST_PATH);
-    const raw = fs.readFileSync(MANIFEST_PATH, 'utf8');
-    const manifest = JSON.parse(raw) as BoardManifest;
+interface ProjectsConfig {
+  version: number;
+  defaultProjectId: string;
+  projects: ProjectConfigEntry[];
+}
 
-    // Detect screens whose capturedAt advanced since we last observed them
-    for (const s of manifest.screens || []) {
-      const prev = seenCapturedAt.get(s.id);
+function expandHome(p: string): string {
+  if (!p) return p;
+  if (p.startsWith('~/')) return path.join(os.homedir(), p.slice(2));
+  return p;
+}
+
+function loadProjectsConfig(): ProjectsConfig {
+  try {
+    const raw = fs.readFileSync(PROJECTS_CONFIG_PATH, 'utf8');
+    return JSON.parse(raw) as ProjectsConfig;
+  } catch {
+    return {
+      version: 2,
+      defaultProjectId: 'kashfiyotchim',
+      projects: [
+        {
+          id: 'kashfiyotchim',
+          name: 'Kashfiyotchim',
+          tagline: 'Member & Admin Telegram Mini Apps',
+          status: 'active',
+          accentColor: '#2465bf',
+          platform: 'Telegram Mini App · React/TS',
+          boardDir: '~/.kashfiyotchim-board',
+          captureScript: 'scripts/capture.sh',
+          groups: [
+            { id: 'member', label: 'Member', color: '#2465bf' },
+            { id: 'admin', label: 'Admin', color: '#7c3aed' },
+          ],
+        },
+      ],
+    };
+  }
+}
+
+function getProjectConfig(projectId?: string): ProjectConfigEntry {
+  const cfg = loadProjectsConfig();
+  const id = projectId || cfg.defaultProjectId || 'kashfiyotchim';
+  return cfg.projects.find((p) => p.id === id) || cfg.projects[0];
+}
+
+function getBoardDir(project: ProjectConfigEntry): string {
+  if (project.id === 'kashfiyotchim' && process.env.DESIGN_BOARD_DIR) {
+    return process.env.DESIGN_BOARD_DIR;
+  }
+  return expandHome(project.boardDir);
+}
+
+// Track capturedAt per project:screen to detect updates
+const seenCapturedAt = new Map<string, string>();
+const updatedScreensByProject = new Map<string, Set<string>>();
+
+function getUpdatedSet(projectId: string): Set<string> {
+  let set = updatedScreensByProject.get(projectId);
+  if (!set) {
+    set = new Set();
+    updatedScreensByProject.set(projectId, set);
+  }
+  return set;
+}
+
+function normalizeScreen(raw: any, project: ProjectConfigEntry): BoardScreen {
+  const group = raw.group || raw.app || project.groups[0]?.id || 'main';
+  return {
+    ...raw,
+    group,
+    app: raw.app || group,
+    sections: Array.isArray(raw.sections) ? raw.sections : [],
+    parts: Array.isArray(raw.parts) ? raw.parts : [`${raw.id}.png`],
+    hasPrevious: Boolean(raw.hasPrevious),
+    previousParts: Array.isArray(raw.previousParts) ? raw.previousParts : [],
+  };
+}
+
+function readManifestForProject(project: ProjectConfigEntry): {
+  manifest: BoardManifest | null;
+  mtimeMs: number;
+} {
+  const boardDir = getBoardDir(project);
+  const manifestPath = path.join(boardDir, 'manifest.json');
+  try {
+    const stat = fs.statSync(manifestPath);
+    const parsed = JSON.parse(fs.readFileSync(manifestPath, 'utf8'));
+    const screens: BoardScreen[] = (parsed.screens || []).map((s: any) => normalizeScreen(s, project));
+    const manifest: BoardManifest = {
+      version: parsed.version || 2,
+      projectId: project.id,
+      projectName: project.name,
+      updatedAt: parsed.updatedAt || new Date(stat.mtimeMs).toISOString(),
+      updatedAtLocal: parsed.updatedAtLocal || '',
+      groups: parsed.groups || project.groups,
+      screens,
+    };
+
+    const updatedSet = getUpdatedSet(project.id);
+    for (const s of screens) {
+      const key = `${project.id}:${s.id}`;
+      const prev = seenCapturedAt.get(key);
       if (prev && prev !== s.capturedAt) {
-        updatedScreenIds.add(s.id);
-        markCommentsUpdatedForScreen(s.id);
+        updatedSet.add(s.id);
+        markCommentsUpdatedForScreen(project, s.id);
       }
-      seenCapturedAt.set(s.id, s.capturedAt);
+      seenCapturedAt.set(key, s.capturedAt);
     }
 
     return { manifest, mtimeMs: Math.floor(stat.mtimeMs) };
@@ -51,25 +157,35 @@ function readManifest(): { manifest: BoardManifest | null; mtimeMs: number } {
   }
 }
 
-function readComments(): BoardCommentRecord[] {
+function readComments(project: ProjectConfigEntry): BoardCommentRecord[] {
+  const commentsPath = path.join(getBoardDir(project), 'comments.json');
   try {
-    if (!fs.existsSync(COMMENTS_PATH)) return [];
-    const parsed = JSON.parse(fs.readFileSync(COMMENTS_PATH, 'utf8'));
-    return Array.isArray(parsed) ? (parsed as BoardCommentRecord[]) : [];
+    if (!fs.existsSync(commentsPath)) return [];
+    const parsed = JSON.parse(fs.readFileSync(commentsPath, 'utf8'));
+    if (!Array.isArray(parsed)) return [];
+    return parsed.map((item: any, idx: number) => ({
+      ...item,
+      projectId: item.projectId || project.id,
+      pinNumber: typeof item.pinNumber === 'number' ? item.pinNumber : idx + 1,
+      resolved: Boolean(item.resolved),
+      replies: Array.isArray(item.replies) ? item.replies : [],
+    }));
   } catch {
     return [];
   }
 }
 
-function writeComments(records: BoardCommentRecord[]): void {
-  ensureBoardDir();
-  const tmp = `${COMMENTS_PATH}.tmp.${process.pid}`;
+function writeComments(project: ProjectConfigEntry, records: BoardCommentRecord[]): void {
+  const boardDir = getBoardDir(project);
+  fs.mkdirSync(boardDir, { recursive: true });
+  const commentsPath = path.join(boardDir, 'comments.json');
+  const tmp = `${commentsPath}.tmp.${process.pid}`;
   fs.writeFileSync(tmp, JSON.stringify(records, null, 2) + '\n', 'utf8');
-  fs.renameSync(tmp, COMMENTS_PATH);
+  fs.renameSync(tmp, commentsPath);
 }
 
-function markCommentsUpdatedForScreen(screenId: string): void {
-  const comments = readComments();
+function markCommentsUpdatedForScreen(project: ProjectConfigEntry, screenId: string): void {
+  const comments = readComments(project);
   let changed = false;
   const now = new Date().toISOString();
   for (const item of comments) {
@@ -79,7 +195,27 @@ function markCommentsUpdatedForScreen(screenId: string): void {
       changed = true;
     }
   }
-  if (changed) writeComments(comments);
+  if (changed) writeComments(project, comments);
+}
+
+function listProjectSummaries(): ProjectSummary[] {
+  const cfg = loadProjectsConfig();
+  return cfg.projects.map((p) => {
+    const { manifest } = readManifestForProject(p);
+    return {
+      id: p.id,
+      name: p.name,
+      tagline: p.tagline,
+      status: p.status,
+      accentColor: p.accentColor,
+      platform: p.platform,
+      codeHint: p.codeHint,
+      captureCommandTemplate: p.captureCommandTemplate,
+      groups: manifest?.groups || p.groups,
+      screenCount: manifest?.screens.length ?? 0,
+      updatedAtLocal: manifest?.updatedAtLocal,
+    };
+  });
 }
 
 function readBoardHtml(): string {
@@ -98,7 +234,7 @@ function isSafeFilename(name: string): boolean {
 const server = new McpServer(
   {
     name: 'design-board',
-    version: '1.0.0',
+    version: '2.0.0',
   },
   {
     capabilities: {
@@ -113,8 +249,8 @@ server.registerResource(
   'design-board-ui',
   APP_URI,
   {
-    title: 'Kashfiyotchim Design Board',
-    description: 'Interactive side-pane Design Board for Kashfiyotchim Member & Admin Mini App screens',
+    title: 'Design Board Canvas',
+    description: 'Figma-like infinite canvas Design Board for multiple projects (Kashfiyotchim, Goal Tracker, and more)',
     mimeType: 'text/html;profile=mcp-app',
     _meta: {
       ui: {
@@ -133,16 +269,20 @@ server.registerResource(
   })
 );
 
-// 2. Main entrypoint tool: opens Design Board in Antigravity side pane or full sidebar view
+// 2. Main entrypoint tool: opens Design Board canvas in Antigravity side pane or full sidebar view
 server.registerTool(
   'open_board',
   {
     title: 'Design Board',
     description:
-      'Opens the Kashfiyotchim Design Board panel displaying all 19 Member & Admin Mini App screens with section comments and Oldin/Keyin comparison.',
+      'Opens the Figma-style multi-project Design Board canvas (Kashfiyotchim, Goal Tracker, and more) with pin commenting and Oldin/Keyin compare.',
     inputSchema: {
-      filter: z.enum(['all', 'member', 'admin']).optional().describe('Initial app filter'),
-      screenId: z.string().optional().describe('Optional screen id to highlight/scroll to'),
+      projectId: z
+        .string()
+        .optional()
+        .describe('Project id to open (e.g. "kashfiyotchim" or "goal-tracker"). Defaults to kashfiyotchim.'),
+      group: z.string().optional().describe('Optional group filter (e.g. member, admin, todo, goals, notes)'),
+      screenId: z.string().optional().describe('Optional screen id to focus on the canvas'),
     },
     _meta: {
       ui: {
@@ -150,81 +290,104 @@ server.registerTool(
       },
       'com.google.antigravity/ui': {
         entrypoints: [
-          { type: 'aux_pane', title: 'Design Board' },
+          { type: 'aux_pane', title: 'Design Board', hideFloatingComposer: true },
           { type: 'global', title: 'Design Board' },
         ],
       },
     } as Record<string, unknown>,
   },
   async (args) => {
-    const { manifest, mtimeMs } = readManifest();
-    const comments = readComments();
+    const project = getProjectConfig(args.projectId);
+    const { manifest, mtimeMs } = readManifestForProject(project);
+    const comments = readComments(project);
+    const projects = listProjectSummaries();
     const screenCount = manifest?.screens.length ?? 0;
-    const memberCount = manifest?.screens.filter((s) => s.app === 'member').length ?? 0;
-    const adminCount = manifest?.screens.filter((s) => s.app === 'admin').length ?? 0;
 
     return {
       content: [
         {
           type: 'text' as const,
-          text:
-            screenCount > 0
-              ? `Design Board opened (${screenCount} screens: ${memberCount} Member, ${adminCount} Admin; last updated ${manifest?.updatedAtLocal}).`
-              : `Design Board opened. No captured screens found in ${BOARD_DIR} yet — run capture_screens or capture.sh --all.`,
+          text: `Design Board opened on ${project.name} (${screenCount} screens). Available projects: ${projects
+            .map((p) => `${p.name} (${p.screenCount})`)
+            .join(', ')}.`,
         },
       ],
       structuredContent: {
-        initialFilter: args.filter || 'all',
+        activeProjectId: project.id,
+        projects,
+        initialGroup: args.group || 'all',
         focusScreenId: args.screenId || null,
         manifest,
         manifestMtimeMs: mtimeMs,
         comments,
-        updatedScreenIds: [...updatedScreenIds],
-        boardDir: BOARD_DIR,
-        captureScriptPath: CAPTURE_SCRIPT,
+        updatedScreenIds: [...getUpdatedSet(project.id)],
       },
     };
   }
 );
 
-// 3. Capture tool (callable by both agent and app UI)
+// 3. Capture / sync screens for a project
 server.registerTool(
   'capture_screens',
   {
-    title: 'Capture Kashfiyotchim Screens',
+    title: 'Capture or Sync Project Screens',
     description:
-      'Runs the isolated Kashfiyotchim capture script against a temporary shifted DB copy (:8091/:5702/:5703) without touching the user running stack.',
+      'Re-captures Kashfiyotchim screens (isolated DB/ports) or syncs Goal Tracker screenshots into the Design Board.',
     inputSchema: {
-      screenId: z.string().optional().describe('Single screen id (e.g. m-home). Omit or set all=true to capture all 19 screens.'),
-      all: z.boolean().optional().describe('Capture all 19 Member & Admin screens'),
+      projectId: z.string().optional().describe('Project id ("kashfiyotchim" or "goal-tracker")'),
+      screenId: z.string().optional().describe('Single screen id (e.g. m-home). Omit or set all=true for all screens.'),
+      all: z.boolean().optional().describe('Capture/sync all screens for the project'),
     },
   },
   async (args) => {
-    const cliArgs = args.screenId && !args.all ? ['--screen', args.screenId] : ['--all'];
+    const project = getProjectConfig(args.projectId);
     try {
-      const { stdout, stderr } = await execFileAsync('bash', [CAPTURE_SCRIPT, ...cliArgs], {
-        timeout: 300_000,
-        maxBuffer: 10 * 1024 * 1024,
-        env: { ...process.env, DESIGN_BOARD_DIR: BOARD_DIR },
-      });
-      if (args.screenId) {
-        updatedScreenIds.add(args.screenId);
-        markCommentsUpdatedForScreen(args.screenId);
+      let stdout = '';
+      let stderr = '';
+
+      if (project.captureScript) {
+        const scriptPath = path.join(PLUGIN_ROOT, project.captureScript);
+        const cliArgs = args.screenId && !args.all ? ['--screen', args.screenId] : ['--all'];
+        const res = await execFileAsync('bash', [scriptPath, ...cliArgs], {
+          timeout: 300_000,
+          maxBuffer: 10 * 1024 * 1024,
+          env: { ...process.env, DESIGN_BOARD_DIR: getBoardDir(project) },
+        });
+        stdout = res.stdout;
+        stderr = res.stderr;
+      } else if (project.syncScript) {
+        const scriptPath = path.join(PLUGIN_ROOT, project.syncScript);
+        const res = await execFileAsync('node', [scriptPath, '--out', getBoardDir(project)], {
+          timeout: 60_000,
+          maxBuffer: 10 * 1024 * 1024,
+        });
+        stdout = res.stdout;
+        stderr = res.stderr;
+      } else {
+        throw new Error(`No capture or sync script configured for project '${project.id}'.`);
       }
-      const { manifest, mtimeMs } = readManifest();
+
+      if (args.screenId) {
+        getUpdatedSet(project.id).add(args.screenId);
+        markCommentsUpdatedForScreen(project, args.screenId);
+      }
+
+      const { manifest, mtimeMs } = readManifestForProject(project);
       return {
         content: [
           {
             type: 'text' as const,
-            text: `Capture completed (${cliArgs.join(' ')}).\n${stdout.trim()}`,
+            text: `${project.name} capture/sync completed.\n${stdout.trim()}`,
           },
         ],
         structuredContent: {
           ok: true,
+          activeProjectId: project.id,
+          projects: listProjectSummaries(),
           manifest,
           manifestMtimeMs: mtimeMs,
-          comments: readComments(),
-          updatedScreenIds: [...updatedScreenIds],
+          comments: readComments(project),
+          updatedScreenIds: [...getUpdatedSet(project.id)],
           stdout: stdout.trim(),
           stderr: stderr.trim(),
         },
@@ -235,39 +398,39 @@ server.registerTool(
         content: [
           {
             type: 'text' as const,
-            text: `Capture failed: ${err?.message || String(err)}\n${err?.stderr || ''}`.trim(),
+            text: `Capture/sync failed for ${project.name}: ${err?.message || String(err)}\n${err?.stderr || ''}`.trim(),
           },
         ],
         structuredContent: {
           ok: false,
           error: err?.message || String(err),
-          stderr: err?.stderr || '',
         },
       };
     }
   }
 );
 
-// 4. App-only tool: lightweight 3s polling of manifest.json mtime + state
+// 4. App-only tool: poll manifest.json mtime & switch projects
 server.registerTool(
   'app_get_board_state',
   {
-    title: 'Get Design Board State',
-    description: 'Returns manifest metadata & comments; skips full payload when mtimeMs is unchanged.',
+    title: 'Get Multi-Project Board State',
+    description: 'Returns projects list, manifest metadata, and comments for projectId; skips payload when mtime unchanged.',
     inputSchema: {
+      projectId: z.string().optional(),
       knownMtimeMs: z.number().optional(),
       force: z.boolean().optional(),
     },
     _meta: {
-      ui: {
-        visibility: ['app'],
-      },
+      ui: { visibility: ['app'] },
     } as Record<string, unknown>,
   },
   async (args) => {
+    const project = getProjectConfig(args.projectId);
+    const manifestPath = path.join(getBoardDir(project), 'manifest.json');
     let currentMtime = 0;
     try {
-      currentMtime = Math.floor(fs.statSync(MANIFEST_PATH).mtimeMs);
+      currentMtime = Math.floor(fs.statSync(manifestPath).mtimeMs);
     } catch {
       currentMtime = 0;
     }
@@ -277,41 +440,41 @@ server.registerTool(
         content: [{ type: 'text' as const, text: 'unchanged' }],
         structuredContent: {
           unchanged: true,
+          activeProjectId: project.id,
           manifestMtimeMs: currentMtime,
         },
       };
     }
 
-    const { manifest, mtimeMs } = readManifest();
+    const { manifest, mtimeMs } = readManifestForProject(project);
     return {
       content: [{ type: 'text' as const, text: 'state loaded' }],
       structuredContent: {
         unchanged: false,
+        activeProjectId: project.id,
+        projects: listProjectSummaries(),
         manifest,
         manifestMtimeMs: mtimeMs,
-        comments: readComments(),
-        updatedScreenIds: [...updatedScreenIds],
-        boardDir: BOARD_DIR,
-        captureScriptPath: CAPTURE_SCRIPT,
+        comments: readComments(project),
+        updatedScreenIds: [...getUpdatedSet(project.id)],
       },
     };
   }
 );
 
-// 5. App-only tool: lazy-load one PNG slice at a time (keeps memory & trajectory small)
+// 5. App-only tool: lazy-load one PNG slice for a specific project
 server.registerTool(
   'app_get_screen_image',
   {
     title: 'Load Screen Image Part',
-    description: 'Reads a single PNG slice from ~/.kashfiyotchim-board/{current|previous}/ as a data URL.',
+    description: 'Reads a single PNG slice from the project board directory as a data URL.',
     inputSchema: {
+      projectId: z.string().optional(),
       version: z.enum(['current', 'previous']),
       part: z.string(),
     },
     _meta: {
-      ui: {
-        visibility: ['app'],
-      },
+      ui: { visibility: ['app'] },
     } as Record<string, unknown>,
   },
   async (args) => {
@@ -321,18 +484,20 @@ server.registerTool(
         content: [{ type: 'text' as const, text: 'Invalid image filename' }],
       };
     }
-    const imgPath = path.join(BOARD_DIR, args.version, args.part);
+    const project = getProjectConfig(args.projectId);
+    const imgPath = path.join(getBoardDir(project), args.version, args.part);
     if (!fs.existsSync(imgPath)) {
       return {
         isError: true,
-        content: [{ type: 'text' as const, text: `Image not found: ${args.version}/${args.part}` }],
+        content: [{ type: 'text' as const, text: `Image not found: ${project.id}/${args.version}/${args.part}` }],
       };
     }
     const bytes = fs.readFileSync(imgPath);
     const dataUrl = `data:image/png;base64,${bytes.toString('base64')}`;
     return {
-      content: [{ type: 'text' as const, text: `${args.version}/${args.part} (${bytes.length} bytes)` }],
+      content: [{ type: 'text' as const, text: `${project.id}/${args.version}/${args.part}` }],
       structuredContent: {
+        projectId: project.id,
         version: args.version,
         part: args.part,
         byteLength: bytes.length,
@@ -342,82 +507,120 @@ server.registerTool(
   }
 );
 
-// 6. App-only tool: persist comment record
+// 6. App-only tool: save / upsert a pin comment
 server.registerTool(
   'app_save_comment',
   {
-    title: 'Save Design Board Comment',
-    description: 'Persists a Design Board comment & queue status in comments.json.',
+    title: 'Save Design Board Pin Comment',
+    description: 'Persists a pin comment record for a project.',
     inputSchema: {
+      projectId: z.string().optional(),
       record: z.object({
         id: z.string(),
+        projectId: z.string(),
+        pinNumber: z.number(),
         screenId: z.string(),
         screenName: z.string(),
         section: z.string().optional(),
+        pin: z.object({ xPct: z.number(), yPct: z.number() }).optional(),
         comment: z.string(),
         capturedAt: z.string(),
         messageText: z.string(),
         status: z.enum(['queued', 'sent', 'updated']),
+        resolved: z.boolean().optional(),
+        replies: z
+          .array(
+            z.object({
+              id: z.string(),
+              author: z.string(),
+              text: z.string(),
+              createdAt: z.string(),
+            })
+          )
+          .optional(),
         createdAt: z.string(),
         sentAt: z.string().optional(),
         updatedAt: z.string().optional(),
       }),
     },
     _meta: {
-      ui: {
-        visibility: ['app'],
-      },
+      ui: { visibility: ['app'] },
     } as Record<string, unknown>,
   },
   async (args) => {
-    const comments = readComments();
+    const project = getProjectConfig(args.projectId || args.record.projectId);
+    const comments = readComments(project);
     const idx = comments.findIndex((c) => c.id === args.record.id);
     if (idx >= 0) comments[idx] = args.record;
     else comments.push(args.record);
-    writeComments(comments.slice(-200));
+    writeComments(project, comments.slice(-300));
     return {
-      content: [{ type: 'text' as const, text: `Saved comment ${args.record.id}` }],
-      structuredContent: { comments: readComments() },
+      content: [{ type: 'text' as const, text: `Saved pin #${args.record.pinNumber}` }],
+      structuredContent: { comments: readComments(project) },
     };
   }
 );
 
-// 7. App-only tool: update comment status or clear updated badge
+// 7. App-only tool: update status, resolve/reopen, add reply, or delete a pin comment
 server.registerTool(
-  'app_update_comment_status',
+  'app_update_comment',
   {
-    title: 'Update Comment Status',
-    description: 'Updates a comment status (queued -> sent -> updated) or acknowledges a screen update.',
+    title: 'Update Pin Comment',
+    description: 'Updates status, resolved flag, appends a reply, or deletes a pin comment.',
     inputSchema: {
+      projectId: z.string().optional(),
       id: z.string().optional(),
       status: z.enum(['queued', 'sent', 'updated']).optional(),
+      resolved: z.boolean().optional(),
+      delete: z.boolean().optional(),
+      replyText: z.string().optional(),
       acknowledgeScreenId: z.string().optional(),
     },
     _meta: {
-      ui: {
-        visibility: ['app'],
-      },
+      ui: { visibility: ['app'] },
     } as Record<string, unknown>,
   },
   async (args) => {
+    const project = getProjectConfig(args.projectId);
     if (args.acknowledgeScreenId) {
-      updatedScreenIds.delete(args.acknowledgeScreenId);
+      getUpdatedSet(project.id).delete(args.acknowledgeScreenId);
     }
-    if (args.id && args.status) {
-      const comments = readComments();
-      const target = comments.find((c) => c.id === args.id);
-      if (target) {
-        target.status = args.status;
-        if (args.status === 'sent') target.sentAt = new Date().toISOString();
-        if (args.status === 'updated') target.updatedAt = new Date().toISOString();
-        writeComments(comments);
+    let comments = readComments(project);
+    if (args.id) {
+      if (args.delete) {
+        comments = comments.filter((c) => c.id !== args.id);
+        writeComments(project, comments);
+      } else {
+        const target = comments.find((c) => c.id === args.id);
+        if (target) {
+          if (args.status) {
+            target.status = args.status;
+            if (args.status === 'sent') target.sentAt = new Date().toISOString();
+            if (args.status === 'updated') target.updatedAt = new Date().toISOString();
+          }
+          if (typeof args.resolved === 'boolean') {
+            target.resolved = args.resolved;
+          }
+          if (args.replyText && args.replyText.trim()) {
+            target.replies = [
+              ...(target.replies || []),
+              {
+                id: `${Date.now()}-${Math.random().toString(36).slice(2, 6)}`,
+                author: 'You',
+                text: args.replyText.trim(),
+                createdAt: new Date().toISOString(),
+              },
+            ];
+          }
+          writeComments(project, comments);
+        }
       }
     }
     return {
       content: [{ type: 'text' as const, text: 'updated' }],
       structuredContent: {
-        comments: readComments(),
-        updatedScreenIds: [...updatedScreenIds],
+        comments: readComments(project),
+        updatedScreenIds: [...getUpdatedSet(project.id)],
       },
     };
   }

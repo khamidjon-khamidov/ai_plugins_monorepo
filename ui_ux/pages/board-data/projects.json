@@ -1,0 +1,110 @@
+{
+  "version": 2,
+  "defaultProjectId": "kashfiyotchim",
+  "projects": [
+    {
+      "id": "kashfiyotchim",
+      "name": "Kashfiyotchim",
+      "tagline": "Member & Admin Telegram Mini Apps (19 screens)",
+      "status": "active",
+      "accentColor": "#2465bf",
+      "platform": "Telegram Mini App · React/TS",
+      "codeHint": "kashfiyotchim/user_front or admin_front",
+      "captureCommandTemplate": "kashfiyotchim/scripts/design-board/capture.sh --screen {{screenId}}",
+      "groups": [
+        {
+          "id": "member",
+          "label": "Member",
+          "color": "#2465bf"
+        },
+        {
+          "id": "admin",
+          "label": "Admin",
+          "color": "#7c3aed"
+        }
+      ],
+      "screenCount": 19,
+      "updatedAtLocal": "2026-12-18 04:45"
+    },
+    {
+      "id": "goal-tracker",
+      "name": "Goal Tracker",
+      "tagline": "Flutter Mobile App · Light & Dark Screens (26 screens)",
+      "status": "active",
+      "accentColor": "#0d9488",
+      "platform": "Flutter · Android / iOS",
+      "codeHint": "goal-tracker/lib/simple/",
+      "captureCommandTemplate": "ONLY={{screenId}} sh dev_tools/screenshots.sh",
+      "groups": [
+        {
+          "id": "todo",
+          "label": "To Do",
+          "color": "#0d9488"
+        },
+        {
+          "id": "goals",
+          "label": "Goals",
+          "color": "#2563eb"
+        },
+        {
+          "id": "notes",
+          "label": "Notes",
+          "color": "#d97706"
+        },
+        {
+          "id": "onboarding",
+          "label": "Onboarding & Templates",
+          "color": "#8b5cf6"
+        },
+        {
+          "id": "settings",
+          "label": "Settings",
+          "color": "#64748b"
+        }
+      ],
+      "screenCount": 26,
+      "updatedAtLocal": "2026-12-18 04:49"
+    },
+    {
+      "id": "voice-bridge",
+      "name": "Voice Bridge",
+      "tagline": "Phone voice bridge & companion UI",
+      "status": "planned",
+      "accentColor": "#ea580c",
+      "platform": "Mobile / Web Companion",
+      "groups": [],
+      "screenCount": 0
+    },
+    {
+      "id": "raqamli-dokon",
+      "name": "Raqamli Dokon",
+      "tagline": "Client & Admin Telegram Mini Apps",
+      "status": "planned",
+      "accentColor": "#059669",
+      "platform": "Telegram Mini App · React/TS",
+      "groups": [
+        {
+          "id": "client",
+          "label": "Client",
+          "color": "#059669"
+        },
+        {
+          "id": "admin",
+          "label": "Admin",
+          "color": "#2563eb"
+        }
+      ],
+      "screenCount": 0
+    },
+    {
+      "id": "vazifa",
+      "name": "Vazifa",
+      "tagline": "Task & workflow assistant",
+      "status": "planned",
+      "accentColor": "#6366f1",
+      "platform": "Web / Mini App",
+      "groups": [],
+      "screenCount": 0
+    }
+  ]
+}

@@ -1,13 +1,14 @@
 # Design Board Rules
 
-Whenever a user message starts with `[Design board]` or asks to open/refresh the Kashfiyotchim Design Board:
+Whenever a user message starts with `[Design board]` or asks to open/refresh the Design Board:
 
-1. **Open `/board` immediately**: If the user asks to open the Design Board (or `/board`), call the `design-board_board` MCP tool `open_board`.
-2. **Read `CLAUDE.md` first**: Before editing any UI code in `kashfiyotchim/user_front` or `kashfiyotchim/admin_front`, read `kashfiyotchim/CLAUDE.md` and that specific Mini App's `CLAUDE.md`.
-3. **Minimal, faithful edits**: Keep existing behaviour, change only what the comment names, leave changes uncommitted on `main`, do **not** deploy, and ensure every mutation keeps visible success/error feedback.
-4. **Clarify conflicts**: If a board comment is unclear or contradicts a recorded owner decision (such as never showing `/rating` to members), ask the user in chat instead of changing code.
-5. **Re-capture only the commented screen**: After editing, run:
-   ```bash
-   kashfiyotchim/scripts/design-board/capture.sh --screen <screen-id>
-   ```
-   (never `--all` for a single-screen comment), and reply in one line summarizing what changed.
+1. **Open `/board` immediately**: Call the `design-board_board` MCP tool `open_board` with the requested `projectId` (`kashfiyotchim` or `goal-tracker`).
+2. **Respect pin coordinates & project rules**:
+   - Read the target project's `CLAUDE.md` first (e.g. `kashfiyotchim/CLAUDE.md` + Mini App `CLAUDE.md`, or `goal-tracker/CLAUDE.md`).
+   - Use the pin coordinates `(pin: x=..., y=...)` and section name to identify the exact element on the screen.
+   - Make minimal, faithful edits, leave changes uncommitted, do **not** deploy, and preserve visible mutation feedback.
+3. **Clarify conflicts**: If a board comment is unclear or contradicts a recorded owner decision (such as never showing `/rating` to Kashfiyotchim members), ask the user in chat instead of changing code.
+4. **Re-capture / re-sync only the changed screen**:
+   - **Kashfiyotchim:** `kashfiyotchim/scripts/design-board/capture.sh --screen <screen-id>`
+   - **Goal Tracker:** `ONLY=<capture-key> sh dev_tools/screenshots.sh` then `node ui_ux/scripts/sync-goal-tracker.mjs`
+   - Reply in one line summarizing what changed.

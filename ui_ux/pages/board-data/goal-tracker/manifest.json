@@ -1,0 +1,700 @@
+{
+  "version": 2,
+  "projectId": "goal-tracker",
+  "projectName": "Goal Tracker",
+  "updatedAt": "2026-12-17T23:49:47.484Z",
+  "updatedAtLocal": "2026-12-18 04:49",
+  "groups": [
+    {
+      "id": "todo",
+      "label": "To Do",
+      "color": "#0d9488"
+    },
+    {
+      "id": "goals",
+      "label": "Goals",
+      "color": "#2563eb"
+    },
+    {
+      "id": "notes",
+      "label": "Notes",
+      "color": "#d97706"
+    },
+    {
+      "id": "onboarding",
+      "label": "Onboarding & Templates",
+      "color": "#8b5cf6"
+    },
+    {
+      "id": "settings",
+      "label": "Settings",
+      "color": "#64748b"
+    }
+  ],
+  "screens": [
+    {
+      "id": "todo",
+      "group": "todo",
+      "app": "todo",
+      "name": "To Do · Today",
+      "path": "/todo",
+      "theme": "light",
+      "sourceCode": "lib/simple/todo_page.dart, widgets.dart, dock_bar.dart",
+      "howReached": "Dock → To Do",
+      "captureKey": "todo",
+      "sections": [
+        "Top bar & Settings",
+        "List Tabs (Today / Work)",
+        "Today checklist",
+        "Coming up header",
+        "Bottom dock & FAB"
+      ],
+      "capturedAt": "2026-12-11 04:56",
+      "capturedEpochMs": 1796946973238,
+      "width": 627,
+      "height": 1400,
+      "parts": [
+        "todo.png"
+      ],
+      "hasPrevious": false,
+      "previousParts": []
+    },
+    {
+      "id": "todo_dark",
+      "group": "todo",
+      "app": "todo",
+      "name": "To Do · Today (Dark)",
+      "path": "/todo (dark)",
+      "theme": "dark",
+      "sourceCode": "lib/simple/todo_page.dart, theme.dart, dock_bar.dart",
+      "howReached": "Dock → To Do (Dark theme)",
+      "captureKey": "todo",
+      "sections": [
+        "Top bar & Settings",
+        "List Tabs (Today / Work)",
+        "Today checklist",
+        "Coming up header",
+        "Bottom dock & FAB"
+      ],
+      "capturedAt": "2026-12-11 04:56",
+      "capturedEpochMs": 1796946973240,
+      "width": 627,
+      "height": 1400,
+      "parts": [
+        "todo_dark.png"
+      ],
+      "hasPrevious": false,
+      "previousParts": []
+    },
+    {
+      "id": "todo_coming_up",
+      "group": "todo",
+      "app": "todo",
+      "name": "To Do · Coming Up",
+      "path": "/todo#coming-up",
+      "theme": "light",
+      "sourceCode": "lib/simple/todo_page.dart, planner.dart",
+      "howReached": "To Do → Tap \"Coming up\"",
+      "captureKey": "todo_coming_up",
+      "sections": [
+        "Top bar",
+        "Today section",
+        "Coming up list",
+        "Bottom dock"
+      ],
+      "capturedAt": "2026-12-11 04:56",
+      "capturedEpochMs": 1796946973239,
+      "width": 627,
+      "height": 1400,
+      "parts": [
+        "todo_coming_up.png"
+      ],
+      "hasPrevious": false,
+      "previousParts": []
+    },
+    {
+      "id": "todo_coming_up_dark",
+      "group": "todo",
+      "app": "todo",
+      "name": "To Do · Coming Up (Dark)",
+      "path": "/todo#coming-up (dark)",
+      "theme": "dark",
+      "sourceCode": "lib/simple/todo_page.dart, theme.dart",
+      "howReached": "To Do → Tap \"Coming up\" (Dark)",
+      "captureKey": "todo_coming_up",
+      "sections": [
+        "Top bar",
+        "Today section",
+        "Coming up list",
+        "Bottom dock"
+      ],
+      "capturedAt": "2026-12-11 04:56",
+      "capturedEpochMs": 1796946973240,
+      "width": 627,
+      "height": 1400,
+      "parts": [
+        "todo_coming_up_dark.png"
+      ],
+      "hasPrevious": false,
+      "previousParts": []
+    },
+    {
+      "id": "todo_hold_menu",
+      "group": "todo",
+      "app": "todo",
+      "name": "To Do · Hold Menu",
+      "path": "/todo#hold-menu",
+      "theme": "light",
+      "sourceCode": "lib/simple/todo_page.dart (TodoCard._menu)",
+      "howReached": "Long-press a To Do line",
+      "captureKey": "todo_hold_menu",
+      "sections": [
+        "Selected To Do card",
+        "Edit / Delete inline menu",
+        "Background list"
+      ],
+      "capturedAt": "2026-12-11 04:56",
+      "capturedEpochMs": 1796946973241,
+      "width": 627,
+      "height": 1400,
+      "parts": [
+        "todo_hold_menu.png"
+      ],
+      "hasPrevious": false,
+      "previousParts": []
+    },
+    {
+      "id": "add_todo_sheet",
+      "group": "todo",
+      "app": "todo",
+      "name": "To Do · New Sheet",
+      "path": "/todo#add",
+      "theme": "light",
+      "sourceCode": "lib/simple/add_sheet.dart",
+      "howReached": "+ button on To Do",
+      "captureKey": "add_todo_sheet",
+      "sections": [
+        "Sheet header",
+        "Task title input",
+        "Date / Repeat options",
+        "Save action"
+      ],
+      "capturedAt": "2026-12-11 04:56",
+      "capturedEpochMs": 1796946973225,
+      "width": 627,
+      "height": 1400,
+      "parts": [
+        "add_todo_sheet.png"
+      ],
+      "hasPrevious": false,
+      "previousParts": []
+    },
+    {
+      "id": "goals",
+      "group": "goals",
+      "app": "goals",
+      "name": "Goals · Outline",
+      "path": "/goals",
+      "theme": "light",
+      "sourceCode": "lib/simple/goals_page.dart, widgets.dart, goal_icons.dart",
+      "howReached": "Dock → Goals",
+      "captureKey": "goals",
+      "sections": [
+        "Header",
+        "Goal cards & progress",
+        "Steps & habits preview",
+        "Bottom dock & FAB"
+      ],
+      "capturedAt": "2026-12-11 04:56",
+      "capturedEpochMs": 1796946973227,
+      "width": 627,
+      "height": 1400,
+      "parts": [
+        "goals.png"
+      ],
+      "hasPrevious": false,
+      "previousParts": []
+    },
+    {
+      "id": "goals_dark",
+      "group": "goals",
+      "app": "goals",
+      "name": "Goals · Outline (Dark)",
+      "path": "/goals (dark)",
+      "theme": "dark",
+      "sourceCode": "lib/simple/goals_page.dart, theme.dart",
+      "howReached": "Dock → Goals (Dark)",
+      "captureKey": "goals",
+      "sections": [
+        "Header",
+        "Goal cards & progress",
+        "Steps & habits preview",
+        "Bottom dock & FAB"
+      ],
+      "capturedAt": "2026-12-11 04:56",
+      "capturedEpochMs": 1796946973228,
+      "width": 627,
+      "height": 1400,
+      "parts": [
+        "goals_dark.png"
+      ],
+      "hasPrevious": false,
+      "previousParts": []
+    },
+    {
+      "id": "goal_map",
+      "group": "goals",
+      "app": "goals",
+      "name": "Goals · Goal Map",
+      "path": "/goals/:id",
+      "theme": "light",
+      "sourceCode": "lib/simple/goal_map_page.dart, notes/note_widgets.dart",
+      "howReached": "Tap any goal card",
+      "captureKey": "goal_map",
+      "sections": [
+        "Goal header",
+        "Milestone tree / map",
+        "Habits & steps",
+        "Linked notes strip"
+      ],
+      "capturedAt": "2026-12-11 04:56",
+      "capturedEpochMs": 1796946973226,
+      "width": 627,
+      "height": 1400,
+      "parts": [
+        "goal_map.png"
+      ],
+      "hasPrevious": false,
+      "previousParts": []
+    },
+    {
+      "id": "goal_map_dark",
+      "group": "goals",
+      "app": "goals",
+      "name": "Goals · Goal Map (Dark)",
+      "path": "/goals/:id (dark)",
+      "theme": "dark",
+      "sourceCode": "lib/simple/goal_map_page.dart, theme.dart",
+      "howReached": "Tap any goal card (Dark)",
+      "captureKey": "goal_map",
+      "sections": [
+        "Goal header",
+        "Milestone tree / map",
+        "Habits & steps",
+        "Linked notes strip"
+      ],
+      "capturedAt": "2026-12-11 04:56",
+      "capturedEpochMs": 1796946973227,
+      "width": 627,
+      "height": 1400,
+      "parts": [
+        "goal_map_dark.png"
+      ],
+      "hasPrevious": false,
+      "previousParts": []
+    },
+    {
+      "id": "add_goal_sheet",
+      "group": "goals",
+      "app": "goals",
+      "name": "Goals · New Goal Sheet",
+      "path": "/goals#add",
+      "theme": "light",
+      "sourceCode": "lib/simple/add_sheet.dart",
+      "howReached": "+ button on Goals",
+      "captureKey": "add_goal_sheet",
+      "sections": [
+        "Sheet header",
+        "Title & icon picker",
+        "Start from template CTA",
+        "Save action"
+      ],
+      "capturedAt": "2026-12-11 04:56",
+      "capturedEpochMs": 1796946973224,
+      "width": 627,
+      "height": 1400,
+      "parts": [
+        "add_goal_sheet.png"
+      ],
+      "hasPrevious": false,
+      "previousParts": []
+    },
+    {
+      "id": "done_goals",
+      "group": "goals",
+      "app": "goals",
+      "name": "Goals · Done Goals",
+      "path": "/settings/done-goals",
+      "theme": "light",
+      "sourceCode": "lib/simple/done_goals_page.dart",
+      "howReached": "Settings → Done goals",
+      "captureKey": "done_goals",
+      "sections": [
+        "App bar",
+        "Completed goals list"
+      ],
+      "capturedAt": "2026-12-11 04:56",
+      "capturedEpochMs": 1796946973226,
+      "width": 627,
+      "height": 1400,
+      "parts": [
+        "done_goals.png"
+      ],
+      "hasPrevious": false,
+      "previousParts": []
+    },
+    {
+      "id": "notes",
+      "group": "notes",
+      "app": "notes",
+      "name": "Notes · Feed",
+      "path": "/notes",
+      "theme": "light",
+      "sourceCode": "lib/simple/notes/notes_page.dart, note_widgets.dart, note_doc.dart",
+      "howReached": "Dock → Notes",
+      "captureKey": "notes",
+      "sections": [
+        "Header",
+        "Date groupings",
+        "Note cards & colors",
+        "Bottom dock & FAB"
+      ],
+      "capturedAt": "2026-12-11 04:56",
+      "capturedEpochMs": 1796946973234,
+      "width": 627,
+      "height": 1400,
+      "parts": [
+        "notes.png"
+      ],
+      "hasPrevious": false,
+      "previousParts": []
+    },
+    {
+      "id": "notes_dark",
+      "group": "notes",
+      "app": "notes",
+      "name": "Notes · Feed (Dark)",
+      "path": "/notes (dark)",
+      "theme": "dark",
+      "sourceCode": "lib/simple/notes/notes_page.dart, theme.dart",
+      "howReached": "Dock → Notes (Dark)",
+      "captureKey": "notes",
+      "sections": [
+        "Header",
+        "Date groupings",
+        "Note cards & colors",
+        "Bottom dock & FAB"
+      ],
+      "capturedAt": "2026-12-11 04:56",
+      "capturedEpochMs": 1796946973235,
+      "width": 627,
+      "height": 1400,
+      "parts": [
+        "notes_dark.png"
+      ],
+      "hasPrevious": false,
+      "previousParts": []
+    },
+    {
+      "id": "note_editor",
+      "group": "notes",
+      "app": "notes",
+      "name": "Notes · Editor",
+      "path": "/notes/:id",
+      "theme": "light",
+      "sourceCode": "lib/simple/notes/note_editor_page.dart, note_doc.dart",
+      "howReached": "Tap any note card",
+      "captureKey": "note_editor",
+      "sections": [
+        "Top bar & link action",
+        "Linked goal chip",
+        "Note title & body"
+      ],
+      "capturedAt": "2026-12-11 04:56",
+      "capturedEpochMs": 1796946973231,
+      "width": 627,
+      "height": 1400,
+      "parts": [
+        "note_editor.png"
+      ],
+      "hasPrevious": false,
+      "previousParts": []
+    },
+    {
+      "id": "note_editor_dark",
+      "group": "notes",
+      "app": "notes",
+      "name": "Notes · Editor (Dark)",
+      "path": "/notes/:id (dark)",
+      "theme": "dark",
+      "sourceCode": "lib/simple/notes/note_editor_page.dart, theme.dart",
+      "howReached": "Tap any note card (Dark)",
+      "captureKey": "note_editor",
+      "sections": [
+        "Top bar & link action",
+        "Linked goal chip",
+        "Note title & body"
+      ],
+      "capturedAt": "2026-12-11 04:56",
+      "capturedEpochMs": 1796946973231,
+      "width": 627,
+      "height": 1400,
+      "parts": [
+        "note_editor_dark.png"
+      ],
+      "hasPrevious": false,
+      "previousParts": []
+    },
+    {
+      "id": "note_toolbar",
+      "group": "notes",
+      "app": "notes",
+      "name": "Notes · Format Toolbar",
+      "path": "/notes/:id#toolbar",
+      "theme": "light",
+      "sourceCode": "lib/simple/notes/note_editor_page.dart (_formatBar)",
+      "howReached": "Tap note text (keyboard open)",
+      "captureKey": "note_toolbar",
+      "sections": [
+        "Editor body",
+        "Formatting toolbar",
+        "Colour button"
+      ],
+      "capturedAt": "2026-12-11 04:56",
+      "capturedEpochMs": 1796946973234,
+      "width": 627,
+      "height": 1400,
+      "parts": [
+        "note_toolbar.png"
+      ],
+      "hasPrevious": false,
+      "previousParts": []
+    },
+    {
+      "id": "note_colour_bar",
+      "group": "notes",
+      "app": "notes",
+      "name": "Notes · Colour Bar",
+      "path": "/notes/:id#colours",
+      "theme": "light",
+      "sourceCode": "lib/simple/notes/note_editor_page.dart (_colourDots), note_doc.dart",
+      "howReached": "Toolbar → Colour button",
+      "captureKey": "note_colour_bar",
+      "sections": [
+        "Editor canvas",
+        "Colour swatch dots",
+        "Toolbar"
+      ],
+      "capturedAt": "2026-12-11 04:56",
+      "capturedEpochMs": 1796946973230,
+      "width": 627,
+      "height": 1400,
+      "parts": [
+        "note_colour_bar.png"
+      ],
+      "hasPrevious": false,
+      "previousParts": []
+    },
+    {
+      "id": "note_link_sheet",
+      "group": "notes",
+      "app": "notes",
+      "name": "Notes · Link Sheet",
+      "path": "/notes/:id#link",
+      "theme": "light",
+      "sourceCode": "lib/simple/notes/note_editor_page.dart (NoteLinkSheet)",
+      "howReached": "Link icon in editor top bar",
+      "captureKey": "note_link_sheet",
+      "sections": [
+        "Sheet header",
+        "Goal / step link list"
+      ],
+      "capturedAt": "2026-12-11 04:56",
+      "capturedEpochMs": 1796946973232,
+      "width": 627,
+      "height": 1400,
+      "parts": [
+        "note_link_sheet.png"
+      ],
+      "hasPrevious": false,
+      "previousParts": []
+    },
+    {
+      "id": "welcome",
+      "group": "onboarding",
+      "app": "onboarding",
+      "name": "Onboarding · Welcome",
+      "path": "/welcome",
+      "theme": "light",
+      "sourceCode": "lib/simple/home_shell.dart",
+      "howReached": "Fresh install",
+      "captureKey": "welcome",
+      "sections": [
+        "Hero illustration",
+        "Headline & copy",
+        "Primary CTA",
+        "See an example link"
+      ],
+      "capturedAt": "2026-12-11 04:56",
+      "capturedEpochMs": 1796946973242,
+      "width": 627,
+      "height": 1400,
+      "parts": [
+        "welcome.png"
+      ],
+      "hasPrevious": false,
+      "previousParts": []
+    },
+    {
+      "id": "welcome_example",
+      "group": "onboarding",
+      "app": "onboarding",
+      "name": "Onboarding · Example Goal",
+      "path": "/welcome/example",
+      "theme": "light",
+      "sourceCode": "lib/simple/templates_page.dart (TemplatePreviewPage)",
+      "howReached": "Welcome → See an example",
+      "captureKey": "welcome_example",
+      "sections": [
+        "App bar",
+        "Goal tree preview",
+        "Use template CTA"
+      ],
+      "capturedAt": "2026-12-11 04:56",
+      "capturedEpochMs": 1796946973243,
+      "width": 627,
+      "height": 1400,
+      "parts": [
+        "welcome_example.png"
+      ],
+      "hasPrevious": false,
+      "previousParts": []
+    },
+    {
+      "id": "templates",
+      "group": "onboarding",
+      "app": "onboarding",
+      "name": "Templates · Catalog",
+      "path": "/templates",
+      "theme": "light",
+      "sourceCode": "lib/simple/templates_page.dart, domain/planner/goal_templates.dart",
+      "howReached": "New goal sheet → Start from a template",
+      "captureKey": "templates",
+      "sections": [
+        "Header",
+        "Template categories",
+        "Template cards"
+      ],
+      "capturedAt": "2026-12-11 04:56",
+      "capturedEpochMs": 1796946973238,
+      "width": 627,
+      "height": 1400,
+      "parts": [
+        "templates.png"
+      ],
+      "hasPrevious": false,
+      "previousParts": []
+    },
+    {
+      "id": "template_preview",
+      "group": "onboarding",
+      "app": "onboarding",
+      "name": "Templates · Tree Preview",
+      "path": "/templates/:id",
+      "theme": "light",
+      "sourceCode": "lib/simple/templates_page.dart (TemplatePreviewPage)",
+      "howReached": "Templates → Tap a template",
+      "captureKey": "template_preview",
+      "sections": [
+        "Header",
+        "Steps & habits tree",
+        "Add goal button"
+      ],
+      "capturedAt": "2026-12-11 04:56",
+      "capturedEpochMs": 1796946973237,
+      "width": 627,
+      "height": 1400,
+      "parts": [
+        "template_preview.png"
+      ],
+      "hasPrevious": false,
+      "previousParts": []
+    },
+    {
+      "id": "settings",
+      "group": "settings",
+      "app": "settings",
+      "name": "Settings · Main",
+      "path": "/settings",
+      "theme": "light",
+      "sourceCode": "lib/simple/settings_page.dart",
+      "howReached": "Gear icon on any page",
+      "captureKey": "settings",
+      "sections": [
+        "App bar",
+        "Appearance & theme",
+        "Language & Done goals",
+        "Account / Backup"
+      ],
+      "capturedAt": "2026-12-11 04:56",
+      "capturedEpochMs": 1796946973236,
+      "width": 627,
+      "height": 1400,
+      "parts": [
+        "settings.png"
+      ],
+      "hasPrevious": false,
+      "previousParts": []
+    },
+    {
+      "id": "settings_dark",
+      "group": "settings",
+      "app": "settings",
+      "name": "Settings · Main (Dark)",
+      "path": "/settings (dark)",
+      "theme": "dark",
+      "sourceCode": "lib/simple/settings_page.dart, theme.dart",
+      "howReached": "Gear icon on any page (Dark)",
+      "captureKey": "settings",
+      "sections": [
+        "App bar",
+        "Appearance & theme",
+        "Language & Done goals",
+        "Account / Backup"
+      ],
+      "capturedAt": "2026-12-11 04:56",
+      "capturedEpochMs": 1796946973236,
+      "width": 627,
+      "height": 1400,
+      "parts": [
+        "settings_dark.png"
+      ],
+      "hasPrevious": false,
+      "previousParts": []
+    },
+    {
+      "id": "language",
+      "group": "settings",
+      "app": "settings",
+      "name": "Settings · Language",
+      "path": "/settings/language",
+      "theme": "light",
+      "sourceCode": "lib/simple/language_page.dart",
+      "howReached": "Settings → Language",
+      "captureKey": "language",
+      "sections": [
+        "App bar",
+        "Language options list"
+      ],
+      "capturedAt": "2026-12-11 04:56",
+      "capturedEpochMs": 1796946973228,
+      "width": 627,
+      "height": 1400,
+      "parts": [
+        "language.png"
+      ],
+      "hasPrevious": false,
+      "previousParts": []
+    }
+  ]
+}

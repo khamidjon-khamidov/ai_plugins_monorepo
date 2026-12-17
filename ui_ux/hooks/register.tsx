@@ -23,9 +23,18 @@ const PANE_ID = 'design-board';
 const PANE_TITLE = 'Design board';
 const POLL_MS = 3000;
 
-function getBoardDir(): string {
+const PROJECTS = [
+  { id: 'kashfiyotchim', name: 'Kashfiyotchim', dirSuffix: '/.kashfiyotchim-board' },
+  { id: 'goal-tracker', name: 'Goal Tracker', dirSuffix: '/.design-board/goal-tracker' },
+] as const;
+
+function getBoardDir(projectId = 'kashfiyotchim'): string {
   const home = (globalThis as any).process?.env?.HOME || '~';
-  return (globalThis as any).process?.env?.DESIGN_BOARD_DIR || `${home}/.kashfiyotchim-board`;
+  if (projectId === 'kashfiyotchim' && (globalThis as any).process?.env?.DESIGN_BOARD_DIR) {
+    return (globalThis as any).process.env.DESIGN_BOARD_DIR;
+  }
+  const found = PROJECTS.find((p) => p.id === projectId) || PROJECTS[0];
+  return `${home}${found.dirSuffix}`;
 }
 
 function formatMessage(params: {

@@ -1,60 +1,123 @@
 #!/usr/bin/env bash
-# Syncs captured screenshots from ~/.kashfiyotchim-board/ into ui_ux/pages/board-data/
-# and rebuilds the zero-login static GitHub Pages bundle.
+# Syncs all active projects in scripts/projects.json (Kashfiyotchim, Goal Tracker, etc.)
+# into ui_ux/pages/board-data/<projectId>/ + ui_ux/pages/board-data/projects.json
+# and rebuilds the Figma-like zero-login GitHub Pages bundle.
 #
 # Usage:
-#   ui_ux/scripts/publish-pages.sh [--src <board-dir>] [--capture]
+#   ui_ux/scripts/publish-pages.sh [--sync-goal-tracker] [--capture-kashfiyotchim]
 
 set -euo pipefail
 
 SCRIPT_DIR="$(cd "$(dirname "${BASH_SOURCE[0]}")" && pwd)"
 UI_UX_DIR="$(cd "$SCRIPT_DIR/.." && pwd)"
-SRC_DIR="${DESIGN_BOARD_DIR:-$HOME/.kashfiyotchim-board}"
-RUN_CAPTURE=false
+PROJECTS_JSON="$SCRIPT_DIR/projects.json"
+
+SYNC_GT=true
+CAPTURE_KK=false
 
 while [[ $# -gt 0 ]]; do
   case "$1" in
-    --src) SRC_DIR="$2"; shift 2 ;;
-    --capture) RUN_CAPTURE=true; shift ;;
+    --capture-kashfiyotchim) CAPTURE_KK=true; shift ;;
+    --no-sync-goal-tracker) SYNC_GT=false; shift ;;
     -h|--help)
-      echo "Usage: $0 [--src <board-dir>] [--capture]"
+      echo "Usage: $0 [--capture-kashfiyotchim] [--no-sync-goal-tracker]"
       exit 0
       ;;
     *) echo "Unknown option: $1" >&2; exit 1 ;;
   esac
 done
 
-if [[ "$RUN_CAPTURE" == true ]]; then
-  bash "$SCRIPT_DIR/capture.sh" --all --out "$SRC_DIR"
+if [[ "$CAPTURE_KK" == true ]]; then
+  bash "$SCRIPT_DIR/capture.sh" --all
 fi
 
-if [[ ! -f "$SRC_DIR/manifest.json" ]]; then
-  echo "Error: $SRC_DIR/manifest.json not found. Run capture.sh --all first." >&2
-  exit 1
+if [[ "$SYNC_GT" == true && -f "$SCRIPT_DIR/sync-goal-tracker.mjs" ]]; then
+  node "$SCRIPT_DIR/sync-goal-tracker.mjs" || echo "[publish-pages] Note: Goal Tracker sync skipped (source dir unavailable)."
 fi
 
-echo "[publish-pages] Building static UI bundle..."
+echo "[publish-pages] Building Design Board server & Figma-like static UI..."
 (cd "$UI_UX_DIR" && npm run build)
 
 DEST_DATA="$UI_UX_DIR/pages/board-data"
 rm -rf "$DEST_DATA"
-mkdir -p "$DEST_DATA/current" "$DEST_DATA/previous"
+mkdir -p "$DEST_DATA"
 
-# Sanitize local absolute outputDir before publishing publicly
 node -e '
   const fs = require("fs");
-  const m = JSON.parse(fs.readFileSync(process.argv[1], "utf8"));
-  delete m.outputDir;
-  fs.writeFileSync(process.argv[2], JSON.stringify(m, null, 2) + "\n", "utf8");
-' "$SRC_DIR/manifest.json" "$DEST_DATA/manifest.json"
+  const os = require("os");
+  const path = require("path");
 
-if [[ -d "$SRC_DIR/current" ]]; then
-  cp -R "$SRC_DIR/current/"*.png "$DEST_DATA/current/" 2>/dev/null || true
-fi
-if [[ -d "$SRC_DIR/previous" ]]; then
-  cp -R "$SRC_DIR/previous/"*.png "$DEST_DATA/previous/" 2>/dev/null || true
-fi
+  const projectsFile = process.argv[1];
+  const destRoot = process.argv[2];
+  const cfg = JSON.parse(fs.readFileSync(projectsFile, "utf8"));
 
-CURRENT_COUNT="$(ls -1 "$DEST_DATA/current/"*.png 2>/dev/null | wc -l | tr -d ' ')"
-PREV_COUNT="$(ls -1 "$DEST_DATA/previous/"*.png 2>/dev/null | wc -l | tr -d ' ')"
-echo "[publish-pages] Synced $CURRENT_COUNT current PNGs and $PREV_COUNT previous PNGs into $DEST_DATA"
+  const expandHome = (p) => (p && p.startsWith("~/") ? path.join(os.homedir(), p.slice(2)) : p);
+
+  const catalogProjects = [];
+
+  for (const p of cfg.projects) {
+    const boardDir =
+      p.id === "kashfiyotchim" && process.env.DESIGN_BOARD_DIR
+        ? process.env.DESIGN_BOARD_DIR
+        : expandHome(p.boardDir);
+    const manifestPath = path.join(boardDir, "manifest.json");
+
+    let screenCount = 0;
+    let updatedAtLocal = undefined;
+    let groups = p.groups || [];
+
+    if (fs.existsSync(manifestPath)) {
+      const m = JSON.parse(fs.readFileSync(manifestPath, "utf8"));
+      delete m.outputDir;
+      m.projectId = p.id;
+      m.projectName = p.name;
+      m.groups = m.groups || p.groups || [];
+      m.screens = (m.screens || []).map((s) => ({
+        ...s,
+        group: s.group || s.app || (m.groups[0] && m.groups[0].id) || "main",
+      }));
+
+      screenCount = m.screens.length;
+      updatedAtLocal = m.updatedAtLocal;
+      groups = m.groups;
+
+      const projDest = path.join(destRoot, p.id);
+      fs.mkdirSync(path.join(projDest, "current"), { recursive: true });
+      fs.mkdirSync(path.join(projDest, "previous"), { recursive: true });
+      fs.writeFileSync(path.join(projDest, "manifest.json"), JSON.stringify(m, null, 2) + "\n", "utf8");
+
+      for (const sub of ["current", "previous"]) {
+        const srcSub = path.join(boardDir, sub);
+        if (!fs.existsSync(srcSub)) continue;
+        for (const f of fs.readdirSync(srcSub)) {
+          if (f.endsWith(".png")) {
+            fs.copyFileSync(path.join(srcSub, f), path.join(projDest, sub, f));
+          }
+        }
+      }
+      console.log(`[publish-pages] Synced ${p.name}: ${screenCount} screens`);
+    }
+
+    catalogProjects.push({
+      id: p.id,
+      name: p.name,
+      tagline: p.tagline,
+      status: p.status,
+      accentColor: p.accentColor,
+      platform: p.platform,
+      codeHint: p.codeHint,
+      captureCommandTemplate: p.captureCommandTemplate,
+      groups,
+      screenCount,
+      updatedAtLocal,
+    });
+  }
+
+  const catalog = {
+    version: cfg.version || 2,
+    defaultProjectId: cfg.defaultProjectId || "kashfiyotchim",
+    projects: catalogProjects,
+  };
+
+  fs.writeFileSync(path.join(destRoot, "projects.json"), JSON.stringify(catalog, null, 2) + "\n", "utf8");
+' "$PROJECTS_JSON" "$DEST_DATA"

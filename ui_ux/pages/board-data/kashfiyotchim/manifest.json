@@ -1,7 +1,7 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-17T23:31:42.851Z",
-  "updatedAtLocal": "2026-12-18 04:31",
+  "updatedAt": "2026-12-17T23:45:25.790Z",
+  "updatedAtLocal": "2026-12-18 04:45",
   "screens": [
     {
       "id": "m-home",
@@ -32,7 +32,8 @@
       "hasPrevious": true,
       "previousParts": [
         "m-home.png"
-      ]
+      ],
+      "group": "member"
     },
     {
       "id": "m-welcome",
@@ -63,7 +64,8 @@
       "hasPrevious": true,
       "previousParts": [
         "m-welcome.png"
-      ]
+      ],
+      "group": "member"
     },
     {
       "id": "m-outside",
@@ -94,7 +96,8 @@
       "hasPrevious": true,
       "previousParts": [
         "m-outside.png"
-      ]
+      ],
+      "group": "member"
     },
     {
       "id": "m-group",
@@ -122,7 +125,8 @@
       "hasPrevious": true,
       "previousParts": [
         "m-group.png"
-      ]
+      ],
+      "group": "member"
     },
     {
       "id": "m-certificates",
@@ -147,7 +151,8 @@
       "hasPrevious": true,
       "previousParts": [
         "m-certificates.png"
-      ]
+      ],
+      "group": "member"
     },
     {
       "id": "m-profile",
@@ -174,7 +179,8 @@
       "hasPrevious": true,
       "previousParts": [
         "m-profile.png"
-      ]
+      ],
+      "group": "member"
     },
     {
       "id": "m-story",
@@ -200,7 +206,8 @@
       "hasPrevious": true,
       "previousParts": [
         "m-story.png"
-      ]
+      ],
+      "group": "member"
     },
     {
       "id": "m-challenge",
@@ -226,7 +233,8 @@
       "hasPrevious": true,
       "previousParts": [
         "m-challenge.png"
-      ]
+      ],
+      "group": "member"
     },
     {
       "id": "a-dashboard",
@@ -254,7 +262,8 @@
       "hasPrevious": true,
       "previousParts": [
         "a-dashboard.png"
-      ]
+      ],
+      "group": "admin"
     },
     {
       "id": "a-statistics",
@@ -284,7 +293,8 @@
       "hasPrevious": true,
       "previousParts": [
         "a-statistics.png"
-      ]
+      ],
+      "group": "admin"
     },
     {
       "id": "a-users",
@@ -309,7 +319,8 @@
       "hasPrevious": true,
       "previousParts": [
         "a-users.png"
-      ]
+      ],
+      "group": "admin"
     },
     {
       "id": "a-user-detail",
@@ -330,8 +341,8 @@
         "Bonus tarixi",
         "Mashg'ulot tarixi"
       ],
-      "capturedAt": "2026-12-18 04:31",
-      "capturedEpochMs": 1797550286279,
+      "capturedAt": "2026-12-18 04:45",
+      "capturedEpochMs": 1797551125787,
       "width": 390,
       "height": 5788,
       "parts": [
@@ -342,7 +353,8 @@
       "previousParts": [
         "a-user-detail.1.png",
         "a-user-detail.2.png"
-      ]
+      ],
+      "group": "admin"
     },
     {
       "id": "a-activities",
@@ -367,7 +379,8 @@
       "hasPrevious": true,
       "previousParts": [
         "a-activities.png"
-      ]
+      ],
+      "group": "admin"
     },
     {
       "id": "a-bonuses",
@@ -391,7 +404,8 @@
       "hasPrevious": true,
       "previousParts": [
         "a-bonuses.png"
-      ]
+      ],
+      "group": "admin"
     },
     {
       "id": "a-challenges",
@@ -418,7 +432,8 @@
       "hasPrevious": true,
       "previousParts": [
         "a-challenges.png"
-      ]
+      ],
+      "group": "admin"
     },
     {
       "id": "a-challenge-detail",
@@ -445,7 +460,8 @@
       "hasPrevious": true,
       "previousParts": [
         "a-challenge-detail.png"
-      ]
+      ],
+      "group": "admin"
     },
     {
       "id": "a-challenge-new",
@@ -473,7 +489,8 @@
       "hasPrevious": true,
       "previousParts": [
         "a-challenge-new.png"
-      ]
+      ],
+      "group": "admin"
     },
     {
       "id": "a-settings",
@@ -501,7 +518,8 @@
       "hasPrevious": true,
       "previousParts": [
         "a-settings.png"
-      ]
+      ],
+      "group": "admin"
     },
     {
       "id": "a-audit-logs",
@@ -525,7 +543,22 @@
       "hasPrevious": true,
       "previousParts": [
         "a-audit-logs.png"
-      ]
+      ],
+      "group": "admin"
+    }
+  ],
+  "projectId": "kashfiyotchim",
+  "projectName": "Kashfiyotchim",
+  "groups": [
+    {
+      "id": "member",
+      "label": "Member",
+      "color": "#2465bf"
+    },
+    {
+      "id": "admin",
+      "label": "Admin",
+      "color": "#7c3aed"
     }
   ]
 }

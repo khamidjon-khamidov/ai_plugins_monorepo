@@ -1,0 +1,84 @@
+{
+  "version": 2,
+  "defaultProjectId": "kashfiyotchim",
+  "projects": [
+    {
+      "id": "kashfiyotchim",
+      "name": "Kashfiyotchim",
+      "tagline": "Member & Admin Telegram Mini Apps (19 screens)",
+      "status": "active",
+      "accentColor": "#2465bf",
+      "platform": "Telegram Mini App · React/TS",
+      "boardDir": "~/.kashfiyotchim-board",
+      "repoPath": "~/IdeaProjects/rd_monorepo/kashfiyotchim",
+      "captureScript": "scripts/capture.sh",
+      "captureCommandTemplate": "kashfiyotchim/scripts/design-board/capture.sh --screen {{screenId}}",
+      "codeHint": "kashfiyotchim/user_front or admin_front",
+      "groups": [
+        { "id": "member", "label": "Member", "color": "#2465bf" },
+        { "id": "admin", "label": "Admin", "color": "#7c3aed" }
+      ]
+    },
+    {
+      "id": "goal-tracker",
+      "name": "Goal Tracker",
+      "tagline": "Flutter Mobile App · Light & Dark Screens (26 screens)",
+      "status": "active",
+      "accentColor": "#0d9488",
+      "platform": "Flutter · Android / iOS",
+      "boardDir": "~/.design-board/goal-tracker",
+      "repoPath": "~/StudioProjects/mobile_platform-vb-agy/goal-tracker",
+      "fallbackRepoPaths": [
+        "~/StudioProjects/mobile_platform/goal-tracker",
+        "~/StudioProjects/mobile_platform-vb/goal-tracker"
+      ],
+      "screenshotsSubdir": "design/screenshots",
+      "syncScript": "scripts/sync-goal-tracker.mjs",
+      "captureCommandTemplate": "ONLY={{screenId}} sh dev_tools/screenshots.sh",
+      "codeHint": "goal-tracker/lib/simple/",
+      "groups": [
+        { "id": "todo", "label": "To Do", "color": "#0d9488" },
+        { "id": "goals", "label": "Goals", "color": "#2563eb" },
+        { "id": "notes", "label": "Notes", "color": "#d97706" },
+        { "id": "onboarding", "label": "Onboarding & Templates", "color": "#8b5cf6" },
+        { "id": "settings", "label": "Settings", "color": "#64748b" }
+      ]
+    },
+    {
+      "id": "voice-bridge",
+      "name": "Voice Bridge",
+      "tagline": "Phone voice bridge & companion UI",
+      "status": "planned",
+      "accentColor": "#ea580c",
+      "platform": "Mobile / Web Companion",
+      "boardDir": "~/.design-board/voice-bridge",
+      "repoPath": "~/StudioProjects/mobile_platform-vb",
+      "groups": []
+    },
+    {
+      "id": "raqamli-dokon",
+      "name": "Raqamli Dokon",
+      "tagline": "Client & Admin Telegram Mini Apps",
+      "status": "planned",
+      "accentColor": "#059669",
+      "platform": "Telegram Mini App · React/TS",
+      "boardDir": "~/.design-board/raqamli-dokon",
+      "repoPath": "~/IdeaProjects/rd_monorepo/front",
+      "groups": [
+        { "id": "client", "label": "Client", "color": "#059669" },
+        { "id": "admin", "label": "Admin", "color": "#2563eb" }
+      ]
+    },
+    {
+      "id": "vazifa",
+      "name": "Vazifa",
+      "tagline": "Task & workflow assistant",
+      "status": "planned",
+      "accentColor": "#6366f1",
+      "platform": "Web / Mini App",
+      "boardDir": "~/.design-board/vazifa",
+      "repoPath": "~/IdeaProjects/rd_monorepo/vazifa",
+      "groups": []
+    }
+  ]
+}
