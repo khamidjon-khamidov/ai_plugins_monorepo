@@ -1,0 +1,26 @@
+{
+  "entry": "./register.tsx",
+  "commands": [
+    {
+      "name": "board",
+      "description": "Open the Kashfiyotchim Design Board panel (/board refresh to re-capture all 19 screens)"
+    }
+  ],
+  "hooks": [
+    {
+      "event": "ui.render",
+      "target": "Pane",
+      "id": "design-board"
+    },
+    {
+      "event": "tool.call",
+      "matcher": "Bash"
+    },
+    {
+      "event": "turn.start"
+    },
+    {
+      "event": "turn.end"
+    }
+  ]
+}

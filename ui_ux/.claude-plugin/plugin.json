@@ -1,0 +1,27 @@
+{
+  "name": "design-board",
+  "version": "1.0.0",
+  "description": "Kashfiyotchim Design Board: side-pane viewer for Member & Admin Mini App screens with section comments, Oldin/Keyin compare, 3s auto-refresh, and GitHub Pages external view.",
+  "author": {
+    "name": "Khamidjon",
+    "url": "https://github.com/khamidjon-khamidov"
+  },
+  "homepage": "https://khamidjon-khamidov.github.io/ai_plugins_monorepo/",
+  "repository": "https://github.com/khamidjon-khamidov/ai_plugins_monorepo",
+  "license": "MIT",
+  "keywords": [
+    "design-board",
+    "ui-ux",
+    "kashfiyotchim",
+    "screenshots",
+    "review",
+    "mcp-app"
+  ],
+  "hooks": "./hooks/hooks.json",
+  "mcpServers": {
+    "board": {
+      "command": "node",
+      "args": ["${CLAUDE_PLUGIN_ROOT}/dist/server.mjs"]
+    }
+  }
+}

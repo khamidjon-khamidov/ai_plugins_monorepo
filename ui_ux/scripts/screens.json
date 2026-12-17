@@ -1,0 +1,281 @@
+{
+  "version": 1,
+  "viewport": {
+    "width": 390,
+    "height": 844,
+    "deviceScaleFactor": 1,
+    "maxSliceHeight": 4096
+  },
+  "screens": [
+    {
+      "id": "m-home",
+      "app": "member",
+      "name": "Member · Home",
+      "path": "/",
+      "waitMs": 1400,
+      "sections": [
+        "Sarlavha",
+        "Umumiy natijalar",
+        "Bugungi mashg'ulot",
+        "Mening yo'lim",
+        "Sertifikat",
+        "Guruh qatori",
+        "Bugungi hikoyalar"
+      ]
+    },
+    {
+      "id": "m-welcome",
+      "app": "member",
+      "name": "Member · Xush kelibsiz",
+      "path": "/",
+      "waitMs": 1400,
+      "interceptJson": {
+        "urlContains": "/user/today",
+        "merge": {
+          "mustJoinClub": true,
+          "outsideClub": false
+        }
+      },
+      "sections": [
+        "Sarlavha",
+        "Kirish bloki",
+        "Klubda sizni nima kutadi?",
+        "Qanday qo'shilaman?",
+        "Onalar fikri",
+        "Nega onalar klubni tanlaydi?"
+      ]
+    },
+    {
+      "id": "m-outside",
+      "app": "member",
+      "name": "Member · Klubdan tashqarida",
+      "path": "/",
+      "waitMs": 1400,
+      "interceptJson": {
+        "urlContains": "/user/today",
+        "merge": {
+          "mustJoinClub": false,
+          "outsideClub": true
+        }
+      },
+      "sections": [
+        "Sarlavha",
+        "Umumiy natijalar",
+        "Sizni sog'indik!",
+        "Mening yo'lim",
+        "Sertifikat",
+        "Bugungi hikoyalar",
+        "Klubga qaytish tugmasi"
+      ]
+    },
+    {
+      "id": "m-group",
+      "app": "member",
+      "name": "Member · Guruh",
+      "path": "/group",
+      "waitMs": 1400,
+      "setupJs": "for (let i = 1; i <= 50; i++) { localStorage.setItem('kk-group-welcome-' + i, '1'); }",
+      "postLoadJs": "const dismiss = [...document.querySelectorAll('button')].find(b => /tushunarli|davom|yopish|boshlash/i.test(b.textContent || '')); if (dismiss && dismiss.closest('[role=\"dialog\"], .fixed')) { dismiss.click(); }",
+      "sections": [
+        "Sarlavha",
+        "Mening guruhim",
+        "Haftalik poyga",
+        "Faol chellenjlar"
+      ]
+    },
+    {
+      "id": "m-certificates",
+      "app": "member",
+      "name": "Member · Sertifikatlar",
+      "path": "/certificates",
+      "waitMs": 1400,
+      "sections": [
+        "Sarlavha",
+        "Porloq kelajak yo'li",
+        "Joriy bosqich sertifikati",
+        "Yillik oltin sertifikat",
+        "Olingan sertifikatlar"
+      ]
+    },
+    {
+      "id": "m-profile",
+      "app": "member",
+      "name": "Member · Profil",
+      "path": "/profile",
+      "waitMs": 1400,
+      "sections": [
+        "Sarlavha",
+        "Profil kartasi",
+        "To'liq ismingiz",
+        "Mening sertifikatlarim",
+        "So'nggi bonuslar"
+      ]
+    },
+    {
+      "id": "m-story",
+      "app": "member",
+      "name": "Member · Hikoya",
+      "path": "/story/1",
+      "waitMs": 1400,
+      "sections": [
+        "Sarlavha",
+        "Hikoya sarlavhasi",
+        "Hikoya matni",
+        "Ulashish tugmasi"
+      ]
+    },
+    {
+      "id": "m-challenge",
+      "app": "member",
+      "name": "Member · Chellenj",
+      "path": "/challenge/{{RUNNING_CHALLENGE_ID}}",
+      "waitMs": 1400,
+      "sections": [
+        "Sarlavha",
+        "Chellenj nomi va holati",
+        "Muddat va tavsif",
+        "Ishtirokchi natijasi"
+      ]
+    },
+    {
+      "id": "a-dashboard",
+      "app": "admin",
+      "name": "Admin · Bosh sahifa",
+      "path": "/",
+      "waitMs": 1400,
+      "sections": [
+        "Sarlavha",
+        "Asosiy ko'rsatkichlar",
+        "Faol challenge'lar",
+        "Oxirgi bonuslar"
+      ]
+    },
+    {
+      "id": "a-statistics",
+      "app": "admin",
+      "name": "Admin · Statistika",
+      "path": "/statistics",
+      "waitMs": 1600,
+      "sections": [
+        "Sarlavha",
+        "Kunlik ko'rsatkichlar",
+        "Bonuslar grafigi",
+        "Ilova va hikoya faolligi"
+      ]
+    },
+    {
+      "id": "a-users",
+      "app": "admin",
+      "name": "Admin · A'zolar",
+      "path": "/users",
+      "waitMs": 1400,
+      "sections": [
+        "Sarlavha",
+        "Qidiruv va filtr",
+        "A'zolar ro'yxati"
+      ]
+    },
+    {
+      "id": "a-user-detail",
+      "app": "admin",
+      "name": "Admin · A'zo tafsiloti",
+      "path": "/users/{{DETAIL_USER_ID}}",
+      "waitMs": 1600,
+      "sections": [
+        "Sarlavha",
+        "A'zo kartasi va amallar",
+        "Yutuqlar",
+        "Challenge tarixi",
+        "Bonus tarixi",
+        "Mashg'ulot tarixi"
+      ]
+    },
+    {
+      "id": "a-activities",
+      "app": "admin",
+      "name": "Admin · Kunlik mashg'ulotlar",
+      "path": "/activities",
+      "waitMs": 1400,
+      "sections": [
+        "Sarlavha",
+        "Sana va holat filtri",
+        "Mashg'ulotlar ro'yxati"
+      ]
+    },
+    {
+      "id": "a-bonuses",
+      "app": "admin",
+      "name": "Admin · Bonuslar",
+      "path": "/bonuses",
+      "waitMs": 1400,
+      "sections": [
+        "Sarlavha",
+        "Amaliyotlar ro'yxati"
+      ]
+    },
+    {
+      "id": "a-challenges",
+      "app": "admin",
+      "name": "Admin · Challenge'lar",
+      "path": "/challenges",
+      "waitMs": 1400,
+      "sections": [
+        "Sarlavha",
+        "A'zolar ko'radigan reyting",
+        "Barcha challenge'lar"
+      ]
+    },
+    {
+      "id": "a-challenge-detail",
+      "app": "admin",
+      "name": "Admin · Challenge tafsiloti",
+      "path": "/challenges/{{RUNNING_CHALLENGE_ID}}",
+      "waitMs": 1400,
+      "sections": [
+        "Sarlavha",
+        "Challenge ma'lumotlari",
+        "Boshqaruv amallari",
+        "Ishtirokchilar reytingi"
+      ]
+    },
+    {
+      "id": "a-challenge-new",
+      "app": "admin",
+      "name": "Admin · Yangi challenge",
+      "path": "/challenges",
+      "waitMs": 1400,
+      "postLoadJs": "const btn = [...document.querySelectorAll('button')].find(b => b.textContent && b.textContent.trim().includes('Yangi')); if (btn) btn.click();",
+      "postWaitMs": 500,
+      "clipToViewport": true,
+      "sections": [
+        "Modal sarlavhasi",
+        "Challenge formasi",
+        "Saqlash tugmasi"
+      ]
+    },
+    {
+      "id": "a-settings",
+      "app": "admin",
+      "name": "Admin · Sozlamalar",
+      "path": "/settings",
+      "waitMs": 1400,
+      "sections": [
+        "Sarlavha",
+        "Telegram guruhi",
+        "Klub reklamasi",
+        "Audit jurnali"
+      ]
+    },
+    {
+      "id": "a-audit-logs",
+      "app": "admin",
+      "name": "Admin · Audit jurnali",
+      "path": "/audit-logs",
+      "waitMs": 1400,
+      "sections": [
+        "Sarlavha",
+        "Audit yozuvlari"
+      ]
+    }
+  ]
+}
