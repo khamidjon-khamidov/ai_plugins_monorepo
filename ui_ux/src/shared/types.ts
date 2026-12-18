@@ -6,6 +6,14 @@ export interface ProjectGroupDef {
   color: string;
 }
 
+export interface ProjectFeatureDef {
+  id: string;
+  label: string;
+  /** Optional parent app/group id (e.g. 'member' or 'admin') */
+  group?: string;
+  color: string;
+}
+
 export interface ProjectSummary {
   id: string;
   name: string;
@@ -16,6 +24,7 @@ export interface ProjectSummary {
   codeHint?: string;
   captureCommandTemplate?: string;
   groups: ProjectGroupDef[];
+  features?: ProjectFeatureDef[];
   screenCount: number;
   updatedAtLocal?: string;
 }
@@ -68,6 +77,8 @@ export interface ScreenLayersDocument {
 export interface BoardScreen {
   id: string;
   group: string;
+  /** Feature tab / row id inside the project (separates screens into feature rows on the canvas) */
+  feature?: string;
   app?: string;
   name: string;
   path: string;
@@ -99,6 +110,7 @@ export interface BoardManifest {
   updatedAtLocal: string;
   outputDir?: string;
   groups?: ProjectGroupDef[];
+  features?: ProjectFeatureDef[];
   screens: BoardScreen[];
 }
 

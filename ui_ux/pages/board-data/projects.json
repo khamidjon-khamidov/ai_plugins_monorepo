@@ -1,5 +1,5 @@
 {
-  "version": 2,
+  "version": 3,
   "defaultProjectId": "kashfiyotchim",
   "projects": [
     {
@@ -21,6 +21,44 @@
           "id": "admin",
           "label": "Admin",
           "color": "#7c3aed"
+        }
+      ],
+      "features": [
+        {
+          "id": "m-core",
+          "label": "Asosiy & Kirish",
+          "group": "member",
+          "color": "#2465bf"
+        },
+        {
+          "id": "m-social",
+          "label": "Guruh & Chellenj",
+          "group": "member",
+          "color": "#0284c7"
+        },
+        {
+          "id": "m-profile",
+          "label": "Sertifikat & Profil",
+          "group": "member",
+          "color": "#0d9488"
+        },
+        {
+          "id": "a-overview",
+          "label": "Panel & Statistika",
+          "group": "admin",
+          "color": "#7c3aed"
+        },
+        {
+          "id": "a-members",
+          "label": "A'zolar & Bonuslar",
+          "group": "admin",
+          "color": "#9333ea"
+        },
+        {
+          "id": "a-manage",
+          "label": "Challenge & Sozlama",
+          "group": "admin",
+          "color": "#c026d3"
         }
       ],
       "screenCount": 19,
@@ -62,8 +100,40 @@
           "color": "#64748b"
         }
       ],
+      "features": [
+        {
+          "id": "todo",
+          "label": "To Do",
+          "group": "todo",
+          "color": "#0d9488"
+        },
+        {
+          "id": "goals",
+          "label": "Goals",
+          "group": "goals",
+          "color": "#2563eb"
+        },
+        {
+          "id": "notes",
+          "label": "Notes",
+          "group": "notes",
+          "color": "#d97706"
+        },
+        {
+          "id": "onboarding",
+          "label": "Onboarding & Templates",
+          "group": "onboarding",
+          "color": "#8b5cf6"
+        },
+        {
+          "id": "settings",
+          "label": "Settings",
+          "group": "settings",
+          "color": "#64748b"
+        }
+      ],
       "screenCount": 26,
-      "updatedAtLocal": "2026-12-18 05:08"
+      "updatedAtLocal": "2026-12-18 05:18"
     },
     {
       "id": "voice-bridge",
@@ -73,6 +143,7 @@
       "accentColor": "#ea580c",
       "platform": "Mobile / Web Companion",
       "groups": [],
+      "features": [],
       "screenCount": 0
     },
     {
@@ -94,6 +165,7 @@
           "color": "#2563eb"
         }
       ],
+      "features": [],
       "screenCount": 0
     },
     {
@@ -104,6 +176,7 @@
       "accentColor": "#6366f1",
       "platform": "Web / Mini App",
       "groups": [],
+      "features": [],
       "screenCount": 0
     }
   ]

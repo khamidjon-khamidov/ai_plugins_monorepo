@@ -363,7 +363,90 @@ html, body, #root {
   font-variant-numeric: tabular-nums;
 }
 
-/* ---------------- Main 3-Pane Figma Workspace ---------------- */
+/* ---------------- Feature Tabs Bar (under Topbar) ---------------- */
+.fg-featurebar {
+  height: 36px;
+  flex-shrink: 0;
+  background: var(--fg-chrome);
+  border-bottom: 1px solid var(--fg-border);
+  padding: 0 10px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+  z-index: 35;
+}
+
+.fg-feature-scroll {
+  display: flex;
+  align-items: center;
+  gap: 4px;
+  overflow-x: auto;
+  scrollbar-width: none;
+  min-width: 0;
+  flex: 1;
+}
+
+.fg-feature-scroll::-webkit-scrollbar {
+  display: none;
+}
+
+.fg-ftab {
+  position: relative;
+  height: 35px;
+  border: none;
+  background: transparent;
+  color: var(--fg-text-dim);
+  font-family: inherit;
+  font-size: 11.5px;
+  font-weight: 600;
+  padding: 0 9px;
+  cursor: pointer;
+  white-space: nowrap;
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  flex-shrink: 0;
+}
+
+.fg-ftab:hover {
+  color: var(--fg-text);
+}
+
+.fg-ftab[aria-selected="true"] {
+  color: var(--fg-text);
+}
+
+.fg-ftab[aria-selected="true"]::after {
+  content: "";
+  position: absolute;
+  inset: auto 6px 0;
+  border-block-end: 2px solid var(--fg-blue);
+  border-radius: 2px 2px 0 0;
+}
+
+.fg-ftab-dot {
+  width: 7px;
+  height: 7px;
+  border-radius: 50%;
+  flex-shrink: 0;
+}
+
+.fg-ftab-count {
+  font-size: 10px;
+  font-variant-numeric: tabular-nums;
+  color: var(--fg-text-muted);
+}
+
+.fg-ftab-sep {
+  width: 1px;
+  height: 16px;
+  background: var(--fg-border);
+  margin: 0 4px;
+  flex-shrink: 0;
+}
+
+/* ---------------- Main 2-Pane Figma Workspace (Full Canvas + Unified Right Panel) ---------------- */
 .fg-workspace {
   flex: 1;
   min-height: 0;

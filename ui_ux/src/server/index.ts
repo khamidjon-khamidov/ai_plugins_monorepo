@@ -39,6 +39,8 @@ interface ProjectConfigEntry {
   captureCommandTemplate?: string;
   codeHint?: string;
   groups: ProjectGroupDef[];
+  features?: Array<{ id: string; label: string; group?: string; color: string }>;
+  screenFeatureMap?: Record<string, string>;
 }
 
 interface ProjectsConfig {
@@ -109,9 +111,11 @@ function getUpdatedSet(projectId: string): Set<string> {
 
 function normalizeScreen(raw: any, project: ProjectConfigEntry): BoardScreen {
   const group = raw.group || raw.app || project.groups[0]?.id || 'main';
+  const feature = raw.feature || project.screenFeatureMap?.[raw.id] || group;
   return {
     ...raw,
     group,
+    feature,
     app: raw.app || group,
     sections: Array.isArray(raw.sections) ? raw.sections : [],
     parts: Array.isArray(raw.parts) ? raw.parts : [`${raw.id}.png`],
@@ -137,6 +141,7 @@ function readManifestForProject(project: ProjectConfigEntry): {
       updatedAt: parsed.updatedAt || new Date(stat.mtimeMs).toISOString(),
       updatedAtLocal: parsed.updatedAtLocal || '',
       groups: parsed.groups || project.groups,
+      features: parsed.features || project.features || project.groups.map((g) => ({ ...g, group: g.id })),
       screens,
     };
 
@@ -212,6 +217,7 @@ function listProjectSummaries(): ProjectSummary[] {
       codeHint: p.codeHint,
       captureCommandTemplate: p.captureCommandTemplate,
       groups: manifest?.groups || p.groups,
+      features: manifest?.features || p.features || [],
       screenCount: manifest?.screens.length ?? 0,
       updatedAtLocal: manifest?.updatedAtLocal,
     };

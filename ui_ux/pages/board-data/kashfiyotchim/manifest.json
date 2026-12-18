@@ -37,7 +37,8 @@
       "layerCount": 114,
       "hasFrame": true,
       "hasPreviousFrame": false,
-      "group": "member"
+      "group": "member",
+      "feature": "m-core"
     },
     {
       "id": "m-welcome",
@@ -73,7 +74,8 @@
       "layerCount": 107,
       "hasFrame": true,
       "hasPreviousFrame": false,
-      "group": "member"
+      "group": "member",
+      "feature": "m-core"
     },
     {
       "id": "m-outside",
@@ -109,7 +111,8 @@
       "layerCount": 128,
       "hasFrame": true,
       "hasPreviousFrame": false,
-      "group": "member"
+      "group": "member",
+      "feature": "m-core"
     },
     {
       "id": "m-group",
@@ -142,7 +145,8 @@
       "layerCount": 138,
       "hasFrame": true,
       "hasPreviousFrame": false,
-      "group": "member"
+      "group": "member",
+      "feature": "m-social"
     },
     {
       "id": "m-certificates",
@@ -172,7 +176,8 @@
       "layerCount": 79,
       "hasFrame": true,
       "hasPreviousFrame": false,
-      "group": "member"
+      "group": "member",
+      "feature": "m-profile"
     },
     {
       "id": "m-profile",
@@ -204,7 +209,8 @@
       "layerCount": 153,
       "hasFrame": true,
       "hasPreviousFrame": false,
-      "group": "member"
+      "group": "member",
+      "feature": "m-profile"
     },
     {
       "id": "m-story",
@@ -235,7 +241,8 @@
       "layerCount": 52,
       "hasFrame": true,
       "hasPreviousFrame": false,
-      "group": "member"
+      "group": "member",
+      "feature": "m-core"
     },
     {
       "id": "m-challenge",
@@ -266,7 +273,8 @@
       "layerCount": 54,
       "hasFrame": true,
       "hasPreviousFrame": false,
-      "group": "member"
+      "group": "member",
+      "feature": "m-social"
     },
     {
       "id": "a-dashboard",
@@ -299,7 +307,8 @@
       "layerCount": 171,
       "hasFrame": true,
       "hasPreviousFrame": false,
-      "group": "admin"
+      "group": "admin",
+      "feature": "a-overview"
     },
     {
       "id": "a-statistics",
@@ -334,7 +343,8 @@
       "layerCount": 129,
       "hasFrame": true,
       "hasPreviousFrame": false,
-      "group": "admin"
+      "group": "admin",
+      "feature": "a-overview"
     },
     {
       "id": "a-users",
@@ -364,7 +374,8 @@
       "layerCount": 223,
       "hasFrame": true,
       "hasPreviousFrame": false,
-      "group": "admin"
+      "group": "admin",
+      "feature": "a-members"
     },
     {
       "id": "a-user-detail",
@@ -402,7 +413,8 @@
       "layerCount": 224,
       "hasFrame": true,
       "hasPreviousFrame": false,
-      "group": "admin"
+      "group": "admin",
+      "feature": "a-members"
     },
     {
       "id": "a-activities",
@@ -432,7 +444,8 @@
       "layerCount": 192,
       "hasFrame": true,
       "hasPreviousFrame": false,
-      "group": "admin"
+      "group": "admin",
+      "feature": "a-overview"
     },
     {
       "id": "a-bonuses",
@@ -461,7 +474,8 @@
       "layerCount": 225,
       "hasFrame": true,
       "hasPreviousFrame": false,
-      "group": "admin"
+      "group": "admin",
+      "feature": "a-members"
     },
     {
       "id": "a-challenges",
@@ -493,7 +507,8 @@
       "layerCount": 183,
       "hasFrame": true,
       "hasPreviousFrame": false,
-      "group": "admin"
+      "group": "admin",
+      "feature": "a-manage"
     },
     {
       "id": "a-challenge-detail",
@@ -525,7 +540,8 @@
       "layerCount": 132,
       "hasFrame": true,
       "hasPreviousFrame": false,
-      "group": "admin"
+      "group": "admin",
+      "feature": "a-manage"
     },
     {
       "id": "a-challenge-new",
@@ -558,7 +574,8 @@
       "layerCount": 216,
       "hasFrame": true,
       "hasPreviousFrame": false,
-      "group": "admin"
+      "group": "admin",
+      "feature": "a-manage"
     },
     {
       "id": "a-settings",
@@ -591,7 +608,8 @@
       "layerCount": 69,
       "hasFrame": true,
       "hasPreviousFrame": false,
-      "group": "admin"
+      "group": "admin",
+      "feature": "a-manage"
     },
     {
       "id": "a-audit-logs",
@@ -620,7 +638,8 @@
       "layerCount": 223,
       "hasFrame": true,
       "hasPreviousFrame": false,
-      "group": "admin"
+      "group": "admin",
+      "feature": "a-manage"
     }
   ],
   "projectId": "kashfiyotchim",
@@ -635,6 +654,44 @@
       "id": "admin",
       "label": "Admin",
       "color": "#7c3aed"
+    }
+  ],
+  "features": [
+    {
+      "id": "m-core",
+      "label": "Asosiy & Kirish",
+      "group": "member",
+      "color": "#2465bf"
+    },
+    {
+      "id": "m-social",
+      "label": "Guruh & Chellenj",
+      "group": "member",
+      "color": "#0284c7"
+    },
+    {
+      "id": "m-profile",
+      "label": "Sertifikat & Profil",
+      "group": "member",
+      "color": "#0d9488"
+    },
+    {
+      "id": "a-overview",
+      "label": "Panel & Statistika",
+      "group": "admin",
+      "color": "#7c3aed"
+    },
+    {
+      "id": "a-members",
+      "label": "A'zolar & Bonuslar",
+      "group": "admin",
+      "color": "#9333ea"
+    },
+    {
+      "id": "a-manage",
+      "label": "Challenge & Sozlama",
+      "group": "admin",
+      "color": "#c026d3"
     }
   ]
 }

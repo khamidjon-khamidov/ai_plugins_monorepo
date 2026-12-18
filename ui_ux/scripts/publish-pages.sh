@@ -72,10 +72,12 @@ node -e '
       m.projectId = p.id;
       m.projectName = p.name;
       m.groups = m.groups || p.groups || [];
-      m.screens = (m.screens || []).map((s) => ({
-        ...s,
-        group: s.group || s.app || (m.groups[0] && m.groups[0].id) || "main",
-      }));
+      m.features = m.features || p.features || m.groups.map((g) => ({ ...g, group: g.id }));
+      m.screens = (m.screens || []).map((s) => {
+        const group = s.group || s.app || (m.groups[0] && m.groups[0].id) || "main";
+        const feature = s.feature || (p.screenFeatureMap && p.screenFeatureMap[s.id]) || group;
+        return { ...s, group, feature };
+      });
 
       screenCount = m.screens.length;
       updatedAtLocal = m.updatedAtLocal;
@@ -132,6 +134,7 @@ node -e '
       codeHint: p.codeHint,
       captureCommandTemplate: p.captureCommandTemplate,
       groups,
+      features: p.features || [],
       screenCount,
       updatedAtLocal,
     });

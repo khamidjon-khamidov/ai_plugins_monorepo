@@ -10,10 +10,9 @@ import {
   type BoardManifest,
   type BoardScreen,
   type LayerNode,
-  type LayerRect,
   type MultiProjectCatalog,
   type PinPosition,
-  type ProjectGroupDef,
+  type ProjectFeatureDef,
   type ProjectSummary,
   type ScreenLayersDocument,
   type TargetComponentInfo,
@@ -30,7 +29,24 @@ type ToolMode = 'select' | 'hand' | 'comment';
 type CompareMode = 'current' | 'previous' | 'wipe';
 type CommentFilter = 'open' | 'resolved' | 'all';
 type ThemeFilter = 'all' | 'light' | 'dark';
-type RightPanelTab = 'inspect' | 'comments';
+type RightPanelTab = 'screens' | 'comments';
+
+interface ScreenFrameDocument {
+  version: number;
+  screenId: string;
+  capturedAt: string;
+  width: number;
+  height: number;
+  globalCss?: string;
+  shadowCss?: string;
+  styleRef?: string;
+  globalRef?: string;
+  htmlClass?: string;
+  htmlStyle?: string;
+  bodyClass?: string;
+  bodyStyle?: string;
+  bodyHtml: string;
+}
 
 interface CanvasFrameLayout {
   screen: BoardScreen;
@@ -40,8 +56,8 @@ interface CanvasFrameLayout {
   h: number;
 }
 
-interface CanvasSectionLayout {
-  group: ProjectGroupDef;
+interface CanvasRowLayout {
+  feature: ProjectFeatureDef;
   x: number;
   y: number;
   w: number;
@@ -57,14 +73,6 @@ interface DraftPin {
   target?: TargetComponentInfo;
 }
 
-interface RedlineGuide {
-  axis: 'h' | 'v';
-  x: number;
-  y: number;
-  length: number;
-  label: string;
-}
-
 const ARTBOARD_DISPLAY_W = 390;
 const ARTBOARD_GAP_X = 64;
 const SECTION_PAD_X = 40;
@@ -72,6 +80,27 @@ const SECTION_PAD_TOP = 72;
 const SECTION_PAD_BOTTOM = 40;
 const SECTION_GAP_Y = 128;
 const STATIC_COMMENTS_PREFIX = 'kk-figma-board-comments-v2:';
+
+const DECORATIVE_COMPONENTS = new Set([
+  'SpaceBackdrop',
+  'Planet',
+  'BlocksSceneBackdrop',
+  'RenderErrorBoundary',
+]);
+
+const injectedGlobalCss = new Set<string>();
+const sharedCssPromiseCache = new Map<string, Promise<string>>();
+
+function ensureGlobalCss(css?: string): void {
+  if (!css || !css.trim() || typeof document === 'undefined') return;
+  const key = `${css.length}:${css.slice(0, 80)}`;
+  if (injectedGlobalCss.has(key)) return;
+  injectedGlobalCss.add(key);
+  const style = document.createElement('style');
+  style.setAttribute('data-db-global', 'true');
+  style.textContent = css;
+  document.head.appendChild(style);
+}
 
 function isStaticViewerMode(): boolean {
   if (typeof window === 'undefined') return false;
@@ -106,159 +135,69 @@ function statusPill(status: BoardCommentRecord['status']): { text: string; cls: 
   return { text: 'Yuborildi', cls: 'fg-pill fg-pill-blue' };
 }
 
-function toTargetInfo(node: LayerNode): TargetComponentInfo {
-  return {
-    layerId: node.id,
-    name: node.name,
-    component: node.component,
-    componentPath: node.componentPath,
-    sourceFile: node.sourceFile,
-    tag: node.tag,
-    text: node.text,
-    rect: node.rect,
-    styles: node.styles,
-  };
-}
-
-function flattenLayers(nodes: LayerNode[], depth = 0, out: Array<{ node: LayerNode; depth: number }> = []) {
+function flattenLayers(nodes: LayerNode[], out: LayerNode[] = []): LayerNode[] {
   for (const n of nodes) {
-    out.push({ node: n, depth });
-    if (n.children && n.children.length > 0) {
-      flattenLayers(n.children, depth + 1, out);
-    }
+    out.push(n);
+    if (n.children?.length) flattenLayers(n.children, out);
   }
   return out;
 }
 
-function findLayerById(nodes: LayerNode[], id: string): LayerNode | null {
-  for (const n of nodes) {
-    if (n.id === id) return n;
-    if (n.children) {
-      const found = findLayerById(n.children, id);
-      if (found) return found;
-    }
-  }
-  return null;
-}
-
-const DECORATIVE_COMPONENTS = new Set(['SpaceBackdrop', 'Planet', 'BlocksSceneBackdrop', 'RenderErrorBoundary']);
-
-function hitTestLayer(
+function hitTestLayerForPin(
   doc: ScreenLayersDocument | null | undefined,
   nx: number,
-  ny: number,
-  preferDeep: boolean
-): LayerNode | null {
-  if (!doc || !doc.nodes?.length) return null;
+  ny: number
+): TargetComponentInfo | undefined {
+  if (!doc?.nodes?.length) return undefined;
   const flat = flattenLayers(doc.nodes);
-  const allHits = flat.filter(({ node }) => {
-    const r = node.rect;
+  const allHits = flat.filter((n) => {
+    const r = n.rect;
     return nx >= r.x && nx <= r.x + r.w && ny >= r.y && ny <= r.y + r.h;
   });
-  if (allHits.length === 0) return null;
-  const nonDecorative = allHits.filter(({ node }) => !DECORATIVE_COMPONENTS.has(node.component || ''));
-  const hits = nonDecorative.length > 0 ? nonDecorative : allHits;
-
-  // Prefer smallest area (deepest visual match); when not deep-selecting, slightly prefer component/interactive nodes
-  hits.sort((a, b) => {
-    const areaA = a.node.rect.w * a.node.rect.h;
-    const areaB = b.node.rect.w * b.node.rect.h;
-    if (!preferDeep) {
-      const scoreA = a.node.kind === 'component' || a.node.kind === 'button' || a.node.kind === 'section' ? 0 : 1;
-      const scoreB = b.node.kind === 'component' || b.node.kind === 'button' || b.node.kind === 'section' ? 0 : 1;
-      if (Math.abs(areaA - areaB) < 600 && scoreA !== scoreB) return scoreA - scoreB;
-    }
-    return areaA - areaB;
-  });
-  return hits[0].node;
+  if (allHits.length === 0) return undefined;
+  const nonDec = allHits.filter((n) => !DECORATIVE_COMPONENTS.has(n.component || ''));
+  const hits = nonDec.length > 0 ? nonDec : allHits;
+  hits.sort((a, b) => a.rect.w * a.rect.h - b.rect.w * b.rect.h);
+  const hit = hits[0];
+  return {
+    layerId: hit.id,
+    name: hit.name,
+    component: hit.component,
+    componentPath: hit.componentPath,
+    sourceFile: hit.sourceFile,
+    tag: hit.tag,
+    text: hit.text,
+    rect: hit.rect,
+    styles: hit.styles,
+  };
 }
 
-function computeRedlines(a: LayerRect, b: LayerRect): RedlineGuide[] {
-  const guides: RedlineGuide[] = [];
-  const aRight = a.x + a.w;
-  const aBottom = a.y + a.h;
-  const bRight = b.x + b.w;
-  const bBottom = b.y + b.h;
-  const aMidX = a.x + a.w / 2;
-  const aMidY = a.y + a.h / 2;
-
-  const bContainsA = b.x <= a.x && b.y <= a.y && bRight >= aRight && bBottom >= aBottom;
-  const aContainsB = a.x <= b.x && a.y <= b.y && aRight >= bRight && aBottom >= bBottom;
-
-  if (bContainsA || aContainsB) {
-    const inner = bContainsA ? a : b;
-    const outer = bContainsA ? b : a;
-    const midX = inner.x + inner.w / 2;
-    const midY = inner.y + inner.h / 2;
-    const topD = Math.round(inner.y - outer.y);
-    const botD = Math.round(outer.y + outer.h - (inner.y + inner.h));
-    const leftD = Math.round(inner.x - outer.x);
-    const rightD = Math.round(outer.x + outer.w - (inner.x + inner.w));
-    if (topD > 0) guides.push({ axis: 'v', x: midX, y: outer.y, length: topD, label: `${topD}` });
-    if (botD > 0) guides.push({ axis: 'v', x: midX, y: inner.y + inner.h, length: botD, label: `${botD}` });
-    if (leftD > 0) guides.push({ axis: 'h', x: outer.x, y: midY, length: leftD, label: `${leftD}` });
-    if (rightD > 0) guides.push({ axis: 'h', x: inner.x + inner.w, y: midY, length: rightD, label: `${rightD}` });
-    return guides;
-  }
-
-  // Sibling distances
-  if (aBottom <= b.y) {
-    const d = Math.round(b.y - aBottom);
-    if (d > 0) guides.push({ axis: 'v', x: aMidX, y: aBottom, length: d, label: `${d}` });
-  } else if (bBottom <= a.y) {
-    const d = Math.round(a.y - bBottom);
-    if (d > 0) guides.push({ axis: 'v', x: aMidX, y: bBottom, length: d, label: `${d}` });
-  }
-
-  if (aRight <= b.x) {
-    const d = Math.round(b.x - aRight);
-    if (d > 0) guides.push({ axis: 'h', x: aRight, y: aMidY, length: d, label: `${d}` });
-  } else if (bRight <= a.x) {
-    const d = Math.round(a.x - bRight);
-    if (d > 0) guides.push({ axis: 'h', x: bRight, y: aMidY, length: d, label: `${d}` });
-  }
-
-  return guides;
-}
-
-function layerGlyph(kind: LayerNode['kind']): string {
-  switch (kind) {
-    case 'component': return '❖';
-    case 'button': return '▣';
-    case 'text': return 'T';
-    case 'image': return '◫';
-    case 'input': return '▭';
-    case 'section': return '□';
-    default: return '▫';
-  }
-}
-
-function computeCanvasLayout(
+function computeFeatureRowsLayout(
   screens: BoardScreen[],
-  groups: ProjectGroupDef[]
-): { sections: CanvasSectionLayout[]; bounds: { minX: number; minY: number; maxX: number; maxY: number } } {
-  const groupOrder: ProjectGroupDef[] = [];
-  const knownIds = new Set<string>();
-  for (const g of groups) {
-    if (!knownIds.has(g.id)) {
-      groupOrder.push(g);
-      knownIds.add(g.id);
+  features: ProjectFeatureDef[]
+): { rows: CanvasRowLayout[]; bounds: { minX: number; minY: number; maxX: number; maxY: number } } {
+  const ordered: ProjectFeatureDef[] = [];
+  const seen = new Set<string>();
+  for (const f of features) {
+    if (!seen.has(f.id)) {
+      ordered.push(f);
+      seen.add(f.id);
     }
   }
   for (const s of screens) {
-    const gid = s.group || s.app || 'main';
-    if (!knownIds.has(gid)) {
-      groupOrder.push({ id: gid, label: gid, color: '#0d99ff' });
-      knownIds.add(gid);
+    const fid = s.feature || s.group || s.app || 'main';
+    if (!seen.has(fid)) {
+      ordered.push({ id: fid, label: fid, group: s.group || s.app, color: '#0d99ff' });
+      seen.add(fid);
     }
   }
 
-  const sections: CanvasSectionLayout[] = [];
+  const rows: CanvasRowLayout[] = [];
   let cursorY = 76;
   let maxX = 400;
 
-  for (const group of groupOrder) {
-    const items = screens.filter((s) => (s.group || s.app || 'main') === group.id);
+  for (const feature of ordered) {
+    const items = screens.filter((s) => (s.feature || s.group || s.app || 'main') === feature.id);
     if (items.length === 0) continue;
 
     let cursorX = SECTION_PAD_X;
@@ -281,56 +220,25 @@ function computeCanvasLayout(
       if (dispH > maxFrameH) maxFrameH = dispH;
     }
 
-    const secW = cursorX - ARTBOARD_GAP_X + SECTION_PAD_X;
-    const secH = SECTION_PAD_TOP + maxFrameH + SECTION_PAD_BOTTOM;
-    sections.push({
-      group,
+    const rowW = cursorX - ARTBOARD_GAP_X + SECTION_PAD_X;
+    const rowH = SECTION_PAD_TOP + maxFrameH + SECTION_PAD_BOTTOM;
+    rows.push({
+      feature,
       x: 60,
       y: cursorY,
-      w: secW,
-      h: secH,
+      w: rowW,
+      h: rowH,
       frames,
     });
 
-    maxX = Math.max(maxX, 60 + secW);
-    cursorY += secH + SECTION_GAP_Y;
+    maxX = Math.max(maxX, 60 + rowW);
+    cursorY += rowH + SECTION_GAP_Y;
   }
 
   return {
-    sections,
+    rows,
     bounds: { minX: 40, minY: 20, maxX: maxX + 40, maxY: Math.max(cursorY, 500) },
   };
-}
-
-interface ScreenFrameDocument {
-  version: number;
-  screenId: string;
-  capturedAt: string;
-  width: number;
-  height: number;
-  globalCss?: string;
-  shadowCss?: string;
-  styleRef?: string;
-  globalRef?: string;
-  htmlClass?: string;
-  htmlStyle?: string;
-  bodyClass?: string;
-  bodyStyle?: string;
-  bodyHtml: string;
-}
-
-const injectedGlobalCss = new Set<string>();
-const sharedCssPromiseCache = new Map<string, Promise<string>>();
-
-function ensureGlobalCss(css?: string): void {
-  if (!css || !css.trim() || typeof document === 'undefined') return;
-  const key = `${css.length}:${css.slice(0, 80)}`;
-  if (injectedGlobalCss.has(key)) return;
-  injectedGlobalCss.add(key);
-  const style = document.createElement('style');
-  style.setAttribute('data-db-global', 'true');
-  style.textContent = css;
-  document.head.appendChild(style);
 }
 
 interface ShadowDomFrameProps {
@@ -398,7 +306,7 @@ function ShadowDomFrame({ projectId, screen, version, staticMode, loadFrame }: S
         animation: none !important;
         transition: none !important;
       }
-      ${frameDoc.shadowCss}
+      ${frameDoc.shadowCss || ''}
     `;
     shadow.appendChild(style);
 
@@ -417,11 +325,7 @@ function ShadowDomFrame({ projectId, screen, version, staticMode, loadFrame }: S
 
   const h = frameDoc?.height || screen.height || 844;
   return (
-    <div
-      ref={hostRef}
-      className="fg-shadow-host"
-      style={{ width: ARTBOARD_DISPLAY_W, height: h }}
-    >
+    <div ref={hostRef} className="fg-shadow-host" style={{ width: ARTBOARD_DISPLAY_W, height: h }}>
       {!frameDoc && (
         <div className="fg-artboard-placeholder" style={{ height: h }}>
           Komponentlar yuklanmoqda…
@@ -431,51 +335,17 @@ function ShadowDomFrame({ projectId, screen, version, staticMode, loadFrame }: S
   );
 }
 
-interface ArtboardContentProps {
-  projectId: string;
-  screen: BoardScreen;
-  version: 'current' | 'previous';
-  staticMode: boolean;
-  loadImage: (projectId: string, version: 'current' | 'previous', part: string, cacheBust: string) => Promise<string | null>;
-  loadFrame: (
-    projectId: string,
-    screenId: string,
-    version: 'current' | 'previous',
-    cacheBust: string
-  ) => Promise<ScreenFrameDocument | null>;
-}
-
-function ArtboardContent({ projectId, screen, version, staticMode, loadImage, loadFrame }: ArtboardContentProps) {
-  const useDom =
-    version === 'previous' ? Boolean(screen.hasPreviousFrame) : Boolean(screen.hasFrame);
-  if (useDom) {
-    return (
-      <ShadowDomFrame
-        projectId={projectId}
-        screen={screen}
-        version={version}
-        staticMode={staticMode}
-        loadFrame={loadFrame}
-      />
-    );
-  }
-  return (
-    <ArtboardImages
-      projectId={projectId}
-      screen={screen}
-      version={version}
-      staticMode={staticMode}
-      loadImage={loadImage}
-    />
-  );
-}
-
 interface ArtboardImagesProps {
   projectId: string;
   screen: BoardScreen;
   version: 'current' | 'previous';
   staticMode: boolean;
-  loadImage: (projectId: string, version: 'current' | 'previous', part: string, cacheBust: string) => Promise<string | null>;
+  loadImage: (
+    projectId: string,
+    version: 'current' | 'previous',
+    part: string,
+    cacheBust: string
+  ) => Promise<string | null>;
 }
 
 function ArtboardImages({ projectId, screen, version, staticMode, loadImage }: ArtboardImagesProps) {
@@ -529,22 +399,53 @@ function ArtboardImages({ projectId, screen, version, staticMode, loadImage }: A
   );
 }
 
+function ArtboardContent(props: {
+  projectId: string;
+  screen: BoardScreen;
+  version: 'current' | 'previous';
+  staticMode: boolean;
+  loadImage: ArtboardImagesProps['loadImage'];
+  loadFrame: ShadowDomFrameProps['loadFrame'];
+}) {
+  const useDom =
+    props.version === 'previous' ? Boolean(props.screen.hasPreviousFrame) : Boolean(props.screen.hasFrame);
+  if (useDom) {
+    return (
+      <ShadowDomFrame
+        projectId={props.projectId}
+        screen={props.screen}
+        version={props.version}
+        staticMode={props.staticMode}
+        loadFrame={props.loadFrame}
+      />
+    );
+  }
+  return (
+    <ArtboardImages
+      projectId={props.projectId}
+      screen={props.screen}
+      version={props.version}
+      staticMode={props.staticMode}
+      loadImage={props.loadImage}
+    />
+  );
+}
+
 export function DesignBoardApp() {
   const staticMode = useMemo(() => isStaticViewerMode(), []);
   const mcpAppRef = useRef<App | null>(null);
   const viewportRef = useRef<HTMLDivElement | null>(null);
   const imageCacheRef = useRef<Map<string, string>>(new Map());
   const frameCacheRef = useRef<Map<string, ScreenFrameDocument>>(new Map());
-  const layerPendingRef = useRef<Set<string>>(new Set());
+  const layersCacheRef = useRef<Map<string, ScreenLayersDocument | null>>(new Map());
   const sendingRef = useRef(false);
   const queueRef = useRef<BoardCommentRecord[]>([]);
   const mtimeRef = useRef<number>(0);
 
-  // Studio chrome state
+  // Studio chrome state (NO left sidebar, NO Inspect — unified Right Panel for Ekranlar + Izohlar!)
   const [canvasTheme, setCanvasTheme] = useState<'dark' | 'light'>('dark');
-  const [leftOpen, setLeftOpen] = useState(true);
   const [rightOpen, setRightOpen] = useState(true);
-  const [rightTab, setRightTab] = useState<RightPanelTab>('inspect');
+  const [rightTab, setRightTab] = useState<RightPanelTab>('screens');
   const [projectMenuOpen, setProjectMenuOpen] = useState(false);
 
   // Project & data state
@@ -556,22 +457,15 @@ export function DesignBoardApp() {
   const [canMessage, setCanMessage] = useState(false);
   const [syncing, setSyncing] = useState(false);
 
-  // Figma Dev Mode layer tree state
-  const [layersByKey, setLayersByKey] = useState<Record<string, ScreenLayersDocument | null>>({});
-  const [expandedFrames, setExpandedFrames] = useState<Record<string, boolean>>({});
-  const [hoveredLayer, setHoveredLayer] = useState<{ screenId: string; node: LayerNode } | null>(null);
-  const [selectedLayer, setSelectedLayer] = useState<{ screenId: string; node: LayerNode } | null>(null);
-  const [altDown, setAltDown] = useState(false);
-  const [inspectCommandDraft, setInspectCommandDraft] = useState('');
-
-  // Filters
-  const [search, setSearch] = useState('');
-  const [groupFilter, setGroupFilter] = useState<string>('all');
+  // Multi-feature / group / theme filters
+  // activeTab can be 'all', 'group:<groupId>', or 'feature:<featureId>'
+  const [activeTab, setActiveTab] = useState<string>('all');
   const [themeFilter, setThemeFilter] = useState<ThemeFilter>('all');
+  const [search, setSearch] = useState('');
   const [commentFilter, setCommentFilter] = useState<CommentFilter>('open');
 
-  // Figma canvas camera & interaction state
-  const [camera, setCamera] = useState({ x: 30, y: 24, zoom: 0.56 });
+  // Figma canvas camera & tools
+  const [camera, setCamera] = useState({ x: 30, y: 24, zoom: 0.52 });
   const [tool, setTool] = useState<ToolMode>('select');
   const [spaceDown, setSpaceDown] = useState(false);
   const [panning, setPanning] = useState(false);
@@ -605,12 +499,11 @@ export function DesignBoardApp() {
     document.documentElement.dataset.theme = canvasTheme;
   }, [canvasTheme]);
 
-  // Lazy load layers/<screenId>.json for Figma Dev Mode
-  const ensureLayersLoaded = useCallback(
-    async (projectId: string, screenId: string, cacheBust?: string) => {
+  // Silent background layer loader so pin drops automatically attach exact React component + file path
+  const fetchLayersSilent = useCallback(
+    async (projectId: string, screenId: string, cacheBust?: string): Promise<ScreenLayersDocument | null> => {
       const key = `${projectId}:${screenId}`;
-      if (layersByKey[key] !== undefined || layerPendingRef.current.has(key)) return;
-      layerPendingRef.current.add(key);
+      if (layersCacheRef.current.has(key)) return layersCacheRef.current.get(key) || null;
       try {
         if (staticMode) {
           const base = getDataBase();
@@ -618,25 +511,25 @@ export function DesignBoardApp() {
             `${base}/${encodeURIComponent(projectId)}/layers/${encodeURIComponent(screenId)}.json?v=${encodeURIComponent(cacheBust || '1')}`
           );
           const doc = res.ok ? ((await res.json()) as ScreenLayersDocument) : null;
-          setLayersByKey((prev) => ({ ...prev, [key]: doc }));
-        } else if (mcpAppRef.current) {
+          layersCacheRef.current.set(key, doc);
+          return doc;
+        }
+        if (mcpAppRef.current) {
           const res = await mcpAppRef.current.callServerTool({
             name: 'app_get_screen_layers',
             arguments: { projectId, screenId },
           });
           const doc = ((res?.structuredContent as any)?.layers as ScreenLayersDocument | null) || null;
-          setLayersByKey((prev) => ({ ...prev, [key]: doc }));
+          layersCacheRef.current.set(key, doc);
+          return doc;
         }
-      } catch {
-        setLayersByKey((prev) => ({ ...prev, [key]: null }));
-      } finally {
-        layerPendingRef.current.delete(key);
-      }
+      } catch {}
+      layersCacheRef.current.set(key, null);
+      return null;
     },
-    [layersByKey, staticMode]
+    [staticMode]
   );
 
-  // Apply project state payload
   const applyProjectPayload = useCallback((data: any, prevManifest: BoardManifest | null) => {
     if (!data) return;
     if (Array.isArray(data.projects)) setProjects(data.projects);
@@ -648,21 +541,12 @@ export function DesignBoardApp() {
         for (const s of next.screens) {
           if (oldById.get(s.id) && oldById.get(s.id) !== s.capturedAt) {
             for (const key of [...imageCacheRef.current.keys()]) {
-              if (key.includes(`:${s.id}.`) || key.includes(`:${s.id}:`)) {
-                imageCacheRef.current.delete(key);
-              }
+              if (key.includes(`:${s.id}.`) || key.includes(`:${s.id}:`)) imageCacheRef.current.delete(key);
             }
             for (const key of [...frameCacheRef.current.keys()]) {
-              if (key.includes(`:${s.id}:`)) {
-                frameCacheRef.current.delete(key);
-              }
+              if (key.includes(`:${s.id}:`)) frameCacheRef.current.delete(key);
             }
-            const layerKey = `${next.projectId}:${s.id}`;
-            setLayersByKey((prev) => {
-              const copy = { ...prev };
-              delete copy[layerKey];
-              return copy;
-            });
+            layersCacheRef.current.delete(`${next.projectId}:${s.id}`);
           }
         }
       }
@@ -672,7 +556,6 @@ export function DesignBoardApp() {
     if (Array.isArray(data.updatedScreenIds)) setUpdatedIds(new Set(data.updatedScreenIds));
   }, []);
 
-  // Load a specific project
   const loadProject = useCallback(
     async (projectId: string, resetFilters = true) => {
       setActiveProjectId(projectId);
@@ -680,11 +563,9 @@ export function DesignBoardApp() {
       setDraftPin(null);
       setActivePinId(null);
       setSelectedScreenId(null);
-      setSelectedLayer(null);
-      setHoveredLayer(null);
       mtimeRef.current = 0;
       if (resetFilters) {
-        setGroupFilter('all');
+        setActiveTab('all');
         setThemeFilter('all');
         setSearch('');
       }
@@ -694,12 +575,8 @@ export function DesignBoardApp() {
         setComments(loadStaticComments(projectId));
         try {
           const res = await fetch(`${base}/${encodeURIComponent(projectId)}/manifest.json?v=${Date.now()}`);
-          if (res.ok) {
-            const m = (await res.json()) as BoardManifest;
-            setManifest(m);
-          } else {
-            setManifest(null);
-          }
+          if (res.ok) setManifest((await res.json()) as BoardManifest);
+          else setManifest(null);
         } catch {
           setManifest(null);
         }
@@ -725,7 +602,7 @@ export function DesignBoardApp() {
     [staticMode, applyProjectPayload]
   );
 
-  // Lazy real HTML/CSS/SVG DOM frame loader with deduplicated shared stylesheet cache
+  // Deduplicated shared stylesheet loader + real DOM frame loader
   const loadFrameCss = useCallback(
     async (projectId: string, file: string): Promise<string> => {
       const key = `${projectId}:${file}`;
@@ -775,22 +652,26 @@ export function DesignBoardApp() {
             `${base}/${encodeURIComponent(projectId)}/${folder}/${encodeURIComponent(screenId)}.json?v=${encodeURIComponent(cacheBust)}`
           );
           if (res.ok) doc = (await res.json()) as ScreenFrameDocument;
-        } else {
-          const app = mcpAppRef.current;
-          if (app) {
-            const res = await app.callServerTool({
-              name: 'app_get_screen_frame',
-              arguments: { projectId, screenId, version },
-            });
-            doc = ((res?.structuredContent as any)?.frame as ScreenFrameDocument | null) || null;
-          }
+        } else if (mcpAppRef.current) {
+          const res = await mcpAppRef.current.callServerTool({
+            name: 'app_get_screen_frame',
+            arguments: { projectId, screenId, version },
+          });
+          doc = ((res?.structuredContent as any)?.frame as ScreenFrameDocument | null) || null;
         }
         if (!doc) return null;
 
-        // Hydrate deduplicated stylesheet & font refs (fetched once per app!)
         const [sCss, gCss] = await Promise.all([
-          doc.shadowCss !== undefined ? Promise.resolve(doc.shadowCss) : doc.styleRef ? loadFrameCss(projectId, doc.styleRef) : Promise.resolve(''),
-          doc.globalCss !== undefined ? Promise.resolve(doc.globalCss) : doc.globalRef ? loadFrameCss(projectId, doc.globalRef) : Promise.resolve(''),
+          doc.shadowCss !== undefined
+            ? Promise.resolve(doc.shadowCss)
+            : doc.styleRef
+              ? loadFrameCss(projectId, doc.styleRef)
+              : Promise.resolve(''),
+          doc.globalCss !== undefined
+            ? Promise.resolve(doc.globalCss)
+            : doc.globalRef
+              ? loadFrameCss(projectId, doc.globalRef)
+              : Promise.resolve(''),
         ]);
         const hydrated: ScreenFrameDocument = { ...doc, shadowCss: sCss, globalCss: gCss };
         frameCacheRef.current.set(key, hydrated);
@@ -802,7 +683,6 @@ export function DesignBoardApp() {
     [staticMode, loadFrameCss]
   );
 
-  // Lazy image loader for MCP App mode (Flutter / fallback)
   const loadImage = useCallback(
     async (
       projectId: string,
@@ -831,7 +711,7 @@ export function DesignBoardApp() {
     []
   );
 
-  // Initial bootstrap (Static GitHub Pages OR MCP App)
+  // Bootstrap Static OR MCP App
   useEffect(() => {
     if (staticMode) {
       const base = getDataBase();
@@ -852,7 +732,7 @@ export function DesignBoardApp() {
       return;
     }
 
-    const app = new App({ name: 'Design Board', version: '2.1.0' }, {});
+    const app = new App({ name: 'Design Board', version: '3.0.0' }, {});
     mcpAppRef.current = app;
 
     app.ontoolresult = (result: any) => {
@@ -913,26 +793,36 @@ export function DesignBoardApp() {
     return () => window.clearInterval(timer);
   }, [staticMode, activeProjectId, applyProjectPayload]);
 
-  // Filtered screens & computed 2D Figma layout
   const allScreens = manifest?.screens || [];
+  const groupsDef = useMemo(
+    () => manifest?.groups || activeProject?.groups || [],
+    [manifest, activeProject]
+  );
+  const featuresDef = useMemo<ProjectFeatureDef[]>(() => {
+    const f = manifest?.features || activeProject?.features;
+    if (f && f.length > 0) return f;
+    return groupsDef.map((g) => ({ id: g.id, label: g.label, group: g.id, color: g.color }));
+  }, [manifest, activeProject, groupsDef]);
+
+  // Show distinct Group tabs only when features are finer-grained than groups (e.g. Kashfiyotchim has Member/Admin + 6 feature tabs!)
+  const showSeparateGroupTabs = useMemo(() => {
+    if (groupsDef.length <= 1) return false;
+    const gIds = new Set(groupsDef.map((g) => g.id));
+    return featuresDef.some((f) => !gIds.has(f.id));
+  }, [groupsDef, featuresDef]);
+
   const hasThemeVariants = useMemo(
     () => allScreens.some((s) => s.theme === 'dark') && allScreens.some((s) => s.theme === 'light'),
     [allScreens]
   );
 
-  // Preload first screen's layer tree automatically when project loads so Inspect works immediately
-  useEffect(() => {
-    const firstWithLayers = allScreens.find((s) => s.hasLayers);
-    if (firstWithLayers) {
-      void ensureLayersLoaded(activeProjectId, firstWithLayers.id, firstWithLayers.capturedAt);
-    }
-  }, [activeProjectId, allScreens, ensureLayersLoaded]);
-
   const visibleScreens = useMemo(() => {
     const q = search.trim().toLowerCase();
     return allScreens.filter((s) => {
       const gid = s.group || s.app || 'main';
-      if (groupFilter !== 'all' && gid !== groupFilter) return false;
+      const fid = s.feature || gid;
+      if (activeTab.startsWith('group:') && gid !== activeTab.slice(6)) return false;
+      if (activeTab.startsWith('feature:') && fid !== activeTab.slice(8)) return false;
       if (themeFilter !== 'all' && s.theme && s.theme !== themeFilter) return false;
       if (!q) return true;
       return (
@@ -943,36 +833,30 @@ export function DesignBoardApp() {
         s.sections.some((sec) => sec.toLowerCase().includes(q))
       );
     });
-  }, [allScreens, groupFilter, themeFilter, search]);
-
-  const groupsDef = useMemo(
-    () => manifest?.groups || activeProject?.groups || [],
-    [manifest, activeProject]
-  );
+  }, [allScreens, activeTab, themeFilter, search]);
 
   const layout = useMemo(
-    () => computeCanvasLayout(visibleScreens, groupsDef),
-    [visibleScreens, groupsDef]
+    () => computeFeatureRowsLayout(visibleScreens, featuresDef),
+    [visibleScreens, featuresDef]
   );
 
   const frameMap = useMemo(() => {
     const m = new Map<string, CanvasFrameLayout>();
-    for (const sec of layout.sections) {
-      for (const f of sec.frames) m.set(f.screen.id, f);
+    for (const row of layout.rows) {
+      for (const f of row.frames) m.set(f.screen.id, f);
     }
     return m;
   }, [layout]);
 
-  // Camera helpers
   const fitAll = useCallback(() => {
     const vp = viewportRef.current;
-    if (!vp || layout.sections.length === 0) return;
+    if (!vp || layout.rows.length === 0) return;
     const vw = vp.clientWidth;
     const vh = vp.clientHeight;
-    const firstSec = layout.sections[0];
-    const targetW = Math.min(layout.bounds.maxX - layout.bounds.minX, Math.max(firstSec.w + 80, 1400));
-    const targetH = Math.min(layout.bounds.maxY - layout.bounds.minY, Math.max(firstSec.h + 140, 1100));
-    const z = Math.max(0.24, Math.min(0.68, Math.min((vw - 64) / targetW, (vh - 90) / targetH)));
+    const firstRow = layout.rows[0];
+    const targetW = Math.max(firstRow.w + 80, 1200);
+    const targetH = Math.min(firstRow.h + 140, 1450);
+    const z = Math.max(0.28, Math.min(0.68, Math.min((vw - 64) / targetW, (vh - 96) / targetH)));
     setCamera({
       zoom: Number(z.toFixed(3)),
       x: Math.round(32 - layout.bounds.minX * z),
@@ -989,7 +873,7 @@ export function DesignBoardApp() {
       const vh = vp.clientHeight;
       const z =
         preferredZoom ??
-        Math.max(0.45, Math.min(0.95, Math.min((vw - 140) / frame.w, (vh - 140) / Math.min(frame.h, 960))));
+        Math.max(0.45, Math.min(0.95, Math.min((vw - 120) / frame.w, (vh - 120) / Math.min(frame.h, 960))));
       const cx = frame.x + frame.w / 2;
       const cy = frame.y + Math.min(frame.h / 2, 420);
       setCamera({
@@ -998,35 +882,8 @@ export function DesignBoardApp() {
         y: Math.round(vh / 2 - cy * z),
       });
       setSelectedScreenId(screenId);
-      if (frame.screen.hasLayers) {
-        void ensureLayersLoaded(activeProjectId, screenId, frame.screen.capturedAt);
-      }
     },
-    [frameMap, activeProjectId, ensureLayersLoaded]
-  );
-
-  const focusLayerOnCanvas = useCallback(
-    (screenId: string, node: LayerNode) => {
-      const vp = viewportRef.current;
-      const frame = frameMap.get(screenId);
-      if (!vp || !frame) return;
-      const scale = frame.w / (frame.screen.width || 390);
-      const vw = vp.clientWidth;
-      const vh = vp.clientHeight;
-      const z = Math.max(camera.zoom, 0.85);
-      const cx = frame.x + (node.rect.x + node.rect.w / 2) * scale;
-      const cy = frame.y + (node.rect.y + node.rect.h / 2) * scale;
-      setCamera({
-        zoom: Number(z.toFixed(3)),
-        x: Math.round(vw / 2 - cx * z),
-        y: Math.round(vh / 2 - cy * z),
-      });
-      setSelectedScreenId(screenId);
-      setSelectedLayer({ screenId, node });
-      setRightOpen(true);
-      setRightTab('inspect');
-    },
-    [frameMap, camera.zoom]
+    [frameMap]
   );
 
   const focusPin = useCallback(
@@ -1053,17 +910,16 @@ export function DesignBoardApp() {
 
   const lastFittedKeyRef = useRef<string>('');
   useEffect(() => {
-    const key = `${activeProjectId}:${groupFilter}:${themeFilter}:${allScreens.length}`;
-    if (layout.sections.length > 0 && lastFittedKeyRef.current !== key) {
+    const key = `${activeProjectId}:${activeTab}:${themeFilter}:${allScreens.length}`;
+    if (layout.rows.length > 0 && lastFittedKeyRef.current !== key) {
       lastFittedKeyRef.current = key;
       fitAll();
     }
-  }, [activeProjectId, groupFilter, themeFilter, allScreens.length, layout.sections.length, fitAll]);
+  }, [activeProjectId, activeTab, themeFilter, allScreens.length, layout.rows.length, fitAll]);
 
-  // Keyboard shortcuts (V, H, C, Space pan, Alt redlines, +/-, 0 fit, Esc)
+  // Figma keyboard shortcuts (V, H, C, Space pan, +/-, 0 fit, Esc)
   useEffect(() => {
     const onKeyDown = (e: KeyboardEvent) => {
-      if (e.key === 'Alt') setAltDown(true);
       const tag = (e.target as HTMLElement)?.tagName;
       if (tag === 'INPUT' || tag === 'TEXTAREA' || tag === 'SELECT') {
         if (e.key === 'Escape') {
@@ -1084,7 +940,6 @@ export function DesignBoardApp() {
       } else if (e.key === 'Escape') {
         setDraftPin(null);
         setActivePinId(null);
-        setSelectedLayer(null);
         setProjectMenuOpen(false);
         if (tool === 'comment') setTool('select');
       } else if (e.key === '=' || e.key === '+') {
@@ -1099,12 +954,8 @@ export function DesignBoardApp() {
     };
     const onKeyUp = (e: KeyboardEvent) => {
       if (e.code === 'Space') setSpaceDown(false);
-      if (e.key === 'Alt') setAltDown(false);
     };
-    const onBlur = () => {
-      setSpaceDown(false);
-      setAltDown(false);
-    };
+    const onBlur = () => setSpaceDown(false);
     window.addEventListener('keydown', onKeyDown);
     window.addEventListener('keyup', onKeyUp);
     window.addEventListener('blur', onBlur);
@@ -1115,7 +966,6 @@ export function DesignBoardApp() {
     };
   }, [fitAll, tool]);
 
-  // Wheel pan + Cmd/Ctrl/pinch zoom centered at cursor
   const handleWheel = useCallback((e: React.WheelEvent) => {
     const vp = viewportRef.current;
     if (!vp) return;
@@ -1160,7 +1010,6 @@ export function DesignBoardApp() {
       }
       if (!(e.target as HTMLElement).closest('.fg-artboard-surface, .fg-artboard-label')) {
         setSelectedScreenId(null);
-        setSelectedLayer(null);
         setActivePinId(null);
         setDraftPin(null);
         setProjectMenuOpen(false);
@@ -1192,77 +1041,45 @@ export function DesignBoardApp() {
     draggingWipeRef.current = null;
   }, []);
 
-  // Hovering an artboard hit-tests real component/DOM layers in Figma Dev Mode
-  const handleArtboardMouseMove = useCallback(
-    (frame: CanvasFrameLayout, e: React.MouseEvent<HTMLDivElement>) => {
-      if (panning || spaceDown || tool === 'hand') return;
-      const s = frame.screen;
-      if (!s.hasLayers) return;
-      const key = `${activeProjectId}:${s.id}`;
-      const doc = layersByKey[key];
-      if (doc === undefined) {
-        void ensureLayersLoaded(activeProjectId, s.id, s.capturedAt);
-        return;
-      }
-      if (!doc) return;
-      const rect = e.currentTarget.getBoundingClientRect();
-      const nx = ((e.clientX - rect.left) / rect.width) * (doc.width || s.width || 390);
-      const ny = ((e.clientY - rect.top) / rect.height) * (doc.height || s.height || 844);
-      const hit = hitTestLayer(doc, nx, ny, e.metaKey || e.ctrlKey || altDown);
-      if (hit) {
-        setHoveredLayer((prev) =>
-          prev && prev.screenId === s.id && prev.node.id === hit.id ? prev : { screenId: s.id, node: hit }
-        );
-      } else {
-        setHoveredLayer((prev) => (prev?.screenId === s.id ? null : prev));
-      }
-    },
-    [panning, spaceDown, tool, activeProjectId, layersByKey, ensureLayersLoaded, altDown]
-  );
-
-  // Clicking an artboard selects the exact component (Select mode) OR drops a component-aware pin (Comment mode)
   const handleArtboardClick = useCallback(
-    (frame: CanvasFrameLayout, e: React.MouseEvent<HTMLDivElement>) => {
+    async (frame: CanvasFrameLayout, e: React.MouseEvent<HTMLDivElement>) => {
       if (spaceDown || tool === 'hand') return;
       if ((e.target as HTMLElement).closest('.fg-pin, .fg-wipe-handle')) return;
 
       const s = frame.screen;
       setSelectedScreenId(s.id);
-      if (s.hasLayers) {
-        void ensureLayersLoaded(activeProjectId, s.id, s.capturedAt);
-      }
-
-      const rect = e.currentTarget.getBoundingClientRect();
-      const xPct = Math.max(2, Math.min(98, ((e.clientX - rect.left) / rect.width) * 100));
-      const yPct = Math.max(1, Math.min(99, ((e.clientY - rect.top) / rect.height) * 100));
-
-      const doc = layersByKey[`${activeProjectId}:${s.id}`];
-      const nx = (xPct / 100) * (doc?.width || s.width || 390);
-      const ny = (yPct / 100) * (doc?.height || s.height || 844);
-      const hit = hitTestLayer(doc, nx, ny, e.metaKey || e.ctrlKey || e.detail >= 2);
 
       if (tool === 'comment') {
+        const rect = e.currentTarget.getBoundingClientRect();
+        const xPct = Math.max(2, Math.min(98, ((e.clientX - rect.left) / rect.width) * 100));
+        const yPct = Math.max(1, Math.min(99, ((e.clientY - rect.top) / rect.height) * 100));
+
+        // Silently resolve exact underlying React component + file path to make AI fixes 100% accurate
+        let target: TargetComponentInfo | undefined;
+        if (s.hasLayers) {
+          const doc = await fetchLayersSilent(activeProjectId, s.id, s.capturedAt);
+          if (doc) {
+            const nx = (xPct / 100) * (doc.width || s.width || 390);
+            const ny = (yPct / 100) * (doc.height || s.height || 844);
+            target = hitTestLayerForPin(doc, nx, ny);
+          }
+        }
+
         setActivePinId(null);
         setDraftCommentText('');
         setDraftSection('');
-        if (hit) setSelectedLayer({ screenId: s.id, node: hit });
         setDraftPin({
           screen: s,
           pin: { xPct, yPct },
           worldX: frame.x + (xPct / 100) * frame.w,
           worldY: frame.y + (yPct / 100) * frame.h,
-          target: hit ? toTargetInfo(hit) : undefined,
+          target,
         });
-      } else if (hit) {
-        setSelectedLayer({ screenId: s.id, node: hit });
-        setRightOpen(true);
-        setRightTab('inspect');
       }
     },
-    [spaceDown, tool, activeProjectId, layersByKey, ensureLayersLoaded]
+    [spaceDown, tool, activeProjectId, fetchLayersSilent]
   );
 
-  // Sequential FIFO queue sender for live MCP App mode
   const drainQueue = useCallback(async () => {
     if (sendingRef.current) return;
     const app = mcpAppRef.current;
@@ -1294,14 +1111,13 @@ export function DesignBoardApp() {
     }
   }, [canMessage]);
 
-  const dispatchNewComment = useCallback(
-    async (opts: {
-      screen: BoardScreen;
-      pin: PinPosition;
-      section?: string;
-      target?: TargetComponentInfo;
-      comment: string;
-    }) => {
+  const handleCreatePinComment = useCallback(
+    async (e: React.FormEvent) => {
+      e.preventDefault();
+      if (!draftPin) return;
+      const text = draftCommentText.trim();
+      if (!text) return;
+
       const projectId = activeProjectId;
       const projectName = activeProject?.name || manifest?.projectName || projectId;
       const nextNum = comments.reduce((max, c) => Math.max(max, c.pinNumber || 0), 0) + 1;
@@ -1309,28 +1125,28 @@ export function DesignBoardApp() {
       const messageText = formatBoardCommentMessage({
         projectId,
         projectName,
-        screenName: opts.screen.name,
-        screenId: opts.screen.id,
-        section: opts.section || undefined,
-        pin: opts.pin,
-        target: opts.target,
-        comment: opts.comment,
-        capturedAt: opts.screen.capturedAt,
-        sourceCode: opts.target?.sourceFile || opts.screen.sourceCode,
-        captureKey: opts.screen.captureKey,
+        screenName: draftPin.screen.name,
+        screenId: draftPin.screen.id,
+        section: draftSection || undefined,
+        pin: draftPin.pin,
+        target: draftPin.target,
+        comment: text,
+        capturedAt: draftPin.screen.capturedAt,
+        sourceCode: draftPin.target?.sourceFile || draftPin.screen.sourceCode,
+        captureKey: draftPin.screen.captureKey,
       });
 
       const record: BoardCommentRecord = {
         id: `${Date.now()}-${Math.random().toString(36).slice(2, 7)}`,
         projectId,
         pinNumber: nextNum,
-        screenId: opts.screen.id,
-        screenName: opts.screen.name,
-        section: opts.section || undefined,
-        pin: opts.pin,
-        target: opts.target,
-        comment: opts.comment,
-        capturedAt: opts.screen.capturedAt,
+        screenId: draftPin.screen.id,
+        screenName: draftPin.screen.name,
+        section: draftSection || undefined,
+        pin: draftPin.pin,
+        target: draftPin.target,
+        comment: text,
+        capturedAt: draftPin.screen.capturedAt,
         messageText,
         status: 'queued',
         resolved: false,
@@ -1343,7 +1159,12 @@ export function DesignBoardApp() {
         if (staticMode) saveStaticComments(projectId, next);
         return next;
       });
+      setDraftPin(null);
+      setDraftCommentText('');
       setActivePinId(record.id);
+      setRightOpen(true);
+      setRightTab('comments');
+      setTool('select');
 
       if (staticMode || !canMessage) {
         try {
@@ -1368,59 +1189,19 @@ export function DesignBoardApp() {
       showToast(`Pin #${nextNum} chatga yuborilmoqda…`);
       void drainQueue();
     },
-    [activeProjectId, activeProject, manifest, comments, staticMode, canMessage, drainQueue, showToast]
-  );
-
-  // Submit from floating Figma pin composer
-  const handleCreatePinComment = useCallback(
-    async (e: React.FormEvent) => {
-      e.preventDefault();
-      if (!draftPin) return;
-      const text = draftCommentText.trim();
-      if (!text) return;
-
-      await dispatchNewComment({
-        screen: draftPin.screen,
-        pin: draftPin.pin,
-        section: draftSection || undefined,
-        target: draftPin.target,
-        comment: text,
-      });
-      setDraftPin(null);
-      setDraftCommentText('');
-      setTool('select');
-    },
-    [draftPin, draftCommentText, draftSection, dispatchNewComment]
-  );
-
-  // Submit directly from Right Inspect panel for the selected real component!
-  const handleSubmitInspectCommand = useCallback(
-    async (e: React.FormEvent) => {
-      e.preventDefault();
-      if (!selectedLayer) return;
-      const text = inspectCommandDraft.trim();
-      if (!text) return;
-      const screen = allScreens.find((s) => s.id === selectedLayer.screenId);
-      if (!screen) return;
-
-      const doc = layersByKey[`${activeProjectId}:${screen.id}`];
-      const sw = doc?.width || screen.width || 390;
-      const sh = doc?.height || screen.height || 844;
-      const r = selectedLayer.node.rect;
-      const pin: PinPosition = {
-        xPct: Math.max(2, Math.min(98, ((r.x + r.w / 2) / sw) * 100)),
-        yPct: Math.max(1, Math.min(99, ((r.y + r.h / 2) / sh) * 100)),
-      };
-
-      setInspectCommandDraft('');
-      await dispatchNewComment({
-        screen,
-        pin,
-        target: toTargetInfo(selectedLayer.node),
-        comment: text,
-      });
-    },
-    [selectedLayer, inspectCommandDraft, allScreens, layersByKey, activeProjectId, dispatchNewComment]
+    [
+      draftPin,
+      draftCommentText,
+      draftSection,
+      activeProjectId,
+      activeProject,
+      manifest,
+      comments,
+      staticMode,
+      canMessage,
+      drainQueue,
+      showToast,
+    ]
   );
 
   const handleToggleResolve = useCallback(
@@ -1553,7 +1334,7 @@ export function DesignBoardApp() {
     const vw = vp.clientWidth;
     const vh = vp.clientHeight;
     const popW = 310;
-    const popH = 290;
+    const popH = 270;
 
     let left = sx + 22;
     if (left + popW > vw - 12) left = Math.max(12, sx - popW - 22);
@@ -1584,26 +1365,11 @@ export function DesignBoardApp() {
         ? 'tool-comment'
         : '';
 
-  const selectedScreenObj = useMemo(
-    () => allScreens.find((s) => s.id === (selectedLayer?.screenId || selectedScreenId)) || null,
-    [allScreens, selectedLayer, selectedScreenId]
-  );
-
   return (
     <div className="fg-app">
-      {/* Top Figma Chrome Bar */}
+      {/* Row 1: Top Figma Chrome Bar */}
       <header className="fg-topbar">
         <div className="fg-topbar-left">
-          <button
-            type="button"
-            className={`fg-btn fg-btn-icon${leftOpen ? ' active' : ''}`}
-            aria-label="Layers panel"
-            title="Layers & Components"
-            onClick={() => setLeftOpen((v) => !v)}
-          >
-            ☰
-          </button>
-
           <div className="fg-brand-mark" aria-hidden="true">F</div>
 
           <div className="fg-project-picker">
@@ -1677,11 +1443,9 @@ export function DesignBoardApp() {
           <span className="fg-pill fg-pill-blue">
             {allScreens.some((s) => s.hasFrame)
               ? '❖ Live DOM · Vector'
-              : allScreens.some((s) => s.hasLayers)
-                ? '❖ Dev Mode · Inspect'
-                : staticMode
-                  ? 'Ochiq ko‘rish'
-                  : 'Jonli · 3s'}
+              : staticMode
+                ? 'Ochiq ko‘rish (kirishsiz)'
+                : 'Jonli · 3s'}
           </span>
           {manifest?.updatedAtLocal && <span className="fg-pill">{manifest.updatedAtLocal}</span>}
         </div>
@@ -1725,163 +1489,92 @@ export function DesignBoardApp() {
           <button
             type="button"
             className={`fg-btn${rightOpen ? ' active' : ''}`}
+            title="Ekranlar va Izohlar paneli"
             onClick={() => setRightOpen((v) => !v)}
           >
-            💬 {openComments.length}
+            ☰ Ekranlar · 💬 {openComments.length}
           </button>
         </div>
       </header>
 
-      {/* Main 3-Pane Workspace */}
-      <div className="fg-workspace">
-        {/* Left Figma Layers & Real Component Tree Sidebar */}
-        {leftOpen && (
-          <aside className="fg-sidebar" aria-label="Frames and component layers">
-            <div className="fg-sidebar-head">
-              <input
-                type="search"
-                className="fg-search"
-                placeholder="Frame yoki komponent qidirish…"
-                aria-label="Frame qidirish"
-                value={search}
-                onChange={(e) => setSearch(e.target.value)}
-              />
+      {/* Row 2: Multi-Feature Tabs Bar (each feature renders in its own horizontal row!) */}
+      {allScreens.length > 0 && (
+        <nav className="fg-featurebar" aria-label="Feature tabs">
+          <div className="fg-feature-scroll" role="tablist">
+            <button
+              type="button"
+              role="tab"
+              className="fg-ftab"
+              aria-selected={activeTab === 'all'}
+              onClick={() => setActiveTab('all')}
+            >
+              <span>Barchasi</span>
+              <span className="fg-ftab-count">{allScreens.length}</span>
+            </button>
 
-              {groupsDef.length > 0 && (
-                <div className="fg-chip-row" role="group" aria-label="Section filter">
+            {showSeparateGroupTabs &&
+              groupsDef.map((g) => {
+                const cnt = allScreens.filter((s) => (s.group || s.app) === g.id).length;
+                if (cnt === 0) return null;
+                const key = `group:${g.id}`;
+                return (
                   <button
+                    key={key}
                     type="button"
-                    className="fg-chip"
-                    aria-pressed={groupFilter === 'all'}
-                    onClick={() => setGroupFilter('all')}
+                    role="tab"
+                    className="fg-ftab"
+                    aria-selected={activeTab === key}
+                    onClick={() => setActiveTab(key)}
                   >
-                    Barchasi ({allScreens.length})
+                    <span>{g.label}</span>
+                    <span className="fg-ftab-count">{cnt}</span>
                   </button>
-                  {groupsDef.map((g) => {
-                    const cnt = allScreens.filter((s) => (s.group || s.app) === g.id).length;
-                    if (cnt === 0) return null;
-                    return (
-                      <button
-                        key={g.id}
-                        type="button"
-                        className="fg-chip"
-                        aria-pressed={groupFilter === g.id}
-                        onClick={() => setGroupFilter(g.id)}
-                      >
-                        {g.label} ({cnt})
-                      </button>
-                    );
-                  })}
-                </div>
-              )}
+                );
+              })}
 
-              {hasThemeVariants && (
-                <div className="fg-chip-row" role="group" aria-label="Theme filter">
-                  {(['all', 'light', 'dark'] as ThemeFilter[]).map((tf) => (
-                    <button
-                      key={tf}
-                      type="button"
-                      className="fg-chip"
-                      aria-pressed={themeFilter === tf}
-                      onClick={() => setThemeFilter(tf)}
-                    >
-                      {tf === 'all' ? 'Light + Dark' : tf === 'light' ? '☀ Light' : '☾ Dark'}
-                    </button>
-                  ))}
-                </div>
-              )}
-            </div>
+            {featuresDef.length > 0 && <span className="fg-ftab-sep" aria-hidden="true" />}
 
-            <div className="fg-layer-tree">
-              {layout.sections.map((sec) => (
-                <div key={sec.group.id}>
-                  <div className="fg-layer-section-head">
-                    <span>{sec.group.label}</span>
-                    <span>{sec.frames.length}</span>
-                  </div>
-                  {sec.frames.map((frame) => {
-                    const s = frame.screen;
-                    const pinCount = openComments.filter((c) => c.screenId === s.id).length;
-                    const isSel = selectedScreenId === s.id;
-                    const isExp = Boolean(expandedFrames[s.id]);
-                    const layerDoc = layersByKey[`${activeProjectId}:${s.id}`];
-                    const flatSub = isExp && layerDoc ? flattenLayers(layerDoc.nodes).slice(0, 60) : [];
+            {featuresDef.map((f) => {
+              const cnt = allScreens.filter((s) => (s.feature || s.group || s.app) === f.id).length;
+              if (cnt === 0) return null;
+              const key = `feature:${f.id}`;
+              return (
+                <button
+                  key={key}
+                  type="button"
+                  role="tab"
+                  className="fg-ftab"
+                  aria-selected={activeTab === key}
+                  onClick={() => setActiveTab(key)}
+                >
+                  <span className="fg-ftab-dot" style={{ background: f.color }} />
+                  <span>{f.label}</span>
+                  <span className="fg-ftab-count">{cnt}</span>
+                </button>
+              );
+            })}
+          </div>
 
-                    return (
-                      <div key={s.id}>
-                        <div className="fg-layer-row">
-                          {s.hasLayers ? (
-                            <button
-                              type="button"
-                              className="fg-expand-btn"
-                              aria-label={isExp ? 'Collapse layers' : 'Expand layers'}
-                              onClick={() => {
-                                const nextExp = !isExp;
-                                setExpandedFrames((p) => ({ ...p, [s.id]: nextExp }));
-                                if (nextExp) void ensureLayersLoaded(activeProjectId, s.id, s.capturedAt);
-                              }}
-                            >
-                              {isExp ? '▾' : '▸'}
-                            </button>
-                          ) : (
-                            <span style={{ width: 18, flexShrink: 0 }} />
-                          )}
-                          <button
-                            type="button"
-                            className={`fg-layer-item${isSel ? ' selected' : ''}`}
-                            onClick={() => focusFrame(s.id)}
-                          >
-                            <span className="fg-layer-name">
-                              <span className="fg-frame-glyph">#</span>
-                              <span>{s.name}</span>
-                            </span>
-                            <span className="fg-layer-badges">
-                              {updatedIds.has(s.id) && <span className="fg-pill fg-pill-green">●</span>}
-                              {pinCount > 0 && <span className="fg-pin-dot-count">{pinCount}</span>}
-                            </span>
-                          </button>
-                        </div>
-
-                        {isExp && (
-                          <div style={{ paddingLeft: 14, display: 'flex', flexDirection: 'column', gap: 1 }}>
-                            {!layerDoc ? (
-                              <div style={{ padding: '4px 8px', fontSize: 10.5, color: 'var(--fg-text-muted)' }}>
-                                Komponentlar yuklanmoqda…
-                              </div>
-                            ) : (
-                              flatSub.map(({ node, depth }) => {
-                                const isLayerSel =
-                                  selectedLayer?.screenId === s.id && selectedLayer.node.id === node.id;
-                                return (
-                                  <button
-                                    key={node.id}
-                                    type="button"
-                                    className={`fg-sublayer-item${node.kind === 'component' ? ' is-component' : ''}${isLayerSel ? ' selected' : ''}`}
-                                    style={{ paddingLeft: 6 + Math.min(depth, 5) * 10 }}
-                                    onMouseEnter={() => setHoveredLayer({ screenId: s.id, node })}
-                                    onMouseLeave={() => setHoveredLayer(null)}
-                                    onClick={() => focusLayerOnCanvas(s.id, node)}
-                                  >
-                                    <span className="fg-sublayer-glyph">{layerGlyph(node.kind)}</span>
-                                    <span style={{ overflow: 'hidden', textOverflow: 'ellipsis' }}>
-                                      {node.name}
-                                    </span>
-                                  </button>
-                                );
-                              })
-                            )}
-                          </div>
-                        )}
-                      </div>
-                    );
-                  })}
-                </div>
+          {hasThemeVariants && (
+            <div className="fg-chip-row" style={{ flexShrink: 0 }} role="group" aria-label="Theme filter">
+              {(['all', 'light', 'dark'] as ThemeFilter[]).map((tf) => (
+                <button
+                  key={tf}
+                  type="button"
+                  className="fg-chip"
+                  aria-pressed={themeFilter === tf}
+                  onClick={() => setThemeFilter(tf)}
+                >
+                  {tf === 'all' ? 'All' : tf === 'light' ? '☀ Light' : '☾ Dark'}
+                </button>
               ))}
             </div>
-          </aside>
-        )}
+          )}
+        </nav>
+      )}
 
-        {/* Center Infinite Figma Canvas */}
+      {/* Main 2-Pane Workspace: Full Infinite Figma Canvas + Unified Right Panel (Ekranlar & Izohlar) */}
+      <div className="fg-workspace">
         <main
           ref={viewportRef}
           className={`fg-canvas-viewport ${activeCursorClass}`}
@@ -1897,16 +1590,11 @@ export function DesignBoardApp() {
         >
           {tool === 'comment' && (
             <div className="fg-canvas-hint">
-              Komponent ustida pin qo‘ying (avtomatik komponent nomi + fayli biriktiriladi) · Esc = bekor
-            </div>
-          )}
-          {altDown && selectedLayer && (
-            <div className="fg-canvas-hint">
-              Redline rejimi: boshqa element ustiga olib boring — oraliq pikselda ko‘rinadi
+              Pin qo‘yish uchun ekranning istalgan nuqtasiga bosing · Esc = bekor qilish
             </div>
           )}
 
-          {layout.sections.length === 0 ? (
+          {layout.rows.length === 0 ? (
             <div className="fg-planned-empty">
               <div className="fg-planned-card">
                 <div style={{ display: 'flex', alignItems: 'center', gap: 8 }}>
@@ -1947,38 +1635,32 @@ export function DesignBoardApp() {
                 ['--label-scale' as any]: labelScale,
               }}
             >
-              {layout.sections.map((sec) => (
+              {/* Separate Horizontal Figma Section Row per Feature! */}
+              {layout.rows.map((row) => (
                 <div
-                  key={sec.group.id}
+                  key={row.feature.id}
                   className="fg-section-box"
-                  style={{ left: sec.x, top: sec.y, width: sec.w, height: sec.h }}
+                  style={{ left: row.x, top: row.y, width: row.w, height: row.h }}
                 >
-                  <div className="fg-section-pill" style={{ background: sec.group.color || '#0d99ff' }}>
-                    <span>{sec.group.label}</span>
-                    <span style={{ opacity: 0.8, fontWeight: 500 }}>· {sec.frames.length}</span>
+                  <div className="fg-section-pill" style={{ background: row.feature.color || '#0d99ff' }}>
+                    <span>
+                      {row.feature.group && row.feature.group !== row.feature.id
+                        ? `${row.feature.group.toUpperCase()} · ${row.feature.label}`
+                        : row.feature.label}
+                    </span>
+                    <span style={{ opacity: 0.85, fontWeight: 500 }}>· {row.frames.length}</span>
                   </div>
                 </div>
               ))}
 
-              {layout.sections.flatMap((sec) =>
-                sec.frames.map((frame) => {
+              {layout.rows.flatMap((row) =>
+                row.frames.map((frame) => {
                   const s = frame.screen;
                   const isSel = selectedScreenId === s.id;
                   const isUpd = updatedIds.has(s.id);
                   const mode: CompareMode = compareMode[s.id] || 'current';
                   const split = wipePct[s.id] ?? 50;
-                  const layerDoc = layersByKey[`${activeProjectId}:${s.id}`];
-                  const scaleX = frame.w / (layerDoc?.width || s.width || 390);
-                  const scaleY = frame.h / (layerDoc?.height || s.height || 844);
-
-                  const hovNode = hoveredLayer?.screenId === s.id ? hoveredLayer.node : null;
-                  const selNode = selectedLayer?.screenId === s.id ? selectedLayer.node : null;
-
-                  // Alt/Option Figma redlines between selected component and hovered neighbor/parent
-                  const redlines =
-                    altDown && selNode && hovNode && selNode.id !== hovNode.id
-                      ? computeRedlines(selNode.rect, hovNode.rect)
-                      : [];
+                  const hasPrev = Boolean(s.hasPrevious || s.hasPreviousFrame);
 
                   const framePins = comments.filter(
                     (c) =>
@@ -1997,22 +1679,18 @@ export function DesignBoardApp() {
                         <button
                           type="button"
                           className="fg-artboard-label"
-                          onClick={() => {
-                            setSelectedScreenId(s.id);
-                            if (s.hasLayers) void ensureLayersLoaded(activeProjectId, s.id, s.capturedAt);
-                          }}
+                          onClick={() => setSelectedScreenId(s.id)}
                           onDoubleClick={() => focusFrame(s.id, 0.9)}
                         >
                           <span>{s.name}</span>
                           <span className="fg-artboard-dims">
                             {s.width}×{s.height}
-                            {s.hasLayers ? ` · ${s.layerCount || ''}❖` : ''}
                           </span>
                           {isUpd && <span className="fg-pill fg-pill-green">Yangilandi</span>}
                         </button>
 
                         <div className="fg-artboard-toolbar">
-                          {s.hasPrevious && (
+                          {hasPrev && (
                             <>
                               <button
                                 type="button"
@@ -2061,11 +1739,10 @@ export function DesignBoardApp() {
 
                       <div
                         className="fg-artboard-surface"
-                        onMouseMove={(e) => handleArtboardMouseMove(frame, e)}
-                        onMouseLeave={() => setHoveredLayer((p) => (p?.screenId === s.id ? null : p))}
-                        onClick={(e) => handleArtboardClick(frame, e)}
+                        onClick={(e) => void handleArtboardClick(frame, e)}
+                        onDoubleClick={() => tool === 'select' && focusFrame(s.id, 0.9)}
                       >
-                        {mode === 'wipe' && (s.hasPrevious || s.hasPreviousFrame) ? (
+                        {mode === 'wipe' && hasPrev ? (
                           <>
                             <ArtboardContent
                               projectId={activeProjectId}
@@ -2110,68 +1787,11 @@ export function DesignBoardApp() {
                           <ArtboardContent
                             projectId={activeProjectId}
                             screen={s}
-                            version={mode === 'previous' && (s.hasPrevious || s.hasPreviousFrame) ? 'previous' : 'current'}
+                            version={mode === 'previous' && hasPrev ? 'previous' : 'current'}
                             staticMode={staticMode}
                             loadImage={loadImage}
                             loadFrame={loadFrame}
                           />
-                        )}
-
-                        {/* Figma Dev Mode Component Hover, Selection & Alt-Redlines */}
-                        {(hovNode || selNode || redlines.length > 0) && (
-                          <div className="fg-layer-overlay">
-                            {hovNode && hovNode.id !== selNode?.id && (
-                              <div
-                                className={`fg-layer-box hovered${hovNode.kind === 'component' || hovNode.component ? ' is-component' : ''}`}
-                                style={{
-                                  left: hovNode.rect.x * scaleX,
-                                  top: hovNode.rect.y * scaleY,
-                                  width: hovNode.rect.w * scaleX,
-                                  height: hovNode.rect.h * scaleY,
-                                }}
-                              >
-                                <div className="fg-layer-tag">
-                                  {hovNode.component ? `❖ ${hovNode.component}` : hovNode.name} · {hovNode.rect.w}×{hovNode.rect.h}
-                                </div>
-                              </div>
-                            )}
-
-                            {selNode && (
-                              <div
-                                className={`fg-layer-box selected${selNode.kind === 'component' || selNode.component ? ' is-component' : ''}`}
-                                style={{
-                                  left: selNode.rect.x * scaleX,
-                                  top: selNode.rect.y * scaleY,
-                                  width: selNode.rect.w * scaleX,
-                                  height: selNode.rect.h * scaleY,
-                                }}
-                              >
-                                <div className="fg-layer-tag">
-                                  {selNode.component ? `❖ ${selNode.component}` : selNode.name} · {selNode.rect.w}×{selNode.rect.h}
-                                </div>
-                              </div>
-                            )}
-
-                            {redlines.map((g, idx) =>
-                              g.axis === 'h' ? (
-                                <div
-                                  key={idx}
-                                  className="fg-redline-h"
-                                  style={{ left: g.x * scaleX, top: g.y * scaleY, width: g.length * scaleX }}
-                                >
-                                  <span className="fg-redline-pill">{g.label}</span>
-                                </div>
-                              ) : (
-                                <div
-                                  key={idx}
-                                  className="fg-redline-v"
-                                  style={{ left: g.x * scaleX, top: g.y * scaleY, height: g.length * scaleY }}
-                                >
-                                  <span className="fg-redline-pill">{g.label}</span>
-                                </div>
-                              )
-                            )}
-                          </div>
                         )}
 
                         {/* Rendered Figma Comment Pins */}
@@ -2226,7 +1846,7 @@ export function DesignBoardApp() {
             </div>
           )}
 
-          {/* Floating Figma Comment Composer Popover (Component-Aware!) */}
+          {/* Floating Figma Comment Composer Popover */}
           {draftPin && popoverPosition && (
             <form
               className="fg-popover"
@@ -2245,15 +1865,8 @@ export function DesignBoardApp() {
                 </button>
               </div>
               <div className="fg-popover-body">
-                {draftPin.target && (
-                  <div style={{ display: 'flex', flexDirection: 'column', gap: 3 }}>
-                    <span className="fg-comp-pill">
-                      ❖ {draftPin.target.component || draftPin.target.name} · &lt;{draftPin.target.tag}&gt;
-                    </span>
-                    {draftPin.target.sourceFile && (
-                      <span className="fg-popover-coords">{draftPin.target.sourceFile}</span>
-                    )}
-                  </div>
+                {draftPin.target?.component && (
+                  <span className="fg-comp-pill">❖ {draftPin.target.component}</span>
                 )}
 
                 <select
@@ -2393,7 +2006,7 @@ export function DesignBoardApp() {
               aria-pressed={tool === 'select' && !spaceDown}
               onClick={() => setTool('select')}
             >
-              ↖ Inspect <span className="fg-kbd">V</span>
+              ↖ Select <span className="fg-kbd">V</span>
             </button>
             <button
               type="button"
@@ -2418,18 +2031,18 @@ export function DesignBoardApp() {
           </div>
         </main>
 
-        {/* Right Figma Dev Mode Inspector & Comments Panel */}
+        {/* Single Unified Right Panel: Ekranlar (merged from left) + Izohlar */}
         {rightOpen && (
-          <aside className="fg-comments-panel" aria-label="Inspect and Comments">
+          <aside className="fg-comments-panel" aria-label="Ekranlar va Izohlar">
             <div className="fg-right-tabs" role="tablist">
               <button
                 type="button"
                 role="tab"
                 className="fg-right-tab"
-                aria-selected={rightTab === 'inspect'}
-                onClick={() => setRightTab('inspect')}
+                aria-selected={rightTab === 'screens'}
+                onClick={() => setRightTab('screens')}
               >
-                ❖ Inspect
+                # Ekranlar ({visibleScreens.length})
               </button>
               <button
                 type="button"
@@ -2442,156 +2055,59 @@ export function DesignBoardApp() {
               </button>
             </div>
 
-            {rightTab === 'inspect' ? (
-              <div className="fg-inspect-body">
-                {selectedLayer ? (
-                  <>
-                    <div className="fg-inspect-section">
-                      <span className="fg-inspect-label">Komponent</span>
-                      <div className="fg-comp-pill">
-                        {layerGlyph(selectedLayer.node.kind)}{' '}
-                        {selectedLayer.node.component || selectedLayer.node.name}
-                      </div>
-                      {selectedLayer.node.componentPath && selectedLayer.node.componentPath.length > 1 && (
-                        <div style={{ fontSize: 11, color: 'var(--fg-text-dim)', fontFamily: 'var(--fg-mono)' }}>
-                          {selectedLayer.node.componentPath.join(' › ')}
-                        </div>
-                      )}
-                      {selectedLayer.node.sourceFile && (
-                        <button
-                          type="button"
-                          className="fg-swatch-btn"
-                          title="Copy file path"
-                          onClick={async () => {
-                            await navigator.clipboard.writeText(selectedLayer.node.sourceFile!);
-                            showToast('Fayl yo‘li nusxalandi');
-                          }}
-                        >
-                          📄 {selectedLayer.node.sourceFile}
-                        </button>
-                      )}
-                      {selectedLayer.node.text && (
-                        <div style={{ fontSize: 11.5, color: 'var(--fg-text-dim)' }}>
-                          “{selectedLayer.node.text}”
-                        </div>
-                      )}
-                    </div>
+            {rightTab === 'screens' ? (
+              <>
+                <div className="fg-sidebar-head">
+                  <input
+                    type="search"
+                    className="fg-search"
+                    placeholder="Frame qidirish…"
+                    aria-label="Frame qidirish"
+                    value={search}
+                    onChange={(e) => setSearch(e.target.value)}
+                  />
+                </div>
 
-                    <div className="fg-inspect-section">
-                      <span className="fg-inspect-label">Layout &amp; O‘lcham (Alt = Redlines)</span>
-                      <div className="fg-box-grid">
-                        <div className="fg-kv"><span>X</span><span>{selectedLayer.node.rect.x}</span></div>
-                        <div className="fg-kv"><span>Y</span><span>{selectedLayer.node.rect.y}</span></div>
-                        <div className="fg-kv"><span>W</span><span>{selectedLayer.node.rect.w}px</span></div>
-                        <div className="fg-kv"><span>H</span><span>{selectedLayer.node.rect.h}px</span></div>
-                        {selectedLayer.node.styles.padding && (
-                          <div className="fg-kv" style={{ gridColumn: '1 / -1' }}>
-                            <span>Padding</span><span>{selectedLayer.node.styles.padding}</span>
-                          </div>
-                        )}
-                        {selectedLayer.node.styles.gap && (
-                          <div className="fg-kv"><span>Gap</span><span>{selectedLayer.node.styles.gap}</span></div>
-                        )}
-                        {selectedLayer.node.styles.borderRadius && (
-                          <div className="fg-kv"><span>Radius</span><span>{selectedLayer.node.styles.borderRadius}</span></div>
-                        )}
+                <div className="fg-layer-tree">
+                  {layout.rows.map((row) => (
+                    <div key={row.feature.id}>
+                      <div className="fg-layer-section-head">
+                        <span style={{ display: 'inline-flex', alignItems: 'center', gap: 6 }}>
+                          <span className="fg-ftab-dot" style={{ background: row.feature.color }} />
+                          <span>
+                            {row.feature.group && row.feature.group !== row.feature.id
+                              ? `${row.feature.group} · ${row.feature.label}`
+                              : row.feature.label}
+                          </span>
+                        </span>
+                        <span>{row.frames.length}</span>
                       </div>
-                    </div>
-
-                    {(selectedLayer.node.styles.fontSize || selectedLayer.node.styles.color || selectedLayer.node.styles.background) && (
-                      <div className="fg-inspect-section">
-                        <span className="fg-inspect-label">Tipografiya &amp; Ranglar</span>
-                        {selectedLayer.node.styles.fontSize && (
-                          <div className="fg-kv">
-                            <span>Font</span>
-                            <span>
-                              {selectedLayer.node.styles.fontSize} / {selectedLayer.node.styles.fontWeight || '400'}
+                      {row.frames.map((frame) => {
+                        const s = frame.screen;
+                        const pinCount = openComments.filter((c) => c.screenId === s.id).length;
+                        const isSel = selectedScreenId === s.id;
+                        return (
+                          <button
+                            key={s.id}
+                            type="button"
+                            className={`fg-layer-item${isSel ? ' selected' : ''}`}
+                            onClick={() => focusFrame(s.id)}
+                          >
+                            <span className="fg-layer-name">
+                              <span className="fg-frame-glyph">#</span>
+                              <span>{s.name}</span>
                             </span>
-                          </div>
-                        )}
-                        <div style={{ display: 'flex', flexWrap: 'wrap', gap: 6 }}>
-                          {selectedLayer.node.styles.color && (
-                            <button
-                              type="button"
-                              className="fg-swatch-btn"
-                              onClick={async () => {
-                                await navigator.clipboard.writeText(selectedLayer.node.styles.color!);
-                                showToast(`${selectedLayer.node.styles.color} nusxalandi`);
-                              }}
-                            >
-                              <span className="fg-swatch-chip" style={{ background: selectedLayer.node.styles.color }} />
-                              <span>{selectedLayer.node.styles.color}</span>
-                            </button>
-                          )}
-                          {selectedLayer.node.styles.background && (
-                            <button
-                              type="button"
-                              className="fg-swatch-btn"
-                              onClick={async () => {
-                                await navigator.clipboard.writeText(selectedLayer.node.styles.background!);
-                                showToast(`${selectedLayer.node.styles.background} nusxalandi`);
-                              }}
-                            >
-                              <span className="fg-swatch-chip" style={{ background: selectedLayer.node.styles.background }} />
-                              <span>{selectedLayer.node.styles.background}</span>
-                            </button>
-                          )}
-                        </div>
-                      </div>
-                    )}
-
-                    {/* Direct AI Command Box targeted at this EXACT component */}
-                    <form className="fg-inspect-section" onSubmit={(e) => void handleSubmitInspectCommand(e)}>
-                      <span className="fg-inspect-label">Shu komponent bo‘yicha buyruq</span>
-                      <textarea
-                        className="fg-textarea"
-                        placeholder={`Masalan: "${selectedLayer.node.component || selectedLayer.node.name} paddingini ixcham qil"`}
-                        value={inspectCommandDraft}
-                        onChange={(e) => setInspectCommandDraft(e.target.value)}
-                        onKeyDown={(e) => {
-                          if (e.key === 'Enter' && !e.shiftKey) {
-                            e.preventDefault();
-                            void handleSubmitInspectCommand(e);
-                          }
-                        }}
-                      />
-                      <button
-                        type="submit"
-                        className="fg-btn fg-btn-primary"
-                        disabled={!inspectCommandDraft.trim()}
-                      >
-                        ↑ Buyruq yuborish
-                      </button>
-                    </form>
-                  </>
-                ) : selectedScreenObj ? (
-                  <div className="fg-inspect-section">
-                    <span className="fg-inspect-label">Tanlangan ekran</span>
-                    <strong>{selectedScreenObj.name}</strong>
-                    <div className="fg-box-grid">
-                      <div className="fg-kv"><span>ID</span><span>{selectedScreenObj.id}</span></div>
-                      <div className="fg-kv"><span>O‘lcham</span><span>{selectedScreenObj.width}×{selectedScreenObj.height}</span></div>
+                            <span className="fg-layer-badges">
+                              {updatedIds.has(s.id) && <span className="fg-pill fg-pill-green">●</span>}
+                              {pinCount > 0 && <span className="fg-pin-dot-count">{pinCount}</span>}
+                            </span>
+                          </button>
+                        );
+                      })}
                     </div>
-                    {selectedScreenObj.sourceCode && (
-                      <div style={{ fontSize: 11, fontFamily: 'var(--fg-mono)', color: 'var(--fg-text-dim)' }}>
-                        📄 {selectedScreenObj.sourceCode}
-                      </div>
-                    )}
-                    <p style={{ margin: '4px 0 0', fontSize: 11.5, color: 'var(--fg-text-muted)' }}>
-                      {selectedScreenObj.hasLayers
-                        ? 'Istalgan karta, tugma yoki matnni bosing — uning komponent nomi, fayli va o‘lchami chiqadi. Cmd+Click chuqur elementni tanlaydi.'
-                        : 'Bu loyiha uchun pin qo‘yish (C) orqali buyruq yuboring. Flutter widget-tree eksportini ulagach, barcha widgetlar ham Inspect qilinadi.'}
-                    </p>
-                  </div>
-                ) : (
-                  <div style={{ padding: 14, color: 'var(--fg-text-muted)', fontSize: 11.5 }}>
-                    <p style={{ margin: '0 0 8px' }}><strong>Figma Dev Mode</strong></p>
-                    <p style={{ margin: '0 0 6px' }}>• Ekran ustidagi istalgan komponentni bosing — React komponenti, fayli, o‘lchami va ranglari chiqadi.</p>
-                    <p style={{ margin: '0 0 6px' }}>• <strong>Alt / Option</strong> bosib turing — elementlar orasidagi redline masofalarni ko‘rasiz.</p>
-                    <p style={{ margin: 0 }}>• <strong>C</strong> tugmasi — komponentga biriktirilgan Figma pin qo‘yadi.</p>
-                  </div>
-                )}
-              </div>
+                  ))}
+                </div>
+              </>
             ) : (
               <>
                 <div className="fg-comments-head">
@@ -2638,7 +2154,7 @@ export function DesignBoardApp() {
                     <div style={{ padding: 18, textAlign: 'center', color: 'var(--fg-text-muted)' }}>
                       <p style={{ margin: '0 0 6px' }}>Izohlar hali yo‘q.</p>
                       <p style={{ margin: 0, fontSize: 11 }}>
-                        <strong>C</strong> tugmasini bosing yoki <strong>Inspect</strong> da komponent tanlab buyruq yozing.
+                        <strong>C</strong> tugmasini bosing va istalgan ekran ustida pin qo‘ying.
                       </p>
                     </div>
                   ) : (
