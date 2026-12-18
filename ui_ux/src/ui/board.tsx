@@ -5,6 +5,7 @@ import {
   applyHostStyleVariables,
 } from '@modelcontextprotocol/ext-apps';
 import {
+  formatBatchBoardCommentsMessage,
   formatBoardCommentMessage,
   type BoardCommentRecord,
   type BoardManifest,
@@ -17,6 +18,32 @@ import {
   type ScreenLayersDocument,
   type TargetComponentInfo,
 } from '../shared/types.js';
+import {
+  IconBrand,
+  IconCheck,
+  IconCheckSquare,
+  IconChevronDown,
+  IconChevronRight,
+  IconCopy,
+  IconCursor,
+  IconEdit,
+  IconFit,
+  IconFrame,
+  IconHand,
+  IconLayers,
+  IconMinus,
+  IconMoon,
+  IconPanelRight,
+  IconPinPlus,
+  IconPlus,
+  IconRefresh,
+  IconRotateCcw,
+  IconSearch,
+  IconSend,
+  IconSun,
+  IconTrash,
+  IconX,
+} from './icons.js';
 
 declare global {
   interface Window {
@@ -128,10 +155,17 @@ function saveStaticComments(projectId: string, list: BoardCommentRecord[]): void
   } catch {}
 }
 
-function statusPill(status: BoardCommentRecord['status']): { text: string; cls: string } {
-  if (status === 'queued') return { text: 'Queued', cls: 'fg-pill fg-pill-amber' };
-  if (status === 'updated') return { text: 'Updated', cls: 'fg-pill fg-pill-green' };
-  return { text: 'Sent', cls: 'fg-pill fg-pill-blue' };
+function isUnsentTodo(c: BoardCommentRecord): boolean {
+  return !c.resolved && (c.status === 'draft' || c.status === 'queued');
+}
+
+function statusPill(rec: BoardCommentRecord): { text: string; cls: string } {
+  if (rec.resolved) return { text: 'Done', cls: 'fg-pill fg-pill-green' };
+  if (rec.status === 'draft' || rec.status === 'queued') {
+    return { text: 'Unsent', cls: 'fg-pill fg-pill-blue' };
+  }
+  if (rec.status === 'updated') return { text: 'Updated', cls: 'fg-pill fg-pill-green' };
+  return { text: 'Sent', cls: 'fg-pill fg-pill-indigo' };
 }
 
 function flattenLayers(nodes: LayerNode[], out: LayerNode[] = []): LayerNode[] {
@@ -437,11 +471,9 @@ export function DesignBoardApp() {
   const imageCacheRef = useRef<Map<string, string>>(new Map());
   const frameCacheRef = useRef<Map<string, ScreenFrameDocument>>(new Map());
   const layersCacheRef = useRef<Map<string, ScreenLayersDocument | null>>(new Map());
-  const sendingRef = useRef(false);
-  const queueRef = useRef<BoardCommentRecord[]>([]);
   const mtimeRef = useRef<number>(0);
 
-  // Studio chrome state (NO left sidebar, NO Inspect — unified Right Panel for Ekranlar + Izohlar!)
+  // Studio chrome state (unified Right Panel for Sections + To Do)
   const [canvasTheme, setCanvasTheme] = useState<'dark' | 'light'>('dark');
   const [rightOpen, setRightOpen] = useState(true);
   const [rightTab, setRightTab] = useState<RightPanelTab>('screens');
@@ -481,7 +513,10 @@ export function DesignBoardApp() {
   const [draftCommentText, setDraftCommentText] = useState('');
   const [draftSection, setDraftSection] = useState('');
   const [activePinId, setActivePinId] = useState<string | null>(null);
+  const [editingTodoId, setEditingTodoId] = useState<string | null>(null);
+  const [editTodoText, setEditTodoText] = useState('');
   const [replyDraft, setReplyDraft] = useState('');
+  const [sendingBatch, setSendingBatch] = useState(false);
   const [toast, setToast] = useState<string | null>(null);
 
   const activeProject = useMemo(
@@ -491,11 +526,12 @@ export function DesignBoardApp() {
 
   const showToast = useCallback((msg: string) => {
     setToast(msg);
-    window.setTimeout(() => setToast((cur) => (cur === msg ? null : cur)), 2500);
+    window.setTimeout(() => setToast((cur) => (cur === msg ? null : cur)), 2800);
   }, []);
 
   useEffect(() => {
     document.documentElement.dataset.theme = canvasTheme;
+    document.documentElement.style.colorScheme = canvasTheme;
   }, [canvasTheme]);
 
   // Silent background layer loader so pin drops automatically attach exact React component + file path
@@ -1072,37 +1108,8 @@ export function DesignBoardApp() {
     [spaceDown, tool, activeProjectId, fetchLayersSilent]
   );
 
-  const drainQueue = useCallback(async () => {
-    if (sendingRef.current) return;
-    const app = mcpAppRef.current;
-    if (!app || !canMessage) return;
-    sendingRef.current = true;
-    try {
-      while (queueRef.current.length > 0) {
-        const next = queueRef.current.shift()!;
-        try {
-          await app.sendMessage({
-            role: 'user',
-            content: [{ type: 'text', text: next.messageText }],
-          });
-          const sentAt = new Date().toISOString();
-          setComments((prev) =>
-            prev.map((c) => (c.id === next.id ? { ...c, status: 'sent', sentAt } : c))
-          );
-          await app.callServerTool({
-            name: 'app_update_comment',
-            arguments: { projectId: next.projectId, id: next.id, status: 'sent' },
-          });
-        } catch {
-          queueRef.current.unshift(next);
-          break;
-        }
-      }
-    } finally {
-      sendingRef.current = false;
-    }
-  }, [canMessage]);
-
+  // Save a To Do pin locally + persist on server WITHOUT sending immediately.
+  // Users can accumulate multiple to-dos across screens and click "Send all" once.
   const handleCreatePinComment = useCallback(
     async (e: React.FormEvent) => {
       e.preventDefault();
@@ -1140,11 +1147,13 @@ export function DesignBoardApp() {
         comment: text,
         capturedAt: draftPin.screen.capturedAt,
         messageText,
-        status: 'queued',
+        status: 'draft',
         resolved: false,
         replies: [],
         createdAt: new Date().toISOString(),
       };
+
+      const nextUnsentTotal = comments.filter(isUnsentTodo).length + 1;
 
       setComments((prev) => {
         const next = [...prev, record];
@@ -1153,33 +1162,24 @@ export function DesignBoardApp() {
       });
       setDraftPin(null);
       setDraftCommentText('');
-      setActivePinId(record.id);
+      setDraftSection('');
+      setActivePinId(null);
       setRightOpen(true);
       setRightTab('comments');
-      setTool('select');
+      setCommentFilter('open');
 
-      if (staticMode || !canMessage) {
+      if (!staticMode && mcpAppRef.current) {
         try {
-          await navigator.clipboard.writeText(messageText);
-          showToast(`To-do #${nextNum} added & prompt copied`);
-        } catch {
-          showToast(`To-do #${nextNum} added`);
-        }
-        return;
-      }
-
-      const app = mcpAppRef.current;
-      if (app) {
-        try {
-          await app.callServerTool({
+          await mcpAppRef.current.callServerTool({
             name: 'app_save_comment',
             arguments: { projectId, record },
           });
         } catch {}
       }
-      queueRef.current.push(record);
-      showToast(`Sending to-do #${nextNum} to chat…`);
-      void drainQueue();
+
+      showToast(
+        `Saved #${nextNum} · ${nextUnsentTotal} ready to ${!staticMode && canMessage ? 'send' : 'copy'}`
+      );
     },
     [
       draftPin,
@@ -1191,9 +1191,58 @@ export function DesignBoardApp() {
       comments,
       staticMode,
       canMessage,
-      drainQueue,
       showToast,
     ]
+  );
+
+  const handleSaveEdit = useCallback(
+    async (rec: BoardCommentRecord, e?: React.FormEvent) => {
+      if (e) e.preventDefault();
+      const text = editTodoText.trim();
+      if (!text) return;
+
+      const projectName = activeProject?.name || manifest?.projectName || activeProjectId;
+      const screen = manifest?.screens.find((s) => s.id === rec.screenId);
+      const nextMessageText = formatBoardCommentMessage({
+        projectId: rec.projectId,
+        projectName,
+        screenName: rec.screenName,
+        screenId: rec.screenId,
+        section: rec.section,
+        pin: rec.pin,
+        target: rec.target,
+        comment: text,
+        capturedAt: rec.capturedAt,
+        sourceCode: rec.target?.sourceFile || screen?.sourceCode,
+        captureKey: screen?.captureKey,
+      });
+
+      setComments((prev) => {
+        const next = prev.map((c) =>
+          c.id === rec.id ? { ...c, comment: text, messageText: nextMessageText } : c
+        );
+        if (staticMode) saveStaticComments(activeProjectId, next);
+        return next;
+      });
+      setEditingTodoId(null);
+      setEditTodoText('');
+
+      if (!staticMode && mcpAppRef.current) {
+        try {
+          await mcpAppRef.current.callServerTool({
+            name: 'app_update_comment',
+            arguments: {
+              projectId: activeProjectId,
+              id: rec.id,
+              comment: text,
+              messageText: nextMessageText,
+            },
+          });
+        } catch {}
+      }
+      showToast(`Updated to-do #${rec.pinNumber}`);
+    },
+    [editTodoText, activeProject, manifest, activeProjectId, staticMode, showToast]
   );
 
   const handleToggleResolve = useCallback(
@@ -1293,6 +1342,11 @@ export function DesignBoardApp() {
   );
 
   const openComments = useMemo(() => comments.filter((c) => !c.resolved), [comments]);
+  const unsentComments = useMemo(() => comments.filter(isUnsentTodo), [comments]);
+  const unsentScreenCount = useMemo(
+    () => new Set(unsentComments.map((c) => c.screenId)).size,
+    [unsentComments]
+  );
   const filteredComments = useMemo(() => {
     if (commentFilter === 'open') return comments.filter((c) => !c.resolved);
     if (commentFilter === 'resolved') return comments.filter((c) => c.resolved);
@@ -1325,28 +1379,120 @@ export function DesignBoardApp() {
     const sy = wy * camera.zoom + camera.y;
     const vw = vp.clientWidth;
     const vh = vp.clientHeight;
-    const popW = 310;
-    const popH = 270;
+    const popW = 324;
+    const popH = 290;
 
     let left = sx + 22;
-    if (left + popW > vw - 12) left = Math.max(12, sx - popW - 22);
+    if (left + popW > vw - 14) left = Math.max(14, sx - popW - 22);
     let top = sy - 32;
-    if (top + popH > vh - 70) top = Math.max(12, vh - popH - 72);
-    if (top < 12) top = 12;
+    if (top + popH > vh - 76) top = Math.max(14, vh - popH - 78);
+    if (top < 14) top = 14;
 
     return { left, top };
   }, [draftPin, activePinRecord, frameMap, camera]);
 
+  const buildBatchPrompt = useCallback(
+    (list: BoardCommentRecord[]) => {
+      const projectName = activeProject?.name || manifest?.projectName || activeProjectId;
+      const screenById = new Map((manifest?.screens || []).map((s) => [s.id, s]));
+      return formatBatchBoardCommentsMessage({
+        projectId: activeProjectId,
+        projectName,
+        items: list.map((c) => {
+          const scr = screenById.get(c.screenId);
+          return {
+            screenId: c.screenId,
+            screenName: c.screenName,
+            section: c.section,
+            pin: c.pin,
+            target: c.target,
+            comment: c.comment,
+            capturedAt: c.capturedAt,
+            sourceCode: c.target?.sourceFile || scr?.sourceCode,
+            captureKey: scr?.captureKey,
+            messageText: c.messageText,
+          };
+        }),
+      });
+    },
+    [activeProject, manifest, activeProjectId]
+  );
+
+  const handleSendAllTodos = useCallback(async () => {
+    if (unsentComments.length === 0 || sendingBatch) return;
+    const batchText = buildBatchPrompt(unsentComments);
+    const ids = unsentComments.map((c) => c.id);
+    const idSet = new Set(ids);
+    const count = unsentComments.length;
+    const noun = count === 1 ? 'to-do' : 'to-dos';
+
+    if (!staticMode && canMessage && mcpAppRef.current) {
+      setSendingBatch(true);
+      try {
+        await mcpAppRef.current.sendMessage({
+          role: 'user',
+          content: [{ type: 'text', text: batchText }],
+        });
+        const sentAt = new Date().toISOString();
+        setComments((prev) =>
+          prev.map((c) => (idSet.has(c.id) ? { ...c, status: 'sent', sentAt } : c))
+        );
+        try {
+          await mcpAppRef.current.callServerTool({
+            name: 'app_update_comment',
+            arguments: { projectId: activeProjectId, ids, status: 'sent' },
+          });
+        } catch {}
+        showToast(`Sent ${count} ${noun} to chat`);
+      } catch {
+        showToast('Failed to send batch to chat');
+      } finally {
+        setSendingBatch(false);
+      }
+      return;
+    }
+
+    try {
+      await navigator.clipboard.writeText(batchText);
+      const sentAt = new Date().toISOString();
+      setComments((prev) => {
+        const next = prev.map((c) => (idSet.has(c.id) ? { ...c, status: 'sent' as const, sentAt } : c));
+        if (staticMode) saveStaticComments(activeProjectId, next);
+        return next;
+      });
+      showToast(`Copied ${count} ${noun} to clipboard`);
+    } catch {
+      showToast('Failed to copy prompt');
+    }
+  }, [unsentComments, sendingBatch, buildBatchPrompt, staticMode, canMessage, activeProjectId, showToast]);
+
   const handleCopyAllOpen = useCallback(async () => {
-    if (openComments.length === 0) return;
-    const text = openComments.map((c) => c.messageText).join('\n\n---\n\n');
+    const list = unsentComments.length > 0 ? unsentComments : openComments;
+    if (list.length === 0) return;
+    const text = buildBatchPrompt(list);
     try {
       await navigator.clipboard.writeText(text);
-      showToast(`Copied ${openComments.length} open to-do${openComments.length === 1 ? '' : 's'}`);
+      showToast(`Copied ${list.length} ${list.length === 1 ? 'to-do' : 'to-dos'} to clipboard`);
     } catch {
       showToast('Failed to copy');
     }
-  }, [openComments, showToast]);
+  }, [unsentComments, openComments, buildBatchPrompt, showToast]);
+
+  // Cmd/Ctrl + Enter shortcut to send all saved to-dos at once
+  useEffect(() => {
+    const onShortcut = (e: KeyboardEvent) => {
+      if ((e.metaKey || e.ctrlKey) && e.key === 'Enter') {
+        const tag = (e.target as HTMLElement)?.tagName;
+        if (tag === 'TEXTAREA' || tag === 'INPUT') return;
+        if (unsentComments.length > 0) {
+          e.preventDefault();
+          void handleSendAllTodos();
+        }
+      }
+    };
+    window.addEventListener('keydown', onShortcut);
+    return () => window.removeEventListener('keydown', onShortcut);
+  }, [unsentComments.length, handleSendAllTodos]);
 
   const invZoom = Number((1 / Math.max(camera.zoom, 0.25)).toFixed(3));
   const labelScale = Number(Math.min(2.6, Math.max(1, 0.78 / Math.max(camera.zoom, 0.22))).toFixed(3));
@@ -1357,12 +1503,17 @@ export function DesignBoardApp() {
         ? 'tool-comment'
         : '';
 
+  const canSendToChat = !staticMode && canMessage;
+  const sendVerb = canSendToChat ? 'Send all' : 'Copy all';
+
   return (
     <div className="fg-app">
-      {/* Row 1: Top Figma Chrome Bar */}
+      {/* Row 1: Top Chrome Bar */}
       <header className="fg-topbar">
         <div className="fg-topbar-left">
-          <div className="fg-brand-mark" aria-hidden="true">F</div>
+          <div className="fg-brand-mark" aria-hidden="true">
+            <IconBrand size={15} />
+          </div>
 
           <div className="fg-project-picker">
             <button
@@ -1373,11 +1524,11 @@ export function DesignBoardApp() {
             >
               <span
                 className="fg-project-dot"
-                style={{ background: activeProject?.accentColor || '#0d99ff' }}
+                style={{ background: activeProject?.accentColor || '#3b82f6' }}
               />
-              <span>{activeProject?.name || 'Kashfiyotchim'}</span>
-              <span className="fg-pill">{allScreens.length}</span>
-              <span aria-hidden="true">▾</span>
+              <span className="fg-project-btn-name">{activeProject?.name || 'Kashfiyotchim'}</span>
+              <span className="fg-count-badge">{allScreens.length}</span>
+              <IconChevronDown size={12} className={`fg-caret${projectMenuOpen ? ' open' : ''}`} />
             </button>
 
             {projectMenuOpen && (
@@ -1428,18 +1579,27 @@ export function DesignBoardApp() {
               </div>
             )}
           </div>
-        </div>
 
-        <div className="fg-topbar-center">
-          <span className="fg-pill">{activeProject?.platform || 'Design Board'}</span>
-          <span className="fg-pill fg-pill-blue">
-            {allScreens.some((s) => s.hasFrame)
-              ? '❖ Live DOM · Vector'
-              : staticMode
-                ? 'Public view (no login)'
-                : 'Live · 3s'}
-          </span>
-          {manifest?.updatedAtLocal && <span className="fg-pill">{manifest.updatedAtLocal}</span>}
+          <span className="fg-topbar-sep" aria-hidden="true" />
+
+          <div className="fg-topbar-meta">
+            <span>{activeProject?.platform || 'Design Board'}</span>
+            <span className="fg-meta-dot" aria-hidden="true">·</span>
+            <span className="fg-live-indicator">
+              <span className="fg-live-dot" aria-hidden="true" />
+              {allScreens.some((s) => s.hasFrame)
+                ? 'Live DOM'
+                : staticMode
+                  ? 'Public View'
+                  : 'Synced'}
+            </span>
+            {manifest?.updatedAtLocal && (
+              <>
+                <span className="fg-meta-dot" aria-hidden="true">·</span>
+                <span className="fg-meta-time">{manifest.updatedAtLocal}</span>
+              </>
+            )}
+          </div>
         </div>
 
         <div className="fg-topbar-right">
@@ -1447,9 +1607,10 @@ export function DesignBoardApp() {
             <button
               type="button"
               title="Zoom out (-)"
+              aria-label="Zoom out"
               onClick={() => setCamera((c) => ({ ...c, zoom: Math.max(0.15, Number((c.zoom / 1.2).toFixed(3))) }))}
             >
-              −
+              <IconMinus size={12} />
             </button>
             <button type="button" className="fg-zoom-pct" title="Fit canvas (0)" onClick={fitAll}>
               {Math.round(camera.zoom * 100)}%
@@ -1457,34 +1618,47 @@ export function DesignBoardApp() {
             <button
               type="button"
               title="Zoom in (+)"
+              aria-label="Zoom in"
               onClick={() => setCamera((c) => ({ ...c, zoom: Math.min(2.5, Number((c.zoom * 1.2).toFixed(3))) }))}
             >
-              +
+              <IconPlus size={12} />
             </button>
           </div>
 
           <button
             type="button"
             className="fg-btn fg-btn-icon"
-            title="Toggle dark/light canvas"
+            title={canvasTheme === 'dark' ? 'Switch to light canvas' : 'Switch to dark canvas'}
+            aria-label={canvasTheme === 'dark' ? 'Switch to light canvas' : 'Switch to dark canvas'}
             onClick={() => setCanvasTheme((t) => (t === 'dark' ? 'light' : 'dark'))}
           >
-            {canvasTheme === 'dark' ? '☀' : '☾'}
+            {canvasTheme === 'dark' ? <IconSun size={14} /> : <IconMoon size={14} />}
           </button>
 
           {!staticMode && activeProject?.status === 'active' && (
-            <button type="button" className="fg-btn" disabled={syncing} onClick={() => void handleSyncProject()}>
-              {syncing ? '…' : '↻ Sync'}
+            <button
+              type="button"
+              className="fg-btn"
+              disabled={syncing}
+              title="Refresh all screens"
+              onClick={() => void handleSyncProject()}
+            >
+              <IconRefresh size={12} className={syncing ? 'fg-spin' : undefined} />
+              <span>{syncing ? 'Syncing' : 'Sync'}</span>
             </button>
           )}
 
           <button
             type="button"
-            className={`fg-btn${rightOpen ? ' active' : ''}`}
+            className={`fg-btn fg-btn-icon fg-panel-toggle${rightOpen ? ' active' : ''}`}
             title="Toggle Sections & To Do panel"
+            aria-label="Toggle Sections & To Do panel"
             onClick={() => setRightOpen((v) => !v)}
           >
-            ☰ Sections · ☑ {openComments.length}
+            <IconPanelRight size={14} />
+            {!rightOpen && unsentComments.length > 0 && (
+              <span className="fg-toggle-dot" aria-hidden="true" />
+            )}
           </button>
         </div>
       </header>
@@ -1551,20 +1725,23 @@ export function DesignBoardApp() {
                 ['--label-scale' as any]: labelScale,
               }}
             >
-              {/* Separate Horizontal Figma Section Row per Feature! */}
+              {/* Separate Horizontal Figma Section Row per Feature */}
               {layout.rows.map((row) => (
                 <div
                   key={row.feature.id}
                   className="fg-section-box"
                   style={{ left: row.x, top: row.y, width: row.w, height: row.h }}
                 >
-                  <div className="fg-section-pill" style={{ background: row.feature.color || '#0d99ff' }}>
-                    <span>
-                      {row.feature.group && row.feature.group !== row.feature.id
-                        ? `${row.feature.group.toUpperCase()} · ${row.feature.label}`
-                        : row.feature.label}
-                    </span>
-                    <span style={{ opacity: 0.85, fontWeight: 500 }}>· {row.frames.length}</span>
+                  <div className="fg-section-pill">
+                    <span
+                      className="fg-section-dot"
+                      style={{ background: row.feature.color || '#3b82f6' }}
+                    />
+                    {row.feature.group && row.feature.group !== row.feature.id && (
+                      <span className="fg-section-group">{row.feature.group}</span>
+                    )}
+                    <span className="fg-section-title">{row.feature.label}</span>
+                    <span className="fg-section-count">{row.frames.length}</span>
                   </div>
                 </div>
               ))}
@@ -1595,7 +1772,7 @@ export function DesignBoardApp() {
                           onClick={() => setSelectedScreenId(s.id)}
                           onDoubleClick={() => focusFrame(s.id, 0.9)}
                         >
-                          <span>{s.name}</span>
+                          <span className="fg-artboard-name">{s.name}</span>
                           <span className="fg-artboard-dims">
                             {s.width}×{s.height}
                           </span>
@@ -1605,21 +1782,25 @@ export function DesignBoardApp() {
                         <div className="fg-artboard-toolbar">
                           <button
                             type="button"
+                            className="fg-artboard-action"
                             title="Add to-do pin on this screen"
                             onClick={() => {
                               setTool('comment');
                               focusFrame(s.id, Math.max(camera.zoom, 0.72));
                             }}
                           >
-                            + To Do
+                            <IconPinPlus size={12} />
+                            <span>To Do</span>
                           </button>
                           {!staticMode && (
                             <button
                               type="button"
+                              className="fg-artboard-action fg-artboard-icon-only"
                               title="Re-capture this screen"
+                              aria-label={`Re-capture ${s.name}`}
                               onClick={() => void handleSyncProject(s.id)}
                             >
-                              ↻
+                              <IconRefresh size={12} />
                             </button>
                           )}
                         </div>
@@ -1639,18 +1820,18 @@ export function DesignBoardApp() {
                           loadFrame={loadFrame}
                         />
 
-                        {/* Rendered Figma Comment Pins */}
+                        {/* Rendered Figma To Do Pins */}
                         {framePins.map((rec) => {
                           const px = rec.pin?.xPct ?? 88;
                           const py = rec.pin?.yPct ?? 6;
                           const isActive = activePinId === rec.id;
                           const pinClass = rec.resolved
                             ? 'resolved'
-                            : rec.status === 'updated'
-                              ? 'updated'
-                              : rec.status === 'queued'
-                                ? 'queued'
-                                : '';
+                            : isUnsentTodo(rec)
+                              ? 'unsent'
+                              : rec.status === 'updated'
+                                ? 'updated'
+                                : 'sent';
                           return (
                             <div
                               key={rec.id}
@@ -1660,14 +1841,14 @@ export function DesignBoardApp() {
                               <button
                                 type="button"
                                 className={`fg-pin ${pinClass}${isActive ? ' active' : ''}`}
-                                aria-label={`Pin #${rec.pinNumber}: ${rec.comment}`}
+                                aria-label={`To-do #${rec.pinNumber}: ${rec.comment}`}
                                 onClick={(e) => {
                                   e.stopPropagation();
                                   setDraftPin(null);
                                   setActivePinId(isActive ? null : rec.id);
                                 }}
                               >
-                                <span>{rec.resolved ? '✓' : rec.pinNumber}</span>
+                                <span>{rec.resolved ? <IconCheck size={11} /> : rec.pinNumber}</span>
                               </button>
                             </div>
                           );
@@ -1679,7 +1860,7 @@ export function DesignBoardApp() {
                             style={{ left: `${draftPin.pin.xPct}%`, top: `${draftPin.pin.yPct}%` }}
                           >
                             <div className="fg-pin draft active">
-                              <span>+</span>
+                              <span><IconPlus size={12} /></span>
                             </div>
                           </div>
                         )}
@@ -1691,7 +1872,7 @@ export function DesignBoardApp() {
             </div>
           )}
 
-          {/* Floating Figma Comment Composer Popover */}
+          {/* Floating To Do Pin Composer Popover (saves to batch — does not send immediately) */}
           {draftPin && popoverPosition && (
             <form
               className="fg-popover"
@@ -1700,18 +1881,29 @@ export function DesignBoardApp() {
             >
               <div className="fg-popover-head">
                 <div className="fg-popover-title">
-                  <span>{draftPin.screen.name}</span>
+                  <span className="fg-pin-dot-count">
+                    {comments.reduce((max, c) => Math.max(max, c.pinNumber || 0), 0) + 1}
+                  </span>
+                  <span className="fg-popover-screen">{draftPin.screen.name}</span>
                   <span className="fg-popover-coords">
-                    ({Math.round(draftPin.pin.xPct)}%, {Math.round(draftPin.pin.yPct)}%)
+                    {Math.round(draftPin.pin.xPct)}%, {Math.round(draftPin.pin.yPct)}%
                   </span>
                 </div>
-                <button type="button" className="fg-btn fg-btn-sm" onClick={() => setDraftPin(null)}>
-                  ✕
+                <button
+                  type="button"
+                  className="fg-icon-btn"
+                  aria-label="Close composer"
+                  onClick={() => setDraftPin(null)}
+                >
+                  <IconX size={13} />
                 </button>
               </div>
               <div className="fg-popover-body">
                 {draftPin.target?.component && (
-                  <span className="fg-comp-pill">❖ {draftPin.target.component}</span>
+                  <div className="fg-comp-pill">
+                    <span className="fg-comp-dot" aria-hidden="true" />
+                    <span>{draftPin.target.component}</span>
+                  </div>
                 )}
 
                 <select
@@ -1734,7 +1926,7 @@ export function DesignBoardApp() {
                 <textarea
                   autoFocus
                   className="fg-textarea"
-                  placeholder="Write a command… (Enter to send)"
+                  placeholder="Describe what to change… (Enter to save)"
                   value={draftCommentText}
                   onChange={(e) => setDraftCommentText(e.target.value)}
                   onKeyDown={(e) => {
@@ -1746,76 +1938,135 @@ export function DesignBoardApp() {
                 />
 
                 <div className="fg-popover-foot">
-                  <span className="fg-popover-coords">
-                    {staticMode ? 'Copies to clipboard' : 'Sends to chat'}
-                  </span>
+                  <span className="fg-popover-hint">Saves to To Do · send all when ready</span>
                   <button type="submit" className="fg-btn fg-btn-primary" disabled={!draftCommentText.trim()}>
-                    ↑ Send
+                    <IconCheck size={12} />
+                    <span>Save To Do</span>
                   </button>
                 </div>
               </div>
             </form>
           )}
 
-          {/* Floating Figma Comment Thread Popover */}
+          {/* Floating To Do Pin Thread Popover */}
           {activePinRecord && popoverPosition && !draftPin && (
             <div className="fg-popover" style={{ left: popoverPosition.left, top: popoverPosition.top }}>
               <div className="fg-popover-head">
                 <div className="fg-popover-title">
-                  <span className="fg-pin-dot-count">{activePinRecord.pinNumber}</span>
-                  <span>{activePinRecord.screenName}</span>
+                  <span className={`fg-pin-dot-count${activePinRecord.resolved ? ' done' : ''}`}>
+                    {activePinRecord.resolved ? <IconCheck size={10} /> : activePinRecord.pinNumber}
+                  </span>
+                  <span className="fg-popover-screen">{activePinRecord.screenName}</span>
                 </div>
-                <div style={{ display: 'flex', gap: 4 }}>
+                <div className="fg-popover-actions">
                   <button
                     type="button"
-                    className="fg-btn fg-btn-sm"
-                    title={activePinRecord.resolved ? 'Reopen' : 'Resolve'}
-                    onClick={() => void handleToggleResolve(activePinRecord)}
+                    className="fg-icon-btn"
+                    title="Edit to-do"
+                    aria-label="Edit to-do"
+                    onClick={() => {
+                      setEditingTodoId(activePinRecord.id);
+                      setEditTodoText(activePinRecord.comment);
+                    }}
                   >
-                    {activePinRecord.resolved ? '↺' : '✓'}
+                    <IconEdit size={13} />
                   </button>
                   <button
                     type="button"
-                    className="fg-btn fg-btn-sm"
+                    className="fg-icon-btn"
+                    title={activePinRecord.resolved ? 'Reopen' : 'Mark done'}
+                    aria-label={activePinRecord.resolved ? 'Reopen' : 'Mark done'}
+                    onClick={() => void handleToggleResolve(activePinRecord)}
+                  >
+                    {activePinRecord.resolved ? <IconRotateCcw size={13} /> : <IconCheck size={13} />}
+                  </button>
+                  <button
+                    type="button"
+                    className="fg-icon-btn"
                     title="Copy prompt"
+                    aria-label="Copy prompt"
                     onClick={async () => {
                       await navigator.clipboard.writeText(activePinRecord.messageText);
                       showToast('Prompt copied');
                     }}
                   >
-                    ⧉
+                    <IconCopy size={13} />
                   </button>
                   <button
                     type="button"
-                    className="fg-btn fg-btn-sm"
+                    className="fg-icon-btn fg-icon-btn-danger"
                     title="Delete"
+                    aria-label="Delete"
                     onClick={() => void handleDeleteComment(activePinRecord)}
                   >
-                    🗑
+                    <IconTrash size={13} />
                   </button>
-                  <button type="button" className="fg-btn fg-btn-sm" onClick={() => setActivePinId(null)}>
-                    ✕
+                  <button
+                    type="button"
+                    className="fg-icon-btn"
+                    aria-label="Close"
+                    onClick={() => setActivePinId(null)}
+                  >
+                    <IconX size={13} />
                   </button>
                 </div>
               </div>
 
               <div className="fg-popover-body">
                 {activePinRecord.target?.component && (
-                  <span className="fg-comp-pill">❖ {activePinRecord.target.component}</span>
+                  <div className="fg-comp-pill">
+                    <span className="fg-comp-dot" aria-hidden="true" />
+                    <span>{activePinRecord.target.component}</span>
+                  </div>
                 )}
-                <div style={{ display: 'flex', alignItems: 'center', justifyContent: 'space-between', gap: 6 }}>
+                <div className="fg-popover-meta-row">
                   <span className="fg-pill">
                     {activePinRecord.section || 'General'}
                     {activePinRecord.pin
                       ? ` · ${Math.round(activePinRecord.pin.xPct)}%, ${Math.round(activePinRecord.pin.yPct)}%`
                       : ''}
                   </span>
-                  <span className={statusPill(activePinRecord.status).cls}>
-                    {statusPill(activePinRecord.status).text}
+                  <span className={statusPill(activePinRecord).cls}>
+                    {statusPill(activePinRecord).text}
                   </span>
                 </div>
 
-                <div className="fg-thread-msg">{activePinRecord.comment}</div>
+                {editingTodoId === activePinRecord.id ? (
+                  <form className="fg-edit-form" onSubmit={(e) => void handleSaveEdit(activePinRecord, e)}>
+                    <textarea
+                      autoFocus
+                      className="fg-textarea"
+                      value={editTodoText}
+                      onChange={(e) => setEditTodoText(e.target.value)}
+                      onKeyDown={(e) => {
+                        if (e.key === 'Enter' && !e.shiftKey) {
+                          e.preventDefault();
+                          void handleSaveEdit(activePinRecord);
+                        } else if (e.key === 'Escape') {
+                          setEditingTodoId(null);
+                        }
+                      }}
+                    />
+                    <div className="fg-edit-actions">
+                      <button
+                        type="button"
+                        className="fg-btn fg-btn-sm"
+                        onClick={() => setEditingTodoId(null)}
+                      >
+                        Cancel
+                      </button>
+                      <button
+                        type="submit"
+                        className="fg-btn fg-btn-primary fg-btn-sm"
+                        disabled={!editTodoText.trim()}
+                      >
+                        Save
+                      </button>
+                    </div>
+                  </form>
+                ) : (
+                  <div className="fg-thread-msg">{activePinRecord.comment}</div>
+                )}
 
                 {activePinRecord.replies && activePinRecord.replies.length > 0 && (
                   <div className="fg-thread-replies">
@@ -1831,19 +2082,24 @@ export function DesignBoardApp() {
                   <input
                     type="text"
                     className="fg-search"
-                    placeholder="Write a reply…"
+                    placeholder="Add a note…"
                     value={replyDraft}
                     onChange={(e) => setReplyDraft(e.target.value)}
                   />
-                  <button type="submit" className="fg-btn fg-btn-primary fg-btn-sm" disabled={!replyDraft.trim()}>
-                    ↑
+                  <button
+                    type="submit"
+                    className="fg-btn fg-btn-primary fg-btn-sm"
+                    disabled={!replyDraft.trim()}
+                    aria-label="Add note"
+                  >
+                    <IconSend size={12} />
                   </button>
                 </form>
               </div>
             </div>
           )}
 
-          {/* Bottom Floating Figma Toolbar */}
+          {/* Bottom Floating Frosted Glass Toolbar */}
           <div className="fg-bottom-dock" role="toolbar" aria-label="Canvas tools">
             <button
               type="button"
@@ -1851,7 +2107,9 @@ export function DesignBoardApp() {
               aria-pressed={tool === 'select' && !spaceDown}
               onClick={() => setTool('select')}
             >
-              ↖ Select <span className="fg-kbd">V</span>
+              <IconCursor size={14} />
+              <span>Select</span>
+              <span className="fg-kbd">V</span>
             </button>
             <button
               type="button"
@@ -1859,7 +2117,9 @@ export function DesignBoardApp() {
               aria-pressed={tool === 'hand' || spaceDown}
               onClick={() => setTool('hand')}
             >
-              ✋ Hand <span className="fg-kbd">H</span>
+              <IconHand size={14} />
+              <span>Hand</span>
+              <span className="fg-kbd">H</span>
             </button>
             <button
               type="button"
@@ -1867,62 +2127,112 @@ export function DesignBoardApp() {
               aria-pressed={tool === 'comment'}
               onClick={() => setTool('comment')}
             >
-              ☑ To Do <span className="fg-kbd">C</span>
+              <IconPinPlus size={14} />
+              <span>To Do</span>
+              <span className="fg-kbd">C</span>
             </button>
             <span className="fg-dock-sep" />
             <button type="button" className="fg-tool-btn" onClick={fitAll}>
-              ⊞ Fit <span className="fg-kbd">0</span>
+              <IconFit size={14} />
+              <span>Fit</span>
+              <span className="fg-kbd">0</span>
             </button>
+
+            {unsentComments.length > 0 && (!rightOpen || rightTab !== 'comments') && (
+              <>
+                <span className="fg-dock-sep" />
+                <button
+                  type="button"
+                  className="fg-tool-btn fg-tool-send"
+                  disabled={sendingBatch}
+                  onClick={() => void handleSendAllTodos()}
+                >
+                  {canSendToChat ? <IconSend size={13} /> : <IconCopy size={13} />}
+                  <span>{sendingBatch ? 'Sending…' : `${sendVerb} (${unsentComments.length})`}</span>
+                </button>
+              </>
+            )}
           </div>
         </main>
 
-        {/* Single Unified Right Panel: Sections (expandable tree starting with Current) & To Do */}
+        {/* Unified Right Panel: Sections (expandable Current tree) & To Do (batch queue) */}
         {rightOpen && (
           <aside className="fg-comments-panel" aria-label="Sections and To Do">
-            <div className="fg-right-tabs" role="tablist">
-              <button
-                type="button"
-                role="tab"
-                className="fg-right-tab"
-                aria-selected={rightTab === 'screens'}
-                onClick={() => setRightTab('screens')}
-              >
-                # Sections ({visibleScreens.length})
-              </button>
-              <button
-                type="button"
-                role="tab"
-                className="fg-right-tab"
-                aria-selected={rightTab === 'comments'}
-                onClick={() => setRightTab('comments')}
-              >
-                ☑ To Do ({openComments.length})
-              </button>
+            <div className="fg-right-tabs-wrap">
+              <div className="fg-right-tabs" role="tablist">
+                <button
+                  type="button"
+                  role="tab"
+                  className="fg-right-tab"
+                  aria-selected={rightTab === 'screens'}
+                  onClick={() => setRightTab('screens')}
+                >
+                  <IconLayers size={13} />
+                  <span>Sections</span>
+                  <span className="fg-tab-count">{visibleScreens.length}</span>
+                </button>
+                <button
+                  type="button"
+                  role="tab"
+                  className="fg-right-tab"
+                  aria-selected={rightTab === 'comments'}
+                  onClick={() => setRightTab('comments')}
+                >
+                  <IconCheckSquare size={13} />
+                  <span>To Do</span>
+                  <span className={`fg-tab-count${unsentComments.length > 0 ? ' accent' : ''}`}>
+                    {unsentComments.length > 0 ? unsentComments.length : openComments.length}
+                  </span>
+                </button>
+              </div>
             </div>
 
             {rightTab === 'screens' ? (
               <>
                 <div className="fg-sidebar-head">
-                  <input
-                    type="search"
-                    className="fg-search"
-                    placeholder="Search screens…"
-                    aria-label="Search screens"
-                    value={search}
-                    onChange={(e) => setSearch(e.target.value)}
-                  />
+                  <div className="fg-search-wrap">
+                    <IconSearch size={13} className="fg-search-icon" />
+                    <input
+                      type="text"
+                      className="fg-search fg-search-padded"
+                      placeholder="Filter screens…"
+                      aria-label="Filter screens"
+                      value={search}
+                      onChange={(e) => setSearch(e.target.value)}
+                    />
+                    {search && (
+                      <button
+                        type="button"
+                        className="fg-search-clear"
+                        aria-label="Clear search"
+                        onClick={() => setSearch('')}
+                      >
+                        <IconX size={12} />
+                      </button>
+                    )}
+                  </div>
 
                   {hasThemeVariants && (
-                    <div className="fg-chip-row" role="group" aria-label="Theme filter">
+                    <div className="fg-segmented" role="group" aria-label="Theme filter">
                       {(['all', 'light', 'dark'] as ThemeFilter[]).map((tf) => (
                         <button
                           key={tf}
                           type="button"
-                          className="fg-chip"
+                          className="fg-seg-btn"
                           aria-pressed={themeFilter === tf}
                           onClick={() => setThemeFilter(tf)}
                         >
-                          {tf === 'all' ? 'Light + Dark' : tf === 'light' ? '☀ Light' : '☾ Dark'}
+                          {tf === 'all' ? (
+                            'All'
+                          ) : tf === 'light' ? (
+                            <>
+                              <IconSun size={11} /> Light
+                            </>
+                          ) : (
+                            <>
+                              <IconMoon size={11} /> Dark
+                            </>
+                          )}
                         </button>
                       ))}
                     </div>
@@ -1949,6 +2259,7 @@ export function DesignBoardApp() {
 
                     const renderScreenLeaf = (s: BoardScreen) => {
                       const pinCount = openComments.filter((c) => c.screenId === s.id).length;
+                      const unsentCount = unsentComments.filter((c) => c.screenId === s.id).length;
                       const isSel = selectedScreenId === s.id;
                       return (
                         <button
@@ -1961,12 +2272,16 @@ export function DesignBoardApp() {
                           }}
                         >
                           <span className="fg-layer-name">
-                            <span className="fg-frame-glyph">#</span>
+                            <IconFrame size={12} className="fg-frame-glyph" />
                             <span>{s.name}</span>
                           </span>
                           <span className="fg-layer-badges">
-                            {updatedIds.has(s.id) && <span className="fg-pill fg-pill-green">●</span>}
-                            {pinCount > 0 && <span className="fg-pin-dot-count">{pinCount}</span>}
+                            {updatedIds.has(s.id) && <span className="fg-updated-dot" title="Updated" />}
+                            {pinCount > 0 && (
+                              <span className={`fg-pin-dot-count${unsentCount > 0 ? '' : ' muted'}`}>
+                                {pinCount}
+                              </span>
+                            )}
                           </span>
                         </button>
                       );
@@ -1985,7 +2300,10 @@ export function DesignBoardApp() {
                               aria-label={isCollapsed ? `Expand ${f.label}` : `Collapse ${f.label}`}
                               onClick={() => toggleCollapse(fKey)}
                             >
-                              {isCollapsed ? '▸' : '▾'}
+                              <IconChevronRight
+                                size={12}
+                                className={`fg-tree-chev${!isCollapsed ? ' expanded' : ''}`}
+                              />
                             </button>
                             <button
                               type="button"
@@ -1994,7 +2312,7 @@ export function DesignBoardApp() {
                             >
                               <span className="fg-tree-node-left">
                                 <span className="fg-ftab-dot" style={{ background: f.color }} />
-                                <span>{f.label}</span>
+                                <span className="fg-tree-label">{f.label}</span>
                               </span>
                               <span className="fg-tree-count">{screensInFeature.length}</span>
                             </button>
@@ -2009,7 +2327,7 @@ export function DesignBoardApp() {
                     };
 
                     return (
-                      <div className="fg-tree-branch">
+                      <div className="fg-tree-branch fg-tree-root">
                         <div className="fg-tree-row">
                           <button
                             type="button"
@@ -2017,15 +2335,18 @@ export function DesignBoardApp() {
                             aria-label={currentCollapsed ? 'Expand Current' : 'Collapse Current'}
                             onClick={() => toggleCollapse('current')}
                           >
-                            {currentCollapsed ? '▸' : '▾'}
+                            <IconChevronRight
+                              size={12}
+                              className={`fg-tree-chev${!currentCollapsed ? ' expanded' : ''}`}
+                            />
                           </button>
                           <button
                             type="button"
-                            className={`fg-tree-node${activeTab === 'all' ? ' active' : ''}`}
+                            className={`fg-tree-node fg-tree-root-node${activeTab === 'all' ? ' active' : ''}`}
                             onClick={() => setActiveTab('all')}
                           >
                             <span className="fg-tree-node-left">
-                              <span>Current</span>
+                              <span className="fg-tree-label">Current</span>
                             </span>
                             <span className="fg-tree-count">{searchedScreens.length}</span>
                           </button>
@@ -2050,16 +2371,19 @@ export function DesignBoardApp() {
                                           aria-label={gCollapsed ? `Expand ${g.label}` : `Collapse ${g.label}`}
                                           onClick={() => toggleCollapse(gKey)}
                                         >
-                                          {gCollapsed ? '▸' : '▾'}
+                                          <IconChevronRight
+                                            size={12}
+                                            className={`fg-tree-chev${!gCollapsed ? ' expanded' : ''}`}
+                                          />
                                         </button>
                                         <button
                                           type="button"
-                                          className={`fg-tree-node${activeTab === gKey ? ' active' : ''}`}
+                                          className={`fg-tree-node fg-tree-group-node${activeTab === gKey ? ' active' : ''}`}
                                           onClick={() => setActiveTab(activeTab === gKey ? 'all' : gKey)}
                                         >
                                           <span className="fg-tree-node-left">
                                             <span className="fg-ftab-dot" style={{ background: g.color }} />
-                                            <span>{g.label}</span>
+                                            <span className="fg-tree-label">{g.label}</span>
                                           </span>
                                           <span className="fg-tree-count">{gScreens.length}</span>
                                         </button>
@@ -2097,98 +2421,245 @@ export function DesignBoardApp() {
               <>
                 <div className="fg-comments-head">
                   <div className="fg-comments-title-row">
-                    <strong>To Do ({comments.length})</strong>
+                    <div className="fg-segmented" role="group" aria-label="To Do filter" style={{ flex: 1 }}>
+                      <button
+                        type="button"
+                        className="fg-seg-btn"
+                        aria-pressed={commentFilter === 'open'}
+                        onClick={() => setCommentFilter('open')}
+                      >
+                        Open ({openComments.length})
+                      </button>
+                      <button
+                        type="button"
+                        className="fg-seg-btn"
+                        aria-pressed={commentFilter === 'resolved'}
+                        onClick={() => setCommentFilter('resolved')}
+                      >
+                        Done ({comments.length - openComments.length})
+                      </button>
+                      <button
+                        type="button"
+                        className="fg-seg-btn"
+                        aria-pressed={commentFilter === 'all'}
+                        onClick={() => setCommentFilter('all')}
+                      >
+                        All
+                      </button>
+                    </div>
                     <button
                       type="button"
-                      className="fg-btn fg-btn-primary fg-btn-sm"
+                      className="fg-btn fg-btn-sm"
+                      title="Drop a new to-do pin (C)"
                       onClick={() => setTool('comment')}
                     >
-                      + Pin (C)
-                    </button>
-                  </div>
-                  <div className="fg-chip-row" role="group" aria-label="To Do filter">
-                    <button
-                      type="button"
-                      className="fg-chip"
-                      aria-pressed={commentFilter === 'open'}
-                      onClick={() => setCommentFilter('open')}
-                    >
-                      Open ({openComments.length})
-                    </button>
-                    <button
-                      type="button"
-                      className="fg-chip"
-                      aria-pressed={commentFilter === 'resolved'}
-                      onClick={() => setCommentFilter('resolved')}
-                    >
-                      Done ({comments.length - openComments.length})
-                    </button>
-                    <button
-                      type="button"
-                      className="fg-chip"
-                      aria-pressed={commentFilter === 'all'}
-                      onClick={() => setCommentFilter('all')}
-                    >
-                      All
+                      <IconPinPlus size={12} />
+                      <span>Pin</span>
                     </button>
                   </div>
                 </div>
 
                 <div className="fg-comments-list">
                   {filteredComments.length === 0 ? (
-                    <div style={{ padding: 18, textAlign: 'center', color: 'var(--fg-text-muted)' }}>
-                      <p style={{ margin: '0 0 6px' }}>No to-dos yet.</p>
-                      <p style={{ margin: 0, fontSize: 11 }}>
-                        Press <strong>C</strong> and click any spot on a screen to add a to-do pin.
+                    <div className="fg-empty-todo">
+                      <div className="fg-empty-icon">
+                        <IconPinPlus size={18} />
+                      </div>
+                      <p className="fg-empty-title">No to-dos yet</p>
+                      <p className="fg-empty-sub">
+                        Press <kbd className="fg-kbd">C</kbd> and click any screen to save a to-do. Stack as
+                        many as you want, then send them all at once.
                       </p>
+                      <button
+                        type="button"
+                        className="fg-btn fg-btn-primary"
+                        onClick={() => setTool('comment')}
+                      >
+                        <IconPinPlus size={13} />
+                        <span>Add To Do Pin</span>
+                      </button>
                     </div>
                   ) : (
                     filteredComments.map((rec) => {
-                      const st = statusPill(rec.status);
+                      const st = statusPill(rec);
+                      const isEditing = editingTodoId === rec.id;
+                      const isUnsent = isUnsentTodo(rec);
                       return (
-                        <button
+                        <div
                           key={rec.id}
-                          type="button"
-                          className={`fg-comment-card${activePinId === rec.id ? ' active' : ''}`}
-                          onClick={() => focusPin(rec)}
+                          role="button"
+                          tabIndex={0}
+                          className={`fg-comment-card${activePinId === rec.id ? ' active' : ''}${
+                            isUnsent ? ' unsent' : ''
+                          }${rec.resolved ? ' resolved' : ''}`}
+                          onClick={() => {
+                            if (!isEditing) focusPin(rec);
+                          }}
+                          onKeyDown={(e) => {
+                            if ((e.key === 'Enter' || e.key === ' ') && !isEditing) {
+                              e.preventDefault();
+                              focusPin(rec);
+                            }
+                          }}
                         >
                           <div className="fg-comment-card-head">
-                            <span style={{ display: 'flex', alignItems: 'center', gap: 6, fontWeight: 700 }}>
-                              <span className="fg-pin-dot-count">
-                                {rec.resolved ? '✓' : rec.pinNumber}
+                            <span className="fg-comment-card-screen">
+                              <span
+                                className={`fg-pin-dot-count${
+                                  rec.resolved ? ' done' : isUnsent ? '' : ' sent'
+                                }`}
+                              >
+                                {rec.resolved ? <IconCheck size={10} /> : rec.pinNumber}
                               </span>
-                              <span>{rec.screenName}</span>
+                              <span className="fg-comment-screen-label">{rec.screenName}</span>
                             </span>
                             <span className={st.cls}>{st.text}</span>
                           </div>
-                          {rec.target?.component && (
-                            <span className="fg-comp-pill">❖ {rec.target.component}</span>
+
+                          {isEditing ? (
+                            <form
+                              className="fg-edit-form"
+                              onClick={(e) => e.stopPropagation()}
+                              onSubmit={(e) => void handleSaveEdit(rec, e)}
+                            >
+                              <textarea
+                                autoFocus
+                                className="fg-textarea"
+                                value={editTodoText}
+                                onChange={(e) => setEditTodoText(e.target.value)}
+                                onKeyDown={(e) => {
+                                  if (e.key === 'Enter' && !e.shiftKey) {
+                                    e.preventDefault();
+                                    void handleSaveEdit(rec);
+                                  } else if (e.key === 'Escape') {
+                                    setEditingTodoId(null);
+                                  }
+                                }}
+                              />
+                              <div className="fg-edit-actions">
+                                <button
+                                  type="button"
+                                  className="fg-btn fg-btn-sm"
+                                  onClick={() => setEditingTodoId(null)}
+                                >
+                                  Cancel
+                                </button>
+                                <button
+                                  type="submit"
+                                  className="fg-btn fg-btn-primary fg-btn-sm"
+                                  disabled={!editTodoText.trim()}
+                                >
+                                  Save
+                                </button>
+                              </div>
+                            </form>
+                          ) : (
+                            <div className="fg-comment-card-body">{rec.comment}</div>
                           )}
-                          <div style={{ fontSize: 12, lineHeight: 1.4 }}>{rec.comment}</div>
+
                           <div className="fg-comment-card-foot">
-                            <span>{rec.section || 'General'}</span>
-                            <span>
-                              {rec.pin
-                                ? `${Math.round(rec.pin.xPct)}%, ${Math.round(rec.pin.yPct)}%`
-                                : rec.capturedAt}
+                            <span className="fg-comment-card-meta">
+                              {rec.section || 'General'}
+                              {rec.target?.component ? ` · ${rec.target.component}` : ''}
+                            </span>
+                            <span
+                              className="fg-card-actions"
+                              onClick={(e) => e.stopPropagation()}
+                            >
+                              <button
+                                type="button"
+                                className="fg-icon-btn"
+                                title="Edit"
+                                aria-label="Edit to-do"
+                                onClick={() => {
+                                  setEditingTodoId(rec.id);
+                                  setEditTodoText(rec.comment);
+                                }}
+                              >
+                                <IconEdit size={12} />
+                              </button>
+                              <button
+                                type="button"
+                                className="fg-icon-btn"
+                                title={rec.resolved ? 'Reopen' : 'Mark done'}
+                                aria-label={rec.resolved ? 'Reopen to-do' : 'Mark to-do done'}
+                                onClick={() => void handleToggleResolve(rec)}
+                              >
+                                {rec.resolved ? <IconRotateCcw size={12} /> : <IconCheck size={12} />}
+                              </button>
+                              <button
+                                type="button"
+                                className="fg-icon-btn fg-icon-btn-danger"
+                                title="Delete"
+                                aria-label="Delete to-do"
+                                onClick={() => void handleDeleteComment(rec)}
+                              >
+                                <IconTrash size={12} />
+                              </button>
                             </span>
                           </div>
-                        </button>
+                        </div>
                       );
                     })
                   )}
                 </div>
 
-                {openComments.length > 0 && (
+                {/* Sticky Batch Send Footer */}
+                {(unsentComments.length > 0 || openComments.length > 0) && (
                   <div className="fg-comments-footer">
-                    <button
-                      type="button"
-                      className="fg-btn fg-btn-primary"
-                      style={{ width: '100%' }}
-                      onClick={() => void handleCopyAllOpen()}
-                    >
-                      Copy open to-dos ({openComments.length})
-                    </button>
+                    {unsentComments.length > 0 ? (
+                      <>
+                        <div className="fg-footer-summary">
+                          <span>
+                            <strong>{unsentComments.length}</strong> unsent{' '}
+                            {unsentComments.length === 1 ? 'to-do' : 'to-dos'} across{' '}
+                            <strong>{unsentScreenCount}</strong>{' '}
+                            {unsentScreenCount === 1 ? 'screen' : 'screens'}
+                          </span>
+                          <span className="fg-kbd">⌘↵</span>
+                        </div>
+                        <div className="fg-footer-btn-row">
+                          <button
+                            type="button"
+                            className="fg-btn fg-btn-primary fg-send-all-btn"
+                            disabled={sendingBatch}
+                            onClick={() => void handleSendAllTodos()}
+                          >
+                            {canSendToChat ? <IconSend size={13} /> : <IconCopy size={13} />}
+                            <span>
+                              {sendingBatch
+                                ? 'Sending…'
+                                : `${sendVerb} (${unsentComments.length})`}
+                            </span>
+                          </button>
+                          {canSendToChat && (
+                            <button
+                              type="button"
+                              className="fg-btn fg-btn-icon"
+                              title="Copy batch prompt"
+                              aria-label="Copy batch prompt"
+                              onClick={() => void handleCopyAllOpen()}
+                            >
+                              <IconCopy size={13} />
+                            </button>
+                          )}
+                        </div>
+                      </>
+                    ) : (
+                      <div className="fg-footer-sent-row">
+                        <span className="fg-footer-sent-label">
+                          <IconCheck size={12} /> All open to-dos sent
+                        </span>
+                        <button
+                          type="button"
+                          className="fg-btn fg-btn-sm"
+                          onClick={() => void handleCopyAllOpen()}
+                        >
+                          <IconCopy size={12} />
+                          <span>Copy batch</span>
+                        </button>
+                      </div>
+                    )}
                   </div>
                 )}
               </>

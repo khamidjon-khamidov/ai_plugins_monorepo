@@ -281,7 +281,7 @@ server.registerTool(
   {
     title: 'Design Board',
     description:
-      'Opens the Figma-style multi-project Design Board canvas (Kashfiyotchim, Goal Tracker, and more) with pin commenting and Oldin/Keyin compare.',
+      'Opens the Figma-style multi-project Design Board canvas (Kashfiyotchim, Goal Tracker, and more) with collapsible Sections and batched To Do pins.',
     inputSchema: {
       projectId: z
         .string()
@@ -662,7 +662,7 @@ server.registerTool(
         comment: z.string(),
         capturedAt: z.string(),
         messageText: z.string(),
-        status: z.enum(['queued', 'sent', 'updated']),
+        status: z.enum(['draft', 'queued', 'sent', 'updated']),
         resolved: z.boolean().optional(),
         replies: z
           .array(
@@ -706,9 +706,12 @@ server.registerTool(
     inputSchema: {
       projectId: z.string().optional(),
       id: z.string().optional(),
-      status: z.enum(['queued', 'sent', 'updated']).optional(),
+      ids: z.array(z.string()).optional(),
+      status: z.enum(['draft', 'queued', 'sent', 'updated']).optional(),
       resolved: z.boolean().optional(),
       delete: z.boolean().optional(),
+      comment: z.string().optional(),
+      messageText: z.string().optional(),
       replyText: z.string().optional(),
       acknowledgeScreenId: z.string().optional(),
     },
@@ -722,20 +725,33 @@ server.registerTool(
       getUpdatedSet(project.id).delete(args.acknowledgeScreenId);
     }
     let comments = readComments(project);
-    if (args.id) {
+    const targetIds = args.ids && args.ids.length > 0 ? args.ids : args.id ? [args.id] : [];
+    if (targetIds.length > 0) {
+      const idSet = new Set(targetIds);
       if (args.delete) {
-        comments = comments.filter((c) => c.id !== args.id);
+        comments = comments.filter((c) => !idSet.has(c.id));
         writeComments(project, comments);
       } else {
-        const target = comments.find((c) => c.id === args.id);
-        if (target) {
+        let changed = false;
+        const nowIso = new Date().toISOString();
+        for (const target of comments) {
+          if (!idSet.has(target.id)) continue;
           if (args.status) {
             target.status = args.status;
-            if (args.status === 'sent') target.sentAt = new Date().toISOString();
-            if (args.status === 'updated') target.updatedAt = new Date().toISOString();
+            if (args.status === 'sent') target.sentAt = nowIso;
+            if (args.status === 'updated') target.updatedAt = nowIso;
+            changed = true;
           }
           if (typeof args.resolved === 'boolean') {
             target.resolved = args.resolved;
+            changed = true;
+          }
+          if (typeof args.comment === 'string' && args.comment.trim()) {
+            target.comment = args.comment.trim();
+            if (typeof args.messageText === 'string' && args.messageText.trim()) {
+              target.messageText = args.messageText;
+            }
+            changed = true;
           }
           if (args.replyText && args.replyText.trim()) {
             target.replies = [
@@ -744,12 +760,13 @@ server.registerTool(
                 id: `${Date.now()}-${Math.random().toString(36).slice(2, 6)}`,
                 author: 'You',
                 text: args.replyText.trim(),
-                createdAt: new Date().toISOString(),
+                createdAt: nowIso,
               },
             ];
+            changed = true;
           }
-          writeComments(project, comments);
         }
+        if (changed) writeComments(project, comments);
       }
     }
     return {

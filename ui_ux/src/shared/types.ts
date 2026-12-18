@@ -114,7 +114,7 @@ export interface BoardManifest {
   screens: BoardScreen[];
 }
 
-export type CommentStatus = 'queued' | 'sent' | 'updated';
+export type CommentStatus = 'draft' | 'queued' | 'sent' | 'updated';
 
 export interface PinPosition {
   xPct: number;
@@ -262,4 +262,101 @@ export function formatBoardCommentMessage(params: {
     `Screen id: ${params.screenId} · captured: ${params.capturedAt}`,
     `Fix it in the ${params.projectName} codebase following its CLAUDE.md and re-capture this screen.`,
   ].join('\n');
+}
+
+/**
+ * Formats one or more saved To Do pins into a single consolidated chat prompt.
+ * Single item uses the exact single-comment shape; multiple items are numbered cleanly
+ * with deduplicated re-capture commands at the end.
+ */
+export function formatBatchBoardCommentsMessage(params: {
+  projectId: string;
+  projectName: string;
+  items: Array<{
+    screenId: string;
+    screenName: string;
+    section?: string;
+    pin?: PinPosition;
+    target?: TargetComponentInfo;
+    comment: string;
+    capturedAt: string;
+    sourceCode?: string;
+    captureKey?: string;
+    messageText?: string;
+  }>;
+}): string {
+  const { projectId, projectName, items } = params;
+  if (items.length === 0) return '';
+  if (items.length === 1) {
+    const it = items[0];
+    return (
+      it.messageText ||
+      formatBoardCommentMessage({
+        projectId,
+        projectName,
+        screenName: it.screenName,
+        screenId: it.screenId,
+        section: it.section,
+        pin: it.pin,
+        target: it.target,
+        comment: it.comment,
+        capturedAt: it.capturedAt,
+        sourceCode: it.sourceCode,
+        captureKey: it.captureKey,
+      })
+    );
+  }
+
+  const uniqueScreens = Array.from(new Set(items.map((it) => it.screenId)));
+  const headerTag =
+    projectId === 'kashfiyotchim' ? '[Design board]' : `[Design board · ${projectName}]`;
+
+  const lines: string[] = [
+    `${headerTag} Batch update — ${items.length} to-dos across ${uniqueScreens.length} ${
+      uniqueScreens.length === 1 ? 'screen' : 'screens'
+    }`,
+    '',
+  ];
+
+  items.forEach((it, idx) => {
+    const sectionSuffix = it.section && it.section.trim() ? ` — section: ${it.section.trim()}` : '';
+    const pinSuffix = it.pin
+      ? ` (pin: x=${Math.round(it.pin.xPct)}%, y=${Math.round(it.pin.yPct)}%)`
+      : '';
+    lines.push(`${idx + 1}. ${it.screenName}${sectionSuffix}${pinSuffix}`);
+    for (const tl of summarizeTarget(it.target)) {
+      lines.push(`   ${tl}`);
+    }
+    const codePart = it.sourceCode ? ` · code: ${it.sourceCode}` : '';
+    lines.push(`   To Do: ${it.comment.trim()}`);
+    lines.push(`   Screen id: ${it.screenId}${codePart} · captured: ${it.capturedAt}`);
+    lines.push('');
+  });
+
+  if (projectId === 'kashfiyotchim') {
+    lines.push(
+      `Apply all ${items.length} fixes in the code (kashfiyotchim/user_front or admin_front), following each app's CLAUDE.md,`,
+      `uncommitted on main, no deploy. Then re-capture the updated screens:`
+    );
+    for (const sid of uniqueScreens) {
+      lines.push(`kashfiyotchim/scripts/design-board/capture.sh --screen ${sid}`);
+    }
+    lines.push(`and summarize each change in one line.`);
+  } else if (projectId === 'goal-tracker') {
+    const keys = Array.from(
+      new Set(items.map((it) => it.captureKey || it.screenId.replace(/_dark$/, '')))
+    );
+    lines.push(
+      `Apply all ${items.length} fixes in goal-tracker (under lib/simple/), following CLAUDE.md,`,
+      `uncommitted, no deploy. Then refresh the reference screenshots with:`,
+      `ONLY=${keys.join(',')} sh dev_tools/screenshots.sh`,
+      `and run ui_ux/scripts/sync-goal-tracker.mjs, then summarize each change in one line.`
+    );
+  } else {
+    lines.push(
+      `Apply all ${items.length} fixes in the ${projectName} codebase following its CLAUDE.md and re-capture the updated screens.`
+    );
+  }
+
+  return lines.join('\n');
 }
