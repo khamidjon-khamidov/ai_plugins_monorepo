@@ -430,8 +430,9 @@ export function formatImplementFeatureSectionMessage(params: {
   projectName: string;
   section: BoardFeatureSection;
   relatedTodos?: BoardCommentRecord[];
+  extraPrompt?: string;
 }): string {
-  const { projectId, projectName, section, relatedTodos = [] } = params;
+  const { projectId, projectName, section, relatedTodos = [], extraPrompt } = params;
   const headerTag =
     projectId === 'kashfiyotchim'
       ? '[Design board · Implement]'
@@ -458,6 +459,10 @@ export function formatImplementFeatureSectionMessage(params: {
       const sec = t.section ? ` [${t.section}]` : '';
       lines.push(`${i + 1}. ${t.screenName}${sec}: ${t.comment.trim()}`);
     });
+  }
+
+  if (extraPrompt && extraPrompt.trim()) {
+    lines.push('', 'Additional instructions:', extraPrompt.trim());
   }
 
   lines.push('');

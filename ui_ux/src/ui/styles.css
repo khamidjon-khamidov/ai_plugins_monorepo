@@ -2182,6 +2182,28 @@ dialog.fg-modal::backdrop {
   flex-shrink: 0;
 }
 
+.fg-modal-field {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+.fg-modal-label {
+  font-size: 11.5px;
+  font-weight: 600;
+  color: var(--fg-text-dim);
+}
+
+.fg-modal-optional {
+  font-weight: 400;
+  color: var(--fg-text-muted);
+}
+
+.fg-modal-textarea {
+  min-height: 74px;
+  resize: vertical;
+}
+
 .fg-modal-foot {
   display: flex;
   align-items: center;

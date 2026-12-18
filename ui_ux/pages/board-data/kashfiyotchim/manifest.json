@@ -1,7 +1,7 @@
 {
   "version": 2,
-  "updatedAt": "2026-12-18T01:12:25.574Z",
-  "updatedAtLocal": "2026-12-18 06:12",
+  "updatedAt": "2026-12-18T01:24:33.736Z",
+  "updatedAtLocal": "2026-12-18 06:24",
   "screens": [
     {
       "id": "m-home",
@@ -708,6 +708,46 @@
           "hasFrame": true,
           "hasPreviousFrame": false,
           "featureSectionId": "kunlik-mashg-ulotlar-profil",
+          "group": "admin",
+          "feature": "a-overview"
+        }
+      ]
+    },
+    {
+      "id": "kunlik-mashg-ulotlar-update",
+      "title": "Kunlik mashg'ulotlar Update",
+      "createdAt": "2026-12-18 06:21",
+      "updatedAt": "2026-12-18 06:24",
+      "screens": [
+        {
+          "id": "a-activities",
+          "app": "admin",
+          "name": "Admin · Kunlik mashg'ulotlar",
+          "path": "/activities",
+          "sections": [
+            "Sarlavha",
+            "Sana va holat filtri",
+            "Mashg'ulotlar ro'yxati"
+          ],
+          "detectedSections": [
+            "Kunlik mashg'ulotlar"
+          ],
+          "capturedAt": "2026-12-18 06:24",
+          "capturedEpochMs": 1797557073735,
+          "width": 390,
+          "height": 1551,
+          "parts": [
+            "a-activities.png"
+          ],
+          "hasPrevious": true,
+          "previousParts": [
+            "a-activities.png"
+          ],
+          "hasLayers": true,
+          "layerCount": 170,
+          "hasFrame": true,
+          "hasPreviousFrame": true,
+          "featureSectionId": "kunlik-mashg-ulotlar-update",
           "group": "admin",
           "feature": "a-overview"
         }

@@ -611,6 +611,7 @@ export function DesignBoardApp() {
   const [newFeatureNameDraft, setNewFeatureNameDraft] = useState('');
   const [sendingBatch, setSendingBatch] = useState(false);
   const [implementTarget, setImplementTarget] = useState<BoardFeatureSection | null>(null);
+  const [implementExtraPrompt, setImplementExtraPrompt] = useState('');
   const [implementing, setImplementing] = useState(false);
   const implementDialogRef = useRef<HTMLDialogElement | null>(null);
   const [toast, setToast] = useState<string | null>(null);
@@ -1634,6 +1635,7 @@ export function DesignBoardApp() {
       projectName,
       section,
       relatedTodos,
+      extraPrompt: implementExtraPrompt,
     });
 
     setImplementing(true);
@@ -1661,6 +1663,7 @@ export function DesignBoardApp() {
         }
         setActiveTab('all');
         setImplementTarget(null);
+        setImplementExtraPrompt('');
         showToast(`Sent implement command · "${section.title}" moved to Current`);
       } else {
         try {
@@ -1685,6 +1688,7 @@ export function DesignBoardApp() {
         });
         setActiveTab('all');
         setImplementTarget(null);
+        setImplementExtraPrompt('');
         showToast(`Implement command copied · "${section.title}" moved to Current`);
       }
     } catch {
@@ -1694,6 +1698,7 @@ export function DesignBoardApp() {
     }
   }, [
     implementTarget,
+    implementExtraPrompt,
     implementing,
     activeProject,
     manifest,
@@ -3315,6 +3320,7 @@ export function DesignBoardApp() {
         onClose={() => {
           if (implementDialogRef.current) implementDialogRef.current.returnValue = '';
           setImplementTarget(null);
+          setImplementExtraPrompt('');
         }}
       >
         {implementTarget && (
@@ -3358,6 +3364,24 @@ export function DesignBoardApp() {
                   </li>
                 ))}
               </ul>
+
+              <label className="fg-modal-field">
+                <span className="fg-modal-label">
+                  Additional instructions <span className="fg-modal-optional">(optional)</span>
+                </span>
+                <textarea
+                  className="fg-textarea fg-modal-textarea"
+                  placeholder="Add extra commands, edge cases, tests, or follow-up notes… (⌘↵ to confirm)"
+                  value={implementExtraPrompt}
+                  onChange={(e) => setImplementExtraPrompt(e.target.value)}
+                  onKeyDown={(e) => {
+                    if ((e.metaKey || e.ctrlKey) && e.key === 'Enter') {
+                      e.preventDefault();
+                      void handleConfirmImplement();
+                    }
+                  }}
+                />
+              </label>
             </div>
 
             <div className="fg-modal-foot">
