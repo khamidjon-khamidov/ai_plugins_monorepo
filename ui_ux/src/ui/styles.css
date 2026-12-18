@@ -885,56 +885,6 @@ html, body, #root {
   font-size: 12px;
 }
 
-/* Interactive Figma Before/After Wipe Slider on Artboard */
-.fg-wipe-overlay {
-  position: absolute;
-  inset: 0;
-  overflow: hidden;
-  pointer-events: none;
-}
-
-.fg-wipe-handle {
-  position: absolute;
-  top: 0;
-  bottom: 0;
-  width: 2px;
-  background: var(--fg-blue);
-  cursor: ew-resize;
-  z-index: 6;
-}
-
-.fg-wipe-knob {
-  position: absolute;
-  top: 50%;
-  left: 50%;
-  transform: translate(-50%, -50%);
-  width: 28px;
-  height: 28px;
-  border-radius: 50%;
-  background: var(--fg-blue);
-  color: #fff;
-  font-size: 12px;
-  font-weight: 700;
-  display: grid;
-  place-items: center;
-  box-shadow: 0 2px 10px rgba(0, 0, 0, 0.4);
-  border: 2px solid #fff;
-}
-
-.fg-wipe-tag {
-  position: absolute;
-  top: 10px;
-  padding: 2px 7px;
-  border-radius: 4px;
-  font-size: 10px;
-  font-weight: 700;
-  text-transform: uppercase;
-  background: rgba(0, 0, 0, 0.72);
-  color: #fff;
-  pointer-events: none;
-  z-index: 5;
-}
-
 /* ---------------- Figma Dev Mode Overlays (Hover, Select, Redlines) ---------------- */
 .fg-layer-overlay {
   position: absolute;

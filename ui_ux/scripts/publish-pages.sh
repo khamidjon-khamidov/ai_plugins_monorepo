@@ -85,18 +85,15 @@ node -e '
 
       const projDest = path.join(destRoot, p.id);
       fs.mkdirSync(path.join(projDest, "current"), { recursive: true });
-      fs.mkdirSync(path.join(projDest, "previous"), { recursive: true });
       fs.mkdirSync(path.join(projDest, "layers"), { recursive: true });
       fs.mkdirSync(path.join(projDest, "frames"), { recursive: true });
-      fs.mkdirSync(path.join(projDest, "frames-previous"), { recursive: true });
       fs.writeFileSync(path.join(projDest, "manifest.json"), JSON.stringify(m, null, 2) + "\n", "utf8");
 
-      for (const sub of ["current", "previous"]) {
-        const srcSub = path.join(boardDir, sub);
-        if (!fs.existsSync(srcSub)) continue;
-        for (const f of fs.readdirSync(srcSub)) {
+      const srcCurrent = path.join(boardDir, "current");
+      if (fs.existsSync(srcCurrent)) {
+        for (const f of fs.readdirSync(srcCurrent)) {
           if (f.endsWith(".png")) {
-            fs.copyFileSync(path.join(srcSub, f), path.join(projDest, sub, f));
+            fs.copyFileSync(path.join(srcCurrent, f), path.join(projDest, "current", f));
           }
         }
       }
@@ -111,13 +108,12 @@ node -e '
         }
       }
       let frameFiles = 0;
-      for (const fsub of ["frames", "frames-previous"]) {
-        const srcFrames = path.join(boardDir, fsub);
-        if (!fs.existsSync(srcFrames)) continue;
+      const srcFrames = path.join(boardDir, "frames");
+      if (fs.existsSync(srcFrames)) {
         for (const f of fs.readdirSync(srcFrames)) {
           if (f.endsWith(".json") || f.endsWith(".css")) {
-            fs.copyFileSync(path.join(srcFrames, f), path.join(projDest, fsub, f));
-            if (fsub === "frames" && f.endsWith(".json")) frameFiles++;
+            fs.copyFileSync(path.join(srcFrames, f), path.join(projDest, "frames", f));
+            if (f.endsWith(".json")) frameFiles++;
           }
         }
       }

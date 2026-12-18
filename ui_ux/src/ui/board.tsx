@@ -26,7 +26,6 @@ declare global {
 }
 
 type ToolMode = 'select' | 'hand' | 'comment';
-type CompareMode = 'current' | 'previous' | 'wipe';
 type CommentFilter = 'open' | 'resolved' | 'all';
 type ThemeFilter = 'all' | 'light' | 'dark';
 type RightPanelTab = 'screens' | 'comments';
@@ -476,11 +475,6 @@ export function DesignBoardApp() {
   const [panning, setPanning] = useState(false);
   const panOriginRef = useRef<{ x: number; y: number; camX: number; camY: number } | null>(null);
   const [selectedScreenId, setSelectedScreenId] = useState<string | null>(null);
-
-  // Before/After compare & wipe slider per screen
-  const [compareMode, setCompareMode] = useState<Record<string, CompareMode>>({});
-  const [wipePct, setWipePct] = useState<Record<string, number>>({});
-  const draggingWipeRef = useRef<{ screenId: string; rectLeft: number; rectW: number } | null>(null);
 
   // Figma Pin Commenting state
   const [draftPin, setDraftPin] = useState<DraftPin | null>(null);
@@ -1024,12 +1018,6 @@ export function DesignBoardApp() {
   );
 
   const handleViewportPointerMove = useCallback((e: React.PointerEvent) => {
-    if (draggingWipeRef.current) {
-      const { screenId, rectLeft, rectW } = draggingWipeRef.current;
-      const pct = Math.max(2, Math.min(98, ((e.clientX - rectLeft) / rectW) * 100));
-      setWipePct((prev) => ({ ...prev, [screenId]: pct }));
-      return;
-    }
     if (!panOriginRef.current) return;
     const dx = e.clientX - panOriginRef.current.x;
     const dy = e.clientY - panOriginRef.current.y;
@@ -1043,13 +1031,12 @@ export function DesignBoardApp() {
   const handleViewportPointerUp = useCallback(() => {
     setPanning(false);
     panOriginRef.current = null;
-    draggingWipeRef.current = null;
   }, []);
 
   const handleArtboardClick = useCallback(
     async (frame: CanvasFrameLayout, e: React.MouseEvent<HTMLDivElement>) => {
       if (spaceDown || tool === 'hand') return;
-      if ((e.target as HTMLElement).closest('.fg-pin, .fg-wipe-handle')) return;
+      if ((e.target as HTMLElement).closest('.fg-pin')) return;
 
       const s = frame.screen;
       setSelectedScreenId(s.id);
@@ -1587,9 +1574,6 @@ export function DesignBoardApp() {
                   const s = frame.screen;
                   const isSel = selectedScreenId === s.id;
                   const isUpd = updatedIds.has(s.id);
-                  const mode: CompareMode = compareMode[s.id] || 'current';
-                  const split = wipePct[s.id] ?? 50;
-                  const hasPrev = Boolean(s.hasPrevious || s.hasPreviousFrame);
 
                   const framePins = comments.filter(
                     (c) =>
@@ -1619,31 +1603,6 @@ export function DesignBoardApp() {
                         </button>
 
                         <div className="fg-artboard-toolbar">
-                          {hasPrev && (
-                            <>
-                              <button
-                                type="button"
-                                aria-pressed={mode === 'current'}
-                                onClick={() => setCompareMode((p) => ({ ...p, [s.id]: 'current' }))}
-                              >
-                                After
-                              </button>
-                              <button
-                                type="button"
-                                aria-pressed={mode === 'previous'}
-                                onClick={() => setCompareMode((p) => ({ ...p, [s.id]: 'previous' }))}
-                              >
-                                Before
-                              </button>
-                              <button
-                                type="button"
-                                aria-pressed={mode === 'wipe'}
-                                onClick={() => setCompareMode((p) => ({ ...p, [s.id]: 'wipe' }))}
-                              >
-                                Wipe
-                              </button>
-                            </>
-                          )}
                           <button
                             type="button"
                             title="Add to-do pin on this screen"
@@ -1671,57 +1630,14 @@ export function DesignBoardApp() {
                         onClick={(e) => void handleArtboardClick(frame, e)}
                         onDoubleClick={() => tool === 'select' && focusFrame(s.id, 0.9)}
                       >
-                        {mode === 'wipe' && hasPrev ? (
-                          <>
-                            <ArtboardContent
-                              projectId={activeProjectId}
-                              screen={s}
-                              version="current"
-                              staticMode={staticMode}
-                              loadImage={loadImage}
-                              loadFrame={loadFrame}
-                            />
-                            <div
-                              className="fg-wipe-overlay"
-                              style={{ clipPath: `inset(0 ${100 - split}% 0 0)` }}
-                            >
-                              <ArtboardContent
-                                projectId={activeProjectId}
-                                screen={s}
-                                version="previous"
-                                staticMode={staticMode}
-                                loadImage={loadImage}
-                                loadFrame={loadFrame}
-                              />
-                            </div>
-                            <span className="fg-wipe-tag" style={{ left: 10 }}>Before</span>
-                            <span className="fg-wipe-tag" style={{ right: 10 }}>After</span>
-                            <div
-                              className="fg-wipe-handle"
-                              style={{ left: `${split}%` }}
-                              onPointerDown={(e) => {
-                                e.stopPropagation();
-                                const rect = (e.currentTarget.parentElement as HTMLElement).getBoundingClientRect();
-                                draggingWipeRef.current = {
-                                  screenId: s.id,
-                                  rectLeft: rect.left,
-                                  rectW: rect.width,
-                                };
-                              }}
-                            >
-                              <div className="fg-wipe-knob">↔</div>
-                            </div>
-                          </>
-                        ) : (
-                          <ArtboardContent
-                            projectId={activeProjectId}
-                            screen={s}
-                            version={mode === 'previous' && hasPrev ? 'previous' : 'current'}
-                            staticMode={staticMode}
-                            loadImage={loadImage}
-                            loadFrame={loadFrame}
-                          />
-                        )}
+                        <ArtboardContent
+                          projectId={activeProjectId}
+                          screen={s}
+                          version="current"
+                          staticMode={staticMode}
+                          loadImage={loadImage}
+                          loadFrame={loadFrame}
+                        />
 
                         {/* Rendered Figma Comment Pins */}
                         {framePins.map((rec) => {
