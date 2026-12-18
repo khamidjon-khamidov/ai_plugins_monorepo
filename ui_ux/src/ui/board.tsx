@@ -302,6 +302,174 @@ function computeCanvasLayout(
   };
 }
 
+interface ScreenFrameDocument {
+  version: number;
+  screenId: string;
+  capturedAt: string;
+  width: number;
+  height: number;
+  globalCss?: string;
+  shadowCss?: string;
+  styleRef?: string;
+  globalRef?: string;
+  htmlClass?: string;
+  htmlStyle?: string;
+  bodyClass?: string;
+  bodyStyle?: string;
+  bodyHtml: string;
+}
+
+const injectedGlobalCss = new Set<string>();
+const sharedCssPromiseCache = new Map<string, Promise<string>>();
+
+function ensureGlobalCss(css?: string): void {
+  if (!css || !css.trim() || typeof document === 'undefined') return;
+  const key = `${css.length}:${css.slice(0, 80)}`;
+  if (injectedGlobalCss.has(key)) return;
+  injectedGlobalCss.add(key);
+  const style = document.createElement('style');
+  style.setAttribute('data-db-global', 'true');
+  style.textContent = css;
+  document.head.appendChild(style);
+}
+
+interface ShadowDomFrameProps {
+  projectId: string;
+  screen: BoardScreen;
+  version: 'current' | 'previous';
+  staticMode: boolean;
+  loadFrame: (
+    projectId: string,
+    screenId: string,
+    version: 'current' | 'previous',
+    cacheBust: string
+  ) => Promise<ScreenFrameDocument | null>;
+}
+
+function ShadowDomFrame({ projectId, screen, version, staticMode, loadFrame }: ShadowDomFrameProps) {
+  const hostRef = useRef<HTMLDivElement | null>(null);
+  const [frameDoc, setFrameDoc] = useState<ScreenFrameDocument | null>(null);
+  const cacheBust = screen.capturedAt || '1';
+
+  useEffect(() => {
+    let cancelled = false;
+    (async () => {
+      const doc = await loadFrame(projectId, screen.id, version, cacheBust);
+      if (!cancelled) setFrameDoc(doc);
+    })();
+    return () => {
+      cancelled = true;
+    };
+  }, [projectId, screen.id, version, cacheBust, staticMode, loadFrame]);
+
+  useEffect(() => {
+    const host = hostRef.current;
+    if (!host || !frameDoc) return;
+    ensureGlobalCss(frameDoc.globalCss);
+    const shadow = host.shadowRoot || host.attachShadow({ mode: 'open' });
+    shadow.innerHTML = '';
+
+    const style = document.createElement('style');
+    style.textContent = `
+      :host {
+        all: initial;
+        display: block;
+        width: ${frameDoc.width}px;
+        height: ${frameDoc.height}px;
+        position: relative;
+        overflow: hidden;
+        contain: layout style;
+      }
+      .db-shadow-root {
+        width: ${frameDoc.width}px;
+        height: ${frameDoc.height}px;
+        position: relative;
+        overflow: hidden;
+        transform: translateZ(0);
+      }
+      .db-shadow-body {
+        width: ${frameDoc.width}px;
+        min-height: ${frameDoc.height}px;
+        position: relative;
+        margin: 0;
+        pointer-events: none;
+      }
+      *, *::before, *::after {
+        animation: none !important;
+        transition: none !important;
+      }
+      ${frameDoc.shadowCss}
+    `;
+    shadow.appendChild(style);
+
+    const rootDiv = document.createElement('div');
+    rootDiv.className = `db-shadow-root ${frameDoc.htmlClass || ''}`.trim();
+    if (frameDoc.htmlStyle) rootDiv.setAttribute('style', frameDoc.htmlStyle);
+
+    const bodyDiv = document.createElement('div');
+    bodyDiv.className = `db-shadow-body ${frameDoc.bodyClass || ''}`.trim();
+    if (frameDoc.bodyStyle) bodyDiv.setAttribute('style', frameDoc.bodyStyle);
+    bodyDiv.innerHTML = frameDoc.bodyHtml;
+
+    rootDiv.appendChild(bodyDiv);
+    shadow.appendChild(rootDiv);
+  }, [frameDoc]);
+
+  const h = frameDoc?.height || screen.height || 844;
+  return (
+    <div
+      ref={hostRef}
+      className="fg-shadow-host"
+      style={{ width: ARTBOARD_DISPLAY_W, height: h }}
+    >
+      {!frameDoc && (
+        <div className="fg-artboard-placeholder" style={{ height: h }}>
+          Komponentlar yuklanmoqda…
+        </div>
+      )}
+    </div>
+  );
+}
+
+interface ArtboardContentProps {
+  projectId: string;
+  screen: BoardScreen;
+  version: 'current' | 'previous';
+  staticMode: boolean;
+  loadImage: (projectId: string, version: 'current' | 'previous', part: string, cacheBust: string) => Promise<string | null>;
+  loadFrame: (
+    projectId: string,
+    screenId: string,
+    version: 'current' | 'previous',
+    cacheBust: string
+  ) => Promise<ScreenFrameDocument | null>;
+}
+
+function ArtboardContent({ projectId, screen, version, staticMode, loadImage, loadFrame }: ArtboardContentProps) {
+  const useDom =
+    version === 'previous' ? Boolean(screen.hasPreviousFrame) : Boolean(screen.hasFrame);
+  if (useDom) {
+    return (
+      <ShadowDomFrame
+        projectId={projectId}
+        screen={screen}
+        version={version}
+        staticMode={staticMode}
+        loadFrame={loadFrame}
+      />
+    );
+  }
+  return (
+    <ArtboardImages
+      projectId={projectId}
+      screen={screen}
+      version={version}
+      staticMode={staticMode}
+      loadImage={loadImage}
+    />
+  );
+}
+
 interface ArtboardImagesProps {
   projectId: string;
   screen: BoardScreen;
@@ -366,6 +534,7 @@ export function DesignBoardApp() {
   const mcpAppRef = useRef<App | null>(null);
   const viewportRef = useRef<HTMLDivElement | null>(null);
   const imageCacheRef = useRef<Map<string, string>>(new Map());
+  const frameCacheRef = useRef<Map<string, ScreenFrameDocument>>(new Map());
   const layerPendingRef = useRef<Set<string>>(new Set());
   const sendingRef = useRef(false);
   const queueRef = useRef<BoardCommentRecord[]>([]);
@@ -483,6 +652,11 @@ export function DesignBoardApp() {
                 imageCacheRef.current.delete(key);
               }
             }
+            for (const key of [...frameCacheRef.current.keys()]) {
+              if (key.includes(`:${s.id}:`)) {
+                frameCacheRef.current.delete(key);
+              }
+            }
             const layerKey = `${next.projectId}:${s.id}`;
             setLayersByKey((prev) => {
               const copy = { ...prev };
@@ -551,7 +725,84 @@ export function DesignBoardApp() {
     [staticMode, applyProjectPayload]
   );
 
-  // Lazy image loader for MCP App mode
+  // Lazy real HTML/CSS/SVG DOM frame loader with deduplicated shared stylesheet cache
+  const loadFrameCss = useCallback(
+    async (projectId: string, file: string): Promise<string> => {
+      const key = `${projectId}:${file}`;
+      const existing = sharedCssPromiseCache.get(key);
+      if (existing) return existing;
+      const promise = (async () => {
+        try {
+          if (staticMode) {
+            const base = getDataBase();
+            const res = await fetch(`${base}/${encodeURIComponent(projectId)}/frames/${encodeURIComponent(file)}`);
+            return res.ok ? await res.text() : '';
+          }
+          const app = mcpAppRef.current;
+          if (!app) return '';
+          const res = await app.callServerTool({
+            name: 'app_get_frame_css',
+            arguments: { projectId, file },
+          });
+          return String((res?.structuredContent as any)?.css || '');
+        } catch {
+          return '';
+        }
+      })();
+      sharedCssPromiseCache.set(key, promise);
+      return promise;
+    },
+    [staticMode]
+  );
+
+  const loadFrame = useCallback(
+    async (
+      projectId: string,
+      screenId: string,
+      version: 'current' | 'previous',
+      cacheBust: string
+    ): Promise<ScreenFrameDocument | null> => {
+      const key = `${projectId}:${screenId}:${version}:${cacheBust}`;
+      const hit = frameCacheRef.current.get(key);
+      if (hit) return hit;
+
+      try {
+        let doc: ScreenFrameDocument | null = null;
+        if (staticMode) {
+          const base = getDataBase();
+          const folder = version === 'previous' ? 'frames-previous' : 'frames';
+          const res = await fetch(
+            `${base}/${encodeURIComponent(projectId)}/${folder}/${encodeURIComponent(screenId)}.json?v=${encodeURIComponent(cacheBust)}`
+          );
+          if (res.ok) doc = (await res.json()) as ScreenFrameDocument;
+        } else {
+          const app = mcpAppRef.current;
+          if (app) {
+            const res = await app.callServerTool({
+              name: 'app_get_screen_frame',
+              arguments: { projectId, screenId, version },
+            });
+            doc = ((res?.structuredContent as any)?.frame as ScreenFrameDocument | null) || null;
+          }
+        }
+        if (!doc) return null;
+
+        // Hydrate deduplicated stylesheet & font refs (fetched once per app!)
+        const [sCss, gCss] = await Promise.all([
+          doc.shadowCss !== undefined ? Promise.resolve(doc.shadowCss) : doc.styleRef ? loadFrameCss(projectId, doc.styleRef) : Promise.resolve(''),
+          doc.globalCss !== undefined ? Promise.resolve(doc.globalCss) : doc.globalRef ? loadFrameCss(projectId, doc.globalRef) : Promise.resolve(''),
+        ]);
+        const hydrated: ScreenFrameDocument = { ...doc, shadowCss: sCss, globalCss: gCss };
+        frameCacheRef.current.set(key, hydrated);
+        return hydrated;
+      } catch {
+        return null;
+      }
+    },
+    [staticMode, loadFrameCss]
+  );
+
+  // Lazy image loader for MCP App mode (Flutter / fallback)
   const loadImage = useCallback(
     async (
       projectId: string,
@@ -1424,7 +1675,13 @@ export function DesignBoardApp() {
         <div className="fg-topbar-center">
           <span className="fg-pill">{activeProject?.platform || 'Design Board'}</span>
           <span className="fg-pill fg-pill-blue">
-            {allScreens.some((s) => s.hasLayers) ? '❖ Dev Mode · Inspect' : staticMode ? 'Ochiq ko‘rish' : 'Jonli · 3s'}
+            {allScreens.some((s) => s.hasFrame)
+              ? '❖ Live DOM · Vector'
+              : allScreens.some((s) => s.hasLayers)
+                ? '❖ Dev Mode · Inspect'
+                : staticMode
+                  ? 'Ochiq ko‘rish'
+                  : 'Jonli · 3s'}
           </span>
           {manifest?.updatedAtLocal && <span className="fg-pill">{manifest.updatedAtLocal}</span>}
         </div>
@@ -1808,25 +2065,27 @@ export function DesignBoardApp() {
                         onMouseLeave={() => setHoveredLayer((p) => (p?.screenId === s.id ? null : p))}
                         onClick={(e) => handleArtboardClick(frame, e)}
                       >
-                        {mode === 'wipe' && s.hasPrevious ? (
+                        {mode === 'wipe' && (s.hasPrevious || s.hasPreviousFrame) ? (
                           <>
-                            <ArtboardImages
+                            <ArtboardContent
                               projectId={activeProjectId}
                               screen={s}
                               version="current"
                               staticMode={staticMode}
                               loadImage={loadImage}
+                              loadFrame={loadFrame}
                             />
                             <div
                               className="fg-wipe-overlay"
                               style={{ clipPath: `inset(0 ${100 - split}% 0 0)` }}
                             >
-                              <ArtboardImages
+                              <ArtboardContent
                                 projectId={activeProjectId}
                                 screen={s}
                                 version="previous"
                                 staticMode={staticMode}
                                 loadImage={loadImage}
+                                loadFrame={loadFrame}
                               />
                             </div>
                             <span className="fg-wipe-tag" style={{ left: 10 }}>Oldin</span>
@@ -1848,12 +2107,13 @@ export function DesignBoardApp() {
                             </div>
                           </>
                         ) : (
-                          <ArtboardImages
+                          <ArtboardContent
                             projectId={activeProjectId}
                             screen={s}
-                            version={mode === 'previous' && s.hasPrevious ? 'previous' : 'current'}
+                            version={mode === 'previous' && (s.hasPrevious || s.hasPreviousFrame) ? 'previous' : 'current'}
                             staticMode={staticMode}
                             loadImage={loadImage}
+                            loadFrame={loadFrame}
                           />
                         )}
 

@@ -85,6 +85,8 @@ node -e '
       fs.mkdirSync(path.join(projDest, "current"), { recursive: true });
       fs.mkdirSync(path.join(projDest, "previous"), { recursive: true });
       fs.mkdirSync(path.join(projDest, "layers"), { recursive: true });
+      fs.mkdirSync(path.join(projDest, "frames"), { recursive: true });
+      fs.mkdirSync(path.join(projDest, "frames-previous"), { recursive: true });
       fs.writeFileSync(path.join(projDest, "manifest.json"), JSON.stringify(m, null, 2) + "\n", "utf8");
 
       for (const sub of ["current", "previous"]) {
@@ -106,7 +108,18 @@ node -e '
           }
         }
       }
-      console.log(`[publish-pages] Synced ${p.name}: ${screenCount} screens, ${layerFiles} layer trees`);
+      let frameFiles = 0;
+      for (const fsub of ["frames", "frames-previous"]) {
+        const srcFrames = path.join(boardDir, fsub);
+        if (!fs.existsSync(srcFrames)) continue;
+        for (const f of fs.readdirSync(srcFrames)) {
+          if (f.endsWith(".json") || f.endsWith(".css")) {
+            fs.copyFileSync(path.join(srcFrames, f), path.join(projDest, fsub, f));
+            if (fsub === "frames" && f.endsWith(".json")) frameFiles++;
+          }
+        }
+      }
+      console.log(`[publish-pages] Synced ${p.name}: ${screenCount} screens, ${layerFiles} layers, ${frameFiles} real DOM frames`);
     }
 
     catalogProjects.push({

@@ -15,6 +15,7 @@
  */
 
 import { spawn } from 'node:child_process';
+import crypto from 'node:crypto';
 import fs from 'node:fs';
 import os from 'node:os';
 import path from 'node:path';
@@ -224,6 +225,168 @@ const DISABLE_ANIMATIONS_JS = `
   \`;
   (document.head || document.documentElement).appendChild(style);
 })();
+`;
+
+const SERIALIZE_FRAME_JS = `
+(async (totalWidth, totalHeight) => {
+  const assetCache = new Map();
+
+  async function toDataUrl(url) {
+    if (!url || url.startsWith('data:') || url.startsWith('blob:') || url.startsWith('#')) return url;
+    if (assetCache.has(url)) return assetCache.get(url);
+    try {
+      const abs = new URL(url, location.href).href;
+      if (!abs.startsWith('http://127.0.0.1') && !abs.startsWith('http://localhost') && !abs.startsWith('https://')) {
+        return url;
+      }
+      const res = await fetch(abs);
+      if (!res.ok) return url;
+      const blob = await res.blob();
+      if (blob.size > 1_500_000) return url;
+      const dataUrl = await new Promise((resolve, reject) => {
+        const reader = new FileReader();
+        reader.onload = () => resolve(String(reader.result));
+        reader.onerror = reject;
+        reader.readAsDataURL(blob);
+      });
+      assetCache.set(url, dataUrl);
+      return dataUrl;
+    } catch {
+      return url;
+    }
+  }
+
+  // 1. Collect all CSS rules (Tailwind v4, custom styles, inline styles)
+  let rawCssParts = [];
+  for (const sheet of [...document.styleSheets]) {
+    try {
+      const rules = [...sheet.cssRules].map((r) => r.cssText).join('\\n');
+      if (rules) rawCssParts.push(rules);
+    } catch {
+      if (sheet.href) {
+        try {
+          const r = await fetch(sheet.href);
+          if (r.ok) rawCssParts.push(await r.text());
+        } catch {}
+      }
+    }
+  }
+  let fullCss = rawCssParts.join('\\n');
+
+  // Inline local url(...) references in CSS (images/SVGs/fonts)
+  const urlMatches = [...fullCss.matchAll(/url\\((['"]?)([^)'"]+)\\1\\)/g)];
+  const uniqueUrls = [...new Set(urlMatches.map((m) => m[2]).filter((u) => u && !u.startsWith('data:') && !u.startsWith('#')))];
+  for (const u of uniqueUrls) {
+    const inlined = await toDataUrl(u);
+    if (inlined !== u) {
+      fullCss = fullCss.split(u).join(inlined);
+    }
+  }
+
+  // Extract @property / @font-face rules that Chromium requires at document scope for Shadow DOM
+  const globalRules = [];
+  fullCss = fullCss.replace(/@(font-face|property)[^{]*\\{[^}]*\\}/g, (match) => {
+    globalRules.push(match);
+    return match;
+  });
+
+  // Rewrite :root / html / body selectors so everything matches inside Shadow DOM
+  const shadowCss = fullCss
+    .replace(/:root\\b/g, ':host, .db-shadow-root')
+    .replace(/(^|[},\\s])html\\b(?![-_a-zA-Z0-9])/g, '$1.db-shadow-root')
+    .replace(/(^|[},\\s])body\\b(?![-_a-zA-Z0-9])/g, '$1.db-shadow-body');
+
+  // 2. Clone live body DOM cleanly (preserving input values, canvases, and inlined images)
+  const bodyClone = document.body.cloneNode(true);
+  for (const bad of bodyClone.querySelectorAll('script, noscript, link[rel="modulepreload"]')) {
+    bad.remove();
+  }
+
+  // Sync live form values into cloned attributes
+  const origInputs = document.body.querySelectorAll('input, textarea, select');
+  const cloneInputs = bodyClone.querySelectorAll('input, textarea, select');
+  for (let i = 0; i < origInputs.length && i < cloneInputs.length; i++) {
+    const o = origInputs[i];
+    const c = cloneInputs[i];
+    if (o.tagName === 'TEXTAREA') {
+      c.textContent = o.value || '';
+    } else if (o.tagName === 'INPUT') {
+      if (o.type === 'checkbox' || o.type === 'radio') {
+        if (o.checked) c.setAttribute('checked', '');
+        else c.removeAttribute('checked');
+      } else {
+        c.setAttribute('value', o.value || '');
+      }
+    } else if (o.tagName === 'SELECT') {
+      const opts = c.querySelectorAll('option');
+      for (const opt of opts) {
+        if (opt.value === o.value) opt.setAttribute('selected', '');
+        else opt.removeAttribute('selected');
+      }
+    }
+  }
+
+  // Convert any <canvas> to data-url <img>
+  const origCanvases = document.body.querySelectorAll('canvas');
+  const cloneCanvases = bodyClone.querySelectorAll('canvas');
+  for (let i = 0; i < origCanvases.length && i < cloneCanvases.length; i++) {
+    try {
+      const img = document.createElement('img');
+      img.src = origCanvases[i].toDataURL('image/png');
+      img.className = cloneCanvases[i].className;
+      img.style.cssText = cloneCanvases[i].style.cssText;
+      cloneCanvases[i].replaceWith(img);
+    } catch {}
+  }
+
+  // Inline all <img> sources as data URLs
+  const imgs = [...bodyClone.querySelectorAll('img')];
+  for (const img of imgs) {
+    const src = img.getAttribute('src');
+    if (src && !src.startsWith('data:')) {
+      const inlined = await toDataUrl(src);
+      img.setAttribute('src', inlined);
+    }
+    img.removeAttribute('srcset');
+    img.removeAttribute('loading');
+  }
+
+  // Inline SVG <image href="...">
+  const svgImgs = [...bodyClone.querySelectorAll('image')];
+  for (const si of svgImgs) {
+    const href = si.getAttribute('href') || si.getAttribute('xlink:href');
+    if (href && !href.startsWith('data:')) {
+      const inlined = await toDataUrl(href);
+      si.setAttribute('href', inlined);
+    }
+  }
+
+  // Capture html & body inline styles + computed background so theme tokens match 1:1
+  const htmlStyle = document.documentElement.getAttribute('style') || '';
+  const htmlClass = document.documentElement.className || '';
+  const bodyStyle = document.body.getAttribute('style') || '';
+  const bodyClass = document.body.className || '';
+  const bodyBg = getComputedStyle(document.body).backgroundColor || '';
+  const bodyColor = getComputedStyle(document.body).color || '';
+  const bodyFont = getComputedStyle(document.body).fontFamily || '';
+
+  return {
+    width: totalWidth,
+    height: totalHeight,
+    globalCss: globalRules.join('\\n'),
+    shadowCss,
+    htmlClass,
+    htmlStyle,
+    bodyClass,
+    bodyStyle: [
+      bodyStyle,
+      bodyBg ? 'background-color:' + bodyBg : '',
+      bodyColor ? 'color:' + bodyColor : '',
+      bodyFont ? 'font-family:' + bodyFont : '',
+    ].filter(Boolean).join(';'),
+    bodyHtml: bodyClone.innerHTML,
+  };
+})
 `;
 
 const EXTRACT_LAYERS_JS = `
@@ -661,6 +824,64 @@ async function captureScreen(cdp, screen, opts) {
       console.error(`  warning: layer extraction failed for ${screen.id}:`, err?.message || err);
     }
 
+    // Serialize real self-contained HTML/CSS/SVG DOM frame (for Shadow DOM rendering — zero PNGs!)
+    let hasFrame = false;
+    let hasPreviousFrame = false;
+    try {
+      const frameEval = await cdp.send('Runtime.evaluate', {
+        expression: `(${SERIALIZE_FRAME_JS})(${width}, ${totalHeight})`,
+        awaitPromise: true,
+        returnByValue: true,
+      }, sessionId);
+      const fv = frameEval.result?.value;
+      if (fv && fv.bodyHtml) {
+        const curFramePath = path.join(opts.framesDir, `${screen.id}.json`);
+        const prevFramePath = path.join(opts.framesPrevDir, `${screen.id}.json`);
+        if (fs.existsSync(curFramePath)) {
+          fs.copyFileSync(curFramePath, prevFramePath);
+        }
+        hasPreviousFrame = fs.existsSync(prevFramePath);
+
+        // Deduplicate shared CSS & fonts into content-hashed files (10-20x smaller!)
+        const cleanShadowCss = (fv.shadowCss || '').replace(/@font-face[^{]*\{[^}]*\}/g, '');
+        const styleHash = crypto.createHash('sha1').update(cleanShadowCss).digest('hex').slice(0, 10);
+        const styleRef = `_style-${styleHash}.css`;
+        const stylePath = path.join(opts.framesDir, styleRef);
+        if (!fs.existsSync(stylePath)) {
+          fs.writeFileSync(stylePath, cleanShadowCss, 'utf8');
+        }
+
+        let globalRef;
+        if (fv.globalCss && fv.globalCss.trim()) {
+          const gHash = crypto.createHash('sha1').update(fv.globalCss).digest('hex').slice(0, 10);
+          globalRef = `_global-${gHash}.css`;
+          const globalPath = path.join(opts.framesDir, globalRef);
+          if (!fs.existsSync(globalPath)) {
+            fs.writeFileSync(globalPath, fv.globalCss, 'utf8');
+          }
+        }
+
+        const frameDoc = {
+          version: 1,
+          screenId: screen.id,
+          capturedAt: formatTashkentTimestamp(new Date()),
+          width: fv.width,
+          height: fv.height,
+          styleRef,
+          ...(globalRef ? { globalRef } : {}),
+          htmlClass: fv.htmlClass,
+          htmlStyle: fv.htmlStyle,
+          bodyClass: fv.bodyClass,
+          bodyStyle: fv.bodyStyle,
+          bodyHtml: fv.bodyHtml,
+        };
+        fs.writeFileSync(curFramePath, JSON.stringify(frameDoc), 'utf8');
+        hasFrame = true;
+      }
+    } catch (err) {
+      console.error(`  warning: frame serialization failed for ${screen.id}:`, err?.message || err);
+    }
+
     // Rotate any existing current PNG(s) to previous/
     const previousParts = rotateToPrevious(opts.currentDir, opts.previousDir, screen.id);
 
@@ -716,6 +937,8 @@ async function captureScreen(cdp, screen, opts) {
       previousParts,
       hasLayers,
       layerCount,
+      hasFrame,
+      hasPreviousFrame,
     };
   } finally {
     if (offFetch) offFetch();
@@ -734,9 +957,13 @@ async function main() {
   const currentDir = path.join(outDir, 'current');
   const previousDir = path.join(outDir, 'previous');
   const layersDir = path.join(outDir, 'layers');
+  const framesDir = path.join(outDir, 'frames');
+  const framesPrevDir = path.join(outDir, 'frames-previous');
   fs.mkdirSync(currentDir, { recursive: true });
   fs.mkdirSync(previousDir, { recursive: true });
   fs.mkdirSync(layersDir, { recursive: true });
+  fs.mkdirSync(framesDir, { recursive: true });
+  fs.mkdirSync(framesPrevDir, { recursive: true });
 
   const config = JSON.parse(fs.readFileSync(args.screensFile, 'utf8'));
   const viewport = config.viewport || { width: 390, height: 844, deviceScaleFactor: 1, maxSliceHeight: 4096 };
@@ -772,11 +999,13 @@ async function main() {
         currentDir,
         previousDir,
         layersDir,
+        framesDir,
+        framesPrevDir,
         runningChallenge: args.runningChallenge,
         detailUser: args.detailUser,
       });
       capturedById.set(screen.id, result);
-      console.log(`ok (${result.width}x${result.height}, ${result.parts.length} part${result.parts.length > 1 ? 's' : ''}, ${result.layerCount || 0} layers)`);
+      console.log(`ok (${result.width}x${result.height}, ${result.layerCount || 0} layers, dom=${result.hasFrame ? 'yes' : 'no'})`);
     }
 
     // Merge into manifest.json atomically, preserving order from screens.json

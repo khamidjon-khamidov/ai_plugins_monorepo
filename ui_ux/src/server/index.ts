@@ -551,6 +551,91 @@ server.registerTool(
   }
 );
 
+// 5c. App-only tool: load real self-contained HTML/CSS/SVG DOM frame (zero PNGs!)
+server.registerTool(
+  'app_get_screen_frame',
+  {
+    title: 'Load Real HTML/CSS/SVG Screen Frame',
+    description: 'Reads frames/<screenId>.json (or frames-previous/<screenId>.json) for Shadow DOM vector rendering.',
+    inputSchema: {
+      projectId: z.string().optional(),
+      screenId: z.string(),
+      version: z.enum(['current', 'previous']).optional(),
+    },
+    _meta: {
+      ui: { visibility: ['app'] },
+    } as Record<string, unknown>,
+  },
+  async (args) => {
+    if (!/^[a-z0-9][a-z0-9_-]*$/i.test(args.screenId)) {
+      return {
+        isError: true,
+        content: [{ type: 'text' as const, text: 'Invalid screenId' }],
+      };
+    }
+    const project = getProjectConfig(args.projectId);
+    const folder = args.version === 'previous' ? 'frames-previous' : 'frames';
+    const framePath = path.join(getBoardDir(project), folder, `${args.screenId}.json`);
+    if (!fs.existsSync(framePath)) {
+      return {
+        content: [{ type: 'text' as const, text: 'no frame' }],
+        structuredContent: { projectId: project.id, screenId: args.screenId, frame: null },
+      };
+    }
+    try {
+      const frame = JSON.parse(fs.readFileSync(framePath, 'utf8'));
+      return {
+        content: [{ type: 'text' as const, text: `${args.screenId} real DOM frame loaded` }],
+        structuredContent: { projectId: project.id, screenId: args.screenId, frame },
+      };
+    } catch {
+      return {
+        content: [{ type: 'text' as const, text: 'invalid frame json' }],
+        structuredContent: { projectId: project.id, screenId: args.screenId, frame: null },
+      };
+    }
+  }
+);
+
+// 5d. App-only tool: load shared CSS asset for real DOM frames (cached once per app)
+server.registerTool(
+  'app_get_frame_css',
+  {
+    title: 'Load Shared Frame Stylesheet',
+    description: 'Reads a deduplicated _style-*.css or _global-*.css file from frames/.',
+    inputSchema: {
+      projectId: z.string().optional(),
+      file: z.string(),
+    },
+    _meta: {
+      ui: { visibility: ['app'] },
+    } as Record<string, unknown>,
+  },
+  async (args) => {
+    if (!/^_(style|global)-[a-f0-9]+\.css$/i.test(args.file)) {
+      return {
+        isError: true,
+        content: [{ type: 'text' as const, text: 'Invalid stylesheet ref' }],
+      };
+    }
+    const project = getProjectConfig(args.projectId);
+    const cssPath = path.join(getBoardDir(project), 'frames', args.file);
+    if (!fs.existsSync(cssPath)) {
+      return {
+        content: [{ type: 'text' as const, text: 'missing' }],
+        structuredContent: { css: '' },
+      };
+    }
+    const css = fs.readFileSync(cssPath, 'utf8');
+    // Keep under 900KB for Antigravity CallToolResult safety (skip giant embedded font binaries over MCP if >850KB)
+    const safeCss = css.length > 850_000 ? css.replace(/@font-face[^{]*\{[^}]*\}/g, '') : css;
+    return {
+      content: [{ type: 'text' as const, text: `${args.file} (${safeCss.length} bytes)` }],
+      structuredContent: { css: safeCss },
+    };
+  }
+);
+
 // 6. App-only tool: save / upsert a pin comment
 server.registerTool(
   'app_save_comment',

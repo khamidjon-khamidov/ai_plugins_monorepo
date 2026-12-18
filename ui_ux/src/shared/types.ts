@@ -86,6 +86,9 @@ export interface BoardScreen {
   previousParts?: string[];
   hasLayers?: boolean;
   layerCount?: number;
+  /** True when a real self-contained HTML/CSS/SVG DOM frame is available (rendered live via Shadow DOM, no PNG) */
+  hasFrame?: boolean;
+  hasPreviousFrame?: boolean;
 }
 
 export interface BoardManifest {
