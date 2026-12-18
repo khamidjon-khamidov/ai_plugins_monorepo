@@ -441,9 +441,9 @@ export function formatImplementFeatureSectionMessage(params: {
   const screenList = section.screens || [];
   const lines: string[] = [
     `${headerTag} Implement "${section.title}" (${section.id})`,
-    `The user confirmed implementing this New Features subsection and moved its ${screenList.length} ${
+    `The user confirmed implementing this New Features subsection (${screenList.length} ${
       screenList.length === 1 ? 'screen' : 'screens'
-    } into Current (removed from New Features).`,
+    }). Keep this subsection under New Features until the user removes it manually.`,
     '',
     'Screens in this feature:',
   ];

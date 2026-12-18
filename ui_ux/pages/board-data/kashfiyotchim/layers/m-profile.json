@@ -2,9 +2,9 @@
   "version": 1,
   "screenId": "m-profile",
   "width": 390,
-  "height": 1402,
-  "capturedAt": "2026-12-18 05:06",
-  "nodeCount": 153,
+  "height": 1310,
+  "capturedAt": "2026-12-18 06:34",
+  "nodeCount": 151,
   "nodes": [
     {
       "id": "n9",
@@ -21,7 +21,7 @@
         "x": 0,
         "y": 0,
         "w": 390,
-        "h": 1402
+        "h": 1310
       },
       "styles": {},
       "children": [
@@ -38,7 +38,7 @@
           "kind": "component",
           "rect": {
             "x": 269,
-            "y": 140,
+            "y": 131,
             "w": 148,
             "h": 148
           },
@@ -57,7 +57,7 @@
           "kind": "component",
           "rect": {
             "x": -39,
-            "y": 365,
+            "y": 341,
             "w": 125,
             "h": 125
           },
@@ -76,7 +76,7 @@
           "kind": "component",
           "rect": {
             "x": 261,
-            "y": 491,
+            "y": 459,
             "w": 35,
             "h": 35
           },
@@ -95,7 +95,7 @@
           "kind": "component",
           "rect": {
             "x": 156,
-            "y": 631,
+            "y": 590,
             "w": 55,
             "h": 55
           },
@@ -114,7 +114,7 @@
           "kind": "component",
           "rect": {
             "x": 293,
-            "y": 757,
+            "y": 707,
             "w": 140,
             "h": 140
           },
@@ -133,7 +133,7 @@
           "kind": "component",
           "rect": {
             "x": 78,
-            "y": 925,
+            "y": 865,
             "w": 43,
             "h": 43
           },
@@ -152,7 +152,7 @@
           "kind": "component",
           "rect": {
             "x": -35,
-            "y": 1052,
+            "y": 983,
             "w": 133,
             "h": 133
           },
@@ -171,7 +171,7 @@
           "kind": "component",
           "rect": {
             "x": 269,
-            "y": 1220,
+            "y": 1140,
             "w": 59,
             "h": 59
           },
@@ -180,7 +180,7 @@
       ]
     },
     {
-      "id": "n153",
+      "id": "n151",
       "name": "RenderErrorBoundary",
       "component": "RenderErrorBoundary",
       "componentPath": [
@@ -195,12 +195,12 @@
         "x": 0,
         "y": 0,
         "w": 390,
-        "h": 1402
+        "h": 1310
       },
       "styles": {},
       "children": [
         {
-          "id": "n132",
+          "id": "n130",
           "name": "Profile",
           "component": "Profile",
           "componentPath": [
@@ -216,7 +216,7 @@
             "x": 0,
             "y": 0,
             "w": 390,
-            "h": 1402
+            "h": 1310
           },
           "styles": {
             "padding": "0px 16px 104px 16px"
@@ -232,7 +232,7 @@
                 "Profile",
                 "AppHeader"
               ],
-              "sourceFile": "src/pages/profile/ui/Profile.tsx:99",
+              "sourceFile": "src/pages/profile/ui/Profile.tsx:98",
               "tag": "header",
               "kind": "component",
               "classes": "grid grid-cols-[1fr_auto_1fr] items-start gap-2 pt-1 pb-1",
@@ -257,7 +257,7 @@
                     "Profile",
                     "AppHeader"
                   ],
-                  "sourceFile": "src/pages/profile/ui/Profile.tsx:99",
+                  "sourceFile": "src/pages/profile/ui/Profile.tsx:98",
                   "tag": "button",
                   "kind": "button",
                   "classes": "kk-pressable flex h-10 w-10 items-center justify-center kk-glass-button rounded-full",
@@ -334,7 +334,7 @@
                     "Profile",
                     "AppHeader"
                   ],
-                  "sourceFile": "src/pages/profile/ui/Profile.tsx:99",
+                  "sourceFile": "src/pages/profile/ui/Profile.tsx:98",
                   "tag": "p",
                   "kind": "text",
                   "text": "Kashfiyotchim Klubi",
@@ -363,7 +363,7 @@
                     "Profile",
                     "AppHeader"
                   ],
-                  "sourceFile": "src/pages/profile/ui/Profile.tsx:99",
+                  "sourceFile": "src/pages/profile/ui/Profile.tsx:98",
                   "tag": "p",
                   "kind": "text",
                   "text": "O‘quv natijalaringiz",
@@ -385,7 +385,7 @@
               ]
             },
             {
-              "id": "n31",
+              "id": "n29",
               "name": "section",
               "component": "Profile",
               "componentPath": [
@@ -415,51 +415,7 @@
                     "Profile",
                     "ArtIcon"
                   ],
-                  "sourceFile": "src/pages/profile/ui/Profile.tsx:112",
-                  "tag": "img",
-                  "kind": "component",
-                  "classes": "block shrink-0 pointer-events-none absolute -left-14 -top-8 opacity-60",
-                  "rect": {
-                    "x": -39,
-                    "y": 73,
-                    "w": 170,
-                    "h": 170
-                  },
-                  "styles": {}
-                },
-                {
-                  "id": "n17",
-                  "name": "ArtIcon",
-                  "component": "ArtIcon",
-                  "componentPath": [
-                    "DataRoutes2",
-                    "RenderErrorBoundary",
-                    "Profile",
-                    "ArtIcon"
-                  ],
-                  "sourceFile": "src/pages/profile/ui/Profile.tsx:117",
-                  "tag": "img",
-                  "kind": "component",
-                  "classes": "block shrink-0 pointer-events-none absolute -right-14 -top-8 -scale-x-100 opacity-60",
-                  "rect": {
-                    "x": 259,
-                    "y": 73,
-                    "w": 170,
-                    "h": 170
-                  },
-                  "styles": {}
-                },
-                {
-                  "id": "n18",
-                  "name": "ArtIcon",
-                  "component": "ArtIcon",
-                  "componentPath": [
-                    "DataRoutes2",
-                    "RenderErrorBoundary",
-                    "Profile",
-                    "ArtIcon"
-                  ],
-                  "sourceFile": "src/pages/profile/ui/Profile.tsx:122",
+                  "sourceFile": "src/pages/profile/ui/Profile.tsx:111",
                   "tag": "img",
                   "kind": "component",
                   "classes": "block shrink-0 pointer-events-none absolute -right-5 top-[38%]",
@@ -472,7 +428,7 @@
                   "styles": {}
                 },
                 {
-                  "id": "n21",
+                  "id": "n19",
                   "name": "span",
                   "component": "Profile",
                   "componentPath": [
@@ -497,7 +453,7 @@
                   },
                   "children": [
                     {
-                      "id": "n20",
+                      "id": "n18",
                       "name": "MemberAvatar",
                       "component": "MemberAvatar",
                       "componentPath": [
@@ -506,7 +462,7 @@
                         "Profile",
                         "MemberAvatar"
                       ],
-                      "sourceFile": "src/pages/profile/ui/Profile.tsx:136",
+                      "sourceFile": "src/pages/profile/ui/Profile.tsx:125",
                       "tag": "span",
                       "kind": "component",
                       "classes": "block shrink-0 rounded-full",
@@ -521,7 +477,7 @@
                       },
                       "children": [
                         {
-                          "id": "n19",
+                          "id": "n17",
                           "name": "K",
                           "component": "MemberAvatar",
                           "componentPath": [
@@ -530,7 +486,7 @@
                             "Profile",
                             "MemberAvatar"
                           ],
-                          "sourceFile": "src/pages/profile/ui/Profile.tsx:136",
+                          "sourceFile": "src/pages/profile/ui/Profile.tsx:125",
                           "tag": "span",
                           "kind": "text",
                           "text": "K",
@@ -556,7 +512,7 @@
                   ]
                 },
                 {
-                  "id": "n22",
+                  "id": "n20",
                   "name": "Kashfiyotchi Onajon Karimova",
                   "component": "Profile",
                   "componentPath": [
@@ -584,7 +540,7 @@
                   }
                 },
                 {
-                  "id": "n24",
+                  "id": "n22",
                   "name": "Klubda 22-noyabr 2026 dan beri",
                   "component": "Profile",
                   "componentPath": [
@@ -613,7 +569,7 @@
                   },
                   "children": [
                     {
-                      "id": "n23",
+                      "id": "n21",
                       "name": "ArtIcon",
                       "component": "ArtIcon",
                       "componentPath": [
@@ -622,7 +578,7 @@
                         "Profile",
                         "ArtIcon"
                       ],
-                      "sourceFile": "src/pages/profile/ui/Profile.tsx:153",
+                      "sourceFile": "src/pages/profile/ui/Profile.tsx:142",
                       "tag": "span",
                       "kind": "component",
                       "classes": "block shrink-0",
@@ -639,7 +595,7 @@
                   ]
                 },
                 {
-                  "id": "n25",
+                  "id": "n23",
                   "name": "Button · ✎ Ismni o‘zgartirish",
                   "component": "Profile",
                   "componentPath": [
@@ -669,7 +625,7 @@
                   }
                 },
                 {
-                  "id": "n30",
+                  "id": "n28",
                   "name": "ActiveDaysBadge",
                   "component": "ActiveDaysBadge",
                   "componentPath": [
@@ -678,7 +634,7 @@
                     "Profile",
                     "ActiveDaysBadge"
                   ],
-                  "sourceFile": "src/pages/profile/ui/Profile.tsx:176",
+                  "sourceFile": "src/pages/profile/ui/Profile.tsx:165",
                   "tag": "span",
                   "kind": "component",
                   "classes": "relative isolate inline-flex mt-3.5",
@@ -691,7 +647,7 @@
                   "styles": {},
                   "children": [
                     {
-                      "id": "n26",
+                      "id": "n24",
                       "name": "Art",
                       "component": "Art",
                       "componentPath": [
@@ -712,7 +668,7 @@
                       "styles": {}
                     },
                     {
-                      "id": "n27",
+                      "id": "n25",
                       "name": "Art",
                       "component": "Art",
                       "componentPath": [
@@ -733,7 +689,7 @@
                       "styles": {}
                     },
                     {
-                      "id": "n28",
+                      "id": "n26",
                       "name": "Art",
                       "component": "Art",
                       "componentPath": [
@@ -754,7 +710,7 @@
                       "styles": {}
                     },
                     {
-                      "id": "n29",
+                      "id": "n27",
                       "name": "ArtIcon",
                       "component": "ArtIcon",
                       "componentPath": [
@@ -780,7 +736,7 @@
               ]
             },
             {
-              "id": "n36",
+              "id": "n34",
               "name": "ClubAuthor",
               "component": "ClubAuthor",
               "componentPath": [
@@ -789,7 +745,7 @@
                 "Profile",
                 "ClubAuthor"
               ],
-              "sourceFile": "src/pages/profile/ui/Profile.tsx:183",
+              "sourceFile": "src/pages/profile/ui/Profile.tsx:172",
               "tag": "button",
               "kind": "button",
               "classes": "kk-pressable kk-glass-button mx-auto mt-2.5 flex max-w-full items-center gap-1.5",
@@ -811,7 +767,7 @@
               },
               "children": [
                 {
-                  "id": "n33",
+                  "id": "n31",
                   "name": "span",
                   "component": "ClubAuthor",
                   "componentPath": [
@@ -820,7 +776,7 @@
                     "Profile",
                     "ClubAuthor"
                   ],
-                  "sourceFile": "src/pages/profile/ui/Profile.tsx:183",
+                  "sourceFile": "src/pages/profile/ui/Profile.tsx:172",
                   "tag": "span",
                   "kind": "section",
                   "classes": "flex h-6 w-6 shrink-0 items-center justify-center rounded-full bg-accent-soft",
@@ -836,7 +792,7 @@
                   },
                   "children": [
                     {
-                      "id": "n32",
+                      "id": "n30",
                       "name": "Send",
                       "component": "Send",
                       "componentPath": [
@@ -859,7 +815,7 @@
                   ]
                 },
                 {
-                  "id": "n34",
+                  "id": "n32",
                   "name": "Go‘zalxon Xamidova",
                   "component": "ClubAuthor",
                   "componentPath": [
@@ -868,7 +824,7 @@
                     "Profile",
                     "ClubAuthor"
                   ],
-                  "sourceFile": "src/pages/profile/ui/Profile.tsx:183",
+                  "sourceFile": "src/pages/profile/ui/Profile.tsx:172",
                   "tag": "span",
                   "kind": "text",
                   "text": "Go‘zalxon Xamidova",
@@ -888,7 +844,7 @@
                   }
                 },
                 {
-                  "id": "n35",
+                  "id": "n33",
                   "name": "ChevronRight",
                   "component": "ChevronRight",
                   "componentPath": [
@@ -911,7 +867,7 @@
               ]
             },
             {
-              "id": "n58",
+              "id": "n56",
               "name": "section",
               "component": "Profile",
               "componentPath": [
@@ -922,19 +878,19 @@
               "sourceFile": "src/app/routes/index.tsx:18",
               "tag": "section",
               "kind": "section",
-              "classes": "kk-stagger mt-3 grid grid-cols-2 gap-2.5",
+              "classes": "kk-stagger mt-3 grid grid-cols-3 gap-2",
               "rect": {
                 "x": 16,
                 "y": 419,
                 "w": 358,
-                "h": 202
+                "h": 110
               },
               "styles": {
-                "gap": "10px"
+                "gap": "8px"
               },
               "children": [
                 {
-                  "id": "n43",
+                  "id": "n41",
                   "name": "StatTile",
                   "component": "StatTile",
                   "componentPath": [
@@ -943,24 +899,24 @@
                     "Profile",
                     "StatTile"
                   ],
-                  "sourceFile": "src/pages/profile/ui/Profile.tsx:186",
+                  "sourceFile": "src/pages/profile/ui/Profile.tsx:175",
                   "tag": "div",
                   "kind": "component",
-                  "classes": "relative flex h-full min-h-[6rem] flex-col gap-2 overflow-hidden rounded-[var(--radius-lg)]",
+                  "classes": "relative flex h-full flex-col overflow-hidden rounded-[var(--radius-lg)] border border-white/85",
                   "rect": {
                     "x": 16,
                     "y": 419,
-                    "w": 174,
-                    "h": 96
+                    "w": 114,
+                    "h": 110
                   },
                   "styles": {
                     "borderRadius": "20px",
-                    "padding": "12px",
-                    "gap": "8px"
+                    "padding": "10px",
+                    "gap": "6px"
                   },
                   "children": [
                     {
-                      "id": "n37",
+                      "id": "n35",
                       "name": "ArtIcon",
                       "component": "ArtIcon",
                       "componentPath": [
@@ -969,20 +925,20 @@
                         "StatTile",
                         "ArtIcon"
                       ],
-                      "sourceFile": "src/shared/ui/stat-tile/index.tsx:43",
+                      "sourceFile": "src/shared/ui/stat-tile/index.tsx:47",
                       "tag": "img",
                       "kind": "component",
-                      "classes": "block shrink-0 pointer-events-none absolute -bottom-0.5 right-0 animate-kk-pop [animation-delay:160ms]",
+                      "classes": "block shrink-0 pointer-events-none absolute animate-kk-pop [animation-delay:160ms] -bottom-1 -right-1",
                       "rect": {
-                        "x": 131,
-                        "y": 458,
-                        "w": 58,
-                        "h": 58
+                        "x": 95,
+                        "y": 494,
+                        "w": 38,
+                        "h": 38
                       },
                       "styles": {}
                     },
                     {
-                      "id": "n39",
+                      "id": "n37",
                       "name": "span",
                       "component": "StatTile",
                       "componentPath": [
@@ -991,15 +947,15 @@
                         "Profile",
                         "StatTile"
                       ],
-                      "sourceFile": "src/pages/profile/ui/Profile.tsx:186",
+                      "sourceFile": "src/pages/profile/ui/Profile.tsx:175",
                       "tag": "span",
                       "kind": "section",
-                      "classes": "flex h-8 w-8 shrink-0 items-center justify-center rounded-[var(--radius-sm)] max-[359px]:hidden",
+                      "classes": "flex shrink-0 items-center justify-center rounded-[var(--radius-sm)] h-7 w-7",
                       "rect": {
-                        "x": 29,
-                        "y": 432,
-                        "w": 32,
-                        "h": 32
+                        "x": 27,
+                        "y": 430,
+                        "w": 28,
+                        "h": 28
                       },
                       "styles": {
                         "background": "#f6b62f",
@@ -1007,7 +963,7 @@
                       },
                       "children": [
                         {
-                          "id": "n38",
+                          "id": "n36",
                           "name": "ArtIcon",
                           "component": "ArtIcon",
                           "componentPath": [
@@ -1016,15 +972,15 @@
                             "StatTile",
                             "ArtIcon"
                           ],
-                          "sourceFile": "src/shared/ui/stat-tile/index.tsx:57",
+                          "sourceFile": "src/shared/ui/stat-tile/index.tsx:67",
                           "tag": "span",
                           "kind": "component",
                           "classes": "block shrink-0",
                           "rect": {
-                            "x": 36,
-                            "y": 439,
-                            "w": 18,
-                            "h": 18
+                            "x": 34,
+                            "y": 437,
+                            "w": 15,
+                            "h": 15
                           },
                           "styles": {
                             "background": "#ffffff"
@@ -1033,7 +989,7 @@
                       ]
                     },
                     {
-                      "id": "n40",
+                      "id": "n38",
                       "name": "Jami bonus",
                       "component": "StatTile",
                       "componentPath": [
@@ -1042,27 +998,27 @@
                         "Profile",
                         "StatTile"
                       ],
-                      "sourceFile": "src/pages/profile/ui/Profile.tsx:186",
+                      "sourceFile": "src/pages/profile/ui/Profile.tsx:175",
                       "tag": "span",
                       "kind": "text",
                       "text": "Jami bonus",
-                      "classes": "min-w-0 text-micro uppercase tracking-[0.04em]",
+                      "classes": "min-w-0 uppercase tracking-[0.03em] text-[10px] font-bold leading-[1.2] text-text-secondary",
                       "rect": {
-                        "x": 69,
-                        "y": 441,
-                        "w": 74,
-                        "h": 14
+                        "x": 27,
+                        "y": 464,
+                        "w": 66,
+                        "h": 12
                       },
                       "styles": {
                         "fontFamily": "Inter",
-                        "fontSize": "11px",
-                        "fontWeight": "600",
-                        "lineHeight": "14px",
-                        "color": "#132f61"
+                        "fontSize": "10px",
+                        "fontWeight": "700",
+                        "lineHeight": "12px",
+                        "color": "#132f61c2"
                       }
                     },
                     {
-                      "id": "n42",
+                      "id": "n40",
                       "name": "CountUp",
                       "component": "CountUp",
                       "componentPath": [
@@ -1071,20 +1027,20 @@
                         "StatTile",
                         "CountUp"
                       ],
-                      "sourceFile": "src/pages/profile/ui/Profile.tsx:189",
+                      "sourceFile": "src/pages/profile/ui/Profile.tsx:179",
                       "tag": "span",
                       "kind": "component",
                       "classes": "inline-grid justify-items-end tabular-nums",
                       "rect": {
-                        "x": 29,
-                        "y": 475,
-                        "w": 34,
-                        "h": 27
+                        "x": 27,
+                        "y": 494,
+                        "w": 25,
+                        "h": 24
                       },
                       "styles": {},
                       "children": [
                         {
-                          "id": "n41",
+                          "id": "n39",
                           "name": "92",
                           "component": "CountUp",
                           "componentPath": [
@@ -1093,22 +1049,22 @@
                             "StatTile",
                             "CountUp"
                           ],
-                          "sourceFile": "src/pages/profile/ui/Profile.tsx:189",
+                          "sourceFile": "src/pages/profile/ui/Profile.tsx:179",
                           "tag": "span",
                           "kind": "text",
                           "text": "92",
                           "classes": "[grid-area:1/1]",
                           "rect": {
-                            "x": 29,
-                            "y": 475,
-                            "w": 34,
-                            "h": 27
+                            "x": 27,
+                            "y": 494,
+                            "w": 25,
+                            "h": 24
                           },
                           "styles": {
                             "fontFamily": "Inter",
-                            "fontSize": "27px",
-                            "fontWeight": "600",
-                            "lineHeight": "27px",
+                            "fontSize": "19px",
+                            "fontWeight": "800",
+                            "lineHeight": "24px",
                             "color": "#132f61"
                           }
                         }
@@ -1117,7 +1073,7 @@
                   ]
                 },
                 {
-                  "id": "n50",
+                  "id": "n48",
                   "name": "StatTile",
                   "component": "StatTile",
                   "componentPath": [
@@ -1126,46 +1082,46 @@
                     "Profile",
                     "StatTile"
                   ],
-                  "sourceFile": "src/pages/profile/ui/Profile.tsx:199",
+                  "sourceFile": "src/pages/profile/ui/Profile.tsx:189",
                   "tag": "div",
                   "kind": "component",
-                  "classes": "relative flex h-full min-h-[6rem] flex-col gap-2 overflow-hidden rounded-[var(--radius-lg)]",
+                  "classes": "relative flex h-full flex-col overflow-hidden rounded-[var(--radius-lg)] border border-white/85",
                   "rect": {
-                    "x": 200,
+                    "x": 138,
                     "y": 419,
-                    "w": 174,
-                    "h": 96
+                    "w": 114,
+                    "h": 110
                   },
                   "styles": {
                     "borderRadius": "20px",
-                    "padding": "12px",
-                    "gap": "8px"
+                    "padding": "10px",
+                    "gap": "6px"
                   },
                   "children": [
+                    {
+                      "id": "n42",
+                      "name": "ArtIcon",
+                      "component": "ArtIcon",
+                      "componentPath": [
+                        "RenderErrorBoundary",
+                        "Profile",
+                        "StatTile",
+                        "ArtIcon"
+                      ],
+                      "sourceFile": "src/shared/ui/stat-tile/index.tsx:47",
+                      "tag": "img",
+                      "kind": "component",
+                      "classes": "block shrink-0 pointer-events-none absolute animate-kk-pop [animation-delay:160ms] -bottom-1 -right-1",
+                      "rect": {
+                        "x": 217,
+                        "y": 494,
+                        "w": 38,
+                        "h": 38
+                      },
+                      "styles": {}
+                    },
                     {
                       "id": "n44",
-                      "name": "ArtIcon",
-                      "component": "ArtIcon",
-                      "componentPath": [
-                        "RenderErrorBoundary",
-                        "Profile",
-                        "StatTile",
-                        "ArtIcon"
-                      ],
-                      "sourceFile": "src/shared/ui/stat-tile/index.tsx:43",
-                      "tag": "img",
-                      "kind": "component",
-                      "classes": "block shrink-0 pointer-events-none absolute -bottom-0.5 right-0 animate-kk-pop [animation-delay:160ms]",
-                      "rect": {
-                        "x": 315,
-                        "y": 458,
-                        "w": 58,
-                        "h": 58
-                      },
-                      "styles": {}
-                    },
-                    {
-                      "id": "n46",
                       "name": "span",
                       "component": "StatTile",
                       "componentPath": [
@@ -1174,198 +1130,15 @@
                         "Profile",
                         "StatTile"
                       ],
-                      "sourceFile": "src/pages/profile/ui/Profile.tsx:199",
+                      "sourceFile": "src/pages/profile/ui/Profile.tsx:189",
                       "tag": "span",
                       "kind": "section",
-                      "classes": "flex h-8 w-8 shrink-0 items-center justify-center rounded-[var(--radius-sm)] max-[359px]:hidden",
+                      "classes": "flex shrink-0 items-center justify-center rounded-[var(--radius-sm)] h-7 w-7",
                       "rect": {
-                        "x": 213,
-                        "y": 432,
-                        "w": 32,
-                        "h": 32
-                      },
-                      "styles": {
-                        "background": "#e4e4f8",
-                        "borderRadius": "10px"
-                      },
-                      "children": [
-                        {
-                          "id": "n45",
-                          "name": "ArtIcon",
-                          "component": "ArtIcon",
-                          "componentPath": [
-                            "RenderErrorBoundary",
-                            "Profile",
-                            "StatTile",
-                            "ArtIcon"
-                          ],
-                          "sourceFile": "src/shared/ui/stat-tile/index.tsx:57",
-                          "tag": "span",
-                          "kind": "component",
-                          "classes": "block shrink-0",
-                          "rect": {
-                            "x": 220,
-                            "y": 439,
-                            "w": 18,
-                            "h": 18
-                          },
-                          "styles": {
-                            "background": "#132f61"
-                          }
-                        }
-                      ]
-                    },
-                    {
-                      "id": "n47",
-                      "name": "Qatnashgan kunlar",
-                      "component": "StatTile",
-                      "componentPath": [
-                        "DataRoutes2",
-                        "RenderErrorBoundary",
-                        "Profile",
-                        "StatTile"
-                      ],
-                      "sourceFile": "src/pages/profile/ui/Profile.tsx:199",
-                      "tag": "span",
-                      "kind": "text",
-                      "text": "Qatnashgan kunlar",
-                      "classes": "min-w-0 text-micro uppercase tracking-[0.04em]",
-                      "rect": {
-                        "x": 253,
-                        "y": 434,
-                        "w": 108,
+                        "x": 149,
+                        "y": 430,
+                        "w": 28,
                         "h": 28
-                      },
-                      "styles": {
-                        "fontFamily": "Inter",
-                        "fontSize": "11px",
-                        "fontWeight": "600",
-                        "lineHeight": "14px",
-                        "color": "#132f61"
-                      }
-                    },
-                    {
-                      "id": "n49",
-                      "name": "CountUp",
-                      "component": "CountUp",
-                      "componentPath": [
-                        "RenderErrorBoundary",
-                        "Profile",
-                        "StatTile",
-                        "CountUp"
-                      ],
-                      "sourceFile": "src/pages/profile/ui/Profile.tsx:203",
-                      "tag": "span",
-                      "kind": "component",
-                      "classes": "inline-grid justify-items-end tabular-nums",
-                      "rect": {
-                        "x": 213,
-                        "y": 475,
-                        "w": 34,
-                        "h": 27
-                      },
-                      "styles": {},
-                      "children": [
-                        {
-                          "id": "n48",
-                          "name": "10",
-                          "component": "CountUp",
-                          "componentPath": [
-                            "RenderErrorBoundary",
-                            "Profile",
-                            "StatTile",
-                            "CountUp"
-                          ],
-                          "sourceFile": "src/pages/profile/ui/Profile.tsx:203",
-                          "tag": "span",
-                          "kind": "text",
-                          "text": "10",
-                          "classes": "[grid-area:1/1]",
-                          "rect": {
-                            "x": 213,
-                            "y": 475,
-                            "w": 34,
-                            "h": 27
-                          },
-                          "styles": {
-                            "fontFamily": "Inter",
-                            "fontSize": "27px",
-                            "fontWeight": "600",
-                            "lineHeight": "27px",
-                            "color": "#132f61"
-                          }
-                        }
-                      ]
-                    }
-                  ]
-                },
-                {
-                  "id": "n57",
-                  "name": "StatTile",
-                  "component": "StatTile",
-                  "componentPath": [
-                    "DataRoutes2",
-                    "RenderErrorBoundary",
-                    "Profile",
-                    "StatTile"
-                  ],
-                  "sourceFile": "src/pages/profile/ui/Profile.tsx:216",
-                  "tag": "div",
-                  "kind": "component",
-                  "classes": "relative flex h-full min-h-[6rem] flex-col gap-2 overflow-hidden rounded-[var(--radius-lg)]",
-                  "rect": {
-                    "x": 16,
-                    "y": 525,
-                    "w": 358,
-                    "h": 96
-                  },
-                  "styles": {
-                    "borderRadius": "20px",
-                    "padding": "12px",
-                    "gap": "8px"
-                  },
-                  "children": [
-                    {
-                      "id": "n51",
-                      "name": "ArtIcon",
-                      "component": "ArtIcon",
-                      "componentPath": [
-                        "RenderErrorBoundary",
-                        "Profile",
-                        "StatTile",
-                        "ArtIcon"
-                      ],
-                      "sourceFile": "src/shared/ui/stat-tile/index.tsx:43",
-                      "tag": "img",
-                      "kind": "component",
-                      "classes": "block shrink-0 pointer-events-none absolute -bottom-0.5 right-0 animate-kk-pop [animation-delay:160ms]",
-                      "rect": {
-                        "x": 315,
-                        "y": 564,
-                        "w": 58,
-                        "h": 58
-                      },
-                      "styles": {}
-                    },
-                    {
-                      "id": "n53",
-                      "name": "span",
-                      "component": "StatTile",
-                      "componentPath": [
-                        "DataRoutes2",
-                        "RenderErrorBoundary",
-                        "Profile",
-                        "StatTile"
-                      ],
-                      "sourceFile": "src/pages/profile/ui/Profile.tsx:216",
-                      "tag": "span",
-                      "kind": "section",
-                      "classes": "flex h-8 w-8 shrink-0 items-center justify-center rounded-[var(--radius-sm)] max-[359px]:hidden",
-                      "rect": {
-                        "x": 29,
-                        "y": 538,
-                        "w": 32,
-                        "h": 32
                       },
                       "styles": {
                         "background": "#3478d4",
@@ -1373,7 +1146,7 @@
                       },
                       "children": [
                         {
-                          "id": "n52",
+                          "id": "n43",
                           "name": "ArtIcon",
                           "component": "ArtIcon",
                           "componentPath": [
@@ -1382,15 +1155,15 @@
                             "StatTile",
                             "ArtIcon"
                           ],
-                          "sourceFile": "src/shared/ui/stat-tile/index.tsx:57",
+                          "sourceFile": "src/shared/ui/stat-tile/index.tsx:67",
                           "tag": "span",
                           "kind": "component",
                           "classes": "block shrink-0",
                           "rect": {
-                            "x": 36,
-                            "y": 545,
-                            "w": 18,
-                            "h": 18
+                            "x": 156,
+                            "y": 437,
+                            "w": 15,
+                            "h": 15
                           },
                           "styles": {
                             "background": "#ffffff"
@@ -1399,7 +1172,7 @@
                       ]
                     },
                     {
-                      "id": "n54",
+                      "id": "n45",
                       "name": "Chellenjlar",
                       "component": "StatTile",
                       "componentPath": [
@@ -1408,27 +1181,27 @@
                         "Profile",
                         "StatTile"
                       ],
-                      "sourceFile": "src/pages/profile/ui/Profile.tsx:216",
+                      "sourceFile": "src/pages/profile/ui/Profile.tsx:189",
                       "tag": "span",
                       "kind": "text",
                       "text": "Chellenjlar",
-                      "classes": "min-w-0 text-micro uppercase tracking-[0.04em]",
+                      "classes": "min-w-0 uppercase tracking-[0.03em] text-[10px] font-bold leading-[1.2] text-text-secondary",
                       "rect": {
-                        "x": 69,
-                        "y": 547,
-                        "w": 83,
-                        "h": 14
+                        "x": 149,
+                        "y": 464,
+                        "w": 75,
+                        "h": 12
                       },
                       "styles": {
                         "fontFamily": "Inter",
-                        "fontSize": "11px",
-                        "fontWeight": "600",
-                        "lineHeight": "14px",
-                        "color": "#132f61"
+                        "fontSize": "10px",
+                        "fontWeight": "700",
+                        "lineHeight": "12px",
+                        "color": "#132f61c2"
                       }
                     },
                     {
-                      "id": "n56",
+                      "id": "n47",
                       "name": "CountUp",
                       "component": "CountUp",
                       "componentPath": [
@@ -1437,20 +1210,20 @@
                         "StatTile",
                         "CountUp"
                       ],
-                      "sourceFile": "src/pages/profile/ui/Profile.tsx:221",
+                      "sourceFile": "src/pages/profile/ui/Profile.tsx:193",
                       "tag": "span",
                       "kind": "component",
                       "classes": "inline-grid justify-items-end tabular-nums",
                       "rect": {
-                        "x": 29,
-                        "y": 581,
-                        "w": 17,
-                        "h": 27
+                        "x": 149,
+                        "y": 494,
+                        "w": 12,
+                        "h": 24
                       },
                       "styles": {},
                       "children": [
                         {
-                          "id": "n55",
+                          "id": "n46",
                           "name": "3",
                           "component": "CountUp",
                           "componentPath": [
@@ -1459,22 +1232,205 @@
                             "StatTile",
                             "CountUp"
                           ],
-                          "sourceFile": "src/pages/profile/ui/Profile.tsx:221",
+                          "sourceFile": "src/pages/profile/ui/Profile.tsx:193",
                           "tag": "span",
                           "kind": "text",
                           "text": "3",
                           "classes": "[grid-area:1/1]",
                           "rect": {
-                            "x": 29,
-                            "y": 581,
-                            "w": 17,
-                            "h": 27
+                            "x": 149,
+                            "y": 494,
+                            "w": 12,
+                            "h": 24
                           },
                           "styles": {
                             "fontFamily": "Inter",
-                            "fontSize": "27px",
-                            "fontWeight": "600",
-                            "lineHeight": "27px",
+                            "fontSize": "19px",
+                            "fontWeight": "800",
+                            "lineHeight": "24px",
+                            "color": "#132f61"
+                          }
+                        }
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "id": "n55",
+                  "name": "StatTile",
+                  "component": "StatTile",
+                  "componentPath": [
+                    "DataRoutes2",
+                    "RenderErrorBoundary",
+                    "Profile",
+                    "StatTile"
+                  ],
+                  "sourceFile": "src/pages/profile/ui/Profile.tsx:203",
+                  "tag": "div",
+                  "kind": "component",
+                  "classes": "relative flex h-full flex-col overflow-hidden rounded-[var(--radius-lg)] border border-white/85",
+                  "rect": {
+                    "x": 260,
+                    "y": 419,
+                    "w": 114,
+                    "h": 110
+                  },
+                  "styles": {
+                    "borderRadius": "20px",
+                    "padding": "10px",
+                    "gap": "6px"
+                  },
+                  "children": [
+                    {
+                      "id": "n49",
+                      "name": "ArtIcon",
+                      "component": "ArtIcon",
+                      "componentPath": [
+                        "RenderErrorBoundary",
+                        "Profile",
+                        "StatTile",
+                        "ArtIcon"
+                      ],
+                      "sourceFile": "src/shared/ui/stat-tile/index.tsx:47",
+                      "tag": "img",
+                      "kind": "component",
+                      "classes": "block shrink-0 pointer-events-none absolute animate-kk-pop [animation-delay:160ms] -bottom-1 -right-1",
+                      "rect": {
+                        "x": 339,
+                        "y": 494,
+                        "w": 38,
+                        "h": 38
+                      },
+                      "styles": {}
+                    },
+                    {
+                      "id": "n51",
+                      "name": "span",
+                      "component": "StatTile",
+                      "componentPath": [
+                        "DataRoutes2",
+                        "RenderErrorBoundary",
+                        "Profile",
+                        "StatTile"
+                      ],
+                      "sourceFile": "src/pages/profile/ui/Profile.tsx:203",
+                      "tag": "span",
+                      "kind": "section",
+                      "classes": "flex shrink-0 items-center justify-center rounded-[var(--radius-sm)] h-7 w-7",
+                      "rect": {
+                        "x": 271,
+                        "y": 430,
+                        "w": 28,
+                        "h": 28
+                      },
+                      "styles": {
+                        "background": "#e4e4f8",
+                        "borderRadius": "10px"
+                      },
+                      "children": [
+                        {
+                          "id": "n50",
+                          "name": "ArtIcon",
+                          "component": "ArtIcon",
+                          "componentPath": [
+                            "RenderErrorBoundary",
+                            "Profile",
+                            "StatTile",
+                            "ArtIcon"
+                          ],
+                          "sourceFile": "src/shared/ui/stat-tile/index.tsx:67",
+                          "tag": "span",
+                          "kind": "component",
+                          "classes": "block shrink-0",
+                          "rect": {
+                            "x": 278,
+                            "y": 437,
+                            "w": 15,
+                            "h": 15
+                          },
+                          "styles": {
+                            "background": "#132f61"
+                          }
+                        }
+                      ]
+                    },
+                    {
+                      "id": "n52",
+                      "name": "Qatnashgan kunlar",
+                      "component": "StatTile",
+                      "componentPath": [
+                        "DataRoutes2",
+                        "RenderErrorBoundary",
+                        "Profile",
+                        "StatTile"
+                      ],
+                      "sourceFile": "src/pages/profile/ui/Profile.tsx:203",
+                      "tag": "span",
+                      "kind": "text",
+                      "text": "Qatnashgan kunlar",
+                      "classes": "min-w-0 uppercase tracking-[0.03em] text-[10px] font-bold leading-[1.2] text-text-secondary",
+                      "rect": {
+                        "x": 271,
+                        "y": 464,
+                        "w": 92,
+                        "h": 24
+                      },
+                      "styles": {
+                        "fontFamily": "Inter",
+                        "fontSize": "10px",
+                        "fontWeight": "700",
+                        "lineHeight": "12px",
+                        "color": "#132f61c2"
+                      }
+                    },
+                    {
+                      "id": "n54",
+                      "name": "CountUp",
+                      "component": "CountUp",
+                      "componentPath": [
+                        "RenderErrorBoundary",
+                        "Profile",
+                        "StatTile",
+                        "CountUp"
+                      ],
+                      "sourceFile": "src/pages/profile/ui/Profile.tsx:208",
+                      "tag": "span",
+                      "kind": "component",
+                      "classes": "inline-grid justify-items-end tabular-nums",
+                      "rect": {
+                        "x": 271,
+                        "y": 494,
+                        "w": 25,
+                        "h": 24
+                      },
+                      "styles": {},
+                      "children": [
+                        {
+                          "id": "n53",
+                          "name": "10",
+                          "component": "CountUp",
+                          "componentPath": [
+                            "RenderErrorBoundary",
+                            "Profile",
+                            "StatTile",
+                            "CountUp"
+                          ],
+                          "sourceFile": "src/pages/profile/ui/Profile.tsx:208",
+                          "tag": "span",
+                          "kind": "text",
+                          "text": "10",
+                          "classes": "[grid-area:1/1]",
+                          "rect": {
+                            "x": 271,
+                            "y": 494,
+                            "w": 25,
+                            "h": 24
+                          },
+                          "styles": {
+                            "fontFamily": "Inter",
+                            "fontSize": "19px",
+                            "fontWeight": "800",
+                            "lineHeight": "24px",
                             "color": "#132f61"
                           }
                         }
@@ -1485,7 +1441,7 @@
               ]
             },
             {
-              "id": "n59",
+              "id": "n57",
               "name": "div",
               "component": "Profile",
               "componentPath": [
@@ -1499,7 +1455,7 @@
               "classes": "kk-card kk-enter absolute inset-0",
               "rect": {
                 "x": 16,
-                "y": 633,
+                "y": 541,
                 "w": 358,
                 "h": 665
               },
@@ -1510,7 +1466,7 @@
               }
             },
             {
-              "id": "n71",
+              "id": "n69",
               "name": "SegmentedControl",
               "component": "SegmentedControl",
               "componentPath": [
@@ -1519,13 +1475,13 @@
                 "Profile",
                 "SegmentedControl"
               ],
-              "sourceFile": "src/pages/profile/ui/Profile.tsx:243",
+              "sourceFile": "src/pages/profile/ui/Profile.tsx:233",
               "tag": "div",
               "kind": "component",
               "classes": "relative flex rounded-full bg-[rgba(19,47,97,0.05)] p-1 shadow-[inset_0_1px_2px_rgba(19,47,97,0.07)] mb-2.5",
               "rect": {
                 "x": 29,
-                "y": 646,
+                "y": 554,
                 "w": 332,
                 "h": 41
               },
@@ -1536,7 +1492,7 @@
               },
               "children": [
                 {
-                  "id": "n60",
+                  "id": "n58",
                   "name": "Art",
                   "component": "Art",
                   "componentPath": [
@@ -1550,14 +1506,14 @@
                   "kind": "component",
                   "rect": {
                     "x": 41,
-                    "y": 655,
+                    "y": 563,
                     "w": 28,
                     "h": 28
                   },
                   "styles": {}
                 },
                 {
-                  "id": "n61",
+                  "id": "n59",
                   "name": "Art",
                   "component": "Art",
                   "componentPath": [
@@ -1571,11 +1527,73 @@
                   "kind": "component",
                   "rect": {
                     "x": 109,
-                    "y": 640,
+                    "y": 548,
                     "w": 32,
                     "h": 32
                   },
                   "styles": {}
+                },
+                {
+                  "id": "n61",
+                  "name": "button",
+                  "component": "SegmentedControl",
+                  "componentPath": [
+                    "DataRoutes2",
+                    "RenderErrorBoundary",
+                    "Profile",
+                    "SegmentedControl"
+                  ],
+                  "sourceFile": "src/pages/profile/ui/Profile.tsx:233",
+                  "tag": "button",
+                  "kind": "button",
+                  "classes": "kk-pressable rounded-full text-text-secondary flex min-w-0 flex-1 items-center justify-center",
+                  "rect": {
+                    "x": 33,
+                    "y": 558,
+                    "w": 108,
+                    "h": 33
+                  },
+                  "styles": {
+                    "fontFamily": "Inter",
+                    "fontSize": "13px",
+                    "fontWeight": "600",
+                    "lineHeight": "17px",
+                    "color": "#132f61c2",
+                    "borderRadius": "33554400px",
+                    "padding": "8px 10px",
+                    "gap": "6px"
+                  },
+                  "children": [
+                    {
+                      "id": "n60",
+                      "name": "Mashg‘ulotlar",
+                      "component": "SegmentedControl",
+                      "componentPath": [
+                        "DataRoutes2",
+                        "RenderErrorBoundary",
+                        "Profile",
+                        "SegmentedControl"
+                      ],
+                      "sourceFile": "src/pages/profile/ui/Profile.tsx:233",
+                      "tag": "span",
+                      "kind": "text",
+                      "text": "Mashg‘ulotlar",
+                      "classes": "whitespace-nowrap",
+                      "rect": {
+                        "x": 44,
+                        "y": 566,
+                        "w": 86,
+                        "h": 17
+                      },
+                      "styles": {
+                        "fontFamily": "Inter",
+                        "fontSize": "13px",
+                        "fontWeight": "600",
+                        "lineHeight": "17px",
+                        "color": "#132f61c2"
+                      }
+                    }
+                  ]
                 },
                 {
                   "id": "n63",
@@ -1587,13 +1605,13 @@
                     "Profile",
                     "SegmentedControl"
                   ],
-                  "sourceFile": "src/pages/profile/ui/Profile.tsx:243",
+                  "sourceFile": "src/pages/profile/ui/Profile.tsx:233",
                   "tag": "button",
                   "kind": "button",
                   "classes": "kk-pressable rounded-full text-text-secondary flex min-w-0 flex-1 items-center justify-center",
                   "rect": {
-                    "x": 33,
-                    "y": 650,
+                    "x": 141,
+                    "y": 558,
                     "w": 108,
                     "h": 33
                   },
@@ -1610,7 +1628,7 @@
                   "children": [
                     {
                       "id": "n62",
-                      "name": "Mashg‘ulotlar",
+                      "name": "Bonuslar",
                       "component": "SegmentedControl",
                       "componentPath": [
                         "DataRoutes2",
@@ -1618,15 +1636,15 @@
                         "Profile",
                         "SegmentedControl"
                       ],
-                      "sourceFile": "src/pages/profile/ui/Profile.tsx:243",
+                      "sourceFile": "src/pages/profile/ui/Profile.tsx:233",
                       "tag": "span",
                       "kind": "text",
-                      "text": "Mashg‘ulotlar",
+                      "text": "Bonuslar",
                       "classes": "whitespace-nowrap",
                       "rect": {
-                        "x": 44,
-                        "y": 658,
-                        "w": 86,
+                        "x": 167,
+                        "y": 566,
+                        "w": 56,
                         "h": 17
                       },
                       "styles": {
@@ -1649,13 +1667,13 @@
                     "Profile",
                     "SegmentedControl"
                   ],
-                  "sourceFile": "src/pages/profile/ui/Profile.tsx:243",
+                  "sourceFile": "src/pages/profile/ui/Profile.tsx:233",
                   "tag": "button",
                   "kind": "button",
                   "classes": "kk-pressable rounded-full text-text-secondary flex min-w-0 flex-1 items-center justify-center",
                   "rect": {
-                    "x": 141,
-                    "y": 650,
+                    "x": 249,
+                    "y": 558,
                     "w": 108,
                     "h": 33
                   },
@@ -1672,68 +1690,6 @@
                   "children": [
                     {
                       "id": "n64",
-                      "name": "Bonuslar",
-                      "component": "SegmentedControl",
-                      "componentPath": [
-                        "DataRoutes2",
-                        "RenderErrorBoundary",
-                        "Profile",
-                        "SegmentedControl"
-                      ],
-                      "sourceFile": "src/pages/profile/ui/Profile.tsx:243",
-                      "tag": "span",
-                      "kind": "text",
-                      "text": "Bonuslar",
-                      "classes": "whitespace-nowrap",
-                      "rect": {
-                        "x": 167,
-                        "y": 658,
-                        "w": 56,
-                        "h": 17
-                      },
-                      "styles": {
-                        "fontFamily": "Inter",
-                        "fontSize": "13px",
-                        "fontWeight": "600",
-                        "lineHeight": "17px",
-                        "color": "#132f61c2"
-                      }
-                    }
-                  ]
-                },
-                {
-                  "id": "n67",
-                  "name": "button",
-                  "component": "SegmentedControl",
-                  "componentPath": [
-                    "DataRoutes2",
-                    "RenderErrorBoundary",
-                    "Profile",
-                    "SegmentedControl"
-                  ],
-                  "sourceFile": "src/pages/profile/ui/Profile.tsx:243",
-                  "tag": "button",
-                  "kind": "button",
-                  "classes": "kk-pressable rounded-full text-text-secondary flex min-w-0 flex-1 items-center justify-center",
-                  "rect": {
-                    "x": 249,
-                    "y": 650,
-                    "w": 108,
-                    "h": 33
-                  },
-                  "styles": {
-                    "fontFamily": "Inter",
-                    "fontSize": "13px",
-                    "fontWeight": "600",
-                    "lineHeight": "17px",
-                    "color": "#132f61c2",
-                    "borderRadius": "33554400px",
-                    "padding": "8px 10px",
-                    "gap": "6px"
-                  },
-                  "children": [
-                    {
-                      "id": "n66",
                       "name": "Sertifikatlarim",
                       "component": "SegmentedControl",
                       "componentPath": [
@@ -1742,14 +1698,14 @@
                         "Profile",
                         "SegmentedControl"
                       ],
-                      "sourceFile": "src/pages/profile/ui/Profile.tsx:243",
+                      "sourceFile": "src/pages/profile/ui/Profile.tsx:233",
                       "tag": "span",
                       "kind": "text",
                       "text": "Sertifikatlarim",
                       "classes": "whitespace-nowrap",
                       "rect": {
                         "x": 259,
-                        "y": 658,
+                        "y": 566,
                         "w": 89,
                         "h": 17
                       },
@@ -1764,7 +1720,7 @@
                   ]
                 },
                 {
-                  "id": "n68",
+                  "id": "n66",
                   "name": "Mashg‘ulotlar",
                   "component": "SegmentedControl",
                   "componentPath": [
@@ -1773,14 +1729,14 @@
                     "Profile",
                     "SegmentedControl"
                   ],
-                  "sourceFile": "src/pages/profile/ui/Profile.tsx:243",
+                  "sourceFile": "src/pages/profile/ui/Profile.tsx:233",
                   "tag": "span",
                   "kind": "text",
                   "text": "Mashg‘ulotlar",
                   "classes": "whitespace-nowrap",
                   "rect": {
                     "x": 44,
-                    "y": 658,
+                    "y": 566,
                     "w": 86,
                     "h": 17
                   },
@@ -1793,7 +1749,7 @@
                   }
                 },
                 {
-                  "id": "n69",
+                  "id": "n67",
                   "name": "Bonuslar",
                   "component": "SegmentedControl",
                   "componentPath": [
@@ -1802,14 +1758,14 @@
                     "Profile",
                     "SegmentedControl"
                   ],
-                  "sourceFile": "src/pages/profile/ui/Profile.tsx:243",
+                  "sourceFile": "src/pages/profile/ui/Profile.tsx:233",
                   "tag": "span",
                   "kind": "text",
                   "text": "Bonuslar",
                   "classes": "whitespace-nowrap",
                   "rect": {
                     "x": 167,
-                    "y": 658,
+                    "y": 566,
                     "w": 56,
                     "h": 17
                   },
@@ -1822,7 +1778,7 @@
                   }
                 },
                 {
-                  "id": "n70",
+                  "id": "n68",
                   "name": "Sertifikatlarim",
                   "component": "SegmentedControl",
                   "componentPath": [
@@ -1831,14 +1787,14 @@
                     "Profile",
                     "SegmentedControl"
                   ],
-                  "sourceFile": "src/pages/profile/ui/Profile.tsx:243",
+                  "sourceFile": "src/pages/profile/ui/Profile.tsx:233",
                   "tag": "span",
                   "kind": "text",
                   "text": "Sertifikatlarim",
                   "classes": "whitespace-nowrap",
                   "rect": {
                     "x": 259,
-                    "y": 658,
+                    "y": 566,
                     "w": 89,
                     "h": 17
                   },
@@ -1853,7 +1809,7 @@
               ]
             },
             {
-              "id": "n73",
+              "id": "n71",
               "name": "span",
               "component": "Profile",
               "componentPath": [
@@ -1867,7 +1823,7 @@
               "classes": "flex h-9 w-9 shrink-0 items-center justify-center rounded-full bg-accent-soft",
               "rect": {
                 "x": 35,
-                "y": 708,
+                "y": 616,
                 "w": 36,
                 "h": 36
               },
@@ -1877,7 +1833,7 @@
               },
               "children": [
                 {
-                  "id": "n72",
+                  "id": "n70",
                   "name": "ArtIcon",
                   "component": "ArtIcon",
                   "componentPath": [
@@ -1886,13 +1842,13 @@
                     "Profile",
                     "ArtIcon"
                   ],
-                  "sourceFile": "src/pages/profile/ui/Profile.tsx:266",
+                  "sourceFile": "src/pages/profile/ui/Profile.tsx:256",
                   "tag": "img",
                   "kind": "component",
                   "classes": "block shrink-0",
                   "rect": {
                     "x": 44,
-                    "y": 717,
+                    "y": 625,
                     "w": 18,
                     "h": 18
                   },
@@ -1901,7 +1857,7 @@
               ]
             },
             {
-              "id": "n74",
+              "id": "n72",
               "name": "15 dekabr",
               "component": "Profile",
               "componentPath": [
@@ -1916,7 +1872,7 @@
               "classes": "truncate text-body font-semibold",
               "rect": {
                 "x": 81,
-                "y": 707,
+                "y": 615,
                 "w": 69,
                 "h": 21
               },
@@ -1929,7 +1885,7 @@
               }
             },
             {
-              "id": "n75",
+              "id": "n73",
               "name": "+7 bonus",
               "component": "Profile",
               "componentPath": [
@@ -1944,7 +1900,7 @@
               "classes": "text-caption font-semibold text-activity",
               "rect": {
                 "x": 81,
-                "y": 728,
+                "y": 636,
                 "w": 69,
                 "h": 17
               },
@@ -1957,7 +1913,7 @@
               }
             },
             {
-              "id": "n77",
+              "id": "n75",
               "name": "ActivityStatusBadge",
               "component": "ActivityStatusBadge",
               "componentPath": [
@@ -1966,14 +1922,14 @@
                 "Profile",
                 "ActivityStatusBadge"
               ],
-              "sourceFile": "src/pages/profile/ui/Profile.tsx:282",
+              "sourceFile": "src/pages/profile/ui/Profile.tsx:272",
               "tag": "span",
               "kind": "component",
               "text": "Bajarildi",
               "classes": "inline-flex items-center gap-1 rounded-[var(--radius-full)] px-2.5 py-1 text-caption font-semibold",
               "rect": {
                 "x": 268,
-                "y": 713,
+                "y": 621,
                 "w": 87,
                 "h": 25
               },
@@ -1990,7 +1946,7 @@
               },
               "children": [
                 {
-                  "id": "n76",
+                  "id": "n74",
                   "name": "Check",
                   "component": "Check",
                   "componentPath": [
@@ -2004,7 +1960,7 @@
                   "kind": "component",
                   "rect": {
                     "x": 278,
-                    "y": 719,
+                    "y": 627,
                     "w": 13,
                     "h": 13
                   },
@@ -2013,7 +1969,7 @@
               ]
             },
             {
-              "id": "n79",
+              "id": "n77",
               "name": "span",
               "component": "Profile",
               "componentPath": [
@@ -2027,7 +1983,7 @@
               "classes": "flex h-9 w-9 shrink-0 items-center justify-center rounded-full bg-accent-soft",
               "rect": {
                 "x": 35,
-                "y": 767,
+                "y": 675,
                 "w": 36,
                 "h": 36
               },
@@ -2037,7 +1993,7 @@
               },
               "children": [
                 {
-                  "id": "n78",
+                  "id": "n76",
                   "name": "ArtIcon",
                   "component": "ArtIcon",
                   "componentPath": [
@@ -2046,13 +2002,13 @@
                     "Profile",
                     "ArtIcon"
                   ],
-                  "sourceFile": "src/pages/profile/ui/Profile.tsx:266",
+                  "sourceFile": "src/pages/profile/ui/Profile.tsx:256",
                   "tag": "img",
                   "kind": "component",
                   "classes": "block shrink-0",
                   "rect": {
                     "x": 44,
-                    "y": 776,
+                    "y": 684,
                     "w": 18,
                     "h": 18
                   },
@@ -2061,7 +2017,7 @@
               ]
             },
             {
-              "id": "n80",
+              "id": "n78",
               "name": "14 dekabr",
               "component": "Profile",
               "componentPath": [
@@ -2076,7 +2032,7 @@
               "classes": "truncate text-body font-semibold",
               "rect": {
                 "x": 81,
-                "y": 766,
+                "y": 674,
                 "w": 70,
                 "h": 21
               },
@@ -2089,7 +2045,7 @@
               }
             },
             {
-              "id": "n81",
+              "id": "n79",
               "name": "+10 bonus",
               "component": "Profile",
               "componentPath": [
@@ -2104,7 +2060,7 @@
               "classes": "text-caption font-semibold text-activity",
               "rect": {
                 "x": 81,
-                "y": 787,
+                "y": 695,
                 "w": 70,
                 "h": 17
               },
@@ -2117,7 +2073,7 @@
               }
             },
             {
-              "id": "n83",
+              "id": "n81",
               "name": "ActivityStatusBadge",
               "component": "ActivityStatusBadge",
               "componentPath": [
@@ -2126,14 +2082,14 @@
                 "Profile",
                 "ActivityStatusBadge"
               ],
-              "sourceFile": "src/pages/profile/ui/Profile.tsx:282",
+              "sourceFile": "src/pages/profile/ui/Profile.tsx:272",
               "tag": "span",
               "kind": "component",
               "text": "Bajarildi",
               "classes": "inline-flex items-center gap-1 rounded-[var(--radius-full)] px-2.5 py-1 text-caption font-semibold",
               "rect": {
                 "x": 268,
-                "y": 772,
+                "y": 680,
                 "w": 87,
                 "h": 25
               },
@@ -2150,7 +2106,7 @@
               },
               "children": [
                 {
-                  "id": "n82",
+                  "id": "n80",
                   "name": "Check",
                   "component": "Check",
                   "componentPath": [
@@ -2164,7 +2120,7 @@
                   "kind": "component",
                   "rect": {
                     "x": 278,
-                    "y": 778,
+                    "y": 686,
                     "w": 13,
                     "h": 13
                   },
@@ -2173,7 +2129,7 @@
               ]
             },
             {
-              "id": "n85",
+              "id": "n83",
               "name": "span",
               "component": "Profile",
               "componentPath": [
@@ -2187,7 +2143,7 @@
               "classes": "flex h-9 w-9 shrink-0 items-center justify-center rounded-full bg-accent-soft",
               "rect": {
                 "x": 35,
-                "y": 826,
+                "y": 734,
                 "w": 36,
                 "h": 36
               },
@@ -2197,7 +2153,7 @@
               },
               "children": [
                 {
-                  "id": "n84",
+                  "id": "n82",
                   "name": "ArtIcon",
                   "component": "ArtIcon",
                   "componentPath": [
@@ -2206,13 +2162,13 @@
                     "Profile",
                     "ArtIcon"
                   ],
-                  "sourceFile": "src/pages/profile/ui/Profile.tsx:266",
+                  "sourceFile": "src/pages/profile/ui/Profile.tsx:256",
                   "tag": "img",
                   "kind": "component",
                   "classes": "block shrink-0",
                   "rect": {
                     "x": 44,
-                    "y": 835,
+                    "y": 743,
                     "w": 18,
                     "h": 18
                   },
@@ -2221,7 +2177,7 @@
               ]
             },
             {
-              "id": "n86",
+              "id": "n84",
               "name": "13 dekabr",
               "component": "Profile",
               "componentPath": [
@@ -2236,7 +2192,7 @@
               "classes": "truncate text-body font-semibold",
               "rect": {
                 "x": 81,
-                "y": 825,
+                "y": 733,
                 "w": 69,
                 "h": 21
               },
@@ -2249,7 +2205,7 @@
               }
             },
             {
-              "id": "n87",
+              "id": "n85",
               "name": "+10 bonus",
               "component": "Profile",
               "componentPath": [
@@ -2264,7 +2220,7 @@
               "classes": "text-caption font-semibold text-activity",
               "rect": {
                 "x": 81,
-                "y": 846,
+                "y": 754,
                 "w": 69,
                 "h": 17
               },
@@ -2277,7 +2233,7 @@
               }
             },
             {
-              "id": "n89",
+              "id": "n87",
               "name": "ActivityStatusBadge",
               "component": "ActivityStatusBadge",
               "componentPath": [
@@ -2286,14 +2242,14 @@
                 "Profile",
                 "ActivityStatusBadge"
               ],
-              "sourceFile": "src/pages/profile/ui/Profile.tsx:282",
+              "sourceFile": "src/pages/profile/ui/Profile.tsx:272",
               "tag": "span",
               "kind": "component",
               "text": "Bajarildi",
               "classes": "inline-flex items-center gap-1 rounded-[var(--radius-full)] px-2.5 py-1 text-caption font-semibold",
               "rect": {
                 "x": 268,
-                "y": 831,
+                "y": 739,
                 "w": 87,
                 "h": 25
               },
@@ -2310,7 +2266,7 @@
               },
               "children": [
                 {
-                  "id": "n88",
+                  "id": "n86",
                   "name": "Check",
                   "component": "Check",
                   "componentPath": [
@@ -2324,7 +2280,7 @@
                   "kind": "component",
                   "rect": {
                     "x": 278,
-                    "y": 837,
+                    "y": 745,
                     "w": 13,
                     "h": 13
                   },
@@ -2333,7 +2289,7 @@
               ]
             },
             {
-              "id": "n91",
+              "id": "n89",
               "name": "span",
               "component": "Profile",
               "componentPath": [
@@ -2347,7 +2303,7 @@
               "classes": "flex h-9 w-9 shrink-0 items-center justify-center rounded-full bg-accent-soft",
               "rect": {
                 "x": 35,
-                "y": 885,
+                "y": 793,
                 "w": 36,
                 "h": 36
               },
@@ -2357,7 +2313,7 @@
               },
               "children": [
                 {
-                  "id": "n90",
+                  "id": "n88",
                   "name": "ArtIcon",
                   "component": "ArtIcon",
                   "componentPath": [
@@ -2366,13 +2322,13 @@
                     "Profile",
                     "ArtIcon"
                   ],
-                  "sourceFile": "src/pages/profile/ui/Profile.tsx:266",
+                  "sourceFile": "src/pages/profile/ui/Profile.tsx:256",
                   "tag": "img",
                   "kind": "component",
                   "classes": "block shrink-0",
                   "rect": {
                     "x": 44,
-                    "y": 894,
+                    "y": 802,
                     "w": 18,
                     "h": 18
                   },
@@ -2381,7 +2337,7 @@
               ]
             },
             {
-              "id": "n92",
+              "id": "n90",
               "name": "7 dekabr",
               "component": "Profile",
               "componentPath": [
@@ -2396,7 +2352,7 @@
               "classes": "truncate text-body font-semibold",
               "rect": {
                 "x": 81,
-                "y": 884,
+                "y": 792,
                 "w": 62,
                 "h": 21
               },
@@ -2409,7 +2365,7 @@
               }
             },
             {
-              "id": "n93",
+              "id": "n91",
               "name": "+5 bonus",
               "component": "Profile",
               "componentPath": [
@@ -2424,7 +2380,7 @@
               "classes": "text-caption font-semibold text-activity",
               "rect": {
                 "x": 81,
-                "y": 905,
+                "y": 813,
                 "w": 62,
                 "h": 17
               },
@@ -2437,7 +2393,7 @@
               }
             },
             {
-              "id": "n95",
+              "id": "n93",
               "name": "ActivityStatusBadge",
               "component": "ActivityStatusBadge",
               "componentPath": [
@@ -2446,14 +2402,14 @@
                 "Profile",
                 "ActivityStatusBadge"
               ],
-              "sourceFile": "src/pages/profile/ui/Profile.tsx:282",
+              "sourceFile": "src/pages/profile/ui/Profile.tsx:272",
               "tag": "span",
               "kind": "component",
               "text": "Bajarildi",
               "classes": "inline-flex items-center gap-1 rounded-[var(--radius-full)] px-2.5 py-1 text-caption font-semibold",
               "rect": {
                 "x": 268,
-                "y": 890,
+                "y": 798,
                 "w": 87,
                 "h": 25
               },
@@ -2470,7 +2426,7 @@
               },
               "children": [
                 {
-                  "id": "n94",
+                  "id": "n92",
                   "name": "Check",
                   "component": "Check",
                   "componentPath": [
@@ -2484,7 +2440,7 @@
                   "kind": "component",
                   "rect": {
                     "x": 278,
-                    "y": 896,
+                    "y": 804,
                     "w": 13,
                     "h": 13
                   },
@@ -2493,7 +2449,7 @@
               ]
             },
             {
-              "id": "n97",
+              "id": "n95",
               "name": "span",
               "component": "Profile",
               "componentPath": [
@@ -2507,7 +2463,7 @@
               "classes": "flex h-9 w-9 shrink-0 items-center justify-center rounded-full bg-accent-soft",
               "rect": {
                 "x": 35,
-                "y": 943,
+                "y": 851,
                 "w": 36,
                 "h": 36
               },
@@ -2517,7 +2473,7 @@
               },
               "children": [
                 {
-                  "id": "n96",
+                  "id": "n94",
                   "name": "ArtIcon",
                   "component": "ArtIcon",
                   "componentPath": [
@@ -2526,13 +2482,13 @@
                     "Profile",
                     "ArtIcon"
                   ],
-                  "sourceFile": "src/pages/profile/ui/Profile.tsx:266",
+                  "sourceFile": "src/pages/profile/ui/Profile.tsx:256",
                   "tag": "img",
                   "kind": "component",
                   "classes": "block shrink-0",
                   "rect": {
                     "x": 44,
-                    "y": 952,
+                    "y": 860,
                     "w": 18,
                     "h": 18
                   },
@@ -2541,7 +2497,7 @@
               ]
             },
             {
-              "id": "n98",
+              "id": "n96",
               "name": "23 noyabr",
               "component": "Profile",
               "componentPath": [
@@ -2556,7 +2512,7 @@
               "classes": "truncate text-body font-semibold",
               "rect": {
                 "x": 81,
-                "y": 942,
+                "y": 850,
                 "w": 72,
                 "h": 21
               },
@@ -2569,7 +2525,7 @@
               }
             },
             {
-              "id": "n99",
+              "id": "n97",
               "name": "+10 bonus",
               "component": "Profile",
               "componentPath": [
@@ -2584,7 +2540,7 @@
               "classes": "text-caption font-semibold text-activity",
               "rect": {
                 "x": 81,
-                "y": 963,
+                "y": 871,
                 "w": 72,
                 "h": 17
               },
@@ -2597,7 +2553,7 @@
               }
             },
             {
-              "id": "n101",
+              "id": "n99",
               "name": "ActivityStatusBadge",
               "component": "ActivityStatusBadge",
               "componentPath": [
@@ -2606,14 +2562,14 @@
                 "Profile",
                 "ActivityStatusBadge"
               ],
-              "sourceFile": "src/pages/profile/ui/Profile.tsx:282",
+              "sourceFile": "src/pages/profile/ui/Profile.tsx:272",
               "tag": "span",
               "kind": "component",
               "text": "Bajarildi",
               "classes": "inline-flex items-center gap-1 rounded-[var(--radius-full)] px-2.5 py-1 text-caption font-semibold",
               "rect": {
                 "x": 268,
-                "y": 949,
+                "y": 857,
                 "w": 87,
                 "h": 25
               },
@@ -2630,7 +2586,7 @@
               },
               "children": [
                 {
-                  "id": "n100",
+                  "id": "n98",
                   "name": "Check",
                   "component": "Check",
                   "componentPath": [
@@ -2644,7 +2600,7 @@
                   "kind": "component",
                   "rect": {
                     "x": 278,
-                    "y": 955,
+                    "y": 863,
                     "w": 13,
                     "h": 13
                   },
@@ -2653,7 +2609,7 @@
               ]
             },
             {
-              "id": "n103",
+              "id": "n101",
               "name": "span",
               "component": "Profile",
               "componentPath": [
@@ -2667,7 +2623,7 @@
               "classes": "flex h-9 w-9 shrink-0 items-center justify-center rounded-full bg-accent-soft",
               "rect": {
                 "x": 35,
-                "y": 1002,
+                "y": 910,
                 "w": 36,
                 "h": 36
               },
@@ -2677,7 +2633,7 @@
               },
               "children": [
                 {
-                  "id": "n102",
+                  "id": "n100",
                   "name": "ArtIcon",
                   "component": "ArtIcon",
                   "componentPath": [
@@ -2686,13 +2642,13 @@
                     "Profile",
                     "ArtIcon"
                   ],
-                  "sourceFile": "src/pages/profile/ui/Profile.tsx:266",
+                  "sourceFile": "src/pages/profile/ui/Profile.tsx:256",
                   "tag": "img",
                   "kind": "component",
                   "classes": "block shrink-0",
                   "rect": {
                     "x": 44,
-                    "y": 1011,
+                    "y": 919,
                     "w": 18,
                     "h": 18
                   },
@@ -2701,7 +2657,7 @@
               ]
             },
             {
-              "id": "n104",
+              "id": "n102",
               "name": "22 noyabr",
               "component": "Profile",
               "componentPath": [
@@ -2716,7 +2672,7 @@
               "classes": "truncate text-body font-semibold",
               "rect": {
                 "x": 81,
-                "y": 1001,
+                "y": 909,
                 "w": 72,
                 "h": 21
               },
@@ -2729,7 +2685,7 @@
               }
             },
             {
-              "id": "n105",
+              "id": "n103",
               "name": "+10 bonus",
               "component": "Profile",
               "componentPath": [
@@ -2744,7 +2700,7 @@
               "classes": "text-caption font-semibold text-activity",
               "rect": {
                 "x": 81,
-                "y": 1022,
+                "y": 930,
                 "w": 72,
                 "h": 17
               },
@@ -2757,7 +2713,7 @@
               }
             },
             {
-              "id": "n107",
+              "id": "n105",
               "name": "ActivityStatusBadge",
               "component": "ActivityStatusBadge",
               "componentPath": [
@@ -2766,14 +2722,14 @@
                 "Profile",
                 "ActivityStatusBadge"
               ],
-              "sourceFile": "src/pages/profile/ui/Profile.tsx:282",
+              "sourceFile": "src/pages/profile/ui/Profile.tsx:272",
               "tag": "span",
               "kind": "component",
               "text": "Bajarildi",
               "classes": "inline-flex items-center gap-1 rounded-[var(--radius-full)] px-2.5 py-1 text-caption font-semibold",
               "rect": {
                 "x": 268,
-                "y": 1008,
+                "y": 916,
                 "w": 87,
                 "h": 25
               },
@@ -2790,7 +2746,7 @@
               },
               "children": [
                 {
-                  "id": "n106",
+                  "id": "n104",
                   "name": "Check",
                   "component": "Check",
                   "componentPath": [
@@ -2804,7 +2760,7 @@
                   "kind": "component",
                   "rect": {
                     "x": 278,
-                    "y": 1014,
+                    "y": 922,
                     "w": 13,
                     "h": 13
                   },
@@ -2813,7 +2769,7 @@
               ]
             },
             {
-              "id": "n109",
+              "id": "n107",
               "name": "span",
               "component": "Profile",
               "componentPath": [
@@ -2827,7 +2783,7 @@
               "classes": "flex h-9 w-9 shrink-0 items-center justify-center rounded-full bg-accent-soft",
               "rect": {
                 "x": 35,
-                "y": 1061,
+                "y": 969,
                 "w": 36,
                 "h": 36
               },
@@ -2837,7 +2793,7 @@
               },
               "children": [
                 {
-                  "id": "n108",
+                  "id": "n106",
                   "name": "ArtIcon",
                   "component": "ArtIcon",
                   "componentPath": [
@@ -2846,13 +2802,13 @@
                     "Profile",
                     "ArtIcon"
                   ],
-                  "sourceFile": "src/pages/profile/ui/Profile.tsx:266",
+                  "sourceFile": "src/pages/profile/ui/Profile.tsx:256",
                   "tag": "img",
                   "kind": "component",
                   "classes": "block shrink-0",
                   "rect": {
                     "x": 44,
-                    "y": 1070,
+                    "y": 978,
                     "w": 18,
                     "h": 18
                   },
@@ -2861,7 +2817,7 @@
               ]
             },
             {
-              "id": "n110",
+              "id": "n108",
               "name": "20 noyabr",
               "component": "Profile",
               "componentPath": [
@@ -2876,7 +2832,7 @@
               "classes": "truncate text-body font-semibold",
               "rect": {
                 "x": 81,
-                "y": 1060,
+                "y": 968,
                 "w": 73,
                 "h": 21
               },
@@ -2889,7 +2845,7 @@
               }
             },
             {
-              "id": "n111",
+              "id": "n109",
               "name": "+10 bonus",
               "component": "Profile",
               "componentPath": [
@@ -2904,7 +2860,7 @@
               "classes": "text-caption font-semibold text-activity",
               "rect": {
                 "x": 81,
-                "y": 1081,
+                "y": 989,
                 "w": 73,
                 "h": 17
               },
@@ -2917,7 +2873,7 @@
               }
             },
             {
-              "id": "n113",
+              "id": "n111",
               "name": "ActivityStatusBadge",
               "component": "ActivityStatusBadge",
               "componentPath": [
@@ -2926,14 +2882,14 @@
                 "Profile",
                 "ActivityStatusBadge"
               ],
-              "sourceFile": "src/pages/profile/ui/Profile.tsx:282",
+              "sourceFile": "src/pages/profile/ui/Profile.tsx:272",
               "tag": "span",
               "kind": "component",
               "text": "Bajarildi",
               "classes": "inline-flex items-center gap-1 rounded-[var(--radius-full)] px-2.5 py-1 text-caption font-semibold",
               "rect": {
                 "x": 268,
-                "y": 1067,
+                "y": 975,
                 "w": 87,
                 "h": 25
               },
@@ -2950,7 +2906,7 @@
               },
               "children": [
                 {
-                  "id": "n112",
+                  "id": "n110",
                   "name": "Check",
                   "component": "Check",
                   "componentPath": [
@@ -2964,7 +2920,7 @@
                   "kind": "component",
                   "rect": {
                     "x": 278,
-                    "y": 1073,
+                    "y": 981,
                     "w": 13,
                     "h": 13
                   },
@@ -2973,7 +2929,7 @@
               ]
             },
             {
-              "id": "n115",
+              "id": "n113",
               "name": "span",
               "component": "Profile",
               "componentPath": [
@@ -2987,7 +2943,7 @@
               "classes": "flex h-9 w-9 shrink-0 items-center justify-center rounded-full bg-accent-soft",
               "rect": {
                 "x": 35,
-                "y": 1120,
+                "y": 1028,
                 "w": 36,
                 "h": 36
               },
@@ -2997,7 +2953,7 @@
               },
               "children": [
                 {
-                  "id": "n114",
+                  "id": "n112",
                   "name": "ArtIcon",
                   "component": "ArtIcon",
                   "componentPath": [
@@ -3006,13 +2962,13 @@
                     "Profile",
                     "ArtIcon"
                   ],
-                  "sourceFile": "src/pages/profile/ui/Profile.tsx:266",
+                  "sourceFile": "src/pages/profile/ui/Profile.tsx:256",
                   "tag": "img",
                   "kind": "component",
                   "classes": "block shrink-0",
                   "rect": {
                     "x": 44,
-                    "y": 1129,
+                    "y": 1037,
                     "w": 18,
                     "h": 18
                   },
@@ -3021,7 +2977,7 @@
               ]
             },
             {
-              "id": "n116",
+              "id": "n114",
               "name": "19 noyabr",
               "component": "Profile",
               "componentPath": [
@@ -3036,7 +2992,7 @@
               "classes": "truncate text-body font-semibold",
               "rect": {
                 "x": 81,
-                "y": 1119,
+                "y": 1027,
                 "w": 69,
                 "h": 21
               },
@@ -3049,7 +3005,7 @@
               }
             },
             {
-              "id": "n117",
+              "id": "n115",
               "name": "+10 bonus",
               "component": "Profile",
               "componentPath": [
@@ -3064,7 +3020,7 @@
               "classes": "text-caption font-semibold text-activity",
               "rect": {
                 "x": 81,
-                "y": 1140,
+                "y": 1048,
                 "w": 69,
                 "h": 17
               },
@@ -3077,7 +3033,7 @@
               }
             },
             {
-              "id": "n119",
+              "id": "n117",
               "name": "ActivityStatusBadge",
               "component": "ActivityStatusBadge",
               "componentPath": [
@@ -3086,14 +3042,14 @@
                 "Profile",
                 "ActivityStatusBadge"
               ],
-              "sourceFile": "src/pages/profile/ui/Profile.tsx:282",
+              "sourceFile": "src/pages/profile/ui/Profile.tsx:272",
               "tag": "span",
               "kind": "component",
               "text": "Bajarildi",
               "classes": "inline-flex items-center gap-1 rounded-[var(--radius-full)] px-2.5 py-1 text-caption font-semibold",
               "rect": {
                 "x": 268,
-                "y": 1126,
+                "y": 1034,
                 "w": 87,
                 "h": 25
               },
@@ -3110,7 +3066,7 @@
               },
               "children": [
                 {
-                  "id": "n118",
+                  "id": "n116",
                   "name": "Check",
                   "component": "Check",
                   "componentPath": [
@@ -3124,7 +3080,7 @@
                   "kind": "component",
                   "rect": {
                     "x": 278,
-                    "y": 1132,
+                    "y": 1040,
                     "w": 13,
                     "h": 13
                   },
@@ -3133,7 +3089,7 @@
               ]
             },
             {
-              "id": "n121",
+              "id": "n119",
               "name": "span",
               "component": "Profile",
               "componentPath": [
@@ -3147,7 +3103,7 @@
               "classes": "flex h-9 w-9 shrink-0 items-center justify-center rounded-full bg-accent-soft",
               "rect": {
                 "x": 35,
-                "y": 1179,
+                "y": 1087,
                 "w": 36,
                 "h": 36
               },
@@ -3157,7 +3113,7 @@
               },
               "children": [
                 {
-                  "id": "n120",
+                  "id": "n118",
                   "name": "ArtIcon",
                   "component": "ArtIcon",
                   "componentPath": [
@@ -3166,13 +3122,13 @@
                     "Profile",
                     "ArtIcon"
                   ],
-                  "sourceFile": "src/pages/profile/ui/Profile.tsx:266",
+                  "sourceFile": "src/pages/profile/ui/Profile.tsx:256",
                   "tag": "img",
                   "kind": "component",
                   "classes": "block shrink-0",
                   "rect": {
                     "x": 44,
-                    "y": 1188,
+                    "y": 1096,
                     "w": 18,
                     "h": 18
                   },
@@ -3181,7 +3137,7 @@
               ]
             },
             {
-              "id": "n122",
+              "id": "n120",
               "name": "18 noyabr",
               "component": "Profile",
               "componentPath": [
@@ -3196,7 +3152,7 @@
               "classes": "truncate text-body font-semibold",
               "rect": {
                 "x": 81,
-                "y": 1178,
+                "y": 1086,
                 "w": 69,
                 "h": 21
               },
@@ -3209,7 +3165,7 @@
               }
             },
             {
-              "id": "n123",
+              "id": "n121",
               "name": "+10 bonus",
               "component": "Profile",
               "componentPath": [
@@ -3224,7 +3180,7 @@
               "classes": "text-caption font-semibold text-activity",
               "rect": {
                 "x": 81,
-                "y": 1199,
+                "y": 1107,
                 "w": 69,
                 "h": 17
               },
@@ -3237,7 +3193,7 @@
               }
             },
             {
-              "id": "n125",
+              "id": "n123",
               "name": "ActivityStatusBadge",
               "component": "ActivityStatusBadge",
               "componentPath": [
@@ -3246,14 +3202,14 @@
                 "Profile",
                 "ActivityStatusBadge"
               ],
-              "sourceFile": "src/pages/profile/ui/Profile.tsx:282",
+              "sourceFile": "src/pages/profile/ui/Profile.tsx:272",
               "tag": "span",
               "kind": "component",
               "text": "Bajarildi",
               "classes": "inline-flex items-center gap-1 rounded-[var(--radius-full)] px-2.5 py-1 text-caption font-semibold",
               "rect": {
                 "x": 268,
-                "y": 1185,
+                "y": 1093,
                 "w": 87,
                 "h": 25
               },
@@ -3270,7 +3226,7 @@
               },
               "children": [
                 {
-                  "id": "n124",
+                  "id": "n122",
                   "name": "Check",
                   "component": "Check",
                   "componentPath": [
@@ -3284,7 +3240,7 @@
                   "kind": "component",
                   "rect": {
                     "x": 278,
-                    "y": 1190,
+                    "y": 1098,
                     "w": 13,
                     "h": 13
                   },
@@ -3293,7 +3249,7 @@
               ]
             },
             {
-              "id": "n127",
+              "id": "n125",
               "name": "span",
               "component": "Profile",
               "componentPath": [
@@ -3307,7 +3263,7 @@
               "classes": "flex h-9 w-9 shrink-0 items-center justify-center rounded-full bg-accent-soft",
               "rect": {
                 "x": 35,
-                "y": 1238,
+                "y": 1146,
                 "w": 36,
                 "h": 36
               },
@@ -3317,7 +3273,7 @@
               },
               "children": [
                 {
-                  "id": "n126",
+                  "id": "n124",
                   "name": "ArtIcon",
                   "component": "ArtIcon",
                   "componentPath": [
@@ -3326,13 +3282,13 @@
                     "Profile",
                     "ArtIcon"
                   ],
-                  "sourceFile": "src/pages/profile/ui/Profile.tsx:266",
+                  "sourceFile": "src/pages/profile/ui/Profile.tsx:256",
                   "tag": "img",
                   "kind": "component",
                   "classes": "block shrink-0",
                   "rect": {
                     "x": 44,
-                    "y": 1247,
+                    "y": 1155,
                     "w": 18,
                     "h": 18
                   },
@@ -3341,7 +3297,7 @@
               ]
             },
             {
-              "id": "n128",
+              "id": "n126",
               "name": "16 noyabr",
               "component": "Profile",
               "componentPath": [
@@ -3356,7 +3312,7 @@
               "classes": "truncate text-body font-semibold",
               "rect": {
                 "x": 81,
-                "y": 1237,
+                "y": 1145,
                 "w": 69,
                 "h": 21
               },
@@ -3369,7 +3325,7 @@
               }
             },
             {
-              "id": "n129",
+              "id": "n127",
               "name": "+10 bonus",
               "component": "Profile",
               "componentPath": [
@@ -3384,7 +3340,7 @@
               "classes": "text-caption font-semibold text-activity",
               "rect": {
                 "x": 81,
-                "y": 1258,
+                "y": 1166,
                 "w": 69,
                 "h": 17
               },
@@ -3397,7 +3353,7 @@
               }
             },
             {
-              "id": "n131",
+              "id": "n129",
               "name": "ActivityStatusBadge",
               "component": "ActivityStatusBadge",
               "componentPath": [
@@ -3406,14 +3362,14 @@
                 "Profile",
                 "ActivityStatusBadge"
               ],
-              "sourceFile": "src/pages/profile/ui/Profile.tsx:282",
+              "sourceFile": "src/pages/profile/ui/Profile.tsx:272",
               "tag": "span",
               "kind": "component",
               "text": "Bajarildi",
               "classes": "inline-flex items-center gap-1 rounded-[var(--radius-full)] px-2.5 py-1 text-caption font-semibold",
               "rect": {
                 "x": 268,
-                "y": 1243,
+                "y": 1151,
                 "w": 87,
                 "h": 25
               },
@@ -3430,7 +3386,7 @@
               },
               "children": [
                 {
-                  "id": "n130",
+                  "id": "n128",
                   "name": "Check",
                   "component": "Check",
                   "componentPath": [
@@ -3444,7 +3400,7 @@
                   "kind": "component",
                   "rect": {
                     "x": 278,
-                    "y": 1249,
+                    "y": 1157,
                     "w": 13,
                     "h": 13
                   },
@@ -3455,7 +3411,7 @@
           ]
         },
         {
-          "id": "n152",
+          "id": "n150",
           "name": "TabBar",
           "component": "TabBar",
           "componentPath": [
@@ -3469,14 +3425,14 @@
           "classes": "fixed inset-x-3 z-10 mx-auto max-w-lg",
           "rect": {
             "x": 12,
-            "y": 1326,
+            "y": 1234,
             "w": 366,
             "h": 68
           },
           "styles": {},
           "children": [
             {
-              "id": "n133",
+              "id": "n131",
               "name": "div",
               "component": "TabBar",
               "componentPath": [
@@ -3490,7 +3446,7 @@
               "classes": "kk-glass-bar absolute inset-0 rounded-[var(--radius-xl)]",
               "rect": {
                 "x": 12,
-                "y": 1326,
+                "y": 1234,
                 "w": 366,
                 "h": 68
               },
@@ -3500,7 +3456,7 @@
               }
             },
             {
-              "id": "n134",
+              "id": "n132",
               "name": "Art",
               "component": "Art",
               "componentPath": [
@@ -3514,14 +3470,14 @@
               "kind": "component",
               "rect": {
                 "x": 8,
-                "y": 1330,
+                "y": 1238,
                 "w": 36,
                 "h": 36
               },
               "styles": {}
             },
             {
-              "id": "n135",
+              "id": "n133",
               "name": "Art",
               "component": "Art",
               "componentPath": [
@@ -3535,9 +3491,51 @@
               "kind": "component",
               "rect": {
                 "x": 122,
-                "y": 1324,
+                "y": 1232,
                 "w": 32,
                 "h": 32
+              },
+              "styles": {}
+            },
+            {
+              "id": "n134",
+              "name": "Art",
+              "component": "Art",
+              "componentPath": [
+                "RenderErrorBoundary",
+                "TabBar",
+                "Sparkle",
+                "Art"
+              ],
+              "sourceFile": "src/shared/ui/glass-art/index.tsx:173",
+              "tag": "svg",
+              "kind": "component",
+              "rect": {
+                "x": 144,
+                "y": 1282,
+                "w": 8,
+                "h": 8
+              },
+              "styles": {}
+            },
+            {
+              "id": "n135",
+              "name": "Art",
+              "component": "Art",
+              "componentPath": [
+                "RenderErrorBoundary",
+                "TabBar",
+                "CrescentMoon",
+                "Art"
+              ],
+              "sourceFile": "src/shared/ui/glass-art/index.tsx:75",
+              "tag": "svg",
+              "kind": "component",
+              "rect": {
+                "x": 239,
+                "y": 1270,
+                "w": 28,
+                "h": 28
               },
               "styles": {}
             },
@@ -3555,8 +3553,8 @@
               "tag": "svg",
               "kind": "component",
               "rect": {
-                "x": 144,
-                "y": 1374,
+                "x": 265,
+                "y": 1246,
                 "w": 8,
                 "h": 8
               },
@@ -3564,48 +3562,6 @@
             },
             {
               "id": "n137",
-              "name": "Art",
-              "component": "Art",
-              "componentPath": [
-                "RenderErrorBoundary",
-                "TabBar",
-                "CrescentMoon",
-                "Art"
-              ],
-              "sourceFile": "src/shared/ui/glass-art/index.tsx:75",
-              "tag": "svg",
-              "kind": "component",
-              "rect": {
-                "x": 239,
-                "y": 1362,
-                "w": 28,
-                "h": 28
-              },
-              "styles": {}
-            },
-            {
-              "id": "n138",
-              "name": "Art",
-              "component": "Art",
-              "componentPath": [
-                "RenderErrorBoundary",
-                "TabBar",
-                "Sparkle",
-                "Art"
-              ],
-              "sourceFile": "src/shared/ui/glass-art/index.tsx:173",
-              "tag": "svg",
-              "kind": "component",
-              "rect": {
-                "x": 265,
-                "y": 1338,
-                "w": 8,
-                "h": 8
-              },
-              "styles": {}
-            },
-            {
-              "id": "n139",
               "name": "Art",
               "component": "Art",
               "componentPath": [
@@ -3619,14 +3575,14 @@
               "kind": "component",
               "rect": {
                 "x": 342,
-                "y": 1322,
+                "y": 1230,
                 "w": 40,
                 "h": 40
               },
               "styles": {}
             },
             {
-              "id": "n142",
+              "id": "n140",
               "name": "button",
               "component": "TabBar",
               "componentPath": [
@@ -3640,7 +3596,7 @@
               "classes": "kk-pressable relative flex min-w-0 flex-1 flex-col items-center justify-center",
               "rect": {
                 "x": 18,
-                "y": 1326,
+                "y": 1234,
                 "w": 89,
                 "h": 68
               },
@@ -3654,7 +3610,7 @@
               },
               "children": [
                 {
-                  "id": "n140",
+                  "id": "n138",
                   "name": "DiscoveryTabIcon",
                   "component": "DiscoveryTabIcon",
                   "componentPath": [
@@ -3668,14 +3624,14 @@
                   "kind": "component",
                   "rect": {
                     "x": 49,
-                    "y": 1340,
+                    "y": 1248,
                     "w": 26,
                     "h": 26
                   },
                   "styles": {}
                 },
                 {
-                  "id": "n141",
+                  "id": "n139",
                   "name": "Kashfiyot",
                   "component": "TabBar",
                   "componentPath": [
@@ -3690,7 +3646,7 @@
                   "classes": "text-micro leading-none transition-colors duration-200 font-medium text-text-secondary",
                   "rect": {
                     "x": 37,
-                    "y": 1370,
+                    "y": 1278,
                     "w": 50,
                     "h": 11
                   },
@@ -3705,7 +3661,7 @@
               ]
             },
             {
-              "id": "n145",
+              "id": "n143",
               "name": "button",
               "component": "TabBar",
               "componentPath": [
@@ -3719,7 +3675,7 @@
               "classes": "kk-pressable relative flex min-w-0 flex-1 flex-col items-center justify-center",
               "rect": {
                 "x": 107,
-                "y": 1326,
+                "y": 1234,
                 "w": 89,
                 "h": 68
               },
@@ -3733,7 +3689,7 @@
               },
               "children": [
                 {
-                  "id": "n143",
+                  "id": "n141",
                   "name": "CertificateTabIcon",
                   "component": "CertificateTabIcon",
                   "componentPath": [
@@ -3747,14 +3703,14 @@
                   "kind": "component",
                   "rect": {
                     "x": 138,
-                    "y": 1340,
+                    "y": 1248,
                     "w": 26,
                     "h": 26
                   },
                   "styles": {}
                 },
                 {
-                  "id": "n144",
+                  "id": "n142",
                   "name": "Sertifikat",
                   "component": "TabBar",
                   "componentPath": [
@@ -3769,7 +3725,7 @@
                   "classes": "text-micro leading-none transition-colors duration-200 font-medium text-text-secondary",
                   "rect": {
                     "x": 127,
-                    "y": 1370,
+                    "y": 1278,
                     "w": 48,
                     "h": 11
                   },
@@ -3784,7 +3740,7 @@
               ]
             },
             {
-              "id": "n148",
+              "id": "n146",
               "name": "button",
               "component": "TabBar",
               "componentPath": [
@@ -3798,7 +3754,7 @@
               "classes": "kk-pressable relative flex min-w-0 flex-1 flex-col items-center justify-center",
               "rect": {
                 "x": 195,
-                "y": 1326,
+                "y": 1234,
                 "w": 89,
                 "h": 68
               },
@@ -3812,7 +3768,7 @@
               },
               "children": [
                 {
-                  "id": "n146",
+                  "id": "n144",
                   "name": "TeamTabIcon",
                   "component": "TeamTabIcon",
                   "componentPath": [
@@ -3826,14 +3782,14 @@
                   "kind": "component",
                   "rect": {
                     "x": 226,
-                    "y": 1340,
+                    "y": 1248,
                     "w": 26,
                     "h": 26
                   },
                   "styles": {}
                 },
                 {
-                  "id": "n147",
+                  "id": "n145",
                   "name": "Guruh",
                   "component": "TabBar",
                   "componentPath": [
@@ -3848,7 +3804,7 @@
                   "classes": "text-micro leading-none transition-colors duration-200 font-medium text-text-secondary",
                   "rect": {
                     "x": 223,
-                    "y": 1370,
+                    "y": 1278,
                     "w": 33,
                     "h": 11
                   },
@@ -3863,7 +3819,7 @@
               ]
             },
             {
-              "id": "n151",
+              "id": "n149",
               "name": "button",
               "component": "TabBar",
               "componentPath": [
@@ -3877,7 +3833,7 @@
               "classes": "kk-pressable relative flex min-w-0 flex-1 flex-col items-center justify-center",
               "rect": {
                 "x": 284,
-                "y": 1326,
+                "y": 1234,
                 "w": 89,
                 "h": 68
               },
@@ -3891,7 +3847,7 @@
               },
               "children": [
                 {
-                  "id": "n149",
+                  "id": "n147",
                   "name": "ProfileTabIcon",
                   "component": "ProfileTabIcon",
                   "componentPath": [
@@ -3905,14 +3861,14 @@
                   "kind": "component",
                   "rect": {
                     "x": 315,
-                    "y": 1340,
+                    "y": 1248,
                     "w": 26,
                     "h": 26
                   },
                   "styles": {}
                 },
                 {
-                  "id": "n150",
+                  "id": "n148",
                   "name": "Profil",
                   "component": "TabBar",
                   "componentPath": [
@@ -3927,7 +3883,7 @@
                   "classes": "text-micro leading-none transition-colors duration-200 font-semibold text-accent-dark",
                   "rect": {
                     "x": 314,
-                    "y": 1370,
+                    "y": 1278,
                     "w": 28,
                     "h": 11
                   },

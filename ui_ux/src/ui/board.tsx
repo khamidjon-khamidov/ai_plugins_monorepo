@@ -44,6 +44,7 @@ import {
   IconRotateCcw,
   IconSearch,
   IconSend,
+  IconSparkles,
   IconSun,
   IconTrash,
   IconX,
@@ -613,6 +614,7 @@ export function DesignBoardApp() {
   const [implementTarget, setImplementTarget] = useState<BoardFeatureSection | null>(null);
   const [implementExtraPrompt, setImplementExtraPrompt] = useState('');
   const [implementing, setImplementing] = useState(false);
+  const [showNfHighlights, setShowNfHighlights] = useState(true);
   const implementDialogRef = useRef<HTMLDialogElement | null>(null);
   const [toast, setToast] = useState<string | null>(null);
 
@@ -939,6 +941,7 @@ export function DesignBoardApp() {
   }, [staticMode, activeProjectId, applyProjectPayload]);
 
   const allScreens = manifest?.screens || [];
+  const currentScreenIdSet = useMemo(() => new Set(allScreens.map((s) => s.id)), [allScreens]);
   const newFeatures = manifest?.newFeatures || [];
   const totalNewFeatureScreens = useMemo(
     () => newFeatures.reduce((acc, nf) => acc + (nf.screens?.length || 0), 0),
@@ -1557,7 +1560,18 @@ export function DesignBoardApp() {
 
   const handleManageFeatureSection = useCallback(
     async (sectionId: string, action: 'promote' | 'delete', title?: string) => {
-      if (staticMode || !mcpAppRef.current) return;
+      if (staticMode || !mcpAppRef.current) {
+        if (action === 'delete') {
+          setManifest((prev) =>
+            prev
+              ? { ...prev, newFeatures: (prev.newFeatures || []).filter((nf) => nf.id !== sectionId) }
+              : prev
+          );
+          if (activeTab === `nf:${sectionId}`) setActiveTab('all');
+          showToast(`Removed "${title || sectionId}"`);
+        }
+        return;
+      }
       try {
         const res = await mcpAppRef.current.callServerTool({
           name: 'app_manage_feature_section',
@@ -1645,51 +1659,16 @@ export function DesignBoardApp() {
           role: 'user',
           content: [{ type: 'text', text: cmdText }],
         });
-        const res = await mcpAppRef.current.callServerTool({
-          name: 'app_manage_feature_section',
-          arguments: {
-            projectId: activeProjectId,
-            sectionId: section.id,
-            action: 'promote',
-            title: section.title,
-          },
-        });
-        const sc = res?.structuredContent as any;
-        if (sc?.ok) {
-          setManifest((prev) => {
-            applyProjectPayload(sc, prev);
-            return sc.manifest ?? prev;
-          });
-        }
-        setActiveTab('all');
         setImplementTarget(null);
         setImplementExtraPrompt('');
-        showToast(`Sent implement command · "${section.title}" moved to Current`);
+        showToast(`Sent implement command for "${section.title}" · remove manually after review`);
       } else {
         try {
           await navigator.clipboard.writeText(cmdText);
         } catch {}
-        // Promote into Current in-memory for immediate visual feedback in static viewer
-        setManifest((prev) => {
-          if (!prev) return prev;
-          const nextScreens = [...(prev.screens || [])];
-          const idxById = new Map(nextScreens.map((s, i) => [s.id, i]));
-          for (const s of section.screens || []) {
-            const promoted: BoardScreen = { ...s };
-            delete promoted.featureSectionId;
-            if (idxById.has(s.id)) nextScreens[idxById.get(s.id)!] = promoted;
-            else nextScreens.push(promoted);
-          }
-          return {
-            ...prev,
-            screens: nextScreens,
-            newFeatures: (prev.newFeatures || []).filter((nf) => nf.id !== section.id),
-          };
-        });
-        setActiveTab('all');
         setImplementTarget(null);
         setImplementExtraPrompt('');
-        showToast(`Implement command copied · "${section.title}" moved to Current`);
+        showToast(`Implement command copied for "${section.title}"`);
       }
     } catch {
       showToast(`Failed to send implement command for "${section.title}"`);
@@ -1706,7 +1685,6 @@ export function DesignBoardApp() {
     comments,
     staticMode,
     canMessage,
-    applyProjectPayload,
     showToast,
   ]);
 
@@ -2189,15 +2167,27 @@ export function DesignBoardApp() {
                       const sec = newFeatures.find((nf) => nf.id === row.featureSectionId);
                       if (!sec) return null;
                       return (
-                        <button
-                          type="button"
-                          className="fg-section-implement"
-                          title={`Implement "${sec.title}" in chat and move to Current`}
-                          aria-label={`Implement ${sec.title}`}
-                          onClick={() => setImplementTarget(sec)}
-                        >
-                          <IconCode size={13} />
-                        </button>
+                        <span className="fg-section-nf-controls">
+                          <button
+                            type="button"
+                            className={`fg-section-highlight-toggle${showNfHighlights ? ' active' : ''}`}
+                            aria-pressed={showNfHighlights}
+                            title={showNfHighlights ? 'Hide visual change highlights' : 'Show visual change highlights'}
+                            onClick={() => setShowNfHighlights((v) => !v)}
+                          >
+                            <IconSparkles size={11} />
+                            <span>Highlights</span>
+                          </button>
+                          <button
+                            type="button"
+                            className="fg-section-implement"
+                            title={`Implement "${sec.title}" in chat`}
+                            aria-label={`Implement ${sec.title}`}
+                            onClick={() => setImplementTarget(sec)}
+                          >
+                            <IconCode size={13} />
+                          </button>
+                        </span>
                       );
                     })()}
                   </div>
@@ -2219,10 +2209,24 @@ export function DesignBoardApp() {
                         (commentFilter === 'open' ? !c.resolved : Boolean(c.resolved)))
                   );
 
+                  // Purely visual board-only change highlights for New Features screens (never affects app code)
+                  const isNfScreen = Boolean(s.featureSectionId);
+                  const isBrandNewScreen = isNfScreen && !currentScreenIdSet.has(s.id);
+                  const nfHighlights = (() => {
+                    if (!isNfScreen || !showNfHighlights) return [] as BoardCommentRecord[];
+                    const direct = comments.filter(
+                      (c) => c.screenId === s.id && c.featureSectionId === s.featureSectionId
+                    );
+                    if (direct.length > 0) return direct;
+                    return comments.filter((c) => c.screenId === s.id && !c.resolved);
+                  })();
+
                   return (
                     <div
                       key={sKey}
-                      className={`fg-artboard-wrap${isSel ? ' selected' : ''}${isUpd ? ' updated' : ''}`}
+                      className={`fg-artboard-wrap${isSel ? ' selected' : ''}${isUpd ? ' updated' : ''}${
+                        isBrandNewScreen && showNfHighlights ? ' nf-brand-new' : ''
+                      }`}
                       style={{ left: frame.x, top: frame.y, width: frame.w }}
                     >
                       <div className="fg-artboard-header">
@@ -2233,6 +2237,11 @@ export function DesignBoardApp() {
                           onDoubleClick={() => focusFrame(sKey, 0.9)}
                         >
                           <span className="fg-artboard-name">{s.name}</span>
+                          {isNfScreen && (
+                            <span className={`fg-pill ${isBrandNewScreen ? 'fg-pill-violet' : 'fg-pill-amber'}`}>
+                              {isBrandNewScreen ? 'New' : 'Modified'}
+                            </span>
+                          )}
                           <span className="fg-artboard-dims">
                             {s.width}×{s.height}
                           </span>
@@ -2279,6 +2288,60 @@ export function DesignBoardApp() {
                           loadImage={loadImage}
                           loadFrame={loadFrame}
                         />
+
+                        {/* Purely Visual Board-Only Change Highlights for New Features */}
+                        {nfHighlights.length > 0 && (
+                          <div className="fg-nf-highlights-layer" aria-hidden="true">
+                            {nfHighlights.map((rec) => {
+                              const natW = s.width || 390;
+                              const natH = s.height || 844;
+                              const rect = rec.target?.rect;
+                              const snippet =
+                                rec.comment.length > 44
+                                  ? `${rec.comment.slice(0, 43).trim()}…`
+                                  : rec.comment;
+
+                              if (rect && rect.w > 8 && rect.h > 8) {
+                                const leftPct = Math.max(1, Math.min(94, (rect.x / natW) * 100));
+                                const topPct = Math.max(0.5, Math.min(95, (rect.y / natH) * 100));
+                                const widthPct = Math.max(8, Math.min(98 - leftPct, (rect.w / natW) * 100));
+                                const heightPct = Math.max(3, Math.min(98 - topPct, (rect.h / natH) * 100));
+                                return (
+                                  <div
+                                    key={`hl-${rec.id}`}
+                                    className="fg-nf-hl-box"
+                                    style={{
+                                      left: `${leftPct}%`,
+                                      top: `${topPct}%`,
+                                      width: `${widthPct}%`,
+                                      height: `${heightPct}%`,
+                                    }}
+                                  >
+                                    <span className="fg-nf-hl-tag">
+                                      <span className="fg-nf-hl-num">{rec.pinNumber}</span>
+                                      <span>{snippet}</span>
+                                    </span>
+                                  </div>
+                                );
+                              }
+
+                              const px = rec.pin?.xPct ?? 50;
+                              const py = rec.pin?.yPct ?? 20;
+                              return (
+                                <div
+                                  key={`hl-${rec.id}`}
+                                  className="fg-nf-hl-spot"
+                                  style={{ left: `${px}%`, top: `${py}%` }}
+                                >
+                                  <span className="fg-nf-hl-tag">
+                                    <span className="fg-nf-hl-num">{rec.pinNumber}</span>
+                                    <span>{snippet}</span>
+                                  </span>
+                                </div>
+                              );
+                            })}
+                          </div>
+                        )}
 
                         {/* Rendered Figma To Do Pins */}
                         {framePins.map((rec) => {
@@ -2789,7 +2852,6 @@ export function DesignBoardApp() {
                               onClick={() => setActiveTab(activeTab === fKey ? 'all' : fKey)}
                             >
                               <span className="fg-tree-node-left">
-                                <span className="fg-ftab-dot" style={{ background: f.color }} />
                                 <span className="fg-tree-label">{f.label}</span>
                               </span>
                               <span className="fg-tree-count">{screensInFeature.length}</span>
@@ -2846,7 +2908,6 @@ export function DesignBoardApp() {
                                           onClick={() => setActiveTab(activeTab === gKey ? 'all' : gKey)}
                                         >
                                           <span className="fg-tree-node-left">
-                                            <span className="fg-ftab-dot" style={{ background: g.color }} />
                                             <span className="fg-tree-label">{g.label}</span>
                                           </span>
                                           <span className="fg-tree-count">{gScreens.length}</span>
@@ -2886,10 +2947,7 @@ export function DesignBoardApp() {
                             className={`fg-tree-section-title${activeTab === 'new-features' ? ' active' : ''}`}
                             onClick={() => setActiveTab(activeTab === 'new-features' ? 'all' : 'new-features')}
                           >
-                            <span className="fg-tree-section-title-left">
-                              <span className="fg-ftab-dot" style={{ background: '#8b5cf6' }} />
-                              <span>New Features</span>
-                            </span>
+                            <span>New Features</span>
                             <span className="fg-tree-count">{totalNewFeatureScreens}</span>
                           </button>
 
@@ -2923,7 +2981,6 @@ export function DesignBoardApp() {
                                         onClick={() => setActiveTab(activeTab === nfKey ? 'all' : nfKey)}
                                       >
                                         <span className="fg-tree-node-left">
-                                          <span className="fg-ftab-dot" style={{ background: '#a78bfa' }} />
                                           <span className="fg-tree-label">{nf.title}</span>
                                         </span>
                                         <span className="fg-tree-count">{nfScreens.length}</span>
@@ -2932,23 +2989,21 @@ export function DesignBoardApp() {
                                         <button
                                           type="button"
                                           className="fg-tree-implement-btn"
-                                          title={`Implement "${nf.title}" in chat and move to Current`}
+                                          title={`Implement "${nf.title}" in chat`}
                                           aria-label={`Implement ${nf.title}`}
                                           onClick={() => setImplementTarget(nf)}
                                         >
                                           <IconCode size={12} />
                                         </button>
-                                        {!staticMode && (
-                                          <button
-                                            type="button"
-                                            className="fg-icon-btn fg-icon-btn-danger fg-tree-nf-del"
-                                            title="Delete subsection"
-                                            aria-label={`Delete ${nf.title}`}
-                                            onClick={() => void handleManageFeatureSection(nf.id, 'delete', nf.title)}
-                                          >
-                                            <IconTrash size={11} />
-                                          </button>
-                                        )}
+                                        <button
+                                          type="button"
+                                          className="fg-icon-btn fg-icon-btn-danger fg-tree-nf-del"
+                                          title={`Remove "${nf.title}" manually`}
+                                          aria-label={`Remove ${nf.title}`}
+                                          onClick={() => void handleManageFeatureSection(nf.id, 'delete', nf.title)}
+                                        >
+                                          <IconTrash size={11} />
+                                        </button>
                                       </span>
                                     </div>
 
@@ -3314,13 +3369,12 @@ export function DesignBoardApp() {
 
             <div className="fg-modal-body">
               <p className="fg-modal-desc">
-                This will {canSendToChat ? 'send the implement command to the current chat' : 'copy the implement command'},
-                move{' '}
+                This will {canSendToChat ? 'send the implement command to the current chat' : 'copy the implement command'} for{' '}
                 <strong>
                   {implementTarget.screens.length}{' '}
                   {implementTarget.screens.length === 1 ? 'screen' : 'screens'}
-                </strong>{' '}
-                into <strong>Current</strong>, and remove this subsection from <strong>New Features</strong>.
+                </strong>
+                . This subsection stays under <strong>New Features</strong> so you can review the result and remove it manually when ready.
               </p>
 
               <ul className="fg-modal-screen-list">

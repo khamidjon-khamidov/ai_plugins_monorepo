@@ -235,3 +235,12 @@ export function IconCode({ size = 13, className }: IconProps) {
     </svg>
   );
 }
+
+export function IconSparkles({ size = 13, className }: IconProps) {
+  return (
+    <svg {...base(size, className)}>
+      <path d="M8 2.25l1.35 3.65L13 7.25l-3.65 1.35L8 12.25l-1.35-3.65L3 7.25l3.65-1.35L8 2.25z" />
+      <path d="M12.75 2.25v2M11.75 3.25h2" />
+    </svg>
+  );
+}

@@ -584,6 +584,15 @@ textarea:focus-visible,
   color: var(--fg-amber);
 }
 
+.fg-pill-violet {
+  background: rgba(139, 92, 246, 0.16);
+  color: #a78bfa;
+}
+
+:root[data-theme='light'] .fg-pill-violet {
+  color: #6d28d9;
+}
+
 /* Segmented Controls (Theme & To Do Filters) */
 .fg-segmented {
   display: flex;
@@ -1907,13 +1916,121 @@ textarea:focus-visible,
 }
 
 .fg-tree-nf-del {
-  opacity: 0;
+  opacity: 0.45;
   transition: opacity 120ms ease-out, background-color 120ms ease-out, color 120ms ease-out;
 }
 
 .fg-tree-nf-row:hover .fg-tree-nf-del,
 .fg-tree-nf-row:focus-within .fg-tree-nf-del {
   opacity: 1;
+}
+
+.fg-section-nf-controls {
+  display: inline-flex;
+  align-items: center;
+  gap: 5px;
+  margin-left: 6px;
+}
+
+.fg-section-highlight-toggle {
+  pointer-events: auto;
+  display: inline-flex;
+  align-items: center;
+  gap: 4px;
+  height: 22px;
+  padding: 0 7px;
+  border-radius: 6px;
+  border: 1px solid var(--fg-border-strong);
+  background: var(--fg-surface);
+  color: var(--fg-text-dim);
+  font-size: 10.5px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: background-color 120ms ease-out, border-color 120ms ease-out, color 120ms ease-out;
+}
+
+.fg-section-highlight-toggle:hover {
+  color: var(--fg-text);
+  border-color: rgba(139, 92, 246, 0.45);
+}
+
+.fg-section-highlight-toggle.active {
+  background: rgba(139, 92, 246, 0.16);
+  border-color: rgba(139, 92, 246, 0.42);
+  color: #a78bfa;
+}
+
+:root[data-theme='light'] .fg-section-highlight-toggle.active {
+  color: #6d28d9;
+}
+
+/* Purely Visual Board-Only Change Highlights on New Features Artboards */
+.fg-artboard-wrap.nf-brand-new .fg-artboard-surface {
+  box-shadow: 0 0 0 2px rgba(139, 92, 246, 0.55), 0 0 0 6px rgba(139, 92, 246, 0.14), var(--fg-artboard-shadow);
+}
+
+.fg-nf-highlights-layer {
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
+  z-index: 9;
+}
+
+.fg-nf-hl-box {
+  position: absolute;
+  border-radius: 12px;
+  border: 2px dashed #8b5cf6;
+  background: rgba(139, 92, 246, 0.11);
+  box-shadow: 0 0 0 3px rgba(139, 92, 246, 0.16), inset 0 0 0 1px rgba(255, 255, 255, 0.35);
+}
+
+.fg-nf-hl-spot {
+  position: absolute;
+  width: 34px;
+  height: 34px;
+  transform: translate(-50%, -50%);
+  border-radius: 999px;
+  border: 2px dashed #8b5cf6;
+  background: rgba(139, 92, 246, 0.16);
+  box-shadow: 0 0 0 4px rgba(139, 92, 246, 0.14);
+}
+
+.fg-nf-hl-tag {
+  position: absolute;
+  left: 0;
+  top: -8px;
+  transform: translateY(-100%) scale(var(--label-scale, 1));
+  transform-origin: bottom left;
+  display: inline-flex;
+  align-items: center;
+  gap: 5px;
+  padding: 3px 8px 3px 4px;
+  border-radius: 999px;
+  background: rgba(24, 18, 42, 0.92);
+  border: 1px solid rgba(167, 139, 250, 0.55);
+  color: #f5f3ff;
+  font-size: 10.5px;
+  font-weight: 600;
+  line-height: 1.25;
+  white-space: nowrap;
+  max-width: 260px;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  box-shadow: 0 6px 18px rgba(0, 0, 0, 0.38);
+}
+
+.fg-nf-hl-num {
+  width: 16px;
+  height: 16px;
+  border-radius: 999px;
+  background: #8b5cf6;
+  color: #ffffff;
+  font-size: 9.5px;
+  font-weight: 700;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
 }
 
 .fg-section-box-nf {
