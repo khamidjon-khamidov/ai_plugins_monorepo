@@ -1,0 +1,5013 @@
+{
+  "version": 1,
+  "screenId": "a-challenges",
+  "width": 390,
+  "height": 1412,
+  "capturedAt": "2026-12-18 04:59",
+  "nodeCount": 183,
+  "nodes": [
+    {
+      "id": "n183",
+      "name": "RenderErrorBoundary",
+      "component": "RenderErrorBoundary",
+      "componentPath": [
+        "DataRoutes2",
+        "RenderErrorBoundary"
+      ],
+      "sourceFile": "src/app/App.tsx:8",
+      "tag": "div",
+      "kind": "component",
+      "classes": "min-h-screen",
+      "rect": {
+        "x": 0,
+        "y": 16,
+        "w": 390,
+        "h": 1412
+      },
+      "styles": {},
+      "children": [
+        {
+          "id": "n166",
+          "name": "Challenges",
+          "component": "Challenges",
+          "componentPath": [
+            "DataRoutes2",
+            "RenderErrorBoundary",
+            "Challenges"
+          ],
+          "sourceFile": "src/shared/layouts/base-layout/BaseLayout.tsx:99",
+          "tag": "main",
+          "kind": "component",
+          "classes": "kk-page",
+          "rect": {
+            "x": 0,
+            "y": 16,
+            "w": 390,
+            "h": 1396
+          },
+          "styles": {
+            "padding": "0px 16px 96px 16px"
+          },
+          "children": [
+            {
+              "id": "n4",
+              "name": "PageHeader",
+              "component": "PageHeader",
+              "componentPath": [
+                "DataRoutes2",
+                "RenderErrorBoundary",
+                "Challenges",
+                "PageHeader"
+              ],
+              "sourceFile": "src/pages/challenges/ui/Challenges.tsx:65",
+              "tag": "header",
+              "kind": "component",
+              "classes": "relative mt-4 text-center",
+              "rect": {
+                "x": 16,
+                "y": 16,
+                "w": 358,
+                "h": 28
+              },
+              "styles": {},
+              "children": [
+                {
+                  "id": "n1",
+                  "name": "Challenge'lar",
+                  "component": "PageHeader",
+                  "componentPath": [
+                    "DataRoutes2",
+                    "RenderErrorBoundary",
+                    "Challenges",
+                    "PageHeader"
+                  ],
+                  "sourceFile": "src/pages/challenges/ui/Challenges.tsx:65",
+                  "tag": "h1",
+                  "kind": "text",
+                  "text": "Challenge'lar",
+                  "classes": "text-xl font-extrabold",
+                  "rect": {
+                    "x": 16,
+                    "y": 16,
+                    "w": 358,
+                    "h": 28
+                  },
+                  "styles": {
+                    "fontFamily": "Inter",
+                    "fontSize": "20px",
+                    "fontWeight": "800",
+                    "lineHeight": "28px",
+                    "color": "#303744"
+                  }
+                },
+                {
+                  "id": "n3",
+                  "name": "Button · Yangi",
+                  "component": "PageHeader",
+                  "componentPath": [
+                    "DataRoutes2",
+                    "RenderErrorBoundary",
+                    "Challenges",
+                    "PageHeader"
+                  ],
+                  "sourceFile": "src/pages/challenges/ui/Challenges.tsx:65",
+                  "tag": "button",
+                  "kind": "button",
+                  "text": "Yangi",
+                  "classes": "inline-flex items-center gap-1 rounded-[var(--radius-md)] bg-accent px-2.5 py-1.5 text-xs",
+                  "rect": {
+                    "x": 303,
+                    "y": 16,
+                    "w": 71,
+                    "h": 28
+                  },
+                  "styles": {
+                    "fontFamily": "Inter",
+                    "fontSize": "12px",
+                    "fontWeight": "700",
+                    "lineHeight": "16px",
+                    "color": "#ffffff",
+                    "background": "#3478d4",
+                    "borderRadius": "14px",
+                    "padding": "6px 10px",
+                    "gap": "4px"
+                  },
+                  "children": [
+                    {
+                      "id": "n2",
+                      "name": "Plus",
+                      "component": "Plus",
+                      "componentPath": [
+                        "RenderErrorBoundary",
+                        "Challenges",
+                        "PageHeader",
+                        "Plus"
+                      ],
+                      "sourceFile": "src/pages/challenges/ui/Challenges.tsx:73",
+                      "tag": "svg",
+                      "kind": "component",
+                      "rect": {
+                        "x": 313,
+                        "y": 23,
+                        "w": 14,
+                        "h": 14
+                      },
+                      "styles": {}
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "n134",
+              "name": "RatingSection",
+              "component": "RatingSection",
+              "componentPath": [
+                "DataRoutes2",
+                "RenderErrorBoundary",
+                "Challenges",
+                "RatingSection"
+              ],
+              "sourceFile": "src/pages/challenges/ui/Challenges.tsx:79",
+              "tag": "section",
+              "kind": "component",
+              "classes": "kk-card mt-3 p-3",
+              "rect": {
+                "x": 16,
+                "y": 56,
+                "w": 358,
+                "h": 935
+              },
+              "styles": {
+                "background": "#ffffff",
+                "borderRadius": "18px",
+                "padding": "12px",
+                "border": "1px solid #dce5f0"
+              },
+              "children": [
+                {
+                  "id": "n8",
+                  "name": "SectionHeader",
+                  "component": "SectionHeader",
+                  "componentPath": [
+                    "RenderErrorBoundary",
+                    "Challenges",
+                    "RatingSection",
+                    "SectionHeader"
+                  ],
+                  "sourceFile": "src/pages/challenges/ui/Challenges.tsx:180",
+                  "tag": "div",
+                  "kind": "component",
+                  "classes": "mb-2 flex items-center justify-between gap-2",
+                  "rect": {
+                    "x": 29,
+                    "y": 69,
+                    "w": 332,
+                    "h": 20
+                  },
+                  "styles": {
+                    "gap": "8px"
+                  },
+                  "children": [
+                    {
+                      "id": "n5",
+                      "name": "A'zolar ko'radigan reyting",
+                      "component": "SectionHeader",
+                      "componentPath": [
+                        "RenderErrorBoundary",
+                        "Challenges",
+                        "RatingSection",
+                        "SectionHeader"
+                      ],
+                      "sourceFile": "src/pages/challenges/ui/Challenges.tsx:180",
+                      "tag": "h2",
+                      "kind": "text",
+                      "text": "A'zolar ko'radigan reyting",
+                      "classes": "text-sm font-extrabold",
+                      "rect": {
+                        "x": 29,
+                        "y": 69,
+                        "w": 179,
+                        "h": 20
+                      },
+                      "styles": {
+                        "fontFamily": "Inter",
+                        "fontSize": "14px",
+                        "fontWeight": "800",
+                        "lineHeight": "20px",
+                        "color": "#303744"
+                      }
+                    },
+                    {
+                      "id": "n7",
+                      "name": "Button · Sozlash",
+                      "component": "SectionHeader",
+                      "componentPath": [
+                        "RenderErrorBoundary",
+                        "Challenges",
+                        "RatingSection",
+                        "SectionHeader"
+                      ],
+                      "sourceFile": "src/pages/challenges/ui/Challenges.tsx:180",
+                      "tag": "button",
+                      "kind": "button",
+                      "text": "Sozlash",
+                      "classes": "inline-flex items-center gap-1 text-xs font-semibold text-accent",
+                      "rect": {
+                        "x": 298,
+                        "y": 71,
+                        "w": 63,
+                        "h": 16
+                      },
+                      "styles": {
+                        "fontFamily": "Inter",
+                        "fontSize": "12px",
+                        "fontWeight": "600",
+                        "lineHeight": "16px",
+                        "color": "#3478d4",
+                        "gap": "4px"
+                      },
+                      "children": [
+                        {
+                          "id": "n6",
+                          "name": "Settings2",
+                          "component": "Settings2",
+                          "componentPath": [
+                            "Challenges",
+                            "RatingSection",
+                            "SectionHeader",
+                            "Settings2"
+                          ],
+                          "sourceFile": "src/pages/challenges/ui/Challenges.tsx:189",
+                          "tag": "svg",
+                          "kind": "component",
+                          "rect": {
+                            "x": 298,
+                            "y": 73,
+                            "w": 13,
+                            "h": 13
+                          },
+                          "styles": {}
+                        }
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "id": "n9",
+                  "name": "Avtomatik: barcha faol challenge'lar · balla",
+                  "component": "RatingSection",
+                  "componentPath": [
+                    "DataRoutes2",
+                    "RenderErrorBoundary",
+                    "Challenges",
+                    "RatingSection"
+                  ],
+                  "sourceFile": "src/pages/challenges/ui/Challenges.tsx:79",
+                  "tag": "p",
+                  "kind": "text",
+                  "text": "Avtomatik: barcha faol challenge'lar · balla",
+                  "rect": {
+                    "x": 33,
+                    "y": 97,
+                    "w": 324,
+                    "h": 16
+                  },
+                  "styles": {
+                    "fontFamily": "Inter",
+                    "fontSize": "12px",
+                    "fontWeight": "400",
+                    "lineHeight": "16px",
+                    "color": "#687386"
+                  }
+                },
+                {
+                  "id": "n12",
+                  "name": "span",
+                  "component": "RatingSection",
+                  "componentPath": [
+                    "DataRoutes2",
+                    "RenderErrorBoundary",
+                    "Challenges",
+                    "RatingSection"
+                  ],
+                  "sourceFile": "src/pages/challenges/ui/Challenges.tsx:79",
+                  "tag": "span",
+                  "kind": "section",
+                  "classes": "inline-flex max-w-full items-center gap-1.5 rounded-[var(--radius-full)] bg-accent-soft px-2.5 py-1",
+                  "rect": {
+                    "x": 33,
+                    "y": 119,
+                    "w": 227,
+                    "h": 24
+                  },
+                  "styles": {
+                    "background": "#e4eefc",
+                    "borderRadius": "999px",
+                    "padding": "4px 10px",
+                    "gap": "6px"
+                  },
+                  "children": [
+                    {
+                      "id": "n10",
+                      "name": "Bolam bilan kitob o’qiyman",
+                      "component": "RatingSection",
+                      "componentPath": [
+                        "DataRoutes2",
+                        "RenderErrorBoundary",
+                        "Challenges",
+                        "RatingSection"
+                      ],
+                      "sourceFile": "src/pages/challenges/ui/Challenges.tsx:79",
+                      "tag": "span",
+                      "kind": "text",
+                      "text": "Bolam bilan kitob o’qiyman",
+                      "classes": "truncate",
+                      "rect": {
+                        "x": 43,
+                        "y": 123,
+                        "w": 156,
+                        "h": 16
+                      },
+                      "styles": {
+                        "fontFamily": "Inter",
+                        "fontSize": "12px",
+                        "fontWeight": "700",
+                        "lineHeight": "16px",
+                        "color": "#3478d4"
+                      }
+                    },
+                    {
+                      "id": "n11",
+                      "name": "Clock",
+                      "component": "Clock",
+                      "componentPath": [
+                        "RenderErrorBoundary",
+                        "Challenges",
+                        "RatingSection",
+                        "Clock"
+                      ],
+                      "sourceFile": "src/pages/challenges/ui/Challenges.tsx:221",
+                      "tag": "svg",
+                      "kind": "component",
+                      "rect": {
+                        "x": 205,
+                        "y": 126,
+                        "w": 10,
+                        "h": 10
+                      },
+                      "styles": {}
+                    }
+                  ]
+                },
+                {
+                  "id": "n15",
+                  "name": "span",
+                  "component": "RatingSection",
+                  "componentPath": [
+                    "DataRoutes2",
+                    "RenderErrorBoundary",
+                    "Challenges",
+                    "RatingSection"
+                  ],
+                  "sourceFile": "src/pages/challenges/ui/Challenges.tsx:79",
+                  "tag": "span",
+                  "kind": "section",
+                  "classes": "inline-flex max-w-full items-center gap-1.5 rounded-[var(--radius-full)] bg-accent-soft px-2.5 py-1",
+                  "rect": {
+                    "x": 33,
+                    "y": 149,
+                    "w": 173,
+                    "h": 24
+                  },
+                  "styles": {
+                    "background": "#e4eefc",
+                    "borderRadius": "999px",
+                    "padding": "4px 10px",
+                    "gap": "6px"
+                  },
+                  "children": [
+                    {
+                      "id": "n13",
+                      "name": "Tishlar parvarishi",
+                      "component": "RatingSection",
+                      "componentPath": [
+                        "DataRoutes2",
+                        "RenderErrorBoundary",
+                        "Challenges",
+                        "RatingSection"
+                      ],
+                      "sourceFile": "src/pages/challenges/ui/Challenges.tsx:79",
+                      "tag": "span",
+                      "kind": "text",
+                      "text": "Tishlar parvarishi",
+                      "classes": "truncate",
+                      "rect": {
+                        "x": 43,
+                        "y": 153,
+                        "w": 103,
+                        "h": 16
+                      },
+                      "styles": {
+                        "fontFamily": "Inter",
+                        "fontSize": "12px",
+                        "fontWeight": "700",
+                        "lineHeight": "16px",
+                        "color": "#3478d4"
+                      }
+                    },
+                    {
+                      "id": "n14",
+                      "name": "Clock",
+                      "component": "Clock",
+                      "componentPath": [
+                        "RenderErrorBoundary",
+                        "Challenges",
+                        "RatingSection",
+                        "Clock"
+                      ],
+                      "sourceFile": "src/pages/challenges/ui/Challenges.tsx:221",
+                      "tag": "svg",
+                      "kind": "component",
+                      "rect": {
+                        "x": 152,
+                        "y": 156,
+                        "w": 10,
+                        "h": 10
+                      },
+                      "styles": {}
+                    }
+                  ]
+                },
+                {
+                  "id": "n24",
+                  "name": "LeaderboardRow",
+                  "component": "LeaderboardRow",
+                  "componentPath": [
+                    "RenderErrorBoundary",
+                    "Challenges",
+                    "RatingSection",
+                    "LeaderboardRow"
+                  ],
+                  "sourceFile": "src/pages/challenges/ui/Challenges.tsx:262",
+                  "tag": "div",
+                  "kind": "component",
+                  "classes": "flex items-center gap-3 border-b border-border py-2.5 last:border-b-0",
+                  "rect": {
+                    "x": 29,
+                    "y": 181,
+                    "w": 332,
+                    "h": 57
+                  },
+                  "styles": {
+                    "padding": "10px 0px",
+                    "gap": "12px"
+                  },
+                  "children": [
+                    {
+                      "id": "n16",
+                      "name": "1",
+                      "component": "LeaderboardRow",
+                      "componentPath": [
+                        "RenderErrorBoundary",
+                        "Challenges",
+                        "RatingSection",
+                        "LeaderboardRow"
+                      ],
+                      "sourceFile": "src/pages/challenges/ui/Challenges.tsx:262",
+                      "tag": "span",
+                      "kind": "text",
+                      "text": "1",
+                      "classes": "w-6 shrink-0 text-center text-sm font-extrabold text-text-secondary",
+                      "rect": {
+                        "x": 29,
+                        "y": 199,
+                        "w": 24,
+                        "h": 20
+                      },
+                      "styles": {
+                        "fontFamily": "Inter",
+                        "fontSize": "14px",
+                        "fontWeight": "800",
+                        "lineHeight": "20px",
+                        "color": "#687386"
+                      }
+                    },
+                    {
+                      "id": "n17",
+                      "name": "MemberAvatar",
+                      "component": "MemberAvatar",
+                      "componentPath": [
+                        "Challenges",
+                        "RatingSection",
+                        "LeaderboardRow",
+                        "MemberAvatar"
+                      ],
+                      "sourceFile": "src/entities/leaderboard-row/ui/LeaderboardRow.tsx:28",
+                      "tag": "span",
+                      "kind": "component",
+                      "text": "M",
+                      "classes": "flex shrink-0 items-center justify-center rounded-full bg-accent-soft font-bold text-accent",
+                      "rect": {
+                        "x": 65,
+                        "y": 192,
+                        "w": 34,
+                        "h": 34
+                      },
+                      "styles": {
+                        "fontFamily": "Inter",
+                        "fontSize": "13px",
+                        "fontWeight": "700",
+                        "lineHeight": "19px",
+                        "color": "#3478d4",
+                        "background": "#e4eefc",
+                        "borderRadius": "33554400px"
+                      }
+                    },
+                    {
+                      "id": "n18",
+                      "name": "Madina",
+                      "component": "LeaderboardRow",
+                      "componentPath": [
+                        "RenderErrorBoundary",
+                        "Challenges",
+                        "RatingSection",
+                        "LeaderboardRow"
+                      ],
+                      "sourceFile": "src/pages/challenges/ui/Challenges.tsx:262",
+                      "tag": "p",
+                      "kind": "text",
+                      "text": "Madina",
+                      "classes": "truncate text-sm font-semibold",
+                      "rect": {
+                        "x": 111,
+                        "y": 191,
+                        "w": 191,
+                        "h": 20
+                      },
+                      "styles": {
+                        "fontFamily": "Inter",
+                        "fontSize": "14px",
+                        "fontWeight": "600",
+                        "lineHeight": "20px",
+                        "color": "#303744"
+                      }
+                    },
+                    {
+                      "id": "n20",
+                      "name": "p",
+                      "component": "LeaderboardRow",
+                      "componentPath": [
+                        "RenderErrorBoundary",
+                        "Challenges",
+                        "RatingSection",
+                        "LeaderboardRow"
+                      ],
+                      "sourceFile": "src/pages/challenges/ui/Challenges.tsx:262",
+                      "tag": "p",
+                      "kind": "container",
+                      "classes": "truncate text-xs text-text-secondary",
+                      "rect": {
+                        "x": 111,
+                        "y": 211,
+                        "w": 191,
+                        "h": 16
+                      },
+                      "styles": {},
+                      "children": [
+                        {
+                          "id": "n19",
+                          "name": "900000000005",
+                          "component": "LeaderboardRow",
+                          "componentPath": [
+                            "RenderErrorBoundary",
+                            "Challenges",
+                            "RatingSection",
+                            "LeaderboardRow"
+                          ],
+                          "sourceFile": "src/pages/challenges/ui/Challenges.tsx:262",
+                          "tag": "span",
+                          "kind": "text",
+                          "text": "900000000005",
+                          "classes": "selectable",
+                          "rect": {
+                            "x": 111,
+                            "y": 211,
+                            "w": 90,
+                            "h": 15
+                          },
+                          "styles": {
+                            "fontFamily": "Inter",
+                            "fontSize": "12px",
+                            "fontWeight": "400",
+                            "lineHeight": "16px",
+                            "color": "#687386"
+                          }
+                        }
+                      ]
+                    },
+                    {
+                      "id": "n22",
+                      "name": "Medal",
+                      "component": "Medal",
+                      "componentPath": [
+                        "Challenges",
+                        "RatingSection",
+                        "LeaderboardRow",
+                        "Medal"
+                      ],
+                      "sourceFile": "src/entities/leaderboard-row/ui/LeaderboardRow.tsx:56",
+                      "tag": "span",
+                      "kind": "component",
+                      "classes": "inline-flex items-center gap-1 text-sm font-semibold",
+                      "rect": {
+                        "x": 314,
+                        "y": 199,
+                        "w": 18,
+                        "h": 20
+                      },
+                      "styles": {
+                        "gap": "4px"
+                      },
+                      "children": [
+                        {
+                          "id": "n21",
+                          "name": "🏆",
+                          "component": "Medal",
+                          "componentPath": [
+                            "Challenges",
+                            "RatingSection",
+                            "LeaderboardRow",
+                            "Medal"
+                          ],
+                          "sourceFile": "src/entities/leaderboard-row/ui/LeaderboardRow.tsx:56",
+                          "tag": "span",
+                          "kind": "text",
+                          "text": "🏆",
+                          "rect": {
+                            "x": 314,
+                            "y": 199,
+                            "w": 18,
+                            "h": 20
+                          },
+                          "styles": {
+                            "fontFamily": "Inter",
+                            "fontSize": "14px",
+                            "fontWeight": "600",
+                            "lineHeight": "20px",
+                            "color": "#f6b92b"
+                          }
+                        }
+                      ]
+                    },
+                    {
+                      "id": "n23",
+                      "name": "115",
+                      "component": "LeaderboardRow",
+                      "componentPath": [
+                        "RenderErrorBoundary",
+                        "Challenges",
+                        "RatingSection",
+                        "LeaderboardRow"
+                      ],
+                      "sourceFile": "src/pages/challenges/ui/Challenges.tsx:262",
+                      "tag": "span",
+                      "kind": "text",
+                      "text": "115",
+                      "classes": "text-sm font-extrabold text-accent",
+                      "rect": {
+                        "x": 340,
+                        "y": 199,
+                        "w": 21,
+                        "h": 20
+                      },
+                      "styles": {
+                        "fontFamily": "Inter",
+                        "fontSize": "14px",
+                        "fontWeight": "800",
+                        "lineHeight": "20px",
+                        "color": "#3478d4"
+                      }
+                    }
+                  ]
+                },
+                {
+                  "id": "n33",
+                  "name": "LeaderboardRow",
+                  "component": "LeaderboardRow",
+                  "componentPath": [
+                    "RenderErrorBoundary",
+                    "Challenges",
+                    "RatingSection",
+                    "LeaderboardRow"
+                  ],
+                  "sourceFile": "src/pages/challenges/ui/Challenges.tsx:262",
+                  "tag": "div",
+                  "kind": "component",
+                  "classes": "flex items-center gap-3 border-b border-border py-2.5 last:border-b-0",
+                  "rect": {
+                    "x": 29,
+                    "y": 238,
+                    "w": 332,
+                    "h": 57
+                  },
+                  "styles": {
+                    "padding": "10px 0px",
+                    "gap": "12px"
+                  },
+                  "children": [
+                    {
+                      "id": "n25",
+                      "name": "2",
+                      "component": "LeaderboardRow",
+                      "componentPath": [
+                        "RenderErrorBoundary",
+                        "Challenges",
+                        "RatingSection",
+                        "LeaderboardRow"
+                      ],
+                      "sourceFile": "src/pages/challenges/ui/Challenges.tsx:262",
+                      "tag": "span",
+                      "kind": "text",
+                      "text": "2",
+                      "classes": "w-6 shrink-0 text-center text-sm font-extrabold text-text-secondary",
+                      "rect": {
+                        "x": 29,
+                        "y": 256,
+                        "w": 24,
+                        "h": 20
+                      },
+                      "styles": {
+                        "fontFamily": "Inter",
+                        "fontSize": "14px",
+                        "fontWeight": "800",
+                        "lineHeight": "20px",
+                        "color": "#687386"
+                      }
+                    },
+                    {
+                      "id": "n26",
+                      "name": "MemberAvatar",
+                      "component": "MemberAvatar",
+                      "componentPath": [
+                        "Challenges",
+                        "RatingSection",
+                        "LeaderboardRow",
+                        "MemberAvatar"
+                      ],
+                      "sourceFile": "src/entities/leaderboard-row/ui/LeaderboardRow.tsx:28",
+                      "tag": "span",
+                      "kind": "component",
+                      "text": "SY",
+                      "classes": "flex shrink-0 items-center justify-center rounded-full bg-accent-soft font-bold text-accent",
+                      "rect": {
+                        "x": 65,
+                        "y": 249,
+                        "w": 34,
+                        "h": 34
+                      },
+                      "styles": {
+                        "fontFamily": "Inter",
+                        "fontSize": "13px",
+                        "fontWeight": "700",
+                        "lineHeight": "19px",
+                        "color": "#3478d4",
+                        "background": "#e4eefc",
+                        "borderRadius": "33554400px"
+                      }
+                    },
+                    {
+                      "id": "n27",
+                      "name": "Sevara Yusupova",
+                      "component": "LeaderboardRow",
+                      "componentPath": [
+                        "RenderErrorBoundary",
+                        "Challenges",
+                        "RatingSection",
+                        "LeaderboardRow"
+                      ],
+                      "sourceFile": "src/pages/challenges/ui/Challenges.tsx:262",
+                      "tag": "p",
+                      "kind": "text",
+                      "text": "Sevara Yusupova",
+                      "classes": "truncate text-sm font-semibold",
+                      "rect": {
+                        "x": 111,
+                        "y": 248,
+                        "w": 194,
+                        "h": 20
+                      },
+                      "styles": {
+                        "fontFamily": "Inter",
+                        "fontSize": "14px",
+                        "fontWeight": "600",
+                        "lineHeight": "20px",
+                        "color": "#303744"
+                      }
+                    },
+                    {
+                      "id": "n29",
+                      "name": "p",
+                      "component": "LeaderboardRow",
+                      "componentPath": [
+                        "RenderErrorBoundary",
+                        "Challenges",
+                        "RatingSection",
+                        "LeaderboardRow"
+                      ],
+                      "sourceFile": "src/pages/challenges/ui/Challenges.tsx:262",
+                      "tag": "p",
+                      "kind": "container",
+                      "classes": "truncate text-xs text-text-secondary",
+                      "rect": {
+                        "x": 111,
+                        "y": 268,
+                        "w": 194,
+                        "h": 16
+                      },
+                      "styles": {},
+                      "children": [
+                        {
+                          "id": "n28",
+                          "name": "900000000004",
+                          "component": "LeaderboardRow",
+                          "componentPath": [
+                            "RenderErrorBoundary",
+                            "Challenges",
+                            "RatingSection",
+                            "LeaderboardRow"
+                          ],
+                          "sourceFile": "src/pages/challenges/ui/Challenges.tsx:262",
+                          "tag": "span",
+                          "kind": "text",
+                          "text": "900000000004",
+                          "classes": "selectable",
+                          "rect": {
+                            "x": 111,
+                            "y": 268,
+                            "w": 91,
+                            "h": 15
+                          },
+                          "styles": {
+                            "fontFamily": "Inter",
+                            "fontSize": "12px",
+                            "fontWeight": "400",
+                            "lineHeight": "16px",
+                            "color": "#687386"
+                          }
+                        }
+                      ]
+                    },
+                    {
+                      "id": "n31",
+                      "name": "Medal",
+                      "component": "Medal",
+                      "componentPath": [
+                        "Challenges",
+                        "RatingSection",
+                        "LeaderboardRow",
+                        "Medal"
+                      ],
+                      "sourceFile": "src/entities/leaderboard-row/ui/LeaderboardRow.tsx:56",
+                      "tag": "span",
+                      "kind": "component",
+                      "classes": "inline-flex items-center gap-1 text-sm font-semibold",
+                      "rect": {
+                        "x": 317,
+                        "y": 256,
+                        "w": 18,
+                        "h": 20
+                      },
+                      "styles": {
+                        "gap": "4px"
+                      },
+                      "children": [
+                        {
+                          "id": "n30",
+                          "name": "🥈",
+                          "component": "Medal",
+                          "componentPath": [
+                            "Challenges",
+                            "RatingSection",
+                            "LeaderboardRow",
+                            "Medal"
+                          ],
+                          "sourceFile": "src/entities/leaderboard-row/ui/LeaderboardRow.tsx:56",
+                          "tag": "span",
+                          "kind": "text",
+                          "text": "🥈",
+                          "rect": {
+                            "x": 317,
+                            "y": 256,
+                            "w": 18,
+                            "h": 20
+                          },
+                          "styles": {
+                            "fontFamily": "Inter",
+                            "fontSize": "14px",
+                            "fontWeight": "600",
+                            "lineHeight": "20px",
+                            "color": "#9aa4b5"
+                          }
+                        }
+                      ]
+                    },
+                    {
+                      "id": "n32",
+                      "name": "82",
+                      "component": "LeaderboardRow",
+                      "componentPath": [
+                        "RenderErrorBoundary",
+                        "Challenges",
+                        "RatingSection",
+                        "LeaderboardRow"
+                      ],
+                      "sourceFile": "src/pages/challenges/ui/Challenges.tsx:262",
+                      "tag": "span",
+                      "kind": "text",
+                      "text": "82",
+                      "classes": "text-sm font-extrabold text-accent",
+                      "rect": {
+                        "x": 343,
+                        "y": 256,
+                        "w": 18,
+                        "h": 20
+                      },
+                      "styles": {
+                        "fontFamily": "Inter",
+                        "fontSize": "14px",
+                        "fontWeight": "800",
+                        "lineHeight": "20px",
+                        "color": "#3478d4"
+                      }
+                    }
+                  ]
+                },
+                {
+                  "id": "n42",
+                  "name": "LeaderboardRow",
+                  "component": "LeaderboardRow",
+                  "componentPath": [
+                    "RenderErrorBoundary",
+                    "Challenges",
+                    "RatingSection",
+                    "LeaderboardRow"
+                  ],
+                  "sourceFile": "src/pages/challenges/ui/Challenges.tsx:262",
+                  "tag": "div",
+                  "kind": "component",
+                  "classes": "flex items-center gap-3 border-b border-border py-2.5 last:border-b-0",
+                  "rect": {
+                    "x": 29,
+                    "y": 295,
+                    "w": 332,
+                    "h": 57
+                  },
+                  "styles": {
+                    "padding": "10px 0px",
+                    "gap": "12px"
+                  },
+                  "children": [
+                    {
+                      "id": "n34",
+                      "name": "3",
+                      "component": "LeaderboardRow",
+                      "componentPath": [
+                        "RenderErrorBoundary",
+                        "Challenges",
+                        "RatingSection",
+                        "LeaderboardRow"
+                      ],
+                      "sourceFile": "src/pages/challenges/ui/Challenges.tsx:262",
+                      "tag": "span",
+                      "kind": "text",
+                      "text": "3",
+                      "classes": "w-6 shrink-0 text-center text-sm font-extrabold text-text-secondary",
+                      "rect": {
+                        "x": 29,
+                        "y": 313,
+                        "w": 24,
+                        "h": 20
+                      },
+                      "styles": {
+                        "fontFamily": "Inter",
+                        "fontSize": "14px",
+                        "fontWeight": "800",
+                        "lineHeight": "20px",
+                        "color": "#687386"
+                      }
+                    },
+                    {
+                      "id": "n35",
+                      "name": "MemberAvatar",
+                      "component": "MemberAvatar",
+                      "componentPath": [
+                        "Challenges",
+                        "RatingSection",
+                        "LeaderboardRow",
+                        "MemberAvatar"
+                      ],
+                      "sourceFile": "src/entities/leaderboard-row/ui/LeaderboardRow.tsx:28",
+                      "tag": "span",
+                      "kind": "component",
+                      "text": "GI",
+                      "classes": "flex shrink-0 items-center justify-center rounded-full bg-accent-soft font-bold text-accent",
+                      "rect": {
+                        "x": 65,
+                        "y": 306,
+                        "w": 34,
+                        "h": 34
+                      },
+                      "styles": {
+                        "fontFamily": "Inter",
+                        "fontSize": "13px",
+                        "fontWeight": "700",
+                        "lineHeight": "19px",
+                        "color": "#3478d4",
+                        "background": "#e4eefc",
+                        "borderRadius": "33554400px"
+                      }
+                    },
+                    {
+                      "id": "n36",
+                      "name": "Gulnora Ismoilova",
+                      "component": "LeaderboardRow",
+                      "componentPath": [
+                        "RenderErrorBoundary",
+                        "Challenges",
+                        "RatingSection",
+                        "LeaderboardRow"
+                      ],
+                      "sourceFile": "src/pages/challenges/ui/Challenges.tsx:262",
+                      "tag": "p",
+                      "kind": "text",
+                      "text": "Gulnora Ismoilova",
+                      "classes": "truncate text-sm font-semibold",
+                      "rect": {
+                        "x": 111,
+                        "y": 305,
+                        "w": 194,
+                        "h": 20
+                      },
+                      "styles": {
+                        "fontFamily": "Inter",
+                        "fontSize": "14px",
+                        "fontWeight": "600",
+                        "lineHeight": "20px",
+                        "color": "#303744"
+                      }
+                    },
+                    {
+                      "id": "n38",
+                      "name": "p",
+                      "component": "LeaderboardRow",
+                      "componentPath": [
+                        "RenderErrorBoundary",
+                        "Challenges",
+                        "RatingSection",
+                        "LeaderboardRow"
+                      ],
+                      "sourceFile": "src/pages/challenges/ui/Challenges.tsx:262",
+                      "tag": "p",
+                      "kind": "container",
+                      "classes": "truncate text-xs text-text-secondary",
+                      "rect": {
+                        "x": 111,
+                        "y": 325,
+                        "w": 194,
+                        "h": 16
+                      },
+                      "styles": {},
+                      "children": [
+                        {
+                          "id": "n37",
+                          "name": "900000000006",
+                          "component": "LeaderboardRow",
+                          "componentPath": [
+                            "RenderErrorBoundary",
+                            "Challenges",
+                            "RatingSection",
+                            "LeaderboardRow"
+                          ],
+                          "sourceFile": "src/pages/challenges/ui/Challenges.tsx:262",
+                          "tag": "span",
+                          "kind": "text",
+                          "text": "900000000006",
+                          "classes": "selectable",
+                          "rect": {
+                            "x": 111,
+                            "y": 325,
+                            "w": 91,
+                            "h": 15
+                          },
+                          "styles": {
+                            "fontFamily": "Inter",
+                            "fontSize": "12px",
+                            "fontWeight": "400",
+                            "lineHeight": "16px",
+                            "color": "#687386"
+                          }
+                        }
+                      ]
+                    },
+                    {
+                      "id": "n40",
+                      "name": "Medal",
+                      "component": "Medal",
+                      "componentPath": [
+                        "Challenges",
+                        "RatingSection",
+                        "LeaderboardRow",
+                        "Medal"
+                      ],
+                      "sourceFile": "src/entities/leaderboard-row/ui/LeaderboardRow.tsx:56",
+                      "tag": "span",
+                      "kind": "component",
+                      "classes": "inline-flex items-center gap-1 text-sm font-semibold",
+                      "rect": {
+                        "x": 317,
+                        "y": 313,
+                        "w": 18,
+                        "h": 20
+                      },
+                      "styles": {
+                        "gap": "4px"
+                      },
+                      "children": [
+                        {
+                          "id": "n39",
+                          "name": "🥉",
+                          "component": "Medal",
+                          "componentPath": [
+                            "Challenges",
+                            "RatingSection",
+                            "LeaderboardRow",
+                            "Medal"
+                          ],
+                          "sourceFile": "src/entities/leaderboard-row/ui/LeaderboardRow.tsx:56",
+                          "tag": "span",
+                          "kind": "text",
+                          "text": "🥉",
+                          "rect": {
+                            "x": 317,
+                            "y": 313,
+                            "w": 18,
+                            "h": 20
+                          },
+                          "styles": {
+                            "fontFamily": "Inter",
+                            "fontSize": "14px",
+                            "fontWeight": "600",
+                            "lineHeight": "20px",
+                            "color": "#c47a3d"
+                          }
+                        }
+                      ]
+                    },
+                    {
+                      "id": "n41",
+                      "name": "70",
+                      "component": "LeaderboardRow",
+                      "componentPath": [
+                        "RenderErrorBoundary",
+                        "Challenges",
+                        "RatingSection",
+                        "LeaderboardRow"
+                      ],
+                      "sourceFile": "src/pages/challenges/ui/Challenges.tsx:262",
+                      "tag": "span",
+                      "kind": "text",
+                      "text": "70",
+                      "classes": "text-sm font-extrabold text-accent",
+                      "rect": {
+                        "x": 343,
+                        "y": 313,
+                        "w": 18,
+                        "h": 20
+                      },
+                      "styles": {
+                        "fontFamily": "Inter",
+                        "fontSize": "14px",
+                        "fontWeight": "800",
+                        "lineHeight": "20px",
+                        "color": "#3478d4"
+                      }
+                    }
+                  ]
+                },
+                {
+                  "id": "n51",
+                  "name": "LeaderboardRow",
+                  "component": "LeaderboardRow",
+                  "componentPath": [
+                    "RenderErrorBoundary",
+                    "Challenges",
+                    "RatingSection",
+                    "LeaderboardRow"
+                  ],
+                  "sourceFile": "src/pages/challenges/ui/Challenges.tsx:262",
+                  "tag": "div",
+                  "kind": "component",
+                  "classes": "flex items-center gap-3 border-b border-border py-2.5 last:border-b-0",
+                  "rect": {
+                    "x": 29,
+                    "y": 352,
+                    "w": 332,
+                    "h": 57
+                  },
+                  "styles": {
+                    "padding": "10px 0px",
+                    "gap": "12px"
+                  },
+                  "children": [
+                    {
+                      "id": "n43",
+                      "name": "4",
+                      "component": "LeaderboardRow",
+                      "componentPath": [
+                        "RenderErrorBoundary",
+                        "Challenges",
+                        "RatingSection",
+                        "LeaderboardRow"
+                      ],
+                      "sourceFile": "src/pages/challenges/ui/Challenges.tsx:262",
+                      "tag": "span",
+                      "kind": "text",
+                      "text": "4",
+                      "classes": "w-6 shrink-0 text-center text-sm font-extrabold text-text-secondary",
+                      "rect": {
+                        "x": 29,
+                        "y": 370,
+                        "w": 24,
+                        "h": 20
+                      },
+                      "styles": {
+                        "fontFamily": "Inter",
+                        "fontSize": "14px",
+                        "fontWeight": "800",
+                        "lineHeight": "20px",
+                        "color": "#687386"
+                      }
+                    },
+                    {
+                      "id": "n44",
+                      "name": "MemberAvatar",
+                      "component": "MemberAvatar",
+                      "componentPath": [
+                        "Challenges",
+                        "RatingSection",
+                        "LeaderboardRow",
+                        "MemberAvatar"
+                      ],
+                      "sourceFile": "src/entities/leaderboard-row/ui/LeaderboardRow.tsx:28",
+                      "tag": "img",
+                      "kind": "component",
+                      "classes": "shrink-0 rounded-full object-cover",
+                      "rect": {
+                        "x": 65,
+                        "y": 363,
+                        "w": 34,
+                        "h": 34
+                      },
+                      "styles": {
+                        "borderRadius": "33554400px"
+                      }
+                    },
+                    {
+                      "id": "n45",
+                      "name": "Raqamli Do'kon Admin",
+                      "component": "LeaderboardRow",
+                      "componentPath": [
+                        "RenderErrorBoundary",
+                        "Challenges",
+                        "RatingSection",
+                        "LeaderboardRow"
+                      ],
+                      "sourceFile": "src/pages/challenges/ui/Challenges.tsx:262",
+                      "tag": "p",
+                      "kind": "text",
+                      "text": "Raqamli Do'kon Admin",
+                      "classes": "truncate text-sm font-semibold",
+                      "rect": {
+                        "x": 111,
+                        "y": 362,
+                        "w": 193,
+                        "h": 20
+                      },
+                      "styles": {
+                        "fontFamily": "Inter",
+                        "fontSize": "14px",
+                        "fontWeight": "600",
+                        "lineHeight": "20px",
+                        "color": "#303744"
+                      }
+                    },
+                    {
+                      "id": "n47",
+                      "name": "p",
+                      "component": "LeaderboardRow",
+                      "componentPath": [
+                        "RenderErrorBoundary",
+                        "Challenges",
+                        "RatingSection",
+                        "LeaderboardRow"
+                      ],
+                      "sourceFile": "src/pages/challenges/ui/Challenges.tsx:262",
+                      "tag": "p",
+                      "kind": "container",
+                      "classes": "truncate text-xs text-text-secondary",
+                      "rect": {
+                        "x": 111,
+                        "y": 382,
+                        "w": 193,
+                        "h": 16
+                      },
+                      "styles": {},
+                      "children": [
+                        {
+                          "id": "n46",
+                          "name": "7018007084",
+                          "component": "LeaderboardRow",
+                          "componentPath": [
+                            "RenderErrorBoundary",
+                            "Challenges",
+                            "RatingSection",
+                            "LeaderboardRow"
+                          ],
+                          "sourceFile": "src/pages/challenges/ui/Challenges.tsx:262",
+                          "tag": "span",
+                          "kind": "text",
+                          "text": "7018007084",
+                          "classes": "selectable",
+                          "rect": {
+                            "x": 111,
+                            "y": 382,
+                            "w": 71,
+                            "h": 15
+                          },
+                          "styles": {
+                            "fontFamily": "Inter",
+                            "fontSize": "12px",
+                            "fontWeight": "400",
+                            "lineHeight": "16px",
+                            "color": "#687386"
+                          }
+                        }
+                      ]
+                    },
+                    {
+                      "id": "n49",
+                      "name": "Medal",
+                      "component": "Medal",
+                      "componentPath": [
+                        "Challenges",
+                        "RatingSection",
+                        "LeaderboardRow",
+                        "Medal"
+                      ],
+                      "sourceFile": "src/entities/leaderboard-row/ui/LeaderboardRow.tsx:56",
+                      "tag": "span",
+                      "kind": "component",
+                      "classes": "inline-flex items-center gap-1 text-sm font-semibold",
+                      "rect": {
+                        "x": 316,
+                        "y": 370,
+                        "w": 18,
+                        "h": 20
+                      },
+                      "styles": {
+                        "gap": "4px"
+                      },
+                      "children": [
+                        {
+                          "id": "n48",
+                          "name": "⭐",
+                          "component": "Medal",
+                          "componentPath": [
+                            "Challenges",
+                            "RatingSection",
+                            "LeaderboardRow",
+                            "Medal"
+                          ],
+                          "sourceFile": "src/entities/leaderboard-row/ui/LeaderboardRow.tsx:56",
+                          "tag": "span",
+                          "kind": "text",
+                          "text": "⭐",
+                          "rect": {
+                            "x": 316,
+                            "y": 370,
+                            "w": 18,
+                            "h": 20
+                          },
+                          "styles": {
+                            "fontFamily": "Inter",
+                            "fontSize": "14px",
+                            "fontWeight": "600",
+                            "lineHeight": "20px",
+                            "color": "#3478d4"
+                          }
+                        }
+                      ]
+                    },
+                    {
+                      "id": "n50",
+                      "name": "69",
+                      "component": "LeaderboardRow",
+                      "componentPath": [
+                        "RenderErrorBoundary",
+                        "Challenges",
+                        "RatingSection",
+                        "LeaderboardRow"
+                      ],
+                      "sourceFile": "src/pages/challenges/ui/Challenges.tsx:262",
+                      "tag": "span",
+                      "kind": "text",
+                      "text": "69",
+                      "classes": "text-sm font-extrabold text-accent",
+                      "rect": {
+                        "x": 342,
+                        "y": 370,
+                        "w": 19,
+                        "h": 20
+                      },
+                      "styles": {
+                        "fontFamily": "Inter",
+                        "fontSize": "14px",
+                        "fontWeight": "800",
+                        "lineHeight": "20px",
+                        "color": "#3478d4"
+                      }
+                    }
+                  ]
+                },
+                {
+                  "id": "n60",
+                  "name": "LeaderboardRow",
+                  "component": "LeaderboardRow",
+                  "componentPath": [
+                    "RenderErrorBoundary",
+                    "Challenges",
+                    "RatingSection",
+                    "LeaderboardRow"
+                  ],
+                  "sourceFile": "src/pages/challenges/ui/Challenges.tsx:262",
+                  "tag": "div",
+                  "kind": "component",
+                  "classes": "flex items-center gap-3 border-b border-border py-2.5 last:border-b-0",
+                  "rect": {
+                    "x": 29,
+                    "y": 409,
+                    "w": 332,
+                    "h": 57
+                  },
+                  "styles": {
+                    "padding": "10px 0px",
+                    "gap": "12px"
+                  },
+                  "children": [
+                    {
+                      "id": "n52",
+                      "name": "5",
+                      "component": "LeaderboardRow",
+                      "componentPath": [
+                        "RenderErrorBoundary",
+                        "Challenges",
+                        "RatingSection",
+                        "LeaderboardRow"
+                      ],
+                      "sourceFile": "src/pages/challenges/ui/Challenges.tsx:262",
+                      "tag": "span",
+                      "kind": "text",
+                      "text": "5",
+                      "classes": "w-6 shrink-0 text-center text-sm font-extrabold text-text-secondary",
+                      "rect": {
+                        "x": 29,
+                        "y": 427,
+                        "w": 24,
+                        "h": 20
+                      },
+                      "styles": {
+                        "fontFamily": "Inter",
+                        "fontSize": "14px",
+                        "fontWeight": "800",
+                        "lineHeight": "20px",
+                        "color": "#687386"
+                      }
+                    },
+                    {
+                      "id": "n53",
+                      "name": "MemberAvatar",
+                      "component": "MemberAvatar",
+                      "componentPath": [
+                        "Challenges",
+                        "RatingSection",
+                        "LeaderboardRow",
+                        "MemberAvatar"
+                      ],
+                      "sourceFile": "src/entities/leaderboard-row/ui/LeaderboardRow.tsx:28",
+                      "tag": "span",
+                      "kind": "component",
+                      "text": "Z",
+                      "classes": "flex shrink-0 items-center justify-center rounded-full bg-accent-soft font-bold text-accent",
+                      "rect": {
+                        "x": 65,
+                        "y": 420,
+                        "w": 34,
+                        "h": 34
+                      },
+                      "styles": {
+                        "fontFamily": "Inter",
+                        "fontSize": "13px",
+                        "fontWeight": "700",
+                        "lineHeight": "19px",
+                        "color": "#3478d4",
+                        "background": "#e4eefc",
+                        "borderRadius": "33554400px"
+                      }
+                    },
+                    {
+                      "id": "n54",
+                      "name": "Zarina",
+                      "component": "LeaderboardRow",
+                      "componentPath": [
+                        "RenderErrorBoundary",
+                        "Challenges",
+                        "RatingSection",
+                        "LeaderboardRow"
+                      ],
+                      "sourceFile": "src/pages/challenges/ui/Challenges.tsx:262",
+                      "tag": "p",
+                      "kind": "text",
+                      "text": "Zarina",
+                      "classes": "truncate text-sm font-semibold",
+                      "rect": {
+                        "x": 111,
+                        "y": 419,
+                        "w": 195,
+                        "h": 20
+                      },
+                      "styles": {
+                        "fontFamily": "Inter",
+                        "fontSize": "14px",
+                        "fontWeight": "600",
+                        "lineHeight": "20px",
+                        "color": "#303744"
+                      }
+                    },
+                    {
+                      "id": "n56",
+                      "name": "p",
+                      "component": "LeaderboardRow",
+                      "componentPath": [
+                        "RenderErrorBoundary",
+                        "Challenges",
+                        "RatingSection",
+                        "LeaderboardRow"
+                      ],
+                      "sourceFile": "src/pages/challenges/ui/Challenges.tsx:262",
+                      "tag": "p",
+                      "kind": "container",
+                      "classes": "truncate text-xs text-text-secondary",
+                      "rect": {
+                        "x": 111,
+                        "y": 439,
+                        "w": 195,
+                        "h": 16
+                      },
+                      "styles": {},
+                      "children": [
+                        {
+                          "id": "n55",
+                          "name": "900000000007",
+                          "component": "LeaderboardRow",
+                          "componentPath": [
+                            "RenderErrorBoundary",
+                            "Challenges",
+                            "RatingSection",
+                            "LeaderboardRow"
+                          ],
+                          "sourceFile": "src/pages/challenges/ui/Challenges.tsx:262",
+                          "tag": "span",
+                          "kind": "text",
+                          "text": "900000000007",
+                          "classes": "selectable",
+                          "rect": {
+                            "x": 111,
+                            "y": 439,
+                            "w": 90,
+                            "h": 15
+                          },
+                          "styles": {
+                            "fontFamily": "Inter",
+                            "fontSize": "12px",
+                            "fontWeight": "400",
+                            "lineHeight": "16px",
+                            "color": "#687386"
+                          }
+                        }
+                      ]
+                    },
+                    {
+                      "id": "n58",
+                      "name": "Medal",
+                      "component": "Medal",
+                      "componentPath": [
+                        "Challenges",
+                        "RatingSection",
+                        "LeaderboardRow",
+                        "Medal"
+                      ],
+                      "sourceFile": "src/entities/leaderboard-row/ui/LeaderboardRow.tsx:56",
+                      "tag": "span",
+                      "kind": "component",
+                      "classes": "inline-flex items-center gap-1 text-sm font-semibold",
+                      "rect": {
+                        "x": 318,
+                        "y": 427,
+                        "w": 18,
+                        "h": 20
+                      },
+                      "styles": {
+                        "gap": "4px"
+                      },
+                      "children": [
+                        {
+                          "id": "n57",
+                          "name": "⭐",
+                          "component": "Medal",
+                          "componentPath": [
+                            "Challenges",
+                            "RatingSection",
+                            "LeaderboardRow",
+                            "Medal"
+                          ],
+                          "sourceFile": "src/entities/leaderboard-row/ui/LeaderboardRow.tsx:56",
+                          "tag": "span",
+                          "kind": "text",
+                          "text": "⭐",
+                          "rect": {
+                            "x": 318,
+                            "y": 427,
+                            "w": 18,
+                            "h": 20
+                          },
+                          "styles": {
+                            "fontFamily": "Inter",
+                            "fontSize": "14px",
+                            "fontWeight": "600",
+                            "lineHeight": "20px",
+                            "color": "#3478d4"
+                          }
+                        }
+                      ]
+                    },
+                    {
+                      "id": "n59",
+                      "name": "67",
+                      "component": "LeaderboardRow",
+                      "componentPath": [
+                        "RenderErrorBoundary",
+                        "Challenges",
+                        "RatingSection",
+                        "LeaderboardRow"
+                      ],
+                      "sourceFile": "src/pages/challenges/ui/Challenges.tsx:262",
+                      "tag": "span",
+                      "kind": "text",
+                      "text": "67",
+                      "classes": "text-sm font-extrabold text-accent",
+                      "rect": {
+                        "x": 344,
+                        "y": 427,
+                        "w": 18,
+                        "h": 20
+                      },
+                      "styles": {
+                        "fontFamily": "Inter",
+                        "fontSize": "14px",
+                        "fontWeight": "800",
+                        "lineHeight": "20px",
+                        "color": "#3478d4"
+                      }
+                    }
+                  ]
+                },
+                {
+                  "id": "n69",
+                  "name": "LeaderboardRow",
+                  "component": "LeaderboardRow",
+                  "componentPath": [
+                    "RenderErrorBoundary",
+                    "Challenges",
+                    "RatingSection",
+                    "LeaderboardRow"
+                  ],
+                  "sourceFile": "src/pages/challenges/ui/Challenges.tsx:262",
+                  "tag": "div",
+                  "kind": "component",
+                  "classes": "flex items-center gap-3 border-b border-border py-2.5 last:border-b-0",
+                  "rect": {
+                    "x": 29,
+                    "y": 466,
+                    "w": 332,
+                    "h": 57
+                  },
+                  "styles": {
+                    "padding": "10px 0px",
+                    "gap": "12px"
+                  },
+                  "children": [
+                    {
+                      "id": "n61",
+                      "name": "6",
+                      "component": "LeaderboardRow",
+                      "componentPath": [
+                        "RenderErrorBoundary",
+                        "Challenges",
+                        "RatingSection",
+                        "LeaderboardRow"
+                      ],
+                      "sourceFile": "src/pages/challenges/ui/Challenges.tsx:262",
+                      "tag": "span",
+                      "kind": "text",
+                      "text": "6",
+                      "classes": "w-6 shrink-0 text-center text-sm font-extrabold text-text-secondary",
+                      "rect": {
+                        "x": 29,
+                        "y": 484,
+                        "w": 24,
+                        "h": 20
+                      },
+                      "styles": {
+                        "fontFamily": "Inter",
+                        "fontSize": "14px",
+                        "fontWeight": "800",
+                        "lineHeight": "20px",
+                        "color": "#687386"
+                      }
+                    },
+                    {
+                      "id": "n62",
+                      "name": "MemberAvatar",
+                      "component": "MemberAvatar",
+                      "componentPath": [
+                        "Challenges",
+                        "RatingSection",
+                        "LeaderboardRow",
+                        "MemberAvatar"
+                      ],
+                      "sourceFile": "src/entities/leaderboard-row/ui/LeaderboardRow.tsx:28",
+                      "tag": "span",
+                      "kind": "component",
+                      "text": "DT",
+                      "classes": "flex shrink-0 items-center justify-center rounded-full bg-accent-soft font-bold text-accent",
+                      "rect": {
+                        "x": 65,
+                        "y": 477,
+                        "w": 34,
+                        "h": 34
+                      },
+                      "styles": {
+                        "fontFamily": "Inter",
+                        "fontSize": "13px",
+                        "fontWeight": "700",
+                        "lineHeight": "19px",
+                        "color": "#3478d4",
+                        "background": "#e4eefc",
+                        "borderRadius": "33554400px"
+                      }
+                    },
+                    {
+                      "id": "n63",
+                      "name": "Dilnoza Toshpo‘latova",
+                      "component": "LeaderboardRow",
+                      "componentPath": [
+                        "RenderErrorBoundary",
+                        "Challenges",
+                        "RatingSection",
+                        "LeaderboardRow"
+                      ],
+                      "sourceFile": "src/pages/challenges/ui/Challenges.tsx:262",
+                      "tag": "p",
+                      "kind": "text",
+                      "text": "Dilnoza Toshpo‘latova",
+                      "classes": "truncate text-sm font-semibold",
+                      "rect": {
+                        "x": 111,
+                        "y": 476,
+                        "w": 194,
+                        "h": 20
+                      },
+                      "styles": {
+                        "fontFamily": "Inter",
+                        "fontSize": "14px",
+                        "fontWeight": "600",
+                        "lineHeight": "20px",
+                        "color": "#303744"
+                      }
+                    },
+                    {
+                      "id": "n65",
+                      "name": "p",
+                      "component": "LeaderboardRow",
+                      "componentPath": [
+                        "RenderErrorBoundary",
+                        "Challenges",
+                        "RatingSection",
+                        "LeaderboardRow"
+                      ],
+                      "sourceFile": "src/pages/challenges/ui/Challenges.tsx:262",
+                      "tag": "p",
+                      "kind": "container",
+                      "classes": "truncate text-xs text-text-secondary",
+                      "rect": {
+                        "x": 111,
+                        "y": 496,
+                        "w": 194,
+                        "h": 16
+                      },
+                      "styles": {},
+                      "children": [
+                        {
+                          "id": "n64",
+                          "name": "900000000003",
+                          "component": "LeaderboardRow",
+                          "componentPath": [
+                            "RenderErrorBoundary",
+                            "Challenges",
+                            "RatingSection",
+                            "LeaderboardRow"
+                          ],
+                          "sourceFile": "src/pages/challenges/ui/Challenges.tsx:262",
+                          "tag": "span",
+                          "kind": "text",
+                          "text": "900000000003",
+                          "classes": "selectable",
+                          "rect": {
+                            "x": 111,
+                            "y": 496,
+                            "w": 91,
+                            "h": 15
+                          },
+                          "styles": {
+                            "fontFamily": "Inter",
+                            "fontSize": "12px",
+                            "fontWeight": "400",
+                            "lineHeight": "16px",
+                            "color": "#687386"
+                          }
+                        }
+                      ]
+                    },
+                    {
+                      "id": "n67",
+                      "name": "Medal",
+                      "component": "Medal",
+                      "componentPath": [
+                        "Challenges",
+                        "RatingSection",
+                        "LeaderboardRow",
+                        "Medal"
+                      ],
+                      "sourceFile": "src/entities/leaderboard-row/ui/LeaderboardRow.tsx:56",
+                      "tag": "span",
+                      "kind": "component",
+                      "classes": "inline-flex items-center gap-1 text-sm font-semibold",
+                      "rect": {
+                        "x": 317,
+                        "y": 484,
+                        "w": 18,
+                        "h": 20
+                      },
+                      "styles": {
+                        "gap": "4px"
+                      },
+                      "children": [
+                        {
+                          "id": "n66",
+                          "name": "⭐",
+                          "component": "Medal",
+                          "componentPath": [
+                            "Challenges",
+                            "RatingSection",
+                            "LeaderboardRow",
+                            "Medal"
+                          ],
+                          "sourceFile": "src/entities/leaderboard-row/ui/LeaderboardRow.tsx:56",
+                          "tag": "span",
+                          "kind": "text",
+                          "text": "⭐",
+                          "rect": {
+                            "x": 317,
+                            "y": 484,
+                            "w": 18,
+                            "h": 20
+                          },
+                          "styles": {
+                            "fontFamily": "Inter",
+                            "fontSize": "14px",
+                            "fontWeight": "600",
+                            "lineHeight": "20px",
+                            "color": "#3478d4"
+                          }
+                        }
+                      ]
+                    },
+                    {
+                      "id": "n68",
+                      "name": "56",
+                      "component": "LeaderboardRow",
+                      "componentPath": [
+                        "RenderErrorBoundary",
+                        "Challenges",
+                        "RatingSection",
+                        "LeaderboardRow"
+                      ],
+                      "sourceFile": "src/pages/challenges/ui/Challenges.tsx:262",
+                      "tag": "span",
+                      "kind": "text",
+                      "text": "56",
+                      "classes": "text-sm font-extrabold text-accent",
+                      "rect": {
+                        "x": 343,
+                        "y": 484,
+                        "w": 18,
+                        "h": 20
+                      },
+                      "styles": {
+                        "fontFamily": "Inter",
+                        "fontSize": "14px",
+                        "fontWeight": "800",
+                        "lineHeight": "20px",
+                        "color": "#3478d4"
+                      }
+                    }
+                  ]
+                },
+                {
+                  "id": "n78",
+                  "name": "LeaderboardRow",
+                  "component": "LeaderboardRow",
+                  "componentPath": [
+                    "RenderErrorBoundary",
+                    "Challenges",
+                    "RatingSection",
+                    "LeaderboardRow"
+                  ],
+                  "sourceFile": "src/pages/challenges/ui/Challenges.tsx:262",
+                  "tag": "div",
+                  "kind": "component",
+                  "classes": "flex items-center gap-3 border-b border-border py-2.5 last:border-b-0",
+                  "rect": {
+                    "x": 29,
+                    "y": 523,
+                    "w": 332,
+                    "h": 57
+                  },
+                  "styles": {
+                    "padding": "10px 0px",
+                    "gap": "12px"
+                  },
+                  "children": [
+                    {
+                      "id": "n70",
+                      "name": "7",
+                      "component": "LeaderboardRow",
+                      "componentPath": [
+                        "RenderErrorBoundary",
+                        "Challenges",
+                        "RatingSection",
+                        "LeaderboardRow"
+                      ],
+                      "sourceFile": "src/pages/challenges/ui/Challenges.tsx:262",
+                      "tag": "span",
+                      "kind": "text",
+                      "text": "7",
+                      "classes": "w-6 shrink-0 text-center text-sm font-extrabold text-text-secondary",
+                      "rect": {
+                        "x": 29,
+                        "y": 541,
+                        "w": 24,
+                        "h": 20
+                      },
+                      "styles": {
+                        "fontFamily": "Inter",
+                        "fontSize": "14px",
+                        "fontWeight": "800",
+                        "lineHeight": "20px",
+                        "color": "#687386"
+                      }
+                    },
+                    {
+                      "id": "n71",
+                      "name": "MemberAvatar",
+                      "component": "MemberAvatar",
+                      "componentPath": [
+                        "Challenges",
+                        "RatingSection",
+                        "LeaderboardRow",
+                        "MemberAvatar"
+                      ],
+                      "sourceFile": "src/entities/leaderboard-row/ui/LeaderboardRow.tsx:28",
+                      "tag": "span",
+                      "kind": "component",
+                      "text": "KB",
+                      "classes": "flex shrink-0 items-center justify-center rounded-full bg-accent-soft font-bold text-accent",
+                      "rect": {
+                        "x": 65,
+                        "y": 534,
+                        "w": 34,
+                        "h": 34
+                      },
+                      "styles": {
+                        "fontFamily": "Inter",
+                        "fontSize": "13px",
+                        "fontWeight": "700",
+                        "lineHeight": "19px",
+                        "color": "#3478d4",
+                        "background": "#e4eefc",
+                        "borderRadius": "33554400px"
+                      }
+                    },
+                    {
+                      "id": "n72",
+                      "name": "Kashfiyotchim Bot Test",
+                      "component": "LeaderboardRow",
+                      "componentPath": [
+                        "RenderErrorBoundary",
+                        "Challenges",
+                        "RatingSection",
+                        "LeaderboardRow"
+                      ],
+                      "sourceFile": "src/pages/challenges/ui/Challenges.tsx:262",
+                      "tag": "p",
+                      "kind": "text",
+                      "text": "Kashfiyotchim Bot Test",
+                      "classes": "truncate text-sm font-semibold",
+                      "rect": {
+                        "x": 111,
+                        "y": 533,
+                        "w": 193,
+                        "h": 20
+                      },
+                      "styles": {
+                        "fontFamily": "Inter",
+                        "fontSize": "14px",
+                        "fontWeight": "600",
+                        "lineHeight": "20px",
+                        "color": "#303744"
+                      }
+                    },
+                    {
+                      "id": "n74",
+                      "name": "p",
+                      "component": "LeaderboardRow",
+                      "componentPath": [
+                        "RenderErrorBoundary",
+                        "Challenges",
+                        "RatingSection",
+                        "LeaderboardRow"
+                      ],
+                      "sourceFile": "src/pages/challenges/ui/Challenges.tsx:262",
+                      "tag": "p",
+                      "kind": "container",
+                      "classes": "truncate text-xs text-text-secondary",
+                      "rect": {
+                        "x": 111,
+                        "y": 553,
+                        "w": 193,
+                        "h": 16
+                      },
+                      "styles": {},
+                      "children": [
+                        {
+                          "id": "n73",
+                          "name": "9030506803",
+                          "component": "LeaderboardRow",
+                          "componentPath": [
+                            "RenderErrorBoundary",
+                            "Challenges",
+                            "RatingSection",
+                            "LeaderboardRow"
+                          ],
+                          "sourceFile": "src/pages/challenges/ui/Challenges.tsx:262",
+                          "tag": "span",
+                          "kind": "text",
+                          "text": "9030506803",
+                          "classes": "selectable",
+                          "rect": {
+                            "x": 111,
+                            "y": 553,
+                            "w": 75,
+                            "h": 15
+                          },
+                          "styles": {
+                            "fontFamily": "Inter",
+                            "fontSize": "12px",
+                            "fontWeight": "400",
+                            "lineHeight": "16px",
+                            "color": "#687386"
+                          }
+                        }
+                      ]
+                    },
+                    {
+                      "id": "n76",
+                      "name": "Medal",
+                      "component": "Medal",
+                      "componentPath": [
+                        "Challenges",
+                        "RatingSection",
+                        "LeaderboardRow",
+                        "Medal"
+                      ],
+                      "sourceFile": "src/entities/leaderboard-row/ui/LeaderboardRow.tsx:56",
+                      "tag": "span",
+                      "kind": "component",
+                      "classes": "inline-flex items-center gap-1 text-sm font-semibold",
+                      "rect": {
+                        "x": 316,
+                        "y": 541,
+                        "w": 18,
+                        "h": 20
+                      },
+                      "styles": {
+                        "gap": "4px"
+                      },
+                      "children": [
+                        {
+                          "id": "n75",
+                          "name": "⭐",
+                          "component": "Medal",
+                          "componentPath": [
+                            "Challenges",
+                            "RatingSection",
+                            "LeaderboardRow",
+                            "Medal"
+                          ],
+                          "sourceFile": "src/entities/leaderboard-row/ui/LeaderboardRow.tsx:56",
+                          "tag": "span",
+                          "kind": "text",
+                          "text": "⭐",
+                          "rect": {
+                            "x": 316,
+                            "y": 541,
+                            "w": 18,
+                            "h": 20
+                          },
+                          "styles": {
+                            "fontFamily": "Inter",
+                            "fontSize": "14px",
+                            "fontWeight": "600",
+                            "lineHeight": "20px",
+                            "color": "#3478d4"
+                          }
+                        }
+                      ]
+                    },
+                    {
+                      "id": "n77",
+                      "name": "45",
+                      "component": "LeaderboardRow",
+                      "componentPath": [
+                        "RenderErrorBoundary",
+                        "Challenges",
+                        "RatingSection",
+                        "LeaderboardRow"
+                      ],
+                      "sourceFile": "src/pages/challenges/ui/Challenges.tsx:262",
+                      "tag": "span",
+                      "kind": "text",
+                      "text": "45",
+                      "classes": "text-sm font-extrabold text-accent",
+                      "rect": {
+                        "x": 342,
+                        "y": 541,
+                        "w": 19,
+                        "h": 20
+                      },
+                      "styles": {
+                        "fontFamily": "Inter",
+                        "fontSize": "14px",
+                        "fontWeight": "800",
+                        "lineHeight": "20px",
+                        "color": "#3478d4"
+                      }
+                    }
+                  ]
+                },
+                {
+                  "id": "n87",
+                  "name": "LeaderboardRow",
+                  "component": "LeaderboardRow",
+                  "componentPath": [
+                    "RenderErrorBoundary",
+                    "Challenges",
+                    "RatingSection",
+                    "LeaderboardRow"
+                  ],
+                  "sourceFile": "src/pages/challenges/ui/Challenges.tsx:262",
+                  "tag": "div",
+                  "kind": "component",
+                  "classes": "flex items-center gap-3 border-b border-border py-2.5 last:border-b-0",
+                  "rect": {
+                    "x": 29,
+                    "y": 580,
+                    "w": 332,
+                    "h": 57
+                  },
+                  "styles": {
+                    "padding": "10px 0px",
+                    "gap": "12px"
+                  },
+                  "children": [
+                    {
+                      "id": "n79",
+                      "name": "8",
+                      "component": "LeaderboardRow",
+                      "componentPath": [
+                        "RenderErrorBoundary",
+                        "Challenges",
+                        "RatingSection",
+                        "LeaderboardRow"
+                      ],
+                      "sourceFile": "src/pages/challenges/ui/Challenges.tsx:262",
+                      "tag": "span",
+                      "kind": "text",
+                      "text": "8",
+                      "classes": "w-6 shrink-0 text-center text-sm font-extrabold text-text-secondary",
+                      "rect": {
+                        "x": 29,
+                        "y": 598,
+                        "w": 24,
+                        "h": 20
+                      },
+                      "styles": {
+                        "fontFamily": "Inter",
+                        "fontSize": "14px",
+                        "fontWeight": "800",
+                        "lineHeight": "20px",
+                        "color": "#687386"
+                      }
+                    },
+                    {
+                      "id": "n80",
+                      "name": "MemberAvatar",
+                      "component": "MemberAvatar",
+                      "componentPath": [
+                        "Challenges",
+                        "RatingSection",
+                        "LeaderboardRow",
+                        "MemberAvatar"
+                      ],
+                      "sourceFile": "src/entities/leaderboard-row/ui/LeaderboardRow.tsx:28",
+                      "tag": "span",
+                      "kind": "component",
+                      "text": "K",
+                      "classes": "flex shrink-0 items-center justify-center rounded-full bg-accent-soft font-bold text-accent",
+                      "rect": {
+                        "x": 65,
+                        "y": 591,
+                        "w": 34,
+                        "h": 34
+                      },
+                      "styles": {
+                        "fontFamily": "Inter",
+                        "fontSize": "13px",
+                        "fontWeight": "700",
+                        "lineHeight": "19px",
+                        "color": "#3478d4",
+                        "background": "#e4eefc",
+                        "borderRadius": "33554400px"
+                      }
+                    },
+                    {
+                      "id": "n81",
+                      "name": "Kashfiyotchi",
+                      "component": "LeaderboardRow",
+                      "componentPath": [
+                        "RenderErrorBoundary",
+                        "Challenges",
+                        "RatingSection",
+                        "LeaderboardRow"
+                      ],
+                      "sourceFile": "src/pages/challenges/ui/Challenges.tsx:262",
+                      "tag": "p",
+                      "kind": "text",
+                      "text": "Kashfiyotchi",
+                      "classes": "truncate text-sm font-semibold",
+                      "rect": {
+                        "x": 111,
+                        "y": 590,
+                        "w": 194,
+                        "h": 20
+                      },
+                      "styles": {
+                        "fontFamily": "Inter",
+                        "fontSize": "14px",
+                        "fontWeight": "600",
+                        "lineHeight": "20px",
+                        "color": "#303744"
+                      }
+                    },
+                    {
+                      "id": "n83",
+                      "name": "p",
+                      "component": "LeaderboardRow",
+                      "componentPath": [
+                        "RenderErrorBoundary",
+                        "Challenges",
+                        "RatingSection",
+                        "LeaderboardRow"
+                      ],
+                      "sourceFile": "src/pages/challenges/ui/Challenges.tsx:262",
+                      "tag": "p",
+                      "kind": "container",
+                      "classes": "truncate text-xs text-text-secondary",
+                      "rect": {
+                        "x": 111,
+                        "y": 610,
+                        "w": 194,
+                        "h": 16
+                      },
+                      "styles": {},
+                      "children": [
+                        {
+                          "id": "n82",
+                          "name": "1",
+                          "component": "LeaderboardRow",
+                          "componentPath": [
+                            "RenderErrorBoundary",
+                            "Challenges",
+                            "RatingSection",
+                            "LeaderboardRow"
+                          ],
+                          "sourceFile": "src/pages/challenges/ui/Challenges.tsx:262",
+                          "tag": "span",
+                          "kind": "text",
+                          "text": "1",
+                          "classes": "selectable",
+                          "rect": {
+                            "x": 111,
+                            "y": 610,
+                            "w": 5,
+                            "h": 15
+                          },
+                          "styles": {
+                            "fontFamily": "Inter",
+                            "fontSize": "12px",
+                            "fontWeight": "400",
+                            "lineHeight": "16px",
+                            "color": "#687386"
+                          }
+                        }
+                      ]
+                    },
+                    {
+                      "id": "n85",
+                      "name": "Medal",
+                      "component": "Medal",
+                      "componentPath": [
+                        "Challenges",
+                        "RatingSection",
+                        "LeaderboardRow",
+                        "Medal"
+                      ],
+                      "sourceFile": "src/entities/leaderboard-row/ui/LeaderboardRow.tsx:56",
+                      "tag": "span",
+                      "kind": "component",
+                      "classes": "inline-flex items-center gap-1 text-sm font-semibold",
+                      "rect": {
+                        "x": 317,
+                        "y": 598,
+                        "w": 18,
+                        "h": 20
+                      },
+                      "styles": {
+                        "gap": "4px"
+                      },
+                      "children": [
+                        {
+                          "id": "n84",
+                          "name": "⭐",
+                          "component": "Medal",
+                          "componentPath": [
+                            "Challenges",
+                            "RatingSection",
+                            "LeaderboardRow",
+                            "Medal"
+                          ],
+                          "sourceFile": "src/entities/leaderboard-row/ui/LeaderboardRow.tsx:56",
+                          "tag": "span",
+                          "kind": "text",
+                          "text": "⭐",
+                          "rect": {
+                            "x": 317,
+                            "y": 598,
+                            "w": 18,
+                            "h": 20
+                          },
+                          "styles": {
+                            "fontFamily": "Inter",
+                            "fontSize": "14px",
+                            "fontWeight": "600",
+                            "lineHeight": "20px",
+                            "color": "#3478d4"
+                          }
+                        }
+                      ]
+                    },
+                    {
+                      "id": "n86",
+                      "name": "32",
+                      "component": "LeaderboardRow",
+                      "componentPath": [
+                        "RenderErrorBoundary",
+                        "Challenges",
+                        "RatingSection",
+                        "LeaderboardRow"
+                      ],
+                      "sourceFile": "src/pages/challenges/ui/Challenges.tsx:262",
+                      "tag": "span",
+                      "kind": "text",
+                      "text": "32",
+                      "classes": "text-sm font-extrabold text-accent",
+                      "rect": {
+                        "x": 343,
+                        "y": 598,
+                        "w": 18,
+                        "h": 20
+                      },
+                      "styles": {
+                        "fontFamily": "Inter",
+                        "fontSize": "14px",
+                        "fontWeight": "800",
+                        "lineHeight": "20px",
+                        "color": "#3478d4"
+                      }
+                    }
+                  ]
+                },
+                {
+                  "id": "n96",
+                  "name": "LeaderboardRow",
+                  "component": "LeaderboardRow",
+                  "componentPath": [
+                    "RenderErrorBoundary",
+                    "Challenges",
+                    "RatingSection",
+                    "LeaderboardRow"
+                  ],
+                  "sourceFile": "src/pages/challenges/ui/Challenges.tsx:262",
+                  "tag": "div",
+                  "kind": "component",
+                  "classes": "flex items-center gap-3 border-b border-border py-2.5 last:border-b-0",
+                  "rect": {
+                    "x": 29,
+                    "y": 637,
+                    "w": 332,
+                    "h": 57
+                  },
+                  "styles": {
+                    "padding": "10px 0px",
+                    "gap": "12px"
+                  },
+                  "children": [
+                    {
+                      "id": "n88",
+                      "name": "9",
+                      "component": "LeaderboardRow",
+                      "componentPath": [
+                        "RenderErrorBoundary",
+                        "Challenges",
+                        "RatingSection",
+                        "LeaderboardRow"
+                      ],
+                      "sourceFile": "src/pages/challenges/ui/Challenges.tsx:262",
+                      "tag": "span",
+                      "kind": "text",
+                      "text": "9",
+                      "classes": "w-6 shrink-0 text-center text-sm font-extrabold text-text-secondary",
+                      "rect": {
+                        "x": 29,
+                        "y": 655,
+                        "w": 24,
+                        "h": 20
+                      },
+                      "styles": {
+                        "fontFamily": "Inter",
+                        "fontSize": "14px",
+                        "fontWeight": "800",
+                        "lineHeight": "20px",
+                        "color": "#687386"
+                      }
+                    },
+                    {
+                      "id": "n89",
+                      "name": "MemberAvatar",
+                      "component": "MemberAvatar",
+                      "componentPath": [
+                        "Challenges",
+                        "RatingSection",
+                        "LeaderboardRow",
+                        "MemberAvatar"
+                      ],
+                      "sourceFile": "src/entities/leaderboard-row/ui/LeaderboardRow.tsx:28",
+                      "tag": "img",
+                      "kind": "component",
+                      "classes": "shrink-0 rounded-full object-cover",
+                      "rect": {
+                        "x": 65,
+                        "y": 648,
+                        "w": 34,
+                        "h": 34
+                      },
+                      "styles": {
+                        "borderRadius": "33554400px"
+                      }
+                    },
+                    {
+                      "id": "n90",
+                      "name": "Test User",
+                      "component": "LeaderboardRow",
+                      "componentPath": [
+                        "RenderErrorBoundary",
+                        "Challenges",
+                        "RatingSection",
+                        "LeaderboardRow"
+                      ],
+                      "sourceFile": "src/pages/challenges/ui/Challenges.tsx:262",
+                      "tag": "p",
+                      "kind": "text",
+                      "text": "Test User",
+                      "classes": "truncate text-sm font-semibold",
+                      "rect": {
+                        "x": 111,
+                        "y": 647,
+                        "w": 194,
+                        "h": 20
+                      },
+                      "styles": {
+                        "fontFamily": "Inter",
+                        "fontSize": "14px",
+                        "fontWeight": "600",
+                        "lineHeight": "20px",
+                        "color": "#303744"
+                      }
+                    },
+                    {
+                      "id": "n92",
+                      "name": "p",
+                      "component": "LeaderboardRow",
+                      "componentPath": [
+                        "RenderErrorBoundary",
+                        "Challenges",
+                        "RatingSection",
+                        "LeaderboardRow"
+                      ],
+                      "sourceFile": "src/pages/challenges/ui/Challenges.tsx:262",
+                      "tag": "p",
+                      "kind": "container",
+                      "classes": "truncate text-xs text-text-secondary",
+                      "rect": {
+                        "x": 111,
+                        "y": 667,
+                        "w": 194,
+                        "h": 16
+                      },
+                      "styles": {},
+                      "children": [
+                        {
+                          "id": "n91",
+                          "name": "7846903818",
+                          "component": "LeaderboardRow",
+                          "componentPath": [
+                            "RenderErrorBoundary",
+                            "Challenges",
+                            "RatingSection",
+                            "LeaderboardRow"
+                          ],
+                          "sourceFile": "src/pages/challenges/ui/Challenges.tsx:262",
+                          "tag": "span",
+                          "kind": "text",
+                          "text": "7846903818",
+                          "classes": "selectable",
+                          "rect": {
+                            "x": 111,
+                            "y": 667,
+                            "w": 71,
+                            "h": 15
+                          },
+                          "styles": {
+                            "fontFamily": "Inter",
+                            "fontSize": "12px",
+                            "fontWeight": "400",
+                            "lineHeight": "16px",
+                            "color": "#687386"
+                          }
+                        }
+                      ]
+                    },
+                    {
+                      "id": "n94",
+                      "name": "Medal",
+                      "component": "Medal",
+                      "componentPath": [
+                        "Challenges",
+                        "RatingSection",
+                        "LeaderboardRow",
+                        "Medal"
+                      ],
+                      "sourceFile": "src/entities/leaderboard-row/ui/LeaderboardRow.tsx:56",
+                      "tag": "span",
+                      "kind": "component",
+                      "classes": "inline-flex items-center gap-1 text-sm font-semibold",
+                      "rect": {
+                        "x": 317,
+                        "y": 655,
+                        "w": 18,
+                        "h": 20
+                      },
+                      "styles": {
+                        "gap": "4px"
+                      },
+                      "children": [
+                        {
+                          "id": "n93",
+                          "name": "⭐",
+                          "component": "Medal",
+                          "componentPath": [
+                            "Challenges",
+                            "RatingSection",
+                            "LeaderboardRow",
+                            "Medal"
+                          ],
+                          "sourceFile": "src/entities/leaderboard-row/ui/LeaderboardRow.tsx:56",
+                          "tag": "span",
+                          "kind": "text",
+                          "text": "⭐",
+                          "rect": {
+                            "x": 317,
+                            "y": 655,
+                            "w": 18,
+                            "h": 20
+                          },
+                          "styles": {
+                            "fontFamily": "Inter",
+                            "fontSize": "14px",
+                            "fontWeight": "600",
+                            "lineHeight": "20px",
+                            "color": "#3478d4"
+                          }
+                        }
+                      ]
+                    },
+                    {
+                      "id": "n95",
+                      "name": "32",
+                      "component": "LeaderboardRow",
+                      "componentPath": [
+                        "RenderErrorBoundary",
+                        "Challenges",
+                        "RatingSection",
+                        "LeaderboardRow"
+                      ],
+                      "sourceFile": "src/pages/challenges/ui/Challenges.tsx:262",
+                      "tag": "span",
+                      "kind": "text",
+                      "text": "32",
+                      "classes": "text-sm font-extrabold text-accent",
+                      "rect": {
+                        "x": 343,
+                        "y": 655,
+                        "w": 18,
+                        "h": 20
+                      },
+                      "styles": {
+                        "fontFamily": "Inter",
+                        "fontSize": "14px",
+                        "fontWeight": "800",
+                        "lineHeight": "20px",
+                        "color": "#3478d4"
+                      }
+                    }
+                  ]
+                },
+                {
+                  "id": "n105",
+                  "name": "LeaderboardRow",
+                  "component": "LeaderboardRow",
+                  "componentPath": [
+                    "RenderErrorBoundary",
+                    "Challenges",
+                    "RatingSection",
+                    "LeaderboardRow"
+                  ],
+                  "sourceFile": "src/pages/challenges/ui/Challenges.tsx:262",
+                  "tag": "div",
+                  "kind": "component",
+                  "classes": "flex items-center gap-3 border-b border-border py-2.5 last:border-b-0",
+                  "rect": {
+                    "x": 29,
+                    "y": 694,
+                    "w": 332,
+                    "h": 57
+                  },
+                  "styles": {
+                    "padding": "10px 0px",
+                    "gap": "12px"
+                  },
+                  "children": [
+                    {
+                      "id": "n97",
+                      "name": "10",
+                      "component": "LeaderboardRow",
+                      "componentPath": [
+                        "RenderErrorBoundary",
+                        "Challenges",
+                        "RatingSection",
+                        "LeaderboardRow"
+                      ],
+                      "sourceFile": "src/pages/challenges/ui/Challenges.tsx:262",
+                      "tag": "span",
+                      "kind": "text",
+                      "text": "10",
+                      "classes": "w-6 shrink-0 text-center text-sm font-extrabold text-text-secondary",
+                      "rect": {
+                        "x": 29,
+                        "y": 712,
+                        "w": 24,
+                        "h": 20
+                      },
+                      "styles": {
+                        "fontFamily": "Inter",
+                        "fontSize": "14px",
+                        "fontWeight": "800",
+                        "lineHeight": "20px",
+                        "color": "#687386"
+                      }
+                    },
+                    {
+                      "id": "n98",
+                      "name": "MemberAvatar",
+                      "component": "MemberAvatar",
+                      "componentPath": [
+                        "Challenges",
+                        "RatingSection",
+                        "LeaderboardRow",
+                        "MemberAvatar"
+                      ],
+                      "sourceFile": "src/entities/leaderboard-row/ui/LeaderboardRow.tsx:28",
+                      "tag": "span",
+                      "kind": "component",
+                      "text": "NR",
+                      "classes": "flex shrink-0 items-center justify-center rounded-full bg-accent-soft font-bold text-accent",
+                      "rect": {
+                        "x": 65,
+                        "y": 705,
+                        "w": 34,
+                        "h": 34
+                      },
+                      "styles": {
+                        "fontFamily": "Inter",
+                        "fontSize": "13px",
+                        "fontWeight": "700",
+                        "lineHeight": "19px",
+                        "color": "#3478d4",
+                        "background": "#e4eefc",
+                        "borderRadius": "33554400px"
+                      }
+                    },
+                    {
+                      "id": "n99",
+                      "name": "Nilufar Rahimova",
+                      "component": "LeaderboardRow",
+                      "componentPath": [
+                        "RenderErrorBoundary",
+                        "Challenges",
+                        "RatingSection",
+                        "LeaderboardRow"
+                      ],
+                      "sourceFile": "src/pages/challenges/ui/Challenges.tsx:262",
+                      "tag": "p",
+                      "kind": "text",
+                      "text": "Nilufar Rahimova",
+                      "classes": "truncate text-sm font-semibold",
+                      "rect": {
+                        "x": 111,
+                        "y": 704,
+                        "w": 193,
+                        "h": 20
+                      },
+                      "styles": {
+                        "fontFamily": "Inter",
+                        "fontSize": "14px",
+                        "fontWeight": "600",
+                        "lineHeight": "20px",
+                        "color": "#303744"
+                      }
+                    },
+                    {
+                      "id": "n101",
+                      "name": "p",
+                      "component": "LeaderboardRow",
+                      "componentPath": [
+                        "RenderErrorBoundary",
+                        "Challenges",
+                        "RatingSection",
+                        "LeaderboardRow"
+                      ],
+                      "sourceFile": "src/pages/challenges/ui/Challenges.tsx:262",
+                      "tag": "p",
+                      "kind": "container",
+                      "classes": "truncate text-xs text-text-secondary",
+                      "rect": {
+                        "x": 111,
+                        "y": 724,
+                        "w": 193,
+                        "h": 16
+                      },
+                      "styles": {},
+                      "children": [
+                        {
+                          "id": "n100",
+                          "name": "900000000002",
+                          "component": "LeaderboardRow",
+                          "componentPath": [
+                            "RenderErrorBoundary",
+                            "Challenges",
+                            "RatingSection",
+                            "LeaderboardRow"
+                          ],
+                          "sourceFile": "src/pages/challenges/ui/Challenges.tsx:262",
+                          "tag": "span",
+                          "kind": "text",
+                          "text": "900000000002",
+                          "classes": "selectable",
+                          "rect": {
+                            "x": 111,
+                            "y": 724,
+                            "w": 90,
+                            "h": 15
+                          },
+                          "styles": {
+                            "fontFamily": "Inter",
+                            "fontSize": "12px",
+                            "fontWeight": "400",
+                            "lineHeight": "16px",
+                            "color": "#687386"
+                          }
+                        }
+                      ]
+                    },
+                    {
+                      "id": "n103",
+                      "name": "Medal",
+                      "component": "Medal",
+                      "componentPath": [
+                        "Challenges",
+                        "RatingSection",
+                        "LeaderboardRow",
+                        "Medal"
+                      ],
+                      "sourceFile": "src/entities/leaderboard-row/ui/LeaderboardRow.tsx:56",
+                      "tag": "span",
+                      "kind": "component",
+                      "classes": "inline-flex items-center gap-1 text-sm font-semibold",
+                      "rect": {
+                        "x": 316,
+                        "y": 712,
+                        "w": 18,
+                        "h": 20
+                      },
+                      "styles": {
+                        "gap": "4px"
+                      },
+                      "children": [
+                        {
+                          "id": "n102",
+                          "name": "⭐",
+                          "component": "Medal",
+                          "componentPath": [
+                            "Challenges",
+                            "RatingSection",
+                            "LeaderboardRow",
+                            "Medal"
+                          ],
+                          "sourceFile": "src/entities/leaderboard-row/ui/LeaderboardRow.tsx:56",
+                          "tag": "span",
+                          "kind": "text",
+                          "text": "⭐",
+                          "rect": {
+                            "x": 316,
+                            "y": 712,
+                            "w": 18,
+                            "h": 20
+                          },
+                          "styles": {
+                            "fontFamily": "Inter",
+                            "fontSize": "14px",
+                            "fontWeight": "600",
+                            "lineHeight": "20px",
+                            "color": "#3478d4"
+                          }
+                        }
+                      ]
+                    },
+                    {
+                      "id": "n104",
+                      "name": "30",
+                      "component": "LeaderboardRow",
+                      "componentPath": [
+                        "RenderErrorBoundary",
+                        "Challenges",
+                        "RatingSection",
+                        "LeaderboardRow"
+                      ],
+                      "sourceFile": "src/pages/challenges/ui/Challenges.tsx:262",
+                      "tag": "span",
+                      "kind": "text",
+                      "text": "30",
+                      "classes": "text-sm font-extrabold text-accent",
+                      "rect": {
+                        "x": 342,
+                        "y": 712,
+                        "w": 19,
+                        "h": 20
+                      },
+                      "styles": {
+                        "fontFamily": "Inter",
+                        "fontSize": "14px",
+                        "fontWeight": "800",
+                        "lineHeight": "20px",
+                        "color": "#3478d4"
+                      }
+                    }
+                  ]
+                },
+                {
+                  "id": "n112",
+                  "name": "LeaderboardRow",
+                  "component": "LeaderboardRow",
+                  "componentPath": [
+                    "RenderErrorBoundary",
+                    "Challenges",
+                    "RatingSection",
+                    "LeaderboardRow"
+                  ],
+                  "sourceFile": "src/pages/challenges/ui/Challenges.tsx:262",
+                  "tag": "div",
+                  "kind": "component",
+                  "classes": "flex items-center gap-3 border-b border-border py-2.5 last:border-b-0",
+                  "rect": {
+                    "x": 29,
+                    "y": 751,
+                    "w": 332,
+                    "h": 57
+                  },
+                  "styles": {
+                    "padding": "10px 0px",
+                    "gap": "12px"
+                  },
+                  "children": [
+                    {
+                      "id": "n106",
+                      "name": "11",
+                      "component": "LeaderboardRow",
+                      "componentPath": [
+                        "RenderErrorBoundary",
+                        "Challenges",
+                        "RatingSection",
+                        "LeaderboardRow"
+                      ],
+                      "sourceFile": "src/pages/challenges/ui/Challenges.tsx:262",
+                      "tag": "span",
+                      "kind": "text",
+                      "text": "11",
+                      "classes": "w-6 shrink-0 text-center text-sm font-extrabold text-text-secondary",
+                      "rect": {
+                        "x": 29,
+                        "y": 769,
+                        "w": 24,
+                        "h": 20
+                      },
+                      "styles": {
+                        "fontFamily": "Inter",
+                        "fontSize": "14px",
+                        "fontWeight": "800",
+                        "lineHeight": "20px",
+                        "color": "#687386"
+                      }
+                    },
+                    {
+                      "id": "n107",
+                      "name": "MemberAvatar",
+                      "component": "MemberAvatar",
+                      "componentPath": [
+                        "Challenges",
+                        "RatingSection",
+                        "LeaderboardRow",
+                        "MemberAvatar"
+                      ],
+                      "sourceFile": "src/entities/leaderboard-row/ui/LeaderboardRow.tsx:28",
+                      "tag": "span",
+                      "kind": "component",
+                      "text": "MK",
+                      "classes": "flex shrink-0 items-center justify-center rounded-full bg-accent-soft font-bold text-accent",
+                      "rect": {
+                        "x": 65,
+                        "y": 762,
+                        "w": 34,
+                        "h": 34
+                      },
+                      "styles": {
+                        "fontFamily": "Inter",
+                        "fontSize": "13px",
+                        "fontWeight": "700",
+                        "lineHeight": "19px",
+                        "color": "#3478d4",
+                        "background": "#e4eefc",
+                        "borderRadius": "33554400px"
+                      }
+                    },
+                    {
+                      "id": "n108",
+                      "name": "Malika Karimova",
+                      "component": "LeaderboardRow",
+                      "componentPath": [
+                        "RenderErrorBoundary",
+                        "Challenges",
+                        "RatingSection",
+                        "LeaderboardRow"
+                      ],
+                      "sourceFile": "src/pages/challenges/ui/Challenges.tsx:262",
+                      "tag": "p",
+                      "kind": "text",
+                      "text": "Malika Karimova",
+                      "classes": "truncate text-sm font-semibold",
+                      "rect": {
+                        "x": 111,
+                        "y": 761,
+                        "w": 220,
+                        "h": 20
+                      },
+                      "styles": {
+                        "fontFamily": "Inter",
+                        "fontSize": "14px",
+                        "fontWeight": "600",
+                        "lineHeight": "20px",
+                        "color": "#303744"
+                      }
+                    },
+                    {
+                      "id": "n110",
+                      "name": "p",
+                      "component": "LeaderboardRow",
+                      "componentPath": [
+                        "RenderErrorBoundary",
+                        "Challenges",
+                        "RatingSection",
+                        "LeaderboardRow"
+                      ],
+                      "sourceFile": "src/pages/challenges/ui/Challenges.tsx:262",
+                      "tag": "p",
+                      "kind": "container",
+                      "classes": "truncate text-xs text-text-secondary",
+                      "rect": {
+                        "x": 111,
+                        "y": 781,
+                        "w": 220,
+                        "h": 16
+                      },
+                      "styles": {},
+                      "children": [
+                        {
+                          "id": "n109",
+                          "name": "900000000001",
+                          "component": "LeaderboardRow",
+                          "componentPath": [
+                            "RenderErrorBoundary",
+                            "Challenges",
+                            "RatingSection",
+                            "LeaderboardRow"
+                          ],
+                          "sourceFile": "src/pages/challenges/ui/Challenges.tsx:262",
+                          "tag": "span",
+                          "kind": "text",
+                          "text": "900000000001",
+                          "classes": "selectable",
+                          "rect": {
+                            "x": 111,
+                            "y": 781,
+                            "w": 88,
+                            "h": 15
+                          },
+                          "styles": {
+                            "fontFamily": "Inter",
+                            "fontSize": "12px",
+                            "fontWeight": "400",
+                            "lineHeight": "16px",
+                            "color": "#687386"
+                          }
+                        }
+                      ]
+                    },
+                    {
+                      "id": "n111",
+                      "name": "22",
+                      "component": "LeaderboardRow",
+                      "componentPath": [
+                        "RenderErrorBoundary",
+                        "Challenges",
+                        "RatingSection",
+                        "LeaderboardRow"
+                      ],
+                      "sourceFile": "src/pages/challenges/ui/Challenges.tsx:262",
+                      "tag": "span",
+                      "kind": "text",
+                      "text": "22",
+                      "classes": "text-sm font-extrabold text-accent",
+                      "rect": {
+                        "x": 343,
+                        "y": 769,
+                        "w": 18,
+                        "h": 20
+                      },
+                      "styles": {
+                        "fontFamily": "Inter",
+                        "fontSize": "14px",
+                        "fontWeight": "800",
+                        "lineHeight": "20px",
+                        "color": "#3478d4"
+                      }
+                    }
+                  ]
+                },
+                {
+                  "id": "n119",
+                  "name": "LeaderboardRow",
+                  "component": "LeaderboardRow",
+                  "componentPath": [
+                    "RenderErrorBoundary",
+                    "Challenges",
+                    "RatingSection",
+                    "LeaderboardRow"
+                  ],
+                  "sourceFile": "src/pages/challenges/ui/Challenges.tsx:262",
+                  "tag": "div",
+                  "kind": "component",
+                  "classes": "flex items-center gap-3 border-b border-border py-2.5 last:border-b-0",
+                  "rect": {
+                    "x": 29,
+                    "y": 808,
+                    "w": 332,
+                    "h": 57
+                  },
+                  "styles": {
+                    "padding": "10px 0px",
+                    "gap": "12px"
+                  },
+                  "children": [
+                    {
+                      "id": "n113",
+                      "name": "12",
+                      "component": "LeaderboardRow",
+                      "componentPath": [
+                        "RenderErrorBoundary",
+                        "Challenges",
+                        "RatingSection",
+                        "LeaderboardRow"
+                      ],
+                      "sourceFile": "src/pages/challenges/ui/Challenges.tsx:262",
+                      "tag": "span",
+                      "kind": "text",
+                      "text": "12",
+                      "classes": "w-6 shrink-0 text-center text-sm font-extrabold text-text-secondary",
+                      "rect": {
+                        "x": 29,
+                        "y": 826,
+                        "w": 24,
+                        "h": 20
+                      },
+                      "styles": {
+                        "fontFamily": "Inter",
+                        "fontSize": "14px",
+                        "fontWeight": "800",
+                        "lineHeight": "20px",
+                        "color": "#687386"
+                      }
+                    },
+                    {
+                      "id": "n114",
+                      "name": "MemberAvatar",
+                      "component": "MemberAvatar",
+                      "componentPath": [
+                        "Challenges",
+                        "RatingSection",
+                        "LeaderboardRow",
+                        "MemberAvatar"
+                      ],
+                      "sourceFile": "src/entities/leaderboard-row/ui/LeaderboardRow.tsx:28",
+                      "tag": "span",
+                      "kind": "component",
+                      "text": "FX",
+                      "classes": "flex shrink-0 items-center justify-center rounded-full bg-accent-soft font-bold text-accent",
+                      "rect": {
+                        "x": 65,
+                        "y": 819,
+                        "w": 34,
+                        "h": 34
+                      },
+                      "styles": {
+                        "fontFamily": "Inter",
+                        "fontSize": "13px",
+                        "fontWeight": "700",
+                        "lineHeight": "19px",
+                        "color": "#3478d4",
+                        "background": "#e4eefc",
+                        "borderRadius": "33554400px"
+                      }
+                    },
+                    {
+                      "id": "n115",
+                      "name": "Feruza Xolmatova",
+                      "component": "LeaderboardRow",
+                      "componentPath": [
+                        "RenderErrorBoundary",
+                        "Challenges",
+                        "RatingSection",
+                        "LeaderboardRow"
+                      ],
+                      "sourceFile": "src/pages/challenges/ui/Challenges.tsx:262",
+                      "tag": "p",
+                      "kind": "text",
+                      "text": "Feruza Xolmatova",
+                      "classes": "truncate text-sm font-semibold",
+                      "rect": {
+                        "x": 111,
+                        "y": 818,
+                        "w": 223,
+                        "h": 20
+                      },
+                      "styles": {
+                        "fontFamily": "Inter",
+                        "fontSize": "14px",
+                        "fontWeight": "600",
+                        "lineHeight": "20px",
+                        "color": "#303744"
+                      }
+                    },
+                    {
+                      "id": "n117",
+                      "name": "p",
+                      "component": "LeaderboardRow",
+                      "componentPath": [
+                        "RenderErrorBoundary",
+                        "Challenges",
+                        "RatingSection",
+                        "LeaderboardRow"
+                      ],
+                      "sourceFile": "src/pages/challenges/ui/Challenges.tsx:262",
+                      "tag": "p",
+                      "kind": "container",
+                      "classes": "truncate text-xs text-text-secondary",
+                      "rect": {
+                        "x": 111,
+                        "y": 838,
+                        "w": 223,
+                        "h": 16
+                      },
+                      "styles": {},
+                      "children": [
+                        {
+                          "id": "n116",
+                          "name": "900000000008",
+                          "component": "LeaderboardRow",
+                          "componentPath": [
+                            "RenderErrorBoundary",
+                            "Challenges",
+                            "RatingSection",
+                            "LeaderboardRow"
+                          ],
+                          "sourceFile": "src/pages/challenges/ui/Challenges.tsx:262",
+                          "tag": "span",
+                          "kind": "text",
+                          "text": "900000000008",
+                          "classes": "selectable",
+                          "rect": {
+                            "x": 111,
+                            "y": 838,
+                            "w": 91,
+                            "h": 15
+                          },
+                          "styles": {
+                            "fontFamily": "Inter",
+                            "fontSize": "12px",
+                            "fontWeight": "400",
+                            "lineHeight": "16px",
+                            "color": "#687386"
+                          }
+                        }
+                      ]
+                    },
+                    {
+                      "id": "n118",
+                      "name": "15",
+                      "component": "LeaderboardRow",
+                      "componentPath": [
+                        "RenderErrorBoundary",
+                        "Challenges",
+                        "RatingSection",
+                        "LeaderboardRow"
+                      ],
+                      "sourceFile": "src/pages/challenges/ui/Challenges.tsx:262",
+                      "tag": "span",
+                      "kind": "text",
+                      "text": "15",
+                      "classes": "text-sm font-extrabold text-accent",
+                      "rect": {
+                        "x": 346,
+                        "y": 826,
+                        "w": 15,
+                        "h": 20
+                      },
+                      "styles": {
+                        "fontFamily": "Inter",
+                        "fontSize": "14px",
+                        "fontWeight": "800",
+                        "lineHeight": "20px",
+                        "color": "#3478d4"
+                      }
+                    }
+                  ]
+                },
+                {
+                  "id": "n126",
+                  "name": "LeaderboardRow",
+                  "component": "LeaderboardRow",
+                  "componentPath": [
+                    "RenderErrorBoundary",
+                    "Challenges",
+                    "RatingSection",
+                    "LeaderboardRow"
+                  ],
+                  "sourceFile": "src/pages/challenges/ui/Challenges.tsx:262",
+                  "tag": "div",
+                  "kind": "component",
+                  "classes": "flex items-center gap-3 border-b border-border py-2.5 last:border-b-0",
+                  "rect": {
+                    "x": 29,
+                    "y": 865,
+                    "w": 332,
+                    "h": 57
+                  },
+                  "styles": {
+                    "padding": "10px 0px",
+                    "gap": "12px"
+                  },
+                  "children": [
+                    {
+                      "id": "n120",
+                      "name": "13",
+                      "component": "LeaderboardRow",
+                      "componentPath": [
+                        "RenderErrorBoundary",
+                        "Challenges",
+                        "RatingSection",
+                        "LeaderboardRow"
+                      ],
+                      "sourceFile": "src/pages/challenges/ui/Challenges.tsx:262",
+                      "tag": "span",
+                      "kind": "text",
+                      "text": "13",
+                      "classes": "w-6 shrink-0 text-center text-sm font-extrabold text-text-secondary",
+                      "rect": {
+                        "x": 29,
+                        "y": 883,
+                        "w": 24,
+                        "h": 20
+                      },
+                      "styles": {
+                        "fontFamily": "Inter",
+                        "fontSize": "14px",
+                        "fontWeight": "800",
+                        "lineHeight": "20px",
+                        "color": "#687386"
+                      }
+                    },
+                    {
+                      "id": "n121",
+                      "name": "MemberAvatar",
+                      "component": "MemberAvatar",
+                      "componentPath": [
+                        "Challenges",
+                        "RatingSection",
+                        "LeaderboardRow",
+                        "MemberAvatar"
+                      ],
+                      "sourceFile": "src/entities/leaderboard-row/ui/LeaderboardRow.tsx:28",
+                      "tag": "span",
+                      "kind": "component",
+                      "text": "GA",
+                      "classes": "flex shrink-0 items-center justify-center rounded-full bg-accent-soft font-bold text-accent",
+                      "rect": {
+                        "x": 65,
+                        "y": 876,
+                        "w": 34,
+                        "h": 34
+                      },
+                      "styles": {
+                        "fontFamily": "Inter",
+                        "fontSize": "13px",
+                        "fontWeight": "700",
+                        "lineHeight": "19px",
+                        "color": "#3478d4",
+                        "background": "#e4eefc",
+                        "borderRadius": "33554400px"
+                      }
+                    },
+                    {
+                      "id": "n122",
+                      "name": "GuzalMoon Admin",
+                      "component": "LeaderboardRow",
+                      "componentPath": [
+                        "RenderErrorBoundary",
+                        "Challenges",
+                        "RatingSection",
+                        "LeaderboardRow"
+                      ],
+                      "sourceFile": "src/pages/challenges/ui/Challenges.tsx:262",
+                      "tag": "p",
+                      "kind": "text",
+                      "text": "GuzalMoon Admin",
+                      "classes": "truncate text-sm font-semibold",
+                      "rect": {
+                        "x": 111,
+                        "y": 875,
+                        "w": 223,
+                        "h": 20
+                      },
+                      "styles": {
+                        "fontFamily": "Inter",
+                        "fontSize": "14px",
+                        "fontWeight": "600",
+                        "lineHeight": "20px",
+                        "color": "#303744"
+                      }
+                    },
+                    {
+                      "id": "n124",
+                      "name": "p",
+                      "component": "LeaderboardRow",
+                      "componentPath": [
+                        "RenderErrorBoundary",
+                        "Challenges",
+                        "RatingSection",
+                        "LeaderboardRow"
+                      ],
+                      "sourceFile": "src/pages/challenges/ui/Challenges.tsx:262",
+                      "tag": "p",
+                      "kind": "container",
+                      "classes": "truncate text-xs text-text-secondary",
+                      "rect": {
+                        "x": 111,
+                        "y": 895,
+                        "w": 223,
+                        "h": 16
+                      },
+                      "styles": {},
+                      "children": [
+                        {
+                          "id": "n123",
+                          "name": "6407992664",
+                          "component": "LeaderboardRow",
+                          "componentPath": [
+                            "RenderErrorBoundary",
+                            "Challenges",
+                            "RatingSection",
+                            "LeaderboardRow"
+                          ],
+                          "sourceFile": "src/pages/challenges/ui/Challenges.tsx:262",
+                          "tag": "span",
+                          "kind": "text",
+                          "text": "6407992664",
+                          "classes": "selectable",
+                          "rect": {
+                            "x": 111,
+                            "y": 895,
+                            "w": 74,
+                            "h": 15
+                          },
+                          "styles": {
+                            "fontFamily": "Inter",
+                            "fontSize": "12px",
+                            "fontWeight": "400",
+                            "lineHeight": "16px",
+                            "color": "#687386"
+                          }
+                        }
+                      ]
+                    },
+                    {
+                      "id": "n125",
+                      "name": "12",
+                      "component": "LeaderboardRow",
+                      "componentPath": [
+                        "RenderErrorBoundary",
+                        "Challenges",
+                        "RatingSection",
+                        "LeaderboardRow"
+                      ],
+                      "sourceFile": "src/pages/challenges/ui/Challenges.tsx:262",
+                      "tag": "span",
+                      "kind": "text",
+                      "text": "12",
+                      "classes": "text-sm font-extrabold text-accent",
+                      "rect": {
+                        "x": 346,
+                        "y": 883,
+                        "w": 15,
+                        "h": 20
+                      },
+                      "styles": {
+                        "fontFamily": "Inter",
+                        "fontSize": "14px",
+                        "fontWeight": "800",
+                        "lineHeight": "20px",
+                        "color": "#3478d4"
+                      }
+                    }
+                  ]
+                },
+                {
+                  "id": "n133",
+                  "name": "LeaderboardRow",
+                  "component": "LeaderboardRow",
+                  "componentPath": [
+                    "RenderErrorBoundary",
+                    "Challenges",
+                    "RatingSection",
+                    "LeaderboardRow"
+                  ],
+                  "sourceFile": "src/pages/challenges/ui/Challenges.tsx:262",
+                  "tag": "div",
+                  "kind": "component",
+                  "classes": "flex items-center gap-3 border-b border-border py-2.5 last:border-b-0",
+                  "rect": {
+                    "x": 29,
+                    "y": 922,
+                    "w": 332,
+                    "h": 56
+                  },
+                  "styles": {
+                    "padding": "10px 0px",
+                    "gap": "12px"
+                  },
+                  "children": [
+                    {
+                      "id": "n127",
+                      "name": "14",
+                      "component": "LeaderboardRow",
+                      "componentPath": [
+                        "RenderErrorBoundary",
+                        "Challenges",
+                        "RatingSection",
+                        "LeaderboardRow"
+                      ],
+                      "sourceFile": "src/pages/challenges/ui/Challenges.tsx:262",
+                      "tag": "span",
+                      "kind": "text",
+                      "text": "14",
+                      "classes": "w-6 shrink-0 text-center text-sm font-extrabold text-text-secondary",
+                      "rect": {
+                        "x": 29,
+                        "y": 940,
+                        "w": 24,
+                        "h": 20
+                      },
+                      "styles": {
+                        "fontFamily": "Inter",
+                        "fontSize": "14px",
+                        "fontWeight": "800",
+                        "lineHeight": "20px",
+                        "color": "#687386"
+                      }
+                    },
+                    {
+                      "id": "n128",
+                      "name": "MemberAvatar",
+                      "component": "MemberAvatar",
+                      "componentPath": [
+                        "Challenges",
+                        "RatingSection",
+                        "LeaderboardRow",
+                        "MemberAvatar"
+                      ],
+                      "sourceFile": "src/entities/leaderboard-row/ui/LeaderboardRow.tsx:28",
+                      "tag": "span",
+                      "kind": "component",
+                      "text": "SE",
+                      "classes": "flex shrink-0 items-center justify-center rounded-full bg-accent-soft font-bold text-accent",
+                      "rect": {
+                        "x": 65,
+                        "y": 933,
+                        "w": 34,
+                        "h": 34
+                      },
+                      "styles": {
+                        "fontFamily": "Inter",
+                        "fontSize": "13px",
+                        "fontWeight": "700",
+                        "lineHeight": "19px",
+                        "color": "#3478d4",
+                        "background": "#e4eefc",
+                        "borderRadius": "33554400px"
+                      }
+                    },
+                    {
+                      "id": "n129",
+                      "name": "Shahlo Ergasheva",
+                      "component": "LeaderboardRow",
+                      "componentPath": [
+                        "RenderErrorBoundary",
+                        "Challenges",
+                        "RatingSection",
+                        "LeaderboardRow"
+                      ],
+                      "sourceFile": "src/pages/challenges/ui/Challenges.tsx:262",
+                      "tag": "p",
+                      "kind": "text",
+                      "text": "Shahlo Ergasheva",
+                      "classes": "truncate text-sm font-semibold",
+                      "rect": {
+                        "x": 111,
+                        "y": 932,
+                        "w": 229,
+                        "h": 20
+                      },
+                      "styles": {
+                        "fontFamily": "Inter",
+                        "fontSize": "14px",
+                        "fontWeight": "600",
+                        "lineHeight": "20px",
+                        "color": "#303744"
+                      }
+                    },
+                    {
+                      "id": "n131",
+                      "name": "p",
+                      "component": "LeaderboardRow",
+                      "componentPath": [
+                        "RenderErrorBoundary",
+                        "Challenges",
+                        "RatingSection",
+                        "LeaderboardRow"
+                      ],
+                      "sourceFile": "src/pages/challenges/ui/Challenges.tsx:262",
+                      "tag": "p",
+                      "kind": "container",
+                      "classes": "truncate text-xs text-text-secondary",
+                      "rect": {
+                        "x": 111,
+                        "y": 952,
+                        "w": 229,
+                        "h": 16
+                      },
+                      "styles": {},
+                      "children": [
+                        {
+                          "id": "n130",
+                          "name": "900000000009",
+                          "component": "LeaderboardRow",
+                          "componentPath": [
+                            "RenderErrorBoundary",
+                            "Challenges",
+                            "RatingSection",
+                            "LeaderboardRow"
+                          ],
+                          "sourceFile": "src/pages/challenges/ui/Challenges.tsx:262",
+                          "tag": "span",
+                          "kind": "text",
+                          "text": "900000000009",
+                          "classes": "selectable",
+                          "rect": {
+                            "x": 111,
+                            "y": 952,
+                            "w": 91,
+                            "h": 15
+                          },
+                          "styles": {
+                            "fontFamily": "Inter",
+                            "fontSize": "12px",
+                            "fontWeight": "400",
+                            "lineHeight": "16px",
+                            "color": "#687386"
+                          }
+                        }
+                      ]
+                    },
+                    {
+                      "id": "n132",
+                      "name": "5",
+                      "component": "LeaderboardRow",
+                      "componentPath": [
+                        "RenderErrorBoundary",
+                        "Challenges",
+                        "RatingSection",
+                        "LeaderboardRow"
+                      ],
+                      "sourceFile": "src/pages/challenges/ui/Challenges.tsx:262",
+                      "tag": "span",
+                      "kind": "text",
+                      "text": "5",
+                      "classes": "text-sm font-extrabold text-accent",
+                      "rect": {
+                        "x": 352,
+                        "y": 940,
+                        "w": 9,
+                        "h": 20
+                      },
+                      "styles": {
+                        "fontFamily": "Inter",
+                        "fontSize": "14px",
+                        "fontWeight": "800",
+                        "lineHeight": "20px",
+                        "color": "#3478d4"
+                      }
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "n165",
+              "name": "section",
+              "component": "Challenges",
+              "componentPath": [
+                "DataRoutes2",
+                "RenderErrorBoundary",
+                "Challenges"
+              ],
+              "sourceFile": "src/shared/layouts/base-layout/BaseLayout.tsx:99",
+              "tag": "section",
+              "kind": "section",
+              "classes": "kk-card mt-3 overflow-hidden",
+              "rect": {
+                "x": 16,
+                "y": 1003,
+                "w": 358,
+                "h": 313
+              },
+              "styles": {
+                "background": "#ffffff",
+                "borderRadius": "18px",
+                "border": "1px solid #dce5f0"
+              },
+              "children": [
+                {
+                  "id": "n136",
+                  "name": "SectionHeader",
+                  "component": "SectionHeader",
+                  "componentPath": [
+                    "DataRoutes2",
+                    "RenderErrorBoundary",
+                    "Challenges",
+                    "SectionHeader"
+                  ],
+                  "sourceFile": "src/pages/challenges/ui/Challenges.tsx:83",
+                  "tag": "div",
+                  "kind": "component",
+                  "classes": "mb-2 flex items-center justify-between gap-2",
+                  "rect": {
+                    "x": 29,
+                    "y": 1016,
+                    "w": 332,
+                    "h": 20
+                  },
+                  "styles": {
+                    "gap": "8px"
+                  },
+                  "children": [
+                    {
+                      "id": "n135",
+                      "name": "Barcha challenge'lar",
+                      "component": "SectionHeader",
+                      "componentPath": [
+                        "DataRoutes2",
+                        "RenderErrorBoundary",
+                        "Challenges",
+                        "SectionHeader"
+                      ],
+                      "sourceFile": "src/pages/challenges/ui/Challenges.tsx:83",
+                      "tag": "h2",
+                      "kind": "text",
+                      "text": "Barcha challenge'lar",
+                      "classes": "text-sm font-extrabold",
+                      "rect": {
+                        "x": 29,
+                        "y": 1016,
+                        "w": 142,
+                        "h": 20
+                      },
+                      "styles": {
+                        "fontFamily": "Inter",
+                        "fontSize": "14px",
+                        "fontWeight": "800",
+                        "lineHeight": "20px",
+                        "color": "#303744"
+                      }
+                    }
+                  ]
+                },
+                {
+                  "id": "n144",
+                  "name": "button",
+                  "component": "Challenges",
+                  "componentPath": [
+                    "DataRoutes2",
+                    "RenderErrorBoundary",
+                    "Challenges"
+                  ],
+                  "sourceFile": "src/shared/layouts/base-layout/BaseLayout.tsx:99",
+                  "tag": "button",
+                  "kind": "button",
+                  "classes": "flex w-full items-center gap-3 border-b border-border px-3 py-3",
+                  "rect": {
+                    "x": 17,
+                    "y": 1044,
+                    "w": 356,
+                    "h": 82
+                  },
+                  "styles": {
+                    "fontFamily": "Inter",
+                    "fontSize": "16px",
+                    "fontWeight": "400",
+                    "lineHeight": "24px",
+                    "color": "#303744",
+                    "padding": "12px",
+                    "gap": "12px"
+                  },
+                  "children": [
+                    {
+                      "id": "n137",
+                      "name": "Bolam bilan kitob o’qiyman",
+                      "component": "Challenges",
+                      "componentPath": [
+                        "DataRoutes2",
+                        "RenderErrorBoundary",
+                        "Challenges"
+                      ],
+                      "sourceFile": "src/shared/layouts/base-layout/BaseLayout.tsx:99",
+                      "tag": "p",
+                      "kind": "text",
+                      "text": "Bolam bilan kitob o’qiyman",
+                      "classes": "truncate text-sm font-bold",
+                      "rect": {
+                        "x": 29,
+                        "y": 1056,
+                        "w": 183,
+                        "h": 20
+                      },
+                      "styles": {
+                        "fontFamily": "Inter",
+                        "fontSize": "14px",
+                        "fontWeight": "700",
+                        "lineHeight": "20px",
+                        "color": "#303744"
+                      }
+                    },
+                    {
+                      "id": "n138",
+                      "name": "Faol",
+                      "component": "Challenges",
+                      "componentPath": [
+                        "DataRoutes2",
+                        "RenderErrorBoundary",
+                        "Challenges"
+                      ],
+                      "sourceFile": "src/shared/layouts/base-layout/BaseLayout.tsx:99",
+                      "tag": "span",
+                      "kind": "text",
+                      "text": "Faol",
+                      "classes": "shrink-0 rounded-[var(--radius-full)] px-2 py-0.5 text-[11px] font-bold bg-success-soft text-success",
+                      "rect": {
+                        "x": 220,
+                        "y": 1056,
+                        "w": 38,
+                        "h": 21
+                      },
+                      "styles": {
+                        "fontFamily": "Inter",
+                        "fontSize": "11px",
+                        "fontWeight": "700",
+                        "lineHeight": "17px",
+                        "color": "#218653",
+                        "background": "#e3f3ea",
+                        "borderRadius": "999px",
+                        "padding": "2px 8px"
+                      }
+                    },
+                    {
+                      "id": "n139",
+                      "name": "25 noyabr — 25 dekabr",
+                      "component": "Challenges",
+                      "componentPath": [
+                        "DataRoutes2",
+                        "RenderErrorBoundary",
+                        "Challenges"
+                      ],
+                      "sourceFile": "src/shared/layouts/base-layout/BaseLayout.tsx:99",
+                      "tag": "span",
+                      "kind": "text",
+                      "text": "25 noyabr — 25 dekabr",
+                      "rect": {
+                        "x": 29,
+                        "y": 1079,
+                        "w": 133,
+                        "h": 16
+                      },
+                      "styles": {
+                        "fontFamily": "Inter",
+                        "fontSize": "12px",
+                        "fontWeight": "400",
+                        "lineHeight": "16px",
+                        "color": "#687386"
+                      }
+                    },
+                    {
+                      "id": "n140",
+                      "name": "#kitob",
+                      "component": "Challenges",
+                      "componentPath": [
+                        "DataRoutes2",
+                        "RenderErrorBoundary",
+                        "Challenges"
+                      ],
+                      "sourceFile": "src/shared/layouts/base-layout/BaseLayout.tsx:99",
+                      "tag": "span",
+                      "kind": "text",
+                      "text": "#kitob",
+                      "classes": "font-semibold text-accent",
+                      "rect": {
+                        "x": 174,
+                        "y": 1079,
+                        "w": 37,
+                        "h": 16
+                      },
+                      "styles": {
+                        "fontFamily": "Inter",
+                        "fontSize": "12px",
+                        "fontWeight": "600",
+                        "lineHeight": "16px",
+                        "color": "#3478d4"
+                      }
+                    },
+                    {
+                      "id": "n141",
+                      "name": "Clock",
+                      "component": "Clock",
+                      "componentPath": [
+                        "DataRoutes2",
+                        "RenderErrorBoundary",
+                        "Challenges",
+                        "Clock"
+                      ],
+                      "sourceFile": "src/pages/challenges/ui/Challenges.tsx:128",
+                      "tag": "svg",
+                      "kind": "component",
+                      "rect": {
+                        "x": 223,
+                        "y": 1081,
+                        "w": 11,
+                        "h": 11
+                      },
+                      "styles": {}
+                    },
+                    {
+                      "id": "n142",
+                      "name": "Users",
+                      "component": "Users",
+                      "componentPath": [
+                        "DataRoutes2",
+                        "RenderErrorBoundary",
+                        "Challenges",
+                        "Users"
+                      ],
+                      "sourceFile": "src/pages/challenges/ui/Challenges.tsx:133",
+                      "tag": "svg",
+                      "kind": "component",
+                      "rect": {
+                        "x": 29,
+                        "y": 1099,
+                        "w": 11,
+                        "h": 11
+                      },
+                      "styles": {}
+                    },
+                    {
+                      "id": "n143",
+                      "name": "ChevronRight",
+                      "component": "ChevronRight",
+                      "componentPath": [
+                        "DataRoutes2",
+                        "RenderErrorBoundary",
+                        "Challenges",
+                        "ChevronRight"
+                      ],
+                      "sourceFile": "src/pages/challenges/ui/Challenges.tsx:138",
+                      "tag": "svg",
+                      "kind": "component",
+                      "rect": {
+                        "x": 345,
+                        "y": 1076,
+                        "w": 16,
+                        "h": 16
+                      },
+                      "styles": {}
+                    }
+                  ]
+                },
+                {
+                  "id": "n152",
+                  "name": "button",
+                  "component": "Challenges",
+                  "componentPath": [
+                    "DataRoutes2",
+                    "RenderErrorBoundary",
+                    "Challenges"
+                  ],
+                  "sourceFile": "src/shared/layouts/base-layout/BaseLayout.tsx:99",
+                  "tag": "button",
+                  "kind": "button",
+                  "classes": "flex w-full items-center gap-3 border-b border-border px-3 py-3",
+                  "rect": {
+                    "x": 17,
+                    "y": 1126,
+                    "w": 356,
+                    "h": 64
+                  },
+                  "styles": {
+                    "fontFamily": "Inter",
+                    "fontSize": "16px",
+                    "fontWeight": "400",
+                    "lineHeight": "24px",
+                    "color": "#303744",
+                    "padding": "12px",
+                    "gap": "12px"
+                  },
+                  "children": [
+                    {
+                      "id": "n145",
+                      "name": "Tishlar parvarishi",
+                      "component": "Challenges",
+                      "componentPath": [
+                        "DataRoutes2",
+                        "RenderErrorBoundary",
+                        "Challenges"
+                      ],
+                      "sourceFile": "src/shared/layouts/base-layout/BaseLayout.tsx:99",
+                      "tag": "p",
+                      "kind": "text",
+                      "text": "Tishlar parvarishi",
+                      "classes": "truncate text-sm font-bold",
+                      "rect": {
+                        "x": 29,
+                        "y": 1138,
+                        "w": 120,
+                        "h": 20
+                      },
+                      "styles": {
+                        "fontFamily": "Inter",
+                        "fontSize": "14px",
+                        "fontWeight": "700",
+                        "lineHeight": "20px",
+                        "color": "#303744"
+                      }
+                    },
+                    {
+                      "id": "n146",
+                      "name": "Faol",
+                      "component": "Challenges",
+                      "componentPath": [
+                        "DataRoutes2",
+                        "RenderErrorBoundary",
+                        "Challenges"
+                      ],
+                      "sourceFile": "src/shared/layouts/base-layout/BaseLayout.tsx:99",
+                      "tag": "span",
+                      "kind": "text",
+                      "text": "Faol",
+                      "classes": "shrink-0 rounded-[var(--radius-full)] px-2 py-0.5 text-[11px] font-bold bg-success-soft text-success",
+                      "rect": {
+                        "x": 157,
+                        "y": 1138,
+                        "w": 38,
+                        "h": 21
+                      },
+                      "styles": {
+                        "fontFamily": "Inter",
+                        "fontSize": "11px",
+                        "fontWeight": "700",
+                        "lineHeight": "17px",
+                        "color": "#218653",
+                        "background": "#e3f3ea",
+                        "borderRadius": "999px",
+                        "padding": "2px 8px"
+                      }
+                    },
+                    {
+                      "id": "n147",
+                      "name": "25 noyabr — 25 dekabr",
+                      "component": "Challenges",
+                      "componentPath": [
+                        "DataRoutes2",
+                        "RenderErrorBoundary",
+                        "Challenges"
+                      ],
+                      "sourceFile": "src/shared/layouts/base-layout/BaseLayout.tsx:99",
+                      "tag": "span",
+                      "kind": "text",
+                      "text": "25 noyabr — 25 dekabr",
+                      "rect": {
+                        "x": 29,
+                        "y": 1160,
+                        "w": 133,
+                        "h": 16
+                      },
+                      "styles": {
+                        "fontFamily": "Inter",
+                        "fontSize": "12px",
+                        "fontWeight": "400",
+                        "lineHeight": "16px",
+                        "color": "#687386"
+                      }
+                    },
+                    {
+                      "id": "n148",
+                      "name": "#t",
+                      "component": "Challenges",
+                      "componentPath": [
+                        "DataRoutes2",
+                        "RenderErrorBoundary",
+                        "Challenges"
+                      ],
+                      "sourceFile": "src/shared/layouts/base-layout/BaseLayout.tsx:99",
+                      "tag": "span",
+                      "kind": "text",
+                      "text": "#t",
+                      "classes": "font-semibold text-accent",
+                      "rect": {
+                        "x": 174,
+                        "y": 1160,
+                        "w": 12,
+                        "h": 16
+                      },
+                      "styles": {
+                        "fontFamily": "Inter",
+                        "fontSize": "12px",
+                        "fontWeight": "600",
+                        "lineHeight": "16px",
+                        "color": "#3478d4"
+                      }
+                    },
+                    {
+                      "id": "n149",
+                      "name": "Clock",
+                      "component": "Clock",
+                      "componentPath": [
+                        "DataRoutes2",
+                        "RenderErrorBoundary",
+                        "Challenges",
+                        "Clock"
+                      ],
+                      "sourceFile": "src/pages/challenges/ui/Challenges.tsx:128",
+                      "tag": "svg",
+                      "kind": "component",
+                      "rect": {
+                        "x": 198,
+                        "y": 1163,
+                        "w": 11,
+                        "h": 11
+                      },
+                      "styles": {}
+                    },
+                    {
+                      "id": "n150",
+                      "name": "Users",
+                      "component": "Users",
+                      "componentPath": [
+                        "DataRoutes2",
+                        "RenderErrorBoundary",
+                        "Challenges",
+                        "Users"
+                      ],
+                      "sourceFile": "src/pages/challenges/ui/Challenges.tsx:133",
+                      "tag": "svg",
+                      "kind": "component",
+                      "rect": {
+                        "x": 288,
+                        "y": 1163,
+                        "w": 11,
+                        "h": 11
+                      },
+                      "styles": {}
+                    },
+                    {
+                      "id": "n151",
+                      "name": "ChevronRight",
+                      "component": "ChevronRight",
+                      "componentPath": [
+                        "DataRoutes2",
+                        "RenderErrorBoundary",
+                        "Challenges",
+                        "ChevronRight"
+                      ],
+                      "sourceFile": "src/pages/challenges/ui/Challenges.tsx:138",
+                      "tag": "svg",
+                      "kind": "component",
+                      "rect": {
+                        "x": 345,
+                        "y": 1149,
+                        "w": 16,
+                        "h": 16
+                      },
+                      "styles": {}
+                    }
+                  ]
+                },
+                {
+                  "id": "n158",
+                  "name": "button",
+                  "component": "Challenges",
+                  "componentPath": [
+                    "DataRoutes2",
+                    "RenderErrorBoundary",
+                    "Challenges"
+                  ],
+                  "sourceFile": "src/shared/layouts/base-layout/BaseLayout.tsx:99",
+                  "tag": "button",
+                  "kind": "button",
+                  "classes": "flex w-full items-center gap-3 border-b border-border px-3 py-3",
+                  "rect": {
+                    "x": 17,
+                    "y": 1189,
+                    "w": 356,
+                    "h": 64
+                  },
+                  "styles": {
+                    "fontFamily": "Inter",
+                    "fontSize": "16px",
+                    "fontWeight": "400",
+                    "lineHeight": "24px",
+                    "color": "#303744",
+                    "padding": "12px",
+                    "gap": "12px"
+                  },
+                  "children": [
+                    {
+                      "id": "n153",
+                      "name": "30 kunlik chellenj",
+                      "component": "Challenges",
+                      "componentPath": [
+                        "DataRoutes2",
+                        "RenderErrorBoundary",
+                        "Challenges"
+                      ],
+                      "sourceFile": "src/shared/layouts/base-layout/BaseLayout.tsx:99",
+                      "tag": "p",
+                      "kind": "text",
+                      "text": "30 kunlik chellenj",
+                      "classes": "truncate text-sm font-bold",
+                      "rect": {
+                        "x": 29,
+                        "y": 1201,
+                        "w": 120,
+                        "h": 20
+                      },
+                      "styles": {
+                        "fontFamily": "Inter",
+                        "fontSize": "14px",
+                        "fontWeight": "700",
+                        "lineHeight": "20px",
+                        "color": "#303744"
+                      }
+                    },
+                    {
+                      "id": "n154",
+                      "name": "Bekor qilingan",
+                      "component": "Challenges",
+                      "componentPath": [
+                        "DataRoutes2",
+                        "RenderErrorBoundary",
+                        "Challenges"
+                      ],
+                      "sourceFile": "src/shared/layouts/base-layout/BaseLayout.tsx:99",
+                      "tag": "span",
+                      "kind": "text",
+                      "text": "Bekor qilingan",
+                      "classes": "shrink-0 rounded-[var(--radius-full)] px-2 py-0.5 text-[11px] font-bold bg-danger-soft text-danger",
+                      "rect": {
+                        "x": 157,
+                        "y": 1201,
+                        "w": 93,
+                        "h": 21
+                      },
+                      "styles": {
+                        "fontFamily": "Inter",
+                        "fontSize": "11px",
+                        "fontWeight": "700",
+                        "lineHeight": "17px",
+                        "color": "#c43d43",
+                        "background": "#f8e4e5",
+                        "borderRadius": "999px",
+                        "padding": "2px 8px"
+                      }
+                    },
+                    {
+                      "id": "n155",
+                      "name": "16 noyabr — 16 dekabr",
+                      "component": "Challenges",
+                      "componentPath": [
+                        "DataRoutes2",
+                        "RenderErrorBoundary",
+                        "Challenges"
+                      ],
+                      "sourceFile": "src/shared/layouts/base-layout/BaseLayout.tsx:99",
+                      "tag": "span",
+                      "kind": "text",
+                      "text": "16 noyabr — 16 dekabr",
+                      "rect": {
+                        "x": 29,
+                        "y": 1224,
+                        "w": 129,
+                        "h": 16
+                      },
+                      "styles": {
+                        "fontFamily": "Inter",
+                        "fontSize": "12px",
+                        "fontWeight": "400",
+                        "lineHeight": "16px",
+                        "color": "#687386"
+                      }
+                    },
+                    {
+                      "id": "n156",
+                      "name": "Users",
+                      "component": "Users",
+                      "componentPath": [
+                        "DataRoutes2",
+                        "RenderErrorBoundary",
+                        "Challenges",
+                        "Users"
+                      ],
+                      "sourceFile": "src/pages/challenges/ui/Challenges.tsx:133",
+                      "tag": "svg",
+                      "kind": "component",
+                      "rect": {
+                        "x": 170,
+                        "y": 1226,
+                        "w": 11,
+                        "h": 11
+                      },
+                      "styles": {}
+                    },
+                    {
+                      "id": "n157",
+                      "name": "ChevronRight",
+                      "component": "ChevronRight",
+                      "componentPath": [
+                        "DataRoutes2",
+                        "RenderErrorBoundary",
+                        "Challenges",
+                        "ChevronRight"
+                      ],
+                      "sourceFile": "src/pages/challenges/ui/Challenges.tsx:138",
+                      "tag": "svg",
+                      "kind": "component",
+                      "rect": {
+                        "x": 345,
+                        "y": 1212,
+                        "w": 16,
+                        "h": 16
+                      },
+                      "styles": {}
+                    }
+                  ]
+                },
+                {
+                  "id": "n164",
+                  "name": "button",
+                  "component": "Challenges",
+                  "componentPath": [
+                    "DataRoutes2",
+                    "RenderErrorBoundary",
+                    "Challenges"
+                  ],
+                  "sourceFile": "src/shared/layouts/base-layout/BaseLayout.tsx:99",
+                  "tag": "button",
+                  "kind": "button",
+                  "classes": "flex w-full items-center gap-3 border-b border-border px-3 py-3",
+                  "rect": {
+                    "x": 17,
+                    "y": 1253,
+                    "w": 356,
+                    "h": 63
+                  },
+                  "styles": {
+                    "fontFamily": "Inter",
+                    "fontSize": "16px",
+                    "fontWeight": "400",
+                    "lineHeight": "24px",
+                    "color": "#303744",
+                    "padding": "12px",
+                    "gap": "12px"
+                  },
+                  "children": [
+                    {
+                      "id": "n159",
+                      "name": "7 Kunlik Challenge",
+                      "component": "Challenges",
+                      "componentPath": [
+                        "DataRoutes2",
+                        "RenderErrorBoundary",
+                        "Challenges"
+                      ],
+                      "sourceFile": "src/shared/layouts/base-layout/BaseLayout.tsx:99",
+                      "tag": "p",
+                      "kind": "text",
+                      "text": "7 Kunlik Challenge",
+                      "classes": "truncate text-sm font-bold",
+                      "rect": {
+                        "x": 29,
+                        "y": 1265,
+                        "w": 127,
+                        "h": 20
+                      },
+                      "styles": {
+                        "fontFamily": "Inter",
+                        "fontSize": "14px",
+                        "fontWeight": "700",
+                        "lineHeight": "20px",
+                        "color": "#303744"
+                      }
+                    },
+                    {
+                      "id": "n160",
+                      "name": "Yakunlangan",
+                      "component": "Challenges",
+                      "componentPath": [
+                        "DataRoutes2",
+                        "RenderErrorBoundary",
+                        "Challenges"
+                      ],
+                      "sourceFile": "src/shared/layouts/base-layout/BaseLayout.tsx:99",
+                      "tag": "span",
+                      "kind": "text",
+                      "text": "Yakunlangan",
+                      "classes": "shrink-0 rounded-[var(--radius-full)] px-2 py-0.5 text-[11px] font-bold bg-reward-soft text-warning",
+                      "rect": {
+                        "x": 164,
+                        "y": 1265,
+                        "w": 86,
+                        "h": 21
+                      },
+                      "styles": {
+                        "fontFamily": "Inter",
+                        "fontSize": "11px",
+                        "fontWeight": "700",
+                        "lineHeight": "17px",
+                        "color": "#d97706",
+                        "background": "#fef4dd",
+                        "borderRadius": "999px",
+                        "padding": "2px 8px"
+                      }
+                    },
+                    {
+                      "id": "n161",
+                      "name": "16 noyabr — 24 noyabr",
+                      "component": "Challenges",
+                      "componentPath": [
+                        "DataRoutes2",
+                        "RenderErrorBoundary",
+                        "Challenges"
+                      ],
+                      "sourceFile": "src/shared/layouts/base-layout/BaseLayout.tsx:99",
+                      "tag": "span",
+                      "kind": "text",
+                      "text": "16 noyabr — 24 noyabr",
+                      "rect": {
+                        "x": 29,
+                        "y": 1287,
+                        "w": 131,
+                        "h": 16
+                      },
+                      "styles": {
+                        "fontFamily": "Inter",
+                        "fontSize": "12px",
+                        "fontWeight": "400",
+                        "lineHeight": "16px",
+                        "color": "#687386"
+                      }
+                    },
+                    {
+                      "id": "n162",
+                      "name": "Users",
+                      "component": "Users",
+                      "componentPath": [
+                        "DataRoutes2",
+                        "RenderErrorBoundary",
+                        "Challenges",
+                        "Users"
+                      ],
+                      "sourceFile": "src/pages/challenges/ui/Challenges.tsx:133",
+                      "tag": "svg",
+                      "kind": "component",
+                      "rect": {
+                        "x": 172,
+                        "y": 1290,
+                        "w": 11,
+                        "h": 11
+                      },
+                      "styles": {}
+                    },
+                    {
+                      "id": "n163",
+                      "name": "ChevronRight",
+                      "component": "ChevronRight",
+                      "componentPath": [
+                        "DataRoutes2",
+                        "RenderErrorBoundary",
+                        "Challenges",
+                        "ChevronRight"
+                      ],
+                      "sourceFile": "src/pages/challenges/ui/Challenges.tsx:138",
+                      "tag": "svg",
+                      "kind": "component",
+                      "rect": {
+                        "x": 345,
+                        "y": 1276,
+                        "w": 16,
+                        "h": 16
+                      },
+                      "styles": {}
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "n182",
+          "name": "div",
+          "component": "RenderErrorBoundary",
+          "componentPath": [
+            "DataRoutes2",
+            "RenderErrorBoundary"
+          ],
+          "sourceFile": "src/app/App.tsx:8",
+          "tag": "div",
+          "kind": "section",
+          "classes": "tgui-7a5facec9dc28fae tgui-01790b7e59088ea5 tgui-53cb2ebed0c3b08f kk-tabbar fixed bottom-0 left-0 right-0",
+          "rect": {
+            "x": 0,
+            "y": 1344,
+            "w": 390,
+            "h": 68
+          },
+          "styles": {
+            "background": "#e7f0fd",
+            "padding": "0px 4px"
+          },
+          "children": [
+            {
+              "id": "n169",
+              "name": "button",
+              "component": "RenderErrorBoundary",
+              "componentPath": [
+                "DataRoutes2",
+                "RenderErrorBoundary"
+              ],
+              "sourceFile": "src/app/App.tsx:8",
+              "tag": "button",
+              "kind": "button",
+              "classes": "tgui-b5d680db78c4cc2e tgui-7c5d6c1f6bbe3eaf tgui-64cd0db020a9bacf",
+              "rect": {
+                "x": 4,
+                "y": 1344,
+                "w": 76,
+                "h": 68
+              },
+              "styles": {
+                "fontFamily": "Inter",
+                "fontSize": "16px",
+                "fontWeight": "400",
+                "lineHeight": "24px",
+                "color": "#a2acb0",
+                "padding": "12px 2px 16px 2px",
+                "gap": "4px"
+              },
+              "children": [
+                {
+                  "id": "n167",
+                  "name": "LayoutDashboard",
+                  "component": "LayoutDashboard",
+                  "componentPath": [
+                    "DataRoutes2",
+                    "RenderErrorBoundary",
+                    "LayoutDashboard"
+                  ],
+                  "sourceFile": "src/shared/layouts/base-layout/BaseLayout.tsx:109",
+                  "tag": "svg",
+                  "kind": "component",
+                  "rect": {
+                    "x": 32,
+                    "y": 1358,
+                    "w": 20,
+                    "h": 20
+                  },
+                  "styles": {}
+                },
+                {
+                  "id": "n168",
+                  "name": "Panel",
+                  "component": "RenderErrorBoundary",
+                  "componentPath": [
+                    "DataRoutes2",
+                    "RenderErrorBoundary"
+                  ],
+                  "sourceFile": "src/app/App.tsx:8",
+                  "tag": "span",
+                  "kind": "text",
+                  "text": "Panel",
+                  "classes": "tgui-c3e2e598bd70eee6 tgui-080a44e6ac3f4d27 tgui-809f1f8a3f64154d tgui-2916d621b0ea5857 tgui-aeab497081949a15",
+                  "rect": {
+                    "x": 28,
+                    "y": 1384,
+                    "w": 28,
+                    "h": 12
+                  },
+                  "styles": {
+                    "fontFamily": "system-ui",
+                    "fontSize": "10px",
+                    "fontWeight": "600",
+                    "lineHeight": "12px",
+                    "color": "#a2acb0"
+                  }
+                }
+              ]
+            },
+            {
+              "id": "n172",
+              "name": "button",
+              "component": "RenderErrorBoundary",
+              "componentPath": [
+                "DataRoutes2",
+                "RenderErrorBoundary"
+              ],
+              "sourceFile": "src/app/App.tsx:8",
+              "tag": "button",
+              "kind": "button",
+              "classes": "tgui-b5d680db78c4cc2e tgui-7c5d6c1f6bbe3eaf tgui-64cd0db020a9bacf",
+              "rect": {
+                "x": 80,
+                "y": 1344,
+                "w": 76,
+                "h": 68
+              },
+              "styles": {
+                "fontFamily": "Inter",
+                "fontSize": "16px",
+                "fontWeight": "400",
+                "lineHeight": "24px",
+                "color": "#a2acb0",
+                "padding": "12px 2px 16px 2px",
+                "gap": "4px"
+              },
+              "children": [
+                {
+                  "id": "n170",
+                  "name": "ChartColumn",
+                  "component": "ChartColumn",
+                  "componentPath": [
+                    "DataRoutes2",
+                    "RenderErrorBoundary",
+                    "ChartColumn"
+                  ],
+                  "sourceFile": "src/shared/layouts/base-layout/BaseLayout.tsx:109",
+                  "tag": "svg",
+                  "kind": "component",
+                  "rect": {
+                    "x": 109,
+                    "y": 1358,
+                    "w": 20,
+                    "h": 20
+                  },
+                  "styles": {}
+                },
+                {
+                  "id": "n171",
+                  "name": "Statistika",
+                  "component": "RenderErrorBoundary",
+                  "componentPath": [
+                    "DataRoutes2",
+                    "RenderErrorBoundary"
+                  ],
+                  "sourceFile": "src/app/App.tsx:8",
+                  "tag": "span",
+                  "kind": "text",
+                  "text": "Statistika",
+                  "classes": "tgui-c3e2e598bd70eee6 tgui-080a44e6ac3f4d27 tgui-809f1f8a3f64154d tgui-2916d621b0ea5857 tgui-aeab497081949a15",
+                  "rect": {
+                    "x": 95,
+                    "y": 1384,
+                    "w": 48,
+                    "h": 12
+                  },
+                  "styles": {
+                    "fontFamily": "system-ui",
+                    "fontSize": "10px",
+                    "fontWeight": "600",
+                    "lineHeight": "12px",
+                    "color": "#a2acb0"
+                  }
+                }
+              ]
+            },
+            {
+              "id": "n175",
+              "name": "button",
+              "component": "RenderErrorBoundary",
+              "componentPath": [
+                "DataRoutes2",
+                "RenderErrorBoundary"
+              ],
+              "sourceFile": "src/app/App.tsx:8",
+              "tag": "button",
+              "kind": "button",
+              "classes": "tgui-b5d680db78c4cc2e tgui-7c5d6c1f6bbe3eaf tgui-64cd0db020a9bacf",
+              "rect": {
+                "x": 157,
+                "y": 1344,
+                "w": 76,
+                "h": 68
+              },
+              "styles": {
+                "fontFamily": "Inter",
+                "fontSize": "16px",
+                "fontWeight": "400",
+                "lineHeight": "24px",
+                "color": "#a2acb0",
+                "padding": "12px 2px 16px 2px",
+                "gap": "4px"
+              },
+              "children": [
+                {
+                  "id": "n173",
+                  "name": "Users",
+                  "component": "Users",
+                  "componentPath": [
+                    "DataRoutes2",
+                    "RenderErrorBoundary",
+                    "Users"
+                  ],
+                  "sourceFile": "src/shared/layouts/base-layout/BaseLayout.tsx:109",
+                  "tag": "svg",
+                  "kind": "component",
+                  "rect": {
+                    "x": 185,
+                    "y": 1358,
+                    "w": 20,
+                    "h": 20
+                  },
+                  "styles": {}
+                },
+                {
+                  "id": "n174",
+                  "name": "A'zolar",
+                  "component": "RenderErrorBoundary",
+                  "componentPath": [
+                    "DataRoutes2",
+                    "RenderErrorBoundary"
+                  ],
+                  "sourceFile": "src/app/App.tsx:8",
+                  "tag": "span",
+                  "kind": "text",
+                  "text": "A'zolar",
+                  "classes": "tgui-c3e2e598bd70eee6 tgui-080a44e6ac3f4d27 tgui-809f1f8a3f64154d tgui-2916d621b0ea5857 tgui-aeab497081949a15",
+                  "rect": {
+                    "x": 178,
+                    "y": 1384,
+                    "w": 35,
+                    "h": 12
+                  },
+                  "styles": {
+                    "fontFamily": "system-ui",
+                    "fontSize": "10px",
+                    "fontWeight": "600",
+                    "lineHeight": "12px",
+                    "color": "#a2acb0"
+                  }
+                }
+              ]
+            },
+            {
+              "id": "n178",
+              "name": "button",
+              "component": "RenderErrorBoundary",
+              "componentPath": [
+                "DataRoutes2",
+                "RenderErrorBoundary"
+              ],
+              "sourceFile": "src/app/App.tsx:8",
+              "tag": "button",
+              "kind": "button",
+              "classes": "tgui-b5d680db78c4cc2e tgui-7c5d6c1f6bbe3eaf tgui-64cd0db020a9bacf tgui-e6658d0b8927f95e",
+              "rect": {
+                "x": 233,
+                "y": 1344,
+                "w": 76,
+                "h": 68
+              },
+              "styles": {
+                "fontFamily": "Inter",
+                "fontSize": "16px",
+                "fontWeight": "400",
+                "lineHeight": "24px",
+                "color": "#3478d4",
+                "padding": "12px 2px 16px 2px",
+                "gap": "4px"
+              },
+              "children": [
+                {
+                  "id": "n176",
+                  "name": "Trophy",
+                  "component": "Trophy",
+                  "componentPath": [
+                    "DataRoutes2",
+                    "RenderErrorBoundary",
+                    "Trophy"
+                  ],
+                  "sourceFile": "src/shared/layouts/base-layout/BaseLayout.tsx:109",
+                  "tag": "svg",
+                  "kind": "component",
+                  "rect": {
+                    "x": 261,
+                    "y": 1358,
+                    "w": 20,
+                    "h": 20
+                  },
+                  "styles": {}
+                },
+                {
+                  "id": "n177",
+                  "name": "Challenge",
+                  "component": "RenderErrorBoundary",
+                  "componentPath": [
+                    "DataRoutes2",
+                    "RenderErrorBoundary"
+                  ],
+                  "sourceFile": "src/app/App.tsx:8",
+                  "tag": "span",
+                  "kind": "text",
+                  "text": "Challenge",
+                  "classes": "tgui-c3e2e598bd70eee6 tgui-080a44e6ac3f4d27 tgui-809f1f8a3f64154d tgui-2916d621b0ea5857 tgui-aeab497081949a15",
+                  "rect": {
+                    "x": 246,
+                    "y": 1384,
+                    "w": 50,
+                    "h": 12
+                  },
+                  "styles": {
+                    "fontFamily": "system-ui",
+                    "fontSize": "10px",
+                    "fontWeight": "600",
+                    "lineHeight": "12px",
+                    "color": "#3478d4"
+                  }
+                }
+              ]
+            },
+            {
+              "id": "n181",
+              "name": "button",
+              "component": "RenderErrorBoundary",
+              "componentPath": [
+                "DataRoutes2",
+                "RenderErrorBoundary"
+              ],
+              "sourceFile": "src/app/App.tsx:8",
+              "tag": "button",
+              "kind": "button",
+              "classes": "tgui-b5d680db78c4cc2e tgui-7c5d6c1f6bbe3eaf tgui-64cd0db020a9bacf",
+              "rect": {
+                "x": 310,
+                "y": 1344,
+                "w": 76,
+                "h": 68
+              },
+              "styles": {
+                "fontFamily": "Inter",
+                "fontSize": "16px",
+                "fontWeight": "400",
+                "lineHeight": "24px",
+                "color": "#a2acb0",
+                "padding": "12px 2px 16px 2px",
+                "gap": "4px"
+              },
+              "children": [
+                {
+                  "id": "n179",
+                  "name": "Settings",
+                  "component": "Settings",
+                  "componentPath": [
+                    "DataRoutes2",
+                    "RenderErrorBoundary",
+                    "Settings"
+                  ],
+                  "sourceFile": "src/shared/layouts/base-layout/BaseLayout.tsx:109",
+                  "tag": "svg",
+                  "kind": "component",
+                  "rect": {
+                    "x": 338,
+                    "y": 1358,
+                    "w": 20,
+                    "h": 20
+                  },
+                  "styles": {}
+                },
+                {
+                  "id": "n180",
+                  "name": "Sozlamalar",
+                  "component": "RenderErrorBoundary",
+                  "componentPath": [
+                    "DataRoutes2",
+                    "RenderErrorBoundary"
+                  ],
+                  "sourceFile": "src/app/App.tsx:8",
+                  "tag": "span",
+                  "kind": "text",
+                  "text": "Sozlamalar",
+                  "classes": "tgui-c3e2e598bd70eee6 tgui-080a44e6ac3f4d27 tgui-809f1f8a3f64154d tgui-2916d621b0ea5857 tgui-aeab497081949a15",
+                  "rect": {
+                    "x": 320,
+                    "y": 1384,
+                    "w": 56,
+                    "h": 12
+                  },
+                  "styles": {
+                    "fontFamily": "system-ui",
+                    "fontSize": "10px",
+                    "fontWeight": "600",
+                    "lineHeight": "12px",
+                    "color": "#a2acb0"
+                  }
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

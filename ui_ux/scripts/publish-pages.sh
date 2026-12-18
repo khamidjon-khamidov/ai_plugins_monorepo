@@ -84,6 +84,7 @@ node -e '
       const projDest = path.join(destRoot, p.id);
       fs.mkdirSync(path.join(projDest, "current"), { recursive: true });
       fs.mkdirSync(path.join(projDest, "previous"), { recursive: true });
+      fs.mkdirSync(path.join(projDest, "layers"), { recursive: true });
       fs.writeFileSync(path.join(projDest, "manifest.json"), JSON.stringify(m, null, 2) + "\n", "utf8");
 
       for (const sub of ["current", "previous"]) {
@@ -95,7 +96,17 @@ node -e '
           }
         }
       }
-      console.log(`[publish-pages] Synced ${p.name}: ${screenCount} screens`);
+      const srcLayers = path.join(boardDir, "layers");
+      let layerFiles = 0;
+      if (fs.existsSync(srcLayers)) {
+        for (const f of fs.readdirSync(srcLayers)) {
+          if (f.endsWith(".json")) {
+            fs.copyFileSync(path.join(srcLayers, f), path.join(projDest, "layers", f));
+            layerFiles++;
+          }
+        }
+      }
+      console.log(`[publish-pages] Synced ${p.name}: ${screenCount} screens, ${layerFiles} layer trees`);
     }
 
     catalogProjects.push({

@@ -372,8 +372,11 @@ function main() {
   const outDir = args.out || DEFAULT_OUT;
   const currentDir = path.join(outDir, 'current');
   const previousDir = path.join(outDir, 'previous');
+  const layersDir = path.join(outDir, 'layers');
+  const srcLayersDir = path.join(srcDir, 'layers');
   fs.mkdirSync(currentDir, { recursive: true });
   fs.mkdirSync(previousDir, { recursive: true });
+  fs.mkdirSync(layersDir, { recursive: true });
 
   const pngFiles = fs.readdirSync(srcDir).filter((f) => f.endsWith('.png')).sort();
   const metaById = new Map(GOAL_TRACKER_META.map((m) => [m.id, m]));
@@ -415,6 +418,21 @@ function main() {
     };
 
     const hasPrevious = fs.existsSync(prevPath);
+    let hasLayers = false;
+    let layerCount = 0;
+    const srcLayerFile = path.join(srcLayersDir, `${id}.json`);
+    const dstLayerFile = path.join(layersDir, `${id}.json`);
+    if (fs.existsSync(srcLayerFile)) {
+      fs.copyFileSync(srcLayerFile, dstLayerFile);
+    }
+    if (fs.existsSync(dstLayerFile)) {
+      try {
+        const ldoc = JSON.parse(fs.readFileSync(dstLayerFile, 'utf8'));
+        hasLayers = Array.isArray(ldoc.nodes) && ldoc.nodes.length > 0;
+        layerCount = ldoc.nodeCount || ldoc.nodes?.length || 0;
+      } catch {}
+    }
+
     screens.push({
       id,
       group: meta.group,
@@ -433,6 +451,8 @@ function main() {
       parts: [filename],
       hasPrevious,
       previousParts: hasPrevious ? [filename] : [],
+      hasLayers,
+      layerCount,
     });
   }
 

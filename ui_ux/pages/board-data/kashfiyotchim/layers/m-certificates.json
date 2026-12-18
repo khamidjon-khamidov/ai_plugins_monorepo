@@ -1,0 +1,2028 @@
+{
+  "version": 1,
+  "screenId": "m-certificates",
+  "width": 390,
+  "height": 1594,
+  "capturedAt": "2026-12-18 04:59",
+  "nodeCount": 79,
+  "nodes": [
+    {
+      "id": "n9",
+      "name": "SpaceBackdrop",
+      "component": "SpaceBackdrop",
+      "componentPath": [
+        "SpaceBackdrop"
+      ],
+      "sourceFile": "src/app/providers/index.tsx:24",
+      "tag": "div",
+      "kind": "component",
+      "classes": "kk-space",
+      "rect": {
+        "x": 0,
+        "y": 0,
+        "w": 390,
+        "h": 1594
+      },
+      "styles": {},
+      "children": [
+        {
+          "id": "n1",
+          "name": "Planet",
+          "component": "Planet",
+          "componentPath": [
+            "SpaceBackdrop",
+            "Planet"
+          ],
+          "sourceFile": "src/shared/ui/space-backdrop/index.tsx:140",
+          "tag": "svg",
+          "kind": "component",
+          "rect": {
+            "x": 269,
+            "y": 159,
+            "w": 148,
+            "h": 148
+          },
+          "styles": {}
+        },
+        {
+          "id": "n2",
+          "name": "Planet",
+          "component": "Planet",
+          "componentPath": [
+            "SpaceBackdrop",
+            "Planet"
+          ],
+          "sourceFile": "src/shared/ui/space-backdrop/index.tsx:140",
+          "tag": "svg",
+          "kind": "component",
+          "rect": {
+            "x": -39,
+            "y": 414,
+            "w": 125,
+            "h": 125
+          },
+          "styles": {}
+        },
+        {
+          "id": "n3",
+          "name": "Planet",
+          "component": "Planet",
+          "componentPath": [
+            "SpaceBackdrop",
+            "Planet"
+          ],
+          "sourceFile": "src/shared/ui/space-backdrop/index.tsx:140",
+          "tag": "svg",
+          "kind": "component",
+          "rect": {
+            "x": 261,
+            "y": 558,
+            "w": 35,
+            "h": 35
+          },
+          "styles": {}
+        },
+        {
+          "id": "n4",
+          "name": "Planet",
+          "component": "Planet",
+          "componentPath": [
+            "SpaceBackdrop",
+            "Planet"
+          ],
+          "sourceFile": "src/shared/ui/space-backdrop/index.tsx:140",
+          "tag": "svg",
+          "kind": "component",
+          "rect": {
+            "x": 156,
+            "y": 717,
+            "w": 55,
+            "h": 55
+          },
+          "styles": {}
+        },
+        {
+          "id": "n5",
+          "name": "Planet",
+          "component": "Planet",
+          "componentPath": [
+            "SpaceBackdrop",
+            "Planet"
+          ],
+          "sourceFile": "src/shared/ui/space-backdrop/index.tsx:140",
+          "tag": "svg",
+          "kind": "component",
+          "rect": {
+            "x": 293,
+            "y": 861,
+            "w": 140,
+            "h": 140
+          },
+          "styles": {}
+        },
+        {
+          "id": "n6",
+          "name": "Planet",
+          "component": "Planet",
+          "componentPath": [
+            "SpaceBackdrop",
+            "Planet"
+          ],
+          "sourceFile": "src/shared/ui/space-backdrop/index.tsx:140",
+          "tag": "svg",
+          "kind": "component",
+          "rect": {
+            "x": 78,
+            "y": 1052,
+            "w": 43,
+            "h": 43
+          },
+          "styles": {}
+        },
+        {
+          "id": "n7",
+          "name": "Planet",
+          "component": "Planet",
+          "componentPath": [
+            "SpaceBackdrop",
+            "Planet"
+          ],
+          "sourceFile": "src/shared/ui/space-backdrop/index.tsx:140",
+          "tag": "svg",
+          "kind": "component",
+          "rect": {
+            "x": -35,
+            "y": 1196,
+            "w": 133,
+            "h": 133
+          },
+          "styles": {}
+        },
+        {
+          "id": "n8",
+          "name": "Planet",
+          "component": "Planet",
+          "componentPath": [
+            "SpaceBackdrop",
+            "Planet"
+          ],
+          "sourceFile": "src/shared/ui/space-backdrop/index.tsx:140",
+          "tag": "svg",
+          "kind": "component",
+          "rect": {
+            "x": 269,
+            "y": 1387,
+            "w": 59,
+            "h": 59
+          },
+          "styles": {}
+        }
+      ]
+    },
+    {
+      "id": "n79",
+      "name": "RenderErrorBoundary",
+      "component": "RenderErrorBoundary",
+      "componentPath": [
+        "DataRoutes2",
+        "RenderErrorBoundary"
+      ],
+      "sourceFile": "src/app/App.tsx:8",
+      "tag": "div",
+      "kind": "component",
+      "classes": "min-h-screen",
+      "rect": {
+        "x": 0,
+        "y": 0,
+        "w": 390,
+        "h": 1594
+      },
+      "styles": {},
+      "children": [
+        {
+          "id": "n58",
+          "name": "Certificates",
+          "component": "Certificates",
+          "componentPath": [
+            "DataRoutes2",
+            "RenderErrorBoundary",
+            "Certificates"
+          ],
+          "sourceFile": "src/app/routes/index.tsx:18",
+          "tag": "main",
+          "kind": "component",
+          "classes": "kk-page",
+          "rect": {
+            "x": 0,
+            "y": 0,
+            "w": 390,
+            "h": 1594
+          },
+          "styles": {
+            "padding": "0px 16px 104px 16px"
+          },
+          "children": [
+            {
+              "id": "n13",
+              "name": "AppHeader",
+              "component": "AppHeader",
+              "componentPath": [
+                "DataRoutes2",
+                "RenderErrorBoundary",
+                "Certificates",
+                "AppHeader"
+              ],
+              "sourceFile": "src/pages/certificates/ui/Certificates.tsx:124",
+              "tag": "header",
+              "kind": "component",
+              "classes": "grid grid-cols-[1fr_auto_1fr] items-start gap-2 pt-1 pb-1",
+              "rect": {
+                "x": 16,
+                "y": 0,
+                "w": 358,
+                "h": 92
+              },
+              "styles": {
+                "padding": "4px 0px",
+                "gap": "8px"
+              },
+              "children": [
+                {
+                  "id": "n10",
+                  "name": "ArtIcon",
+                  "component": "ArtIcon",
+                  "componentPath": [
+                    "RenderErrorBoundary",
+                    "Certificates",
+                    "AppHeader",
+                    "ArtIcon"
+                  ],
+                  "sourceFile": "src/shared/ui/app-header/index.tsx:76",
+                  "tag": "img",
+                  "kind": "component",
+                  "classes": "block shrink-0",
+                  "rect": {
+                    "x": 176,
+                    "y": 4,
+                    "w": 38,
+                    "h": 38
+                  },
+                  "styles": {}
+                },
+                {
+                  "id": "n11",
+                  "name": "Kashfiyotchim Klubi",
+                  "component": "AppHeader",
+                  "componentPath": [
+                    "DataRoutes2",
+                    "RenderErrorBoundary",
+                    "Certificates",
+                    "AppHeader"
+                  ],
+                  "sourceFile": "src/pages/certificates/ui/Certificates.tsx:124",
+                  "tag": "p",
+                  "kind": "text",
+                  "text": "Kashfiyotchim Klubi",
+                  "classes": "kk-title-gradient mt-0.5 text-title",
+                  "rect": {
+                    "x": 96,
+                    "y": 44,
+                    "w": 197,
+                    "h": 25
+                  },
+                  "styles": {
+                    "fontFamily": "Inter",
+                    "fontSize": "22px",
+                    "fontWeight": "600",
+                    "lineHeight": "25px",
+                    "color": "#1d4f97"
+                  }
+                },
+                {
+                  "id": "n12",
+                  "name": "Porloq kelajak yo‘li",
+                  "component": "AppHeader",
+                  "componentPath": [
+                    "DataRoutes2",
+                    "RenderErrorBoundary",
+                    "Certificates",
+                    "AppHeader"
+                  ],
+                  "sourceFile": "src/pages/certificates/ui/Certificates.tsx:124",
+                  "tag": "p",
+                  "kind": "text",
+                  "text": "Porloq kelajak yo‘li",
+                  "classes": "mt-0.5 text-caption font-normal text-text",
+                  "rect": {
+                    "x": 138,
+                    "y": 71,
+                    "w": 114,
+                    "h": 17
+                  },
+                  "styles": {
+                    "fontFamily": "Inter",
+                    "fontSize": "13px",
+                    "fontWeight": "400",
+                    "lineHeight": "17px",
+                    "color": "#132f61"
+                  }
+                }
+              ]
+            },
+            {
+              "id": "n57",
+              "name": "FullPath",
+              "component": "FullPath",
+              "componentPath": [
+                "DataRoutes2",
+                "RenderErrorBoundary",
+                "Certificates",
+                "FullPath"
+              ],
+              "sourceFile": "src/pages/certificates/ui/Certificates.tsx:129",
+              "tag": "div",
+              "kind": "component",
+              "classes": "relative mx-auto mt-2",
+              "rect": {
+                "x": 35,
+                "y": 100,
+                "w": 320,
+                "h": 1390
+              },
+              "styles": {},
+              "children": [
+                {
+                  "id": "n14",
+                  "name": "svg",
+                  "component": "FullPath",
+                  "componentPath": [
+                    "DataRoutes2",
+                    "RenderErrorBoundary",
+                    "Certificates",
+                    "FullPath"
+                  ],
+                  "sourceFile": "src/pages/certificates/ui/Certificates.tsx:129",
+                  "tag": "svg",
+                  "kind": "image",
+                  "rect": {
+                    "x": 35,
+                    "y": 100,
+                    "w": 320,
+                    "h": 1390
+                  },
+                  "styles": {}
+                },
+                {
+                  "id": "n17",
+                  "name": "span",
+                  "component": "FullPath",
+                  "componentPath": [
+                    "DataRoutes2",
+                    "RenderErrorBoundary",
+                    "Certificates",
+                    "FullPath"
+                  ],
+                  "sourceFile": "src/pages/certificates/ui/Certificates.tsx:129",
+                  "tag": "span",
+                  "kind": "section",
+                  "classes": "kk-glass-chip max-w-[15rem] rounded-[0.9rem] px-3 py-1 text-center bg-[#fcefd2]",
+                  "rect": {
+                    "x": 142,
+                    "y": 135,
+                    "w": 105,
+                    "h": 39
+                  },
+                  "styles": {
+                    "background": "#fcefd2",
+                    "borderRadius": "14px",
+                    "padding": "4px 12px"
+                  },
+                  "children": [
+                    {
+                      "id": "n15",
+                      "name": "Olingan",
+                      "component": "FullPath",
+                      "componentPath": [
+                        "DataRoutes2",
+                        "RenderErrorBoundary",
+                        "Certificates",
+                        "FullPath"
+                      ],
+                      "sourceFile": "src/pages/certificates/ui/Certificates.tsx:129",
+                      "tag": "span",
+                      "kind": "text",
+                      "text": "Olingan",
+                      "classes": "block text-micro font-semibold uppercase tracking-[0.08em] text-[#a26b05]",
+                      "rect": {
+                        "x": 154,
+                        "y": 139,
+                        "w": 81,
+                        "h": 14
+                      },
+                      "styles": {
+                        "fontFamily": "Inter",
+                        "fontSize": "11px",
+                        "fontWeight": "600",
+                        "lineHeight": "14px",
+                        "color": "#a26b05"
+                      }
+                    },
+                    {
+                      "id": "n16",
+                      "name": "Kitobxon ona",
+                      "component": "FullPath",
+                      "componentPath": [
+                        "DataRoutes2",
+                        "RenderErrorBoundary",
+                        "Certificates",
+                        "FullPath"
+                      ],
+                      "sourceFile": "src/pages/certificates/ui/Certificates.tsx:129",
+                      "tag": "span",
+                      "kind": "text",
+                      "text": "Kitobxon ona",
+                      "classes": "block truncate text-caption font-medium text-text",
+                      "rect": {
+                        "x": 154,
+                        "y": 152,
+                        "w": 81,
+                        "h": 17
+                      },
+                      "styles": {
+                        "fontFamily": "Inter",
+                        "fontSize": "13px",
+                        "fontWeight": "500",
+                        "lineHeight": "17px",
+                        "color": "#132f61"
+                      }
+                    }
+                  ]
+                },
+                {
+                  "id": "n19",
+                  "name": "button",
+                  "component": "FullPath",
+                  "componentPath": [
+                    "DataRoutes2",
+                    "RenderErrorBoundary",
+                    "Certificates",
+                    "FullPath"
+                  ],
+                  "sourceFile": "src/pages/certificates/ui/Certificates.tsx:129",
+                  "tag": "button",
+                  "kind": "button",
+                  "classes": "kk-pressable kk-node-gold grid h-[4.5rem] w-[4.5rem] place-items-center rounded-full",
+                  "rect": {
+                    "x": 159,
+                    "y": 204,
+                    "w": 72,
+                    "h": 72
+                  },
+                  "styles": {
+                    "fontFamily": "Inter",
+                    "fontSize": "16px",
+                    "fontWeight": "400",
+                    "lineHeight": "24px",
+                    "color": "#132f61",
+                    "borderRadius": "33554400px"
+                  },
+                  "children": [
+                    {
+                      "id": "n18",
+                      "name": "RibbonGlyph",
+                      "component": "RibbonGlyph",
+                      "componentPath": [
+                        "RenderErrorBoundary",
+                        "Certificates",
+                        "FullPath",
+                        "RibbonGlyph"
+                      ],
+                      "sourceFile": "src/pages/certificates/ui/Certificates.tsx:448",
+                      "tag": "svg",
+                      "kind": "component",
+                      "rect": {
+                        "x": 179,
+                        "y": 224,
+                        "w": 32,
+                        "h": 32
+                      },
+                      "styles": {}
+                    }
+                  ]
+                },
+                {
+                  "id": "n20",
+                  "name": "7-mart 2026",
+                  "component": "FullPath",
+                  "componentPath": [
+                    "DataRoutes2",
+                    "RenderErrorBoundary",
+                    "Certificates",
+                    "FullPath"
+                  ],
+                  "sourceFile": "src/pages/certificates/ui/Certificates.tsx:129",
+                  "tag": "span",
+                  "kind": "text",
+                  "text": "7-mart 2026",
+                  "classes": "absolute top-1/2 w-max max-w-[8.5rem] -translate-y-1/2 truncate text-micro font-semibold",
+                  "rect": {
+                    "x": 239,
+                    "y": 233,
+                    "w": 68,
+                    "h": 14
+                  },
+                  "styles": {
+                    "fontFamily": "Inter",
+                    "fontSize": "11px",
+                    "fontWeight": "600",
+                    "lineHeight": "14px",
+                    "color": "#132f61c2"
+                  }
+                },
+                {
+                  "id": "n23",
+                  "name": "span",
+                  "component": "FullPath",
+                  "componentPath": [
+                    "DataRoutes2",
+                    "RenderErrorBoundary",
+                    "Certificates",
+                    "FullPath"
+                  ],
+                  "sourceFile": "src/pages/certificates/ui/Certificates.tsx:129",
+                  "tag": "span",
+                  "kind": "section",
+                  "classes": "kk-glass-chip max-w-[15rem] rounded-[0.9rem] px-3 py-1 text-center bg-[#fcefd2]",
+                  "rect": {
+                    "x": 150,
+                    "y": 307,
+                    "w": 90,
+                    "h": 39
+                  },
+                  "styles": {
+                    "background": "#fcefd2",
+                    "borderRadius": "14px",
+                    "padding": "4px 12px"
+                  },
+                  "children": [
+                    {
+                      "id": "n21",
+                      "name": "Olingan",
+                      "component": "FullPath",
+                      "componentPath": [
+                        "DataRoutes2",
+                        "RenderErrorBoundary",
+                        "Certificates",
+                        "FullPath"
+                      ],
+                      "sourceFile": "src/pages/certificates/ui/Certificates.tsx:129",
+                      "tag": "span",
+                      "kind": "text",
+                      "text": "Olingan",
+                      "classes": "block text-micro font-semibold uppercase tracking-[0.08em] text-[#a26b05]",
+                      "rect": {
+                        "x": 162,
+                        "y": 311,
+                        "w": 66,
+                        "h": 14
+                      },
+                      "styles": {
+                        "fontFamily": "Inter",
+                        "fontSize": "11px",
+                        "fontWeight": "600",
+                        "lineHeight": "14px",
+                        "color": "#a26b05"
+                      }
+                    },
+                    {
+                      "id": "n22",
+                      "name": "Mehrli ona",
+                      "component": "FullPath",
+                      "componentPath": [
+                        "DataRoutes2",
+                        "RenderErrorBoundary",
+                        "Certificates",
+                        "FullPath"
+                      ],
+                      "sourceFile": "src/pages/certificates/ui/Certificates.tsx:129",
+                      "tag": "span",
+                      "kind": "text",
+                      "text": "Mehrli ona",
+                      "classes": "block truncate text-caption font-medium text-text",
+                      "rect": {
+                        "x": 162,
+                        "y": 324,
+                        "w": 66,
+                        "h": 17
+                      },
+                      "styles": {
+                        "fontFamily": "Inter",
+                        "fontSize": "13px",
+                        "fontWeight": "500",
+                        "lineHeight": "17px",
+                        "color": "#132f61"
+                      }
+                    }
+                  ]
+                },
+                {
+                  "id": "n25",
+                  "name": "button",
+                  "component": "FullPath",
+                  "componentPath": [
+                    "DataRoutes2",
+                    "RenderErrorBoundary",
+                    "Certificates",
+                    "FullPath"
+                  ],
+                  "sourceFile": "src/pages/certificates/ui/Certificates.tsx:129",
+                  "tag": "button",
+                  "kind": "button",
+                  "classes": "kk-pressable kk-node-gold grid h-[4.5rem] w-[4.5rem] place-items-center rounded-full",
+                  "rect": {
+                    "x": 101,
+                    "y": 376,
+                    "w": 72,
+                    "h": 72
+                  },
+                  "styles": {
+                    "fontFamily": "Inter",
+                    "fontSize": "16px",
+                    "fontWeight": "400",
+                    "lineHeight": "24px",
+                    "color": "#132f61",
+                    "borderRadius": "33554400px"
+                  },
+                  "children": [
+                    {
+                      "id": "n24",
+                      "name": "RibbonGlyph",
+                      "component": "RibbonGlyph",
+                      "componentPath": [
+                        "RenderErrorBoundary",
+                        "Certificates",
+                        "FullPath",
+                        "RibbonGlyph"
+                      ],
+                      "sourceFile": "src/pages/certificates/ui/Certificates.tsx:448",
+                      "tag": "svg",
+                      "kind": "component",
+                      "rect": {
+                        "x": 121,
+                        "y": 396,
+                        "w": 32,
+                        "h": 32
+                      },
+                      "styles": {}
+                    }
+                  ]
+                },
+                {
+                  "id": "n26",
+                  "name": "21-may 2026",
+                  "component": "FullPath",
+                  "componentPath": [
+                    "DataRoutes2",
+                    "RenderErrorBoundary",
+                    "Certificates",
+                    "FullPath"
+                  ],
+                  "sourceFile": "src/pages/certificates/ui/Certificates.tsx:129",
+                  "tag": "span",
+                  "kind": "text",
+                  "text": "21-may 2026",
+                  "classes": "absolute top-1/2 w-max max-w-[8.5rem] -translate-y-1/2 truncate text-micro font-semibold",
+                  "rect": {
+                    "x": 181,
+                    "y": 405,
+                    "w": 71,
+                    "h": 14
+                  },
+                  "styles": {
+                    "fontFamily": "Inter",
+                    "fontSize": "11px",
+                    "fontWeight": "600",
+                    "lineHeight": "14px",
+                    "color": "#132f61c2"
+                  }
+                },
+                {
+                  "id": "n29",
+                  "name": "span",
+                  "component": "FullPath",
+                  "componentPath": [
+                    "DataRoutes2",
+                    "RenderErrorBoundary",
+                    "Certificates",
+                    "FullPath"
+                  ],
+                  "sourceFile": "src/pages/certificates/ui/Certificates.tsx:129",
+                  "tag": "span",
+                  "kind": "section",
+                  "classes": "kk-glass-chip max-w-[15rem] rounded-[0.9rem] px-3 py-1 text-center bg-[#fcefd2]",
+                  "rect": {
+                    "x": 135,
+                    "y": 479,
+                    "w": 119,
+                    "h": 39
+                  },
+                  "styles": {
+                    "background": "#fcefd2",
+                    "borderRadius": "14px",
+                    "padding": "4px 12px"
+                  },
+                  "children": [
+                    {
+                      "id": "n27",
+                      "name": "Olingan",
+                      "component": "FullPath",
+                      "componentPath": [
+                        "DataRoutes2",
+                        "RenderErrorBoundary",
+                        "Certificates",
+                        "FullPath"
+                      ],
+                      "sourceFile": "src/pages/certificates/ui/Certificates.tsx:129",
+                      "tag": "span",
+                      "kind": "text",
+                      "text": "Olingan",
+                      "classes": "block text-micro font-semibold uppercase tracking-[0.08em] text-[#a26b05]",
+                      "rect": {
+                        "x": 147,
+                        "y": 483,
+                        "w": 95,
+                        "h": 14
+                      },
+                      "styles": {
+                        "fontFamily": "Inter",
+                        "fontSize": "11px",
+                        "fontWeight": "600",
+                        "lineHeight": "14px",
+                        "color": "#a26b05"
+                      }
+                    },
+                    {
+                      "id": "n28",
+                      "name": "Kuzgi kashfiyot",
+                      "component": "FullPath",
+                      "componentPath": [
+                        "DataRoutes2",
+                        "RenderErrorBoundary",
+                        "Certificates",
+                        "FullPath"
+                      ],
+                      "sourceFile": "src/pages/certificates/ui/Certificates.tsx:129",
+                      "tag": "span",
+                      "kind": "text",
+                      "text": "Kuzgi kashfiyot",
+                      "classes": "block truncate text-caption font-medium text-text",
+                      "rect": {
+                        "x": 147,
+                        "y": 496,
+                        "w": 95,
+                        "h": 17
+                      },
+                      "styles": {
+                        "fontFamily": "Inter",
+                        "fontSize": "13px",
+                        "fontWeight": "500",
+                        "lineHeight": "17px",
+                        "color": "#132f61"
+                      }
+                    }
+                  ]
+                },
+                {
+                  "id": "n31",
+                  "name": "button",
+                  "component": "FullPath",
+                  "componentPath": [
+                    "DataRoutes2",
+                    "RenderErrorBoundary",
+                    "Certificates",
+                    "FullPath"
+                  ],
+                  "sourceFile": "src/pages/certificates/ui/Certificates.tsx:129",
+                  "tag": "button",
+                  "kind": "button",
+                  "classes": "kk-pressable kk-node-gold grid h-[4.5rem] w-[4.5rem] place-items-center rounded-full",
+                  "rect": {
+                    "x": 71,
+                    "y": 548,
+                    "w": 72,
+                    "h": 72
+                  },
+                  "styles": {
+                    "fontFamily": "Inter",
+                    "fontSize": "16px",
+                    "fontWeight": "400",
+                    "lineHeight": "24px",
+                    "color": "#132f61",
+                    "borderRadius": "33554400px"
+                  },
+                  "children": [
+                    {
+                      "id": "n30",
+                      "name": "RibbonGlyph",
+                      "component": "RibbonGlyph",
+                      "componentPath": [
+                        "RenderErrorBoundary",
+                        "Certificates",
+                        "FullPath",
+                        "RibbonGlyph"
+                      ],
+                      "sourceFile": "src/pages/certificates/ui/Certificates.tsx:448",
+                      "tag": "svg",
+                      "kind": "component",
+                      "rect": {
+                        "x": 91,
+                        "y": 568,
+                        "w": 32,
+                        "h": 32
+                      },
+                      "styles": {}
+                    }
+                  ]
+                },
+                {
+                  "id": "n32",
+                  "name": "4-avgust 2026",
+                  "component": "FullPath",
+                  "componentPath": [
+                    "DataRoutes2",
+                    "RenderErrorBoundary",
+                    "Certificates",
+                    "FullPath"
+                  ],
+                  "sourceFile": "src/pages/certificates/ui/Certificates.tsx:129",
+                  "tag": "span",
+                  "kind": "text",
+                  "text": "4-avgust 2026",
+                  "classes": "absolute top-1/2 w-max max-w-[8.5rem] -translate-y-1/2 truncate text-micro font-semibold",
+                  "rect": {
+                    "x": 151,
+                    "y": 577,
+                    "w": 80,
+                    "h": 14
+                  },
+                  "styles": {
+                    "fontFamily": "Inter",
+                    "fontSize": "11px",
+                    "fontWeight": "600",
+                    "lineHeight": "14px",
+                    "color": "#132f61c2"
+                  }
+                },
+                {
+                  "id": "n35",
+                  "name": "span",
+                  "component": "FullPath",
+                  "componentPath": [
+                    "DataRoutes2",
+                    "RenderErrorBoundary",
+                    "Certificates",
+                    "FullPath"
+                  ],
+                  "sourceFile": "src/pages/certificates/ui/Certificates.tsx:129",
+                  "tag": "span",
+                  "kind": "section",
+                  "classes": "kk-glass-chip max-w-[15rem] rounded-[0.9rem] px-3 py-1 text-center bg-[#fcefd2]",
+                  "rect": {
+                    "x": 140,
+                    "y": 651,
+                    "w": 111,
+                    "h": 39
+                  },
+                  "styles": {
+                    "background": "#fcefd2",
+                    "borderRadius": "14px",
+                    "padding": "4px 12px"
+                  },
+                  "children": [
+                    {
+                      "id": "n33",
+                      "name": "Olingan",
+                      "component": "FullPath",
+                      "componentPath": [
+                        "DataRoutes2",
+                        "RenderErrorBoundary",
+                        "Certificates",
+                        "FullPath"
+                      ],
+                      "sourceFile": "src/pages/certificates/ui/Certificates.tsx:129",
+                      "tag": "span",
+                      "kind": "text",
+                      "text": "Olingan",
+                      "classes": "block text-micro font-semibold uppercase tracking-[0.08em] text-[#a26b05]",
+                      "rect": {
+                        "x": 152,
+                        "y": 655,
+                        "w": 87,
+                        "h": 14
+                      },
+                      "styles": {
+                        "fontFamily": "Inter",
+                        "fontSize": "11px",
+                        "fontWeight": "600",
+                        "lineHeight": "14px",
+                        "color": "#a26b05"
+                      }
+                    },
+                    {
+                      "id": "n34",
+                      "name": "Birga o‘qiymiz",
+                      "component": "FullPath",
+                      "componentPath": [
+                        "DataRoutes2",
+                        "RenderErrorBoundary",
+                        "Certificates",
+                        "FullPath"
+                      ],
+                      "sourceFile": "src/pages/certificates/ui/Certificates.tsx:129",
+                      "tag": "span",
+                      "kind": "text",
+                      "text": "Birga o‘qiymiz",
+                      "classes": "block truncate text-caption font-medium text-text",
+                      "rect": {
+                        "x": 152,
+                        "y": 668,
+                        "w": 87,
+                        "h": 17
+                      },
+                      "styles": {
+                        "fontFamily": "Inter",
+                        "fontSize": "13px",
+                        "fontWeight": "500",
+                        "lineHeight": "17px",
+                        "color": "#132f61"
+                      }
+                    }
+                  ]
+                },
+                {
+                  "id": "n37",
+                  "name": "button",
+                  "component": "FullPath",
+                  "componentPath": [
+                    "DataRoutes2",
+                    "RenderErrorBoundary",
+                    "Certificates",
+                    "FullPath"
+                  ],
+                  "sourceFile": "src/pages/certificates/ui/Certificates.tsx:129",
+                  "tag": "button",
+                  "kind": "button",
+                  "classes": "kk-pressable kk-node-gold grid h-[4.5rem] w-[4.5rem] place-items-center rounded-full",
+                  "rect": {
+                    "x": 101,
+                    "y": 720,
+                    "w": 72,
+                    "h": 72
+                  },
+                  "styles": {
+                    "fontFamily": "Inter",
+                    "fontSize": "16px",
+                    "fontWeight": "400",
+                    "lineHeight": "24px",
+                    "color": "#132f61",
+                    "borderRadius": "33554400px"
+                  },
+                  "children": [
+                    {
+                      "id": "n36",
+                      "name": "RibbonGlyph",
+                      "component": "RibbonGlyph",
+                      "componentPath": [
+                        "RenderErrorBoundary",
+                        "Certificates",
+                        "FullPath",
+                        "RibbonGlyph"
+                      ],
+                      "sourceFile": "src/pages/certificates/ui/Certificates.tsx:448",
+                      "tag": "svg",
+                      "kind": "component",
+                      "rect": {
+                        "x": 121,
+                        "y": 740,
+                        "w": 32,
+                        "h": 32
+                      },
+                      "styles": {}
+                    }
+                  ]
+                },
+                {
+                  "id": "n38",
+                  "name": "18-oktabr 2026",
+                  "component": "FullPath",
+                  "componentPath": [
+                    "DataRoutes2",
+                    "RenderErrorBoundary",
+                    "Certificates",
+                    "FullPath"
+                  ],
+                  "sourceFile": "src/pages/certificates/ui/Certificates.tsx:129",
+                  "tag": "span",
+                  "kind": "text",
+                  "text": "18-oktabr 2026",
+                  "classes": "absolute top-1/2 w-max max-w-[8.5rem] -translate-y-1/2 truncate text-micro font-semibold",
+                  "rect": {
+                    "x": 181,
+                    "y": 749,
+                    "w": 83,
+                    "h": 14
+                  },
+                  "styles": {
+                    "fontFamily": "Inter",
+                    "fontSize": "11px",
+                    "fontWeight": "600",
+                    "lineHeight": "14px",
+                    "color": "#132f61c2"
+                  }
+                },
+                {
+                  "id": "n41",
+                  "name": "span",
+                  "component": "FullPath",
+                  "componentPath": [
+                    "DataRoutes2",
+                    "RenderErrorBoundary",
+                    "Certificates",
+                    "FullPath"
+                  ],
+                  "sourceFile": "src/pages/certificates/ui/Certificates.tsx:129",
+                  "tag": "span",
+                  "kind": "section",
+                  "classes": "kk-glass-chip max-w-[15rem] rounded-[0.9rem] px-3 py-1 text-center bg-[#fcefd2]",
+                  "rect": {
+                    "x": 135,
+                    "y": 823,
+                    "w": 119,
+                    "h": 39
+                  },
+                  "styles": {
+                    "background": "#fcefd2",
+                    "borderRadius": "14px",
+                    "padding": "4px 12px"
+                  },
+                  "children": [
+                    {
+                      "id": "n39",
+                      "name": "Olingan",
+                      "component": "FullPath",
+                      "componentPath": [
+                        "DataRoutes2",
+                        "RenderErrorBoundary",
+                        "Certificates",
+                        "FullPath"
+                      ],
+                      "sourceFile": "src/pages/certificates/ui/Certificates.tsx:129",
+                      "tag": "span",
+                      "kind": "text",
+                      "text": "Olingan",
+                      "classes": "block text-micro font-semibold uppercase tracking-[0.08em] text-[#a26b05]",
+                      "rect": {
+                        "x": 147,
+                        "y": 827,
+                        "w": 95,
+                        "h": 14
+                      },
+                      "styles": {
+                        "fontFamily": "Inter",
+                        "fontSize": "11px",
+                        "fontWeight": "600",
+                        "lineHeight": "14px",
+                        "color": "#a26b05"
+                      }
+                    },
+                    {
+                      "id": "n40",
+                      "name": "Sayohatchi ona",
+                      "component": "FullPath",
+                      "componentPath": [
+                        "DataRoutes2",
+                        "RenderErrorBoundary",
+                        "Certificates",
+                        "FullPath"
+                      ],
+                      "sourceFile": "src/pages/certificates/ui/Certificates.tsx:129",
+                      "tag": "span",
+                      "kind": "text",
+                      "text": "Sayohatchi ona",
+                      "classes": "block truncate text-caption font-medium text-text",
+                      "rect": {
+                        "x": 147,
+                        "y": 840,
+                        "w": 95,
+                        "h": 17
+                      },
+                      "styles": {
+                        "fontFamily": "Inter",
+                        "fontSize": "13px",
+                        "fontWeight": "500",
+                        "lineHeight": "17px",
+                        "color": "#132f61"
+                      }
+                    }
+                  ]
+                },
+                {
+                  "id": "n43",
+                  "name": "button",
+                  "component": "FullPath",
+                  "componentPath": [
+                    "DataRoutes2",
+                    "RenderErrorBoundary",
+                    "Certificates",
+                    "FullPath"
+                  ],
+                  "sourceFile": "src/pages/certificates/ui/Certificates.tsx:129",
+                  "tag": "button",
+                  "kind": "button",
+                  "classes": "kk-pressable kk-node-gold grid h-[4.5rem] w-[4.5rem] place-items-center rounded-full",
+                  "rect": {
+                    "x": 159,
+                    "y": 892,
+                    "w": 72,
+                    "h": 72
+                  },
+                  "styles": {
+                    "fontFamily": "Inter",
+                    "fontSize": "16px",
+                    "fontWeight": "400",
+                    "lineHeight": "24px",
+                    "color": "#132f61",
+                    "borderRadius": "33554400px"
+                  },
+                  "children": [
+                    {
+                      "id": "n42",
+                      "name": "RibbonGlyph",
+                      "component": "RibbonGlyph",
+                      "componentPath": [
+                        "RenderErrorBoundary",
+                        "Certificates",
+                        "FullPath",
+                        "RibbonGlyph"
+                      ],
+                      "sourceFile": "src/pages/certificates/ui/Certificates.tsx:448",
+                      "tag": "svg",
+                      "kind": "component",
+                      "rect": {
+                        "x": 179,
+                        "y": 912,
+                        "w": 32,
+                        "h": 32
+                      },
+                      "styles": {}
+                    }
+                  ]
+                },
+                {
+                  "id": "n44",
+                  "name": "7-dekabr 2026",
+                  "component": "FullPath",
+                  "componentPath": [
+                    "DataRoutes2",
+                    "RenderErrorBoundary",
+                    "Certificates",
+                    "FullPath"
+                  ],
+                  "sourceFile": "src/pages/certificates/ui/Certificates.tsx:129",
+                  "tag": "span",
+                  "kind": "text",
+                  "text": "7-dekabr 2026",
+                  "classes": "absolute top-1/2 w-max max-w-[8.5rem] -translate-y-1/2 truncate text-micro font-semibold",
+                  "rect": {
+                    "x": 239,
+                    "y": 921,
+                    "w": 80,
+                    "h": 14
+                  },
+                  "styles": {
+                    "fontFamily": "Inter",
+                    "fontSize": "11px",
+                    "fontWeight": "600",
+                    "lineHeight": "14px",
+                    "color": "#132f61c2"
+                  }
+                },
+                {
+                  "id": "n47",
+                  "name": "span",
+                  "component": "FullPath",
+                  "componentPath": [
+                    "DataRoutes2",
+                    "RenderErrorBoundary",
+                    "Certificates",
+                    "FullPath"
+                  ],
+                  "sourceFile": "src/pages/certificates/ui/Certificates.tsx:129",
+                  "tag": "span",
+                  "kind": "section",
+                  "classes": "kk-glass-chip max-w-[15rem] rounded-[0.9rem] px-3 py-1 text-center bg-[#fcefd2]",
+                  "rect": {
+                    "x": 113,
+                    "y": 995,
+                    "w": 165,
+                    "h": 39
+                  },
+                  "styles": {
+                    "background": "#fcefd2",
+                    "borderRadius": "14px",
+                    "padding": "4px 12px"
+                  },
+                  "children": [
+                    {
+                      "id": "n45",
+                      "name": "Olingan",
+                      "component": "FullPath",
+                      "componentPath": [
+                        "DataRoutes2",
+                        "RenderErrorBoundary",
+                        "Certificates",
+                        "FullPath"
+                      ],
+                      "sourceFile": "src/pages/certificates/ui/Certificates.tsx:129",
+                      "tag": "span",
+                      "kind": "text",
+                      "text": "Olingan",
+                      "classes": "block text-micro font-semibold uppercase tracking-[0.08em] text-[#a26b05]",
+                      "rect": {
+                        "x": 125,
+                        "y": 999,
+                        "w": 141,
+                        "h": 14
+                      },
+                      "styles": {
+                        "fontFamily": "Inter",
+                        "fontSize": "11px",
+                        "fontWeight": "600",
+                        "lineHeight": "14px",
+                        "color": "#a26b05"
+                      }
+                    },
+                    {
+                      "id": "n46",
+                      "name": "Go'zal odatlar me'mori",
+                      "component": "FullPath",
+                      "componentPath": [
+                        "DataRoutes2",
+                        "RenderErrorBoundary",
+                        "Certificates",
+                        "FullPath"
+                      ],
+                      "sourceFile": "src/pages/certificates/ui/Certificates.tsx:129",
+                      "tag": "span",
+                      "kind": "text",
+                      "text": "Go'zal odatlar me'mori",
+                      "classes": "block truncate text-caption font-medium text-text",
+                      "rect": {
+                        "x": 125,
+                        "y": 1012,
+                        "w": 141,
+                        "h": 17
+                      },
+                      "styles": {
+                        "fontFamily": "Inter",
+                        "fontSize": "13px",
+                        "fontWeight": "500",
+                        "lineHeight": "17px",
+                        "color": "#132f61"
+                      }
+                    }
+                  ]
+                },
+                {
+                  "id": "n49",
+                  "name": "button",
+                  "component": "FullPath",
+                  "componentPath": [
+                    "DataRoutes2",
+                    "RenderErrorBoundary",
+                    "Certificates",
+                    "FullPath"
+                  ],
+                  "sourceFile": "src/pages/certificates/ui/Certificates.tsx:129",
+                  "tag": "button",
+                  "kind": "button",
+                  "classes": "kk-pressable kk-node-gold grid h-[4.5rem] w-[4.5rem] place-items-center rounded-full",
+                  "rect": {
+                    "x": 217,
+                    "y": 1064,
+                    "w": 72,
+                    "h": 72
+                  },
+                  "styles": {
+                    "fontFamily": "Inter",
+                    "fontSize": "16px",
+                    "fontWeight": "400",
+                    "lineHeight": "24px",
+                    "color": "#132f61",
+                    "borderRadius": "33554400px"
+                  },
+                  "children": [
+                    {
+                      "id": "n48",
+                      "name": "RibbonGlyph",
+                      "component": "RibbonGlyph",
+                      "componentPath": [
+                        "RenderErrorBoundary",
+                        "Certificates",
+                        "FullPath",
+                        "RibbonGlyph"
+                      ],
+                      "sourceFile": "src/pages/certificates/ui/Certificates.tsx:448",
+                      "tag": "svg",
+                      "kind": "component",
+                      "rect": {
+                        "x": 237,
+                        "y": 1084,
+                        "w": 32,
+                        "h": 32
+                      },
+                      "styles": {}
+                    }
+                  ]
+                },
+                {
+                  "id": "n50",
+                  "name": "18-dekabr 2026",
+                  "component": "FullPath",
+                  "componentPath": [
+                    "DataRoutes2",
+                    "RenderErrorBoundary",
+                    "Certificates",
+                    "FullPath"
+                  ],
+                  "sourceFile": "src/pages/certificates/ui/Certificates.tsx:129",
+                  "tag": "span",
+                  "kind": "text",
+                  "text": "18-dekabr 2026",
+                  "classes": "absolute top-1/2 w-max max-w-[8.5rem] -translate-y-1/2 truncate text-micro font-semibold",
+                  "rect": {
+                    "x": 123,
+                    "y": 1093,
+                    "w": 86,
+                    "h": 14
+                  },
+                  "styles": {
+                    "fontFamily": "Inter",
+                    "fontSize": "11px",
+                    "fontWeight": "600",
+                    "lineHeight": "14px",
+                    "color": "#132f61c2"
+                  }
+                },
+                {
+                  "id": "n52",
+                  "name": "span",
+                  "component": "FullPath",
+                  "componentPath": [
+                    "DataRoutes2",
+                    "RenderErrorBoundary",
+                    "Certificates",
+                    "FullPath"
+                  ],
+                  "sourceFile": "src/pages/certificates/ui/Certificates.tsx:129",
+                  "tag": "span",
+                  "kind": "section",
+                  "classes": "kk-glass-chip max-w-[15rem] rounded-[0.9rem] px-3 py-1 text-center bg-[#e6eefa]",
+                  "rect": {
+                    "x": 142,
+                    "y": 1169,
+                    "w": 107,
+                    "h": 33
+                  },
+                  "styles": {
+                    "background": "#e6eefa",
+                    "borderRadius": "14px",
+                    "padding": "4px 12px"
+                  },
+                  "children": [
+                    {
+                      "id": "n51",
+                      "name": "Boshladik!",
+                      "component": "FullPath",
+                      "componentPath": [
+                        "DataRoutes2",
+                        "RenderErrorBoundary",
+                        "Certificates",
+                        "FullPath"
+                      ],
+                      "sourceFile": "src/pages/certificates/ui/Certificates.tsx:129",
+                      "tag": "span",
+                      "kind": "text",
+                      "text": "Boshladik!",
+                      "classes": "block py-0.5 text-callout font-semibold text-accent",
+                      "rect": {
+                        "x": 154,
+                        "y": 1173,
+                        "w": 83,
+                        "h": 25
+                      },
+                      "styles": {
+                        "fontFamily": "Inter",
+                        "fontSize": "17px",
+                        "fontWeight": "600",
+                        "lineHeight": "21px",
+                        "color": "#2465bf",
+                        "padding": "2px 0px"
+                      }
+                    }
+                  ]
+                },
+                {
+                  "id": "n53",
+                  "name": "RibbonGlyph",
+                  "component": "RibbonGlyph",
+                  "componentPath": [
+                    "RenderErrorBoundary",
+                    "Certificates",
+                    "FullPath",
+                    "RibbonGlyph"
+                  ],
+                  "sourceFile": "src/pages/certificates/ui/Certificates.tsx:496",
+                  "tag": "svg",
+                  "kind": "component",
+                  "rect": {
+                    "x": 182,
+                    "y": 1264,
+                    "w": 26,
+                    "h": 26
+                  },
+                  "styles": {}
+                },
+                {
+                  "id": "n54",
+                  "name": "Yangi sertifikat tez orada e’lon qilinadi",
+                  "component": "FullPath",
+                  "componentPath": [
+                    "DataRoutes2",
+                    "RenderErrorBoundary",
+                    "Certificates",
+                    "FullPath"
+                  ],
+                  "sourceFile": "src/pages/certificates/ui/Certificates.tsx:129",
+                  "tag": "p",
+                  "kind": "text",
+                  "text": "Yangi sertifikat tez orada e’lon qilinadi",
+                  "classes": "mt-2 text-caption font-medium text-text-secondary",
+                  "rect": {
+                    "x": 77,
+                    "y": 1317,
+                    "w": 236,
+                    "h": 17
+                  },
+                  "styles": {
+                    "fontFamily": "Inter",
+                    "fontSize": "13px",
+                    "fontWeight": "500",
+                    "lineHeight": "17px",
+                    "color": "#132f61c2"
+                  }
+                },
+                {
+                  "id": "n56",
+                  "name": "AheadLine",
+                  "component": "AheadLine",
+                  "componentPath": [
+                    "RenderErrorBoundary",
+                    "Certificates",
+                    "FullPath",
+                    "AheadLine"
+                  ],
+                  "sourceFile": "src/pages/certificates/ui/Certificates.tsx:492",
+                  "tag": "div",
+                  "kind": "component",
+                  "classes": "flex flex-col items-center gap-2",
+                  "rect": {
+                    "x": 61,
+                    "y": 1372,
+                    "w": 269,
+                    "h": 83
+                  },
+                  "styles": {
+                    "gap": "8px"
+                  },
+                  "children": [
+                    {
+                      "id": "n55",
+                      "name": "svg",
+                      "component": "AheadLine",
+                      "componentPath": [
+                        "RenderErrorBoundary",
+                        "Certificates",
+                        "FullPath",
+                        "AheadLine"
+                      ],
+                      "sourceFile": "src/pages/certificates/ui/Certificates.tsx:492",
+                      "tag": "svg",
+                      "kind": "image",
+                      "rect": {
+                        "x": 77,
+                        "y": 1425,
+                        "w": 22,
+                        "h": 20
+                      },
+                      "styles": {}
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "n78",
+          "name": "TabBar",
+          "component": "TabBar",
+          "componentPath": [
+            "DataRoutes2",
+            "RenderErrorBoundary",
+            "TabBar"
+          ],
+          "sourceFile": "src/shared/layouts/base-layout/BaseLayout.tsx:208",
+          "tag": "nav",
+          "kind": "component",
+          "classes": "fixed inset-x-3 z-10 mx-auto max-w-lg",
+          "rect": {
+            "x": 12,
+            "y": 1518,
+            "w": 366,
+            "h": 68
+          },
+          "styles": {},
+          "children": [
+            {
+              "id": "n59",
+              "name": "div",
+              "component": "TabBar",
+              "componentPath": [
+                "DataRoutes2",
+                "RenderErrorBoundary",
+                "TabBar"
+              ],
+              "sourceFile": "src/shared/layouts/base-layout/BaseLayout.tsx:208",
+              "tag": "div",
+              "kind": "section",
+              "classes": "kk-glass-bar absolute inset-0 rounded-[var(--radius-xl)]",
+              "rect": {
+                "x": 12,
+                "y": 1518,
+                "w": 366,
+                "h": 68
+              },
+              "styles": {
+                "background": "#ffffff42",
+                "borderRadius": "24px"
+              }
+            },
+            {
+              "id": "n60",
+              "name": "Art",
+              "component": "Art",
+              "componentPath": [
+                "RenderErrorBoundary",
+                "TabBar",
+                "Comet",
+                "Art"
+              ],
+              "sourceFile": "src/shared/ui/glass-art/index.tsx:103",
+              "tag": "svg",
+              "kind": "component",
+              "rect": {
+                "x": 8,
+                "y": 1522,
+                "w": 36,
+                "h": 36
+              },
+              "styles": {}
+            },
+            {
+              "id": "n61",
+              "name": "Art",
+              "component": "Art",
+              "componentPath": [
+                "RenderErrorBoundary",
+                "TabBar",
+                "RingedPlanet",
+                "Art"
+              ],
+              "sourceFile": "src/shared/ui/glass-art/index.tsx:31",
+              "tag": "svg",
+              "kind": "component",
+              "rect": {
+                "x": 122,
+                "y": 1516,
+                "w": 32,
+                "h": 32
+              },
+              "styles": {}
+            },
+            {
+              "id": "n62",
+              "name": "Art",
+              "component": "Art",
+              "componentPath": [
+                "RenderErrorBoundary",
+                "TabBar",
+                "Sparkle",
+                "Art"
+              ],
+              "sourceFile": "src/shared/ui/glass-art/index.tsx:173",
+              "tag": "svg",
+              "kind": "component",
+              "rect": {
+                "x": 144,
+                "y": 1566,
+                "w": 8,
+                "h": 8
+              },
+              "styles": {}
+            },
+            {
+              "id": "n63",
+              "name": "Art",
+              "component": "Art",
+              "componentPath": [
+                "RenderErrorBoundary",
+                "TabBar",
+                "CrescentMoon",
+                "Art"
+              ],
+              "sourceFile": "src/shared/ui/glass-art/index.tsx:75",
+              "tag": "svg",
+              "kind": "component",
+              "rect": {
+                "x": 239,
+                "y": 1554,
+                "w": 28,
+                "h": 28
+              },
+              "styles": {}
+            },
+            {
+              "id": "n64",
+              "name": "Art",
+              "component": "Art",
+              "componentPath": [
+                "RenderErrorBoundary",
+                "TabBar",
+                "Sparkle",
+                "Art"
+              ],
+              "sourceFile": "src/shared/ui/glass-art/index.tsx:173",
+              "tag": "svg",
+              "kind": "component",
+              "rect": {
+                "x": 265,
+                "y": 1530,
+                "w": 8,
+                "h": 8
+              },
+              "styles": {}
+            },
+            {
+              "id": "n65",
+              "name": "Art",
+              "component": "Art",
+              "componentPath": [
+                "RenderErrorBoundary",
+                "TabBar",
+                "DawnSun",
+                "Art"
+              ],
+              "sourceFile": "src/shared/ui/glass-art/index.tsx:138",
+              "tag": "svg",
+              "kind": "component",
+              "rect": {
+                "x": 342,
+                "y": 1514,
+                "w": 40,
+                "h": 40
+              },
+              "styles": {}
+            },
+            {
+              "id": "n68",
+              "name": "button",
+              "component": "TabBar",
+              "componentPath": [
+                "DataRoutes2",
+                "RenderErrorBoundary",
+                "TabBar"
+              ],
+              "sourceFile": "src/shared/layouts/base-layout/BaseLayout.tsx:208",
+              "tag": "button",
+              "kind": "button",
+              "classes": "kk-pressable relative flex min-w-0 flex-1 flex-col items-center justify-center",
+              "rect": {
+                "x": 18,
+                "y": 1518,
+                "w": 89,
+                "h": 68
+              },
+              "styles": {
+                "fontFamily": "Inter",
+                "fontSize": "16px",
+                "fontWeight": "400",
+                "lineHeight": "24px",
+                "color": "#132f61",
+                "gap": "4px"
+              },
+              "children": [
+                {
+                  "id": "n66",
+                  "name": "DiscoveryTabIcon",
+                  "component": "DiscoveryTabIcon",
+                  "componentPath": [
+                    "DataRoutes2",
+                    "RenderErrorBoundary",
+                    "TabBar",
+                    "DiscoveryTabIcon"
+                  ],
+                  "sourceFile": "src/shared/layouts/base-layout/BaseLayout.tsx:26",
+                  "tag": "svg",
+                  "kind": "component",
+                  "rect": {
+                    "x": 49,
+                    "y": 1532,
+                    "w": 26,
+                    "h": 26
+                  },
+                  "styles": {}
+                },
+                {
+                  "id": "n67",
+                  "name": "Kashfiyot",
+                  "component": "TabBar",
+                  "componentPath": [
+                    "DataRoutes2",
+                    "RenderErrorBoundary",
+                    "TabBar"
+                  ],
+                  "sourceFile": "src/shared/layouts/base-layout/BaseLayout.tsx:208",
+                  "tag": "span",
+                  "kind": "text",
+                  "text": "Kashfiyot",
+                  "classes": "text-micro leading-none transition-colors duration-200 font-medium text-text-secondary",
+                  "rect": {
+                    "x": 37,
+                    "y": 1562,
+                    "w": 50,
+                    "h": 11
+                  },
+                  "styles": {
+                    "fontFamily": "Inter",
+                    "fontSize": "11px",
+                    "fontWeight": "500",
+                    "lineHeight": "11px",
+                    "color": "#132f61c2"
+                  }
+                }
+              ]
+            },
+            {
+              "id": "n71",
+              "name": "button",
+              "component": "TabBar",
+              "componentPath": [
+                "DataRoutes2",
+                "RenderErrorBoundary",
+                "TabBar"
+              ],
+              "sourceFile": "src/shared/layouts/base-layout/BaseLayout.tsx:208",
+              "tag": "button",
+              "kind": "button",
+              "classes": "kk-pressable relative flex min-w-0 flex-1 flex-col items-center justify-center",
+              "rect": {
+                "x": 107,
+                "y": 1518,
+                "w": 89,
+                "h": 68
+              },
+              "styles": {
+                "fontFamily": "Inter",
+                "fontSize": "16px",
+                "fontWeight": "400",
+                "lineHeight": "24px",
+                "color": "#132f61",
+                "gap": "4px"
+              },
+              "children": [
+                {
+                  "id": "n69",
+                  "name": "CertificateTabIcon",
+                  "component": "CertificateTabIcon",
+                  "componentPath": [
+                    "DataRoutes2",
+                    "RenderErrorBoundary",
+                    "TabBar",
+                    "CertificateTabIcon"
+                  ],
+                  "sourceFile": "src/shared/layouts/base-layout/BaseLayout.tsx:33",
+                  "tag": "svg",
+                  "kind": "component",
+                  "rect": {
+                    "x": 138,
+                    "y": 1532,
+                    "w": 26,
+                    "h": 26
+                  },
+                  "styles": {}
+                },
+                {
+                  "id": "n70",
+                  "name": "Sertifikat",
+                  "component": "TabBar",
+                  "componentPath": [
+                    "DataRoutes2",
+                    "RenderErrorBoundary",
+                    "TabBar"
+                  ],
+                  "sourceFile": "src/shared/layouts/base-layout/BaseLayout.tsx:208",
+                  "tag": "span",
+                  "kind": "text",
+                  "text": "Sertifikat",
+                  "classes": "text-micro leading-none transition-colors duration-200 font-semibold text-accent-dark",
+                  "rect": {
+                    "x": 126,
+                    "y": 1562,
+                    "w": 49,
+                    "h": 11
+                  },
+                  "styles": {
+                    "fontFamily": "Inter",
+                    "fontSize": "11px",
+                    "fontWeight": "600",
+                    "lineHeight": "11px",
+                    "color": "#1d4f97"
+                  }
+                }
+              ]
+            },
+            {
+              "id": "n74",
+              "name": "button",
+              "component": "TabBar",
+              "componentPath": [
+                "DataRoutes2",
+                "RenderErrorBoundary",
+                "TabBar"
+              ],
+              "sourceFile": "src/shared/layouts/base-layout/BaseLayout.tsx:208",
+              "tag": "button",
+              "kind": "button",
+              "classes": "kk-pressable relative flex min-w-0 flex-1 flex-col items-center justify-center",
+              "rect": {
+                "x": 195,
+                "y": 1518,
+                "w": 89,
+                "h": 68
+              },
+              "styles": {
+                "fontFamily": "Inter",
+                "fontSize": "16px",
+                "fontWeight": "400",
+                "lineHeight": "24px",
+                "color": "#132f61",
+                "gap": "4px"
+              },
+              "children": [
+                {
+                  "id": "n72",
+                  "name": "TeamTabIcon",
+                  "component": "TeamTabIcon",
+                  "componentPath": [
+                    "DataRoutes2",
+                    "RenderErrorBoundary",
+                    "TabBar",
+                    "TeamTabIcon"
+                  ],
+                  "sourceFile": "src/shared/layouts/base-layout/BaseLayout.tsx:39",
+                  "tag": "svg",
+                  "kind": "component",
+                  "rect": {
+                    "x": 226,
+                    "y": 1532,
+                    "w": 26,
+                    "h": 26
+                  },
+                  "styles": {}
+                },
+                {
+                  "id": "n73",
+                  "name": "Guruh",
+                  "component": "TabBar",
+                  "componentPath": [
+                    "DataRoutes2",
+                    "RenderErrorBoundary",
+                    "TabBar"
+                  ],
+                  "sourceFile": "src/shared/layouts/base-layout/BaseLayout.tsx:208",
+                  "tag": "span",
+                  "kind": "text",
+                  "text": "Guruh",
+                  "classes": "text-micro leading-none transition-colors duration-200 font-medium text-text-secondary",
+                  "rect": {
+                    "x": 223,
+                    "y": 1562,
+                    "w": 33,
+                    "h": 11
+                  },
+                  "styles": {
+                    "fontFamily": "Inter",
+                    "fontSize": "11px",
+                    "fontWeight": "500",
+                    "lineHeight": "11px",
+                    "color": "#132f61c2"
+                  }
+                }
+              ]
+            },
+            {
+              "id": "n77",
+              "name": "button",
+              "component": "TabBar",
+              "componentPath": [
+                "DataRoutes2",
+                "RenderErrorBoundary",
+                "TabBar"
+              ],
+              "sourceFile": "src/shared/layouts/base-layout/BaseLayout.tsx:208",
+              "tag": "button",
+              "kind": "button",
+              "classes": "kk-pressable relative flex min-w-0 flex-1 flex-col items-center justify-center",
+              "rect": {
+                "x": 284,
+                "y": 1518,
+                "w": 89,
+                "h": 68
+              },
+              "styles": {
+                "fontFamily": "Inter",
+                "fontSize": "16px",
+                "fontWeight": "400",
+                "lineHeight": "24px",
+                "color": "#132f61",
+                "gap": "4px"
+              },
+              "children": [
+                {
+                  "id": "n75",
+                  "name": "ProfileTabIcon",
+                  "component": "ProfileTabIcon",
+                  "componentPath": [
+                    "DataRoutes2",
+                    "RenderErrorBoundary",
+                    "TabBar",
+                    "ProfileTabIcon"
+                  ],
+                  "sourceFile": "src/shared/layouts/base-layout/BaseLayout.tsx:44",
+                  "tag": "svg",
+                  "kind": "component",
+                  "rect": {
+                    "x": 315,
+                    "y": 1532,
+                    "w": 26,
+                    "h": 26
+                  },
+                  "styles": {}
+                },
+                {
+                  "id": "n76",
+                  "name": "Profil",
+                  "component": "TabBar",
+                  "componentPath": [
+                    "DataRoutes2",
+                    "RenderErrorBoundary",
+                    "TabBar"
+                  ],
+                  "sourceFile": "src/shared/layouts/base-layout/BaseLayout.tsx:208",
+                  "tag": "span",
+                  "kind": "text",
+                  "text": "Profil",
+                  "classes": "text-micro leading-none transition-colors duration-200 font-medium text-text-secondary",
+                  "rect": {
+                    "x": 314,
+                    "y": 1562,
+                    "w": 28,
+                    "h": 11
+                  },
+                  "styles": {
+                    "fontFamily": "Inter",
+                    "fontSize": "11px",
+                    "fontWeight": "500",
+                    "lineHeight": "11px",
+                    "color": "#132f61c2"
+                  }
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

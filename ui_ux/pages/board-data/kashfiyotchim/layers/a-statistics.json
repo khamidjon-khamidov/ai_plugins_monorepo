@@ -1,0 +1,3508 @@
+{
+  "version": 1,
+  "screenId": "a-statistics",
+  "width": 390,
+  "height": 1757,
+  "capturedAt": "2026-12-18 04:59",
+  "nodeCount": 129,
+  "nodes": [
+    {
+      "id": "n129",
+      "name": "RenderErrorBoundary",
+      "component": "RenderErrorBoundary",
+      "componentPath": [
+        "DataRoutes2",
+        "RenderErrorBoundary"
+      ],
+      "sourceFile": "src/app/App.tsx:8",
+      "tag": "div",
+      "kind": "component",
+      "classes": "min-h-screen",
+      "rect": {
+        "x": 0,
+        "y": 16,
+        "w": 390,
+        "h": 1757
+      },
+      "styles": {},
+      "children": [
+        {
+          "id": "n112",
+          "name": "Statistics",
+          "component": "Statistics",
+          "componentPath": [
+            "DataRoutes2",
+            "RenderErrorBoundary",
+            "Statistics"
+          ],
+          "sourceFile": "src/shared/layouts/base-layout/BaseLayout.tsx:99",
+          "tag": "main",
+          "kind": "component",
+          "classes": "kk-page",
+          "rect": {
+            "x": 0,
+            "y": 16,
+            "w": 390,
+            "h": 1741
+          },
+          "styles": {
+            "padding": "0px 16px 96px 16px"
+          },
+          "children": [
+            {
+              "id": "n5",
+              "name": "PageHeader",
+              "component": "PageHeader",
+              "componentPath": [
+                "DataRoutes2",
+                "RenderErrorBoundary",
+                "Statistics",
+                "PageHeader"
+              ],
+              "sourceFile": "src/pages/statistics/ui/Statistics.tsx:61",
+              "tag": "header",
+              "kind": "component",
+              "classes": "relative mt-4 text-center",
+              "rect": {
+                "x": 16,
+                "y": 16,
+                "w": 358,
+                "h": 44
+              },
+              "styles": {},
+              "children": [
+                {
+                  "id": "n1",
+                  "name": "Statistika",
+                  "component": "PageHeader",
+                  "componentPath": [
+                    "DataRoutes2",
+                    "RenderErrorBoundary",
+                    "Statistics",
+                    "PageHeader"
+                  ],
+                  "sourceFile": "src/pages/statistics/ui/Statistics.tsx:61",
+                  "tag": "h1",
+                  "kind": "text",
+                  "text": "Statistika",
+                  "classes": "text-xl font-extrabold",
+                  "rect": {
+                    "x": 16,
+                    "y": 16,
+                    "w": 358,
+                    "h": 28
+                  },
+                  "styles": {
+                    "fontFamily": "Inter",
+                    "fontSize": "20px",
+                    "fontWeight": "800",
+                    "lineHeight": "28px",
+                    "color": "#303744"
+                  }
+                },
+                {
+                  "id": "n2",
+                  "name": "Kunlik ko'rsatkichlar, 30 kunlik oraliqda",
+                  "component": "PageHeader",
+                  "componentPath": [
+                    "DataRoutes2",
+                    "RenderErrorBoundary",
+                    "Statistics",
+                    "PageHeader"
+                  ],
+                  "sourceFile": "src/pages/statistics/ui/Statistics.tsx:61",
+                  "tag": "p",
+                  "kind": "text",
+                  "text": "Kunlik ko'rsatkichlar, 30 kunlik oraliqda",
+                  "classes": "text-xs text-text-secondary",
+                  "rect": {
+                    "x": 16,
+                    "y": 44,
+                    "w": 358,
+                    "h": 16
+                  },
+                  "styles": {
+                    "fontFamily": "Inter",
+                    "fontSize": "12px",
+                    "fontWeight": "400",
+                    "lineHeight": "16px",
+                    "color": "#687386"
+                  }
+                },
+                {
+                  "id": "n4",
+                  "name": "RefreshButton",
+                  "component": "RefreshButton",
+                  "componentPath": [
+                    "RenderErrorBoundary",
+                    "Statistics",
+                    "PageHeader",
+                    "RefreshButton"
+                  ],
+                  "sourceFile": "src/pages/statistics/ui/Statistics.tsx:64",
+                  "tag": "button",
+                  "kind": "button",
+                  "classes": "flex h-9 w-9 items-center justify-center rounded-full bg-accent-soft text-accent",
+                  "rect": {
+                    "x": 338,
+                    "y": 20,
+                    "w": 36,
+                    "h": 36
+                  },
+                  "styles": {
+                    "fontFamily": "Inter",
+                    "fontSize": "16px",
+                    "fontWeight": "400",
+                    "lineHeight": "24px",
+                    "color": "#3478d4",
+                    "background": "#e4eefc",
+                    "borderRadius": "33554400px"
+                  },
+                  "children": [
+                    {
+                      "id": "n3",
+                      "name": "RefreshCw",
+                      "component": "RefreshCw",
+                      "componentPath": [
+                        "Statistics",
+                        "PageHeader",
+                        "RefreshButton",
+                        "RefreshCw"
+                      ],
+                      "sourceFile": "src/pages/statistics/ui/Statistics.tsx:120",
+                      "tag": "svg",
+                      "kind": "component",
+                      "rect": {
+                        "x": 348,
+                        "y": 30,
+                        "w": 17,
+                        "h": 17
+                      },
+                      "styles": {}
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "n29",
+              "name": "DailyBonusChart",
+              "component": "DailyBonusChart",
+              "componentPath": [
+                "DataRoutes2",
+                "RenderErrorBoundary",
+                "Statistics",
+                "DailyBonusChart"
+              ],
+              "sourceFile": "src/pages/statistics/ui/Statistics.tsx:67",
+              "tag": "section",
+              "kind": "component",
+              "classes": "kk-card mt-3 p-4",
+              "rect": {
+                "x": 16,
+                "y": 72,
+                "w": 358,
+                "h": 373
+              },
+              "styles": {
+                "background": "#ffffff",
+                "borderRadius": "18px",
+                "padding": "16px",
+                "border": "1px solid #dce5f0"
+              },
+              "children": [
+                {
+                  "id": "n6",
+                  "name": "Bonus olgan a'zolar",
+                  "component": "DailyBonusChart",
+                  "componentPath": [
+                    "DataRoutes2",
+                    "RenderErrorBoundary",
+                    "Statistics",
+                    "DailyBonusChart"
+                  ],
+                  "sourceFile": "src/pages/statistics/ui/Statistics.tsx:67",
+                  "tag": "h2",
+                  "kind": "text",
+                  "text": "Bonus olgan a'zolar",
+                  "classes": "text-sm font-extrabold",
+                  "rect": {
+                    "x": 33,
+                    "y": 97,
+                    "w": 136,
+                    "h": 20
+                  },
+                  "styles": {
+                    "fontFamily": "Inter",
+                    "fontSize": "14px",
+                    "fontWeight": "800",
+                    "lineHeight": "20px",
+                    "color": "#303744"
+                  }
+                },
+                {
+                  "id": "n12",
+                  "name": "WindowNav",
+                  "component": "WindowNav",
+                  "componentPath": [
+                    "RenderErrorBoundary",
+                    "Statistics",
+                    "DailyBonusChart",
+                    "WindowNav"
+                  ],
+                  "sourceFile": "src/widgets/daily-bonus-chart/ui/DailyBonusChart.tsx:53",
+                  "tag": "div",
+                  "kind": "component",
+                  "classes": "flex shrink-0 items-center gap-0.5",
+                  "rect": {
+                    "x": 189,
+                    "y": 89,
+                    "w": 168,
+                    "h": 36
+                  },
+                  "styles": {
+                    "gap": "2px"
+                  },
+                  "children": [
+                    {
+                      "id": "n8",
+                      "name": "Arrow",
+                      "component": "Arrow",
+                      "componentPath": [
+                        "Statistics",
+                        "DailyBonusChart",
+                        "WindowNav",
+                        "Arrow"
+                      ],
+                      "sourceFile": "src/shared/ui/window-nav/index.tsx:19",
+                      "tag": "button",
+                      "kind": "button",
+                      "classes": "flex h-9 w-9 items-center justify-center rounded-full text-accent active:bg-accent-soft",
+                      "rect": {
+                        "x": 189,
+                        "y": 89,
+                        "w": 36,
+                        "h": 36
+                      },
+                      "styles": {
+                        "fontFamily": "Inter",
+                        "fontSize": "16px",
+                        "fontWeight": "400",
+                        "lineHeight": "24px",
+                        "color": "#3478d4",
+                        "borderRadius": "33554400px"
+                      },
+                      "children": [
+                        {
+                          "id": "n7",
+                          "name": "ChevronLeft",
+                          "component": "ChevronLeft",
+                          "componentPath": [
+                            "DailyBonusChart",
+                            "WindowNav",
+                            "Arrow",
+                            "ChevronLeft"
+                          ],
+                          "sourceFile": "src/shared/ui/window-nav/index.tsx:24",
+                          "tag": "svg",
+                          "kind": "component",
+                          "rect": {
+                            "x": 198,
+                            "y": 98,
+                            "w": 18,
+                            "h": 18
+                          },
+                          "styles": {}
+                        }
+                      ]
+                    },
+                    {
+                      "id": "n9",
+                      "name": "Oxirgi 30 kun",
+                      "component": "WindowNav",
+                      "componentPath": [
+                        "RenderErrorBoundary",
+                        "Statistics",
+                        "DailyBonusChart",
+                        "WindowNav"
+                      ],
+                      "sourceFile": "src/widgets/daily-bonus-chart/ui/DailyBonusChart.tsx:53",
+                      "tag": "span",
+                      "kind": "text",
+                      "text": "Oxirgi 30 kun",
+                      "classes": "min-w-[92px] whitespace-nowrap text-center text-xs font-bold",
+                      "rect": {
+                        "x": 227,
+                        "y": 99,
+                        "w": 92,
+                        "h": 16
+                      },
+                      "styles": {
+                        "fontFamily": "Inter",
+                        "fontSize": "12px",
+                        "fontWeight": "700",
+                        "lineHeight": "16px",
+                        "color": "#303744"
+                      }
+                    },
+                    {
+                      "id": "n11",
+                      "name": "Arrow",
+                      "component": "Arrow",
+                      "componentPath": [
+                        "Statistics",
+                        "DailyBonusChart",
+                        "WindowNav",
+                        "Arrow"
+                      ],
+                      "sourceFile": "src/shared/ui/window-nav/index.tsx:29",
+                      "tag": "button",
+                      "kind": "button",
+                      "classes": "flex h-9 w-9 items-center justify-center rounded-full text-accent active:bg-accent-soft",
+                      "rect": {
+                        "x": 321,
+                        "y": 89,
+                        "w": 36,
+                        "h": 36
+                      },
+                      "styles": {
+                        "fontFamily": "Inter",
+                        "fontSize": "16px",
+                        "fontWeight": "400",
+                        "lineHeight": "24px",
+                        "color": "#dce5f0",
+                        "borderRadius": "33554400px"
+                      },
+                      "children": [
+                        {
+                          "id": "n10",
+                          "name": "ChevronRight",
+                          "component": "ChevronRight",
+                          "componentPath": [
+                            "DailyBonusChart",
+                            "WindowNav",
+                            "Arrow",
+                            "ChevronRight"
+                          ],
+                          "sourceFile": "src/shared/ui/window-nav/index.tsx:34",
+                          "tag": "svg",
+                          "kind": "component",
+                          "rect": {
+                            "x": 330,
+                            "y": 98,
+                            "w": 18,
+                            "h": 18
+                          },
+                          "styles": {}
+                        }
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "id": "n15",
+                  "name": "Figure",
+                  "component": "Figure",
+                  "componentPath": [
+                    "RenderErrorBoundary",
+                    "Statistics",
+                    "DailyBonusChart",
+                    "Figure"
+                  ],
+                  "sourceFile": "src/widgets/daily-bonus-chart/ui/DailyBonusChart.tsx:71",
+                  "tag": "span",
+                  "kind": "component",
+                  "classes": "flex items-baseline gap-1",
+                  "rect": {
+                    "x": 33,
+                    "y": 129,
+                    "w": 59,
+                    "h": 30
+                  },
+                  "styles": {
+                    "gap": "4px"
+                  },
+                  "children": [
+                    {
+                      "id": "n13",
+                      "name": "25",
+                      "component": "Figure",
+                      "componentPath": [
+                        "RenderErrorBoundary",
+                        "Statistics",
+                        "DailyBonusChart",
+                        "Figure"
+                      ],
+                      "sourceFile": "src/widgets/daily-bonus-chart/ui/DailyBonusChart.tsx:71",
+                      "tag": "span",
+                      "kind": "text",
+                      "text": "25",
+                      "classes": "text-2xl font-extrabold leading-tight",
+                      "rect": {
+                        "x": 33,
+                        "y": 129,
+                        "w": 31,
+                        "h": 30
+                      },
+                      "styles": {
+                        "fontFamily": "Inter",
+                        "fontSize": "24px",
+                        "fontWeight": "800",
+                        "lineHeight": "30px",
+                        "color": "#303744"
+                      }
+                    },
+                    {
+                      "id": "n14",
+                      "name": "a'zo",
+                      "component": "Figure",
+                      "componentPath": [
+                        "RenderErrorBoundary",
+                        "Statistics",
+                        "DailyBonusChart",
+                        "Figure"
+                      ],
+                      "sourceFile": "src/widgets/daily-bonus-chart/ui/DailyBonusChart.tsx:71",
+                      "tag": "span",
+                      "kind": "text",
+                      "text": "a'zo",
+                      "classes": "text-xs font-semibold text-text-secondary",
+                      "rect": {
+                        "x": 68,
+                        "y": 140,
+                        "w": 25,
+                        "h": 16
+                      },
+                      "styles": {
+                        "fontFamily": "Inter",
+                        "fontSize": "12px",
+                        "fontWeight": "600",
+                        "lineHeight": "16px",
+                        "color": "#687386"
+                      }
+                    }
+                  ]
+                },
+                {
+                  "id": "n18",
+                  "name": "Figure",
+                  "component": "Figure",
+                  "componentPath": [
+                    "RenderErrorBoundary",
+                    "Statistics",
+                    "DailyBonusChart",
+                    "Figure"
+                  ],
+                  "sourceFile": "src/widgets/daily-bonus-chart/ui/DailyBonusChart.tsx:75",
+                  "tag": "span",
+                  "kind": "component",
+                  "classes": "flex items-baseline gap-1",
+                  "rect": {
+                    "x": 112,
+                    "y": 129,
+                    "w": 102,
+                    "h": 30
+                  },
+                  "styles": {
+                    "gap": "4px"
+                  },
+                  "children": [
+                    {
+                      "id": "n16",
+                      "name": "1 307",
+                      "component": "Figure",
+                      "componentPath": [
+                        "RenderErrorBoundary",
+                        "Statistics",
+                        "DailyBonusChart",
+                        "Figure"
+                      ],
+                      "sourceFile": "src/widgets/daily-bonus-chart/ui/DailyBonusChart.tsx:75",
+                      "tag": "span",
+                      "kind": "text",
+                      "text": "1 307",
+                      "classes": "text-2xl font-extrabold leading-tight",
+                      "rect": {
+                        "x": 112,
+                        "y": 129,
+                        "w": 62,
+                        "h": 30
+                      },
+                      "styles": {
+                        "fontFamily": "Inter",
+                        "fontSize": "24px",
+                        "fontWeight": "800",
+                        "lineHeight": "30px",
+                        "color": "#303744"
+                      }
+                    },
+                    {
+                      "id": "n17",
+                      "name": "bonus",
+                      "component": "Figure",
+                      "componentPath": [
+                        "RenderErrorBoundary",
+                        "Statistics",
+                        "DailyBonusChart",
+                        "Figure"
+                      ],
+                      "sourceFile": "src/widgets/daily-bonus-chart/ui/DailyBonusChart.tsx:75",
+                      "tag": "span",
+                      "kind": "text",
+                      "text": "bonus",
+                      "classes": "text-xs font-semibold text-text-secondary",
+                      "rect": {
+                        "x": 178,
+                        "y": 140,
+                        "w": 36,
+                        "h": 16
+                      },
+                      "styles": {
+                        "fontFamily": "Inter",
+                        "fontSize": "12px",
+                        "fontWeight": "600",
+                        "lineHeight": "16px",
+                        "color": "#687386"
+                      }
+                    }
+                  ]
+                },
+                {
+                  "id": "n19",
+                  "name": "30 kunda jami",
+                  "component": "DailyBonusChart",
+                  "componentPath": [
+                    "DataRoutes2",
+                    "RenderErrorBoundary",
+                    "Statistics",
+                    "DailyBonusChart"
+                  ],
+                  "sourceFile": "src/pages/statistics/ui/Statistics.tsx:67",
+                  "tag": "p",
+                  "kind": "text",
+                  "text": "30 kunda jami",
+                  "classes": "mt-0.5 text-xs text-text-secondary",
+                  "rect": {
+                    "x": 33,
+                    "y": 161,
+                    "w": 324,
+                    "h": 16
+                  },
+                  "styles": {
+                    "fontFamily": "Inter",
+                    "fontSize": "12px",
+                    "fontWeight": "400",
+                    "lineHeight": "16px",
+                    "color": "#687386"
+                  }
+                },
+                {
+                  "id": "n27",
+                  "name": "LineChart",
+                  "component": "LineChart",
+                  "componentPath": [
+                    "RenderErrorBoundary",
+                    "Statistics",
+                    "DailyBonusChart",
+                    "LineChart"
+                  ],
+                  "sourceFile": "src/widgets/daily-bonus-chart/ui/DailyBonusChart.tsx:86",
+                  "tag": "div",
+                  "kind": "component",
+                  "classes": "relative",
+                  "rect": {
+                    "x": 33,
+                    "y": 189,
+                    "w": 324,
+                    "h": 218
+                  },
+                  "styles": {},
+                  "children": [
+                    {
+                      "id": "n20",
+                      "name": "svg",
+                      "component": "LineChart",
+                      "componentPath": [
+                        "RenderErrorBoundary",
+                        "Statistics",
+                        "DailyBonusChart",
+                        "LineChart"
+                      ],
+                      "sourceFile": "src/widgets/daily-bonus-chart/ui/DailyBonusChart.tsx:86",
+                      "tag": "svg",
+                      "kind": "image",
+                      "rect": {
+                        "x": 33,
+                        "y": 189,
+                        "w": 324,
+                        "h": 218
+                      },
+                      "styles": {}
+                    },
+                    {
+                      "id": "n26",
+                      "name": "Tooltip",
+                      "component": "Tooltip",
+                      "componentPath": [
+                        "Statistics",
+                        "DailyBonusChart",
+                        "LineChart",
+                        "Tooltip"
+                      ],
+                      "sourceFile": "src/widgets/daily-bonus-chart/ui/DailyBonusChart.tsx:273",
+                      "tag": "div",
+                      "kind": "component",
+                      "classes": "pointer-events-none absolute top-0 flex flex-col justify-center rounded-[var(--radius-sm)] border",
+                      "rect": {
+                        "x": 153,
+                        "y": 189,
+                        "w": 204,
+                        "h": 64
+                      },
+                      "styles": {
+                        "background": "#ffffff",
+                        "borderRadius": "10px",
+                        "padding": "0px 10px",
+                        "border": "1px solid #dce5f0"
+                      },
+                      "children": [
+                        {
+                          "id": "n21",
+                          "name": "Juma, 18 dekabr",
+                          "component": "Tooltip",
+                          "componentPath": [
+                            "Statistics",
+                            "DailyBonusChart",
+                            "LineChart",
+                            "Tooltip"
+                          ],
+                          "sourceFile": "src/widgets/daily-bonus-chart/ui/DailyBonusChart.tsx:273",
+                          "tag": "span",
+                          "kind": "text",
+                          "text": "Juma, 18 dekabr",
+                          "classes": "block text-[11px] leading-tight text-text-secondary",
+                          "rect": {
+                            "x": 164,
+                            "y": 196,
+                            "w": 182,
+                            "h": 14
+                          },
+                          "styles": {
+                            "fontFamily": "Inter",
+                            "fontSize": "11px",
+                            "fontWeight": "400",
+                            "lineHeight": "14px",
+                            "color": "#687386"
+                          }
+                        },
+                        {
+                          "id": "n22",
+                          "name": "a'zo",
+                          "component": "Tooltip",
+                          "componentPath": [
+                            "Statistics",
+                            "DailyBonusChart",
+                            "LineChart",
+                            "Tooltip"
+                          ],
+                          "sourceFile": "src/widgets/daily-bonus-chart/ui/DailyBonusChart.tsx:273",
+                          "tag": "span",
+                          "kind": "text",
+                          "text": "a'zo",
+                          "classes": "text-xs font-semibold text-text-secondary",
+                          "rect": {
+                            "x": 173,
+                            "y": 214,
+                            "w": 25,
+                            "h": 15
+                          },
+                          "styles": {
+                            "fontFamily": "Inter",
+                            "fontSize": "12px",
+                            "fontWeight": "600",
+                            "lineHeight": "16px",
+                            "color": "#687386"
+                          }
+                        },
+                        {
+                          "id": "n23",
+                          "name": "·",
+                          "component": "Tooltip",
+                          "componentPath": [
+                            "Statistics",
+                            "DailyBonusChart",
+                            "LineChart",
+                            "Tooltip"
+                          ],
+                          "sourceFile": "src/widgets/daily-bonus-chart/ui/DailyBonusChart.tsx:273",
+                          "tag": "span",
+                          "kind": "text",
+                          "text": "·",
+                          "classes": "mx-1 text-text-secondary",
+                          "rect": {
+                            "x": 202,
+                            "y": 212,
+                            "w": 5,
+                            "h": 17
+                          },
+                          "styles": {
+                            "fontFamily": "Inter",
+                            "fontSize": "14px",
+                            "fontWeight": "800",
+                            "lineHeight": "18px",
+                            "color": "#687386"
+                          }
+                        },
+                        {
+                          "id": "n24",
+                          "name": "bonus",
+                          "component": "Tooltip",
+                          "componentPath": [
+                            "Statistics",
+                            "DailyBonusChart",
+                            "LineChart",
+                            "Tooltip"
+                          ],
+                          "sourceFile": "src/widgets/daily-bonus-chart/ui/DailyBonusChart.tsx:273",
+                          "tag": "span",
+                          "kind": "text",
+                          "text": "bonus",
+                          "classes": "text-xs font-semibold text-text-secondary",
+                          "rect": {
+                            "x": 223,
+                            "y": 214,
+                            "w": 36,
+                            "h": 15
+                          },
+                          "styles": {
+                            "fontFamily": "Inter",
+                            "fontSize": "12px",
+                            "fontWeight": "600",
+                            "lineHeight": "16px",
+                            "color": "#687386"
+                          }
+                        },
+                        {
+                          "id": "n25",
+                          "name": "-1",
+                          "component": "Tooltip",
+                          "componentPath": [
+                            "Statistics",
+                            "DailyBonusChart",
+                            "LineChart",
+                            "Tooltip"
+                          ],
+                          "sourceFile": "src/widgets/daily-bonus-chart/ui/DailyBonusChart.tsx:273",
+                          "tag": "span",
+                          "kind": "text",
+                          "text": "-1",
+                          "classes": "font-semibold text-danger",
+                          "rect": {
+                            "x": 317,
+                            "y": 231,
+                            "w": 10,
+                            "h": 14
+                          },
+                          "styles": {
+                            "fontFamily": "Inter",
+                            "fontSize": "11px",
+                            "fontWeight": "600",
+                            "lineHeight": "14px",
+                            "color": "#c43d43"
+                          }
+                        }
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "id": "n28",
+                  "name": "Kunni ko'rish uchun grafikni bosing",
+                  "component": "DailyBonusChart",
+                  "componentPath": [
+                    "DataRoutes2",
+                    "RenderErrorBoundary",
+                    "Statistics",
+                    "DailyBonusChart"
+                  ],
+                  "sourceFile": "src/pages/statistics/ui/Statistics.tsx:67",
+                  "tag": "p",
+                  "kind": "text",
+                  "text": "Kunni ko'rish uchun grafikni bosing",
+                  "classes": "mt-1 text-center text-[11px] text-text-secondary",
+                  "rect": {
+                    "x": 33,
+                    "y": 411,
+                    "w": 324,
+                    "h": 17
+                  },
+                  "styles": {
+                    "fontFamily": "Inter",
+                    "fontSize": "11px",
+                    "fontWeight": "400",
+                    "lineHeight": "17px",
+                    "color": "#687386"
+                  }
+                }
+              ]
+            },
+            {
+              "id": "n47",
+              "name": "UsageChart",
+              "component": "UsageChart",
+              "componentPath": [
+                "DataRoutes2",
+                "RenderErrorBoundary",
+                "Statistics",
+                "UsageChart"
+              ],
+              "sourceFile": "src/pages/statistics/ui/Statistics.tsx:68",
+              "tag": "section",
+              "kind": "component",
+              "classes": "kk-card mt-3 p-4",
+              "rect": {
+                "x": 16,
+                "y": 457,
+                "w": 358,
+                "h": 357
+              },
+              "styles": {
+                "background": "#ffffff",
+                "borderRadius": "18px",
+                "padding": "16px",
+                "border": "1px solid #dce5f0"
+              },
+              "children": [
+                {
+                  "id": "n30",
+                  "name": "Ilovaga kirganlar",
+                  "component": "UsageChart",
+                  "componentPath": [
+                    "DataRoutes2",
+                    "RenderErrorBoundary",
+                    "Statistics",
+                    "UsageChart"
+                  ],
+                  "sourceFile": "src/pages/statistics/ui/Statistics.tsx:68",
+                  "tag": "h2",
+                  "kind": "text",
+                  "text": "Ilovaga kirganlar",
+                  "classes": "text-sm font-extrabold",
+                  "rect": {
+                    "x": 33,
+                    "y": 482,
+                    "w": 115,
+                    "h": 20
+                  },
+                  "styles": {
+                    "fontFamily": "Inter",
+                    "fontSize": "14px",
+                    "fontWeight": "800",
+                    "lineHeight": "20px",
+                    "color": "#303744"
+                  }
+                },
+                {
+                  "id": "n36",
+                  "name": "WindowNav",
+                  "component": "WindowNav",
+                  "componentPath": [
+                    "RenderErrorBoundary",
+                    "Statistics",
+                    "UsageChart",
+                    "WindowNav"
+                  ],
+                  "sourceFile": "src/widgets/usage-chart/ui/UsageChart.tsx:98",
+                  "tag": "div",
+                  "kind": "component",
+                  "classes": "flex shrink-0 items-center gap-0.5",
+                  "rect": {
+                    "x": 189,
+                    "y": 474,
+                    "w": 168,
+                    "h": 36
+                  },
+                  "styles": {
+                    "gap": "2px"
+                  },
+                  "children": [
+                    {
+                      "id": "n32",
+                      "name": "Arrow",
+                      "component": "Arrow",
+                      "componentPath": [
+                        "Statistics",
+                        "UsageChart",
+                        "WindowNav",
+                        "Arrow"
+                      ],
+                      "sourceFile": "src/shared/ui/window-nav/index.tsx:19",
+                      "tag": "button",
+                      "kind": "button",
+                      "classes": "flex h-9 w-9 items-center justify-center rounded-full text-accent active:bg-accent-soft",
+                      "rect": {
+                        "x": 189,
+                        "y": 474,
+                        "w": 36,
+                        "h": 36
+                      },
+                      "styles": {
+                        "fontFamily": "Inter",
+                        "fontSize": "16px",
+                        "fontWeight": "400",
+                        "lineHeight": "24px",
+                        "color": "#dce5f0",
+                        "borderRadius": "33554400px"
+                      },
+                      "children": [
+                        {
+                          "id": "n31",
+                          "name": "ChevronLeft",
+                          "component": "ChevronLeft",
+                          "componentPath": [
+                            "UsageChart",
+                            "WindowNav",
+                            "Arrow",
+                            "ChevronLeft"
+                          ],
+                          "sourceFile": "src/shared/ui/window-nav/index.tsx:24",
+                          "tag": "svg",
+                          "kind": "component",
+                          "rect": {
+                            "x": 198,
+                            "y": 483,
+                            "w": 18,
+                            "h": 18
+                          },
+                          "styles": {}
+                        }
+                      ]
+                    },
+                    {
+                      "id": "n33",
+                      "name": "Oxirgi 30 kun",
+                      "component": "WindowNav",
+                      "componentPath": [
+                        "RenderErrorBoundary",
+                        "Statistics",
+                        "UsageChart",
+                        "WindowNav"
+                      ],
+                      "sourceFile": "src/widgets/usage-chart/ui/UsageChart.tsx:98",
+                      "tag": "span",
+                      "kind": "text",
+                      "text": "Oxirgi 30 kun",
+                      "classes": "min-w-[92px] whitespace-nowrap text-center text-xs font-bold",
+                      "rect": {
+                        "x": 227,
+                        "y": 484,
+                        "w": 92,
+                        "h": 16
+                      },
+                      "styles": {
+                        "fontFamily": "Inter",
+                        "fontSize": "12px",
+                        "fontWeight": "700",
+                        "lineHeight": "16px",
+                        "color": "#303744"
+                      }
+                    },
+                    {
+                      "id": "n35",
+                      "name": "Arrow",
+                      "component": "Arrow",
+                      "componentPath": [
+                        "Statistics",
+                        "UsageChart",
+                        "WindowNav",
+                        "Arrow"
+                      ],
+                      "sourceFile": "src/shared/ui/window-nav/index.tsx:29",
+                      "tag": "button",
+                      "kind": "button",
+                      "classes": "flex h-9 w-9 items-center justify-center rounded-full text-accent active:bg-accent-soft",
+                      "rect": {
+                        "x": 321,
+                        "y": 474,
+                        "w": 36,
+                        "h": 36
+                      },
+                      "styles": {
+                        "fontFamily": "Inter",
+                        "fontSize": "16px",
+                        "fontWeight": "400",
+                        "lineHeight": "24px",
+                        "color": "#dce5f0",
+                        "borderRadius": "33554400px"
+                      },
+                      "children": [
+                        {
+                          "id": "n34",
+                          "name": "ChevronRight",
+                          "component": "ChevronRight",
+                          "componentPath": [
+                            "UsageChart",
+                            "WindowNav",
+                            "Arrow",
+                            "ChevronRight"
+                          ],
+                          "sourceFile": "src/shared/ui/window-nav/index.tsx:34",
+                          "tag": "svg",
+                          "kind": "component",
+                          "rect": {
+                            "x": 330,
+                            "y": 483,
+                            "w": 18,
+                            "h": 18
+                          },
+                          "styles": {}
+                        }
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "id": "n37",
+                  "name": "Ilovani ochgan a'zolar, har biri kuniga bir ",
+                  "component": "UsageChart",
+                  "componentPath": [
+                    "DataRoutes2",
+                    "RenderErrorBoundary",
+                    "Statistics",
+                    "UsageChart"
+                  ],
+                  "sourceFile": "src/pages/statistics/ui/Statistics.tsx:68",
+                  "tag": "p",
+                  "kind": "text",
+                  "text": "Ilovani ochgan a'zolar, har biri kuniga bir ",
+                  "classes": "text-xs text-text-secondary",
+                  "rect": {
+                    "x": 33,
+                    "y": 510,
+                    "w": 324,
+                    "h": 16
+                  },
+                  "styles": {
+                    "fontFamily": "Inter",
+                    "fontSize": "12px",
+                    "fontWeight": "400",
+                    "lineHeight": "16px",
+                    "color": "#687386"
+                  }
+                },
+                {
+                  "id": "n40",
+                  "name": "p",
+                  "component": "UsageChart",
+                  "componentPath": [
+                    "DataRoutes2",
+                    "RenderErrorBoundary",
+                    "Statistics",
+                    "UsageChart"
+                  ],
+                  "sourceFile": "src/pages/statistics/ui/Statistics.tsx:68",
+                  "tag": "p",
+                  "kind": "container",
+                  "classes": "mt-2 flex items-baseline gap-1",
+                  "rect": {
+                    "x": 33,
+                    "y": 534,
+                    "w": 324,
+                    "h": 30
+                  },
+                  "styles": {
+                    "gap": "4px"
+                  },
+                  "children": [
+                    {
+                      "id": "n38",
+                      "name": "2",
+                      "component": "UsageChart",
+                      "componentPath": [
+                        "DataRoutes2",
+                        "RenderErrorBoundary",
+                        "Statistics",
+                        "UsageChart"
+                      ],
+                      "sourceFile": "src/pages/statistics/ui/Statistics.tsx:68",
+                      "tag": "span",
+                      "kind": "text",
+                      "text": "2",
+                      "classes": "text-2xl font-extrabold leading-tight",
+                      "rect": {
+                        "x": 33,
+                        "y": 534,
+                        "w": 15,
+                        "h": 30
+                      },
+                      "styles": {
+                        "fontFamily": "Inter",
+                        "fontSize": "24px",
+                        "fontWeight": "800",
+                        "lineHeight": "30px",
+                        "color": "#303744"
+                      }
+                    },
+                    {
+                      "id": "n39",
+                      "name": "a'zo · 30 kunda jami",
+                      "component": "UsageChart",
+                      "componentPath": [
+                        "DataRoutes2",
+                        "RenderErrorBoundary",
+                        "Statistics",
+                        "UsageChart"
+                      ],
+                      "sourceFile": "src/pages/statistics/ui/Statistics.tsx:68",
+                      "tag": "span",
+                      "kind": "text",
+                      "text": "a'zo · 30 kunda jami",
+                      "classes": "text-xs font-semibold text-text-secondary",
+                      "rect": {
+                        "x": 52,
+                        "y": 545,
+                        "w": 116,
+                        "h": 16
+                      },
+                      "styles": {
+                        "fontFamily": "Inter",
+                        "fontSize": "12px",
+                        "fontWeight": "600",
+                        "lineHeight": "16px",
+                        "color": "#687386"
+                      }
+                    }
+                  ]
+                },
+                {
+                  "id": "n45",
+                  "name": "Lines",
+                  "component": "Lines",
+                  "componentPath": [
+                    "RenderErrorBoundary",
+                    "Statistics",
+                    "UsageChart",
+                    "Lines"
+                  ],
+                  "sourceFile": "src/widgets/usage-chart/ui/UsageChart.tsx:177",
+                  "tag": "div",
+                  "kind": "component",
+                  "classes": "relative",
+                  "rect": {
+                    "x": 33,
+                    "y": 576,
+                    "w": 324,
+                    "h": 200
+                  },
+                  "styles": {},
+                  "children": [
+                    {
+                      "id": "n41",
+                      "name": "svg",
+                      "component": "Lines",
+                      "componentPath": [
+                        "RenderErrorBoundary",
+                        "Statistics",
+                        "UsageChart",
+                        "Lines"
+                      ],
+                      "sourceFile": "src/widgets/usage-chart/ui/UsageChart.tsx:177",
+                      "tag": "svg",
+                      "kind": "image",
+                      "rect": {
+                        "x": 33,
+                        "y": 576,
+                        "w": 324,
+                        "h": 200
+                      },
+                      "styles": {}
+                    },
+                    {
+                      "id": "n44",
+                      "name": "Tooltip",
+                      "component": "Tooltip",
+                      "componentPath": [
+                        "Statistics",
+                        "UsageChart",
+                        "Lines",
+                        "Tooltip"
+                      ],
+                      "sourceFile": "src/widgets/usage-chart/ui/UsageChart.tsx:359",
+                      "tag": "div",
+                      "kind": "component",
+                      "classes": "pointer-events-none absolute top-0 flex flex-col h-[52px] justify-center rounded-[var(--radius-sm)]",
+                      "rect": {
+                        "x": 189,
+                        "y": 576,
+                        "w": 168,
+                        "h": 52
+                      },
+                      "styles": {
+                        "background": "#ffffff",
+                        "borderRadius": "10px",
+                        "padding": "0px 10px",
+                        "border": "1px solid #dce5f0"
+                      },
+                      "children": [
+                        {
+                          "id": "n42",
+                          "name": "Juma, 18 dekabr",
+                          "component": "Tooltip",
+                          "componentPath": [
+                            "Statistics",
+                            "UsageChart",
+                            "Lines",
+                            "Tooltip"
+                          ],
+                          "sourceFile": "src/widgets/usage-chart/ui/UsageChart.tsx:359",
+                          "tag": "span",
+                          "kind": "text",
+                          "text": "Juma, 18 dekabr",
+                          "classes": "block text-[11px] leading-tight text-text-secondary",
+                          "rect": {
+                            "x": 200,
+                            "y": 585,
+                            "w": 146,
+                            "h": 14
+                          },
+                          "styles": {
+                            "fontFamily": "Inter",
+                            "fontSize": "11px",
+                            "fontWeight": "400",
+                            "lineHeight": "14px",
+                            "color": "#687386"
+                          }
+                        },
+                        {
+                          "id": "n43",
+                          "name": "a'zo",
+                          "component": "Tooltip",
+                          "componentPath": [
+                            "Statistics",
+                            "UsageChart",
+                            "Lines",
+                            "Tooltip"
+                          ],
+                          "sourceFile": "src/widgets/usage-chart/ui/UsageChart.tsx:359",
+                          "tag": "span",
+                          "kind": "text",
+                          "text": "a'zo",
+                          "classes": "text-xs font-semibold text-text-secondary",
+                          "rect": {
+                            "x": 212,
+                            "y": 602,
+                            "w": 25,
+                            "h": 15
+                          },
+                          "styles": {
+                            "fontFamily": "Inter",
+                            "fontSize": "12px",
+                            "fontWeight": "600",
+                            "lineHeight": "16px",
+                            "color": "#687386"
+                          }
+                        }
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "id": "n46",
+                  "name": "Kunni ko'rish uchun grafikni bosing",
+                  "component": "UsageChart",
+                  "componentPath": [
+                    "DataRoutes2",
+                    "RenderErrorBoundary",
+                    "Statistics",
+                    "UsageChart"
+                  ],
+                  "sourceFile": "src/pages/statistics/ui/Statistics.tsx:68",
+                  "tag": "p",
+                  "kind": "text",
+                  "text": "Kunni ko'rish uchun grafikni bosing",
+                  "classes": "mt-1 text-center text-[11px] text-text-secondary",
+                  "rect": {
+                    "x": 33,
+                    "y": 780,
+                    "w": 324,
+                    "h": 17
+                  },
+                  "styles": {
+                    "fontFamily": "Inter",
+                    "fontSize": "11px",
+                    "fontWeight": "400",
+                    "lineHeight": "17px",
+                    "color": "#687386"
+                  }
+                }
+              ]
+            },
+            {
+              "id": "n93",
+              "name": "UsageChart",
+              "component": "UsageChart",
+              "componentPath": [
+                "DataRoutes2",
+                "RenderErrorBoundary",
+                "Statistics",
+                "UsageChart"
+              ],
+              "sourceFile": "src/pages/statistics/ui/Statistics.tsx:75",
+              "tag": "section",
+              "kind": "component",
+              "classes": "kk-card mt-3 p-4",
+              "rect": {
+                "x": 16,
+                "y": 825,
+                "w": 358,
+                "h": 451
+              },
+              "styles": {
+                "background": "#ffffff",
+                "borderRadius": "18px",
+                "padding": "16px",
+                "border": "1px solid #dce5f0"
+              },
+              "children": [
+                {
+                  "id": "n48",
+                  "name": "Hikoya o'qiganlar",
+                  "component": "UsageChart",
+                  "componentPath": [
+                    "DataRoutes2",
+                    "RenderErrorBoundary",
+                    "Statistics",
+                    "UsageChart"
+                  ],
+                  "sourceFile": "src/pages/statistics/ui/Statistics.tsx:75",
+                  "tag": "h2",
+                  "kind": "text",
+                  "text": "Hikoya o'qiganlar",
+                  "classes": "text-sm font-extrabold",
+                  "rect": {
+                    "x": 33,
+                    "y": 850,
+                    "w": 121,
+                    "h": 20
+                  },
+                  "styles": {
+                    "fontFamily": "Inter",
+                    "fontSize": "14px",
+                    "fontWeight": "800",
+                    "lineHeight": "20px",
+                    "color": "#303744"
+                  }
+                },
+                {
+                  "id": "n54",
+                  "name": "WindowNav",
+                  "component": "WindowNav",
+                  "componentPath": [
+                    "RenderErrorBoundary",
+                    "Statistics",
+                    "UsageChart",
+                    "WindowNav"
+                  ],
+                  "sourceFile": "src/widgets/usage-chart/ui/UsageChart.tsx:98",
+                  "tag": "div",
+                  "kind": "component",
+                  "classes": "flex shrink-0 items-center gap-0.5",
+                  "rect": {
+                    "x": 189,
+                    "y": 842,
+                    "w": 168,
+                    "h": 36
+                  },
+                  "styles": {
+                    "gap": "2px"
+                  },
+                  "children": [
+                    {
+                      "id": "n50",
+                      "name": "Arrow",
+                      "component": "Arrow",
+                      "componentPath": [
+                        "Statistics",
+                        "UsageChart",
+                        "WindowNav",
+                        "Arrow"
+                      ],
+                      "sourceFile": "src/shared/ui/window-nav/index.tsx:19",
+                      "tag": "button",
+                      "kind": "button",
+                      "classes": "flex h-9 w-9 items-center justify-center rounded-full text-accent active:bg-accent-soft",
+                      "rect": {
+                        "x": 189,
+                        "y": 842,
+                        "w": 36,
+                        "h": 36
+                      },
+                      "styles": {
+                        "fontFamily": "Inter",
+                        "fontSize": "16px",
+                        "fontWeight": "400",
+                        "lineHeight": "24px",
+                        "color": "#dce5f0",
+                        "borderRadius": "33554400px"
+                      },
+                      "children": [
+                        {
+                          "id": "n49",
+                          "name": "ChevronLeft",
+                          "component": "ChevronLeft",
+                          "componentPath": [
+                            "UsageChart",
+                            "WindowNav",
+                            "Arrow",
+                            "ChevronLeft"
+                          ],
+                          "sourceFile": "src/shared/ui/window-nav/index.tsx:24",
+                          "tag": "svg",
+                          "kind": "component",
+                          "rect": {
+                            "x": 198,
+                            "y": 851,
+                            "w": 18,
+                            "h": 18
+                          },
+                          "styles": {}
+                        }
+                      ]
+                    },
+                    {
+                      "id": "n51",
+                      "name": "Oxirgi 30 kun",
+                      "component": "WindowNav",
+                      "componentPath": [
+                        "RenderErrorBoundary",
+                        "Statistics",
+                        "UsageChart",
+                        "WindowNav"
+                      ],
+                      "sourceFile": "src/widgets/usage-chart/ui/UsageChart.tsx:98",
+                      "tag": "span",
+                      "kind": "text",
+                      "text": "Oxirgi 30 kun",
+                      "classes": "min-w-[92px] whitespace-nowrap text-center text-xs font-bold",
+                      "rect": {
+                        "x": 227,
+                        "y": 852,
+                        "w": 92,
+                        "h": 16
+                      },
+                      "styles": {
+                        "fontFamily": "Inter",
+                        "fontSize": "12px",
+                        "fontWeight": "700",
+                        "lineHeight": "16px",
+                        "color": "#303744"
+                      }
+                    },
+                    {
+                      "id": "n53",
+                      "name": "Arrow",
+                      "component": "Arrow",
+                      "componentPath": [
+                        "Statistics",
+                        "UsageChart",
+                        "WindowNav",
+                        "Arrow"
+                      ],
+                      "sourceFile": "src/shared/ui/window-nav/index.tsx:29",
+                      "tag": "button",
+                      "kind": "button",
+                      "classes": "flex h-9 w-9 items-center justify-center rounded-full text-accent active:bg-accent-soft",
+                      "rect": {
+                        "x": 321,
+                        "y": 842,
+                        "w": 36,
+                        "h": 36
+                      },
+                      "styles": {
+                        "fontFamily": "Inter",
+                        "fontSize": "16px",
+                        "fontWeight": "400",
+                        "lineHeight": "24px",
+                        "color": "#dce5f0",
+                        "borderRadius": "33554400px"
+                      },
+                      "children": [
+                        {
+                          "id": "n52",
+                          "name": "ChevronRight",
+                          "component": "ChevronRight",
+                          "componentPath": [
+                            "UsageChart",
+                            "WindowNav",
+                            "Arrow",
+                            "ChevronRight"
+                          ],
+                          "sourceFile": "src/shared/ui/window-nav/index.tsx:34",
+                          "tag": "svg",
+                          "kind": "component",
+                          "rect": {
+                            "x": 330,
+                            "y": 851,
+                            "w": 18,
+                            "h": 18
+                          },
+                          "styles": {}
+                        }
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "id": "n55",
+                  "name": "Kunning 1-, 2- va 3-hikoyasini ochgan a'zola",
+                  "component": "UsageChart",
+                  "componentPath": [
+                    "DataRoutes2",
+                    "RenderErrorBoundary",
+                    "Statistics",
+                    "UsageChart"
+                  ],
+                  "sourceFile": "src/pages/statistics/ui/Statistics.tsx:75",
+                  "tag": "p",
+                  "kind": "text",
+                  "text": "Kunning 1-, 2- va 3-hikoyasini ochgan a'zola",
+                  "classes": "text-xs text-text-secondary",
+                  "rect": {
+                    "x": 33,
+                    "y": 878,
+                    "w": 324,
+                    "h": 32
+                  },
+                  "styles": {
+                    "fontFamily": "Inter",
+                    "fontSize": "12px",
+                    "fontWeight": "400",
+                    "lineHeight": "16px",
+                    "color": "#687386"
+                  }
+                },
+                {
+                  "id": "n58",
+                  "name": "p",
+                  "component": "UsageChart",
+                  "componentPath": [
+                    "DataRoutes2",
+                    "RenderErrorBoundary",
+                    "Statistics",
+                    "UsageChart"
+                  ],
+                  "sourceFile": "src/pages/statistics/ui/Statistics.tsx:75",
+                  "tag": "p",
+                  "kind": "container",
+                  "classes": "mt-2 flex items-baseline gap-1",
+                  "rect": {
+                    "x": 33,
+                    "y": 918,
+                    "w": 324,
+                    "h": 30
+                  },
+                  "styles": {
+                    "gap": "4px"
+                  },
+                  "children": [
+                    {
+                      "id": "n56",
+                      "name": "2",
+                      "component": "UsageChart",
+                      "componentPath": [
+                        "DataRoutes2",
+                        "RenderErrorBoundary",
+                        "Statistics",
+                        "UsageChart"
+                      ],
+                      "sourceFile": "src/pages/statistics/ui/Statistics.tsx:75",
+                      "tag": "span",
+                      "kind": "text",
+                      "text": "2",
+                      "classes": "text-2xl font-extrabold leading-tight",
+                      "rect": {
+                        "x": 33,
+                        "y": 918,
+                        "w": 15,
+                        "h": 30
+                      },
+                      "styles": {
+                        "fontFamily": "Inter",
+                        "fontSize": "24px",
+                        "fontWeight": "800",
+                        "lineHeight": "30px",
+                        "color": "#303744"
+                      }
+                    },
+                    {
+                      "id": "n57",
+                      "name": "a'zo · 30 kunda jami",
+                      "component": "UsageChart",
+                      "componentPath": [
+                        "DataRoutes2",
+                        "RenderErrorBoundary",
+                        "Statistics",
+                        "UsageChart"
+                      ],
+                      "sourceFile": "src/pages/statistics/ui/Statistics.tsx:75",
+                      "tag": "span",
+                      "kind": "text",
+                      "text": "a'zo · 30 kunda jami",
+                      "classes": "text-xs font-semibold text-text-secondary",
+                      "rect": {
+                        "x": 52,
+                        "y": 929,
+                        "w": 116,
+                        "h": 16
+                      },
+                      "styles": {
+                        "fontFamily": "Inter",
+                        "fontSize": "12px",
+                        "fontWeight": "600",
+                        "lineHeight": "16px",
+                        "color": "#687386"
+                      }
+                    }
+                  ]
+                },
+                {
+                  "id": "n59",
+                  "name": "span",
+                  "component": "UsageChart",
+                  "componentPath": [
+                    "DataRoutes2",
+                    "RenderErrorBoundary",
+                    "Statistics",
+                    "UsageChart"
+                  ],
+                  "sourceFile": "src/pages/statistics/ui/Statistics.tsx:75",
+                  "tag": "span",
+                  "kind": "section",
+                  "classes": "h-2.5 w-2.5 rounded-full",
+                  "rect": {
+                    "x": 33,
+                    "y": 957,
+                    "w": 10,
+                    "h": 10
+                  },
+                  "styles": {
+                    "background": "#2a78d6",
+                    "borderRadius": "33554400px"
+                  }
+                },
+                {
+                  "id": "n60",
+                  "name": "1-hikoya",
+                  "component": "UsageChart",
+                  "componentPath": [
+                    "DataRoutes2",
+                    "RenderErrorBoundary",
+                    "Statistics",
+                    "UsageChart"
+                  ],
+                  "sourceFile": "src/pages/statistics/ui/Statistics.tsx:75",
+                  "tag": "span",
+                  "kind": "text",
+                  "text": "1-hikoya",
+                  "classes": "font-semibold text-text-secondary",
+                  "rect": {
+                    "x": 49,
+                    "y": 954,
+                    "w": 49,
+                    "h": 16
+                  },
+                  "styles": {
+                    "fontFamily": "Inter",
+                    "fontSize": "12px",
+                    "fontWeight": "600",
+                    "lineHeight": "16px",
+                    "color": "#687386"
+                  }
+                },
+                {
+                  "id": "n61",
+                  "name": "2",
+                  "component": "UsageChart",
+                  "componentPath": [
+                    "DataRoutes2",
+                    "RenderErrorBoundary",
+                    "Statistics",
+                    "UsageChart"
+                  ],
+                  "sourceFile": "src/pages/statistics/ui/Statistics.tsx:75",
+                  "tag": "span",
+                  "kind": "text",
+                  "text": "2",
+                  "classes": "font-extrabold text-text",
+                  "rect": {
+                    "x": 104,
+                    "y": 954,
+                    "w": 8,
+                    "h": 16
+                  },
+                  "styles": {
+                    "fontFamily": "Inter",
+                    "fontSize": "12px",
+                    "fontWeight": "800",
+                    "lineHeight": "16px",
+                    "color": "#303744"
+                  }
+                },
+                {
+                  "id": "n62",
+                  "name": "0",
+                  "component": "UsageChart",
+                  "componentPath": [
+                    "DataRoutes2",
+                    "RenderErrorBoundary",
+                    "Statistics",
+                    "UsageChart"
+                  ],
+                  "sourceFile": "src/pages/statistics/ui/Statistics.tsx:75",
+                  "tag": "span",
+                  "kind": "text",
+                  "text": "0",
+                  "classes": "font-extrabold text-text",
+                  "rect": {
+                    "x": 124,
+                    "y": 954,
+                    "w": 8,
+                    "h": 15
+                  },
+                  "styles": {
+                    "fontFamily": "Inter",
+                    "fontSize": "12px",
+                    "fontWeight": "800",
+                    "lineHeight": "16px",
+                    "color": "#303744"
+                  }
+                },
+                {
+                  "id": "n63",
+                  "name": "span",
+                  "component": "UsageChart",
+                  "componentPath": [
+                    "DataRoutes2",
+                    "RenderErrorBoundary",
+                    "Statistics",
+                    "UsageChart"
+                  ],
+                  "sourceFile": "src/pages/statistics/ui/Statistics.tsx:75",
+                  "tag": "span",
+                  "kind": "section",
+                  "classes": "h-2.5 w-2.5 rounded-full",
+                  "rect": {
+                    "x": 198,
+                    "y": 957,
+                    "w": 10,
+                    "h": 10
+                  },
+                  "styles": {
+                    "background": "#eb6834",
+                    "borderRadius": "33554400px"
+                  }
+                },
+                {
+                  "id": "n64",
+                  "name": "2-hikoya",
+                  "component": "UsageChart",
+                  "componentPath": [
+                    "DataRoutes2",
+                    "RenderErrorBoundary",
+                    "Statistics",
+                    "UsageChart"
+                  ],
+                  "sourceFile": "src/pages/statistics/ui/Statistics.tsx:75",
+                  "tag": "span",
+                  "kind": "text",
+                  "text": "2-hikoya",
+                  "classes": "font-semibold text-text-secondary",
+                  "rect": {
+                    "x": 214,
+                    "y": 954,
+                    "w": 51,
+                    "h": 16
+                  },
+                  "styles": {
+                    "fontFamily": "Inter",
+                    "fontSize": "12px",
+                    "fontWeight": "600",
+                    "lineHeight": "16px",
+                    "color": "#687386"
+                  }
+                },
+                {
+                  "id": "n65",
+                  "name": "1",
+                  "component": "UsageChart",
+                  "componentPath": [
+                    "DataRoutes2",
+                    "RenderErrorBoundary",
+                    "Statistics",
+                    "UsageChart"
+                  ],
+                  "sourceFile": "src/pages/statistics/ui/Statistics.tsx:75",
+                  "tag": "span",
+                  "kind": "text",
+                  "text": "1",
+                  "classes": "font-extrabold text-text",
+                  "rect": {
+                    "x": 271,
+                    "y": 954,
+                    "w": 5,
+                    "h": 16
+                  },
+                  "styles": {
+                    "fontFamily": "Inter",
+                    "fontSize": "12px",
+                    "fontWeight": "800",
+                    "lineHeight": "16px",
+                    "color": "#303744"
+                  }
+                },
+                {
+                  "id": "n66",
+                  "name": "0",
+                  "component": "UsageChart",
+                  "componentPath": [
+                    "DataRoutes2",
+                    "RenderErrorBoundary",
+                    "Statistics",
+                    "UsageChart"
+                  ],
+                  "sourceFile": "src/pages/statistics/ui/Statistics.tsx:75",
+                  "tag": "span",
+                  "kind": "text",
+                  "text": "0",
+                  "classes": "font-extrabold text-text",
+                  "rect": {
+                    "x": 290,
+                    "y": 954,
+                    "w": 8,
+                    "h": 15
+                  },
+                  "styles": {
+                    "fontFamily": "Inter",
+                    "fontSize": "12px",
+                    "fontWeight": "800",
+                    "lineHeight": "16px",
+                    "color": "#303744"
+                  }
+                },
+                {
+                  "id": "n67",
+                  "name": "span",
+                  "component": "UsageChart",
+                  "componentPath": [
+                    "DataRoutes2",
+                    "RenderErrorBoundary",
+                    "Statistics",
+                    "UsageChart"
+                  ],
+                  "sourceFile": "src/pages/statistics/ui/Statistics.tsx:75",
+                  "tag": "span",
+                  "kind": "section",
+                  "classes": "h-2.5 w-2.5 rounded-full",
+                  "rect": {
+                    "x": 33,
+                    "y": 977,
+                    "w": 10,
+                    "h": 10
+                  },
+                  "styles": {
+                    "background": "#1baf7a",
+                    "borderRadius": "33554400px"
+                  }
+                },
+                {
+                  "id": "n68",
+                  "name": "3-hikoya",
+                  "component": "UsageChart",
+                  "componentPath": [
+                    "DataRoutes2",
+                    "RenderErrorBoundary",
+                    "Statistics",
+                    "UsageChart"
+                  ],
+                  "sourceFile": "src/pages/statistics/ui/Statistics.tsx:75",
+                  "tag": "span",
+                  "kind": "text",
+                  "text": "3-hikoya",
+                  "classes": "font-semibold text-text-secondary",
+                  "rect": {
+                    "x": 49,
+                    "y": 974,
+                    "w": 51,
+                    "h": 16
+                  },
+                  "styles": {
+                    "fontFamily": "Inter",
+                    "fontSize": "12px",
+                    "fontWeight": "600",
+                    "lineHeight": "16px",
+                    "color": "#687386"
+                  }
+                },
+                {
+                  "id": "n69",
+                  "name": "1",
+                  "component": "UsageChart",
+                  "componentPath": [
+                    "DataRoutes2",
+                    "RenderErrorBoundary",
+                    "Statistics",
+                    "UsageChart"
+                  ],
+                  "sourceFile": "src/pages/statistics/ui/Statistics.tsx:75",
+                  "tag": "span",
+                  "kind": "text",
+                  "text": "1",
+                  "classes": "font-extrabold text-text",
+                  "rect": {
+                    "x": 106,
+                    "y": 974,
+                    "w": 5,
+                    "h": 16
+                  },
+                  "styles": {
+                    "fontFamily": "Inter",
+                    "fontSize": "12px",
+                    "fontWeight": "800",
+                    "lineHeight": "16px",
+                    "color": "#303744"
+                  }
+                },
+                {
+                  "id": "n70",
+                  "name": "0",
+                  "component": "UsageChart",
+                  "componentPath": [
+                    "DataRoutes2",
+                    "RenderErrorBoundary",
+                    "Statistics",
+                    "UsageChart"
+                  ],
+                  "sourceFile": "src/pages/statistics/ui/Statistics.tsx:75",
+                  "tag": "span",
+                  "kind": "text",
+                  "text": "0",
+                  "classes": "font-extrabold text-text",
+                  "rect": {
+                    "x": 124,
+                    "y": 974,
+                    "w": 8,
+                    "h": 15
+                  },
+                  "styles": {
+                    "fontFamily": "Inter",
+                    "fontSize": "12px",
+                    "fontWeight": "800",
+                    "lineHeight": "16px",
+                    "color": "#303744"
+                  }
+                },
+                {
+                  "id": "n71",
+                  "name": "Uzuk chiziq — ulashishlar soni",
+                  "component": "UsageChart",
+                  "componentPath": [
+                    "DataRoutes2",
+                    "RenderErrorBoundary",
+                    "Statistics",
+                    "UsageChart"
+                  ],
+                  "sourceFile": "src/pages/statistics/ui/Statistics.tsx:75",
+                  "tag": "p",
+                  "kind": "text",
+                  "text": "Uzuk chiziq — ulashishlar soni",
+                  "classes": "mt-1 flex items-center gap-1.5 text-[11px] text-text-secondary",
+                  "rect": {
+                    "x": 33,
+                    "y": 994,
+                    "w": 324,
+                    "h": 17
+                  },
+                  "styles": {
+                    "fontFamily": "Inter",
+                    "fontSize": "11px",
+                    "fontWeight": "400",
+                    "lineHeight": "17px",
+                    "color": "#687386",
+                    "gap": "6px"
+                  }
+                },
+                {
+                  "id": "n91",
+                  "name": "Lines",
+                  "component": "Lines",
+                  "componentPath": [
+                    "RenderErrorBoundary",
+                    "Statistics",
+                    "UsageChart",
+                    "Lines"
+                  ],
+                  "sourceFile": "src/widgets/usage-chart/ui/UsageChart.tsx:177",
+                  "tag": "div",
+                  "kind": "component",
+                  "classes": "relative",
+                  "rect": {
+                    "x": 33,
+                    "y": 1023,
+                    "w": 324,
+                    "h": 216
+                  },
+                  "styles": {},
+                  "children": [
+                    {
+                      "id": "n72",
+                      "name": "svg",
+                      "component": "Lines",
+                      "componentPath": [
+                        "RenderErrorBoundary",
+                        "Statistics",
+                        "UsageChart",
+                        "Lines"
+                      ],
+                      "sourceFile": "src/widgets/usage-chart/ui/UsageChart.tsx:177",
+                      "tag": "svg",
+                      "kind": "image",
+                      "rect": {
+                        "x": 33,
+                        "y": 1023,
+                        "w": 324,
+                        "h": 216
+                      },
+                      "styles": {}
+                    },
+                    {
+                      "id": "n90",
+                      "name": "Tooltip",
+                      "component": "Tooltip",
+                      "componentPath": [
+                        "Statistics",
+                        "UsageChart",
+                        "Lines",
+                        "Tooltip"
+                      ],
+                      "sourceFile": "src/widgets/usage-chart/ui/UsageChart.tsx:359",
+                      "tag": "div",
+                      "kind": "component",
+                      "classes": "pointer-events-none absolute top-0 flex flex-col h-[68px] justify-center rounded-[var(--radius-sm)]",
+                      "rect": {
+                        "x": 33,
+                        "y": 1023,
+                        "w": 324,
+                        "h": 68
+                      },
+                      "styles": {
+                        "background": "#ffffff",
+                        "borderRadius": "10px",
+                        "padding": "0px 10px",
+                        "border": "1px solid #dce5f0"
+                      },
+                      "children": [
+                        {
+                          "id": "n73",
+                          "name": "Juma, 18 dekabr",
+                          "component": "Tooltip",
+                          "componentPath": [
+                            "Statistics",
+                            "UsageChart",
+                            "Lines",
+                            "Tooltip"
+                          ],
+                          "sourceFile": "src/widgets/usage-chart/ui/UsageChart.tsx:359",
+                          "tag": "span",
+                          "kind": "text",
+                          "text": "Juma, 18 dekabr",
+                          "classes": "block text-[11px] leading-tight text-text-secondary",
+                          "rect": {
+                            "x": 44,
+                            "y": 1033,
+                            "w": 302,
+                            "h": 14
+                          },
+                          "styles": {
+                            "fontFamily": "Inter",
+                            "fontSize": "11px",
+                            "fontWeight": "400",
+                            "lineHeight": "14px",
+                            "color": "#687386"
+                          }
+                        },
+                        {
+                          "id": "n81",
+                          "name": "CountRow",
+                          "component": "CountRow",
+                          "componentPath": [
+                            "UsageChart",
+                            "Lines",
+                            "Tooltip",
+                            "CountRow"
+                          ],
+                          "sourceFile": "src/widgets/usage-chart/ui/UsageChart.tsx:414",
+                          "tag": "span",
+                          "kind": "component",
+                          "classes": "mt-0.5 flex gap-2.5 whitespace-nowrap text-xs leading-tight",
+                          "rect": {
+                            "x": 44,
+                            "y": 1048,
+                            "w": 302,
+                            "h": 15
+                          },
+                          "styles": {
+                            "gap": "10px"
+                          },
+                          "children": [
+                            {
+                              "id": "n74",
+                              "name": "O'qigan",
+                              "component": "CountRow",
+                              "componentPath": [
+                                "UsageChart",
+                                "Lines",
+                                "Tooltip",
+                                "CountRow"
+                              ],
+                              "sourceFile": "src/widgets/usage-chart/ui/UsageChart.tsx:414",
+                              "tag": "span",
+                              "kind": "text",
+                              "text": "O'qigan",
+                              "classes": "min-w-[52px] text-text-secondary",
+                              "rect": {
+                                "x": 44,
+                                "y": 1048,
+                                "w": 52,
+                                "h": 15
+                              },
+                              "styles": {
+                                "fontFamily": "Inter",
+                                "fontSize": "12px",
+                                "fontWeight": "400",
+                                "lineHeight": "15px",
+                                "color": "#687386"
+                              }
+                            },
+                            {
+                              "id": "n75",
+                              "name": "span",
+                              "component": "CountRow",
+                              "componentPath": [
+                                "UsageChart",
+                                "Lines",
+                                "Tooltip",
+                                "CountRow"
+                              ],
+                              "sourceFile": "src/widgets/usage-chart/ui/UsageChart.tsx:414",
+                              "tag": "span",
+                              "kind": "section",
+                              "classes": "h-2 w-2 rounded-full",
+                              "rect": {
+                                "x": 106,
+                                "y": 1052,
+                                "w": 8,
+                                "h": 8
+                              },
+                              "styles": {
+                                "background": "#2a78d6",
+                                "borderRadius": "33554400px"
+                              }
+                            },
+                            {
+                              "id": "n76",
+                              "name": "1",
+                              "component": "CountRow",
+                              "componentPath": [
+                                "UsageChart",
+                                "Lines",
+                                "Tooltip",
+                                "CountRow"
+                              ],
+                              "sourceFile": "src/widgets/usage-chart/ui/UsageChart.tsx:414",
+                              "tag": "span",
+                              "kind": "text",
+                              "text": "1",
+                              "classes": "font-extrabold text-text",
+                              "rect": {
+                                "x": 118,
+                                "y": 1048,
+                                "w": 5,
+                                "h": 15
+                              },
+                              "styles": {
+                                "fontFamily": "Inter",
+                                "fontSize": "12px",
+                                "fontWeight": "800",
+                                "lineHeight": "15px",
+                                "color": "#303744"
+                              }
+                            },
+                            {
+                              "id": "n77",
+                              "name": "span",
+                              "component": "CountRow",
+                              "componentPath": [
+                                "UsageChart",
+                                "Lines",
+                                "Tooltip",
+                                "CountRow"
+                              ],
+                              "sourceFile": "src/widgets/usage-chart/ui/UsageChart.tsx:414",
+                              "tag": "span",
+                              "kind": "section",
+                              "classes": "h-2 w-2 rounded-full",
+                              "rect": {
+                                "x": 133,
+                                "y": 1052,
+                                "w": 8,
+                                "h": 8
+                              },
+                              "styles": {
+                                "background": "#eb6834",
+                                "borderRadius": "33554400px"
+                              }
+                            },
+                            {
+                              "id": "n78",
+                              "name": "0",
+                              "component": "CountRow",
+                              "componentPath": [
+                                "UsageChart",
+                                "Lines",
+                                "Tooltip",
+                                "CountRow"
+                              ],
+                              "sourceFile": "src/widgets/usage-chart/ui/UsageChart.tsx:414",
+                              "tag": "span",
+                              "kind": "text",
+                              "text": "0",
+                              "classes": "font-extrabold text-text",
+                              "rect": {
+                                "x": 145,
+                                "y": 1048,
+                                "w": 8,
+                                "h": 15
+                              },
+                              "styles": {
+                                "fontFamily": "Inter",
+                                "fontSize": "12px",
+                                "fontWeight": "800",
+                                "lineHeight": "15px",
+                                "color": "#303744"
+                              }
+                            },
+                            {
+                              "id": "n79",
+                              "name": "span",
+                              "component": "CountRow",
+                              "componentPath": [
+                                "UsageChart",
+                                "Lines",
+                                "Tooltip",
+                                "CountRow"
+                              ],
+                              "sourceFile": "src/widgets/usage-chart/ui/UsageChart.tsx:414",
+                              "tag": "span",
+                              "kind": "section",
+                              "classes": "h-2 w-2 rounded-full",
+                              "rect": {
+                                "x": 164,
+                                "y": 1052,
+                                "w": 8,
+                                "h": 8
+                              },
+                              "styles": {
+                                "background": "#1baf7a",
+                                "borderRadius": "33554400px"
+                              }
+                            },
+                            {
+                              "id": "n80",
+                              "name": "0",
+                              "component": "CountRow",
+                              "componentPath": [
+                                "UsageChart",
+                                "Lines",
+                                "Tooltip",
+                                "CountRow"
+                              ],
+                              "sourceFile": "src/widgets/usage-chart/ui/UsageChart.tsx:414",
+                              "tag": "span",
+                              "kind": "text",
+                              "text": "0",
+                              "classes": "font-extrabold text-text",
+                              "rect": {
+                                "x": 176,
+                                "y": 1048,
+                                "w": 8,
+                                "h": 15
+                              },
+                              "styles": {
+                                "fontFamily": "Inter",
+                                "fontSize": "12px",
+                                "fontWeight": "800",
+                                "lineHeight": "15px",
+                                "color": "#303744"
+                              }
+                            }
+                          ]
+                        },
+                        {
+                          "id": "n89",
+                          "name": "CountRow",
+                          "component": "CountRow",
+                          "componentPath": [
+                            "UsageChart",
+                            "Lines",
+                            "Tooltip",
+                            "CountRow"
+                          ],
+                          "sourceFile": "src/widgets/usage-chart/ui/UsageChart.tsx:419",
+                          "tag": "span",
+                          "kind": "component",
+                          "classes": "mt-0.5 flex gap-2.5 whitespace-nowrap text-xs leading-tight",
+                          "rect": {
+                            "x": 44,
+                            "y": 1065,
+                            "w": 302,
+                            "h": 15
+                          },
+                          "styles": {
+                            "gap": "10px"
+                          },
+                          "children": [
+                            {
+                              "id": "n82",
+                              "name": "Ulashish",
+                              "component": "CountRow",
+                              "componentPath": [
+                                "UsageChart",
+                                "Lines",
+                                "Tooltip",
+                                "CountRow"
+                              ],
+                              "sourceFile": "src/widgets/usage-chart/ui/UsageChart.tsx:419",
+                              "tag": "span",
+                              "kind": "text",
+                              "text": "Ulashish",
+                              "classes": "min-w-[52px] text-text-secondary",
+                              "rect": {
+                                "x": 44,
+                                "y": 1065,
+                                "w": 52,
+                                "h": 15
+                              },
+                              "styles": {
+                                "fontFamily": "Inter",
+                                "fontSize": "12px",
+                                "fontWeight": "400",
+                                "lineHeight": "15px",
+                                "color": "#687386"
+                              }
+                            },
+                            {
+                              "id": "n83",
+                              "name": "span",
+                              "component": "CountRow",
+                              "componentPath": [
+                                "UsageChart",
+                                "Lines",
+                                "Tooltip",
+                                "CountRow"
+                              ],
+                              "sourceFile": "src/widgets/usage-chart/ui/UsageChart.tsx:419",
+                              "tag": "span",
+                              "kind": "section",
+                              "classes": "h-2 w-2 rounded-full",
+                              "rect": {
+                                "x": 106,
+                                "y": 1069,
+                                "w": 8,
+                                "h": 8
+                              },
+                              "styles": {
+                                "background": "#2a78d6",
+                                "borderRadius": "33554400px"
+                              }
+                            },
+                            {
+                              "id": "n84",
+                              "name": "0",
+                              "component": "CountRow",
+                              "componentPath": [
+                                "UsageChart",
+                                "Lines",
+                                "Tooltip",
+                                "CountRow"
+                              ],
+                              "sourceFile": "src/widgets/usage-chart/ui/UsageChart.tsx:419",
+                              "tag": "span",
+                              "kind": "text",
+                              "text": "0",
+                              "classes": "font-extrabold text-text",
+                              "rect": {
+                                "x": 118,
+                                "y": 1065,
+                                "w": 8,
+                                "h": 15
+                              },
+                              "styles": {
+                                "fontFamily": "Inter",
+                                "fontSize": "12px",
+                                "fontWeight": "800",
+                                "lineHeight": "15px",
+                                "color": "#303744"
+                              }
+                            },
+                            {
+                              "id": "n85",
+                              "name": "span",
+                              "component": "CountRow",
+                              "componentPath": [
+                                "UsageChart",
+                                "Lines",
+                                "Tooltip",
+                                "CountRow"
+                              ],
+                              "sourceFile": "src/widgets/usage-chart/ui/UsageChart.tsx:419",
+                              "tag": "span",
+                              "kind": "section",
+                              "classes": "h-2 w-2 rounded-full",
+                              "rect": {
+                                "x": 136,
+                                "y": 1069,
+                                "w": 8,
+                                "h": 8
+                              },
+                              "styles": {
+                                "background": "#eb6834",
+                                "borderRadius": "33554400px"
+                              }
+                            },
+                            {
+                              "id": "n86",
+                              "name": "0",
+                              "component": "CountRow",
+                              "componentPath": [
+                                "UsageChart",
+                                "Lines",
+                                "Tooltip",
+                                "CountRow"
+                              ],
+                              "sourceFile": "src/widgets/usage-chart/ui/UsageChart.tsx:419",
+                              "tag": "span",
+                              "kind": "text",
+                              "text": "0",
+                              "classes": "font-extrabold text-text",
+                              "rect": {
+                                "x": 148,
+                                "y": 1065,
+                                "w": 8,
+                                "h": 15
+                              },
+                              "styles": {
+                                "fontFamily": "Inter",
+                                "fontSize": "12px",
+                                "fontWeight": "800",
+                                "lineHeight": "15px",
+                                "color": "#303744"
+                              }
+                            },
+                            {
+                              "id": "n87",
+                              "name": "span",
+                              "component": "CountRow",
+                              "componentPath": [
+                                "UsageChart",
+                                "Lines",
+                                "Tooltip",
+                                "CountRow"
+                              ],
+                              "sourceFile": "src/widgets/usage-chart/ui/UsageChart.tsx:419",
+                              "tag": "span",
+                              "kind": "section",
+                              "classes": "h-2 w-2 rounded-full",
+                              "rect": {
+                                "x": 167,
+                                "y": 1069,
+                                "w": 8,
+                                "h": 8
+                              },
+                              "styles": {
+                                "background": "#1baf7a",
+                                "borderRadius": "33554400px"
+                              }
+                            },
+                            {
+                              "id": "n88",
+                              "name": "0",
+                              "component": "CountRow",
+                              "componentPath": [
+                                "UsageChart",
+                                "Lines",
+                                "Tooltip",
+                                "CountRow"
+                              ],
+                              "sourceFile": "src/widgets/usage-chart/ui/UsageChart.tsx:419",
+                              "tag": "span",
+                              "kind": "text",
+                              "text": "0",
+                              "classes": "font-extrabold text-text",
+                              "rect": {
+                                "x": 179,
+                                "y": 1065,
+                                "w": 8,
+                                "h": 15
+                              },
+                              "styles": {
+                                "fontFamily": "Inter",
+                                "fontSize": "12px",
+                                "fontWeight": "800",
+                                "lineHeight": "15px",
+                                "color": "#303744"
+                              }
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "id": "n92",
+                  "name": "Kunni ko'rish uchun grafikni bosing",
+                  "component": "UsageChart",
+                  "componentPath": [
+                    "DataRoutes2",
+                    "RenderErrorBoundary",
+                    "Statistics",
+                    "UsageChart"
+                  ],
+                  "sourceFile": "src/pages/statistics/ui/Statistics.tsx:75",
+                  "tag": "p",
+                  "kind": "text",
+                  "text": "Kunni ko'rish uchun grafikni bosing",
+                  "classes": "mt-1 text-center text-[11px] text-text-secondary",
+                  "rect": {
+                    "x": 33,
+                    "y": 1243,
+                    "w": 324,
+                    "h": 17
+                  },
+                  "styles": {
+                    "fontFamily": "Inter",
+                    "fontSize": "11px",
+                    "fontWeight": "400",
+                    "lineHeight": "17px",
+                    "color": "#687386"
+                  }
+                }
+              ]
+            },
+            {
+              "id": "n111",
+              "name": "UsageChart",
+              "component": "UsageChart",
+              "componentPath": [
+                "DataRoutes2",
+                "RenderErrorBoundary",
+                "Statistics",
+                "UsageChart"
+              ],
+              "sourceFile": "src/pages/statistics/ui/Statistics.tsx:83",
+              "tag": "section",
+              "kind": "component",
+              "classes": "kk-card mt-3 p-4",
+              "rect": {
+                "x": 16,
+                "y": 1288,
+                "w": 358,
+                "h": 373
+              },
+              "styles": {
+                "background": "#ffffff",
+                "borderRadius": "18px",
+                "padding": "16px",
+                "border": "1px solid #dce5f0"
+              },
+              "children": [
+                {
+                  "id": "n94",
+                  "name": "Reytingni ko'rganlar",
+                  "component": "UsageChart",
+                  "componentPath": [
+                    "DataRoutes2",
+                    "RenderErrorBoundary",
+                    "Statistics",
+                    "UsageChart"
+                  ],
+                  "sourceFile": "src/pages/statistics/ui/Statistics.tsx:83",
+                  "tag": "h2",
+                  "kind": "text",
+                  "text": "Reytingni ko'rganlar",
+                  "classes": "text-sm font-extrabold",
+                  "rect": {
+                    "x": 33,
+                    "y": 1313,
+                    "w": 140,
+                    "h": 20
+                  },
+                  "styles": {
+                    "fontFamily": "Inter",
+                    "fontSize": "14px",
+                    "fontWeight": "800",
+                    "lineHeight": "20px",
+                    "color": "#303744"
+                  }
+                },
+                {
+                  "id": "n100",
+                  "name": "WindowNav",
+                  "component": "WindowNav",
+                  "componentPath": [
+                    "RenderErrorBoundary",
+                    "Statistics",
+                    "UsageChart",
+                    "WindowNav"
+                  ],
+                  "sourceFile": "src/widgets/usage-chart/ui/UsageChart.tsx:98",
+                  "tag": "div",
+                  "kind": "component",
+                  "classes": "flex shrink-0 items-center gap-0.5",
+                  "rect": {
+                    "x": 189,
+                    "y": 1305,
+                    "w": 168,
+                    "h": 36
+                  },
+                  "styles": {
+                    "gap": "2px"
+                  },
+                  "children": [
+                    {
+                      "id": "n96",
+                      "name": "Arrow",
+                      "component": "Arrow",
+                      "componentPath": [
+                        "Statistics",
+                        "UsageChart",
+                        "WindowNav",
+                        "Arrow"
+                      ],
+                      "sourceFile": "src/shared/ui/window-nav/index.tsx:19",
+                      "tag": "button",
+                      "kind": "button",
+                      "classes": "flex h-9 w-9 items-center justify-center rounded-full text-accent active:bg-accent-soft",
+                      "rect": {
+                        "x": 189,
+                        "y": 1305,
+                        "w": 36,
+                        "h": 36
+                      },
+                      "styles": {
+                        "fontFamily": "Inter",
+                        "fontSize": "16px",
+                        "fontWeight": "400",
+                        "lineHeight": "24px",
+                        "color": "#dce5f0",
+                        "borderRadius": "33554400px"
+                      },
+                      "children": [
+                        {
+                          "id": "n95",
+                          "name": "ChevronLeft",
+                          "component": "ChevronLeft",
+                          "componentPath": [
+                            "UsageChart",
+                            "WindowNav",
+                            "Arrow",
+                            "ChevronLeft"
+                          ],
+                          "sourceFile": "src/shared/ui/window-nav/index.tsx:24",
+                          "tag": "svg",
+                          "kind": "component",
+                          "rect": {
+                            "x": 198,
+                            "y": 1314,
+                            "w": 18,
+                            "h": 18
+                          },
+                          "styles": {}
+                        }
+                      ]
+                    },
+                    {
+                      "id": "n97",
+                      "name": "Oxirgi 30 kun",
+                      "component": "WindowNav",
+                      "componentPath": [
+                        "RenderErrorBoundary",
+                        "Statistics",
+                        "UsageChart",
+                        "WindowNav"
+                      ],
+                      "sourceFile": "src/widgets/usage-chart/ui/UsageChart.tsx:98",
+                      "tag": "span",
+                      "kind": "text",
+                      "text": "Oxirgi 30 kun",
+                      "classes": "min-w-[92px] whitespace-nowrap text-center text-xs font-bold",
+                      "rect": {
+                        "x": 227,
+                        "y": 1315,
+                        "w": 92,
+                        "h": 16
+                      },
+                      "styles": {
+                        "fontFamily": "Inter",
+                        "fontSize": "12px",
+                        "fontWeight": "700",
+                        "lineHeight": "16px",
+                        "color": "#303744"
+                      }
+                    },
+                    {
+                      "id": "n99",
+                      "name": "Arrow",
+                      "component": "Arrow",
+                      "componentPath": [
+                        "Statistics",
+                        "UsageChart",
+                        "WindowNav",
+                        "Arrow"
+                      ],
+                      "sourceFile": "src/shared/ui/window-nav/index.tsx:29",
+                      "tag": "button",
+                      "kind": "button",
+                      "classes": "flex h-9 w-9 items-center justify-center rounded-full text-accent active:bg-accent-soft",
+                      "rect": {
+                        "x": 321,
+                        "y": 1305,
+                        "w": 36,
+                        "h": 36
+                      },
+                      "styles": {
+                        "fontFamily": "Inter",
+                        "fontSize": "16px",
+                        "fontWeight": "400",
+                        "lineHeight": "24px",
+                        "color": "#dce5f0",
+                        "borderRadius": "33554400px"
+                      },
+                      "children": [
+                        {
+                          "id": "n98",
+                          "name": "ChevronRight",
+                          "component": "ChevronRight",
+                          "componentPath": [
+                            "UsageChart",
+                            "WindowNav",
+                            "Arrow",
+                            "ChevronRight"
+                          ],
+                          "sourceFile": "src/shared/ui/window-nav/index.tsx:34",
+                          "tag": "svg",
+                          "kind": "component",
+                          "rect": {
+                            "x": 330,
+                            "y": 1314,
+                            "w": 18,
+                            "h": 18
+                          },
+                          "styles": {}
+                        }
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "id": "n101",
+                  "name": "Reyting sahifasini ochgan a'zolar, har biri ",
+                  "component": "UsageChart",
+                  "componentPath": [
+                    "DataRoutes2",
+                    "RenderErrorBoundary",
+                    "Statistics",
+                    "UsageChart"
+                  ],
+                  "sourceFile": "src/pages/statistics/ui/Statistics.tsx:83",
+                  "tag": "p",
+                  "kind": "text",
+                  "text": "Reyting sahifasini ochgan a'zolar, har biri ",
+                  "classes": "text-xs text-text-secondary",
+                  "rect": {
+                    "x": 33,
+                    "y": 1341,
+                    "w": 324,
+                    "h": 32
+                  },
+                  "styles": {
+                    "fontFamily": "Inter",
+                    "fontSize": "12px",
+                    "fontWeight": "400",
+                    "lineHeight": "16px",
+                    "color": "#687386"
+                  }
+                },
+                {
+                  "id": "n104",
+                  "name": "p",
+                  "component": "UsageChart",
+                  "componentPath": [
+                    "DataRoutes2",
+                    "RenderErrorBoundary",
+                    "Statistics",
+                    "UsageChart"
+                  ],
+                  "sourceFile": "src/pages/statistics/ui/Statistics.tsx:83",
+                  "tag": "p",
+                  "kind": "container",
+                  "classes": "mt-2 flex items-baseline gap-1",
+                  "rect": {
+                    "x": 33,
+                    "y": 1381,
+                    "w": 324,
+                    "h": 30
+                  },
+                  "styles": {
+                    "gap": "4px"
+                  },
+                  "children": [
+                    {
+                      "id": "n102",
+                      "name": "1",
+                      "component": "UsageChart",
+                      "componentPath": [
+                        "DataRoutes2",
+                        "RenderErrorBoundary",
+                        "Statistics",
+                        "UsageChart"
+                      ],
+                      "sourceFile": "src/pages/statistics/ui/Statistics.tsx:83",
+                      "tag": "span",
+                      "kind": "text",
+                      "text": "1",
+                      "classes": "text-2xl font-extrabold leading-tight",
+                      "rect": {
+                        "x": 33,
+                        "y": 1381,
+                        "w": 11,
+                        "h": 30
+                      },
+                      "styles": {
+                        "fontFamily": "Inter",
+                        "fontSize": "24px",
+                        "fontWeight": "800",
+                        "lineHeight": "30px",
+                        "color": "#303744"
+                      }
+                    },
+                    {
+                      "id": "n103",
+                      "name": "a'zo · 30 kunda jami",
+                      "component": "UsageChart",
+                      "componentPath": [
+                        "DataRoutes2",
+                        "RenderErrorBoundary",
+                        "Statistics",
+                        "UsageChart"
+                      ],
+                      "sourceFile": "src/pages/statistics/ui/Statistics.tsx:83",
+                      "tag": "span",
+                      "kind": "text",
+                      "text": "a'zo · 30 kunda jami",
+                      "classes": "text-xs font-semibold text-text-secondary",
+                      "rect": {
+                        "x": 48,
+                        "y": 1392,
+                        "w": 116,
+                        "h": 16
+                      },
+                      "styles": {
+                        "fontFamily": "Inter",
+                        "fontSize": "12px",
+                        "fontWeight": "600",
+                        "lineHeight": "16px",
+                        "color": "#687386"
+                      }
+                    }
+                  ]
+                },
+                {
+                  "id": "n109",
+                  "name": "Lines",
+                  "component": "Lines",
+                  "componentPath": [
+                    "RenderErrorBoundary",
+                    "Statistics",
+                    "UsageChart",
+                    "Lines"
+                  ],
+                  "sourceFile": "src/widgets/usage-chart/ui/UsageChart.tsx:177",
+                  "tag": "div",
+                  "kind": "component",
+                  "classes": "relative",
+                  "rect": {
+                    "x": 33,
+                    "y": 1423,
+                    "w": 324,
+                    "h": 200
+                  },
+                  "styles": {},
+                  "children": [
+                    {
+                      "id": "n105",
+                      "name": "svg",
+                      "component": "Lines",
+                      "componentPath": [
+                        "RenderErrorBoundary",
+                        "Statistics",
+                        "UsageChart",
+                        "Lines"
+                      ],
+                      "sourceFile": "src/widgets/usage-chart/ui/UsageChart.tsx:177",
+                      "tag": "svg",
+                      "kind": "image",
+                      "rect": {
+                        "x": 33,
+                        "y": 1423,
+                        "w": 324,
+                        "h": 200
+                      },
+                      "styles": {}
+                    },
+                    {
+                      "id": "n108",
+                      "name": "Tooltip",
+                      "component": "Tooltip",
+                      "componentPath": [
+                        "Statistics",
+                        "UsageChart",
+                        "Lines",
+                        "Tooltip"
+                      ],
+                      "sourceFile": "src/widgets/usage-chart/ui/UsageChart.tsx:359",
+                      "tag": "div",
+                      "kind": "component",
+                      "classes": "pointer-events-none absolute top-0 flex flex-col h-[52px] justify-center rounded-[var(--radius-sm)]",
+                      "rect": {
+                        "x": 189,
+                        "y": 1423,
+                        "w": 168,
+                        "h": 52
+                      },
+                      "styles": {
+                        "background": "#ffffff",
+                        "borderRadius": "10px",
+                        "padding": "0px 10px",
+                        "border": "1px solid #dce5f0"
+                      },
+                      "children": [
+                        {
+                          "id": "n106",
+                          "name": "Juma, 18 dekabr",
+                          "component": "Tooltip",
+                          "componentPath": [
+                            "Statistics",
+                            "UsageChart",
+                            "Lines",
+                            "Tooltip"
+                          ],
+                          "sourceFile": "src/widgets/usage-chart/ui/UsageChart.tsx:359",
+                          "tag": "span",
+                          "kind": "text",
+                          "text": "Juma, 18 dekabr",
+                          "classes": "block text-[11px] leading-tight text-text-secondary",
+                          "rect": {
+                            "x": 200,
+                            "y": 1432,
+                            "w": 146,
+                            "h": 14
+                          },
+                          "styles": {
+                            "fontFamily": "Inter",
+                            "fontSize": "11px",
+                            "fontWeight": "400",
+                            "lineHeight": "14px",
+                            "color": "#687386"
+                          }
+                        },
+                        {
+                          "id": "n107",
+                          "name": "a'zo",
+                          "component": "Tooltip",
+                          "componentPath": [
+                            "Statistics",
+                            "UsageChart",
+                            "Lines",
+                            "Tooltip"
+                          ],
+                          "sourceFile": "src/widgets/usage-chart/ui/UsageChart.tsx:359",
+                          "tag": "span",
+                          "kind": "text",
+                          "text": "a'zo",
+                          "classes": "text-xs font-semibold text-text-secondary",
+                          "rect": {
+                            "x": 213,
+                            "y": 1450,
+                            "w": 25,
+                            "h": 15
+                          },
+                          "styles": {
+                            "fontFamily": "Inter",
+                            "fontSize": "12px",
+                            "fontWeight": "600",
+                            "lineHeight": "16px",
+                            "color": "#687386"
+                          }
+                        }
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "id": "n110",
+                  "name": "Kunni ko'rish uchun grafikni bosing",
+                  "component": "UsageChart",
+                  "componentPath": [
+                    "DataRoutes2",
+                    "RenderErrorBoundary",
+                    "Statistics",
+                    "UsageChart"
+                  ],
+                  "sourceFile": "src/pages/statistics/ui/Statistics.tsx:83",
+                  "tag": "p",
+                  "kind": "text",
+                  "text": "Kunni ko'rish uchun grafikni bosing",
+                  "classes": "mt-1 text-center text-[11px] text-text-secondary",
+                  "rect": {
+                    "x": 33,
+                    "y": 1627,
+                    "w": 324,
+                    "h": 17
+                  },
+                  "styles": {
+                    "fontFamily": "Inter",
+                    "fontSize": "11px",
+                    "fontWeight": "400",
+                    "lineHeight": "17px",
+                    "color": "#687386"
+                  }
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "n128",
+          "name": "div",
+          "component": "RenderErrorBoundary",
+          "componentPath": [
+            "DataRoutes2",
+            "RenderErrorBoundary"
+          ],
+          "sourceFile": "src/app/App.tsx:8",
+          "tag": "div",
+          "kind": "section",
+          "classes": "tgui-7a5facec9dc28fae tgui-01790b7e59088ea5 tgui-53cb2ebed0c3b08f kk-tabbar fixed bottom-0 left-0 right-0",
+          "rect": {
+            "x": 0,
+            "y": 1689,
+            "w": 390,
+            "h": 68
+          },
+          "styles": {
+            "background": "#e7f0fd",
+            "padding": "0px 4px"
+          },
+          "children": [
+            {
+              "id": "n115",
+              "name": "button",
+              "component": "RenderErrorBoundary",
+              "componentPath": [
+                "DataRoutes2",
+                "RenderErrorBoundary"
+              ],
+              "sourceFile": "src/app/App.tsx:8",
+              "tag": "button",
+              "kind": "button",
+              "classes": "tgui-b5d680db78c4cc2e tgui-7c5d6c1f6bbe3eaf tgui-64cd0db020a9bacf",
+              "rect": {
+                "x": 4,
+                "y": 1689,
+                "w": 76,
+                "h": 68
+              },
+              "styles": {
+                "fontFamily": "Inter",
+                "fontSize": "16px",
+                "fontWeight": "400",
+                "lineHeight": "24px",
+                "color": "#a2acb0",
+                "padding": "12px 2px 16px 2px",
+                "gap": "4px"
+              },
+              "children": [
+                {
+                  "id": "n113",
+                  "name": "LayoutDashboard",
+                  "component": "LayoutDashboard",
+                  "componentPath": [
+                    "DataRoutes2",
+                    "RenderErrorBoundary",
+                    "LayoutDashboard"
+                  ],
+                  "sourceFile": "src/shared/layouts/base-layout/BaseLayout.tsx:109",
+                  "tag": "svg",
+                  "kind": "component",
+                  "rect": {
+                    "x": 32,
+                    "y": 1703,
+                    "w": 20,
+                    "h": 20
+                  },
+                  "styles": {}
+                },
+                {
+                  "id": "n114",
+                  "name": "Panel",
+                  "component": "RenderErrorBoundary",
+                  "componentPath": [
+                    "DataRoutes2",
+                    "RenderErrorBoundary"
+                  ],
+                  "sourceFile": "src/app/App.tsx:8",
+                  "tag": "span",
+                  "kind": "text",
+                  "text": "Panel",
+                  "classes": "tgui-c3e2e598bd70eee6 tgui-080a44e6ac3f4d27 tgui-809f1f8a3f64154d tgui-2916d621b0ea5857 tgui-aeab497081949a15",
+                  "rect": {
+                    "x": 28,
+                    "y": 1729,
+                    "w": 28,
+                    "h": 12
+                  },
+                  "styles": {
+                    "fontFamily": "system-ui",
+                    "fontSize": "10px",
+                    "fontWeight": "600",
+                    "lineHeight": "12px",
+                    "color": "#a2acb0"
+                  }
+                }
+              ]
+            },
+            {
+              "id": "n118",
+              "name": "button",
+              "component": "RenderErrorBoundary",
+              "componentPath": [
+                "DataRoutes2",
+                "RenderErrorBoundary"
+              ],
+              "sourceFile": "src/app/App.tsx:8",
+              "tag": "button",
+              "kind": "button",
+              "classes": "tgui-b5d680db78c4cc2e tgui-7c5d6c1f6bbe3eaf tgui-64cd0db020a9bacf tgui-e6658d0b8927f95e",
+              "rect": {
+                "x": 80,
+                "y": 1689,
+                "w": 76,
+                "h": 68
+              },
+              "styles": {
+                "fontFamily": "Inter",
+                "fontSize": "16px",
+                "fontWeight": "400",
+                "lineHeight": "24px",
+                "color": "#3478d4",
+                "padding": "12px 2px 16px 2px",
+                "gap": "4px"
+              },
+              "children": [
+                {
+                  "id": "n116",
+                  "name": "ChartColumn",
+                  "component": "ChartColumn",
+                  "componentPath": [
+                    "DataRoutes2",
+                    "RenderErrorBoundary",
+                    "ChartColumn"
+                  ],
+                  "sourceFile": "src/shared/layouts/base-layout/BaseLayout.tsx:109",
+                  "tag": "svg",
+                  "kind": "component",
+                  "rect": {
+                    "x": 109,
+                    "y": 1703,
+                    "w": 20,
+                    "h": 20
+                  },
+                  "styles": {}
+                },
+                {
+                  "id": "n117",
+                  "name": "Statistika",
+                  "component": "RenderErrorBoundary",
+                  "componentPath": [
+                    "DataRoutes2",
+                    "RenderErrorBoundary"
+                  ],
+                  "sourceFile": "src/app/App.tsx:8",
+                  "tag": "span",
+                  "kind": "text",
+                  "text": "Statistika",
+                  "classes": "tgui-c3e2e598bd70eee6 tgui-080a44e6ac3f4d27 tgui-809f1f8a3f64154d tgui-2916d621b0ea5857 tgui-aeab497081949a15",
+                  "rect": {
+                    "x": 95,
+                    "y": 1729,
+                    "w": 48,
+                    "h": 12
+                  },
+                  "styles": {
+                    "fontFamily": "system-ui",
+                    "fontSize": "10px",
+                    "fontWeight": "600",
+                    "lineHeight": "12px",
+                    "color": "#3478d4"
+                  }
+                }
+              ]
+            },
+            {
+              "id": "n121",
+              "name": "button",
+              "component": "RenderErrorBoundary",
+              "componentPath": [
+                "DataRoutes2",
+                "RenderErrorBoundary"
+              ],
+              "sourceFile": "src/app/App.tsx:8",
+              "tag": "button",
+              "kind": "button",
+              "classes": "tgui-b5d680db78c4cc2e tgui-7c5d6c1f6bbe3eaf tgui-64cd0db020a9bacf",
+              "rect": {
+                "x": 157,
+                "y": 1689,
+                "w": 76,
+                "h": 68
+              },
+              "styles": {
+                "fontFamily": "Inter",
+                "fontSize": "16px",
+                "fontWeight": "400",
+                "lineHeight": "24px",
+                "color": "#a2acb0",
+                "padding": "12px 2px 16px 2px",
+                "gap": "4px"
+              },
+              "children": [
+                {
+                  "id": "n119",
+                  "name": "Users",
+                  "component": "Users",
+                  "componentPath": [
+                    "DataRoutes2",
+                    "RenderErrorBoundary",
+                    "Users"
+                  ],
+                  "sourceFile": "src/shared/layouts/base-layout/BaseLayout.tsx:109",
+                  "tag": "svg",
+                  "kind": "component",
+                  "rect": {
+                    "x": 185,
+                    "y": 1703,
+                    "w": 20,
+                    "h": 20
+                  },
+                  "styles": {}
+                },
+                {
+                  "id": "n120",
+                  "name": "A'zolar",
+                  "component": "RenderErrorBoundary",
+                  "componentPath": [
+                    "DataRoutes2",
+                    "RenderErrorBoundary"
+                  ],
+                  "sourceFile": "src/app/App.tsx:8",
+                  "tag": "span",
+                  "kind": "text",
+                  "text": "A'zolar",
+                  "classes": "tgui-c3e2e598bd70eee6 tgui-080a44e6ac3f4d27 tgui-809f1f8a3f64154d tgui-2916d621b0ea5857 tgui-aeab497081949a15",
+                  "rect": {
+                    "x": 178,
+                    "y": 1729,
+                    "w": 35,
+                    "h": 12
+                  },
+                  "styles": {
+                    "fontFamily": "system-ui",
+                    "fontSize": "10px",
+                    "fontWeight": "600",
+                    "lineHeight": "12px",
+                    "color": "#a2acb0"
+                  }
+                }
+              ]
+            },
+            {
+              "id": "n124",
+              "name": "button",
+              "component": "RenderErrorBoundary",
+              "componentPath": [
+                "DataRoutes2",
+                "RenderErrorBoundary"
+              ],
+              "sourceFile": "src/app/App.tsx:8",
+              "tag": "button",
+              "kind": "button",
+              "classes": "tgui-b5d680db78c4cc2e tgui-7c5d6c1f6bbe3eaf tgui-64cd0db020a9bacf",
+              "rect": {
+                "x": 233,
+                "y": 1689,
+                "w": 76,
+                "h": 68
+              },
+              "styles": {
+                "fontFamily": "Inter",
+                "fontSize": "16px",
+                "fontWeight": "400",
+                "lineHeight": "24px",
+                "color": "#a2acb0",
+                "padding": "12px 2px 16px 2px",
+                "gap": "4px"
+              },
+              "children": [
+                {
+                  "id": "n122",
+                  "name": "Trophy",
+                  "component": "Trophy",
+                  "componentPath": [
+                    "DataRoutes2",
+                    "RenderErrorBoundary",
+                    "Trophy"
+                  ],
+                  "sourceFile": "src/shared/layouts/base-layout/BaseLayout.tsx:109",
+                  "tag": "svg",
+                  "kind": "component",
+                  "rect": {
+                    "x": 261,
+                    "y": 1703,
+                    "w": 20,
+                    "h": 20
+                  },
+                  "styles": {}
+                },
+                {
+                  "id": "n123",
+                  "name": "Challenge",
+                  "component": "RenderErrorBoundary",
+                  "componentPath": [
+                    "DataRoutes2",
+                    "RenderErrorBoundary"
+                  ],
+                  "sourceFile": "src/app/App.tsx:8",
+                  "tag": "span",
+                  "kind": "text",
+                  "text": "Challenge",
+                  "classes": "tgui-c3e2e598bd70eee6 tgui-080a44e6ac3f4d27 tgui-809f1f8a3f64154d tgui-2916d621b0ea5857 tgui-aeab497081949a15",
+                  "rect": {
+                    "x": 246,
+                    "y": 1729,
+                    "w": 50,
+                    "h": 12
+                  },
+                  "styles": {
+                    "fontFamily": "system-ui",
+                    "fontSize": "10px",
+                    "fontWeight": "600",
+                    "lineHeight": "12px",
+                    "color": "#a2acb0"
+                  }
+                }
+              ]
+            },
+            {
+              "id": "n127",
+              "name": "button",
+              "component": "RenderErrorBoundary",
+              "componentPath": [
+                "DataRoutes2",
+                "RenderErrorBoundary"
+              ],
+              "sourceFile": "src/app/App.tsx:8",
+              "tag": "button",
+              "kind": "button",
+              "classes": "tgui-b5d680db78c4cc2e tgui-7c5d6c1f6bbe3eaf tgui-64cd0db020a9bacf",
+              "rect": {
+                "x": 310,
+                "y": 1689,
+                "w": 76,
+                "h": 68
+              },
+              "styles": {
+                "fontFamily": "Inter",
+                "fontSize": "16px",
+                "fontWeight": "400",
+                "lineHeight": "24px",
+                "color": "#a2acb0",
+                "padding": "12px 2px 16px 2px",
+                "gap": "4px"
+              },
+              "children": [
+                {
+                  "id": "n125",
+                  "name": "Settings",
+                  "component": "Settings",
+                  "componentPath": [
+                    "DataRoutes2",
+                    "RenderErrorBoundary",
+                    "Settings"
+                  ],
+                  "sourceFile": "src/shared/layouts/base-layout/BaseLayout.tsx:109",
+                  "tag": "svg",
+                  "kind": "component",
+                  "rect": {
+                    "x": 338,
+                    "y": 1703,
+                    "w": 20,
+                    "h": 20
+                  },
+                  "styles": {}
+                },
+                {
+                  "id": "n126",
+                  "name": "Sozlamalar",
+                  "component": "RenderErrorBoundary",
+                  "componentPath": [
+                    "DataRoutes2",
+                    "RenderErrorBoundary"
+                  ],
+                  "sourceFile": "src/app/App.tsx:8",
+                  "tag": "span",
+                  "kind": "text",
+                  "text": "Sozlamalar",
+                  "classes": "tgui-c3e2e598bd70eee6 tgui-080a44e6ac3f4d27 tgui-809f1f8a3f64154d tgui-2916d621b0ea5857 tgui-aeab497081949a15",
+                  "rect": {
+                    "x": 320,
+                    "y": 1729,
+                    "w": 56,
+                    "h": 12
+                  },
+                  "styles": {
+                    "fontFamily": "system-ui",
+                    "fontSize": "10px",
+                    "fontWeight": "600",
+                    "lineHeight": "12px",
+                    "color": "#a2acb0"
+                  }
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

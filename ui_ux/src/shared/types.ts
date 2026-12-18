@@ -20,11 +20,54 @@ export interface ProjectSummary {
   updatedAtLocal?: string;
 }
 
+export interface LayerRect {
+  x: number;
+  y: number;
+  w: number;
+  h: number;
+}
+
+export interface LayerStyles {
+  fontFamily?: string;
+  fontSize?: string;
+  fontWeight?: string;
+  lineHeight?: string;
+  color?: string;
+  background?: string;
+  borderRadius?: string;
+  padding?: string;
+  gap?: string;
+  border?: string;
+}
+
+export interface LayerNode {
+  id: string;
+  name: string;
+  component?: string;
+  componentPath?: string[];
+  sourceFile?: string;
+  tag: string;
+  kind: 'component' | 'section' | 'button' | 'text' | 'image' | 'input' | 'container';
+  text?: string;
+  classes?: string;
+  rect: LayerRect;
+  styles: LayerStyles;
+  children?: LayerNode[];
+}
+
+export interface ScreenLayersDocument {
+  version: number;
+  screenId: string;
+  width: number;
+  height: number;
+  capturedAt: string;
+  nodeCount: number;
+  nodes: LayerNode[];
+}
+
 export interface BoardScreen {
   id: string;
-  /** Group id (e.g. 'member' | 'admin' for Kashfiyotchim; 'todo' | 'goals' | 'notes' for Goal Tracker) */
   group: string;
-  /** Legacy alias kept for backward compatibility with Kashfiyotchim manifest.json */
   app?: string;
   name: string;
   path: string;
@@ -41,6 +84,8 @@ export interface BoardScreen {
   parts: string[];
   hasPrevious: boolean;
   previousParts?: string[];
+  hasLayers?: boolean;
+  layerCount?: number;
 }
 
 export interface BoardManifest {
@@ -57,10 +102,20 @@ export interface BoardManifest {
 export type CommentStatus = 'queued' | 'sent' | 'updated';
 
 export interface PinPosition {
-  /** 0..100 percentage across screen width */
   xPct: number;
-  /** 0..100 percentage down full screen height */
   yPct: number;
+}
+
+export interface TargetComponentInfo {
+  layerId: string;
+  name: string;
+  component?: string;
+  componentPath?: string[];
+  sourceFile?: string;
+  tag: string;
+  text?: string;
+  rect: LayerRect;
+  styles: LayerStyles;
 }
 
 export interface CommentReply {
@@ -78,6 +133,7 @@ export interface BoardCommentRecord {
   screenName: string;
   section?: string;
   pin?: PinPosition;
+  target?: TargetComponentInfo;
   comment: string;
   capturedAt: string;
   messageText: string;
@@ -95,9 +151,45 @@ export interface MultiProjectCatalog {
   projects: ProjectSummary[];
 }
 
+function summarizeTarget(target?: TargetComponentInfo): string[] {
+  if (!target) return [];
+  const lines: string[] = [];
+  const stack =
+    target.componentPath && target.componentPath.length > 0
+      ? ` (${target.componentPath.join(' > ')})`
+      : '';
+  const filePart = target.sourceFile ? ` · file: ${target.sourceFile}` : '';
+  if (target.component) {
+    lines.push(`Component: ${target.component}${stack}${filePart}`);
+  } else if (target.sourceFile) {
+    lines.push(`Component: ${target.name}${filePart}`);
+  }
+
+  const styleBits: string[] = [];
+  styleBits.push(`<${target.tag}>`);
+  if (target.text) {
+    const clean = target.text.replace(/\s+/g, ' ').trim().slice(0, 60);
+    styleBits.push(`"${clean}"`);
+  }
+  styleBits.push(`${Math.round(target.rect.w)}×${Math.round(target.rect.h)}px`);
+  if (target.styles.fontSize) {
+    styleBits.push(
+      `font: ${target.styles.fontSize}${target.styles.fontWeight ? `/${target.styles.fontWeight}` : ''}${target.styles.color ? ` ${target.styles.color}` : ''}`
+    );
+  } else if (target.styles.color) {
+    styleBits.push(`color: ${target.styles.color}`);
+  }
+  if (target.styles.background) styleBits.push(`bg: ${target.styles.background}`);
+  if (target.styles.padding) styleBits.push(`pad: ${target.styles.padding}`);
+  if (target.styles.borderRadius) styleBits.push(`radius: ${target.styles.borderRadius}`);
+
+  lines.push(`Target: ${styleBits.join(' · ')}`);
+  return lines;
+}
+
 /**
- * Formats the exact chat message shape for a Design Board comment.
- * Keeps Kashfiyotchim's exact spec shape and adapts cleanly for Goal Tracker & future projects.
+ * Formats the exact chat message shape for a Design Board comment,
+ * enriched with exact component name, source file, and styles when selected in Figma Dev Mode.
  */
 export function formatBoardCommentMessage(params: {
   projectId: string;
@@ -106,6 +198,7 @@ export function formatBoardCommentMessage(params: {
   screenId: string;
   section?: string;
   pin?: PinPosition;
+  target?: TargetComponentInfo;
   comment: string;
   capturedAt: string;
   sourceCode?: string;
@@ -117,10 +210,12 @@ export function formatBoardCommentMessage(params: {
   const pinSuffix = params.pin
     ? ` (pin: x=${Math.round(params.pin.xPct)}%, y=${Math.round(params.pin.yPct)}%)`
     : '';
+  const targetLines = summarizeTarget(params.target);
 
   if (params.projectId === 'kashfiyotchim') {
     return [
       `[Design board] ${params.screenName}${sectionSuffix}${pinSuffix}`,
+      ...targetLines,
       `Comment: ${params.comment.trim()}`,
       `Screen id: ${params.screenId} · captured: ${params.capturedAt}`,
       `Fix it in the code (kashfiyotchim/user_front or admin_front), following that app's CLAUDE.md,`,
@@ -135,6 +230,7 @@ export function formatBoardCommentMessage(params: {
     const onlyKey = params.captureKey || params.screenId.replace(/_dark$/, '');
     return [
       `[Design board · Goal Tracker] ${params.screenName}${sectionSuffix}${pinSuffix}`,
+      ...targetLines,
       `Comment: ${params.comment.trim()}`,
       `Screen id: ${params.screenId}${codeLine} · captured: ${params.capturedAt}`,
       `Fix it in goal-tracker (under lib/simple/), following CLAUDE.md,`,
@@ -146,6 +242,7 @@ export function formatBoardCommentMessage(params: {
 
   return [
     `[Design board · ${params.projectName}] ${params.screenName}${sectionSuffix}${pinSuffix}`,
+    ...targetLines,
     `Comment: ${params.comment.trim()}`,
     `Screen id: ${params.screenId} · captured: ${params.capturedAt}`,
     `Fix it in the ${params.projectName} codebase following its CLAUDE.md and re-capture this screen.`,

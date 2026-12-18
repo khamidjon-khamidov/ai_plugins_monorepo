@@ -1,0 +1,3690 @@
+{
+  "version": 1,
+  "screenId": "m-group",
+  "width": 390,
+  "height": 847,
+  "capturedAt": "2026-12-18 04:59",
+  "nodeCount": 138,
+  "nodes": [
+    {
+      "id": "n9",
+      "name": "SpaceBackdrop",
+      "component": "SpaceBackdrop",
+      "componentPath": [
+        "SpaceBackdrop"
+      ],
+      "sourceFile": "src/app/providers/index.tsx:24",
+      "tag": "div",
+      "kind": "component",
+      "classes": "kk-space",
+      "rect": {
+        "x": 0,
+        "y": 0,
+        "w": 390,
+        "h": 847
+      },
+      "styles": {},
+      "children": [
+        {
+          "id": "n1",
+          "name": "Planet",
+          "component": "Planet",
+          "componentPath": [
+            "SpaceBackdrop",
+            "Planet"
+          ],
+          "sourceFile": "src/shared/ui/space-backdrop/index.tsx:140",
+          "tag": "svg",
+          "kind": "component",
+          "rect": {
+            "x": 269,
+            "y": 85,
+            "w": 148,
+            "h": 148
+          },
+          "styles": {}
+        },
+        {
+          "id": "n2",
+          "name": "Planet",
+          "component": "Planet",
+          "componentPath": [
+            "SpaceBackdrop",
+            "Planet"
+          ],
+          "sourceFile": "src/shared/ui/space-backdrop/index.tsx:140",
+          "tag": "svg",
+          "kind": "component",
+          "rect": {
+            "x": -39,
+            "y": 220,
+            "w": 125,
+            "h": 125
+          },
+          "styles": {}
+        },
+        {
+          "id": "n3",
+          "name": "Planet",
+          "component": "Planet",
+          "componentPath": [
+            "SpaceBackdrop",
+            "Planet"
+          ],
+          "sourceFile": "src/shared/ui/space-backdrop/index.tsx:140",
+          "tag": "svg",
+          "kind": "component",
+          "rect": {
+            "x": 261,
+            "y": 296,
+            "w": 35,
+            "h": 35
+          },
+          "styles": {}
+        },
+        {
+          "id": "n4",
+          "name": "Planet",
+          "component": "Planet",
+          "componentPath": [
+            "SpaceBackdrop",
+            "Planet"
+          ],
+          "sourceFile": "src/shared/ui/space-backdrop/index.tsx:140",
+          "tag": "svg",
+          "kind": "component",
+          "rect": {
+            "x": 156,
+            "y": 381,
+            "w": 55,
+            "h": 55
+          },
+          "styles": {}
+        },
+        {
+          "id": "n5",
+          "name": "Planet",
+          "component": "Planet",
+          "componentPath": [
+            "SpaceBackdrop",
+            "Planet"
+          ],
+          "sourceFile": "src/shared/ui/space-backdrop/index.tsx:140",
+          "tag": "svg",
+          "kind": "component",
+          "rect": {
+            "x": 293,
+            "y": 457,
+            "w": 140,
+            "h": 140
+          },
+          "styles": {}
+        },
+        {
+          "id": "n6",
+          "name": "Planet",
+          "component": "Planet",
+          "componentPath": [
+            "SpaceBackdrop",
+            "Planet"
+          ],
+          "sourceFile": "src/shared/ui/space-backdrop/index.tsx:140",
+          "tag": "svg",
+          "kind": "component",
+          "rect": {
+            "x": 78,
+            "y": 559,
+            "w": 43,
+            "h": 43
+          },
+          "styles": {}
+        },
+        {
+          "id": "n7",
+          "name": "Planet",
+          "component": "Planet",
+          "componentPath": [
+            "SpaceBackdrop",
+            "Planet"
+          ],
+          "sourceFile": "src/shared/ui/space-backdrop/index.tsx:140",
+          "tag": "svg",
+          "kind": "component",
+          "rect": {
+            "x": -35,
+            "y": 635,
+            "w": 133,
+            "h": 133
+          },
+          "styles": {}
+        },
+        {
+          "id": "n8",
+          "name": "Planet",
+          "component": "Planet",
+          "componentPath": [
+            "SpaceBackdrop",
+            "Planet"
+          ],
+          "sourceFile": "src/shared/ui/space-backdrop/index.tsx:140",
+          "tag": "svg",
+          "kind": "component",
+          "rect": {
+            "x": 269,
+            "y": 737,
+            "w": 59,
+            "h": 59
+          },
+          "styles": {}
+        }
+      ]
+    },
+    {
+      "id": "n138",
+      "name": "RenderErrorBoundary",
+      "component": "RenderErrorBoundary",
+      "componentPath": [
+        "DataRoutes2",
+        "RenderErrorBoundary"
+      ],
+      "sourceFile": "src/app/App.tsx:8",
+      "tag": "div",
+      "kind": "component",
+      "classes": "min-h-screen",
+      "rect": {
+        "x": 0,
+        "y": 0,
+        "w": 390,
+        "h": 847
+      },
+      "styles": {},
+      "children": [
+        {
+          "id": "n117",
+          "name": "GroupPage",
+          "component": "GroupPage",
+          "componentPath": [
+            "DataRoutes2",
+            "RenderErrorBoundary",
+            "GroupPage"
+          ],
+          "sourceFile": "src/app/routes/index.tsx:18",
+          "tag": "main",
+          "kind": "component",
+          "classes": "kk-page",
+          "rect": {
+            "x": 0,
+            "y": 0,
+            "w": 390,
+            "h": 847
+          },
+          "styles": {
+            "padding": "0px 16px 104px 16px"
+          },
+          "children": [
+            {
+              "id": "n15",
+              "name": "AppHeader",
+              "component": "AppHeader",
+              "componentPath": [
+                "DataRoutes2",
+                "RenderErrorBoundary",
+                "GroupPage",
+                "AppHeader"
+              ],
+              "sourceFile": "src/pages/group/ui/GroupPage.tsx:27",
+              "tag": "header",
+              "kind": "component",
+              "classes": "grid grid-cols-[1fr_auto_1fr] items-start gap-2 pt-1 pb-1",
+              "rect": {
+                "x": 16,
+                "y": 0,
+                "w": 358,
+                "h": 92
+              },
+              "styles": {
+                "padding": "4px 0px",
+                "gap": "8px"
+              },
+              "children": [
+                {
+                  "id": "n11",
+                  "name": "button",
+                  "component": "AppHeader",
+                  "componentPath": [
+                    "DataRoutes2",
+                    "RenderErrorBoundary",
+                    "GroupPage",
+                    "AppHeader"
+                  ],
+                  "sourceFile": "src/pages/group/ui/GroupPage.tsx:27",
+                  "tag": "button",
+                  "kind": "button",
+                  "classes": "kk-pressable flex h-10 w-10 items-center justify-center kk-glass-button rounded-full",
+                  "rect": {
+                    "x": 16,
+                    "y": 36,
+                    "w": 40,
+                    "h": 40
+                  },
+                  "styles": {
+                    "fontFamily": "Inter",
+                    "fontSize": "16px",
+                    "fontWeight": "400",
+                    "lineHeight": "24px",
+                    "color": "#132f61",
+                    "borderRadius": "33554400px"
+                  },
+                  "children": [
+                    {
+                      "id": "n10",
+                      "name": "ArtIcon",
+                      "component": "ArtIcon",
+                      "componentPath": [
+                        "RenderErrorBoundary",
+                        "GroupPage",
+                        "AppHeader",
+                        "ArtIcon"
+                      ],
+                      "sourceFile": "src/shared/ui/app-header/index.tsx:65",
+                      "tag": "span",
+                      "kind": "component",
+                      "classes": "block shrink-0",
+                      "rect": {
+                        "x": 26,
+                        "y": 46,
+                        "w": 20,
+                        "h": 20
+                      },
+                      "styles": {
+                        "background": "#2465bf"
+                      }
+                    }
+                  ]
+                },
+                {
+                  "id": "n12",
+                  "name": "ArtIcon",
+                  "component": "ArtIcon",
+                  "componentPath": [
+                    "RenderErrorBoundary",
+                    "GroupPage",
+                    "AppHeader",
+                    "ArtIcon"
+                  ],
+                  "sourceFile": "src/shared/ui/app-header/index.tsx:76",
+                  "tag": "img",
+                  "kind": "component",
+                  "classes": "block shrink-0",
+                  "rect": {
+                    "x": 176,
+                    "y": 4,
+                    "w": 38,
+                    "h": 38
+                  },
+                  "styles": {}
+                },
+                {
+                  "id": "n13",
+                  "name": "Kashfiyotchim Klubi",
+                  "component": "AppHeader",
+                  "componentPath": [
+                    "DataRoutes2",
+                    "RenderErrorBoundary",
+                    "GroupPage",
+                    "AppHeader"
+                  ],
+                  "sourceFile": "src/pages/group/ui/GroupPage.tsx:27",
+                  "tag": "p",
+                  "kind": "text",
+                  "text": "Kashfiyotchim Klubi",
+                  "classes": "kk-title-gradient mt-0.5 text-title",
+                  "rect": {
+                    "x": 96,
+                    "y": 44,
+                    "w": 197,
+                    "h": 25
+                  },
+                  "styles": {
+                    "fontFamily": "Inter",
+                    "fontSize": "22px",
+                    "fontWeight": "600",
+                    "lineHeight": "25px",
+                    "color": "#1d4f97"
+                  }
+                },
+                {
+                  "id": "n14",
+                  "name": "Guruhlar",
+                  "component": "AppHeader",
+                  "componentPath": [
+                    "DataRoutes2",
+                    "RenderErrorBoundary",
+                    "GroupPage",
+                    "AppHeader"
+                  ],
+                  "sourceFile": "src/pages/group/ui/GroupPage.tsx:27",
+                  "tag": "p",
+                  "kind": "text",
+                  "text": "Guruhlar",
+                  "classes": "mt-0.5 text-caption font-normal text-text",
+                  "rect": {
+                    "x": 169,
+                    "y": 71,
+                    "w": 53,
+                    "h": 17
+                  },
+                  "styles": {
+                    "fontFamily": "Inter",
+                    "fontSize": "13px",
+                    "fontWeight": "400",
+                    "lineHeight": "17px",
+                    "color": "#132f61"
+                  }
+                }
+              ]
+            },
+            {
+              "id": "n116",
+              "name": "GroupsCard",
+              "component": "GroupsCard",
+              "componentPath": [
+                "DataRoutes2",
+                "RenderErrorBoundary",
+                "GroupPage",
+                "GroupsCard"
+              ],
+              "sourceFile": "src/pages/group/ui/GroupPage.tsx:39",
+              "tag": "div",
+              "kind": "component",
+              "classes": "flex flex-col gap-3",
+              "rect": {
+                "x": 16,
+                "y": 104,
+                "w": 358,
+                "h": 639
+              },
+              "styles": {
+                "gap": "12px"
+              },
+              "children": [
+                {
+                  "id": "n16",
+                  "name": "div",
+                  "component": "GroupsCard",
+                  "componentPath": [
+                    "DataRoutes2",
+                    "RenderErrorBoundary",
+                    "GroupPage",
+                    "GroupsCard"
+                  ],
+                  "sourceFile": "src/pages/group/ui/GroupPage.tsx:39",
+                  "tag": "div",
+                  "kind": "section",
+                  "classes": "kk-card kk-enter absolute inset-0",
+                  "rect": {
+                    "x": 16,
+                    "y": 104,
+                    "w": 358,
+                    "h": 639
+                  },
+                  "styles": {
+                    "background": "#ffffff57",
+                    "borderRadius": "24px",
+                    "border": "1px solid #ffffffd9"
+                  }
+                },
+                {
+                  "id": "n23",
+                  "name": "Header",
+                  "component": "GroupsCard",
+                  "componentPath": [
+                    "DataRoutes2",
+                    "RenderErrorBoundary",
+                    "GroupPage",
+                    "GroupsCard"
+                  ],
+                  "sourceFile": "src/pages/group/ui/GroupPage.tsx:39",
+                  "tag": "header",
+                  "kind": "section",
+                  "classes": "flex items-center gap-3 px-3.5 pb-1 pt-3.5",
+                  "rect": {
+                    "x": 17,
+                    "y": 105,
+                    "w": 356,
+                    "h": 67
+                  },
+                  "styles": {
+                    "padding": "14px 14px 4px 14px",
+                    "gap": "12px"
+                  },
+                  "children": [
+                    {
+                      "id": "n18",
+                      "name": "GroupBadge",
+                      "component": "GroupBadge",
+                      "componentPath": [
+                        "RenderErrorBoundary",
+                        "GroupPage",
+                        "GroupsCard",
+                        "GroupBadge"
+                      ],
+                      "sourceFile": "src/pages/group/ui/GroupsCard.tsx:104",
+                      "tag": "span",
+                      "kind": "component",
+                      "classes": "relative grid shrink-0 place-items-center rounded-full ring-2 ring-white/80",
+                      "rect": {
+                        "x": 31,
+                        "y": 120,
+                        "w": 46,
+                        "h": 46
+                      },
+                      "styles": {
+                        "borderRadius": "33554400px"
+                      },
+                      "children": [
+                        {
+                          "id": "n17",
+                          "name": "img",
+                          "component": "GroupBadge",
+                          "componentPath": [
+                            "RenderErrorBoundary",
+                            "GroupPage",
+                            "GroupsCard",
+                            "GroupBadge"
+                          ],
+                          "sourceFile": "src/pages/group/ui/GroupsCard.tsx:104",
+                          "tag": "img",
+                          "kind": "image",
+                          "classes": "drop-shadow-[0_1px_1px_rgba(19,47,97,0.18)]",
+                          "rect": {
+                            "x": 38,
+                            "y": 127,
+                            "w": 33,
+                            "h": 33
+                          },
+                          "styles": {}
+                        }
+                      ]
+                    },
+                    {
+                      "id": "n19",
+                      "name": "Sizning guruhingiz",
+                      "component": "GroupsCard",
+                      "componentPath": [
+                        "DataRoutes2",
+                        "RenderErrorBoundary",
+                        "GroupPage",
+                        "GroupsCard"
+                      ],
+                      "sourceFile": "src/pages/group/ui/GroupPage.tsx:39",
+                      "tag": "p",
+                      "kind": "text",
+                      "text": "Sizning guruhingiz",
+                      "classes": "text-micro font-semibold uppercase tracking-[0.08em] text-activity",
+                      "rect": {
+                        "x": 89,
+                        "y": 119,
+                        "w": 217,
+                        "h": 14
+                      },
+                      "styles": {
+                        "fontFamily": "Inter",
+                        "fontSize": "11px",
+                        "fontWeight": "600",
+                        "lineHeight": "14px",
+                        "color": "#f47c20"
+                      }
+                    },
+                    {
+                      "id": "n20",
+                      "name": "Ayiqcha",
+                      "component": "GroupsCard",
+                      "componentPath": [
+                        "DataRoutes2",
+                        "RenderErrorBoundary",
+                        "GroupPage",
+                        "GroupsCard"
+                      ],
+                      "sourceFile": "src/pages/group/ui/GroupPage.tsx:39",
+                      "tag": "h2",
+                      "kind": "text",
+                      "text": "Ayiqcha",
+                      "classes": "text-callout",
+                      "rect": {
+                        "x": 89,
+                        "y": 133,
+                        "w": 217,
+                        "h": 21
+                      },
+                      "styles": {
+                        "fontFamily": "Inter",
+                        "fontSize": "17px",
+                        "fontWeight": "600",
+                        "lineHeight": "21px",
+                        "color": "#132f61"
+                      }
+                    },
+                    {
+                      "id": "n21",
+                      "name": "Klub davomida birgamiz",
+                      "component": "GroupsCard",
+                      "componentPath": [
+                        "DataRoutes2",
+                        "RenderErrorBoundary",
+                        "GroupPage",
+                        "GroupsCard"
+                      ],
+                      "sourceFile": "src/pages/group/ui/GroupPage.tsx:39",
+                      "tag": "p",
+                      "kind": "text",
+                      "text": "Klub davomida birgamiz",
+                      "classes": "text-micro font-medium text-text-secondary",
+                      "rect": {
+                        "x": 89,
+                        "y": 154,
+                        "w": 217,
+                        "h": 14
+                      },
+                      "styles": {
+                        "fontFamily": "Inter",
+                        "fontSize": "11px",
+                        "fontWeight": "500",
+                        "lineHeight": "14px",
+                        "color": "#132f61c2"
+                      }
+                    },
+                    {
+                      "id": "n22",
+                      "name": "107",
+                      "component": "GroupsCard",
+                      "componentPath": [
+                        "DataRoutes2",
+                        "RenderErrorBoundary",
+                        "GroupPage",
+                        "GroupsCard"
+                      ],
+                      "sourceFile": "src/pages/group/ui/GroupPage.tsx:39",
+                      "tag": "p",
+                      "kind": "text",
+                      "text": "107",
+                      "classes": "text-title font-semibold tabular-nums",
+                      "rect": {
+                        "x": 318,
+                        "y": 131,
+                        "w": 41,
+                        "h": 25
+                      },
+                      "styles": {
+                        "fontFamily": "Inter",
+                        "fontSize": "22px",
+                        "fontWeight": "600",
+                        "lineHeight": "25px",
+                        "color": "#132f61"
+                      }
+                    }
+                  ]
+                },
+                {
+                  "id": "n29",
+                  "name": "TeamMate",
+                  "component": "TeamMate",
+                  "componentPath": [
+                    "RenderErrorBoundary",
+                    "GroupPage",
+                    "GroupsCard",
+                    "TeamMate"
+                  ],
+                  "sourceFile": "src/pages/group/ui/GroupsCard.tsx:124",
+                  "tag": "div",
+                  "kind": "component",
+                  "classes": "flex w-14 flex-col items-center gap-1",
+                  "rect": {
+                    "x": 31,
+                    "y": 180,
+                    "w": 56,
+                    "h": 62
+                  },
+                  "styles": {
+                    "gap": "4px"
+                  },
+                  "children": [
+                    {
+                      "id": "n25",
+                      "name": "MemberAvatar",
+                      "component": "MemberAvatar",
+                      "componentPath": [
+                        "GroupPage",
+                        "GroupsCard",
+                        "TeamMate",
+                        "MemberAvatar"
+                      ],
+                      "sourceFile": "src/pages/group/ui/GroupsCard.tsx:313",
+                      "tag": "span",
+                      "kind": "component",
+                      "classes": "block shrink-0 rounded-full",
+                      "rect": {
+                        "x": 37,
+                        "y": 180,
+                        "w": 44,
+                        "h": 44
+                      },
+                      "styles": {
+                        "background": "#ffffff",
+                        "borderRadius": "33554400px",
+                        "padding": "2px"
+                      },
+                      "children": [
+                        {
+                          "id": "n24",
+                          "name": "K",
+                          "component": "MemberAvatar",
+                          "componentPath": [
+                            "GroupPage",
+                            "GroupsCard",
+                            "TeamMate",
+                            "MemberAvatar"
+                          ],
+                          "sourceFile": "src/pages/group/ui/GroupsCard.tsx:313",
+                          "tag": "span",
+                          "kind": "text",
+                          "text": "K",
+                          "classes": "flex h-full w-full items-center justify-center rounded-full font-semibold",
+                          "rect": {
+                            "x": 39,
+                            "y": 182,
+                            "w": 40,
+                            "h": 40
+                          },
+                          "styles": {
+                            "fontFamily": "Inter",
+                            "fontSize": "17px",
+                            "fontWeight": "600",
+                            "lineHeight": "25px",
+                            "color": "#855c00",
+                            "background": "#fdf1cf",
+                            "borderRadius": "33554400px"
+                          }
+                        }
+                      ]
+                    },
+                    {
+                      "id": "n27",
+                      "name": "span",
+                      "component": "TeamMate",
+                      "componentPath": [
+                        "RenderErrorBoundary",
+                        "GroupPage",
+                        "GroupsCard",
+                        "TeamMate"
+                      ],
+                      "sourceFile": "src/pages/group/ui/GroupsCard.tsx:124",
+                      "tag": "span",
+                      "kind": "section",
+                      "classes": "absolute -bottom-0.5 -right-0.5 grid h-[1.125rem] w-[1.125rem] place-items-center rounded-full",
+                      "rect": {
+                        "x": 65,
+                        "y": 208,
+                        "w": 18,
+                        "h": 18
+                      },
+                      "styles": {
+                        "background": "#218653",
+                        "borderRadius": "33554400px"
+                      },
+                      "children": [
+                        {
+                          "id": "n26",
+                          "name": "Check",
+                          "component": "Check",
+                          "componentPath": [
+                            "GroupPage",
+                            "GroupsCard",
+                            "TeamMate",
+                            "Check"
+                          ],
+                          "sourceFile": "src/pages/group/ui/GroupsCard.tsx:321",
+                          "tag": "svg",
+                          "kind": "component",
+                          "rect": {
+                            "x": 69,
+                            "y": 211,
+                            "w": 11,
+                            "h": 11
+                          },
+                          "styles": {}
+                        }
+                      ]
+                    },
+                    {
+                      "id": "n28",
+                      "name": "Siz",
+                      "component": "TeamMate",
+                      "componentPath": [
+                        "RenderErrorBoundary",
+                        "GroupPage",
+                        "GroupsCard",
+                        "TeamMate"
+                      ],
+                      "sourceFile": "src/pages/group/ui/GroupsCard.tsx:124",
+                      "tag": "span",
+                      "kind": "text",
+                      "text": "Siz",
+                      "classes": "max-w-full truncate text-micro font-semibold text-text",
+                      "rect": {
+                        "x": 51,
+                        "y": 228,
+                        "w": 16,
+                        "h": 14
+                      },
+                      "styles": {
+                        "fontFamily": "Inter",
+                        "fontSize": "11px",
+                        "fontWeight": "600",
+                        "lineHeight": "14px",
+                        "color": "#132f61"
+                      }
+                    }
+                  ]
+                },
+                {
+                  "id": "n35",
+                  "name": "TeamMate",
+                  "component": "TeamMate",
+                  "componentPath": [
+                    "RenderErrorBoundary",
+                    "GroupPage",
+                    "GroupsCard",
+                    "TeamMate"
+                  ],
+                  "sourceFile": "src/pages/group/ui/GroupsCard.tsx:124",
+                  "tag": "div",
+                  "kind": "component",
+                  "classes": "flex w-14 flex-col items-center gap-1",
+                  "rect": {
+                    "x": 99,
+                    "y": 180,
+                    "w": 56,
+                    "h": 62
+                  },
+                  "styles": {
+                    "gap": "4px"
+                  },
+                  "children": [
+                    {
+                      "id": "n31",
+                      "name": "MemberAvatar",
+                      "component": "MemberAvatar",
+                      "componentPath": [
+                        "GroupPage",
+                        "GroupsCard",
+                        "TeamMate",
+                        "MemberAvatar"
+                      ],
+                      "sourceFile": "src/pages/group/ui/GroupsCard.tsx:313",
+                      "tag": "span",
+                      "kind": "component",
+                      "classes": "block shrink-0 rounded-full",
+                      "rect": {
+                        "x": 105,
+                        "y": 180,
+                        "w": 44,
+                        "h": 44
+                      },
+                      "styles": {
+                        "borderRadius": "33554400px"
+                      },
+                      "children": [
+                        {
+                          "id": "n30",
+                          "name": "D",
+                          "component": "MemberAvatar",
+                          "componentPath": [
+                            "GroupPage",
+                            "GroupsCard",
+                            "TeamMate",
+                            "MemberAvatar"
+                          ],
+                          "sourceFile": "src/pages/group/ui/GroupsCard.tsx:313",
+                          "tag": "span",
+                          "kind": "text",
+                          "text": "D",
+                          "classes": "flex h-full w-full items-center justify-center rounded-full font-semibold",
+                          "rect": {
+                            "x": 105,
+                            "y": 180,
+                            "w": 44,
+                            "h": 44
+                          },
+                          "styles": {
+                            "fontFamily": "Inter",
+                            "fontSize": "17px",
+                            "fontWeight": "600",
+                            "lineHeight": "25px",
+                            "color": "#b5345a",
+                            "background": "#fbe4ea",
+                            "borderRadius": "33554400px"
+                          }
+                        }
+                      ]
+                    },
+                    {
+                      "id": "n33",
+                      "name": "span",
+                      "component": "TeamMate",
+                      "componentPath": [
+                        "RenderErrorBoundary",
+                        "GroupPage",
+                        "GroupsCard",
+                        "TeamMate"
+                      ],
+                      "sourceFile": "src/pages/group/ui/GroupsCard.tsx:124",
+                      "tag": "span",
+                      "kind": "section",
+                      "classes": "absolute -bottom-0.5 -right-0.5 grid h-[1.125rem] w-[1.125rem] place-items-center rounded-full",
+                      "rect": {
+                        "x": 133,
+                        "y": 208,
+                        "w": 18,
+                        "h": 18
+                      },
+                      "styles": {
+                        "background": "#218653",
+                        "borderRadius": "33554400px"
+                      },
+                      "children": [
+                        {
+                          "id": "n32",
+                          "name": "Check",
+                          "component": "Check",
+                          "componentPath": [
+                            "GroupPage",
+                            "GroupsCard",
+                            "TeamMate",
+                            "Check"
+                          ],
+                          "sourceFile": "src/pages/group/ui/GroupsCard.tsx:321",
+                          "tag": "svg",
+                          "kind": "component",
+                          "rect": {
+                            "x": 137,
+                            "y": 211,
+                            "w": 11,
+                            "h": 11
+                          },
+                          "styles": {}
+                        }
+                      ]
+                    },
+                    {
+                      "id": "n34",
+                      "name": "Dilnoza",
+                      "component": "TeamMate",
+                      "componentPath": [
+                        "RenderErrorBoundary",
+                        "GroupPage",
+                        "GroupsCard",
+                        "TeamMate"
+                      ],
+                      "sourceFile": "src/pages/group/ui/GroupsCard.tsx:124",
+                      "tag": "span",
+                      "kind": "text",
+                      "text": "Dilnoza",
+                      "classes": "max-w-full truncate text-micro font-medium text-text-secondary",
+                      "rect": {
+                        "x": 107,
+                        "y": 228,
+                        "w": 39,
+                        "h": 14
+                      },
+                      "styles": {
+                        "fontFamily": "Inter",
+                        "fontSize": "11px",
+                        "fontWeight": "500",
+                        "lineHeight": "14px",
+                        "color": "#132f61c2"
+                      }
+                    }
+                  ]
+                },
+                {
+                  "id": "n41",
+                  "name": "TeamMate",
+                  "component": "TeamMate",
+                  "componentPath": [
+                    "RenderErrorBoundary",
+                    "GroupPage",
+                    "GroupsCard",
+                    "TeamMate"
+                  ],
+                  "sourceFile": "src/pages/group/ui/GroupsCard.tsx:124",
+                  "tag": "div",
+                  "kind": "component",
+                  "classes": "flex w-14 flex-col items-center gap-1",
+                  "rect": {
+                    "x": 167,
+                    "y": 180,
+                    "w": 56,
+                    "h": 62
+                  },
+                  "styles": {
+                    "gap": "4px"
+                  },
+                  "children": [
+                    {
+                      "id": "n37",
+                      "name": "MemberAvatar",
+                      "component": "MemberAvatar",
+                      "componentPath": [
+                        "GroupPage",
+                        "GroupsCard",
+                        "TeamMate",
+                        "MemberAvatar"
+                      ],
+                      "sourceFile": "src/pages/group/ui/GroupsCard.tsx:313",
+                      "tag": "span",
+                      "kind": "component",
+                      "classes": "block shrink-0 rounded-full",
+                      "rect": {
+                        "x": 173,
+                        "y": 180,
+                        "w": 44,
+                        "h": 44
+                      },
+                      "styles": {
+                        "borderRadius": "33554400px"
+                      },
+                      "children": [
+                        {
+                          "id": "n36",
+                          "name": "M",
+                          "component": "MemberAvatar",
+                          "componentPath": [
+                            "GroupPage",
+                            "GroupsCard",
+                            "TeamMate",
+                            "MemberAvatar"
+                          ],
+                          "sourceFile": "src/pages/group/ui/GroupsCard.tsx:313",
+                          "tag": "span",
+                          "kind": "text",
+                          "text": "M",
+                          "classes": "flex h-full w-full items-center justify-center rounded-full font-semibold",
+                          "rect": {
+                            "x": 173,
+                            "y": 180,
+                            "w": 44,
+                            "h": 44
+                          },
+                          "styles": {
+                            "fontFamily": "Inter",
+                            "fontSize": "17px",
+                            "fontWeight": "600",
+                            "lineHeight": "25px",
+                            "color": "#2465bf",
+                            "background": "#e2edfb",
+                            "borderRadius": "33554400px"
+                          }
+                        }
+                      ]
+                    },
+                    {
+                      "id": "n39",
+                      "name": "span",
+                      "component": "TeamMate",
+                      "componentPath": [
+                        "RenderErrorBoundary",
+                        "GroupPage",
+                        "GroupsCard",
+                        "TeamMate"
+                      ],
+                      "sourceFile": "src/pages/group/ui/GroupsCard.tsx:124",
+                      "tag": "span",
+                      "kind": "section",
+                      "classes": "absolute -bottom-0.5 -right-0.5 grid h-[1.125rem] w-[1.125rem] place-items-center rounded-full",
+                      "rect": {
+                        "x": 201,
+                        "y": 208,
+                        "w": 18,
+                        "h": 18
+                      },
+                      "styles": {
+                        "background": "#218653",
+                        "borderRadius": "33554400px"
+                      },
+                      "children": [
+                        {
+                          "id": "n38",
+                          "name": "Check",
+                          "component": "Check",
+                          "componentPath": [
+                            "GroupPage",
+                            "GroupsCard",
+                            "TeamMate",
+                            "Check"
+                          ],
+                          "sourceFile": "src/pages/group/ui/GroupsCard.tsx:321",
+                          "tag": "svg",
+                          "kind": "component",
+                          "rect": {
+                            "x": 205,
+                            "y": 211,
+                            "w": 11,
+                            "h": 11
+                          },
+                          "styles": {}
+                        }
+                      ]
+                    },
+                    {
+                      "id": "n40",
+                      "name": "Madina",
+                      "component": "TeamMate",
+                      "componentPath": [
+                        "RenderErrorBoundary",
+                        "GroupPage",
+                        "GroupsCard",
+                        "TeamMate"
+                      ],
+                      "sourceFile": "src/pages/group/ui/GroupsCard.tsx:124",
+                      "tag": "span",
+                      "kind": "text",
+                      "text": "Madina",
+                      "classes": "max-w-full truncate text-micro font-medium text-text-secondary",
+                      "rect": {
+                        "x": 175,
+                        "y": 228,
+                        "w": 39,
+                        "h": 14
+                      },
+                      "styles": {
+                        "fontFamily": "Inter",
+                        "fontSize": "11px",
+                        "fontWeight": "500",
+                        "lineHeight": "14px",
+                        "color": "#132f61c2"
+                      }
+                    }
+                  ]
+                },
+                {
+                  "id": "n47",
+                  "name": "TeamMate",
+                  "component": "TeamMate",
+                  "componentPath": [
+                    "RenderErrorBoundary",
+                    "GroupPage",
+                    "GroupsCard",
+                    "TeamMate"
+                  ],
+                  "sourceFile": "src/pages/group/ui/GroupsCard.tsx:124",
+                  "tag": "div",
+                  "kind": "component",
+                  "classes": "flex w-14 flex-col items-center gap-1",
+                  "rect": {
+                    "x": 235,
+                    "y": 180,
+                    "w": 56,
+                    "h": 62
+                  },
+                  "styles": {
+                    "gap": "4px"
+                  },
+                  "children": [
+                    {
+                      "id": "n43",
+                      "name": "MemberAvatar",
+                      "component": "MemberAvatar",
+                      "componentPath": [
+                        "GroupPage",
+                        "GroupsCard",
+                        "TeamMate",
+                        "MemberAvatar"
+                      ],
+                      "sourceFile": "src/pages/group/ui/GroupsCard.tsx:313",
+                      "tag": "span",
+                      "kind": "component",
+                      "classes": "block shrink-0 rounded-full",
+                      "rect": {
+                        "x": 241,
+                        "y": 180,
+                        "w": 44,
+                        "h": 44
+                      },
+                      "styles": {
+                        "borderRadius": "33554400px"
+                      },
+                      "children": [
+                        {
+                          "id": "n42",
+                          "name": "G",
+                          "component": "MemberAvatar",
+                          "componentPath": [
+                            "GroupPage",
+                            "GroupsCard",
+                            "TeamMate",
+                            "MemberAvatar"
+                          ],
+                          "sourceFile": "src/pages/group/ui/GroupsCard.tsx:313",
+                          "tag": "span",
+                          "kind": "text",
+                          "text": "G",
+                          "classes": "flex h-full w-full items-center justify-center rounded-full font-semibold",
+                          "rect": {
+                            "x": 241,
+                            "y": 180,
+                            "w": 44,
+                            "h": 44
+                          },
+                          "styles": {
+                            "fontFamily": "Inter",
+                            "fontSize": "17px",
+                            "fontWeight": "600",
+                            "lineHeight": "25px",
+                            "color": "#855c00",
+                            "background": "#fdf1cf",
+                            "borderRadius": "33554400px"
+                          }
+                        }
+                      ]
+                    },
+                    {
+                      "id": "n45",
+                      "name": "span",
+                      "component": "TeamMate",
+                      "componentPath": [
+                        "RenderErrorBoundary",
+                        "GroupPage",
+                        "GroupsCard",
+                        "TeamMate"
+                      ],
+                      "sourceFile": "src/pages/group/ui/GroupsCard.tsx:124",
+                      "tag": "span",
+                      "kind": "section",
+                      "classes": "absolute -bottom-0.5 -right-0.5 grid h-[1.125rem] w-[1.125rem] place-items-center rounded-full",
+                      "rect": {
+                        "x": 269,
+                        "y": 208,
+                        "w": 18,
+                        "h": 18
+                      },
+                      "styles": {
+                        "background": "#218653",
+                        "borderRadius": "33554400px"
+                      },
+                      "children": [
+                        {
+                          "id": "n44",
+                          "name": "Check",
+                          "component": "Check",
+                          "componentPath": [
+                            "GroupPage",
+                            "GroupsCard",
+                            "TeamMate",
+                            "Check"
+                          ],
+                          "sourceFile": "src/pages/group/ui/GroupsCard.tsx:321",
+                          "tag": "svg",
+                          "kind": "component",
+                          "rect": {
+                            "x": 273,
+                            "y": 211,
+                            "w": 11,
+                            "h": 11
+                          },
+                          "styles": {}
+                        }
+                      ]
+                    },
+                    {
+                      "id": "n46",
+                      "name": "Gulnora",
+                      "component": "TeamMate",
+                      "componentPath": [
+                        "RenderErrorBoundary",
+                        "GroupPage",
+                        "GroupsCard",
+                        "TeamMate"
+                      ],
+                      "sourceFile": "src/pages/group/ui/GroupsCard.tsx:124",
+                      "tag": "span",
+                      "kind": "text",
+                      "text": "Gulnora",
+                      "classes": "max-w-full truncate text-micro font-medium text-text-secondary",
+                      "rect": {
+                        "x": 242,
+                        "y": 228,
+                        "w": 42,
+                        "h": 14
+                      },
+                      "styles": {
+                        "fontFamily": "Inter",
+                        "fontSize": "11px",
+                        "fontWeight": "500",
+                        "lineHeight": "14px",
+                        "color": "#132f61c2"
+                      }
+                    }
+                  ]
+                },
+                {
+                  "id": "n51",
+                  "name": "TeamMate",
+                  "component": "TeamMate",
+                  "componentPath": [
+                    "RenderErrorBoundary",
+                    "GroupPage",
+                    "GroupsCard",
+                    "TeamMate"
+                  ],
+                  "sourceFile": "src/pages/group/ui/GroupsCard.tsx:124",
+                  "tag": "div",
+                  "kind": "component",
+                  "classes": "flex w-14 flex-col items-center gap-1",
+                  "rect": {
+                    "x": 303,
+                    "y": 180,
+                    "w": 56,
+                    "h": 62
+                  },
+                  "styles": {
+                    "gap": "4px"
+                  },
+                  "children": [
+                    {
+                      "id": "n49",
+                      "name": "MemberAvatar",
+                      "component": "MemberAvatar",
+                      "componentPath": [
+                        "GroupPage",
+                        "GroupsCard",
+                        "TeamMate",
+                        "MemberAvatar"
+                      ],
+                      "sourceFile": "src/pages/group/ui/GroupsCard.tsx:313",
+                      "tag": "span",
+                      "kind": "component",
+                      "classes": "block shrink-0 rounded-full",
+                      "rect": {
+                        "x": 309,
+                        "y": 180,
+                        "w": 44,
+                        "h": 44
+                      },
+                      "styles": {
+                        "borderRadius": "33554400px"
+                      },
+                      "children": [
+                        {
+                          "id": "n48",
+                          "name": "K",
+                          "component": "MemberAvatar",
+                          "componentPath": [
+                            "GroupPage",
+                            "GroupsCard",
+                            "TeamMate",
+                            "MemberAvatar"
+                          ],
+                          "sourceFile": "src/pages/group/ui/GroupsCard.tsx:313",
+                          "tag": "span",
+                          "kind": "text",
+                          "text": "K",
+                          "classes": "flex h-full w-full items-center justify-center rounded-full font-semibold",
+                          "rect": {
+                            "x": 309,
+                            "y": 180,
+                            "w": 44,
+                            "h": 44
+                          },
+                          "styles": {
+                            "fontFamily": "Inter",
+                            "fontSize": "17px",
+                            "fontWeight": "600",
+                            "lineHeight": "25px",
+                            "color": "#b84f0b",
+                            "background": "#fde6d6",
+                            "borderRadius": "33554400px"
+                          }
+                        }
+                      ]
+                    },
+                    {
+                      "id": "n50",
+                      "name": "Kashfiyotchim",
+                      "component": "TeamMate",
+                      "componentPath": [
+                        "RenderErrorBoundary",
+                        "GroupPage",
+                        "GroupsCard",
+                        "TeamMate"
+                      ],
+                      "sourceFile": "src/pages/group/ui/GroupsCard.tsx:124",
+                      "tag": "span",
+                      "kind": "text",
+                      "text": "Kashfiyotchim",
+                      "classes": "max-w-full truncate text-micro font-medium text-text-secondary",
+                      "rect": {
+                        "x": 303,
+                        "y": 228,
+                        "w": 56,
+                        "h": 14
+                      },
+                      "styles": {
+                        "fontFamily": "Inter",
+                        "fontSize": "11px",
+                        "fontWeight": "500",
+                        "lineHeight": "14px",
+                        "color": "#132f61c2"
+                      }
+                    }
+                  ]
+                },
+                {
+                  "id": "n52",
+                  "name": "Sizning ballaringiz",
+                  "component": "GroupsCard",
+                  "componentPath": [
+                    "DataRoutes2",
+                    "RenderErrorBoundary",
+                    "GroupPage",
+                    "GroupsCard"
+                  ],
+                  "sourceFile": "src/pages/group/ui/GroupPage.tsx:39",
+                  "tag": "p",
+                  "kind": "text",
+                  "text": "Sizning ballaringiz",
+                  "classes": "text-micro font-semibold uppercase tracking-[0.08em] text-text-secondary",
+                  "rect": {
+                    "x": 39,
+                    "y": 262,
+                    "w": 312,
+                    "h": 14
+                  },
+                  "styles": {
+                    "fontFamily": "Inter",
+                    "fontSize": "11px",
+                    "fontWeight": "600",
+                    "lineHeight": "14px",
+                    "color": "#132f61c2"
+                  }
+                },
+                {
+                  "id": "n57",
+                  "name": "MyShare",
+                  "component": "MyShare",
+                  "componentPath": [
+                    "RenderErrorBoundary",
+                    "GroupPage",
+                    "GroupsCard",
+                    "MyShare"
+                  ],
+                  "sourceFile": "src/pages/group/ui/GroupsCard.tsx:142",
+                  "tag": "div",
+                  "kind": "component",
+                  "rect": {
+                    "x": 39,
+                    "y": 281,
+                    "w": 152,
+                    "h": 49
+                  },
+                  "styles": {},
+                  "children": [
+                    {
+                      "id": "n53",
+                      "name": "Bu hafta",
+                      "component": "MyShare",
+                      "componentPath": [
+                        "RenderErrorBoundary",
+                        "GroupPage",
+                        "GroupsCard",
+                        "MyShare"
+                      ],
+                      "sourceFile": "src/pages/group/ui/GroupsCard.tsx:142",
+                      "tag": "p",
+                      "kind": "text",
+                      "text": "Bu hafta",
+                      "classes": "text-micro font-medium text-text-secondary",
+                      "rect": {
+                        "x": 39,
+                        "y": 281,
+                        "w": 152,
+                        "h": 14
+                      },
+                      "styles": {
+                        "fontFamily": "Inter",
+                        "fontSize": "11px",
+                        "fontWeight": "500",
+                        "lineHeight": "14px",
+                        "color": "#132f61c2"
+                      }
+                    },
+                    {
+                      "id": "n55",
+                      "name": "17",
+                      "component": "MyShare",
+                      "componentPath": [
+                        "RenderErrorBoundary",
+                        "GroupPage",
+                        "GroupsCard",
+                        "MyShare"
+                      ],
+                      "sourceFile": "src/pages/group/ui/GroupsCard.tsx:142",
+                      "tag": "p",
+                      "kind": "container",
+                      "text": "17",
+                      "classes": "text-callout font-semibold tabular-nums",
+                      "rect": {
+                        "x": 39,
+                        "y": 295,
+                        "w": 152,
+                        "h": 21
+                      },
+                      "styles": {
+                        "fontFamily": "Inter",
+                        "fontSize": "17px",
+                        "fontWeight": "600",
+                        "lineHeight": "21px",
+                        "color": "#132f61"
+                      },
+                      "children": [
+                        {
+                          "id": "n54",
+                          "name": "ball",
+                          "component": "MyShare",
+                          "componentPath": [
+                            "RenderErrorBoundary",
+                            "GroupPage",
+                            "GroupsCard",
+                            "MyShare"
+                          ],
+                          "sourceFile": "src/pages/group/ui/GroupsCard.tsx:142",
+                          "tag": "span",
+                          "kind": "text",
+                          "text": "ball",
+                          "classes": "text-caption font-medium",
+                          "rect": {
+                            "x": 65,
+                            "y": 298,
+                            "w": 22,
+                            "h": 16
+                          },
+                          "styles": {
+                            "fontFamily": "Inter",
+                            "fontSize": "13px",
+                            "fontWeight": "500",
+                            "lineHeight": "17px",
+                            "color": "#132f61"
+                          }
+                        }
+                      ]
+                    },
+                    {
+                      "id": "n56",
+                      "name": "2 mashg‘ulot",
+                      "component": "MyShare",
+                      "componentPath": [
+                        "RenderErrorBoundary",
+                        "GroupPage",
+                        "GroupsCard",
+                        "MyShare"
+                      ],
+                      "sourceFile": "src/pages/group/ui/GroupsCard.tsx:142",
+                      "tag": "p",
+                      "kind": "text",
+                      "text": "2 mashg‘ulot",
+                      "classes": "text-micro font-medium text-activity",
+                      "rect": {
+                        "x": 39,
+                        "y": 316,
+                        "w": 152,
+                        "h": 14
+                      },
+                      "styles": {
+                        "fontFamily": "Inter",
+                        "fontSize": "11px",
+                        "fontWeight": "500",
+                        "lineHeight": "14px",
+                        "color": "#f47c20"
+                      }
+                    }
+                  ]
+                },
+                {
+                  "id": "n62",
+                  "name": "MyShare",
+                  "component": "MyShare",
+                  "componentPath": [
+                    "RenderErrorBoundary",
+                    "GroupPage",
+                    "GroupsCard",
+                    "MyShare"
+                  ],
+                  "sourceFile": "src/pages/group/ui/GroupsCard.tsx:146",
+                  "tag": "div",
+                  "kind": "component",
+                  "classes": "border-l border-text/10 pl-3",
+                  "rect": {
+                    "x": 199,
+                    "y": 281,
+                    "w": 152,
+                    "h": 49
+                  },
+                  "styles": {
+                    "padding": "0px 0px 0px 12px"
+                  },
+                  "children": [
+                    {
+                      "id": "n58",
+                      "name": "Klub davomida",
+                      "component": "MyShare",
+                      "componentPath": [
+                        "RenderErrorBoundary",
+                        "GroupPage",
+                        "GroupsCard",
+                        "MyShare"
+                      ],
+                      "sourceFile": "src/pages/group/ui/GroupsCard.tsx:146",
+                      "tag": "p",
+                      "kind": "text",
+                      "text": "Klub davomida",
+                      "classes": "text-micro font-medium text-text-secondary",
+                      "rect": {
+                        "x": 212,
+                        "y": 281,
+                        "w": 139,
+                        "h": 14
+                      },
+                      "styles": {
+                        "fontFamily": "Inter",
+                        "fontSize": "11px",
+                        "fontWeight": "500",
+                        "lineHeight": "14px",
+                        "color": "#132f61c2"
+                      }
+                    },
+                    {
+                      "id": "n60",
+                      "name": "92",
+                      "component": "MyShare",
+                      "componentPath": [
+                        "RenderErrorBoundary",
+                        "GroupPage",
+                        "GroupsCard",
+                        "MyShare"
+                      ],
+                      "sourceFile": "src/pages/group/ui/GroupsCard.tsx:146",
+                      "tag": "p",
+                      "kind": "container",
+                      "text": "92",
+                      "classes": "text-callout font-semibold tabular-nums",
+                      "rect": {
+                        "x": 212,
+                        "y": 295,
+                        "w": 139,
+                        "h": 21
+                      },
+                      "styles": {
+                        "fontFamily": "Inter",
+                        "fontSize": "17px",
+                        "fontWeight": "600",
+                        "lineHeight": "21px",
+                        "color": "#132f61"
+                      },
+                      "children": [
+                        {
+                          "id": "n59",
+                          "name": "ball",
+                          "component": "MyShare",
+                          "componentPath": [
+                            "RenderErrorBoundary",
+                            "GroupPage",
+                            "GroupsCard",
+                            "MyShare"
+                          ],
+                          "sourceFile": "src/pages/group/ui/GroupsCard.tsx:146",
+                          "tag": "span",
+                          "kind": "text",
+                          "text": "ball",
+                          "classes": "text-caption font-medium",
+                          "rect": {
+                            "x": 238,
+                            "y": 298,
+                            "w": 22,
+                            "h": 16
+                          },
+                          "styles": {
+                            "fontFamily": "Inter",
+                            "fontSize": "13px",
+                            "fontWeight": "500",
+                            "lineHeight": "17px",
+                            "color": "#132f61"
+                          }
+                        }
+                      ]
+                    },
+                    {
+                      "id": "n61",
+                      "name": "10 mashg‘ulot",
+                      "component": "MyShare",
+                      "componentPath": [
+                        "RenderErrorBoundary",
+                        "GroupPage",
+                        "GroupsCard",
+                        "MyShare"
+                      ],
+                      "sourceFile": "src/pages/group/ui/GroupsCard.tsx:146",
+                      "tag": "p",
+                      "kind": "text",
+                      "text": "10 mashg‘ulot",
+                      "classes": "text-micro font-medium text-activity",
+                      "rect": {
+                        "x": 212,
+                        "y": 316,
+                        "w": 139,
+                        "h": 14
+                      },
+                      "styles": {
+                        "fontFamily": "Inter",
+                        "fontSize": "11px",
+                        "fontWeight": "500",
+                        "lineHeight": "14px",
+                        "color": "#f47c20"
+                      }
+                    }
+                  ]
+                },
+                {
+                  "id": "n63",
+                  "name": "Guruhlar",
+                  "component": "GroupsCard",
+                  "componentPath": [
+                    "DataRoutes2",
+                    "RenderErrorBoundary",
+                    "GroupPage",
+                    "GroupsCard"
+                  ],
+                  "sourceFile": "src/pages/group/ui/GroupPage.tsx:39",
+                  "tag": "h3",
+                  "kind": "text",
+                  "text": "Guruhlar",
+                  "classes": "text-caption font-semibold uppercase tracking-[0.08em] text-text-secondary",
+                  "rect": {
+                    "x": 31,
+                    "y": 352,
+                    "w": 81,
+                    "h": 17
+                  },
+                  "styles": {
+                    "fontFamily": "Inter",
+                    "fontSize": "13px",
+                    "fontWeight": "600",
+                    "lineHeight": "17px",
+                    "color": "#132f61c2"
+                  }
+                },
+                {
+                  "id": "n64",
+                  "name": "haftalik",
+                  "component": "GroupsCard",
+                  "componentPath": [
+                    "DataRoutes2",
+                    "RenderErrorBoundary",
+                    "GroupPage",
+                    "GroupsCard"
+                  ],
+                  "sourceFile": "src/pages/group/ui/GroupPage.tsx:39",
+                  "tag": "span",
+                  "kind": "text",
+                  "text": "haftalik",
+                  "classes": "text-micro font-medium text-text-secondary",
+                  "rect": {
+                    "x": 120,
+                    "y": 354,
+                    "w": 39,
+                    "h": 14
+                  },
+                  "styles": {
+                    "fontFamily": "Inter",
+                    "fontSize": "11px",
+                    "fontWeight": "500",
+                    "lineHeight": "14px",
+                    "color": "#132f61c2"
+                  }
+                },
+                {
+                  "id": "n72",
+                  "name": "CountedChallenges",
+                  "component": "CountedChallenges",
+                  "componentPath": [
+                    "RenderErrorBoundary",
+                    "GroupPage",
+                    "GroupsCard",
+                    "CountedChallenges"
+                  ],
+                  "sourceFile": "src/pages/group/ui/GroupsCard.tsx:166",
+                  "tag": "div",
+                  "kind": "component",
+                  "classes": "px-3.5 pt-2",
+                  "rect": {
+                    "x": 17,
+                    "y": 369,
+                    "w": 356,
+                    "h": 84
+                  },
+                  "styles": {
+                    "padding": "8px 14px 0px 14px"
+                  },
+                  "children": [
+                    {
+                      "id": "n65",
+                      "name": "Guruh ballari shu chellenjlardan yig‘iladi:",
+                      "component": "CountedChallenges",
+                      "componentPath": [
+                        "RenderErrorBoundary",
+                        "GroupPage",
+                        "GroupsCard",
+                        "CountedChallenges"
+                      ],
+                      "sourceFile": "src/pages/group/ui/GroupsCard.tsx:166",
+                      "tag": "p",
+                      "kind": "text",
+                      "text": "Guruh ballari shu chellenjlardan yig‘iladi:",
+                      "classes": "text-micro font-medium text-text-secondary",
+                      "rect": {
+                        "x": 31,
+                        "y": 377,
+                        "w": 328,
+                        "h": 14
+                      },
+                      "styles": {
+                        "fontFamily": "Inter",
+                        "fontSize": "11px",
+                        "fontWeight": "500",
+                        "lineHeight": "14px",
+                        "color": "#132f61c2"
+                      }
+                    },
+                    {
+                      "id": "n68",
+                      "name": "Button · Bolam bilan kitob o’qiyman",
+                      "component": "CountedChallenges",
+                      "componentPath": [
+                        "RenderErrorBoundary",
+                        "GroupPage",
+                        "GroupsCard",
+                        "CountedChallenges"
+                      ],
+                      "sourceFile": "src/pages/group/ui/GroupsCard.tsx:166",
+                      "tag": "button",
+                      "kind": "button",
+                      "text": "Bolam bilan kitob o’qiyman",
+                      "classes": "kk-pressable kk-glass-chip flex items-center gap-1.5 rounded-full py-1 pl-2.5",
+                      "rect": {
+                        "x": 31,
+                        "y": 397,
+                        "w": 214,
+                        "h": 25
+                      },
+                      "styles": {
+                        "fontFamily": "Inter",
+                        "fontSize": "13px",
+                        "fontWeight": "600",
+                        "lineHeight": "17px",
+                        "color": "#132f61",
+                        "borderRadius": "33554400px",
+                        "padding": "4px 6px 4px 10px",
+                        "gap": "6px"
+                      },
+                      "children": [
+                        {
+                          "id": "n66",
+                          "name": "span",
+                          "component": "CountedChallenges",
+                          "componentPath": [
+                            "RenderErrorBoundary",
+                            "GroupPage",
+                            "GroupsCard",
+                            "CountedChallenges"
+                          ],
+                          "sourceFile": "src/pages/group/ui/GroupsCard.tsx:166",
+                          "tag": "span",
+                          "kind": "section",
+                          "classes": "h-1.5 w-1.5 rounded-full bg-activity",
+                          "rect": {
+                            "x": 41,
+                            "y": 406,
+                            "w": 6,
+                            "h": 6
+                          },
+                          "styles": {
+                            "background": "#f47c20",
+                            "borderRadius": "33554400px"
+                          }
+                        },
+                        {
+                          "id": "n67",
+                          "name": "ChevronRight",
+                          "component": "ChevronRight",
+                          "componentPath": [
+                            "GroupPage",
+                            "GroupsCard",
+                            "CountedChallenges",
+                            "ChevronRight"
+                          ],
+                          "sourceFile": "src/pages/group/ui/GroupsCard.tsx:276",
+                          "tag": "svg",
+                          "kind": "component",
+                          "rect": {
+                            "x": 226,
+                            "y": 403,
+                            "w": 13,
+                            "h": 13
+                          },
+                          "styles": {}
+                        }
+                      ]
+                    },
+                    {
+                      "id": "n71",
+                      "name": "Button · Tishlar parvarishi",
+                      "component": "CountedChallenges",
+                      "componentPath": [
+                        "RenderErrorBoundary",
+                        "GroupPage",
+                        "GroupsCard",
+                        "CountedChallenges"
+                      ],
+                      "sourceFile": "src/pages/group/ui/GroupsCard.tsx:166",
+                      "tag": "button",
+                      "kind": "button",
+                      "text": "Tishlar parvarishi",
+                      "classes": "kk-pressable kk-glass-chip flex items-center gap-1.5 rounded-full py-1 pl-2.5",
+                      "rect": {
+                        "x": 31,
+                        "y": 428,
+                        "w": 157,
+                        "h": 25
+                      },
+                      "styles": {
+                        "fontFamily": "Inter",
+                        "fontSize": "13px",
+                        "fontWeight": "600",
+                        "lineHeight": "17px",
+                        "color": "#132f61",
+                        "borderRadius": "33554400px",
+                        "padding": "4px 6px 4px 10px",
+                        "gap": "6px"
+                      },
+                      "children": [
+                        {
+                          "id": "n69",
+                          "name": "span",
+                          "component": "CountedChallenges",
+                          "componentPath": [
+                            "RenderErrorBoundary",
+                            "GroupPage",
+                            "GroupsCard",
+                            "CountedChallenges"
+                          ],
+                          "sourceFile": "src/pages/group/ui/GroupsCard.tsx:166",
+                          "tag": "span",
+                          "kind": "section",
+                          "classes": "h-1.5 w-1.5 rounded-full bg-activity",
+                          "rect": {
+                            "x": 41,
+                            "y": 437,
+                            "w": 6,
+                            "h": 6
+                          },
+                          "styles": {
+                            "background": "#f47c20",
+                            "borderRadius": "33554400px"
+                          }
+                        },
+                        {
+                          "id": "n70",
+                          "name": "ChevronRight",
+                          "component": "ChevronRight",
+                          "componentPath": [
+                            "GroupPage",
+                            "GroupsCard",
+                            "CountedChallenges",
+                            "ChevronRight"
+                          ],
+                          "sourceFile": "src/pages/group/ui/GroupsCard.tsx:276",
+                          "tag": "svg",
+                          "kind": "component",
+                          "rect": {
+                            "x": 169,
+                            "y": 433,
+                            "w": 13,
+                            "h": 13
+                          },
+                          "styles": {}
+                        }
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "id": "n87",
+                  "name": "GroupRow",
+                  "component": "GroupRow",
+                  "componentPath": [
+                    "RenderErrorBoundary",
+                    "GroupPage",
+                    "GroupsCard",
+                    "GroupRow"
+                  ],
+                  "sourceFile": "src/pages/group/ui/GroupsCard.tsx:175",
+                  "tag": "div",
+                  "kind": "component",
+                  "classes": "relative isolate mx-0.5",
+                  "rect": {
+                    "x": 25,
+                    "y": 456,
+                    "w": 340,
+                    "h": 59
+                  },
+                  "styles": {},
+                  "children": [
+                    {
+                      "id": "n86",
+                      "name": "button",
+                      "component": "GroupRow",
+                      "componentPath": [
+                        "RenderErrorBoundary",
+                        "GroupPage",
+                        "GroupsCard",
+                        "GroupRow"
+                      ],
+                      "sourceFile": "src/pages/group/ui/GroupsCard.tsx:175",
+                      "tag": "button",
+                      "kind": "button",
+                      "classes": "kk-pressable relative flex w-full items-center gap-2.5 overflow-hidden rounded-[var(--radius-md)]",
+                      "rect": {
+                        "x": 25,
+                        "y": 456,
+                        "w": 340,
+                        "h": 59
+                      },
+                      "styles": {
+                        "fontFamily": "Inter",
+                        "fontSize": "16px",
+                        "fontWeight": "400",
+                        "lineHeight": "24px",
+                        "color": "#132f61",
+                        "borderRadius": "14px",
+                        "padding": "8px 10px 8px 8px",
+                        "gap": "10px"
+                      },
+                      "children": [
+                        {
+                          "id": "n73",
+                          "name": "MyRowFrost",
+                          "component": "MyRowFrost",
+                          "componentPath": [
+                            "GroupPage",
+                            "GroupsCard",
+                            "GroupRow",
+                            "MyRowFrost"
+                          ],
+                          "sourceFile": "src/pages/group/ui/GroupsCard.tsx:379",
+                          "tag": "span",
+                          "kind": "component",
+                          "classes": "kk-frost",
+                          "rect": {
+                            "x": 25,
+                            "y": 456,
+                            "w": 340,
+                            "h": 59
+                          },
+                          "styles": {
+                            "borderRadius": "14px"
+                          }
+                        },
+                        {
+                          "id": "n74",
+                          "name": "1",
+                          "component": "GroupRow",
+                          "componentPath": [
+                            "RenderErrorBoundary",
+                            "GroupPage",
+                            "GroupsCard",
+                            "GroupRow"
+                          ],
+                          "sourceFile": "src/pages/group/ui/GroupsCard.tsx:175",
+                          "tag": "span",
+                          "kind": "text",
+                          "text": "1",
+                          "classes": "kk-glass-chip relative flex h-6 w-6 shrink-0 items-center justify-center",
+                          "rect": {
+                            "x": 33,
+                            "y": 474,
+                            "w": 24,
+                            "h": 24
+                          },
+                          "styles": {
+                            "fontFamily": "Inter",
+                            "fontSize": "11px",
+                            "fontWeight": "600",
+                            "lineHeight": "14px",
+                            "color": "#132f61",
+                            "background": "#f6b62f80",
+                            "borderRadius": "33554400px"
+                          }
+                        },
+                        {
+                          "id": "n76",
+                          "name": "GroupBadge",
+                          "component": "GroupBadge",
+                          "componentPath": [
+                            "GroupPage",
+                            "GroupsCard",
+                            "GroupRow",
+                            "GroupBadge"
+                          ],
+                          "sourceFile": "src/pages/group/ui/GroupsCard.tsx:394",
+                          "tag": "span",
+                          "kind": "component",
+                          "classes": "relative grid shrink-0 place-items-center rounded-full ring-2 ring-white/80",
+                          "rect": {
+                            "x": 67,
+                            "y": 471,
+                            "w": 30,
+                            "h": 30
+                          },
+                          "styles": {
+                            "borderRadius": "33554400px"
+                          },
+                          "children": [
+                            {
+                              "id": "n75",
+                              "name": "img",
+                              "component": "GroupBadge",
+                              "componentPath": [
+                                "GroupPage",
+                                "GroupsCard",
+                                "GroupRow",
+                                "GroupBadge"
+                              ],
+                              "sourceFile": "src/pages/group/ui/GroupsCard.tsx:394",
+                              "tag": "img",
+                              "kind": "image",
+                              "classes": "drop-shadow-[0_1px_1px_rgba(19,47,97,0.18)]",
+                              "rect": {
+                                "x": 71,
+                                "y": 475,
+                                "w": 22,
+                                "h": 22
+                              },
+                              "styles": {}
+                            }
+                          ]
+                        },
+                        {
+                          "id": "n77",
+                          "name": "· siz",
+                          "component": "GroupRow",
+                          "componentPath": [
+                            "RenderErrorBoundary",
+                            "GroupPage",
+                            "GroupsCard",
+                            "GroupRow"
+                          ],
+                          "sourceFile": "src/pages/group/ui/GroupsCard.tsx:175",
+                          "tag": "span",
+                          "kind": "text",
+                          "text": "· siz",
+                          "classes": "text-caption text-text-secondary",
+                          "rect": {
+                            "x": 164,
+                            "y": 467,
+                            "w": 28,
+                            "h": 16
+                          },
+                          "styles": {
+                            "fontFamily": "Inter",
+                            "fontSize": "13px",
+                            "fontWeight": "500",
+                            "lineHeight": "17px",
+                            "color": "#132f61c2"
+                          }
+                        },
+                        {
+                          "id": "n78",
+                          "name": "K",
+                          "component": "GroupRow",
+                          "componentPath": [
+                            "RenderErrorBoundary",
+                            "GroupPage",
+                            "GroupsCard",
+                            "GroupRow"
+                          ],
+                          "sourceFile": "src/pages/group/ui/GroupsCard.tsx:175",
+                          "tag": "span",
+                          "kind": "text",
+                          "text": "K",
+                          "classes": "grid h-5 w-5 place-items-center rounded-full text-[0.625rem] font-semibold text-white",
+                          "rect": {
+                            "x": 107,
+                            "y": 487,
+                            "w": 20,
+                            "h": 20
+                          },
+                          "styles": {
+                            "fontFamily": "Inter",
+                            "fontSize": "10px",
+                            "fontWeight": "600",
+                            "lineHeight": "15px",
+                            "color": "#ffffff",
+                            "background": "#d9a06b",
+                            "borderRadius": "33554400px"
+                          }
+                        },
+                        {
+                          "id": "n79",
+                          "name": "D",
+                          "component": "GroupRow",
+                          "componentPath": [
+                            "RenderErrorBoundary",
+                            "GroupPage",
+                            "GroupsCard",
+                            "GroupRow"
+                          ],
+                          "sourceFile": "src/pages/group/ui/GroupsCard.tsx:175",
+                          "tag": "span",
+                          "kind": "text",
+                          "text": "D",
+                          "classes": "grid h-5 w-5 place-items-center rounded-full text-[0.625rem] font-semibold text-white",
+                          "rect": {
+                            "x": 125,
+                            "y": 487,
+                            "w": 20,
+                            "h": 20
+                          },
+                          "styles": {
+                            "fontFamily": "Inter",
+                            "fontSize": "10px",
+                            "fontWeight": "600",
+                            "lineHeight": "15px",
+                            "color": "#ffffff",
+                            "background": "#d9a06b",
+                            "borderRadius": "33554400px"
+                          }
+                        },
+                        {
+                          "id": "n80",
+                          "name": "M",
+                          "component": "GroupRow",
+                          "componentPath": [
+                            "RenderErrorBoundary",
+                            "GroupPage",
+                            "GroupsCard",
+                            "GroupRow"
+                          ],
+                          "sourceFile": "src/pages/group/ui/GroupsCard.tsx:175",
+                          "tag": "span",
+                          "kind": "text",
+                          "text": "M",
+                          "classes": "grid h-5 w-5 place-items-center rounded-full text-[0.625rem] font-semibold text-white",
+                          "rect": {
+                            "x": 143,
+                            "y": 487,
+                            "w": 20,
+                            "h": 20
+                          },
+                          "styles": {
+                            "fontFamily": "Inter",
+                            "fontSize": "10px",
+                            "fontWeight": "600",
+                            "lineHeight": "15px",
+                            "color": "#ffffff",
+                            "background": "#d9a06b",
+                            "borderRadius": "33554400px"
+                          }
+                        },
+                        {
+                          "id": "n81",
+                          "name": "G",
+                          "component": "GroupRow",
+                          "componentPath": [
+                            "RenderErrorBoundary",
+                            "GroupPage",
+                            "GroupsCard",
+                            "GroupRow"
+                          ],
+                          "sourceFile": "src/pages/group/ui/GroupsCard.tsx:175",
+                          "tag": "span",
+                          "kind": "text",
+                          "text": "G",
+                          "classes": "grid h-5 w-5 place-items-center rounded-full text-[0.625rem] font-semibold text-white",
+                          "rect": {
+                            "x": 161,
+                            "y": 487,
+                            "w": 20,
+                            "h": 20
+                          },
+                          "styles": {
+                            "fontFamily": "Inter",
+                            "fontSize": "10px",
+                            "fontWeight": "600",
+                            "lineHeight": "15px",
+                            "color": "#ffffff",
+                            "background": "#d9a06b",
+                            "borderRadius": "33554400px"
+                          }
+                        },
+                        {
+                          "id": "n82",
+                          "name": "K",
+                          "component": "GroupRow",
+                          "componentPath": [
+                            "RenderErrorBoundary",
+                            "GroupPage",
+                            "GroupsCard",
+                            "GroupRow"
+                          ],
+                          "sourceFile": "src/pages/group/ui/GroupsCard.tsx:175",
+                          "tag": "span",
+                          "kind": "text",
+                          "text": "K",
+                          "classes": "grid h-5 w-5 place-items-center rounded-full text-[0.625rem] font-semibold text-white",
+                          "rect": {
+                            "x": 179,
+                            "y": 487,
+                            "w": 20,
+                            "h": 20
+                          },
+                          "styles": {
+                            "fontFamily": "Inter",
+                            "fontSize": "10px",
+                            "fontWeight": "600",
+                            "lineHeight": "15px",
+                            "color": "#ffffff",
+                            "background": "#d9a06b",
+                            "borderRadius": "33554400px"
+                          }
+                        },
+                        {
+                          "id": "n83",
+                          "name": "107",
+                          "component": "GroupRow",
+                          "componentPath": [
+                            "RenderErrorBoundary",
+                            "GroupPage",
+                            "GroupsCard",
+                            "GroupRow"
+                          ],
+                          "sourceFile": "src/pages/group/ui/GroupsCard.tsx:175",
+                          "tag": "span",
+                          "kind": "text",
+                          "text": "107",
+                          "classes": "text-body font-semibold tabular-nums",
+                          "rect": {
+                            "x": 305,
+                            "y": 469,
+                            "w": 29,
+                            "h": 21
+                          },
+                          "styles": {
+                            "fontFamily": "Inter",
+                            "fontSize": "15px",
+                            "fontWeight": "600",
+                            "lineHeight": "21px",
+                            "color": "#132f61"
+                          }
+                        },
+                        {
+                          "id": "n84",
+                          "name": "siz: +17",
+                          "component": "GroupRow",
+                          "componentPath": [
+                            "RenderErrorBoundary",
+                            "GroupPage",
+                            "GroupsCard",
+                            "GroupRow"
+                          ],
+                          "sourceFile": "src/pages/group/ui/GroupsCard.tsx:175",
+                          "tag": "span",
+                          "kind": "text",
+                          "text": "siz: +17",
+                          "classes": "text-micro font-medium tabular-nums text-activity",
+                          "rect": {
+                            "x": 291,
+                            "y": 490,
+                            "w": 43,
+                            "h": 14
+                          },
+                          "styles": {
+                            "fontFamily": "Inter",
+                            "fontSize": "11px",
+                            "fontWeight": "500",
+                            "lineHeight": "14px",
+                            "color": "#f47c20"
+                          }
+                        },
+                        {
+                          "id": "n85",
+                          "name": "ArtIcon",
+                          "component": "ArtIcon",
+                          "componentPath": [
+                            "GroupPage",
+                            "GroupsCard",
+                            "GroupRow",
+                            "ArtIcon"
+                          ],
+                          "sourceFile": "src/pages/group/ui/GroupsCard.tsx:441",
+                          "tag": "span",
+                          "kind": "component",
+                          "classes": "block shrink-0 relative transition-transform",
+                          "rect": {
+                            "x": 344,
+                            "y": 480,
+                            "w": 11,
+                            "h": 11
+                          },
+                          "styles": {
+                            "background": "#132f61c2"
+                          }
+                        }
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "id": "n100",
+                  "name": "GroupRow",
+                  "component": "GroupRow",
+                  "componentPath": [
+                    "RenderErrorBoundary",
+                    "GroupPage",
+                    "GroupsCard",
+                    "GroupRow"
+                  ],
+                  "sourceFile": "src/pages/group/ui/GroupsCard.tsx:175",
+                  "tag": "div",
+                  "kind": "component",
+                  "classes": "relative",
+                  "rect": {
+                    "x": 23,
+                    "y": 515,
+                    "w": 344,
+                    "h": 59
+                  },
+                  "styles": {},
+                  "children": [
+                    {
+                      "id": "n99",
+                      "name": "button",
+                      "component": "GroupRow",
+                      "componentPath": [
+                        "RenderErrorBoundary",
+                        "GroupPage",
+                        "GroupsCard",
+                        "GroupRow"
+                      ],
+                      "sourceFile": "src/pages/group/ui/GroupsCard.tsx:175",
+                      "tag": "button",
+                      "kind": "button",
+                      "classes": "kk-pressable relative flex w-full items-center gap-2.5 overflow-hidden rounded-[var(--radius-md)]",
+                      "rect": {
+                        "x": 23,
+                        "y": 515,
+                        "w": 344,
+                        "h": 59
+                      },
+                      "styles": {
+                        "fontFamily": "Inter",
+                        "fontSize": "16px",
+                        "fontWeight": "400",
+                        "lineHeight": "24px",
+                        "color": "#132f61",
+                        "borderRadius": "14px",
+                        "padding": "8px 10px 8px 8px",
+                        "gap": "10px"
+                      },
+                      "children": [
+                        {
+                          "id": "n88",
+                          "name": "2",
+                          "component": "GroupRow",
+                          "componentPath": [
+                            "RenderErrorBoundary",
+                            "GroupPage",
+                            "GroupsCard",
+                            "GroupRow"
+                          ],
+                          "sourceFile": "src/pages/group/ui/GroupsCard.tsx:175",
+                          "tag": "span",
+                          "kind": "text",
+                          "text": "2",
+                          "classes": "kk-glass-chip relative flex h-6 w-6 shrink-0 items-center justify-center",
+                          "rect": {
+                            "x": 31,
+                            "y": 533,
+                            "w": 24,
+                            "h": 24
+                          },
+                          "styles": {
+                            "fontFamily": "Inter",
+                            "fontSize": "11px",
+                            "fontWeight": "600",
+                            "lineHeight": "14px",
+                            "color": "#132f61",
+                            "background": "#6eaae657",
+                            "borderRadius": "33554400px"
+                          }
+                        },
+                        {
+                          "id": "n90",
+                          "name": "GroupBadge",
+                          "component": "GroupBadge",
+                          "componentPath": [
+                            "GroupPage",
+                            "GroupsCard",
+                            "GroupRow",
+                            "GroupBadge"
+                          ],
+                          "sourceFile": "src/pages/group/ui/GroupsCard.tsx:394",
+                          "tag": "span",
+                          "kind": "component",
+                          "classes": "relative grid shrink-0 place-items-center rounded-full ring-2 ring-white/80",
+                          "rect": {
+                            "x": 65,
+                            "y": 530,
+                            "w": 30,
+                            "h": 30
+                          },
+                          "styles": {
+                            "borderRadius": "33554400px"
+                          },
+                          "children": [
+                            {
+                              "id": "n89",
+                              "name": "img",
+                              "component": "GroupBadge",
+                              "componentPath": [
+                                "GroupPage",
+                                "GroupsCard",
+                                "GroupRow",
+                                "GroupBadge"
+                              ],
+                              "sourceFile": "src/pages/group/ui/GroupsCard.tsx:394",
+                              "tag": "img",
+                              "kind": "image",
+                              "classes": "drop-shadow-[0_1px_1px_rgba(19,47,97,0.18)]",
+                              "rect": {
+                                "x": 69,
+                                "y": 534,
+                                "w": 22,
+                                "h": 22
+                              },
+                              "styles": {}
+                            }
+                          ]
+                        },
+                        {
+                          "id": "n91",
+                          "name": "Quyoshcha",
+                          "component": "GroupRow",
+                          "componentPath": [
+                            "RenderErrorBoundary",
+                            "GroupPage",
+                            "GroupsCard",
+                            "GroupRow"
+                          ],
+                          "sourceFile": "src/pages/group/ui/GroupsCard.tsx:175",
+                          "tag": "span",
+                          "kind": "text",
+                          "text": "Quyoshcha",
+                          "classes": "block truncate text-body font-medium",
+                          "rect": {
+                            "x": 105,
+                            "y": 523,
+                            "w": 202,
+                            "h": 21
+                          },
+                          "styles": {
+                            "fontFamily": "Inter",
+                            "fontSize": "15px",
+                            "fontWeight": "500",
+                            "lineHeight": "21px",
+                            "color": "#132f61"
+                          }
+                        },
+                        {
+                          "id": "n92",
+                          "name": "R",
+                          "component": "GroupRow",
+                          "componentPath": [
+                            "RenderErrorBoundary",
+                            "GroupPage",
+                            "GroupsCard",
+                            "GroupRow"
+                          ],
+                          "sourceFile": "src/pages/group/ui/GroupsCard.tsx:175",
+                          "tag": "span",
+                          "kind": "text",
+                          "text": "R",
+                          "classes": "grid h-5 w-5 place-items-center rounded-full text-[0.625rem] font-semibold text-white",
+                          "rect": {
+                            "x": 105,
+                            "y": 546,
+                            "w": 20,
+                            "h": 20
+                          },
+                          "styles": {
+                            "fontFamily": "Inter",
+                            "fontSize": "10px",
+                            "fontWeight": "600",
+                            "lineHeight": "15px",
+                            "color": "#ffffff",
+                            "background": "#f6b62f",
+                            "borderRadius": "33554400px"
+                          }
+                        },
+                        {
+                          "id": "n93",
+                          "name": "M",
+                          "component": "GroupRow",
+                          "componentPath": [
+                            "RenderErrorBoundary",
+                            "GroupPage",
+                            "GroupsCard",
+                            "GroupRow"
+                          ],
+                          "sourceFile": "src/pages/group/ui/GroupsCard.tsx:175",
+                          "tag": "span",
+                          "kind": "text",
+                          "text": "M",
+                          "classes": "grid h-5 w-5 place-items-center rounded-full text-[0.625rem] font-semibold text-white",
+                          "rect": {
+                            "x": 123,
+                            "y": 546,
+                            "w": 20,
+                            "h": 20
+                          },
+                          "styles": {
+                            "fontFamily": "Inter",
+                            "fontSize": "10px",
+                            "fontWeight": "600",
+                            "lineHeight": "15px",
+                            "color": "#ffffff",
+                            "background": "#f6b62f",
+                            "borderRadius": "33554400px"
+                          }
+                        },
+                        {
+                          "id": "n94",
+                          "name": "S",
+                          "component": "GroupRow",
+                          "componentPath": [
+                            "RenderErrorBoundary",
+                            "GroupPage",
+                            "GroupsCard",
+                            "GroupRow"
+                          ],
+                          "sourceFile": "src/pages/group/ui/GroupsCard.tsx:175",
+                          "tag": "span",
+                          "kind": "text",
+                          "text": "S",
+                          "classes": "grid h-5 w-5 place-items-center rounded-full text-[0.625rem] font-semibold text-white",
+                          "rect": {
+                            "x": 141,
+                            "y": 546,
+                            "w": 20,
+                            "h": 20
+                          },
+                          "styles": {
+                            "fontFamily": "Inter",
+                            "fontSize": "10px",
+                            "fontWeight": "600",
+                            "lineHeight": "15px",
+                            "color": "#ffffff",
+                            "background": "#f6b62f",
+                            "borderRadius": "33554400px"
+                          }
+                        },
+                        {
+                          "id": "n95",
+                          "name": "Z",
+                          "component": "GroupRow",
+                          "componentPath": [
+                            "RenderErrorBoundary",
+                            "GroupPage",
+                            "GroupsCard",
+                            "GroupRow"
+                          ],
+                          "sourceFile": "src/pages/group/ui/GroupsCard.tsx:175",
+                          "tag": "span",
+                          "kind": "text",
+                          "text": "Z",
+                          "classes": "grid h-5 w-5 place-items-center rounded-full text-[0.625rem] font-semibold text-white",
+                          "rect": {
+                            "x": 159,
+                            "y": 546,
+                            "w": 20,
+                            "h": 20
+                          },
+                          "styles": {
+                            "fontFamily": "Inter",
+                            "fontSize": "10px",
+                            "fontWeight": "600",
+                            "lineHeight": "15px",
+                            "color": "#ffffff",
+                            "background": "#f6b62f",
+                            "borderRadius": "33554400px"
+                          }
+                        },
+                        {
+                          "id": "n96",
+                          "name": "F",
+                          "component": "GroupRow",
+                          "componentPath": [
+                            "RenderErrorBoundary",
+                            "GroupPage",
+                            "GroupsCard",
+                            "GroupRow"
+                          ],
+                          "sourceFile": "src/pages/group/ui/GroupsCard.tsx:175",
+                          "tag": "span",
+                          "kind": "text",
+                          "text": "F",
+                          "classes": "grid h-5 w-5 place-items-center rounded-full text-[0.625rem] font-semibold text-white",
+                          "rect": {
+                            "x": 177,
+                            "y": 546,
+                            "w": 20,
+                            "h": 20
+                          },
+                          "styles": {
+                            "fontFamily": "Inter",
+                            "fontSize": "10px",
+                            "fontWeight": "600",
+                            "lineHeight": "15px",
+                            "color": "#ffffff",
+                            "background": "#f6b62f",
+                            "borderRadius": "33554400px"
+                          }
+                        },
+                        {
+                          "id": "n97",
+                          "name": "52",
+                          "component": "GroupRow",
+                          "componentPath": [
+                            "RenderErrorBoundary",
+                            "GroupPage",
+                            "GroupsCard",
+                            "GroupRow"
+                          ],
+                          "sourceFile": "src/pages/group/ui/GroupsCard.tsx:175",
+                          "tag": "span",
+                          "kind": "text",
+                          "text": "52",
+                          "classes": "text-body font-semibold tabular-nums",
+                          "rect": {
+                            "x": 317,
+                            "y": 534,
+                            "w": 19,
+                            "h": 21
+                          },
+                          "styles": {
+                            "fontFamily": "Inter",
+                            "fontSize": "15px",
+                            "fontWeight": "600",
+                            "lineHeight": "21px",
+                            "color": "#132f61"
+                          }
+                        },
+                        {
+                          "id": "n98",
+                          "name": "ArtIcon",
+                          "component": "ArtIcon",
+                          "componentPath": [
+                            "GroupPage",
+                            "GroupsCard",
+                            "GroupRow",
+                            "ArtIcon"
+                          ],
+                          "sourceFile": "src/pages/group/ui/GroupsCard.tsx:441",
+                          "tag": "span",
+                          "kind": "component",
+                          "classes": "block shrink-0 relative transition-transform",
+                          "rect": {
+                            "x": 346,
+                            "y": 539,
+                            "w": 11,
+                            "h": 11
+                          },
+                          "styles": {
+                            "background": "#132f61c2"
+                          }
+                        }
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "id": "n112",
+                  "name": "GroupRow",
+                  "component": "GroupRow",
+                  "componentPath": [
+                    "RenderErrorBoundary",
+                    "GroupPage",
+                    "GroupsCard",
+                    "GroupRow"
+                  ],
+                  "sourceFile": "src/pages/group/ui/GroupsCard.tsx:175",
+                  "tag": "div",
+                  "kind": "component",
+                  "classes": "relative",
+                  "rect": {
+                    "x": 23,
+                    "y": 574,
+                    "w": 344,
+                    "h": 59
+                  },
+                  "styles": {},
+                  "children": [
+                    {
+                      "id": "n111",
+                      "name": "button",
+                      "component": "GroupRow",
+                      "componentPath": [
+                        "RenderErrorBoundary",
+                        "GroupPage",
+                        "GroupsCard",
+                        "GroupRow"
+                      ],
+                      "sourceFile": "src/pages/group/ui/GroupsCard.tsx:175",
+                      "tag": "button",
+                      "kind": "button",
+                      "classes": "kk-pressable relative flex w-full items-center gap-2.5 overflow-hidden rounded-[var(--radius-md)]",
+                      "rect": {
+                        "x": 23,
+                        "y": 574,
+                        "w": 344,
+                        "h": 59
+                      },
+                      "styles": {
+                        "fontFamily": "Inter",
+                        "fontSize": "16px",
+                        "fontWeight": "400",
+                        "lineHeight": "24px",
+                        "color": "#132f61",
+                        "borderRadius": "14px",
+                        "padding": "8px 10px 8px 8px",
+                        "gap": "10px"
+                      },
+                      "children": [
+                        {
+                          "id": "n101",
+                          "name": "3",
+                          "component": "GroupRow",
+                          "componentPath": [
+                            "RenderErrorBoundary",
+                            "GroupPage",
+                            "GroupsCard",
+                            "GroupRow"
+                          ],
+                          "sourceFile": "src/pages/group/ui/GroupsCard.tsx:175",
+                          "tag": "span",
+                          "kind": "text",
+                          "text": "3",
+                          "classes": "kk-glass-chip relative flex h-6 w-6 shrink-0 items-center justify-center",
+                          "rect": {
+                            "x": 31,
+                            "y": 592,
+                            "w": 24,
+                            "h": 24
+                          },
+                          "styles": {
+                            "fontFamily": "Inter",
+                            "fontSize": "11px",
+                            "fontWeight": "600",
+                            "lineHeight": "14px",
+                            "color": "#132f61",
+                            "background": "#f4864661",
+                            "borderRadius": "33554400px"
+                          }
+                        },
+                        {
+                          "id": "n103",
+                          "name": "GroupBadge",
+                          "component": "GroupBadge",
+                          "componentPath": [
+                            "GroupPage",
+                            "GroupsCard",
+                            "GroupRow",
+                            "GroupBadge"
+                          ],
+                          "sourceFile": "src/pages/group/ui/GroupsCard.tsx:394",
+                          "tag": "span",
+                          "kind": "component",
+                          "classes": "relative grid shrink-0 place-items-center rounded-full ring-2 ring-white/80",
+                          "rect": {
+                            "x": 65,
+                            "y": 589,
+                            "w": 30,
+                            "h": 30
+                          },
+                          "styles": {
+                            "borderRadius": "33554400px"
+                          },
+                          "children": [
+                            {
+                              "id": "n102",
+                              "name": "img",
+                              "component": "GroupBadge",
+                              "componentPath": [
+                                "GroupPage",
+                                "GroupsCard",
+                                "GroupRow",
+                                "GroupBadge"
+                              ],
+                              "sourceFile": "src/pages/group/ui/GroupsCard.tsx:394",
+                              "tag": "img",
+                              "kind": "image",
+                              "classes": "drop-shadow-[0_1px_1px_rgba(19,47,97,0.18)]",
+                              "rect": {
+                                "x": 69,
+                                "y": 593,
+                                "w": 22,
+                                "h": 22
+                              },
+                              "styles": {}
+                            }
+                          ]
+                        },
+                        {
+                          "id": "n104",
+                          "name": "Lola",
+                          "component": "GroupRow",
+                          "componentPath": [
+                            "RenderErrorBoundary",
+                            "GroupPage",
+                            "GroupsCard",
+                            "GroupRow"
+                          ],
+                          "sourceFile": "src/pages/group/ui/GroupsCard.tsx:175",
+                          "tag": "span",
+                          "kind": "text",
+                          "text": "Lola",
+                          "classes": "block truncate text-body font-medium",
+                          "rect": {
+                            "x": 105,
+                            "y": 582,
+                            "w": 211,
+                            "h": 21
+                          },
+                          "styles": {
+                            "fontFamily": "Inter",
+                            "fontSize": "15px",
+                            "fontWeight": "500",
+                            "lineHeight": "21px",
+                            "color": "#132f61"
+                          }
+                        },
+                        {
+                          "id": "n105",
+                          "name": "T",
+                          "component": "GroupRow",
+                          "componentPath": [
+                            "RenderErrorBoundary",
+                            "GroupPage",
+                            "GroupsCard",
+                            "GroupRow"
+                          ],
+                          "sourceFile": "src/pages/group/ui/GroupsCard.tsx:175",
+                          "tag": "span",
+                          "kind": "text",
+                          "text": "T",
+                          "classes": "grid h-5 w-5 place-items-center rounded-full text-[0.625rem] font-semibold text-white",
+                          "rect": {
+                            "x": 105,
+                            "y": 605,
+                            "w": 20,
+                            "h": 20
+                          },
+                          "styles": {
+                            "fontFamily": "Inter",
+                            "fontSize": "10px",
+                            "fontWeight": "600",
+                            "lineHeight": "15px",
+                            "color": "#ffffff",
+                            "background": "#f19a6e",
+                            "borderRadius": "33554400px"
+                          }
+                        },
+                        {
+                          "id": "n106",
+                          "name": "N",
+                          "component": "GroupRow",
+                          "componentPath": [
+                            "RenderErrorBoundary",
+                            "GroupPage",
+                            "GroupsCard",
+                            "GroupRow"
+                          ],
+                          "sourceFile": "src/pages/group/ui/GroupsCard.tsx:175",
+                          "tag": "span",
+                          "kind": "text",
+                          "text": "N",
+                          "classes": "grid h-5 w-5 place-items-center rounded-full text-[0.625rem] font-semibold text-white",
+                          "rect": {
+                            "x": 123,
+                            "y": 605,
+                            "w": 20,
+                            "h": 20
+                          },
+                          "styles": {
+                            "fontFamily": "Inter",
+                            "fontSize": "10px",
+                            "fontWeight": "600",
+                            "lineHeight": "15px",
+                            "color": "#ffffff",
+                            "background": "#f19a6e",
+                            "borderRadius": "33554400px"
+                          }
+                        },
+                        {
+                          "id": "n107",
+                          "name": "G",
+                          "component": "GroupRow",
+                          "componentPath": [
+                            "RenderErrorBoundary",
+                            "GroupPage",
+                            "GroupsCard",
+                            "GroupRow"
+                          ],
+                          "sourceFile": "src/pages/group/ui/GroupsCard.tsx:175",
+                          "tag": "span",
+                          "kind": "text",
+                          "text": "G",
+                          "classes": "grid h-5 w-5 place-items-center rounded-full text-[0.625rem] font-semibold text-white",
+                          "rect": {
+                            "x": 141,
+                            "y": 605,
+                            "w": 20,
+                            "h": 20
+                          },
+                          "styles": {
+                            "fontFamily": "Inter",
+                            "fontSize": "10px",
+                            "fontWeight": "600",
+                            "lineHeight": "15px",
+                            "color": "#ffffff",
+                            "background": "#f19a6e",
+                            "borderRadius": "33554400px"
+                          }
+                        },
+                        {
+                          "id": "n108",
+                          "name": "S",
+                          "component": "GroupRow",
+                          "componentPath": [
+                            "RenderErrorBoundary",
+                            "GroupPage",
+                            "GroupsCard",
+                            "GroupRow"
+                          ],
+                          "sourceFile": "src/pages/group/ui/GroupsCard.tsx:175",
+                          "tag": "span",
+                          "kind": "text",
+                          "text": "S",
+                          "classes": "grid h-5 w-5 place-items-center rounded-full text-[0.625rem] font-semibold text-white",
+                          "rect": {
+                            "x": 159,
+                            "y": 605,
+                            "w": 20,
+                            "h": 20
+                          },
+                          "styles": {
+                            "fontFamily": "Inter",
+                            "fontSize": "10px",
+                            "fontWeight": "600",
+                            "lineHeight": "15px",
+                            "color": "#ffffff",
+                            "background": "#f19a6e",
+                            "borderRadius": "33554400px"
+                          }
+                        },
+                        {
+                          "id": "n109",
+                          "name": "0",
+                          "component": "GroupRow",
+                          "componentPath": [
+                            "RenderErrorBoundary",
+                            "GroupPage",
+                            "GroupsCard",
+                            "GroupRow"
+                          ],
+                          "sourceFile": "src/pages/group/ui/GroupsCard.tsx:175",
+                          "tag": "span",
+                          "kind": "text",
+                          "text": "0",
+                          "classes": "select-none text-body font-semibold tabular-nums",
+                          "rect": {
+                            "x": 326,
+                            "y": 593,
+                            "w": 10,
+                            "h": 21
+                          },
+                          "styles": {
+                            "fontFamily": "Inter",
+                            "fontSize": "15px",
+                            "fontWeight": "600",
+                            "lineHeight": "21px",
+                            "color": "#132f61"
+                          }
+                        },
+                        {
+                          "id": "n110",
+                          "name": "ArtIcon",
+                          "component": "ArtIcon",
+                          "componentPath": [
+                            "GroupPage",
+                            "GroupsCard",
+                            "GroupRow",
+                            "ArtIcon"
+                          ],
+                          "sourceFile": "src/pages/group/ui/GroupsCard.tsx:441",
+                          "tag": "span",
+                          "kind": "component",
+                          "classes": "block shrink-0 relative transition-transform",
+                          "rect": {
+                            "x": 346,
+                            "y": 598,
+                            "w": 11,
+                            "h": 11
+                          },
+                          "styles": {
+                            "background": "#132f61c2"
+                          }
+                        }
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "id": "n115",
+                  "name": "Together",
+                  "component": "Together",
+                  "componentPath": [
+                    "RenderErrorBoundary",
+                    "GroupPage",
+                    "GroupsCard",
+                    "Together"
+                  ],
+                  "sourceFile": "src/pages/group/ui/GroupsCard.tsx:198",
+                  "tag": "div",
+                  "kind": "component",
+                  "classes": "mx-auto max-w-[19rem] px-3 pb-4 pt-3 text-center",
+                  "rect": {
+                    "x": 43,
+                    "y": 637,
+                    "w": 304,
+                    "h": 105
+                  },
+                  "styles": {
+                    "padding": "12px 12px 16px 12px"
+                  },
+                  "children": [
+                    {
+                      "id": "n113",
+                      "name": "Birga harakat qilish yoqimli. Eng katta yutu",
+                      "component": "Together",
+                      "componentPath": [
+                        "RenderErrorBoundary",
+                        "GroupPage",
+                        "GroupsCard",
+                        "Together"
+                      ],
+                      "sourceFile": "src/pages/group/ui/GroupsCard.tsx:198",
+                      "tag": "p",
+                      "kind": "text",
+                      "text": "Birga harakat qilish yoqimli. Eng katta yutu",
+                      "classes": "text-caption font-normal leading-snug text-text-secondary",
+                      "rect": {
+                        "x": 55,
+                        "y": 649,
+                        "w": 280,
+                        "h": 54
+                      },
+                      "styles": {
+                        "fontFamily": "Inter",
+                        "fontSize": "13px",
+                        "fontWeight": "400",
+                        "lineHeight": "18px",
+                        "color": "#132f61c2"
+                      }
+                    },
+                    {
+                      "id": "n114",
+                      "name": "«Mehr uydan boshlanadi.»",
+                      "component": "Together",
+                      "componentPath": [
+                        "RenderErrorBoundary",
+                        "GroupPage",
+                        "GroupsCard",
+                        "Together"
+                      ],
+                      "sourceFile": "src/pages/group/ui/GroupsCard.tsx:198",
+                      "tag": "p",
+                      "kind": "text",
+                      "text": "«Mehr uydan boshlanadi.»",
+                      "classes": "mt-1.5 text-caption font-medium text-text",
+                      "rect": {
+                        "x": 55,
+                        "y": 709,
+                        "w": 280,
+                        "h": 17
+                      },
+                      "styles": {
+                        "fontFamily": "Inter",
+                        "fontSize": "13px",
+                        "fontWeight": "500",
+                        "lineHeight": "17px",
+                        "color": "#132f61"
+                      }
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "n137",
+          "name": "TabBar",
+          "component": "TabBar",
+          "componentPath": [
+            "DataRoutes2",
+            "RenderErrorBoundary",
+            "TabBar"
+          ],
+          "sourceFile": "src/shared/layouts/base-layout/BaseLayout.tsx:208",
+          "tag": "nav",
+          "kind": "component",
+          "classes": "fixed inset-x-3 z-10 mx-auto max-w-lg",
+          "rect": {
+            "x": 12,
+            "y": 771,
+            "w": 366,
+            "h": 68
+          },
+          "styles": {},
+          "children": [
+            {
+              "id": "n118",
+              "name": "div",
+              "component": "TabBar",
+              "componentPath": [
+                "DataRoutes2",
+                "RenderErrorBoundary",
+                "TabBar"
+              ],
+              "sourceFile": "src/shared/layouts/base-layout/BaseLayout.tsx:208",
+              "tag": "div",
+              "kind": "section",
+              "classes": "kk-glass-bar absolute inset-0 rounded-[var(--radius-xl)]",
+              "rect": {
+                "x": 12,
+                "y": 771,
+                "w": 366,
+                "h": 68
+              },
+              "styles": {
+                "background": "#ffffff42",
+                "borderRadius": "24px"
+              }
+            },
+            {
+              "id": "n119",
+              "name": "Art",
+              "component": "Art",
+              "componentPath": [
+                "RenderErrorBoundary",
+                "TabBar",
+                "Comet",
+                "Art"
+              ],
+              "sourceFile": "src/shared/ui/glass-art/index.tsx:103",
+              "tag": "svg",
+              "kind": "component",
+              "rect": {
+                "x": 8,
+                "y": 775,
+                "w": 36,
+                "h": 36
+              },
+              "styles": {}
+            },
+            {
+              "id": "n120",
+              "name": "Art",
+              "component": "Art",
+              "componentPath": [
+                "RenderErrorBoundary",
+                "TabBar",
+                "RingedPlanet",
+                "Art"
+              ],
+              "sourceFile": "src/shared/ui/glass-art/index.tsx:31",
+              "tag": "svg",
+              "kind": "component",
+              "rect": {
+                "x": 122,
+                "y": 769,
+                "w": 32,
+                "h": 32
+              },
+              "styles": {}
+            },
+            {
+              "id": "n121",
+              "name": "Art",
+              "component": "Art",
+              "componentPath": [
+                "RenderErrorBoundary",
+                "TabBar",
+                "Sparkle",
+                "Art"
+              ],
+              "sourceFile": "src/shared/ui/glass-art/index.tsx:173",
+              "tag": "svg",
+              "kind": "component",
+              "rect": {
+                "x": 144,
+                "y": 819,
+                "w": 8,
+                "h": 8
+              },
+              "styles": {}
+            },
+            {
+              "id": "n122",
+              "name": "Art",
+              "component": "Art",
+              "componentPath": [
+                "RenderErrorBoundary",
+                "TabBar",
+                "CrescentMoon",
+                "Art"
+              ],
+              "sourceFile": "src/shared/ui/glass-art/index.tsx:75",
+              "tag": "svg",
+              "kind": "component",
+              "rect": {
+                "x": 239,
+                "y": 807,
+                "w": 28,
+                "h": 28
+              },
+              "styles": {}
+            },
+            {
+              "id": "n123",
+              "name": "Art",
+              "component": "Art",
+              "componentPath": [
+                "RenderErrorBoundary",
+                "TabBar",
+                "Sparkle",
+                "Art"
+              ],
+              "sourceFile": "src/shared/ui/glass-art/index.tsx:173",
+              "tag": "svg",
+              "kind": "component",
+              "rect": {
+                "x": 265,
+                "y": 783,
+                "w": 8,
+                "h": 8
+              },
+              "styles": {}
+            },
+            {
+              "id": "n124",
+              "name": "Art",
+              "component": "Art",
+              "componentPath": [
+                "RenderErrorBoundary",
+                "TabBar",
+                "DawnSun",
+                "Art"
+              ],
+              "sourceFile": "src/shared/ui/glass-art/index.tsx:138",
+              "tag": "svg",
+              "kind": "component",
+              "rect": {
+                "x": 342,
+                "y": 767,
+                "w": 40,
+                "h": 40
+              },
+              "styles": {}
+            },
+            {
+              "id": "n127",
+              "name": "button",
+              "component": "TabBar",
+              "componentPath": [
+                "DataRoutes2",
+                "RenderErrorBoundary",
+                "TabBar"
+              ],
+              "sourceFile": "src/shared/layouts/base-layout/BaseLayout.tsx:208",
+              "tag": "button",
+              "kind": "button",
+              "classes": "kk-pressable relative flex min-w-0 flex-1 flex-col items-center justify-center",
+              "rect": {
+                "x": 18,
+                "y": 771,
+                "w": 89,
+                "h": 68
+              },
+              "styles": {
+                "fontFamily": "Inter",
+                "fontSize": "16px",
+                "fontWeight": "400",
+                "lineHeight": "24px",
+                "color": "#132f61",
+                "gap": "4px"
+              },
+              "children": [
+                {
+                  "id": "n125",
+                  "name": "DiscoveryTabIcon",
+                  "component": "DiscoveryTabIcon",
+                  "componentPath": [
+                    "DataRoutes2",
+                    "RenderErrorBoundary",
+                    "TabBar",
+                    "DiscoveryTabIcon"
+                  ],
+                  "sourceFile": "src/shared/layouts/base-layout/BaseLayout.tsx:26",
+                  "tag": "svg",
+                  "kind": "component",
+                  "rect": {
+                    "x": 49,
+                    "y": 785,
+                    "w": 26,
+                    "h": 26
+                  },
+                  "styles": {}
+                },
+                {
+                  "id": "n126",
+                  "name": "Kashfiyot",
+                  "component": "TabBar",
+                  "componentPath": [
+                    "DataRoutes2",
+                    "RenderErrorBoundary",
+                    "TabBar"
+                  ],
+                  "sourceFile": "src/shared/layouts/base-layout/BaseLayout.tsx:208",
+                  "tag": "span",
+                  "kind": "text",
+                  "text": "Kashfiyot",
+                  "classes": "text-micro leading-none transition-colors duration-200 font-medium text-text-secondary",
+                  "rect": {
+                    "x": 37,
+                    "y": 815,
+                    "w": 50,
+                    "h": 11
+                  },
+                  "styles": {
+                    "fontFamily": "Inter",
+                    "fontSize": "11px",
+                    "fontWeight": "500",
+                    "lineHeight": "11px",
+                    "color": "#132f61c2"
+                  }
+                }
+              ]
+            },
+            {
+              "id": "n130",
+              "name": "button",
+              "component": "TabBar",
+              "componentPath": [
+                "DataRoutes2",
+                "RenderErrorBoundary",
+                "TabBar"
+              ],
+              "sourceFile": "src/shared/layouts/base-layout/BaseLayout.tsx:208",
+              "tag": "button",
+              "kind": "button",
+              "classes": "kk-pressable relative flex min-w-0 flex-1 flex-col items-center justify-center",
+              "rect": {
+                "x": 107,
+                "y": 771,
+                "w": 89,
+                "h": 68
+              },
+              "styles": {
+                "fontFamily": "Inter",
+                "fontSize": "16px",
+                "fontWeight": "400",
+                "lineHeight": "24px",
+                "color": "#132f61",
+                "gap": "4px"
+              },
+              "children": [
+                {
+                  "id": "n128",
+                  "name": "CertificateTabIcon",
+                  "component": "CertificateTabIcon",
+                  "componentPath": [
+                    "DataRoutes2",
+                    "RenderErrorBoundary",
+                    "TabBar",
+                    "CertificateTabIcon"
+                  ],
+                  "sourceFile": "src/shared/layouts/base-layout/BaseLayout.tsx:33",
+                  "tag": "svg",
+                  "kind": "component",
+                  "rect": {
+                    "x": 138,
+                    "y": 785,
+                    "w": 26,
+                    "h": 26
+                  },
+                  "styles": {}
+                },
+                {
+                  "id": "n129",
+                  "name": "Sertifikat",
+                  "component": "TabBar",
+                  "componentPath": [
+                    "DataRoutes2",
+                    "RenderErrorBoundary",
+                    "TabBar"
+                  ],
+                  "sourceFile": "src/shared/layouts/base-layout/BaseLayout.tsx:208",
+                  "tag": "span",
+                  "kind": "text",
+                  "text": "Sertifikat",
+                  "classes": "text-micro leading-none transition-colors duration-200 font-medium text-text-secondary",
+                  "rect": {
+                    "x": 127,
+                    "y": 815,
+                    "w": 48,
+                    "h": 11
+                  },
+                  "styles": {
+                    "fontFamily": "Inter",
+                    "fontSize": "11px",
+                    "fontWeight": "500",
+                    "lineHeight": "11px",
+                    "color": "#132f61c2"
+                  }
+                }
+              ]
+            },
+            {
+              "id": "n133",
+              "name": "button",
+              "component": "TabBar",
+              "componentPath": [
+                "DataRoutes2",
+                "RenderErrorBoundary",
+                "TabBar"
+              ],
+              "sourceFile": "src/shared/layouts/base-layout/BaseLayout.tsx:208",
+              "tag": "button",
+              "kind": "button",
+              "classes": "kk-pressable relative flex min-w-0 flex-1 flex-col items-center justify-center",
+              "rect": {
+                "x": 195,
+                "y": 771,
+                "w": 89,
+                "h": 68
+              },
+              "styles": {
+                "fontFamily": "Inter",
+                "fontSize": "16px",
+                "fontWeight": "400",
+                "lineHeight": "24px",
+                "color": "#132f61",
+                "gap": "4px"
+              },
+              "children": [
+                {
+                  "id": "n131",
+                  "name": "TeamTabIcon",
+                  "component": "TeamTabIcon",
+                  "componentPath": [
+                    "DataRoutes2",
+                    "RenderErrorBoundary",
+                    "TabBar",
+                    "TeamTabIcon"
+                  ],
+                  "sourceFile": "src/shared/layouts/base-layout/BaseLayout.tsx:39",
+                  "tag": "svg",
+                  "kind": "component",
+                  "rect": {
+                    "x": 226,
+                    "y": 785,
+                    "w": 26,
+                    "h": 26
+                  },
+                  "styles": {}
+                },
+                {
+                  "id": "n132",
+                  "name": "Guruh",
+                  "component": "TabBar",
+                  "componentPath": [
+                    "DataRoutes2",
+                    "RenderErrorBoundary",
+                    "TabBar"
+                  ],
+                  "sourceFile": "src/shared/layouts/base-layout/BaseLayout.tsx:208",
+                  "tag": "span",
+                  "kind": "text",
+                  "text": "Guruh",
+                  "classes": "text-micro leading-none transition-colors duration-200 font-semibold text-accent-dark",
+                  "rect": {
+                    "x": 223,
+                    "y": 815,
+                    "w": 33,
+                    "h": 11
+                  },
+                  "styles": {
+                    "fontFamily": "Inter",
+                    "fontSize": "11px",
+                    "fontWeight": "600",
+                    "lineHeight": "11px",
+                    "color": "#1d4f97"
+                  }
+                }
+              ]
+            },
+            {
+              "id": "n136",
+              "name": "button",
+              "component": "TabBar",
+              "componentPath": [
+                "DataRoutes2",
+                "RenderErrorBoundary",
+                "TabBar"
+              ],
+              "sourceFile": "src/shared/layouts/base-layout/BaseLayout.tsx:208",
+              "tag": "button",
+              "kind": "button",
+              "classes": "kk-pressable relative flex min-w-0 flex-1 flex-col items-center justify-center",
+              "rect": {
+                "x": 284,
+                "y": 771,
+                "w": 89,
+                "h": 68
+              },
+              "styles": {
+                "fontFamily": "Inter",
+                "fontSize": "16px",
+                "fontWeight": "400",
+                "lineHeight": "24px",
+                "color": "#132f61",
+                "gap": "4px"
+              },
+              "children": [
+                {
+                  "id": "n134",
+                  "name": "ProfileTabIcon",
+                  "component": "ProfileTabIcon",
+                  "componentPath": [
+                    "DataRoutes2",
+                    "RenderErrorBoundary",
+                    "TabBar",
+                    "ProfileTabIcon"
+                  ],
+                  "sourceFile": "src/shared/layouts/base-layout/BaseLayout.tsx:44",
+                  "tag": "svg",
+                  "kind": "component",
+                  "rect": {
+                    "x": 315,
+                    "y": 785,
+                    "w": 26,
+                    "h": 26
+                  },
+                  "styles": {}
+                },
+                {
+                  "id": "n135",
+                  "name": "Profil",
+                  "component": "TabBar",
+                  "componentPath": [
+                    "DataRoutes2",
+                    "RenderErrorBoundary",
+                    "TabBar"
+                  ],
+                  "sourceFile": "src/shared/layouts/base-layout/BaseLayout.tsx:208",
+                  "tag": "span",
+                  "kind": "text",
+                  "text": "Profil",
+                  "classes": "text-micro leading-none transition-colors duration-200 font-medium text-text-secondary",
+                  "rect": {
+                    "x": 314,
+                    "y": 815,
+                    "w": 28,
+                    "h": 11
+                  },
+                  "styles": {
+                    "fontFamily": "Inter",
+                    "fontSize": "11px",
+                    "fontWeight": "500",
+                    "lineHeight": "11px",
+                    "color": "#132f61c2"
+                  }
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

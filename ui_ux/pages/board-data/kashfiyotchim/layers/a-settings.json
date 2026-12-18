@@ -1,0 +1,1878 @@
+{
+  "version": 1,
+  "screenId": "a-settings",
+  "width": 390,
+  "height": 1442,
+  "capturedAt": "2026-12-18 05:00",
+  "nodeCount": 69,
+  "nodes": [
+    {
+      "id": "n69",
+      "name": "RenderErrorBoundary",
+      "component": "RenderErrorBoundary",
+      "componentPath": [
+        "DataRoutes2",
+        "RenderErrorBoundary"
+      ],
+      "sourceFile": "src/app/App.tsx:8",
+      "tag": "div",
+      "kind": "component",
+      "classes": "min-h-screen",
+      "rect": {
+        "x": 0,
+        "y": 16,
+        "w": 390,
+        "h": 1442
+      },
+      "styles": {},
+      "children": [
+        {
+          "id": "n52",
+          "name": "Settings",
+          "component": "Settings",
+          "componentPath": [
+            "DataRoutes2",
+            "RenderErrorBoundary",
+            "Settings"
+          ],
+          "sourceFile": "src/shared/layouts/base-layout/BaseLayout.tsx:99",
+          "tag": "main",
+          "kind": "component",
+          "classes": "kk-page",
+          "rect": {
+            "x": 0,
+            "y": 16,
+            "w": 390,
+            "h": 1426
+          },
+          "styles": {
+            "padding": "0px 16px 96px 16px"
+          },
+          "children": [
+            {
+              "id": "n3",
+              "name": "PageHeader",
+              "component": "PageHeader",
+              "componentPath": [
+                "DataRoutes2",
+                "RenderErrorBoundary",
+                "Settings",
+                "PageHeader"
+              ],
+              "sourceFile": "src/pages/settings/ui/Settings.tsx:96",
+              "tag": "header",
+              "kind": "component",
+              "classes": "relative mt-4 text-center",
+              "rect": {
+                "x": 16,
+                "y": 16,
+                "w": 358,
+                "h": 44
+              },
+              "styles": {},
+              "children": [
+                {
+                  "id": "n1",
+                  "name": "Sozlamalar",
+                  "component": "PageHeader",
+                  "componentPath": [
+                    "DataRoutes2",
+                    "RenderErrorBoundary",
+                    "Settings",
+                    "PageHeader"
+                  ],
+                  "sourceFile": "src/pages/settings/ui/Settings.tsx:96",
+                  "tag": "h1",
+                  "kind": "text",
+                  "text": "Sozlamalar",
+                  "classes": "text-xl font-extrabold",
+                  "rect": {
+                    "x": 16,
+                    "y": 16,
+                    "w": 358,
+                    "h": 28
+                  },
+                  "styles": {
+                    "fontFamily": "Inter",
+                    "fontSize": "20px",
+                    "fontWeight": "800",
+                    "lineHeight": "28px",
+                    "color": "#303744"
+                  }
+                },
+                {
+                  "id": "n2",
+                  "name": "Kashfiyotchi · Egasi",
+                  "component": "PageHeader",
+                  "componentPath": [
+                    "DataRoutes2",
+                    "RenderErrorBoundary",
+                    "Settings",
+                    "PageHeader"
+                  ],
+                  "sourceFile": "src/pages/settings/ui/Settings.tsx:96",
+                  "tag": "p",
+                  "kind": "text",
+                  "text": "Kashfiyotchi · Egasi",
+                  "classes": "text-xs text-text-secondary",
+                  "rect": {
+                    "x": 16,
+                    "y": 44,
+                    "w": 358,
+                    "h": 16
+                  },
+                  "styles": {
+                    "fontFamily": "Inter",
+                    "fontSize": "12px",
+                    "fontWeight": "400",
+                    "lineHeight": "16px",
+                    "color": "#687386"
+                  }
+                }
+              ]
+            },
+            {
+              "id": "n20",
+              "name": "PromoCard",
+              "component": "PromoCard",
+              "componentPath": [
+                "DataRoutes2",
+                "RenderErrorBoundary",
+                "Settings",
+                "PromoCard"
+              ],
+              "sourceFile": "src/pages/settings/ui/Settings.tsx:101",
+              "tag": "section",
+              "kind": "component",
+              "classes": "kk-card mt-3 p-4",
+              "rect": {
+                "x": 16,
+                "y": 72,
+                "w": 358,
+                "h": 639
+              },
+              "styles": {
+                "background": "#ffffff",
+                "borderRadius": "18px",
+                "padding": "16px",
+                "border": "1px solid #dce5f0"
+              },
+              "children": [
+                {
+                  "id": "n5",
+                  "name": "span",
+                  "component": "PromoCard",
+                  "componentPath": [
+                    "DataRoutes2",
+                    "RenderErrorBoundary",
+                    "Settings",
+                    "PromoCard"
+                  ],
+                  "sourceFile": "src/pages/settings/ui/Settings.tsx:101",
+                  "tag": "span",
+                  "kind": "section",
+                  "classes": "flex h-10 w-10 shrink-0 items-center justify-center rounded-full bg-accent-soft",
+                  "rect": {
+                    "x": 33,
+                    "y": 89,
+                    "w": 40,
+                    "h": 40
+                  },
+                  "styles": {
+                    "background": "#e4eefc",
+                    "borderRadius": "33554400px"
+                  },
+                  "children": [
+                    {
+                      "id": "n4",
+                      "name": "Megaphone",
+                      "component": "Megaphone",
+                      "componentPath": [
+                        "RenderErrorBoundary",
+                        "Settings",
+                        "PromoCard",
+                        "Megaphone"
+                      ],
+                      "sourceFile": "src/pages/settings/ui/PromoCard.tsx:28",
+                      "tag": "svg",
+                      "kind": "component",
+                      "rect": {
+                        "x": 44,
+                        "y": 100,
+                        "w": 18,
+                        "h": 18
+                      },
+                      "styles": {}
+                    }
+                  ]
+                },
+                {
+                  "id": "n6",
+                  "name": "Klub reklamasi",
+                  "component": "PromoCard",
+                  "componentPath": [
+                    "DataRoutes2",
+                    "RenderErrorBoundary",
+                    "Settings",
+                    "PromoCard"
+                  ],
+                  "sourceFile": "src/pages/settings/ui/Settings.tsx:101",
+                  "tag": "h2",
+                  "kind": "text",
+                  "text": "Klub reklamasi",
+                  "classes": "text-sm font-extrabold",
+                  "rect": {
+                    "x": 85,
+                    "y": 89,
+                    "w": 272,
+                    "h": 20
+                  },
+                  "styles": {
+                    "fontFamily": "Inter",
+                    "fontSize": "14px",
+                    "fontWeight": "800",
+                    "lineHeight": "20px",
+                    "color": "#303744"
+                  }
+                },
+                {
+                  "id": "n7",
+                  "name": "Klub haqida tayyor xabar: bot uni sizga yubo",
+                  "component": "PromoCard",
+                  "componentPath": [
+                    "DataRoutes2",
+                    "RenderErrorBoundary",
+                    "Settings",
+                    "PromoCard"
+                  ],
+                  "sourceFile": "src/pages/settings/ui/Settings.tsx:101",
+                  "tag": "p",
+                  "kind": "text",
+                  "text": "Klub haqida tayyor xabar: bot uni sizga yubo",
+                  "classes": "mt-0.5 text-xs text-text-secondary",
+                  "rect": {
+                    "x": 85,
+                    "y": 111,
+                    "w": 272,
+                    "h": 64
+                  },
+                  "styles": {
+                    "fontFamily": "Inter",
+                    "fontSize": "12px",
+                    "fontWeight": "400",
+                    "lineHeight": "16px",
+                    "color": "#687386"
+                  }
+                },
+                {
+                  "id": "n17",
+                  "name": "div",
+                  "component": "PromoCard",
+                  "componentPath": [
+                    "DataRoutes2",
+                    "RenderErrorBoundary",
+                    "Settings",
+                    "PromoCard"
+                  ],
+                  "sourceFile": "src/pages/settings/ui/Settings.tsx:101",
+                  "tag": "div",
+                  "kind": "section",
+                  "classes": "rounded-[var(--radius-md)] bg-[#e6ebee] p-2.5",
+                  "rect": {
+                    "x": 33,
+                    "y": 187,
+                    "w": 324,
+                    "h": 451
+                  },
+                  "styles": {
+                    "background": "#e6ebee",
+                    "borderRadius": "14px",
+                    "padding": "10px"
+                  },
+                  "children": [
+                    {
+                      "id": "n15",
+                      "name": "div",
+                      "component": "PromoCard",
+                      "componentPath": [
+                        "DataRoutes2",
+                        "RenderErrorBoundary",
+                        "Settings",
+                        "PromoCard"
+                      ],
+                      "sourceFile": "src/pages/settings/ui/Settings.tsx:101",
+                      "tag": "div",
+                      "kind": "section",
+                      "classes": "flex flex-col gap-2 rounded-2xl rounded-bl-md bg-white px-3 py-2.5",
+                      "rect": {
+                        "x": 43,
+                        "y": 197,
+                        "w": 304,
+                        "h": 392
+                      },
+                      "styles": {
+                        "background": "#ffffff",
+                        "borderRadius": "16px",
+                        "padding": "10px 12px",
+                        "gap": "8px"
+                      },
+                      "children": [
+                        {
+                          "id": "n8",
+                          "name": "Kashfiyotchim Klubi 🌙",
+                          "component": "PromoCard",
+                          "componentPath": [
+                            "DataRoutes2",
+                            "RenderErrorBoundary",
+                            "Settings",
+                            "PromoCard"
+                          ],
+                          "sourceFile": "src/pages/settings/ui/Settings.tsx:101",
+                          "tag": "p",
+                          "kind": "text",
+                          "text": "Kashfiyotchim Klubi 🌙",
+                          "classes": "font-bold",
+                          "rect": {
+                            "x": 55,
+                            "y": 207,
+                            "w": 280,
+                            "h": 18
+                          },
+                          "styles": {
+                            "fontFamily": "Inter",
+                            "fontSize": "13px",
+                            "fontWeight": "700",
+                            "lineHeight": "18px",
+                            "color": "#0f1419"
+                          }
+                        },
+                        {
+                          "id": "n9",
+                          "name": "Farzandi bilan har kuni birga o‘ynab, o‘rgan",
+                          "component": "PromoCard",
+                          "componentPath": [
+                            "DataRoutes2",
+                            "RenderErrorBoundary",
+                            "Settings",
+                            "PromoCard"
+                          ],
+                          "sourceFile": "src/pages/settings/ui/Settings.tsx:101",
+                          "tag": "p",
+                          "kind": "text",
+                          "text": "Farzandi bilan har kuni birga o‘ynab, o‘rgan",
+                          "rect": {
+                            "x": 55,
+                            "y": 225,
+                            "w": 280,
+                            "h": 36
+                          },
+                          "styles": {
+                            "fontFamily": "Inter",
+                            "fontSize": "13px",
+                            "fontWeight": "400",
+                            "lineHeight": "18px",
+                            "color": "#0f1419"
+                          }
+                        },
+                        {
+                          "id": "n10",
+                          "name": "Qanday o‘tadi?",
+                          "component": "PromoCard",
+                          "componentPath": [
+                            "DataRoutes2",
+                            "RenderErrorBoundary",
+                            "Settings",
+                            "PromoCard"
+                          ],
+                          "sourceFile": "src/pages/settings/ui/Settings.tsx:101",
+                          "tag": "p",
+                          "kind": "text",
+                          "text": "Qanday o‘tadi?",
+                          "classes": "font-bold",
+                          "rect": {
+                            "x": 55,
+                            "y": 269,
+                            "w": 280,
+                            "h": 18
+                          },
+                          "styles": {
+                            "fontFamily": "Inter",
+                            "fontSize": "13px",
+                            "fontWeight": "700",
+                            "lineHeight": "18px",
+                            "color": "#0f1419"
+                          }
+                        },
+                        {
+                          "id": "n11",
+                          "name": "Nima o‘zgaradi?",
+                          "component": "PromoCard",
+                          "componentPath": [
+                            "DataRoutes2",
+                            "RenderErrorBoundary",
+                            "Settings",
+                            "PromoCard"
+                          ],
+                          "sourceFile": "src/pages/settings/ui/Settings.tsx:101",
+                          "tag": "p",
+                          "kind": "text",
+                          "text": "Nima o‘zgaradi?",
+                          "classes": "font-bold",
+                          "rect": {
+                            "x": 55,
+                            "y": 366,
+                            "w": 280,
+                            "h": 18
+                          },
+                          "styles": {
+                            "fontFamily": "Inter",
+                            "fontSize": "13px",
+                            "fontWeight": "700",
+                            "lineHeight": "18px",
+                            "color": "#0f1419"
+                          }
+                        },
+                        {
+                          "id": "n12",
+                          "name": "kunlik hikoyalar, chellenjlar, sertifikatlar",
+                          "component": "PromoCard",
+                          "componentPath": [
+                            "DataRoutes2",
+                            "RenderErrorBoundary",
+                            "Settings",
+                            "PromoCard"
+                          ],
+                          "sourceFile": "src/pages/settings/ui/Settings.tsx:101",
+                          "tag": "p",
+                          "kind": "text",
+                          "text": "kunlik hikoyalar, chellenjlar, sertifikatlar",
+                          "rect": {
+                            "x": 55,
+                            "y": 481,
+                            "w": 280,
+                            "h": 54
+                          },
+                          "styles": {
+                            "fontFamily": "Inter",
+                            "fontSize": "13px",
+                            "fontWeight": "400",
+                            "lineHeight": "18px",
+                            "color": "#0f1419"
+                          }
+                        },
+                        {
+                          "id": "n14",
+                          "name": "Klub asoschisi — ()",
+                          "component": "PromoCard",
+                          "componentPath": [
+                            "DataRoutes2",
+                            "RenderErrorBoundary",
+                            "Settings",
+                            "PromoCard"
+                          ],
+                          "sourceFile": "src/pages/settings/ui/Settings.tsx:101",
+                          "tag": "p",
+                          "kind": "container",
+                          "text": "Klub asoschisi — ()",
+                          "rect": {
+                            "x": 55,
+                            "y": 543,
+                            "w": 280,
+                            "h": 36
+                          },
+                          "styles": {
+                            "fontFamily": "Inter",
+                            "fontSize": "13px",
+                            "fontWeight": "400",
+                            "lineHeight": "18px",
+                            "color": "#0f1419"
+                          },
+                          "children": [
+                            {
+                              "id": "n13",
+                              "name": "@GuzalMoonblog",
+                              "component": "PromoCard",
+                              "componentPath": [
+                                "DataRoutes2",
+                                "RenderErrorBoundary",
+                                "Settings",
+                                "PromoCard"
+                              ],
+                              "sourceFile": "src/pages/settings/ui/Settings.tsx:101",
+                              "tag": "span",
+                              "kind": "text",
+                              "text": "@GuzalMoonblog",
+                              "classes": "text-[#2481cc]",
+                              "rect": {
+                                "x": 60,
+                                "y": 561,
+                                "w": 109,
+                                "h": 16
+                              },
+                              "styles": {
+                                "fontFamily": "Inter",
+                                "fontSize": "13px",
+                                "fontWeight": "400",
+                                "lineHeight": "18px",
+                                "color": "#2481cc"
+                              }
+                            }
+                          ]
+                        }
+                      ]
+                    },
+                    {
+                      "id": "n16",
+                      "name": "Kashfiyotchim Klubi",
+                      "component": "PromoCard",
+                      "componentPath": [
+                        "DataRoutes2",
+                        "RenderErrorBoundary",
+                        "Settings",
+                        "PromoCard"
+                      ],
+                      "sourceFile": "src/pages/settings/ui/Settings.tsx:101",
+                      "tag": "span",
+                      "kind": "text",
+                      "text": "Kashfiyotchim Klubi",
+                      "classes": "mt-1 block rounded-lg bg-white/70 py-2 text-center text-[0.8125rem] font-semibold",
+                      "rect": {
+                        "x": 43,
+                        "y": 593,
+                        "w": 304,
+                        "h": 36
+                      },
+                      "styles": {
+                        "fontFamily": "Inter",
+                        "fontSize": "13px",
+                        "fontWeight": "600",
+                        "lineHeight": "20px",
+                        "color": "#2481cc",
+                        "borderRadius": "18px",
+                        "padding": "8px 0px"
+                      }
+                    }
+                  ]
+                },
+                {
+                  "id": "n19",
+                  "name": "Button · Menga yuborish",
+                  "component": "PromoCard",
+                  "componentPath": [
+                    "DataRoutes2",
+                    "RenderErrorBoundary",
+                    "Settings",
+                    "PromoCard"
+                  ],
+                  "sourceFile": "src/pages/settings/ui/Settings.tsx:101",
+                  "tag": "button",
+                  "kind": "button",
+                  "text": "Menga yuborish",
+                  "classes": "mt-3 flex w-full items-center justify-center gap-2 rounded-[var(--radius-md)] bg-accent",
+                  "rect": {
+                    "x": 33,
+                    "y": 650,
+                    "w": 324,
+                    "h": 44
+                  },
+                  "styles": {
+                    "fontFamily": "Inter",
+                    "fontSize": "14px",
+                    "fontWeight": "700",
+                    "lineHeight": "20px",
+                    "color": "#ffffff",
+                    "background": "#3478d4",
+                    "borderRadius": "14px",
+                    "padding": "12px 16px",
+                    "gap": "8px"
+                  },
+                  "children": [
+                    {
+                      "id": "n18",
+                      "name": "Send",
+                      "component": "Send",
+                      "componentPath": [
+                        "RenderErrorBoundary",
+                        "Settings",
+                        "PromoCard",
+                        "Send"
+                      ],
+                      "sourceFile": "src/pages/settings/ui/PromoCard.tsx:85",
+                      "tag": "svg",
+                      "kind": "component",
+                      "rect": {
+                        "x": 128,
+                        "y": 665,
+                        "w": 15,
+                        "h": 15
+                      },
+                      "styles": {}
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "n42",
+              "name": "section",
+              "component": "Settings",
+              "componentPath": [
+                "DataRoutes2",
+                "RenderErrorBoundary",
+                "Settings"
+              ],
+              "sourceFile": "src/shared/layouts/base-layout/BaseLayout.tsx:99",
+              "tag": "section",
+              "kind": "section",
+              "classes": "kk-card mt-3 p-4",
+              "rect": {
+                "x": 16,
+                "y": 723,
+                "w": 358,
+                "h": 488
+              },
+              "styles": {
+                "background": "#ffffff",
+                "borderRadius": "18px",
+                "padding": "16px",
+                "border": "1px solid #dce5f0"
+              },
+              "children": [
+                {
+                  "id": "n24",
+                  "name": "SectionHeader",
+                  "component": "SectionHeader",
+                  "componentPath": [
+                    "DataRoutes2",
+                    "RenderErrorBoundary",
+                    "Settings",
+                    "SectionHeader"
+                  ],
+                  "sourceFile": "src/pages/settings/ui/Settings.tsx:104",
+                  "tag": "div",
+                  "kind": "component",
+                  "classes": "mb-2 flex items-center justify-between gap-2",
+                  "rect": {
+                    "x": 33,
+                    "y": 740,
+                    "w": 324,
+                    "h": 20
+                  },
+                  "styles": {
+                    "gap": "8px"
+                  },
+                  "children": [
+                    {
+                      "id": "n21",
+                      "name": "Telegram integratsiyasi",
+                      "component": "SectionHeader",
+                      "componentPath": [
+                        "DataRoutes2",
+                        "RenderErrorBoundary",
+                        "Settings",
+                        "SectionHeader"
+                      ],
+                      "sourceFile": "src/pages/settings/ui/Settings.tsx:104",
+                      "tag": "h2",
+                      "kind": "text",
+                      "text": "Telegram integratsiyasi",
+                      "classes": "text-sm font-extrabold",
+                      "rect": {
+                        "x": 33,
+                        "y": 740,
+                        "w": 163,
+                        "h": 20
+                      },
+                      "styles": {
+                        "fontFamily": "Inter",
+                        "fontSize": "14px",
+                        "fontWeight": "800",
+                        "lineHeight": "20px",
+                        "color": "#303744"
+                      }
+                    },
+                    {
+                      "id": "n23",
+                      "name": "Button · Tekshirish",
+                      "component": "SectionHeader",
+                      "componentPath": [
+                        "DataRoutes2",
+                        "RenderErrorBoundary",
+                        "Settings",
+                        "SectionHeader"
+                      ],
+                      "sourceFile": "src/pages/settings/ui/Settings.tsx:104",
+                      "tag": "button",
+                      "kind": "button",
+                      "text": "Tekshirish",
+                      "classes": "inline-flex items-center gap-1 text-xs font-semibold text-accent disabled:opacity-50",
+                      "rect": {
+                        "x": 280,
+                        "y": 742,
+                        "w": 77,
+                        "h": 16
+                      },
+                      "styles": {
+                        "fontFamily": "Inter",
+                        "fontSize": "12px",
+                        "fontWeight": "600",
+                        "lineHeight": "16px",
+                        "color": "#3478d4",
+                        "gap": "4px"
+                      },
+                      "children": [
+                        {
+                          "id": "n22",
+                          "name": "RefreshCw",
+                          "component": "RefreshCw",
+                          "componentPath": [
+                            "RenderErrorBoundary",
+                            "Settings",
+                            "SectionHeader",
+                            "RefreshCw"
+                          ],
+                          "sourceFile": "src/pages/settings/ui/Settings.tsx:114",
+                          "tag": "svg",
+                          "kind": "component",
+                          "rect": {
+                            "x": 280,
+                            "y": 744,
+                            "w": 13,
+                            "h": 13
+                          },
+                          "styles": {}
+                        }
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "id": "n28",
+                  "name": "div",
+                  "component": "Settings",
+                  "componentPath": [
+                    "DataRoutes2",
+                    "RenderErrorBoundary",
+                    "Settings"
+                  ],
+                  "sourceFile": "src/shared/layouts/base-layout/BaseLayout.tsx:99",
+                  "tag": "div",
+                  "kind": "section",
+                  "classes": "mb-3 flex items-center gap-2 rounded-[var(--radius-md)] p-3 bg-success-soft",
+                  "rect": {
+                    "x": 33,
+                    "y": 768,
+                    "w": 324,
+                    "h": 60
+                  },
+                  "styles": {
+                    "background": "#e3f3ea",
+                    "borderRadius": "14px",
+                    "padding": "12px",
+                    "gap": "8px"
+                  },
+                  "children": [
+                    {
+                      "id": "n25",
+                      "name": "CircleCheck",
+                      "component": "CircleCheck",
+                      "componentPath": [
+                        "DataRoutes2",
+                        "RenderErrorBoundary",
+                        "Settings",
+                        "CircleCheck"
+                      ],
+                      "sourceFile": "src/pages/settings/ui/Settings.tsx:128",
+                      "tag": "svg",
+                      "kind": "component",
+                      "rect": {
+                        "x": 45,
+                        "y": 790,
+                        "w": 16,
+                        "h": 16
+                      },
+                      "styles": {}
+                    },
+                    {
+                      "id": "n26",
+                      "name": "Bot guruhga ulangan",
+                      "component": "Settings",
+                      "componentPath": [
+                        "DataRoutes2",
+                        "RenderErrorBoundary",
+                        "Settings"
+                      ],
+                      "sourceFile": "src/shared/layouts/base-layout/BaseLayout.tsx:99",
+                      "tag": "p",
+                      "kind": "text",
+                      "text": "Bot guruhga ulangan",
+                      "classes": "text-sm font-bold",
+                      "rect": {
+                        "x": 69,
+                        "y": 780,
+                        "w": 268,
+                        "h": 20
+                      },
+                      "styles": {
+                        "fontFamily": "Inter",
+                        "fontSize": "14px",
+                        "fontWeight": "700",
+                        "lineHeight": "20px",
+                        "color": "#303744"
+                      }
+                    },
+                    {
+                      "id": "n27",
+                      "name": "KashfiyotchimKlubTestGroup · 21.11.2026 22:4",
+                      "component": "Settings",
+                      "componentPath": [
+                        "DataRoutes2",
+                        "RenderErrorBoundary",
+                        "Settings"
+                      ],
+                      "sourceFile": "src/shared/layouts/base-layout/BaseLayout.tsx:99",
+                      "tag": "p",
+                      "kind": "text",
+                      "text": "KashfiyotchimKlubTestGroup · 21.11.2026 22:4",
+                      "classes": "truncate text-xs text-text-secondary",
+                      "rect": {
+                        "x": 69,
+                        "y": 800,
+                        "w": 268,
+                        "h": 16
+                      },
+                      "styles": {
+                        "fontFamily": "Inter",
+                        "fontSize": "12px",
+                        "fontWeight": "400",
+                        "lineHeight": "16px",
+                        "color": "#687386"
+                      }
+                    }
+                  ]
+                },
+                {
+                  "id": "n32",
+                  "name": "Field",
+                  "component": "Field",
+                  "componentPath": [
+                    "DataRoutes2",
+                    "RenderErrorBoundary",
+                    "Settings",
+                    "Field"
+                  ],
+                  "sourceFile": "src/pages/settings/ui/Settings.tsx:152",
+                  "tag": "label",
+                  "kind": "component",
+                  "classes": "flex flex-col gap-1.5",
+                  "rect": {
+                    "x": 33,
+                    "y": 840,
+                    "w": 324,
+                    "h": 86
+                  },
+                  "styles": {
+                    "gap": "6px"
+                  },
+                  "children": [
+                    {
+                      "id": "n29",
+                      "name": "Bot",
+                      "component": "Field",
+                      "componentPath": [
+                        "DataRoutes2",
+                        "RenderErrorBoundary",
+                        "Settings",
+                        "Field"
+                      ],
+                      "sourceFile": "src/pages/settings/ui/Settings.tsx:152",
+                      "tag": "span",
+                      "kind": "text",
+                      "text": "Bot",
+                      "classes": "kk-label",
+                      "rect": {
+                        "x": 33,
+                        "y": 840,
+                        "w": 324,
+                        "h": 16
+                      },
+                      "styles": {
+                        "fontFamily": "Inter",
+                        "fontSize": "12px",
+                        "fontWeight": "600",
+                        "lineHeight": "16px",
+                        "color": "#687386"
+                      }
+                    },
+                    {
+                      "id": "n30",
+                      "name": "input",
+                      "component": "Field",
+                      "componentPath": [
+                        "DataRoutes2",
+                        "RenderErrorBoundary",
+                        "Settings",
+                        "Field"
+                      ],
+                      "sourceFile": "src/pages/settings/ui/Settings.tsx:152",
+                      "tag": "input",
+                      "kind": "input",
+                      "classes": "w-full rounded-[var(--radius-md)] border border-border bg-surface px-3 py-2.5 text-sm",
+                      "rect": {
+                        "x": 33,
+                        "y": 862,
+                        "w": 324,
+                        "h": 42
+                      },
+                      "styles": {
+                        "background": "#ffffff",
+                        "borderRadius": "14px",
+                        "padding": "10px 12px",
+                        "border": "1px solid #dce5f0"
+                      }
+                    },
+                    {
+                      "id": "n31",
+                      "name": "Ikkala Mini App ham shu bot orqali ishlaydi",
+                      "component": "Field",
+                      "componentPath": [
+                        "DataRoutes2",
+                        "RenderErrorBoundary",
+                        "Settings",
+                        "Field"
+                      ],
+                      "sourceFile": "src/pages/settings/ui/Settings.tsx:152",
+                      "tag": "span",
+                      "kind": "text",
+                      "text": "Ikkala Mini App ham shu bot orqali ishlaydi",
+                      "classes": "text-xs text-text-secondary",
+                      "rect": {
+                        "x": 33,
+                        "y": 910,
+                        "w": 324,
+                        "h": 16
+                      },
+                      "styles": {
+                        "fontFamily": "Inter",
+                        "fontSize": "12px",
+                        "fontWeight": "400",
+                        "lineHeight": "16px",
+                        "color": "#687386"
+                      }
+                    }
+                  ]
+                },
+                {
+                  "id": "n36",
+                  "name": "Field",
+                  "component": "Field",
+                  "componentPath": [
+                    "DataRoutes2",
+                    "RenderErrorBoundary",
+                    "Settings",
+                    "Field"
+                  ],
+                  "sourceFile": "src/pages/settings/ui/Settings.tsx:164",
+                  "tag": "label",
+                  "kind": "component",
+                  "classes": "flex flex-col gap-1.5",
+                  "rect": {
+                    "x": 33,
+                    "y": 938,
+                    "w": 324,
+                    "h": 102
+                  },
+                  "styles": {
+                    "gap": "6px"
+                  },
+                  "children": [
+                    {
+                      "id": "n33",
+                      "name": "Guruh chat ID",
+                      "component": "Field",
+                      "componentPath": [
+                        "DataRoutes2",
+                        "RenderErrorBoundary",
+                        "Settings",
+                        "Field"
+                      ],
+                      "sourceFile": "src/pages/settings/ui/Settings.tsx:164",
+                      "tag": "span",
+                      "kind": "text",
+                      "text": "Guruh chat ID",
+                      "classes": "kk-label",
+                      "rect": {
+                        "x": 33,
+                        "y": 938,
+                        "w": 324,
+                        "h": 16
+                      },
+                      "styles": {
+                        "fontFamily": "Inter",
+                        "fontSize": "12px",
+                        "fontWeight": "600",
+                        "lineHeight": "16px",
+                        "color": "#687386"
+                      }
+                    },
+                    {
+                      "id": "n34",
+                      "name": "input",
+                      "component": "Field",
+                      "componentPath": [
+                        "DataRoutes2",
+                        "RenderErrorBoundary",
+                        "Settings",
+                        "Field"
+                      ],
+                      "sourceFile": "src/pages/settings/ui/Settings.tsx:164",
+                      "tag": "input",
+                      "kind": "input",
+                      "classes": "w-full rounded-[var(--radius-md)] border border-border bg-surface px-3 py-2.5 text-sm",
+                      "rect": {
+                        "x": 33,
+                        "y": 960,
+                        "w": 324,
+                        "h": 42
+                      },
+                      "styles": {
+                        "background": "#ffffff",
+                        "borderRadius": "14px",
+                        "padding": "10px 12px",
+                        "border": "1px solid #dce5f0"
+                      }
+                    },
+                    {
+                      "id": "n35",
+                      "name": "Masalan: -1002233200536. /b buyrug'i faqat s",
+                      "component": "Field",
+                      "componentPath": [
+                        "DataRoutes2",
+                        "RenderErrorBoundary",
+                        "Settings",
+                        "Field"
+                      ],
+                      "sourceFile": "src/pages/settings/ui/Settings.tsx:164",
+                      "tag": "span",
+                      "kind": "text",
+                      "text": "Masalan: -1002233200536. /b buyrug'i faqat s",
+                      "classes": "text-xs text-text-secondary",
+                      "rect": {
+                        "x": 33,
+                        "y": 1008,
+                        "w": 324,
+                        "h": 32
+                      },
+                      "styles": {
+                        "fontFamily": "Inter",
+                        "fontSize": "12px",
+                        "fontWeight": "400",
+                        "lineHeight": "16px",
+                        "color": "#687386"
+                      }
+                    }
+                  ]
+                },
+                {
+                  "id": "n40",
+                  "name": "Field",
+                  "component": "Field",
+                  "componentPath": [
+                    "DataRoutes2",
+                    "RenderErrorBoundary",
+                    "Settings",
+                    "Field"
+                  ],
+                  "sourceFile": "src/pages/settings/ui/Settings.tsx:177",
+                  "tag": "label",
+                  "kind": "component",
+                  "classes": "flex flex-col gap-1.5",
+                  "rect": {
+                    "x": 33,
+                    "y": 1052,
+                    "w": 324,
+                    "h": 86
+                  },
+                  "styles": {
+                    "gap": "6px"
+                  },
+                  "children": [
+                    {
+                      "id": "n37",
+                      "name": "Guruh havolasi",
+                      "component": "Field",
+                      "componentPath": [
+                        "DataRoutes2",
+                        "RenderErrorBoundary",
+                        "Settings",
+                        "Field"
+                      ],
+                      "sourceFile": "src/pages/settings/ui/Settings.tsx:177",
+                      "tag": "span",
+                      "kind": "text",
+                      "text": "Guruh havolasi",
+                      "classes": "kk-label",
+                      "rect": {
+                        "x": 33,
+                        "y": 1052,
+                        "w": 324,
+                        "h": 16
+                      },
+                      "styles": {
+                        "fontFamily": "Inter",
+                        "fontSize": "12px",
+                        "fontWeight": "600",
+                        "lineHeight": "16px",
+                        "color": "#687386"
+                      }
+                    },
+                    {
+                      "id": "n38",
+                      "name": "input",
+                      "component": "Field",
+                      "componentPath": [
+                        "DataRoutes2",
+                        "RenderErrorBoundary",
+                        "Settings",
+                        "Field"
+                      ],
+                      "sourceFile": "src/pages/settings/ui/Settings.tsx:177",
+                      "tag": "input",
+                      "kind": "input",
+                      "classes": "w-full rounded-[var(--radius-md)] border border-border bg-surface px-3 py-2.5 text-sm",
+                      "rect": {
+                        "x": 33,
+                        "y": 1074,
+                        "w": 324,
+                        "h": 42
+                      },
+                      "styles": {
+                        "background": "#ffffff",
+                        "borderRadius": "14px",
+                        "padding": "10px 12px",
+                        "border": "1px solid #dce5f0"
+                      }
+                    },
+                    {
+                      "id": "n39",
+                      "name": "\"Mashg'ulotni bajarish\" tugmasi shu havolani",
+                      "component": "Field",
+                      "componentPath": [
+                        "DataRoutes2",
+                        "RenderErrorBoundary",
+                        "Settings",
+                        "Field"
+                      ],
+                      "sourceFile": "src/pages/settings/ui/Settings.tsx:177",
+                      "tag": "span",
+                      "kind": "text",
+                      "text": "\"Mashg'ulotni bajarish\" tugmasi shu havolani",
+                      "classes": "text-xs text-text-secondary",
+                      "rect": {
+                        "x": 33,
+                        "y": 1122,
+                        "w": 324,
+                        "h": 16
+                      },
+                      "styles": {
+                        "fontFamily": "Inter",
+                        "fontSize": "12px",
+                        "fontWeight": "400",
+                        "lineHeight": "16px",
+                        "color": "#687386"
+                      }
+                    }
+                  ]
+                },
+                {
+                  "id": "n41",
+                  "name": "Button · Saqlash",
+                  "component": "Settings",
+                  "componentPath": [
+                    "DataRoutes2",
+                    "RenderErrorBoundary",
+                    "Settings"
+                  ],
+                  "sourceFile": "src/shared/layouts/base-layout/BaseLayout.tsx:99",
+                  "tag": "button",
+                  "kind": "button",
+                  "text": "Saqlash",
+                  "classes": "w-full rounded-[var(--radius-md)] bg-accent px-4 py-3 text-sm font-bold text-on-accent",
+                  "rect": {
+                    "x": 33,
+                    "y": 1150,
+                    "w": 324,
+                    "h": 44
+                  },
+                  "styles": {
+                    "fontFamily": "Inter",
+                    "fontSize": "14px",
+                    "fontWeight": "700",
+                    "lineHeight": "20px",
+                    "color": "#ffffff",
+                    "background": "#3478d4",
+                    "borderRadius": "14px",
+                    "padding": "12px 16px"
+                  }
+                }
+              ]
+            },
+            {
+              "id": "n51",
+              "name": "section",
+              "component": "Settings",
+              "componentPath": [
+                "DataRoutes2",
+                "RenderErrorBoundary",
+                "Settings"
+              ],
+              "sourceFile": "src/shared/layouts/base-layout/BaseLayout.tsx:99",
+              "tag": "section",
+              "kind": "section",
+              "classes": "kk-card mt-3 overflow-hidden",
+              "rect": {
+                "x": 16,
+                "y": 1223,
+                "w": 358,
+                "h": 123
+              },
+              "styles": {
+                "background": "#ffffff",
+                "borderRadius": "18px",
+                "border": "1px solid #dce5f0"
+              },
+              "children": [
+                {
+                  "id": "n46",
+                  "name": "button",
+                  "component": "Settings",
+                  "componentPath": [
+                    "DataRoutes2",
+                    "RenderErrorBoundary",
+                    "Settings"
+                  ],
+                  "sourceFile": "src/shared/layouts/base-layout/BaseLayout.tsx:99",
+                  "tag": "button",
+                  "kind": "button",
+                  "classes": "flex w-full items-center justify-between gap-2 border-b border-border px-4",
+                  "rect": {
+                    "x": 17,
+                    "y": 1224,
+                    "w": 356,
+                    "h": 61
+                  },
+                  "styles": {
+                    "fontFamily": "Inter",
+                    "fontSize": "16px",
+                    "fontWeight": "400",
+                    "lineHeight": "24px",
+                    "color": "#303744",
+                    "padding": "12px 16px",
+                    "gap": "8px"
+                  },
+                  "children": [
+                    {
+                      "id": "n43",
+                      "name": "Bonuslar",
+                      "component": "Settings",
+                      "componentPath": [
+                        "DataRoutes2",
+                        "RenderErrorBoundary",
+                        "Settings"
+                      ],
+                      "sourceFile": "src/shared/layouts/base-layout/BaseLayout.tsx:99",
+                      "tag": "p",
+                      "kind": "text",
+                      "text": "Bonuslar",
+                      "classes": "text-sm font-bold",
+                      "rect": {
+                        "x": 33,
+                        "y": 1236,
+                        "w": 146,
+                        "h": 20
+                      },
+                      "styles": {
+                        "fontFamily": "Inter",
+                        "fontSize": "14px",
+                        "fontWeight": "700",
+                        "lineHeight": "20px",
+                        "color": "#303744"
+                      }
+                    },
+                    {
+                      "id": "n44",
+                      "name": "Barcha bonus amaliyotlari",
+                      "component": "Settings",
+                      "componentPath": [
+                        "DataRoutes2",
+                        "RenderErrorBoundary",
+                        "Settings"
+                      ],
+                      "sourceFile": "src/shared/layouts/base-layout/BaseLayout.tsx:99",
+                      "tag": "p",
+                      "kind": "text",
+                      "text": "Barcha bonus amaliyotlari",
+                      "classes": "text-xs text-text-secondary",
+                      "rect": {
+                        "x": 33,
+                        "y": 1256,
+                        "w": 146,
+                        "h": 16
+                      },
+                      "styles": {
+                        "fontFamily": "Inter",
+                        "fontSize": "12px",
+                        "fontWeight": "400",
+                        "lineHeight": "16px",
+                        "color": "#687386"
+                      }
+                    },
+                    {
+                      "id": "n45",
+                      "name": "ChevronRight",
+                      "component": "ChevronRight",
+                      "componentPath": [
+                        "DataRoutes2",
+                        "RenderErrorBoundary",
+                        "Settings",
+                        "ChevronRight"
+                      ],
+                      "sourceFile": "src/pages/settings/ui/Settings.tsx:224",
+                      "tag": "svg",
+                      "kind": "component",
+                      "rect": {
+                        "x": 341,
+                        "y": 1246,
+                        "w": 16,
+                        "h": 16
+                      },
+                      "styles": {}
+                    }
+                  ]
+                },
+                {
+                  "id": "n50",
+                  "name": "button",
+                  "component": "Settings",
+                  "componentPath": [
+                    "DataRoutes2",
+                    "RenderErrorBoundary",
+                    "Settings"
+                  ],
+                  "sourceFile": "src/shared/layouts/base-layout/BaseLayout.tsx:99",
+                  "tag": "button",
+                  "kind": "button",
+                  "classes": "flex w-full items-center justify-between gap-2 border-b border-border px-4",
+                  "rect": {
+                    "x": 17,
+                    "y": 1285,
+                    "w": 356,
+                    "h": 60
+                  },
+                  "styles": {
+                    "fontFamily": "Inter",
+                    "fontSize": "16px",
+                    "fontWeight": "400",
+                    "lineHeight": "24px",
+                    "color": "#303744",
+                    "padding": "12px 16px",
+                    "gap": "8px"
+                  },
+                  "children": [
+                    {
+                      "id": "n47",
+                      "name": "Audit jurnali",
+                      "component": "Settings",
+                      "componentPath": [
+                        "DataRoutes2",
+                        "RenderErrorBoundary",
+                        "Settings"
+                      ],
+                      "sourceFile": "src/shared/layouts/base-layout/BaseLayout.tsx:99",
+                      "tag": "p",
+                      "kind": "text",
+                      "text": "Audit jurnali",
+                      "classes": "text-sm font-bold",
+                      "rect": {
+                        "x": 33,
+                        "y": 1297,
+                        "w": 140,
+                        "h": 20
+                      },
+                      "styles": {
+                        "fontFamily": "Inter",
+                        "fontSize": "14px",
+                        "fontWeight": "700",
+                        "lineHeight": "20px",
+                        "color": "#303744"
+                      }
+                    },
+                    {
+                      "id": "n48",
+                      "name": "Barcha ma'muriy amallar",
+                      "component": "Settings",
+                      "componentPath": [
+                        "DataRoutes2",
+                        "RenderErrorBoundary",
+                        "Settings"
+                      ],
+                      "sourceFile": "src/shared/layouts/base-layout/BaseLayout.tsx:99",
+                      "tag": "p",
+                      "kind": "text",
+                      "text": "Barcha ma'muriy amallar",
+                      "classes": "text-xs text-text-secondary",
+                      "rect": {
+                        "x": 33,
+                        "y": 1317,
+                        "w": 140,
+                        "h": 16
+                      },
+                      "styles": {
+                        "fontFamily": "Inter",
+                        "fontSize": "12px",
+                        "fontWeight": "400",
+                        "lineHeight": "16px",
+                        "color": "#687386"
+                      }
+                    },
+                    {
+                      "id": "n49",
+                      "name": "ChevronRight",
+                      "component": "ChevronRight",
+                      "componentPath": [
+                        "DataRoutes2",
+                        "RenderErrorBoundary",
+                        "Settings",
+                        "ChevronRight"
+                      ],
+                      "sourceFile": "src/pages/settings/ui/Settings.tsx:224",
+                      "tag": "svg",
+                      "kind": "component",
+                      "rect": {
+                        "x": 341,
+                        "y": 1307,
+                        "w": 16,
+                        "h": 16
+                      },
+                      "styles": {}
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "n68",
+          "name": "div",
+          "component": "RenderErrorBoundary",
+          "componentPath": [
+            "DataRoutes2",
+            "RenderErrorBoundary"
+          ],
+          "sourceFile": "src/app/App.tsx:8",
+          "tag": "div",
+          "kind": "section",
+          "classes": "tgui-7a5facec9dc28fae tgui-01790b7e59088ea5 tgui-53cb2ebed0c3b08f kk-tabbar fixed bottom-0 left-0 right-0",
+          "rect": {
+            "x": 0,
+            "y": 1374,
+            "w": 390,
+            "h": 68
+          },
+          "styles": {
+            "background": "#e7f0fd",
+            "padding": "0px 4px"
+          },
+          "children": [
+            {
+              "id": "n55",
+              "name": "button",
+              "component": "RenderErrorBoundary",
+              "componentPath": [
+                "DataRoutes2",
+                "RenderErrorBoundary"
+              ],
+              "sourceFile": "src/app/App.tsx:8",
+              "tag": "button",
+              "kind": "button",
+              "classes": "tgui-b5d680db78c4cc2e tgui-7c5d6c1f6bbe3eaf tgui-64cd0db020a9bacf",
+              "rect": {
+                "x": 4,
+                "y": 1374,
+                "w": 76,
+                "h": 68
+              },
+              "styles": {
+                "fontFamily": "Inter",
+                "fontSize": "16px",
+                "fontWeight": "400",
+                "lineHeight": "24px",
+                "color": "#a2acb0",
+                "padding": "12px 2px 16px 2px",
+                "gap": "4px"
+              },
+              "children": [
+                {
+                  "id": "n53",
+                  "name": "LayoutDashboard",
+                  "component": "LayoutDashboard",
+                  "componentPath": [
+                    "DataRoutes2",
+                    "RenderErrorBoundary",
+                    "LayoutDashboard"
+                  ],
+                  "sourceFile": "src/shared/layouts/base-layout/BaseLayout.tsx:109",
+                  "tag": "svg",
+                  "kind": "component",
+                  "rect": {
+                    "x": 32,
+                    "y": 1388,
+                    "w": 20,
+                    "h": 20
+                  },
+                  "styles": {}
+                },
+                {
+                  "id": "n54",
+                  "name": "Panel",
+                  "component": "RenderErrorBoundary",
+                  "componentPath": [
+                    "DataRoutes2",
+                    "RenderErrorBoundary"
+                  ],
+                  "sourceFile": "src/app/App.tsx:8",
+                  "tag": "span",
+                  "kind": "text",
+                  "text": "Panel",
+                  "classes": "tgui-c3e2e598bd70eee6 tgui-080a44e6ac3f4d27 tgui-809f1f8a3f64154d tgui-2916d621b0ea5857 tgui-aeab497081949a15",
+                  "rect": {
+                    "x": 28,
+                    "y": 1414,
+                    "w": 28,
+                    "h": 12
+                  },
+                  "styles": {
+                    "fontFamily": "system-ui",
+                    "fontSize": "10px",
+                    "fontWeight": "600",
+                    "lineHeight": "12px",
+                    "color": "#a2acb0"
+                  }
+                }
+              ]
+            },
+            {
+              "id": "n58",
+              "name": "button",
+              "component": "RenderErrorBoundary",
+              "componentPath": [
+                "DataRoutes2",
+                "RenderErrorBoundary"
+              ],
+              "sourceFile": "src/app/App.tsx:8",
+              "tag": "button",
+              "kind": "button",
+              "classes": "tgui-b5d680db78c4cc2e tgui-7c5d6c1f6bbe3eaf tgui-64cd0db020a9bacf",
+              "rect": {
+                "x": 80,
+                "y": 1374,
+                "w": 76,
+                "h": 68
+              },
+              "styles": {
+                "fontFamily": "Inter",
+                "fontSize": "16px",
+                "fontWeight": "400",
+                "lineHeight": "24px",
+                "color": "#a2acb0",
+                "padding": "12px 2px 16px 2px",
+                "gap": "4px"
+              },
+              "children": [
+                {
+                  "id": "n56",
+                  "name": "ChartColumn",
+                  "component": "ChartColumn",
+                  "componentPath": [
+                    "DataRoutes2",
+                    "RenderErrorBoundary",
+                    "ChartColumn"
+                  ],
+                  "sourceFile": "src/shared/layouts/base-layout/BaseLayout.tsx:109",
+                  "tag": "svg",
+                  "kind": "component",
+                  "rect": {
+                    "x": 109,
+                    "y": 1388,
+                    "w": 20,
+                    "h": 20
+                  },
+                  "styles": {}
+                },
+                {
+                  "id": "n57",
+                  "name": "Statistika",
+                  "component": "RenderErrorBoundary",
+                  "componentPath": [
+                    "DataRoutes2",
+                    "RenderErrorBoundary"
+                  ],
+                  "sourceFile": "src/app/App.tsx:8",
+                  "tag": "span",
+                  "kind": "text",
+                  "text": "Statistika",
+                  "classes": "tgui-c3e2e598bd70eee6 tgui-080a44e6ac3f4d27 tgui-809f1f8a3f64154d tgui-2916d621b0ea5857 tgui-aeab497081949a15",
+                  "rect": {
+                    "x": 95,
+                    "y": 1414,
+                    "w": 48,
+                    "h": 12
+                  },
+                  "styles": {
+                    "fontFamily": "system-ui",
+                    "fontSize": "10px",
+                    "fontWeight": "600",
+                    "lineHeight": "12px",
+                    "color": "#a2acb0"
+                  }
+                }
+              ]
+            },
+            {
+              "id": "n61",
+              "name": "button",
+              "component": "RenderErrorBoundary",
+              "componentPath": [
+                "DataRoutes2",
+                "RenderErrorBoundary"
+              ],
+              "sourceFile": "src/app/App.tsx:8",
+              "tag": "button",
+              "kind": "button",
+              "classes": "tgui-b5d680db78c4cc2e tgui-7c5d6c1f6bbe3eaf tgui-64cd0db020a9bacf",
+              "rect": {
+                "x": 157,
+                "y": 1374,
+                "w": 76,
+                "h": 68
+              },
+              "styles": {
+                "fontFamily": "Inter",
+                "fontSize": "16px",
+                "fontWeight": "400",
+                "lineHeight": "24px",
+                "color": "#a2acb0",
+                "padding": "12px 2px 16px 2px",
+                "gap": "4px"
+              },
+              "children": [
+                {
+                  "id": "n59",
+                  "name": "Users",
+                  "component": "Users",
+                  "componentPath": [
+                    "DataRoutes2",
+                    "RenderErrorBoundary",
+                    "Users"
+                  ],
+                  "sourceFile": "src/shared/layouts/base-layout/BaseLayout.tsx:109",
+                  "tag": "svg",
+                  "kind": "component",
+                  "rect": {
+                    "x": 185,
+                    "y": 1388,
+                    "w": 20,
+                    "h": 20
+                  },
+                  "styles": {}
+                },
+                {
+                  "id": "n60",
+                  "name": "A'zolar",
+                  "component": "RenderErrorBoundary",
+                  "componentPath": [
+                    "DataRoutes2",
+                    "RenderErrorBoundary"
+                  ],
+                  "sourceFile": "src/app/App.tsx:8",
+                  "tag": "span",
+                  "kind": "text",
+                  "text": "A'zolar",
+                  "classes": "tgui-c3e2e598bd70eee6 tgui-080a44e6ac3f4d27 tgui-809f1f8a3f64154d tgui-2916d621b0ea5857 tgui-aeab497081949a15",
+                  "rect": {
+                    "x": 178,
+                    "y": 1414,
+                    "w": 35,
+                    "h": 12
+                  },
+                  "styles": {
+                    "fontFamily": "system-ui",
+                    "fontSize": "10px",
+                    "fontWeight": "600",
+                    "lineHeight": "12px",
+                    "color": "#a2acb0"
+                  }
+                }
+              ]
+            },
+            {
+              "id": "n64",
+              "name": "button",
+              "component": "RenderErrorBoundary",
+              "componentPath": [
+                "DataRoutes2",
+                "RenderErrorBoundary"
+              ],
+              "sourceFile": "src/app/App.tsx:8",
+              "tag": "button",
+              "kind": "button",
+              "classes": "tgui-b5d680db78c4cc2e tgui-7c5d6c1f6bbe3eaf tgui-64cd0db020a9bacf",
+              "rect": {
+                "x": 233,
+                "y": 1374,
+                "w": 76,
+                "h": 68
+              },
+              "styles": {
+                "fontFamily": "Inter",
+                "fontSize": "16px",
+                "fontWeight": "400",
+                "lineHeight": "24px",
+                "color": "#a2acb0",
+                "padding": "12px 2px 16px 2px",
+                "gap": "4px"
+              },
+              "children": [
+                {
+                  "id": "n62",
+                  "name": "Trophy",
+                  "component": "Trophy",
+                  "componentPath": [
+                    "DataRoutes2",
+                    "RenderErrorBoundary",
+                    "Trophy"
+                  ],
+                  "sourceFile": "src/shared/layouts/base-layout/BaseLayout.tsx:109",
+                  "tag": "svg",
+                  "kind": "component",
+                  "rect": {
+                    "x": 261,
+                    "y": 1388,
+                    "w": 20,
+                    "h": 20
+                  },
+                  "styles": {}
+                },
+                {
+                  "id": "n63",
+                  "name": "Challenge",
+                  "component": "RenderErrorBoundary",
+                  "componentPath": [
+                    "DataRoutes2",
+                    "RenderErrorBoundary"
+                  ],
+                  "sourceFile": "src/app/App.tsx:8",
+                  "tag": "span",
+                  "kind": "text",
+                  "text": "Challenge",
+                  "classes": "tgui-c3e2e598bd70eee6 tgui-080a44e6ac3f4d27 tgui-809f1f8a3f64154d tgui-2916d621b0ea5857 tgui-aeab497081949a15",
+                  "rect": {
+                    "x": 246,
+                    "y": 1414,
+                    "w": 50,
+                    "h": 12
+                  },
+                  "styles": {
+                    "fontFamily": "system-ui",
+                    "fontSize": "10px",
+                    "fontWeight": "600",
+                    "lineHeight": "12px",
+                    "color": "#a2acb0"
+                  }
+                }
+              ]
+            },
+            {
+              "id": "n67",
+              "name": "button",
+              "component": "RenderErrorBoundary",
+              "componentPath": [
+                "DataRoutes2",
+                "RenderErrorBoundary"
+              ],
+              "sourceFile": "src/app/App.tsx:8",
+              "tag": "button",
+              "kind": "button",
+              "classes": "tgui-b5d680db78c4cc2e tgui-7c5d6c1f6bbe3eaf tgui-64cd0db020a9bacf tgui-e6658d0b8927f95e",
+              "rect": {
+                "x": 310,
+                "y": 1374,
+                "w": 76,
+                "h": 68
+              },
+              "styles": {
+                "fontFamily": "Inter",
+                "fontSize": "16px",
+                "fontWeight": "400",
+                "lineHeight": "24px",
+                "color": "#3478d4",
+                "padding": "12px 2px 16px 2px",
+                "gap": "4px"
+              },
+              "children": [
+                {
+                  "id": "n65",
+                  "name": "Settings",
+                  "component": "Settings",
+                  "componentPath": [
+                    "DataRoutes2",
+                    "RenderErrorBoundary",
+                    "Settings"
+                  ],
+                  "sourceFile": "src/shared/layouts/base-layout/BaseLayout.tsx:109",
+                  "tag": "svg",
+                  "kind": "component",
+                  "rect": {
+                    "x": 338,
+                    "y": 1388,
+                    "w": 20,
+                    "h": 20
+                  },
+                  "styles": {}
+                },
+                {
+                  "id": "n66",
+                  "name": "Sozlamalar",
+                  "component": "RenderErrorBoundary",
+                  "componentPath": [
+                    "DataRoutes2",
+                    "RenderErrorBoundary"
+                  ],
+                  "sourceFile": "src/app/App.tsx:8",
+                  "tag": "span",
+                  "kind": "text",
+                  "text": "Sozlamalar",
+                  "classes": "tgui-c3e2e598bd70eee6 tgui-080a44e6ac3f4d27 tgui-809f1f8a3f64154d tgui-2916d621b0ea5857 tgui-aeab497081949a15",
+                  "rect": {
+                    "x": 320,
+                    "y": 1414,
+                    "w": 56,
+                    "h": 12
+                  },
+                  "styles": {
+                    "fontFamily": "system-ui",
+                    "fontSize": "10px",
+                    "fontWeight": "600",
+                    "lineHeight": "12px",
+                    "color": "#3478d4"
+                  }
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

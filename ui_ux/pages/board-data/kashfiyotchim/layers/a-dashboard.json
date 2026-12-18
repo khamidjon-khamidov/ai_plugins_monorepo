@@ -1,0 +1,4689 @@
+{
+  "version": 1,
+  "screenId": "a-dashboard",
+  "width": 390,
+  "height": 1871,
+  "capturedAt": "2026-12-18 04:59",
+  "nodeCount": 171,
+  "nodes": [
+    {
+      "id": "n171",
+      "name": "RenderErrorBoundary",
+      "component": "RenderErrorBoundary",
+      "componentPath": [
+        "DataRoutes2",
+        "RenderErrorBoundary"
+      ],
+      "sourceFile": "src/app/App.tsx:8",
+      "tag": "div",
+      "kind": "component",
+      "classes": "min-h-screen",
+      "rect": {
+        "x": 0,
+        "y": 16,
+        "w": 390,
+        "h": 1871
+      },
+      "styles": {},
+      "children": [
+        {
+          "id": "n154",
+          "name": "Dashboard",
+          "component": "Dashboard",
+          "componentPath": [
+            "DataRoutes2",
+            "RenderErrorBoundary",
+            "Dashboard"
+          ],
+          "sourceFile": "src/shared/layouts/base-layout/BaseLayout.tsx:99",
+          "tag": "main",
+          "kind": "component",
+          "classes": "kk-page",
+          "rect": {
+            "x": 0,
+            "y": 16,
+            "w": 390,
+            "h": 1855
+          },
+          "styles": {
+            "padding": "0px 16px 96px 16px"
+          },
+          "children": [
+            {
+              "id": "n5",
+              "name": "PageHeader",
+              "component": "PageHeader",
+              "componentPath": [
+                "DataRoutes2",
+                "RenderErrorBoundary",
+                "Dashboard",
+                "PageHeader"
+              ],
+              "sourceFile": "src/pages/dashboard/ui/Dashboard.tsx:40",
+              "tag": "header",
+              "kind": "component",
+              "classes": "relative mt-4 text-center",
+              "rect": {
+                "x": 16,
+                "y": 16,
+                "w": 358,
+                "h": 44
+              },
+              "styles": {},
+              "children": [
+                {
+                  "id": "n1",
+                  "name": "Kashfiyotchim Klubi",
+                  "component": "PageHeader",
+                  "componentPath": [
+                    "DataRoutes2",
+                    "RenderErrorBoundary",
+                    "Dashboard",
+                    "PageHeader"
+                  ],
+                  "sourceFile": "src/pages/dashboard/ui/Dashboard.tsx:40",
+                  "tag": "h1",
+                  "kind": "text",
+                  "text": "Kashfiyotchim Klubi",
+                  "classes": "text-xl font-extrabold",
+                  "rect": {
+                    "x": 16,
+                    "y": 16,
+                    "w": 358,
+                    "h": 28
+                  },
+                  "styles": {
+                    "fontFamily": "Inter",
+                    "fontSize": "20px",
+                    "fontWeight": "800",
+                    "lineHeight": "28px",
+                    "color": "#303744"
+                  }
+                },
+                {
+                  "id": "n2",
+                  "name": "Kashfiyotchi · Egasi",
+                  "component": "PageHeader",
+                  "componentPath": [
+                    "DataRoutes2",
+                    "RenderErrorBoundary",
+                    "Dashboard",
+                    "PageHeader"
+                  ],
+                  "sourceFile": "src/pages/dashboard/ui/Dashboard.tsx:40",
+                  "tag": "p",
+                  "kind": "text",
+                  "text": "Kashfiyotchi · Egasi",
+                  "classes": "text-xs text-text-secondary",
+                  "rect": {
+                    "x": 16,
+                    "y": 44,
+                    "w": 358,
+                    "h": 16
+                  },
+                  "styles": {
+                    "fontFamily": "Inter",
+                    "fontSize": "12px",
+                    "fontWeight": "400",
+                    "lineHeight": "16px",
+                    "color": "#687386"
+                  }
+                },
+                {
+                  "id": "n4",
+                  "name": "RefreshStatsButton",
+                  "component": "RefreshStatsButton",
+                  "componentPath": [
+                    "RenderErrorBoundary",
+                    "Dashboard",
+                    "PageHeader",
+                    "RefreshStatsButton"
+                  ],
+                  "sourceFile": "src/pages/dashboard/ui/Dashboard.tsx:43",
+                  "tag": "button",
+                  "kind": "button",
+                  "classes": "flex h-9 w-9 items-center justify-center rounded-full bg-accent-soft text-accent",
+                  "rect": {
+                    "x": 338,
+                    "y": 20,
+                    "w": 36,
+                    "h": 36
+                  },
+                  "styles": {
+                    "fontFamily": "Inter",
+                    "fontSize": "16px",
+                    "fontWeight": "400",
+                    "lineHeight": "24px",
+                    "color": "#3478d4",
+                    "background": "#e4eefc",
+                    "borderRadius": "33554400px"
+                  },
+                  "children": [
+                    {
+                      "id": "n3",
+                      "name": "RefreshCw",
+                      "component": "RefreshCw",
+                      "componentPath": [
+                        "Dashboard",
+                        "PageHeader",
+                        "RefreshStatsButton",
+                        "RefreshCw"
+                      ],
+                      "sourceFile": "src/pages/dashboard/ui/Dashboard.tsx:217",
+                      "tag": "svg",
+                      "kind": "component",
+                      "rect": {
+                        "x": 348,
+                        "y": 30,
+                        "w": 17,
+                        "h": 17
+                      },
+                      "styles": {}
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "n31",
+              "name": "section",
+              "component": "Dashboard",
+              "componentPath": [
+                "DataRoutes2",
+                "RenderErrorBoundary",
+                "Dashboard"
+              ],
+              "sourceFile": "src/shared/layouts/base-layout/BaseLayout.tsx:99",
+              "tag": "section",
+              "kind": "section",
+              "classes": "mt-3",
+              "rect": {
+                "x": 16,
+                "y": 72,
+                "w": 358,
+                "h": 231
+              },
+              "styles": {},
+              "children": [
+                {
+                  "id": "n30",
+                  "name": "DashboardStats",
+                  "component": "DashboardStats",
+                  "componentPath": [
+                    "DataRoutes2",
+                    "RenderErrorBoundary",
+                    "Dashboard",
+                    "DashboardStats"
+                  ],
+                  "sourceFile": "src/pages/dashboard/ui/Dashboard.tsx:47",
+                  "tag": "div",
+                  "kind": "component",
+                  "classes": "grid grid-cols-2 gap-2",
+                  "rect": {
+                    "x": 16,
+                    "y": 72,
+                    "w": 358,
+                    "h": 231
+                  },
+                  "styles": {
+                    "gap": "8px"
+                  },
+                  "children": [
+                    {
+                      "id": "n9",
+                      "name": "StatTile",
+                      "component": "StatTile",
+                      "componentPath": [
+                        "RenderErrorBoundary",
+                        "Dashboard",
+                        "DashboardStats",
+                        "StatTile"
+                      ],
+                      "sourceFile": "src/widgets/dashboard-stats/ui/DashboardStats.tsx:12",
+                      "tag": "div",
+                      "kind": "component",
+                      "classes": "flex flex-col gap-1 rounded-[var(--radius-lg)] border border-border p-3 bg-surface",
+                      "rect": {
+                        "x": 16,
+                        "y": 72,
+                        "w": 175,
+                        "h": 72
+                      },
+                      "styles": {
+                        "background": "#ffffff",
+                        "borderRadius": "18px",
+                        "padding": "12px",
+                        "gap": "4px",
+                        "border": "1px solid #dce5f0"
+                      },
+                      "children": [
+                        {
+                          "id": "n6",
+                          "name": "Users",
+                          "component": "Users",
+                          "componentPath": [
+                            "Dashboard",
+                            "DashboardStats",
+                            "StatTile",
+                            "Users"
+                          ],
+                          "sourceFile": "src/widgets/dashboard-stats/ui/DashboardStats.tsx:15",
+                          "tag": "svg",
+                          "kind": "component",
+                          "rect": {
+                            "x": 29,
+                            "y": 86,
+                            "w": 14,
+                            "h": 14
+                          },
+                          "styles": {}
+                        },
+                        {
+                          "id": "n7",
+                          "name": "Jami a'zolar",
+                          "component": "StatTile",
+                          "componentPath": [
+                            "RenderErrorBoundary",
+                            "Dashboard",
+                            "DashboardStats",
+                            "StatTile"
+                          ],
+                          "sourceFile": "src/widgets/dashboard-stats/ui/DashboardStats.tsx:12",
+                          "tag": "span",
+                          "kind": "text",
+                          "text": "Jami a'zolar",
+                          "classes": "text-[11px] font-semibold uppercase tracking-wide",
+                          "rect": {
+                            "x": 49,
+                            "y": 85,
+                            "w": 81,
+                            "h": 17
+                          },
+                          "styles": {
+                            "fontFamily": "Inter",
+                            "fontSize": "11px",
+                            "fontWeight": "600",
+                            "lineHeight": "17px",
+                            "color": "#687386"
+                          }
+                        },
+                        {
+                          "id": "n8",
+                          "name": "28",
+                          "component": "StatTile",
+                          "componentPath": [
+                            "RenderErrorBoundary",
+                            "Dashboard",
+                            "DashboardStats",
+                            "StatTile"
+                          ],
+                          "sourceFile": "src/widgets/dashboard-stats/ui/DashboardStats.tsx:12",
+                          "tag": "span",
+                          "kind": "text",
+                          "text": "28",
+                          "classes": "text-xl font-extrabold leading-tight",
+                          "rect": {
+                            "x": 29,
+                            "y": 106,
+                            "w": 149,
+                            "h": 25
+                          },
+                          "styles": {
+                            "fontFamily": "Inter",
+                            "fontSize": "20px",
+                            "fontWeight": "800",
+                            "lineHeight": "25px",
+                            "color": "#303744"
+                          }
+                        }
+                      ]
+                    },
+                    {
+                      "id": "n13",
+                      "name": "StatTile",
+                      "component": "StatTile",
+                      "componentPath": [
+                        "RenderErrorBoundary",
+                        "Dashboard",
+                        "DashboardStats",
+                        "StatTile"
+                      ],
+                      "sourceFile": "src/widgets/dashboard-stats/ui/DashboardStats.tsx:17",
+                      "tag": "div",
+                      "kind": "component",
+                      "classes": "flex flex-col gap-1 rounded-[var(--radius-lg)] border border-border p-3 bg-accent-soft",
+                      "rect": {
+                        "x": 199,
+                        "y": 72,
+                        "w": 175,
+                        "h": 72
+                      },
+                      "styles": {
+                        "background": "#e4eefc",
+                        "borderRadius": "18px",
+                        "padding": "12px",
+                        "gap": "4px",
+                        "border": "1px solid #dce5f0"
+                      },
+                      "children": [
+                        {
+                          "id": "n10",
+                          "name": "CalendarCheck",
+                          "component": "CalendarCheck",
+                          "componentPath": [
+                            "Dashboard",
+                            "DashboardStats",
+                            "StatTile",
+                            "CalendarCheck"
+                          ],
+                          "sourceFile": "src/widgets/dashboard-stats/ui/DashboardStats.tsx:21",
+                          "tag": "svg",
+                          "kind": "component",
+                          "rect": {
+                            "x": 212,
+                            "y": 86,
+                            "w": 14,
+                            "h": 14
+                          },
+                          "styles": {}
+                        },
+                        {
+                          "id": "n11",
+                          "name": "Bugun bajargan",
+                          "component": "StatTile",
+                          "componentPath": [
+                            "RenderErrorBoundary",
+                            "Dashboard",
+                            "DashboardStats",
+                            "StatTile"
+                          ],
+                          "sourceFile": "src/widgets/dashboard-stats/ui/DashboardStats.tsx:17",
+                          "tag": "span",
+                          "kind": "text",
+                          "text": "Bugun bajargan",
+                          "classes": "text-[11px] font-semibold uppercase tracking-wide",
+                          "rect": {
+                            "x": 232,
+                            "y": 85,
+                            "w": 108,
+                            "h": 17
+                          },
+                          "styles": {
+                            "fontFamily": "Inter",
+                            "fontSize": "11px",
+                            "fontWeight": "600",
+                            "lineHeight": "17px",
+                            "color": "#687386"
+                          }
+                        },
+                        {
+                          "id": "n12",
+                          "name": "1",
+                          "component": "StatTile",
+                          "componentPath": [
+                            "RenderErrorBoundary",
+                            "Dashboard",
+                            "DashboardStats",
+                            "StatTile"
+                          ],
+                          "sourceFile": "src/widgets/dashboard-stats/ui/DashboardStats.tsx:17",
+                          "tag": "span",
+                          "kind": "text",
+                          "text": "1",
+                          "classes": "text-xl font-extrabold leading-tight",
+                          "rect": {
+                            "x": 212,
+                            "y": 106,
+                            "w": 149,
+                            "h": 25
+                          },
+                          "styles": {
+                            "fontFamily": "Inter",
+                            "fontSize": "20px",
+                            "fontWeight": "800",
+                            "lineHeight": "25px",
+                            "color": "#303744"
+                          }
+                        }
+                      ]
+                    },
+                    {
+                      "id": "n17",
+                      "name": "StatTile",
+                      "component": "StatTile",
+                      "componentPath": [
+                        "RenderErrorBoundary",
+                        "Dashboard",
+                        "DashboardStats",
+                        "StatTile"
+                      ],
+                      "sourceFile": "src/widgets/dashboard-stats/ui/DashboardStats.tsx:23",
+                      "tag": "div",
+                      "kind": "component",
+                      "classes": "flex flex-col gap-1 rounded-[var(--radius-lg)] border border-border p-3 bg-warning-soft",
+                      "rect": {
+                        "x": 16,
+                        "y": 152,
+                        "w": 175,
+                        "h": 72
+                      },
+                      "styles": {
+                        "background": "#fdf0dd",
+                        "borderRadius": "18px",
+                        "padding": "12px",
+                        "gap": "4px",
+                        "border": "1px solid #dce5f0"
+                      },
+                      "children": [
+                        {
+                          "id": "n14",
+                          "name": "CalendarX",
+                          "component": "CalendarX",
+                          "componentPath": [
+                            "Dashboard",
+                            "DashboardStats",
+                            "StatTile",
+                            "CalendarX"
+                          ],
+                          "sourceFile": "src/widgets/dashboard-stats/ui/DashboardStats.tsx:27",
+                          "tag": "svg",
+                          "kind": "component",
+                          "rect": {
+                            "x": 29,
+                            "y": 166,
+                            "w": 14,
+                            "h": 14
+                          },
+                          "styles": {}
+                        },
+                        {
+                          "id": "n15",
+                          "name": "Bugun bajarmagan",
+                          "component": "StatTile",
+                          "componentPath": [
+                            "RenderErrorBoundary",
+                            "Dashboard",
+                            "DashboardStats",
+                            "StatTile"
+                          ],
+                          "sourceFile": "src/widgets/dashboard-stats/ui/DashboardStats.tsx:23",
+                          "tag": "span",
+                          "kind": "text",
+                          "text": "Bugun bajarmagan",
+                          "classes": "text-[11px] font-semibold uppercase tracking-wide",
+                          "rect": {
+                            "x": 49,
+                            "y": 165,
+                            "w": 126,
+                            "h": 17
+                          },
+                          "styles": {
+                            "fontFamily": "Inter",
+                            "fontSize": "11px",
+                            "fontWeight": "600",
+                            "lineHeight": "17px",
+                            "color": "#687386"
+                          }
+                        },
+                        {
+                          "id": "n16",
+                          "name": "27",
+                          "component": "StatTile",
+                          "componentPath": [
+                            "RenderErrorBoundary",
+                            "Dashboard",
+                            "DashboardStats",
+                            "StatTile"
+                          ],
+                          "sourceFile": "src/widgets/dashboard-stats/ui/DashboardStats.tsx:23",
+                          "tag": "span",
+                          "kind": "text",
+                          "text": "27",
+                          "classes": "text-xl font-extrabold leading-tight",
+                          "rect": {
+                            "x": 29,
+                            "y": 185,
+                            "w": 149,
+                            "h": 25
+                          },
+                          "styles": {
+                            "fontFamily": "Inter",
+                            "fontSize": "20px",
+                            "fontWeight": "800",
+                            "lineHeight": "25px",
+                            "color": "#303744"
+                          }
+                        }
+                      ]
+                    },
+                    {
+                      "id": "n21",
+                      "name": "StatTile",
+                      "component": "StatTile",
+                      "componentPath": [
+                        "RenderErrorBoundary",
+                        "Dashboard",
+                        "DashboardStats",
+                        "StatTile"
+                      ],
+                      "sourceFile": "src/widgets/dashboard-stats/ui/DashboardStats.tsx:29",
+                      "tag": "div",
+                      "kind": "component",
+                      "classes": "flex flex-col gap-1 rounded-[var(--radius-lg)] border border-border p-3 bg-reward-soft",
+                      "rect": {
+                        "x": 199,
+                        "y": 152,
+                        "w": 175,
+                        "h": 72
+                      },
+                      "styles": {
+                        "background": "#fef4dd",
+                        "borderRadius": "18px",
+                        "padding": "12px",
+                        "gap": "4px",
+                        "border": "1px solid #dce5f0"
+                      },
+                      "children": [
+                        {
+                          "id": "n18",
+                          "name": "Star",
+                          "component": "Star",
+                          "componentPath": [
+                            "Dashboard",
+                            "DashboardStats",
+                            "StatTile",
+                            "Star"
+                          ],
+                          "sourceFile": "src/widgets/dashboard-stats/ui/DashboardStats.tsx:33",
+                          "tag": "svg",
+                          "kind": "component",
+                          "rect": {
+                            "x": 212,
+                            "y": 166,
+                            "w": 14,
+                            "h": 14
+                          },
+                          "styles": {}
+                        },
+                        {
+                          "id": "n19",
+                          "name": "Jami bonus",
+                          "component": "StatTile",
+                          "componentPath": [
+                            "RenderErrorBoundary",
+                            "Dashboard",
+                            "DashboardStats",
+                            "StatTile"
+                          ],
+                          "sourceFile": "src/widgets/dashboard-stats/ui/DashboardStats.tsx:29",
+                          "tag": "span",
+                          "kind": "text",
+                          "text": "Jami bonus",
+                          "classes": "text-[11px] font-semibold uppercase tracking-wide",
+                          "rect": {
+                            "x": 232,
+                            "y": 165,
+                            "w": 72,
+                            "h": 17
+                          },
+                          "styles": {
+                            "fontFamily": "Inter",
+                            "fontSize": "11px",
+                            "fontWeight": "600",
+                            "lineHeight": "17px",
+                            "color": "#687386"
+                          }
+                        },
+                        {
+                          "id": "n20",
+                          "name": "2038",
+                          "component": "StatTile",
+                          "componentPath": [
+                            "RenderErrorBoundary",
+                            "Dashboard",
+                            "DashboardStats",
+                            "StatTile"
+                          ],
+                          "sourceFile": "src/widgets/dashboard-stats/ui/DashboardStats.tsx:29",
+                          "tag": "span",
+                          "kind": "text",
+                          "text": "2038",
+                          "classes": "text-xl font-extrabold leading-tight",
+                          "rect": {
+                            "x": 212,
+                            "y": 185,
+                            "w": 149,
+                            "h": 25
+                          },
+                          "styles": {
+                            "fontFamily": "Inter",
+                            "fontSize": "20px",
+                            "fontWeight": "800",
+                            "lineHeight": "25px",
+                            "color": "#303744"
+                          }
+                        }
+                      ]
+                    },
+                    {
+                      "id": "n25",
+                      "name": "StatTile",
+                      "component": "StatTile",
+                      "componentPath": [
+                        "RenderErrorBoundary",
+                        "Dashboard",
+                        "DashboardStats",
+                        "StatTile"
+                      ],
+                      "sourceFile": "src/widgets/dashboard-stats/ui/DashboardStats.tsx:35",
+                      "tag": "div",
+                      "kind": "component",
+                      "classes": "flex flex-col gap-1 rounded-[var(--radius-lg)] border border-border p-3 bg-surface",
+                      "rect": {
+                        "x": 16,
+                        "y": 231,
+                        "w": 175,
+                        "h": 72
+                      },
+                      "styles": {
+                        "background": "#ffffff",
+                        "borderRadius": "18px",
+                        "padding": "12px",
+                        "gap": "4px",
+                        "border": "1px solid #dce5f0"
+                      },
+                      "children": [
+                        {
+                          "id": "n22",
+                          "name": "Award",
+                          "component": "Award",
+                          "componentPath": [
+                            "Dashboard",
+                            "DashboardStats",
+                            "StatTile",
+                            "Award"
+                          ],
+                          "sourceFile": "src/widgets/dashboard-stats/ui/DashboardStats.tsx:38",
+                          "tag": "svg",
+                          "kind": "component",
+                          "rect": {
+                            "x": 29,
+                            "y": 245,
+                            "w": 14,
+                            "h": 14
+                          },
+                          "styles": {}
+                        },
+                        {
+                          "id": "n23",
+                          "name": "7 kunda faol",
+                          "component": "StatTile",
+                          "componentPath": [
+                            "RenderErrorBoundary",
+                            "Dashboard",
+                            "DashboardStats",
+                            "StatTile"
+                          ],
+                          "sourceFile": "src/widgets/dashboard-stats/ui/DashboardStats.tsx:35",
+                          "tag": "span",
+                          "kind": "text",
+                          "text": "7 kunda faol",
+                          "classes": "text-[11px] font-semibold uppercase tracking-wide",
+                          "rect": {
+                            "x": 49,
+                            "y": 244,
+                            "w": 83,
+                            "h": 17
+                          },
+                          "styles": {
+                            "fontFamily": "Inter",
+                            "fontSize": "11px",
+                            "fontWeight": "600",
+                            "lineHeight": "17px",
+                            "color": "#687386"
+                          }
+                        },
+                        {
+                          "id": "n24",
+                          "name": "10",
+                          "component": "StatTile",
+                          "componentPath": [
+                            "RenderErrorBoundary",
+                            "Dashboard",
+                            "DashboardStats",
+                            "StatTile"
+                          ],
+                          "sourceFile": "src/widgets/dashboard-stats/ui/DashboardStats.tsx:35",
+                          "tag": "span",
+                          "kind": "text",
+                          "text": "10",
+                          "classes": "text-xl font-extrabold leading-tight",
+                          "rect": {
+                            "x": 29,
+                            "y": 265,
+                            "w": 149,
+                            "h": 25
+                          },
+                          "styles": {
+                            "fontFamily": "Inter",
+                            "fontSize": "20px",
+                            "fontWeight": "800",
+                            "lineHeight": "25px",
+                            "color": "#303744"
+                          }
+                        }
+                      ]
+                    },
+                    {
+                      "id": "n29",
+                      "name": "StatTile",
+                      "component": "StatTile",
+                      "componentPath": [
+                        "RenderErrorBoundary",
+                        "Dashboard",
+                        "DashboardStats",
+                        "StatTile"
+                      ],
+                      "sourceFile": "src/widgets/dashboard-stats/ui/DashboardStats.tsx:40",
+                      "tag": "div",
+                      "kind": "component",
+                      "classes": "flex flex-col gap-1 rounded-[var(--radius-lg)] border border-border p-3 bg-surface",
+                      "rect": {
+                        "x": 199,
+                        "y": 231,
+                        "w": 175,
+                        "h": 72
+                      },
+                      "styles": {
+                        "background": "#ffffff",
+                        "borderRadius": "18px",
+                        "padding": "12px",
+                        "gap": "4px",
+                        "border": "1px solid #dce5f0"
+                      },
+                      "children": [
+                        {
+                          "id": "n26",
+                          "name": "Award",
+                          "component": "Award",
+                          "componentPath": [
+                            "Dashboard",
+                            "DashboardStats",
+                            "StatTile",
+                            "Award"
+                          ],
+                          "sourceFile": "src/widgets/dashboard-stats/ui/DashboardStats.tsx:43",
+                          "tag": "svg",
+                          "kind": "component",
+                          "rect": {
+                            "x": 212,
+                            "y": 245,
+                            "w": 14,
+                            "h": 14
+                          },
+                          "styles": {}
+                        },
+                        {
+                          "id": "n27",
+                          "name": "30 kunda faol",
+                          "component": "StatTile",
+                          "componentPath": [
+                            "RenderErrorBoundary",
+                            "Dashboard",
+                            "DashboardStats",
+                            "StatTile"
+                          ],
+                          "sourceFile": "src/widgets/dashboard-stats/ui/DashboardStats.tsx:40",
+                          "tag": "span",
+                          "kind": "text",
+                          "text": "30 kunda faol",
+                          "classes": "text-[11px] font-semibold uppercase tracking-wide",
+                          "rect": {
+                            "x": 232,
+                            "y": 244,
+                            "w": 91,
+                            "h": 17
+                          },
+                          "styles": {
+                            "fontFamily": "Inter",
+                            "fontSize": "11px",
+                            "fontWeight": "600",
+                            "lineHeight": "17px",
+                            "color": "#687386"
+                          }
+                        },
+                        {
+                          "id": "n28",
+                          "name": "25",
+                          "component": "StatTile",
+                          "componentPath": [
+                            "RenderErrorBoundary",
+                            "Dashboard",
+                            "DashboardStats",
+                            "StatTile"
+                          ],
+                          "sourceFile": "src/widgets/dashboard-stats/ui/DashboardStats.tsx:40",
+                          "tag": "span",
+                          "kind": "text",
+                          "text": "25",
+                          "classes": "text-xl font-extrabold leading-tight",
+                          "rect": {
+                            "x": 212,
+                            "y": 265,
+                            "w": 149,
+                            "h": 25
+                          },
+                          "styles": {
+                            "fontFamily": "Inter",
+                            "fontSize": "20px",
+                            "fontWeight": "800",
+                            "lineHeight": "25px",
+                            "color": "#303744"
+                          }
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "n36",
+              "name": "button",
+              "component": "Dashboard",
+              "componentPath": [
+                "DataRoutes2",
+                "RenderErrorBoundary",
+                "Dashboard"
+              ],
+              "sourceFile": "src/shared/layouts/base-layout/BaseLayout.tsx:99",
+              "tag": "button",
+              "kind": "button",
+              "classes": "kk-card mt-3 flex w-full items-center gap-3 p-4 text-left",
+              "rect": {
+                "x": 16,
+                "y": 315,
+                "w": 358,
+                "h": 104
+              },
+              "styles": {
+                "fontFamily": "Inter",
+                "fontSize": "16px",
+                "fontWeight": "400",
+                "lineHeight": "24px",
+                "color": "#303744",
+                "background": "#ffffff",
+                "borderRadius": "18px",
+                "padding": "16px",
+                "gap": "12px",
+                "border": "1px solid #dce5f0"
+              },
+              "children": [
+                {
+                  "id": "n32",
+                  "name": "🏆",
+                  "component": "Dashboard",
+                  "componentPath": [
+                    "DataRoutes2",
+                    "RenderErrorBoundary",
+                    "Dashboard"
+                  ],
+                  "sourceFile": "src/shared/layouts/base-layout/BaseLayout.tsx:99",
+                  "tag": "span",
+                  "kind": "text",
+                  "text": "🏆",
+                  "classes": "flex h-10 w-10 shrink-0 items-center justify-center rounded-full bg-reward-soft",
+                  "rect": {
+                    "x": 33,
+                    "y": 347,
+                    "w": 40,
+                    "h": 40
+                  },
+                  "styles": {
+                    "fontFamily": "Inter",
+                    "fontSize": "18px",
+                    "fontWeight": "400",
+                    "lineHeight": "28px",
+                    "color": "#303744",
+                    "background": "#fef4dd",
+                    "borderRadius": "33554400px"
+                  }
+                },
+                {
+                  "id": "n33",
+                  "name": "Haftaning faollarini ulashish",
+                  "component": "Dashboard",
+                  "componentPath": [
+                    "DataRoutes2",
+                    "RenderErrorBoundary",
+                    "Dashboard"
+                  ],
+                  "sourceFile": "src/shared/layouts/base-layout/BaseLayout.tsx:99",
+                  "tag": "span",
+                  "kind": "text",
+                  "text": "Haftaning faollarini ulashish",
+                  "classes": "block text-sm font-bold",
+                  "rect": {
+                    "x": 85,
+                    "y": 332,
+                    "w": 242,
+                    "h": 20
+                  },
+                  "styles": {
+                    "fontFamily": "Inter",
+                    "fontSize": "14px",
+                    "fontWeight": "700",
+                    "lineHeight": "20px",
+                    "color": "#303744"
+                  }
+                },
+                {
+                  "id": "n34",
+                  "name": "Bot kechagacha bo'lgan 7 kunning kamida 5 ku",
+                  "component": "Dashboard",
+                  "componentPath": [
+                    "DataRoutes2",
+                    "RenderErrorBoundary",
+                    "Dashboard"
+                  ],
+                  "sourceFile": "src/shared/layouts/base-layout/BaseLayout.tsx:99",
+                  "tag": "span",
+                  "kind": "text",
+                  "text": "Bot kechagacha bo'lgan 7 kunning kamida 5 ku",
+                  "classes": "mt-0.5 block text-xs text-text-secondary",
+                  "rect": {
+                    "x": 85,
+                    "y": 354,
+                    "w": 242,
+                    "h": 48
+                  },
+                  "styles": {
+                    "fontFamily": "Inter",
+                    "fontSize": "12px",
+                    "fontWeight": "400",
+                    "lineHeight": "16px",
+                    "color": "#687386"
+                  }
+                },
+                {
+                  "id": "n35",
+                  "name": "Send",
+                  "component": "Send",
+                  "componentPath": [
+                    "DataRoutes2",
+                    "RenderErrorBoundary",
+                    "Dashboard",
+                    "Send"
+                  ],
+                  "sourceFile": "src/pages/dashboard/ui/Dashboard.tsx:65",
+                  "tag": "svg",
+                  "kind": "component",
+                  "rect": {
+                    "x": 339,
+                    "y": 358,
+                    "w": 18,
+                    "h": 18
+                  },
+                  "styles": {}
+                }
+              ]
+            },
+            {
+              "id": "n53",
+              "name": "section",
+              "component": "Dashboard",
+              "componentPath": [
+                "DataRoutes2",
+                "RenderErrorBoundary",
+                "Dashboard"
+              ],
+              "sourceFile": "src/shared/layouts/base-layout/BaseLayout.tsx:99",
+              "tag": "section",
+              "kind": "section",
+              "classes": "kk-card mt-3 p-4",
+              "rect": {
+                "x": 16,
+                "y": 431,
+                "w": 358,
+                "h": 171
+              },
+              "styles": {
+                "background": "#ffffff",
+                "borderRadius": "18px",
+                "padding": "16px",
+                "border": "1px solid #dce5f0"
+              },
+              "children": [
+                {
+                  "id": "n40",
+                  "name": "SectionHeader",
+                  "component": "SectionHeader",
+                  "componentPath": [
+                    "DataRoutes2",
+                    "RenderErrorBoundary",
+                    "Dashboard",
+                    "SectionHeader"
+                  ],
+                  "sourceFile": "src/pages/dashboard/ui/Dashboard.tsx:73",
+                  "tag": "div",
+                  "kind": "component",
+                  "classes": "mb-2 flex items-center justify-between gap-2",
+                  "rect": {
+                    "x": 33,
+                    "y": 448,
+                    "w": 324,
+                    "h": 20
+                  },
+                  "styles": {
+                    "gap": "8px"
+                  },
+                  "children": [
+                    {
+                      "id": "n37",
+                      "name": "Faol challenge'lar",
+                      "component": "SectionHeader",
+                      "componentPath": [
+                        "DataRoutes2",
+                        "RenderErrorBoundary",
+                        "Dashboard",
+                        "SectionHeader"
+                      ],
+                      "sourceFile": "src/pages/dashboard/ui/Dashboard.tsx:73",
+                      "tag": "h2",
+                      "kind": "text",
+                      "text": "Faol challenge'lar",
+                      "classes": "text-sm font-extrabold",
+                      "rect": {
+                        "x": 33,
+                        "y": 448,
+                        "w": 123,
+                        "h": 20
+                      },
+                      "styles": {
+                        "fontFamily": "Inter",
+                        "fontSize": "14px",
+                        "fontWeight": "800",
+                        "lineHeight": "20px",
+                        "color": "#303744"
+                      }
+                    },
+                    {
+                      "id": "n39",
+                      "name": "Button · Boshqarish",
+                      "component": "SectionHeader",
+                      "componentPath": [
+                        "DataRoutes2",
+                        "RenderErrorBoundary",
+                        "Dashboard",
+                        "SectionHeader"
+                      ],
+                      "sourceFile": "src/pages/dashboard/ui/Dashboard.tsx:73",
+                      "tag": "button",
+                      "kind": "button",
+                      "text": "Boshqarish",
+                      "classes": "inline-flex items-center text-xs font-semibold text-accent",
+                      "rect": {
+                        "x": 278,
+                        "y": 450,
+                        "w": 79,
+                        "h": 16
+                      },
+                      "styles": {
+                        "fontFamily": "Inter",
+                        "fontSize": "12px",
+                        "fontWeight": "600",
+                        "lineHeight": "16px",
+                        "color": "#3478d4"
+                      },
+                      "children": [
+                        {
+                          "id": "n38",
+                          "name": "ChevronRight",
+                          "component": "ChevronRight",
+                          "componentPath": [
+                            "RenderErrorBoundary",
+                            "Dashboard",
+                            "SectionHeader",
+                            "ChevronRight"
+                          ],
+                          "sourceFile": "src/pages/dashboard/ui/Dashboard.tsx:82",
+                          "tag": "svg",
+                          "kind": "component",
+                          "rect": {
+                            "x": 343,
+                            "y": 451,
+                            "w": 14,
+                            "h": 14
+                          },
+                          "styles": {}
+                        }
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "id": "n46",
+                  "name": "button",
+                  "component": "Dashboard",
+                  "componentPath": [
+                    "DataRoutes2",
+                    "RenderErrorBoundary",
+                    "Dashboard"
+                  ],
+                  "sourceFile": "src/shared/layouts/base-layout/BaseLayout.tsx:99",
+                  "tag": "button",
+                  "kind": "button",
+                  "classes": "w-full py-2.5 text-left first:pt-0 last:pb-0",
+                  "rect": {
+                    "x": 33,
+                    "y": 476,
+                    "w": 324,
+                    "h": 55
+                  },
+                  "styles": {
+                    "fontFamily": "Inter",
+                    "fontSize": "16px",
+                    "fontWeight": "400",
+                    "lineHeight": "24px",
+                    "color": "#303744",
+                    "padding": "0px 0px 10px 0px"
+                  },
+                  "children": [
+                    {
+                      "id": "n42",
+                      "name": "Bolam bilan kitob o’qiyman",
+                      "component": "Dashboard",
+                      "componentPath": [
+                        "DataRoutes2",
+                        "RenderErrorBoundary",
+                        "Dashboard"
+                      ],
+                      "sourceFile": "src/shared/layouts/base-layout/BaseLayout.tsx:99",
+                      "tag": "p",
+                      "kind": "container",
+                      "text": "Bolam bilan kitob o’qiyman",
+                      "classes": "flex flex-wrap items-baseline gap-x-2 text-base font-extrabold",
+                      "rect": {
+                        "x": 33,
+                        "y": 476,
+                        "w": 324,
+                        "h": 24
+                      },
+                      "styles": {
+                        "fontFamily": "Inter",
+                        "fontSize": "16px",
+                        "fontWeight": "800",
+                        "lineHeight": "24px",
+                        "color": "#303744"
+                      },
+                      "children": [
+                        {
+                          "id": "n41",
+                          "name": "#kitob",
+                          "component": "Dashboard",
+                          "componentPath": [
+                            "DataRoutes2",
+                            "RenderErrorBoundary",
+                            "Dashboard"
+                          ],
+                          "sourceFile": "src/shared/layouts/base-layout/BaseLayout.tsx:99",
+                          "tag": "span",
+                          "kind": "text",
+                          "text": "#kitob",
+                          "classes": "selectable text-xs font-semibold text-accent",
+                          "rect": {
+                            "x": 253,
+                            "y": 482,
+                            "w": 37,
+                            "h": 16
+                          },
+                          "styles": {
+                            "fontFamily": "Inter",
+                            "fontSize": "12px",
+                            "fontWeight": "600",
+                            "lineHeight": "16px",
+                            "color": "#3478d4"
+                          }
+                        }
+                      ]
+                    },
+                    {
+                      "id": "n43",
+                      "name": "25 noyabr — 25 dekabr",
+                      "component": "Dashboard",
+                      "componentPath": [
+                        "DataRoutes2",
+                        "RenderErrorBoundary",
+                        "Dashboard"
+                      ],
+                      "sourceFile": "src/shared/layouts/base-layout/BaseLayout.tsx:99",
+                      "tag": "span",
+                      "kind": "text",
+                      "text": "25 noyabr — 25 dekabr",
+                      "rect": {
+                        "x": 33,
+                        "y": 504,
+                        "w": 133,
+                        "h": 16
+                      },
+                      "styles": {
+                        "fontFamily": "Inter",
+                        "fontSize": "12px",
+                        "fontWeight": "400",
+                        "lineHeight": "16px",
+                        "color": "#687386"
+                      }
+                    },
+                    {
+                      "id": "n44",
+                      "name": "Clock",
+                      "component": "Clock",
+                      "componentPath": [
+                        "DataRoutes2",
+                        "RenderErrorBoundary",
+                        "Dashboard",
+                        "Clock"
+                      ],
+                      "sourceFile": "src/pages/dashboard/ui/Dashboard.tsx:109",
+                      "tag": "svg",
+                      "kind": "component",
+                      "rect": {
+                        "x": 182,
+                        "y": 506,
+                        "w": 12,
+                        "h": 12
+                      },
+                      "styles": {}
+                    },
+                    {
+                      "id": "n45",
+                      "name": "Users",
+                      "component": "Users",
+                      "componentPath": [
+                        "DataRoutes2",
+                        "RenderErrorBoundary",
+                        "Dashboard",
+                        "Users"
+                      ],
+                      "sourceFile": "src/pages/dashboard/ui/Dashboard.tsx:113",
+                      "tag": "svg",
+                      "kind": "component",
+                      "rect": {
+                        "x": 277,
+                        "y": 506,
+                        "w": 12,
+                        "h": 12
+                      },
+                      "styles": {}
+                    }
+                  ]
+                },
+                {
+                  "id": "n52",
+                  "name": "button",
+                  "component": "Dashboard",
+                  "componentPath": [
+                    "DataRoutes2",
+                    "RenderErrorBoundary",
+                    "Dashboard"
+                  ],
+                  "sourceFile": "src/shared/layouts/base-layout/BaseLayout.tsx:99",
+                  "tag": "button",
+                  "kind": "button",
+                  "classes": "w-full py-2.5 text-left first:pt-0 last:pb-0",
+                  "rect": {
+                    "x": 33,
+                    "y": 531,
+                    "w": 324,
+                    "h": 54
+                  },
+                  "styles": {
+                    "fontFamily": "Inter",
+                    "fontSize": "16px",
+                    "fontWeight": "400",
+                    "lineHeight": "24px",
+                    "color": "#303744",
+                    "padding": "10px 0px 0px 0px"
+                  },
+                  "children": [
+                    {
+                      "id": "n48",
+                      "name": "Tishlar parvarishi",
+                      "component": "Dashboard",
+                      "componentPath": [
+                        "DataRoutes2",
+                        "RenderErrorBoundary",
+                        "Dashboard"
+                      ],
+                      "sourceFile": "src/shared/layouts/base-layout/BaseLayout.tsx:99",
+                      "tag": "p",
+                      "kind": "container",
+                      "text": "Tishlar parvarishi",
+                      "classes": "flex flex-wrap items-baseline gap-x-2 text-base font-extrabold",
+                      "rect": {
+                        "x": 33,
+                        "y": 541,
+                        "w": 324,
+                        "h": 24
+                      },
+                      "styles": {
+                        "fontFamily": "Inter",
+                        "fontSize": "16px",
+                        "fontWeight": "800",
+                        "lineHeight": "24px",
+                        "color": "#303744"
+                      },
+                      "children": [
+                        {
+                          "id": "n47",
+                          "name": "#t",
+                          "component": "Dashboard",
+                          "componentPath": [
+                            "DataRoutes2",
+                            "RenderErrorBoundary",
+                            "Dashboard"
+                          ],
+                          "sourceFile": "src/shared/layouts/base-layout/BaseLayout.tsx:99",
+                          "tag": "span",
+                          "kind": "text",
+                          "text": "#t",
+                          "classes": "selectable text-xs font-semibold text-accent",
+                          "rect": {
+                            "x": 181,
+                            "y": 547,
+                            "w": 12,
+                            "h": 16
+                          },
+                          "styles": {
+                            "fontFamily": "Inter",
+                            "fontSize": "12px",
+                            "fontWeight": "600",
+                            "lineHeight": "16px",
+                            "color": "#3478d4"
+                          }
+                        }
+                      ]
+                    },
+                    {
+                      "id": "n49",
+                      "name": "25 noyabr — 25 dekabr",
+                      "component": "Dashboard",
+                      "componentPath": [
+                        "DataRoutes2",
+                        "RenderErrorBoundary",
+                        "Dashboard"
+                      ],
+                      "sourceFile": "src/shared/layouts/base-layout/BaseLayout.tsx:99",
+                      "tag": "span",
+                      "kind": "text",
+                      "text": "25 noyabr — 25 dekabr",
+                      "rect": {
+                        "x": 33,
+                        "y": 569,
+                        "w": 133,
+                        "h": 16
+                      },
+                      "styles": {
+                        "fontFamily": "Inter",
+                        "fontSize": "12px",
+                        "fontWeight": "400",
+                        "lineHeight": "16px",
+                        "color": "#687386"
+                      }
+                    },
+                    {
+                      "id": "n50",
+                      "name": "Clock",
+                      "component": "Clock",
+                      "componentPath": [
+                        "DataRoutes2",
+                        "RenderErrorBoundary",
+                        "Dashboard",
+                        "Clock"
+                      ],
+                      "sourceFile": "src/pages/dashboard/ui/Dashboard.tsx:109",
+                      "tag": "svg",
+                      "kind": "component",
+                      "rect": {
+                        "x": 182,
+                        "y": 571,
+                        "w": 12,
+                        "h": 12
+                      },
+                      "styles": {}
+                    },
+                    {
+                      "id": "n51",
+                      "name": "Users",
+                      "component": "Users",
+                      "componentPath": [
+                        "DataRoutes2",
+                        "RenderErrorBoundary",
+                        "Dashboard",
+                        "Users"
+                      ],
+                      "sourceFile": "src/pages/dashboard/ui/Dashboard.tsx:113",
+                      "tag": "svg",
+                      "kind": "component",
+                      "rect": {
+                        "x": 277,
+                        "y": 571,
+                        "w": 12,
+                        "h": 12
+                      },
+                      "styles": {}
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "n148",
+              "name": "section",
+              "component": "Dashboard",
+              "componentPath": [
+                "DataRoutes2",
+                "RenderErrorBoundary",
+                "Dashboard"
+              ],
+              "sourceFile": "src/shared/layouts/base-layout/BaseLayout.tsx:99",
+              "tag": "section",
+              "kind": "section",
+              "classes": "kk-card mt-3 p-4",
+              "rect": {
+                "x": 16,
+                "y": 614,
+                "w": 358,
+                "h": 1061
+              },
+              "styles": {
+                "background": "#ffffff",
+                "borderRadius": "18px",
+                "padding": "16px",
+                "border": "1px solid #dce5f0"
+              },
+              "children": [
+                {
+                  "id": "n57",
+                  "name": "SectionHeader",
+                  "component": "SectionHeader",
+                  "componentPath": [
+                    "DataRoutes2",
+                    "RenderErrorBoundary",
+                    "Dashboard",
+                    "SectionHeader"
+                  ],
+                  "sourceFile": "src/pages/dashboard/ui/Dashboard.tsx:130",
+                  "tag": "div",
+                  "kind": "component",
+                  "classes": "mb-2 flex items-center justify-between gap-2",
+                  "rect": {
+                    "x": 33,
+                    "y": 631,
+                    "w": 324,
+                    "h": 20
+                  },
+                  "styles": {
+                    "gap": "8px"
+                  },
+                  "children": [
+                    {
+                      "id": "n54",
+                      "name": "Oxirgi bonuslar",
+                      "component": "SectionHeader",
+                      "componentPath": [
+                        "DataRoutes2",
+                        "RenderErrorBoundary",
+                        "Dashboard",
+                        "SectionHeader"
+                      ],
+                      "sourceFile": "src/pages/dashboard/ui/Dashboard.tsx:130",
+                      "tag": "h2",
+                      "kind": "text",
+                      "text": "Oxirgi bonuslar",
+                      "classes": "text-sm font-extrabold",
+                      "rect": {
+                        "x": 33,
+                        "y": 631,
+                        "w": 106,
+                        "h": 20
+                      },
+                      "styles": {
+                        "fontFamily": "Inter",
+                        "fontSize": "14px",
+                        "fontWeight": "800",
+                        "lineHeight": "20px",
+                        "color": "#303744"
+                      }
+                    },
+                    {
+                      "id": "n56",
+                      "name": "Button · Barchasi",
+                      "component": "SectionHeader",
+                      "componentPath": [
+                        "DataRoutes2",
+                        "RenderErrorBoundary",
+                        "Dashboard",
+                        "SectionHeader"
+                      ],
+                      "sourceFile": "src/pages/dashboard/ui/Dashboard.tsx:130",
+                      "tag": "button",
+                      "kind": "button",
+                      "text": "Barchasi",
+                      "classes": "inline-flex items-center text-xs font-semibold text-accent",
+                      "rect": {
+                        "x": 293,
+                        "y": 633,
+                        "w": 64,
+                        "h": 16
+                      },
+                      "styles": {
+                        "fontFamily": "Inter",
+                        "fontSize": "12px",
+                        "fontWeight": "600",
+                        "lineHeight": "16px",
+                        "color": "#3478d4"
+                      },
+                      "children": [
+                        {
+                          "id": "n55",
+                          "name": "ChevronRight",
+                          "component": "ChevronRight",
+                          "componentPath": [
+                            "RenderErrorBoundary",
+                            "Dashboard",
+                            "SectionHeader",
+                            "ChevronRight"
+                          ],
+                          "sourceFile": "src/pages/dashboard/ui/Dashboard.tsx:139",
+                          "tag": "svg",
+                          "kind": "component",
+                          "rect": {
+                            "x": 343,
+                            "y": 634,
+                            "w": 14,
+                            "h": 14
+                          },
+                          "styles": {}
+                        }
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "id": "n66",
+                  "name": "BonusRow",
+                  "component": "BonusRow",
+                  "componentPath": [
+                    "DataRoutes2",
+                    "RenderErrorBoundary",
+                    "Dashboard",
+                    "BonusRow"
+                  ],
+                  "sourceFile": "src/pages/dashboard/ui/Dashboard.tsx:151",
+                  "tag": "div",
+                  "kind": "component",
+                  "classes": "flex items-start gap-3 border-b border-border py-3 last:border-b-0",
+                  "rect": {
+                    "x": 33,
+                    "y": 659,
+                    "w": 324,
+                    "h": 100
+                  },
+                  "styles": {
+                    "padding": "12px 0px",
+                    "gap": "12px"
+                  },
+                  "children": [
+                    {
+                      "id": "n58",
+                      "name": "MemberAvatar",
+                      "component": "MemberAvatar",
+                      "componentPath": [
+                        "RenderErrorBoundary",
+                        "Dashboard",
+                        "BonusRow",
+                        "MemberAvatar"
+                      ],
+                      "sourceFile": "src/entities/bonus-row/ui/BonusRow.tsx:41",
+                      "tag": "span",
+                      "kind": "component",
+                      "text": "SY",
+                      "classes": "flex shrink-0 items-center justify-center rounded-full bg-accent-soft font-bold text-accent",
+                      "rect": {
+                        "x": 33,
+                        "y": 673,
+                        "w": 36,
+                        "h": 36
+                      },
+                      "styles": {
+                        "fontFamily": "Inter",
+                        "fontSize": "14px",
+                        "fontWeight": "700",
+                        "lineHeight": "21px",
+                        "color": "#3478d4",
+                        "background": "#e4eefc",
+                        "borderRadius": "33554400px"
+                      }
+                    },
+                    {
+                      "id": "n59",
+                      "name": "Sevara Yusupova",
+                      "component": "BonusRow",
+                      "componentPath": [
+                        "DataRoutes2",
+                        "RenderErrorBoundary",
+                        "Dashboard",
+                        "BonusRow"
+                      ],
+                      "sourceFile": "src/pages/dashboard/ui/Dashboard.tsx:151",
+                      "tag": "p",
+                      "kind": "text",
+                      "text": "Sevara Yusupova",
+                      "classes": "break-words text-sm font-bold",
+                      "rect": {
+                        "x": 81,
+                        "y": 671,
+                        "w": 119,
+                        "h": 20
+                      },
+                      "styles": {
+                        "fontFamily": "Inter",
+                        "fontSize": "14px",
+                        "fontWeight": "700",
+                        "lineHeight": "20px",
+                        "color": "#303744"
+                      }
+                    },
+                    {
+                      "id": "n60",
+                      "name": "Sertifikat testi",
+                      "component": "BonusRow",
+                      "componentPath": [
+                        "DataRoutes2",
+                        "RenderErrorBoundary",
+                        "Dashboard",
+                        "BonusRow"
+                      ],
+                      "sourceFile": "src/pages/dashboard/ui/Dashboard.tsx:151",
+                      "tag": "p",
+                      "kind": "text",
+                      "text": "Sertifikat testi",
+                      "classes": "break-words text-xs text-text-secondary",
+                      "rect": {
+                        "x": 81,
+                        "y": 691,
+                        "w": 239,
+                        "h": 16
+                      },
+                      "styles": {
+                        "fontFamily": "Inter",
+                        "fontSize": "12px",
+                        "fontWeight": "400",
+                        "lineHeight": "16px",
+                        "color": "#687386"
+                      }
+                    },
+                    {
+                      "id": "n61",
+                      "name": "CalendarClock",
+                      "component": "CalendarClock",
+                      "componentPath": [
+                        "RenderErrorBoundary",
+                        "Dashboard",
+                        "BonusRow",
+                        "CalendarClock"
+                      ],
+                      "sourceFile": "src/entities/bonus-row/ui/BonusRow.tsx:65",
+                      "tag": "svg",
+                      "kind": "component",
+                      "rect": {
+                        "x": 81,
+                        "y": 713,
+                        "w": 11,
+                        "h": 11
+                      },
+                      "styles": {}
+                    },
+                    {
+                      "id": "n62",
+                      "name": "(keyin yozilgan)",
+                      "component": "BonusRow",
+                      "componentPath": [
+                        "DataRoutes2",
+                        "RenderErrorBoundary",
+                        "Dashboard",
+                        "BonusRow"
+                      ],
+                      "sourceFile": "src/pages/dashboard/ui/Dashboard.tsx:151",
+                      "tag": "span",
+                      "kind": "text",
+                      "text": "(keyin yozilgan)",
+                      "classes": "font-semibold text-warning",
+                      "rect": {
+                        "x": 150,
+                        "y": 711,
+                        "w": 84,
+                        "h": 17
+                      },
+                      "styles": {
+                        "fontFamily": "Inter",
+                        "fontSize": "11px",
+                        "fontWeight": "600",
+                        "lineHeight": "17px",
+                        "color": "#d97706"
+                      }
+                    },
+                    {
+                      "id": "n63",
+                      "name": "18.12.2026 00:59",
+                      "component": "BonusRow",
+                      "componentPath": [
+                        "DataRoutes2",
+                        "RenderErrorBoundary",
+                        "Dashboard",
+                        "BonusRow"
+                      ],
+                      "sourceFile": "src/pages/dashboard/ui/Dashboard.tsx:151",
+                      "tag": "span",
+                      "kind": "text",
+                      "text": "18.12.2026 00:59",
+                      "rect": {
+                        "x": 81,
+                        "y": 729,
+                        "w": 88,
+                        "h": 17
+                      },
+                      "styles": {
+                        "fontFamily": "Inter",
+                        "fontSize": "11px",
+                        "fontWeight": "400",
+                        "lineHeight": "17px",
+                        "color": "#687386"
+                      }
+                    },
+                    {
+                      "id": "n64",
+                      "name": "T",
+                      "component": "BonusRow",
+                      "componentPath": [
+                        "DataRoutes2",
+                        "RenderErrorBoundary",
+                        "Dashboard",
+                        "BonusRow"
+                      ],
+                      "sourceFile": "src/pages/dashboard/ui/Dashboard.tsx:151",
+                      "tag": "span",
+                      "kind": "text",
+                      "text": "T",
+                      "rect": {
+                        "x": 181,
+                        "y": 729,
+                        "w": 7,
+                        "h": 17
+                      },
+                      "styles": {
+                        "fontFamily": "Inter",
+                        "fontSize": "11px",
+                        "fontWeight": "400",
+                        "lineHeight": "17px",
+                        "color": "#687386"
+                      }
+                    },
+                    {
+                      "id": "n65",
+                      "name": "+10",
+                      "component": "BonusRow",
+                      "componentPath": [
+                        "DataRoutes2",
+                        "RenderErrorBoundary",
+                        "Dashboard",
+                        "BonusRow"
+                      ],
+                      "sourceFile": "src/pages/dashboard/ui/Dashboard.tsx:151",
+                      "tag": "span",
+                      "kind": "text",
+                      "text": "+10",
+                      "classes": "text-sm font-extrabold text-success",
+                      "rect": {
+                        "x": 332,
+                        "y": 671,
+                        "w": 25,
+                        "h": 20
+                      },
+                      "styles": {
+                        "fontFamily": "Inter",
+                        "fontSize": "14px",
+                        "fontWeight": "800",
+                        "lineHeight": "20px",
+                        "color": "#218653"
+                      }
+                    }
+                  ]
+                },
+                {
+                  "id": "n75",
+                  "name": "BonusRow",
+                  "component": "BonusRow",
+                  "componentPath": [
+                    "DataRoutes2",
+                    "RenderErrorBoundary",
+                    "Dashboard",
+                    "BonusRow"
+                  ],
+                  "sourceFile": "src/pages/dashboard/ui/Dashboard.tsx:151",
+                  "tag": "div",
+                  "kind": "component",
+                  "classes": "flex items-start gap-3 border-b border-border py-3 last:border-b-0",
+                  "rect": {
+                    "x": 33,
+                    "y": 759,
+                    "w": 324,
+                    "h": 100
+                  },
+                  "styles": {
+                    "padding": "12px 0px",
+                    "gap": "12px"
+                  },
+                  "children": [
+                    {
+                      "id": "n67",
+                      "name": "MemberAvatar",
+                      "component": "MemberAvatar",
+                      "componentPath": [
+                        "RenderErrorBoundary",
+                        "Dashboard",
+                        "BonusRow",
+                        "MemberAvatar"
+                      ],
+                      "sourceFile": "src/entities/bonus-row/ui/BonusRow.tsx:41",
+                      "tag": "span",
+                      "kind": "component",
+                      "text": "DT",
+                      "classes": "flex shrink-0 items-center justify-center rounded-full bg-accent-soft font-bold text-accent",
+                      "rect": {
+                        "x": 33,
+                        "y": 773,
+                        "w": 36,
+                        "h": 36
+                      },
+                      "styles": {
+                        "fontFamily": "Inter",
+                        "fontSize": "14px",
+                        "fontWeight": "700",
+                        "lineHeight": "21px",
+                        "color": "#3478d4",
+                        "background": "#e4eefc",
+                        "borderRadius": "33554400px"
+                      }
+                    },
+                    {
+                      "id": "n68",
+                      "name": "Dilnoza Toshpo‘latova",
+                      "component": "BonusRow",
+                      "componentPath": [
+                        "DataRoutes2",
+                        "RenderErrorBoundary",
+                        "Dashboard",
+                        "BonusRow"
+                      ],
+                      "sourceFile": "src/pages/dashboard/ui/Dashboard.tsx:151",
+                      "tag": "p",
+                      "kind": "text",
+                      "text": "Dilnoza Toshpo‘latova",
+                      "classes": "break-words text-sm font-bold",
+                      "rect": {
+                        "x": 81,
+                        "y": 771,
+                        "w": 150,
+                        "h": 20
+                      },
+                      "styles": {
+                        "fontFamily": "Inter",
+                        "fontSize": "14px",
+                        "fontWeight": "700",
+                        "lineHeight": "20px",
+                        "color": "#303744"
+                      }
+                    },
+                    {
+                      "id": "n69",
+                      "name": "Sertifikat testi",
+                      "component": "BonusRow",
+                      "componentPath": [
+                        "DataRoutes2",
+                        "RenderErrorBoundary",
+                        "Dashboard",
+                        "BonusRow"
+                      ],
+                      "sourceFile": "src/pages/dashboard/ui/Dashboard.tsx:151",
+                      "tag": "p",
+                      "kind": "text",
+                      "text": "Sertifikat testi",
+                      "classes": "break-words text-xs text-text-secondary",
+                      "rect": {
+                        "x": 81,
+                        "y": 791,
+                        "w": 239,
+                        "h": 16
+                      },
+                      "styles": {
+                        "fontFamily": "Inter",
+                        "fontSize": "12px",
+                        "fontWeight": "400",
+                        "lineHeight": "16px",
+                        "color": "#687386"
+                      }
+                    },
+                    {
+                      "id": "n70",
+                      "name": "CalendarClock",
+                      "component": "CalendarClock",
+                      "componentPath": [
+                        "RenderErrorBoundary",
+                        "Dashboard",
+                        "BonusRow",
+                        "CalendarClock"
+                      ],
+                      "sourceFile": "src/entities/bonus-row/ui/BonusRow.tsx:65",
+                      "tag": "svg",
+                      "kind": "component",
+                      "rect": {
+                        "x": 81,
+                        "y": 813,
+                        "w": 11,
+                        "h": 11
+                      },
+                      "styles": {}
+                    },
+                    {
+                      "id": "n71",
+                      "name": "(keyin yozilgan)",
+                      "component": "BonusRow",
+                      "componentPath": [
+                        "DataRoutes2",
+                        "RenderErrorBoundary",
+                        "Dashboard",
+                        "BonusRow"
+                      ],
+                      "sourceFile": "src/pages/dashboard/ui/Dashboard.tsx:151",
+                      "tag": "span",
+                      "kind": "text",
+                      "text": "(keyin yozilgan)",
+                      "classes": "font-semibold text-warning",
+                      "rect": {
+                        "x": 151,
+                        "y": 811,
+                        "w": 84,
+                        "h": 17
+                      },
+                      "styles": {
+                        "fontFamily": "Inter",
+                        "fontSize": "11px",
+                        "fontWeight": "600",
+                        "lineHeight": "17px",
+                        "color": "#d97706"
+                      }
+                    },
+                    {
+                      "id": "n72",
+                      "name": "18.12.2026 00:59",
+                      "component": "BonusRow",
+                      "componentPath": [
+                        "DataRoutes2",
+                        "RenderErrorBoundary",
+                        "Dashboard",
+                        "BonusRow"
+                      ],
+                      "sourceFile": "src/pages/dashboard/ui/Dashboard.tsx:151",
+                      "tag": "span",
+                      "kind": "text",
+                      "text": "18.12.2026 00:59",
+                      "rect": {
+                        "x": 81,
+                        "y": 829,
+                        "w": 88,
+                        "h": 17
+                      },
+                      "styles": {
+                        "fontFamily": "Inter",
+                        "fontSize": "11px",
+                        "fontWeight": "400",
+                        "lineHeight": "17px",
+                        "color": "#687386"
+                      }
+                    },
+                    {
+                      "id": "n73",
+                      "name": "T",
+                      "component": "BonusRow",
+                      "componentPath": [
+                        "DataRoutes2",
+                        "RenderErrorBoundary",
+                        "Dashboard",
+                        "BonusRow"
+                      ],
+                      "sourceFile": "src/pages/dashboard/ui/Dashboard.tsx:151",
+                      "tag": "span",
+                      "kind": "text",
+                      "text": "T",
+                      "rect": {
+                        "x": 181,
+                        "y": 829,
+                        "w": 7,
+                        "h": 17
+                      },
+                      "styles": {
+                        "fontFamily": "Inter",
+                        "fontSize": "11px",
+                        "fontWeight": "400",
+                        "lineHeight": "17px",
+                        "color": "#687386"
+                      }
+                    },
+                    {
+                      "id": "n74",
+                      "name": "+10",
+                      "component": "BonusRow",
+                      "componentPath": [
+                        "DataRoutes2",
+                        "RenderErrorBoundary",
+                        "Dashboard",
+                        "BonusRow"
+                      ],
+                      "sourceFile": "src/pages/dashboard/ui/Dashboard.tsx:151",
+                      "tag": "span",
+                      "kind": "text",
+                      "text": "+10",
+                      "classes": "text-sm font-extrabold text-success",
+                      "rect": {
+                        "x": 332,
+                        "y": 771,
+                        "w": 25,
+                        "h": 20
+                      },
+                      "styles": {
+                        "fontFamily": "Inter",
+                        "fontSize": "14px",
+                        "fontWeight": "800",
+                        "lineHeight": "20px",
+                        "color": "#218653"
+                      }
+                    }
+                  ]
+                },
+                {
+                  "id": "n84",
+                  "name": "BonusRow",
+                  "component": "BonusRow",
+                  "componentPath": [
+                    "DataRoutes2",
+                    "RenderErrorBoundary",
+                    "Dashboard",
+                    "BonusRow"
+                  ],
+                  "sourceFile": "src/pages/dashboard/ui/Dashboard.tsx:151",
+                  "tag": "div",
+                  "kind": "component",
+                  "classes": "flex items-start gap-3 border-b border-border py-3 last:border-b-0",
+                  "rect": {
+                    "x": 33,
+                    "y": 859,
+                    "w": 324,
+                    "h": 100
+                  },
+                  "styles": {
+                    "padding": "12px 0px",
+                    "gap": "12px"
+                  },
+                  "children": [
+                    {
+                      "id": "n76",
+                      "name": "MemberAvatar",
+                      "component": "MemberAvatar",
+                      "componentPath": [
+                        "RenderErrorBoundary",
+                        "Dashboard",
+                        "BonusRow",
+                        "MemberAvatar"
+                      ],
+                      "sourceFile": "src/entities/bonus-row/ui/BonusRow.tsx:41",
+                      "tag": "span",
+                      "kind": "component",
+                      "text": "SY",
+                      "classes": "flex shrink-0 items-center justify-center rounded-full bg-accent-soft font-bold text-accent",
+                      "rect": {
+                        "x": 33,
+                        "y": 873,
+                        "w": 36,
+                        "h": 36
+                      },
+                      "styles": {
+                        "fontFamily": "Inter",
+                        "fontSize": "14px",
+                        "fontWeight": "700",
+                        "lineHeight": "21px",
+                        "color": "#3478d4",
+                        "background": "#e4eefc",
+                        "borderRadius": "33554400px"
+                      }
+                    },
+                    {
+                      "id": "n77",
+                      "name": "Sevara Yusupova",
+                      "component": "BonusRow",
+                      "componentPath": [
+                        "DataRoutes2",
+                        "RenderErrorBoundary",
+                        "Dashboard",
+                        "BonusRow"
+                      ],
+                      "sourceFile": "src/pages/dashboard/ui/Dashboard.tsx:151",
+                      "tag": "p",
+                      "kind": "text",
+                      "text": "Sevara Yusupova",
+                      "classes": "break-words text-sm font-bold",
+                      "rect": {
+                        "x": 81,
+                        "y": 871,
+                        "w": 119,
+                        "h": 20
+                      },
+                      "styles": {
+                        "fontFamily": "Inter",
+                        "fontSize": "14px",
+                        "fontWeight": "700",
+                        "lineHeight": "20px",
+                        "color": "#303744"
+                      }
+                    },
+                    {
+                      "id": "n78",
+                      "name": "Sertifikat testi",
+                      "component": "BonusRow",
+                      "componentPath": [
+                        "DataRoutes2",
+                        "RenderErrorBoundary",
+                        "Dashboard",
+                        "BonusRow"
+                      ],
+                      "sourceFile": "src/pages/dashboard/ui/Dashboard.tsx:151",
+                      "tag": "p",
+                      "kind": "text",
+                      "text": "Sertifikat testi",
+                      "classes": "break-words text-xs text-text-secondary",
+                      "rect": {
+                        "x": 81,
+                        "y": 891,
+                        "w": 239,
+                        "h": 16
+                      },
+                      "styles": {
+                        "fontFamily": "Inter",
+                        "fontSize": "12px",
+                        "fontWeight": "400",
+                        "lineHeight": "16px",
+                        "color": "#687386"
+                      }
+                    },
+                    {
+                      "id": "n79",
+                      "name": "CalendarClock",
+                      "component": "CalendarClock",
+                      "componentPath": [
+                        "RenderErrorBoundary",
+                        "Dashboard",
+                        "BonusRow",
+                        "CalendarClock"
+                      ],
+                      "sourceFile": "src/entities/bonus-row/ui/BonusRow.tsx:65",
+                      "tag": "svg",
+                      "kind": "component",
+                      "rect": {
+                        "x": 81,
+                        "y": 913,
+                        "w": 11,
+                        "h": 11
+                      },
+                      "styles": {}
+                    },
+                    {
+                      "id": "n80",
+                      "name": "(keyin yozilgan)",
+                      "component": "BonusRow",
+                      "componentPath": [
+                        "DataRoutes2",
+                        "RenderErrorBoundary",
+                        "Dashboard",
+                        "BonusRow"
+                      ],
+                      "sourceFile": "src/pages/dashboard/ui/Dashboard.tsx:151",
+                      "tag": "span",
+                      "kind": "text",
+                      "text": "(keyin yozilgan)",
+                      "classes": "font-semibold text-warning",
+                      "rect": {
+                        "x": 151,
+                        "y": 911,
+                        "w": 84,
+                        "h": 17
+                      },
+                      "styles": {
+                        "fontFamily": "Inter",
+                        "fontSize": "11px",
+                        "fontWeight": "600",
+                        "lineHeight": "17px",
+                        "color": "#d97706"
+                      }
+                    },
+                    {
+                      "id": "n81",
+                      "name": "18.12.2026 00:59",
+                      "component": "BonusRow",
+                      "componentPath": [
+                        "DataRoutes2",
+                        "RenderErrorBoundary",
+                        "Dashboard",
+                        "BonusRow"
+                      ],
+                      "sourceFile": "src/pages/dashboard/ui/Dashboard.tsx:151",
+                      "tag": "span",
+                      "kind": "text",
+                      "text": "18.12.2026 00:59",
+                      "rect": {
+                        "x": 81,
+                        "y": 929,
+                        "w": 88,
+                        "h": 17
+                      },
+                      "styles": {
+                        "fontFamily": "Inter",
+                        "fontSize": "11px",
+                        "fontWeight": "400",
+                        "lineHeight": "17px",
+                        "color": "#687386"
+                      }
+                    },
+                    {
+                      "id": "n82",
+                      "name": "T",
+                      "component": "BonusRow",
+                      "componentPath": [
+                        "DataRoutes2",
+                        "RenderErrorBoundary",
+                        "Dashboard",
+                        "BonusRow"
+                      ],
+                      "sourceFile": "src/pages/dashboard/ui/Dashboard.tsx:151",
+                      "tag": "span",
+                      "kind": "text",
+                      "text": "T",
+                      "rect": {
+                        "x": 181,
+                        "y": 929,
+                        "w": 7,
+                        "h": 17
+                      },
+                      "styles": {
+                        "fontFamily": "Inter",
+                        "fontSize": "11px",
+                        "fontWeight": "400",
+                        "lineHeight": "17px",
+                        "color": "#687386"
+                      }
+                    },
+                    {
+                      "id": "n83",
+                      "name": "+10",
+                      "component": "BonusRow",
+                      "componentPath": [
+                        "DataRoutes2",
+                        "RenderErrorBoundary",
+                        "Dashboard",
+                        "BonusRow"
+                      ],
+                      "sourceFile": "src/pages/dashboard/ui/Dashboard.tsx:151",
+                      "tag": "span",
+                      "kind": "text",
+                      "text": "+10",
+                      "classes": "text-sm font-extrabold text-success",
+                      "rect": {
+                        "x": 332,
+                        "y": 871,
+                        "w": 25,
+                        "h": 20
+                      },
+                      "styles": {
+                        "fontFamily": "Inter",
+                        "fontSize": "14px",
+                        "fontWeight": "800",
+                        "lineHeight": "20px",
+                        "color": "#218653"
+                      }
+                    }
+                  ]
+                },
+                {
+                  "id": "n93",
+                  "name": "BonusRow",
+                  "component": "BonusRow",
+                  "componentPath": [
+                    "DataRoutes2",
+                    "RenderErrorBoundary",
+                    "Dashboard",
+                    "BonusRow"
+                  ],
+                  "sourceFile": "src/pages/dashboard/ui/Dashboard.tsx:151",
+                  "tag": "div",
+                  "kind": "component",
+                  "classes": "flex items-start gap-3 border-b border-border py-3 last:border-b-0",
+                  "rect": {
+                    "x": 33,
+                    "y": 959,
+                    "w": 324,
+                    "h": 100
+                  },
+                  "styles": {
+                    "padding": "12px 0px",
+                    "gap": "12px"
+                  },
+                  "children": [
+                    {
+                      "id": "n85",
+                      "name": "MemberAvatar",
+                      "component": "MemberAvatar",
+                      "componentPath": [
+                        "RenderErrorBoundary",
+                        "Dashboard",
+                        "BonusRow",
+                        "MemberAvatar"
+                      ],
+                      "sourceFile": "src/entities/bonus-row/ui/BonusRow.tsx:41",
+                      "tag": "span",
+                      "kind": "component",
+                      "text": "M",
+                      "classes": "flex shrink-0 items-center justify-center rounded-full bg-accent-soft font-bold text-accent",
+                      "rect": {
+                        "x": 33,
+                        "y": 973,
+                        "w": 36,
+                        "h": 36
+                      },
+                      "styles": {
+                        "fontFamily": "Inter",
+                        "fontSize": "14px",
+                        "fontWeight": "700",
+                        "lineHeight": "21px",
+                        "color": "#3478d4",
+                        "background": "#e4eefc",
+                        "borderRadius": "33554400px"
+                      }
+                    },
+                    {
+                      "id": "n86",
+                      "name": "Madina",
+                      "component": "BonusRow",
+                      "componentPath": [
+                        "DataRoutes2",
+                        "RenderErrorBoundary",
+                        "Dashboard",
+                        "BonusRow"
+                      ],
+                      "sourceFile": "src/pages/dashboard/ui/Dashboard.tsx:151",
+                      "tag": "p",
+                      "kind": "text",
+                      "text": "Madina",
+                      "classes": "break-words text-sm font-bold",
+                      "rect": {
+                        "x": 81,
+                        "y": 971,
+                        "w": 51,
+                        "h": 20
+                      },
+                      "styles": {
+                        "fontFamily": "Inter",
+                        "fontSize": "14px",
+                        "fontWeight": "700",
+                        "lineHeight": "20px",
+                        "color": "#303744"
+                      }
+                    },
+                    {
+                      "id": "n87",
+                      "name": "Sertifikat testi",
+                      "component": "BonusRow",
+                      "componentPath": [
+                        "DataRoutes2",
+                        "RenderErrorBoundary",
+                        "Dashboard",
+                        "BonusRow"
+                      ],
+                      "sourceFile": "src/pages/dashboard/ui/Dashboard.tsx:151",
+                      "tag": "p",
+                      "kind": "text",
+                      "text": "Sertifikat testi",
+                      "classes": "break-words text-xs text-text-secondary",
+                      "rect": {
+                        "x": 81,
+                        "y": 991,
+                        "w": 239,
+                        "h": 16
+                      },
+                      "styles": {
+                        "fontFamily": "Inter",
+                        "fontSize": "12px",
+                        "fontWeight": "400",
+                        "lineHeight": "16px",
+                        "color": "#687386"
+                      }
+                    },
+                    {
+                      "id": "n88",
+                      "name": "CalendarClock",
+                      "component": "CalendarClock",
+                      "componentPath": [
+                        "RenderErrorBoundary",
+                        "Dashboard",
+                        "BonusRow",
+                        "CalendarClock"
+                      ],
+                      "sourceFile": "src/entities/bonus-row/ui/BonusRow.tsx:65",
+                      "tag": "svg",
+                      "kind": "component",
+                      "rect": {
+                        "x": 81,
+                        "y": 1013,
+                        "w": 11,
+                        "h": 11
+                      },
+                      "styles": {}
+                    },
+                    {
+                      "id": "n89",
+                      "name": "(keyin yozilgan)",
+                      "component": "BonusRow",
+                      "componentPath": [
+                        "DataRoutes2",
+                        "RenderErrorBoundary",
+                        "Dashboard",
+                        "BonusRow"
+                      ],
+                      "sourceFile": "src/pages/dashboard/ui/Dashboard.tsx:151",
+                      "tag": "span",
+                      "kind": "text",
+                      "text": "(keyin yozilgan)",
+                      "classes": "font-semibold text-warning",
+                      "rect": {
+                        "x": 151,
+                        "y": 1011,
+                        "w": 84,
+                        "h": 17
+                      },
+                      "styles": {
+                        "fontFamily": "Inter",
+                        "fontSize": "11px",
+                        "fontWeight": "600",
+                        "lineHeight": "17px",
+                        "color": "#d97706"
+                      }
+                    },
+                    {
+                      "id": "n90",
+                      "name": "18.12.2026 00:59",
+                      "component": "BonusRow",
+                      "componentPath": [
+                        "DataRoutes2",
+                        "RenderErrorBoundary",
+                        "Dashboard",
+                        "BonusRow"
+                      ],
+                      "sourceFile": "src/pages/dashboard/ui/Dashboard.tsx:151",
+                      "tag": "span",
+                      "kind": "text",
+                      "text": "18.12.2026 00:59",
+                      "rect": {
+                        "x": 81,
+                        "y": 1029,
+                        "w": 88,
+                        "h": 17
+                      },
+                      "styles": {
+                        "fontFamily": "Inter",
+                        "fontSize": "11px",
+                        "fontWeight": "400",
+                        "lineHeight": "17px",
+                        "color": "#687386"
+                      }
+                    },
+                    {
+                      "id": "n91",
+                      "name": "T",
+                      "component": "BonusRow",
+                      "componentPath": [
+                        "DataRoutes2",
+                        "RenderErrorBoundary",
+                        "Dashboard",
+                        "BonusRow"
+                      ],
+                      "sourceFile": "src/pages/dashboard/ui/Dashboard.tsx:151",
+                      "tag": "span",
+                      "kind": "text",
+                      "text": "T",
+                      "rect": {
+                        "x": 181,
+                        "y": 1029,
+                        "w": 7,
+                        "h": 17
+                      },
+                      "styles": {
+                        "fontFamily": "Inter",
+                        "fontSize": "11px",
+                        "fontWeight": "400",
+                        "lineHeight": "17px",
+                        "color": "#687386"
+                      }
+                    },
+                    {
+                      "id": "n92",
+                      "name": "+10",
+                      "component": "BonusRow",
+                      "componentPath": [
+                        "DataRoutes2",
+                        "RenderErrorBoundary",
+                        "Dashboard",
+                        "BonusRow"
+                      ],
+                      "sourceFile": "src/pages/dashboard/ui/Dashboard.tsx:151",
+                      "tag": "span",
+                      "kind": "text",
+                      "text": "+10",
+                      "classes": "text-sm font-extrabold text-success",
+                      "rect": {
+                        "x": 332,
+                        "y": 971,
+                        "w": 25,
+                        "h": 20
+                      },
+                      "styles": {
+                        "fontFamily": "Inter",
+                        "fontSize": "14px",
+                        "fontWeight": "800",
+                        "lineHeight": "20px",
+                        "color": "#218653"
+                      }
+                    }
+                  ]
+                },
+                {
+                  "id": "n102",
+                  "name": "BonusRow",
+                  "component": "BonusRow",
+                  "componentPath": [
+                    "DataRoutes2",
+                    "RenderErrorBoundary",
+                    "Dashboard",
+                    "BonusRow"
+                  ],
+                  "sourceFile": "src/pages/dashboard/ui/Dashboard.tsx:151",
+                  "tag": "div",
+                  "kind": "component",
+                  "classes": "flex items-start gap-3 border-b border-border py-3 last:border-b-0",
+                  "rect": {
+                    "x": 33,
+                    "y": 1059,
+                    "w": 324,
+                    "h": 100
+                  },
+                  "styles": {
+                    "padding": "12px 0px",
+                    "gap": "12px"
+                  },
+                  "children": [
+                    {
+                      "id": "n94",
+                      "name": "MemberAvatar",
+                      "component": "MemberAvatar",
+                      "componentPath": [
+                        "RenderErrorBoundary",
+                        "Dashboard",
+                        "BonusRow",
+                        "MemberAvatar"
+                      ],
+                      "sourceFile": "src/entities/bonus-row/ui/BonusRow.tsx:41",
+                      "tag": "span",
+                      "kind": "component",
+                      "text": "M",
+                      "classes": "flex shrink-0 items-center justify-center rounded-full bg-accent-soft font-bold text-accent",
+                      "rect": {
+                        "x": 33,
+                        "y": 1073,
+                        "w": 36,
+                        "h": 36
+                      },
+                      "styles": {
+                        "fontFamily": "Inter",
+                        "fontSize": "14px",
+                        "fontWeight": "700",
+                        "lineHeight": "21px",
+                        "color": "#3478d4",
+                        "background": "#e4eefc",
+                        "borderRadius": "33554400px"
+                      }
+                    },
+                    {
+                      "id": "n95",
+                      "name": "Madina",
+                      "component": "BonusRow",
+                      "componentPath": [
+                        "DataRoutes2",
+                        "RenderErrorBoundary",
+                        "Dashboard",
+                        "BonusRow"
+                      ],
+                      "sourceFile": "src/pages/dashboard/ui/Dashboard.tsx:151",
+                      "tag": "p",
+                      "kind": "text",
+                      "text": "Madina",
+                      "classes": "break-words text-sm font-bold",
+                      "rect": {
+                        "x": 81,
+                        "y": 1071,
+                        "w": 51,
+                        "h": 20
+                      },
+                      "styles": {
+                        "fontFamily": "Inter",
+                        "fontSize": "14px",
+                        "fontWeight": "700",
+                        "lineHeight": "20px",
+                        "color": "#303744"
+                      }
+                    },
+                    {
+                      "id": "n96",
+                      "name": "Sertifikat testi",
+                      "component": "BonusRow",
+                      "componentPath": [
+                        "DataRoutes2",
+                        "RenderErrorBoundary",
+                        "Dashboard",
+                        "BonusRow"
+                      ],
+                      "sourceFile": "src/pages/dashboard/ui/Dashboard.tsx:151",
+                      "tag": "p",
+                      "kind": "text",
+                      "text": "Sertifikat testi",
+                      "classes": "break-words text-xs text-text-secondary",
+                      "rect": {
+                        "x": 81,
+                        "y": 1091,
+                        "w": 239,
+                        "h": 16
+                      },
+                      "styles": {
+                        "fontFamily": "Inter",
+                        "fontSize": "12px",
+                        "fontWeight": "400",
+                        "lineHeight": "16px",
+                        "color": "#687386"
+                      }
+                    },
+                    {
+                      "id": "n97",
+                      "name": "CalendarClock",
+                      "component": "CalendarClock",
+                      "componentPath": [
+                        "RenderErrorBoundary",
+                        "Dashboard",
+                        "BonusRow",
+                        "CalendarClock"
+                      ],
+                      "sourceFile": "src/entities/bonus-row/ui/BonusRow.tsx:65",
+                      "tag": "svg",
+                      "kind": "component",
+                      "rect": {
+                        "x": 81,
+                        "y": 1113,
+                        "w": 11,
+                        "h": 11
+                      },
+                      "styles": {}
+                    },
+                    {
+                      "id": "n98",
+                      "name": "(keyin yozilgan)",
+                      "component": "BonusRow",
+                      "componentPath": [
+                        "DataRoutes2",
+                        "RenderErrorBoundary",
+                        "Dashboard",
+                        "BonusRow"
+                      ],
+                      "sourceFile": "src/pages/dashboard/ui/Dashboard.tsx:151",
+                      "tag": "span",
+                      "kind": "text",
+                      "text": "(keyin yozilgan)",
+                      "classes": "font-semibold text-warning",
+                      "rect": {
+                        "x": 151,
+                        "y": 1111,
+                        "w": 84,
+                        "h": 17
+                      },
+                      "styles": {
+                        "fontFamily": "Inter",
+                        "fontSize": "11px",
+                        "fontWeight": "600",
+                        "lineHeight": "17px",
+                        "color": "#d97706"
+                      }
+                    },
+                    {
+                      "id": "n99",
+                      "name": "18.12.2026 00:59",
+                      "component": "BonusRow",
+                      "componentPath": [
+                        "DataRoutes2",
+                        "RenderErrorBoundary",
+                        "Dashboard",
+                        "BonusRow"
+                      ],
+                      "sourceFile": "src/pages/dashboard/ui/Dashboard.tsx:151",
+                      "tag": "span",
+                      "kind": "text",
+                      "text": "18.12.2026 00:59",
+                      "rect": {
+                        "x": 81,
+                        "y": 1129,
+                        "w": 88,
+                        "h": 17
+                      },
+                      "styles": {
+                        "fontFamily": "Inter",
+                        "fontSize": "11px",
+                        "fontWeight": "400",
+                        "lineHeight": "17px",
+                        "color": "#687386"
+                      }
+                    },
+                    {
+                      "id": "n100",
+                      "name": "T",
+                      "component": "BonusRow",
+                      "componentPath": [
+                        "DataRoutes2",
+                        "RenderErrorBoundary",
+                        "Dashboard",
+                        "BonusRow"
+                      ],
+                      "sourceFile": "src/pages/dashboard/ui/Dashboard.tsx:151",
+                      "tag": "span",
+                      "kind": "text",
+                      "text": "T",
+                      "rect": {
+                        "x": 181,
+                        "y": 1129,
+                        "w": 7,
+                        "h": 17
+                      },
+                      "styles": {
+                        "fontFamily": "Inter",
+                        "fontSize": "11px",
+                        "fontWeight": "400",
+                        "lineHeight": "17px",
+                        "color": "#687386"
+                      }
+                    },
+                    {
+                      "id": "n101",
+                      "name": "+10",
+                      "component": "BonusRow",
+                      "componentPath": [
+                        "DataRoutes2",
+                        "RenderErrorBoundary",
+                        "Dashboard",
+                        "BonusRow"
+                      ],
+                      "sourceFile": "src/pages/dashboard/ui/Dashboard.tsx:151",
+                      "tag": "span",
+                      "kind": "text",
+                      "text": "+10",
+                      "classes": "text-sm font-extrabold text-success",
+                      "rect": {
+                        "x": 332,
+                        "y": 1071,
+                        "w": 25,
+                        "h": 20
+                      },
+                      "styles": {
+                        "fontFamily": "Inter",
+                        "fontSize": "14px",
+                        "fontWeight": "800",
+                        "lineHeight": "20px",
+                        "color": "#218653"
+                      }
+                    }
+                  ]
+                },
+                {
+                  "id": "n111",
+                  "name": "BonusRow",
+                  "component": "BonusRow",
+                  "componentPath": [
+                    "DataRoutes2",
+                    "RenderErrorBoundary",
+                    "Dashboard",
+                    "BonusRow"
+                  ],
+                  "sourceFile": "src/pages/dashboard/ui/Dashboard.tsx:151",
+                  "tag": "div",
+                  "kind": "component",
+                  "classes": "flex items-start gap-3 border-b border-border py-3 last:border-b-0",
+                  "rect": {
+                    "x": 33,
+                    "y": 1159,
+                    "w": 324,
+                    "h": 100
+                  },
+                  "styles": {
+                    "padding": "12px 0px",
+                    "gap": "12px"
+                  },
+                  "children": [
+                    {
+                      "id": "n103",
+                      "name": "MemberAvatar",
+                      "component": "MemberAvatar",
+                      "componentPath": [
+                        "RenderErrorBoundary",
+                        "Dashboard",
+                        "BonusRow",
+                        "MemberAvatar"
+                      ],
+                      "sourceFile": "src/entities/bonus-row/ui/BonusRow.tsx:41",
+                      "tag": "span",
+                      "kind": "component",
+                      "text": "M",
+                      "classes": "flex shrink-0 items-center justify-center rounded-full bg-accent-soft font-bold text-accent",
+                      "rect": {
+                        "x": 33,
+                        "y": 1173,
+                        "w": 36,
+                        "h": 36
+                      },
+                      "styles": {
+                        "fontFamily": "Inter",
+                        "fontSize": "14px",
+                        "fontWeight": "700",
+                        "lineHeight": "21px",
+                        "color": "#3478d4",
+                        "background": "#e4eefc",
+                        "borderRadius": "33554400px"
+                      }
+                    },
+                    {
+                      "id": "n104",
+                      "name": "Madina",
+                      "component": "BonusRow",
+                      "componentPath": [
+                        "DataRoutes2",
+                        "RenderErrorBoundary",
+                        "Dashboard",
+                        "BonusRow"
+                      ],
+                      "sourceFile": "src/pages/dashboard/ui/Dashboard.tsx:151",
+                      "tag": "p",
+                      "kind": "text",
+                      "text": "Madina",
+                      "classes": "break-words text-sm font-bold",
+                      "rect": {
+                        "x": 81,
+                        "y": 1171,
+                        "w": 51,
+                        "h": 20
+                      },
+                      "styles": {
+                        "fontFamily": "Inter",
+                        "fontSize": "14px",
+                        "fontWeight": "700",
+                        "lineHeight": "20px",
+                        "color": "#303744"
+                      }
+                    },
+                    {
+                      "id": "n105",
+                      "name": "Sertifikat testi",
+                      "component": "BonusRow",
+                      "componentPath": [
+                        "DataRoutes2",
+                        "RenderErrorBoundary",
+                        "Dashboard",
+                        "BonusRow"
+                      ],
+                      "sourceFile": "src/pages/dashboard/ui/Dashboard.tsx:151",
+                      "tag": "p",
+                      "kind": "text",
+                      "text": "Sertifikat testi",
+                      "classes": "break-words text-xs text-text-secondary",
+                      "rect": {
+                        "x": 81,
+                        "y": 1191,
+                        "w": 246,
+                        "h": 16
+                      },
+                      "styles": {
+                        "fontFamily": "Inter",
+                        "fontSize": "12px",
+                        "fontWeight": "400",
+                        "lineHeight": "16px",
+                        "color": "#687386"
+                      }
+                    },
+                    {
+                      "id": "n106",
+                      "name": "CalendarClock",
+                      "component": "CalendarClock",
+                      "componentPath": [
+                        "RenderErrorBoundary",
+                        "Dashboard",
+                        "BonusRow",
+                        "CalendarClock"
+                      ],
+                      "sourceFile": "src/entities/bonus-row/ui/BonusRow.tsx:65",
+                      "tag": "svg",
+                      "kind": "component",
+                      "rect": {
+                        "x": 81,
+                        "y": 1213,
+                        "w": 11,
+                        "h": 11
+                      },
+                      "styles": {}
+                    },
+                    {
+                      "id": "n107",
+                      "name": "(keyin yozilgan)",
+                      "component": "BonusRow",
+                      "componentPath": [
+                        "DataRoutes2",
+                        "RenderErrorBoundary",
+                        "Dashboard",
+                        "BonusRow"
+                      ],
+                      "sourceFile": "src/pages/dashboard/ui/Dashboard.tsx:151",
+                      "tag": "span",
+                      "kind": "text",
+                      "text": "(keyin yozilgan)",
+                      "classes": "font-semibold text-warning",
+                      "rect": {
+                        "x": 150,
+                        "y": 1211,
+                        "w": 84,
+                        "h": 17
+                      },
+                      "styles": {
+                        "fontFamily": "Inter",
+                        "fontSize": "11px",
+                        "fontWeight": "600",
+                        "lineHeight": "17px",
+                        "color": "#d97706"
+                      }
+                    },
+                    {
+                      "id": "n108",
+                      "name": "18.12.2026 00:59",
+                      "component": "BonusRow",
+                      "componentPath": [
+                        "DataRoutes2",
+                        "RenderErrorBoundary",
+                        "Dashboard",
+                        "BonusRow"
+                      ],
+                      "sourceFile": "src/pages/dashboard/ui/Dashboard.tsx:151",
+                      "tag": "span",
+                      "kind": "text",
+                      "text": "18.12.2026 00:59",
+                      "rect": {
+                        "x": 81,
+                        "y": 1229,
+                        "w": 88,
+                        "h": 17
+                      },
+                      "styles": {
+                        "fontFamily": "Inter",
+                        "fontSize": "11px",
+                        "fontWeight": "400",
+                        "lineHeight": "17px",
+                        "color": "#687386"
+                      }
+                    },
+                    {
+                      "id": "n109",
+                      "name": "T",
+                      "component": "BonusRow",
+                      "componentPath": [
+                        "DataRoutes2",
+                        "RenderErrorBoundary",
+                        "Dashboard",
+                        "BonusRow"
+                      ],
+                      "sourceFile": "src/pages/dashboard/ui/Dashboard.tsx:151",
+                      "tag": "span",
+                      "kind": "text",
+                      "text": "T",
+                      "rect": {
+                        "x": 181,
+                        "y": 1229,
+                        "w": 7,
+                        "h": 17
+                      },
+                      "styles": {
+                        "fontFamily": "Inter",
+                        "fontSize": "11px",
+                        "fontWeight": "400",
+                        "lineHeight": "17px",
+                        "color": "#687386"
+                      }
+                    },
+                    {
+                      "id": "n110",
+                      "name": "+5",
+                      "component": "BonusRow",
+                      "componentPath": [
+                        "DataRoutes2",
+                        "RenderErrorBoundary",
+                        "Dashboard",
+                        "BonusRow"
+                      ],
+                      "sourceFile": "src/pages/dashboard/ui/Dashboard.tsx:151",
+                      "tag": "span",
+                      "kind": "text",
+                      "text": "+5",
+                      "classes": "text-sm font-extrabold text-success",
+                      "rect": {
+                        "x": 339,
+                        "y": 1171,
+                        "w": 18,
+                        "h": 20
+                      },
+                      "styles": {
+                        "fontFamily": "Inter",
+                        "fontSize": "14px",
+                        "fontWeight": "800",
+                        "lineHeight": "20px",
+                        "color": "#218653"
+                      }
+                    }
+                  ]
+                },
+                {
+                  "id": "n120",
+                  "name": "BonusRow",
+                  "component": "BonusRow",
+                  "componentPath": [
+                    "DataRoutes2",
+                    "RenderErrorBoundary",
+                    "Dashboard",
+                    "BonusRow"
+                  ],
+                  "sourceFile": "src/pages/dashboard/ui/Dashboard.tsx:151",
+                  "tag": "div",
+                  "kind": "component",
+                  "classes": "flex items-start gap-3 border-b border-border py-3 last:border-b-0",
+                  "rect": {
+                    "x": 33,
+                    "y": 1259,
+                    "w": 324,
+                    "h": 100
+                  },
+                  "styles": {
+                    "padding": "12px 0px",
+                    "gap": "12px"
+                  },
+                  "children": [
+                    {
+                      "id": "n112",
+                      "name": "MemberAvatar",
+                      "component": "MemberAvatar",
+                      "componentPath": [
+                        "RenderErrorBoundary",
+                        "Dashboard",
+                        "BonusRow",
+                        "MemberAvatar"
+                      ],
+                      "sourceFile": "src/entities/bonus-row/ui/BonusRow.tsx:41",
+                      "tag": "span",
+                      "kind": "component",
+                      "text": "SY",
+                      "classes": "flex shrink-0 items-center justify-center rounded-full bg-accent-soft font-bold text-accent",
+                      "rect": {
+                        "x": 33,
+                        "y": 1273,
+                        "w": 36,
+                        "h": 36
+                      },
+                      "styles": {
+                        "fontFamily": "Inter",
+                        "fontSize": "14px",
+                        "fontWeight": "700",
+                        "lineHeight": "21px",
+                        "color": "#3478d4",
+                        "background": "#e4eefc",
+                        "borderRadius": "33554400px"
+                      }
+                    },
+                    {
+                      "id": "n113",
+                      "name": "Sevara Yusupova",
+                      "component": "BonusRow",
+                      "componentPath": [
+                        "DataRoutes2",
+                        "RenderErrorBoundary",
+                        "Dashboard",
+                        "BonusRow"
+                      ],
+                      "sourceFile": "src/pages/dashboard/ui/Dashboard.tsx:151",
+                      "tag": "p",
+                      "kind": "text",
+                      "text": "Sevara Yusupova",
+                      "classes": "break-words text-sm font-bold",
+                      "rect": {
+                        "x": 81,
+                        "y": 1271,
+                        "w": 119,
+                        "h": 20
+                      },
+                      "styles": {
+                        "fontFamily": "Inter",
+                        "fontSize": "14px",
+                        "fontWeight": "700",
+                        "lineHeight": "20px",
+                        "color": "#303744"
+                      }
+                    },
+                    {
+                      "id": "n114",
+                      "name": "Sertifikat testi",
+                      "component": "BonusRow",
+                      "componentPath": [
+                        "DataRoutes2",
+                        "RenderErrorBoundary",
+                        "Dashboard",
+                        "BonusRow"
+                      ],
+                      "sourceFile": "src/pages/dashboard/ui/Dashboard.tsx:151",
+                      "tag": "p",
+                      "kind": "text",
+                      "text": "Sertifikat testi",
+                      "classes": "break-words text-xs text-text-secondary",
+                      "rect": {
+                        "x": 81,
+                        "y": 1291,
+                        "w": 239,
+                        "h": 16
+                      },
+                      "styles": {
+                        "fontFamily": "Inter",
+                        "fontSize": "12px",
+                        "fontWeight": "400",
+                        "lineHeight": "16px",
+                        "color": "#687386"
+                      }
+                    },
+                    {
+                      "id": "n115",
+                      "name": "CalendarClock",
+                      "component": "CalendarClock",
+                      "componentPath": [
+                        "RenderErrorBoundary",
+                        "Dashboard",
+                        "BonusRow",
+                        "CalendarClock"
+                      ],
+                      "sourceFile": "src/entities/bonus-row/ui/BonusRow.tsx:65",
+                      "tag": "svg",
+                      "kind": "component",
+                      "rect": {
+                        "x": 81,
+                        "y": 1313,
+                        "w": 11,
+                        "h": 11
+                      },
+                      "styles": {}
+                    },
+                    {
+                      "id": "n116",
+                      "name": "(keyin yozilgan)",
+                      "component": "BonusRow",
+                      "componentPath": [
+                        "DataRoutes2",
+                        "RenderErrorBoundary",
+                        "Dashboard",
+                        "BonusRow"
+                      ],
+                      "sourceFile": "src/pages/dashboard/ui/Dashboard.tsx:151",
+                      "tag": "span",
+                      "kind": "text",
+                      "text": "(keyin yozilgan)",
+                      "classes": "font-semibold text-warning",
+                      "rect": {
+                        "x": 151,
+                        "y": 1311,
+                        "w": 84,
+                        "h": 17
+                      },
+                      "styles": {
+                        "fontFamily": "Inter",
+                        "fontSize": "11px",
+                        "fontWeight": "600",
+                        "lineHeight": "17px",
+                        "color": "#d97706"
+                      }
+                    },
+                    {
+                      "id": "n117",
+                      "name": "18.12.2026 00:59",
+                      "component": "BonusRow",
+                      "componentPath": [
+                        "DataRoutes2",
+                        "RenderErrorBoundary",
+                        "Dashboard",
+                        "BonusRow"
+                      ],
+                      "sourceFile": "src/pages/dashboard/ui/Dashboard.tsx:151",
+                      "tag": "span",
+                      "kind": "text",
+                      "text": "18.12.2026 00:59",
+                      "rect": {
+                        "x": 81,
+                        "y": 1329,
+                        "w": 88,
+                        "h": 17
+                      },
+                      "styles": {
+                        "fontFamily": "Inter",
+                        "fontSize": "11px",
+                        "fontWeight": "400",
+                        "lineHeight": "17px",
+                        "color": "#687386"
+                      }
+                    },
+                    {
+                      "id": "n118",
+                      "name": "T",
+                      "component": "BonusRow",
+                      "componentPath": [
+                        "DataRoutes2",
+                        "RenderErrorBoundary",
+                        "Dashboard",
+                        "BonusRow"
+                      ],
+                      "sourceFile": "src/pages/dashboard/ui/Dashboard.tsx:151",
+                      "tag": "span",
+                      "kind": "text",
+                      "text": "T",
+                      "rect": {
+                        "x": 181,
+                        "y": 1329,
+                        "w": 7,
+                        "h": 17
+                      },
+                      "styles": {
+                        "fontFamily": "Inter",
+                        "fontSize": "11px",
+                        "fontWeight": "400",
+                        "lineHeight": "17px",
+                        "color": "#687386"
+                      }
+                    },
+                    {
+                      "id": "n119",
+                      "name": "+10",
+                      "component": "BonusRow",
+                      "componentPath": [
+                        "DataRoutes2",
+                        "RenderErrorBoundary",
+                        "Dashboard",
+                        "BonusRow"
+                      ],
+                      "sourceFile": "src/pages/dashboard/ui/Dashboard.tsx:151",
+                      "tag": "span",
+                      "kind": "text",
+                      "text": "+10",
+                      "classes": "text-sm font-extrabold text-success",
+                      "rect": {
+                        "x": 332,
+                        "y": 1271,
+                        "w": 25,
+                        "h": 20
+                      },
+                      "styles": {
+                        "fontFamily": "Inter",
+                        "fontSize": "14px",
+                        "fontWeight": "800",
+                        "lineHeight": "20px",
+                        "color": "#218653"
+                      }
+                    }
+                  ]
+                },
+                {
+                  "id": "n129",
+                  "name": "BonusRow",
+                  "component": "BonusRow",
+                  "componentPath": [
+                    "DataRoutes2",
+                    "RenderErrorBoundary",
+                    "Dashboard",
+                    "BonusRow"
+                  ],
+                  "sourceFile": "src/pages/dashboard/ui/Dashboard.tsx:151",
+                  "tag": "div",
+                  "kind": "component",
+                  "classes": "flex items-start gap-3 border-b border-border py-3 last:border-b-0",
+                  "rect": {
+                    "x": 33,
+                    "y": 1359,
+                    "w": 324,
+                    "h": 100
+                  },
+                  "styles": {
+                    "padding": "12px 0px",
+                    "gap": "12px"
+                  },
+                  "children": [
+                    {
+                      "id": "n121",
+                      "name": "MemberAvatar",
+                      "component": "MemberAvatar",
+                      "componentPath": [
+                        "RenderErrorBoundary",
+                        "Dashboard",
+                        "BonusRow",
+                        "MemberAvatar"
+                      ],
+                      "sourceFile": "src/entities/bonus-row/ui/BonusRow.tsx:41",
+                      "tag": "span",
+                      "kind": "component",
+                      "text": "M",
+                      "classes": "flex shrink-0 items-center justify-center rounded-full bg-accent-soft font-bold text-accent",
+                      "rect": {
+                        "x": 33,
+                        "y": 1373,
+                        "w": 36,
+                        "h": 36
+                      },
+                      "styles": {
+                        "fontFamily": "Inter",
+                        "fontSize": "14px",
+                        "fontWeight": "700",
+                        "lineHeight": "21px",
+                        "color": "#3478d4",
+                        "background": "#e4eefc",
+                        "borderRadius": "33554400px"
+                      }
+                    },
+                    {
+                      "id": "n122",
+                      "name": "Madina",
+                      "component": "BonusRow",
+                      "componentPath": [
+                        "DataRoutes2",
+                        "RenderErrorBoundary",
+                        "Dashboard",
+                        "BonusRow"
+                      ],
+                      "sourceFile": "src/pages/dashboard/ui/Dashboard.tsx:151",
+                      "tag": "p",
+                      "kind": "text",
+                      "text": "Madina",
+                      "classes": "break-words text-sm font-bold",
+                      "rect": {
+                        "x": 81,
+                        "y": 1371,
+                        "w": 51,
+                        "h": 20
+                      },
+                      "styles": {
+                        "fontFamily": "Inter",
+                        "fontSize": "14px",
+                        "fontWeight": "700",
+                        "lineHeight": "20px",
+                        "color": "#303744"
+                      }
+                    },
+                    {
+                      "id": "n123",
+                      "name": "Sertifikat testi",
+                      "component": "BonusRow",
+                      "componentPath": [
+                        "DataRoutes2",
+                        "RenderErrorBoundary",
+                        "Dashboard",
+                        "BonusRow"
+                      ],
+                      "sourceFile": "src/pages/dashboard/ui/Dashboard.tsx:151",
+                      "tag": "p",
+                      "kind": "text",
+                      "text": "Sertifikat testi",
+                      "classes": "break-words text-xs text-text-secondary",
+                      "rect": {
+                        "x": 81,
+                        "y": 1391,
+                        "w": 239,
+                        "h": 16
+                      },
+                      "styles": {
+                        "fontFamily": "Inter",
+                        "fontSize": "12px",
+                        "fontWeight": "400",
+                        "lineHeight": "16px",
+                        "color": "#687386"
+                      }
+                    },
+                    {
+                      "id": "n124",
+                      "name": "CalendarClock",
+                      "component": "CalendarClock",
+                      "componentPath": [
+                        "RenderErrorBoundary",
+                        "Dashboard",
+                        "BonusRow",
+                        "CalendarClock"
+                      ],
+                      "sourceFile": "src/entities/bonus-row/ui/BonusRow.tsx:65",
+                      "tag": "svg",
+                      "kind": "component",
+                      "rect": {
+                        "x": 81,
+                        "y": 1413,
+                        "w": 11,
+                        "h": 11
+                      },
+                      "styles": {}
+                    },
+                    {
+                      "id": "n125",
+                      "name": "(keyin yozilgan)",
+                      "component": "BonusRow",
+                      "componentPath": [
+                        "DataRoutes2",
+                        "RenderErrorBoundary",
+                        "Dashboard",
+                        "BonusRow"
+                      ],
+                      "sourceFile": "src/pages/dashboard/ui/Dashboard.tsx:151",
+                      "tag": "span",
+                      "kind": "text",
+                      "text": "(keyin yozilgan)",
+                      "classes": "font-semibold text-warning",
+                      "rect": {
+                        "x": 150,
+                        "y": 1411,
+                        "w": 84,
+                        "h": 17
+                      },
+                      "styles": {
+                        "fontFamily": "Inter",
+                        "fontSize": "11px",
+                        "fontWeight": "600",
+                        "lineHeight": "17px",
+                        "color": "#d97706"
+                      }
+                    },
+                    {
+                      "id": "n126",
+                      "name": "18.12.2026 00:59",
+                      "component": "BonusRow",
+                      "componentPath": [
+                        "DataRoutes2",
+                        "RenderErrorBoundary",
+                        "Dashboard",
+                        "BonusRow"
+                      ],
+                      "sourceFile": "src/pages/dashboard/ui/Dashboard.tsx:151",
+                      "tag": "span",
+                      "kind": "text",
+                      "text": "18.12.2026 00:59",
+                      "rect": {
+                        "x": 81,
+                        "y": 1429,
+                        "w": 88,
+                        "h": 17
+                      },
+                      "styles": {
+                        "fontFamily": "Inter",
+                        "fontSize": "11px",
+                        "fontWeight": "400",
+                        "lineHeight": "17px",
+                        "color": "#687386"
+                      }
+                    },
+                    {
+                      "id": "n127",
+                      "name": "T",
+                      "component": "BonusRow",
+                      "componentPath": [
+                        "DataRoutes2",
+                        "RenderErrorBoundary",
+                        "Dashboard",
+                        "BonusRow"
+                      ],
+                      "sourceFile": "src/pages/dashboard/ui/Dashboard.tsx:151",
+                      "tag": "span",
+                      "kind": "text",
+                      "text": "T",
+                      "rect": {
+                        "x": 181,
+                        "y": 1429,
+                        "w": 7,
+                        "h": 17
+                      },
+                      "styles": {
+                        "fontFamily": "Inter",
+                        "fontSize": "11px",
+                        "fontWeight": "400",
+                        "lineHeight": "17px",
+                        "color": "#687386"
+                      }
+                    },
+                    {
+                      "id": "n128",
+                      "name": "+10",
+                      "component": "BonusRow",
+                      "componentPath": [
+                        "DataRoutes2",
+                        "RenderErrorBoundary",
+                        "Dashboard",
+                        "BonusRow"
+                      ],
+                      "sourceFile": "src/pages/dashboard/ui/Dashboard.tsx:151",
+                      "tag": "span",
+                      "kind": "text",
+                      "text": "+10",
+                      "classes": "text-sm font-extrabold text-success",
+                      "rect": {
+                        "x": 332,
+                        "y": 1371,
+                        "w": 25,
+                        "h": 20
+                      },
+                      "styles": {
+                        "fontFamily": "Inter",
+                        "fontSize": "14px",
+                        "fontWeight": "800",
+                        "lineHeight": "20px",
+                        "color": "#218653"
+                      }
+                    }
+                  ]
+                },
+                {
+                  "id": "n138",
+                  "name": "BonusRow",
+                  "component": "BonusRow",
+                  "componentPath": [
+                    "DataRoutes2",
+                    "RenderErrorBoundary",
+                    "Dashboard",
+                    "BonusRow"
+                  ],
+                  "sourceFile": "src/pages/dashboard/ui/Dashboard.tsx:151",
+                  "tag": "div",
+                  "kind": "component",
+                  "classes": "flex items-start gap-3 border-b border-border py-3 last:border-b-0",
+                  "rect": {
+                    "x": 33,
+                    "y": 1459,
+                    "w": 324,
+                    "h": 100
+                  },
+                  "styles": {
+                    "padding": "12px 0px",
+                    "gap": "12px"
+                  },
+                  "children": [
+                    {
+                      "id": "n130",
+                      "name": "MemberAvatar",
+                      "component": "MemberAvatar",
+                      "componentPath": [
+                        "RenderErrorBoundary",
+                        "Dashboard",
+                        "BonusRow",
+                        "MemberAvatar"
+                      ],
+                      "sourceFile": "src/entities/bonus-row/ui/BonusRow.tsx:41",
+                      "tag": "span",
+                      "kind": "component",
+                      "text": "M",
+                      "classes": "flex shrink-0 items-center justify-center rounded-full bg-accent-soft font-bold text-accent",
+                      "rect": {
+                        "x": 33,
+                        "y": 1473,
+                        "w": 36,
+                        "h": 36
+                      },
+                      "styles": {
+                        "fontFamily": "Inter",
+                        "fontSize": "14px",
+                        "fontWeight": "700",
+                        "lineHeight": "21px",
+                        "color": "#3478d4",
+                        "background": "#e4eefc",
+                        "borderRadius": "33554400px"
+                      }
+                    },
+                    {
+                      "id": "n131",
+                      "name": "Madina",
+                      "component": "BonusRow",
+                      "componentPath": [
+                        "DataRoutes2",
+                        "RenderErrorBoundary",
+                        "Dashboard",
+                        "BonusRow"
+                      ],
+                      "sourceFile": "src/pages/dashboard/ui/Dashboard.tsx:151",
+                      "tag": "p",
+                      "kind": "text",
+                      "text": "Madina",
+                      "classes": "break-words text-sm font-bold",
+                      "rect": {
+                        "x": 81,
+                        "y": 1471,
+                        "w": 51,
+                        "h": 20
+                      },
+                      "styles": {
+                        "fontFamily": "Inter",
+                        "fontSize": "14px",
+                        "fontWeight": "700",
+                        "lineHeight": "20px",
+                        "color": "#303744"
+                      }
+                    },
+                    {
+                      "id": "n132",
+                      "name": "Sertifikat testi",
+                      "component": "BonusRow",
+                      "componentPath": [
+                        "DataRoutes2",
+                        "RenderErrorBoundary",
+                        "Dashboard",
+                        "BonusRow"
+                      ],
+                      "sourceFile": "src/pages/dashboard/ui/Dashboard.tsx:151",
+                      "tag": "p",
+                      "kind": "text",
+                      "text": "Sertifikat testi",
+                      "classes": "break-words text-xs text-text-secondary",
+                      "rect": {
+                        "x": 81,
+                        "y": 1491,
+                        "w": 239,
+                        "h": 16
+                      },
+                      "styles": {
+                        "fontFamily": "Inter",
+                        "fontSize": "12px",
+                        "fontWeight": "400",
+                        "lineHeight": "16px",
+                        "color": "#687386"
+                      }
+                    },
+                    {
+                      "id": "n133",
+                      "name": "CalendarClock",
+                      "component": "CalendarClock",
+                      "componentPath": [
+                        "RenderErrorBoundary",
+                        "Dashboard",
+                        "BonusRow",
+                        "CalendarClock"
+                      ],
+                      "sourceFile": "src/entities/bonus-row/ui/BonusRow.tsx:65",
+                      "tag": "svg",
+                      "kind": "component",
+                      "rect": {
+                        "x": 81,
+                        "y": 1513,
+                        "w": 11,
+                        "h": 11
+                      },
+                      "styles": {}
+                    },
+                    {
+                      "id": "n134",
+                      "name": "(keyin yozilgan)",
+                      "component": "BonusRow",
+                      "componentPath": [
+                        "DataRoutes2",
+                        "RenderErrorBoundary",
+                        "Dashboard",
+                        "BonusRow"
+                      ],
+                      "sourceFile": "src/pages/dashboard/ui/Dashboard.tsx:151",
+                      "tag": "span",
+                      "kind": "text",
+                      "text": "(keyin yozilgan)",
+                      "classes": "font-semibold text-warning",
+                      "rect": {
+                        "x": 151,
+                        "y": 1511,
+                        "w": 84,
+                        "h": 17
+                      },
+                      "styles": {
+                        "fontFamily": "Inter",
+                        "fontSize": "11px",
+                        "fontWeight": "600",
+                        "lineHeight": "17px",
+                        "color": "#d97706"
+                      }
+                    },
+                    {
+                      "id": "n135",
+                      "name": "18.12.2026 00:59",
+                      "component": "BonusRow",
+                      "componentPath": [
+                        "DataRoutes2",
+                        "RenderErrorBoundary",
+                        "Dashboard",
+                        "BonusRow"
+                      ],
+                      "sourceFile": "src/pages/dashboard/ui/Dashboard.tsx:151",
+                      "tag": "span",
+                      "kind": "text",
+                      "text": "18.12.2026 00:59",
+                      "rect": {
+                        "x": 81,
+                        "y": 1529,
+                        "w": 88,
+                        "h": 17
+                      },
+                      "styles": {
+                        "fontFamily": "Inter",
+                        "fontSize": "11px",
+                        "fontWeight": "400",
+                        "lineHeight": "17px",
+                        "color": "#687386"
+                      }
+                    },
+                    {
+                      "id": "n136",
+                      "name": "T",
+                      "component": "BonusRow",
+                      "componentPath": [
+                        "DataRoutes2",
+                        "RenderErrorBoundary",
+                        "Dashboard",
+                        "BonusRow"
+                      ],
+                      "sourceFile": "src/pages/dashboard/ui/Dashboard.tsx:151",
+                      "tag": "span",
+                      "kind": "text",
+                      "text": "T",
+                      "rect": {
+                        "x": 181,
+                        "y": 1529,
+                        "w": 7,
+                        "h": 17
+                      },
+                      "styles": {
+                        "fontFamily": "Inter",
+                        "fontSize": "11px",
+                        "fontWeight": "400",
+                        "lineHeight": "17px",
+                        "color": "#687386"
+                      }
+                    },
+                    {
+                      "id": "n137",
+                      "name": "+10",
+                      "component": "BonusRow",
+                      "componentPath": [
+                        "DataRoutes2",
+                        "RenderErrorBoundary",
+                        "Dashboard",
+                        "BonusRow"
+                      ],
+                      "sourceFile": "src/pages/dashboard/ui/Dashboard.tsx:151",
+                      "tag": "span",
+                      "kind": "text",
+                      "text": "+10",
+                      "classes": "text-sm font-extrabold text-success",
+                      "rect": {
+                        "x": 332,
+                        "y": 1471,
+                        "w": 25,
+                        "h": 20
+                      },
+                      "styles": {
+                        "fontFamily": "Inter",
+                        "fontSize": "14px",
+                        "fontWeight": "800",
+                        "lineHeight": "20px",
+                        "color": "#218653"
+                      }
+                    }
+                  ]
+                },
+                {
+                  "id": "n147",
+                  "name": "BonusRow",
+                  "component": "BonusRow",
+                  "componentPath": [
+                    "DataRoutes2",
+                    "RenderErrorBoundary",
+                    "Dashboard",
+                    "BonusRow"
+                  ],
+                  "sourceFile": "src/pages/dashboard/ui/Dashboard.tsx:151",
+                  "tag": "div",
+                  "kind": "component",
+                  "classes": "flex items-start gap-3 border-b border-border py-3 last:border-b-0",
+                  "rect": {
+                    "x": 33,
+                    "y": 1559,
+                    "w": 324,
+                    "h": 99
+                  },
+                  "styles": {
+                    "padding": "12px 0px",
+                    "gap": "12px"
+                  },
+                  "children": [
+                    {
+                      "id": "n139",
+                      "name": "MemberAvatar",
+                      "component": "MemberAvatar",
+                      "componentPath": [
+                        "RenderErrorBoundary",
+                        "Dashboard",
+                        "BonusRow",
+                        "MemberAvatar"
+                      ],
+                      "sourceFile": "src/entities/bonus-row/ui/BonusRow.tsx:41",
+                      "tag": "span",
+                      "kind": "component",
+                      "text": "DT",
+                      "classes": "flex shrink-0 items-center justify-center rounded-full bg-accent-soft font-bold text-accent",
+                      "rect": {
+                        "x": 33,
+                        "y": 1573,
+                        "w": 36,
+                        "h": 36
+                      },
+                      "styles": {
+                        "fontFamily": "Inter",
+                        "fontSize": "14px",
+                        "fontWeight": "700",
+                        "lineHeight": "21px",
+                        "color": "#3478d4",
+                        "background": "#e4eefc",
+                        "borderRadius": "33554400px"
+                      }
+                    },
+                    {
+                      "id": "n140",
+                      "name": "Dilnoza Toshpo‘latova",
+                      "component": "BonusRow",
+                      "componentPath": [
+                        "DataRoutes2",
+                        "RenderErrorBoundary",
+                        "Dashboard",
+                        "BonusRow"
+                      ],
+                      "sourceFile": "src/pages/dashboard/ui/Dashboard.tsx:151",
+                      "tag": "p",
+                      "kind": "text",
+                      "text": "Dilnoza Toshpo‘latova",
+                      "classes": "break-words text-sm font-bold",
+                      "rect": {
+                        "x": 81,
+                        "y": 1571,
+                        "w": 150,
+                        "h": 20
+                      },
+                      "styles": {
+                        "fontFamily": "Inter",
+                        "fontSize": "14px",
+                        "fontWeight": "700",
+                        "lineHeight": "20px",
+                        "color": "#303744"
+                      }
+                    },
+                    {
+                      "id": "n141",
+                      "name": "Sertifikat testi",
+                      "component": "BonusRow",
+                      "componentPath": [
+                        "DataRoutes2",
+                        "RenderErrorBoundary",
+                        "Dashboard",
+                        "BonusRow"
+                      ],
+                      "sourceFile": "src/pages/dashboard/ui/Dashboard.tsx:151",
+                      "tag": "p",
+                      "kind": "text",
+                      "text": "Sertifikat testi",
+                      "classes": "break-words text-xs text-text-secondary",
+                      "rect": {
+                        "x": 81,
+                        "y": 1591,
+                        "w": 239,
+                        "h": 16
+                      },
+                      "styles": {
+                        "fontFamily": "Inter",
+                        "fontSize": "12px",
+                        "fontWeight": "400",
+                        "lineHeight": "16px",
+                        "color": "#687386"
+                      }
+                    },
+                    {
+                      "id": "n142",
+                      "name": "CalendarClock",
+                      "component": "CalendarClock",
+                      "componentPath": [
+                        "RenderErrorBoundary",
+                        "Dashboard",
+                        "BonusRow",
+                        "CalendarClock"
+                      ],
+                      "sourceFile": "src/entities/bonus-row/ui/BonusRow.tsx:65",
+                      "tag": "svg",
+                      "kind": "component",
+                      "rect": {
+                        "x": 81,
+                        "y": 1613,
+                        "w": 11,
+                        "h": 11
+                      },
+                      "styles": {}
+                    },
+                    {
+                      "id": "n143",
+                      "name": "(keyin yozilgan)",
+                      "component": "BonusRow",
+                      "componentPath": [
+                        "DataRoutes2",
+                        "RenderErrorBoundary",
+                        "Dashboard",
+                        "BonusRow"
+                      ],
+                      "sourceFile": "src/pages/dashboard/ui/Dashboard.tsx:151",
+                      "tag": "span",
+                      "kind": "text",
+                      "text": "(keyin yozilgan)",
+                      "classes": "font-semibold text-warning",
+                      "rect": {
+                        "x": 151,
+                        "y": 1611,
+                        "w": 84,
+                        "h": 17
+                      },
+                      "styles": {
+                        "fontFamily": "Inter",
+                        "fontSize": "11px",
+                        "fontWeight": "600",
+                        "lineHeight": "17px",
+                        "color": "#d97706"
+                      }
+                    },
+                    {
+                      "id": "n144",
+                      "name": "18.12.2026 00:59",
+                      "component": "BonusRow",
+                      "componentPath": [
+                        "DataRoutes2",
+                        "RenderErrorBoundary",
+                        "Dashboard",
+                        "BonusRow"
+                      ],
+                      "sourceFile": "src/pages/dashboard/ui/Dashboard.tsx:151",
+                      "tag": "span",
+                      "kind": "text",
+                      "text": "18.12.2026 00:59",
+                      "rect": {
+                        "x": 81,
+                        "y": 1629,
+                        "w": 88,
+                        "h": 17
+                      },
+                      "styles": {
+                        "fontFamily": "Inter",
+                        "fontSize": "11px",
+                        "fontWeight": "400",
+                        "lineHeight": "17px",
+                        "color": "#687386"
+                      }
+                    },
+                    {
+                      "id": "n145",
+                      "name": "T",
+                      "component": "BonusRow",
+                      "componentPath": [
+                        "DataRoutes2",
+                        "RenderErrorBoundary",
+                        "Dashboard",
+                        "BonusRow"
+                      ],
+                      "sourceFile": "src/pages/dashboard/ui/Dashboard.tsx:151",
+                      "tag": "span",
+                      "kind": "text",
+                      "text": "T",
+                      "rect": {
+                        "x": 181,
+                        "y": 1629,
+                        "w": 7,
+                        "h": 17
+                      },
+                      "styles": {
+                        "fontFamily": "Inter",
+                        "fontSize": "11px",
+                        "fontWeight": "400",
+                        "lineHeight": "17px",
+                        "color": "#687386"
+                      }
+                    },
+                    {
+                      "id": "n146",
+                      "name": "+10",
+                      "component": "BonusRow",
+                      "componentPath": [
+                        "DataRoutes2",
+                        "RenderErrorBoundary",
+                        "Dashboard",
+                        "BonusRow"
+                      ],
+                      "sourceFile": "src/pages/dashboard/ui/Dashboard.tsx:151",
+                      "tag": "span",
+                      "kind": "text",
+                      "text": "+10",
+                      "classes": "text-sm font-extrabold text-success",
+                      "rect": {
+                        "x": 332,
+                        "y": 1571,
+                        "w": 25,
+                        "h": 20
+                      },
+                      "styles": {
+                        "fontFamily": "Inter",
+                        "fontSize": "14px",
+                        "fontWeight": "800",
+                        "lineHeight": "20px",
+                        "color": "#218653"
+                      }
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "n153",
+              "name": "section",
+              "component": "Dashboard",
+              "componentPath": [
+                "DataRoutes2",
+                "RenderErrorBoundary",
+                "Dashboard"
+              ],
+              "sourceFile": "src/shared/layouts/base-layout/BaseLayout.tsx:99",
+              "tag": "section",
+              "kind": "section",
+              "classes": "mt-3 grid grid-cols-2 gap-2",
+              "rect": {
+                "x": 16,
+                "y": 1687,
+                "w": 358,
+                "h": 88
+              },
+              "styles": {
+                "gap": "8px"
+              },
+              "children": [
+                {
+                  "id": "n150",
+                  "name": "Button · Kunlik mashg'ulotlar",
+                  "component": "Dashboard",
+                  "componentPath": [
+                    "DataRoutes2",
+                    "RenderErrorBoundary",
+                    "Dashboard"
+                  ],
+                  "sourceFile": "src/shared/layouts/base-layout/BaseLayout.tsx:99",
+                  "tag": "button",
+                  "kind": "button",
+                  "text": "Kunlik mashg'ulotlar",
+                  "classes": "kk-card p-4 text-left text-sm font-bold",
+                  "rect": {
+                    "x": 16,
+                    "y": 1687,
+                    "w": 175,
+                    "h": 88
+                  },
+                  "styles": {
+                    "fontFamily": "Inter",
+                    "fontSize": "14px",
+                    "fontWeight": "700",
+                    "lineHeight": "20px",
+                    "color": "#303744",
+                    "background": "#ffffff",
+                    "borderRadius": "18px",
+                    "padding": "16px",
+                    "border": "1px solid #dce5f0"
+                  },
+                  "children": [
+                    {
+                      "id": "n149",
+                      "name": "Bugun bajarmaganlar ro'yxati",
+                      "component": "Dashboard",
+                      "componentPath": [
+                        "DataRoutes2",
+                        "RenderErrorBoundary",
+                        "Dashboard"
+                      ],
+                      "sourceFile": "src/shared/layouts/base-layout/BaseLayout.tsx:99",
+                      "tag": "span",
+                      "kind": "text",
+                      "text": "Bugun bajarmaganlar ro'yxati",
+                      "classes": "mt-0.5 block text-xs font-normal text-text-secondary",
+                      "rect": {
+                        "x": 33,
+                        "y": 1726,
+                        "w": 141,
+                        "h": 32
+                      },
+                      "styles": {
+                        "fontFamily": "Inter",
+                        "fontSize": "12px",
+                        "fontWeight": "400",
+                        "lineHeight": "16px",
+                        "color": "#687386"
+                      }
+                    }
+                  ]
+                },
+                {
+                  "id": "n152",
+                  "name": "Button · A'zolar",
+                  "component": "Dashboard",
+                  "componentPath": [
+                    "DataRoutes2",
+                    "RenderErrorBoundary",
+                    "Dashboard"
+                  ],
+                  "sourceFile": "src/shared/layouts/base-layout/BaseLayout.tsx:99",
+                  "tag": "button",
+                  "kind": "button",
+                  "text": "A'zolar",
+                  "classes": "kk-card p-4 text-left text-sm font-bold",
+                  "rect": {
+                    "x": 199,
+                    "y": 1687,
+                    "w": 175,
+                    "h": 88
+                  },
+                  "styles": {
+                    "fontFamily": "Inter",
+                    "fontSize": "14px",
+                    "fontWeight": "700",
+                    "lineHeight": "20px",
+                    "color": "#303744",
+                    "background": "#ffffff",
+                    "borderRadius": "18px",
+                    "padding": "16px",
+                    "border": "1px solid #dce5f0"
+                  },
+                  "children": [
+                    {
+                      "id": "n151",
+                      "name": "Qidirish va bonus berish",
+                      "component": "Dashboard",
+                      "componentPath": [
+                        "DataRoutes2",
+                        "RenderErrorBoundary",
+                        "Dashboard"
+                      ],
+                      "sourceFile": "src/shared/layouts/base-layout/BaseLayout.tsx:99",
+                      "tag": "span",
+                      "kind": "text",
+                      "text": "Qidirish va bonus berish",
+                      "classes": "mt-0.5 block text-xs font-normal text-text-secondary",
+                      "rect": {
+                        "x": 216,
+                        "y": 1734,
+                        "w": 141,
+                        "h": 16
+                      },
+                      "styles": {
+                        "fontFamily": "Inter",
+                        "fontSize": "12px",
+                        "fontWeight": "400",
+                        "lineHeight": "16px",
+                        "color": "#687386"
+                      }
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "n170",
+          "name": "div",
+          "component": "RenderErrorBoundary",
+          "componentPath": [
+            "DataRoutes2",
+            "RenderErrorBoundary"
+          ],
+          "sourceFile": "src/app/App.tsx:8",
+          "tag": "div",
+          "kind": "section",
+          "classes": "tgui-7a5facec9dc28fae tgui-01790b7e59088ea5 tgui-53cb2ebed0c3b08f kk-tabbar fixed bottom-0 left-0 right-0",
+          "rect": {
+            "x": 0,
+            "y": 1803,
+            "w": 390,
+            "h": 68
+          },
+          "styles": {
+            "background": "#e7f0fd",
+            "padding": "0px 4px"
+          },
+          "children": [
+            {
+              "id": "n157",
+              "name": "button",
+              "component": "RenderErrorBoundary",
+              "componentPath": [
+                "DataRoutes2",
+                "RenderErrorBoundary"
+              ],
+              "sourceFile": "src/app/App.tsx:8",
+              "tag": "button",
+              "kind": "button",
+              "classes": "tgui-b5d680db78c4cc2e tgui-7c5d6c1f6bbe3eaf tgui-64cd0db020a9bacf tgui-e6658d0b8927f95e",
+              "rect": {
+                "x": 4,
+                "y": 1803,
+                "w": 76,
+                "h": 68
+              },
+              "styles": {
+                "fontFamily": "Inter",
+                "fontSize": "16px",
+                "fontWeight": "400",
+                "lineHeight": "24px",
+                "color": "#3478d4",
+                "padding": "12px 2px 16px 2px",
+                "gap": "4px"
+              },
+              "children": [
+                {
+                  "id": "n155",
+                  "name": "LayoutDashboard",
+                  "component": "LayoutDashboard",
+                  "componentPath": [
+                    "DataRoutes2",
+                    "RenderErrorBoundary",
+                    "LayoutDashboard"
+                  ],
+                  "sourceFile": "src/shared/layouts/base-layout/BaseLayout.tsx:109",
+                  "tag": "svg",
+                  "kind": "component",
+                  "rect": {
+                    "x": 32,
+                    "y": 1817,
+                    "w": 20,
+                    "h": 20
+                  },
+                  "styles": {}
+                },
+                {
+                  "id": "n156",
+                  "name": "Panel",
+                  "component": "RenderErrorBoundary",
+                  "componentPath": [
+                    "DataRoutes2",
+                    "RenderErrorBoundary"
+                  ],
+                  "sourceFile": "src/app/App.tsx:8",
+                  "tag": "span",
+                  "kind": "text",
+                  "text": "Panel",
+                  "classes": "tgui-c3e2e598bd70eee6 tgui-080a44e6ac3f4d27 tgui-809f1f8a3f64154d tgui-2916d621b0ea5857 tgui-aeab497081949a15",
+                  "rect": {
+                    "x": 28,
+                    "y": 1843,
+                    "w": 28,
+                    "h": 12
+                  },
+                  "styles": {
+                    "fontFamily": "system-ui",
+                    "fontSize": "10px",
+                    "fontWeight": "600",
+                    "lineHeight": "12px",
+                    "color": "#3478d4"
+                  }
+                }
+              ]
+            },
+            {
+              "id": "n160",
+              "name": "button",
+              "component": "RenderErrorBoundary",
+              "componentPath": [
+                "DataRoutes2",
+                "RenderErrorBoundary"
+              ],
+              "sourceFile": "src/app/App.tsx:8",
+              "tag": "button",
+              "kind": "button",
+              "classes": "tgui-b5d680db78c4cc2e tgui-7c5d6c1f6bbe3eaf tgui-64cd0db020a9bacf",
+              "rect": {
+                "x": 80,
+                "y": 1803,
+                "w": 76,
+                "h": 68
+              },
+              "styles": {
+                "fontFamily": "Inter",
+                "fontSize": "16px",
+                "fontWeight": "400",
+                "lineHeight": "24px",
+                "color": "#a2acb0",
+                "padding": "12px 2px 16px 2px",
+                "gap": "4px"
+              },
+              "children": [
+                {
+                  "id": "n158",
+                  "name": "ChartColumn",
+                  "component": "ChartColumn",
+                  "componentPath": [
+                    "DataRoutes2",
+                    "RenderErrorBoundary",
+                    "ChartColumn"
+                  ],
+                  "sourceFile": "src/shared/layouts/base-layout/BaseLayout.tsx:109",
+                  "tag": "svg",
+                  "kind": "component",
+                  "rect": {
+                    "x": 109,
+                    "y": 1817,
+                    "w": 20,
+                    "h": 20
+                  },
+                  "styles": {}
+                },
+                {
+                  "id": "n159",
+                  "name": "Statistika",
+                  "component": "RenderErrorBoundary",
+                  "componentPath": [
+                    "DataRoutes2",
+                    "RenderErrorBoundary"
+                  ],
+                  "sourceFile": "src/app/App.tsx:8",
+                  "tag": "span",
+                  "kind": "text",
+                  "text": "Statistika",
+                  "classes": "tgui-c3e2e598bd70eee6 tgui-080a44e6ac3f4d27 tgui-809f1f8a3f64154d tgui-2916d621b0ea5857 tgui-aeab497081949a15",
+                  "rect": {
+                    "x": 95,
+                    "y": 1843,
+                    "w": 48,
+                    "h": 12
+                  },
+                  "styles": {
+                    "fontFamily": "system-ui",
+                    "fontSize": "10px",
+                    "fontWeight": "600",
+                    "lineHeight": "12px",
+                    "color": "#a2acb0"
+                  }
+                }
+              ]
+            },
+            {
+              "id": "n163",
+              "name": "button",
+              "component": "RenderErrorBoundary",
+              "componentPath": [
+                "DataRoutes2",
+                "RenderErrorBoundary"
+              ],
+              "sourceFile": "src/app/App.tsx:8",
+              "tag": "button",
+              "kind": "button",
+              "classes": "tgui-b5d680db78c4cc2e tgui-7c5d6c1f6bbe3eaf tgui-64cd0db020a9bacf",
+              "rect": {
+                "x": 157,
+                "y": 1803,
+                "w": 76,
+                "h": 68
+              },
+              "styles": {
+                "fontFamily": "Inter",
+                "fontSize": "16px",
+                "fontWeight": "400",
+                "lineHeight": "24px",
+                "color": "#a2acb0",
+                "padding": "12px 2px 16px 2px",
+                "gap": "4px"
+              },
+              "children": [
+                {
+                  "id": "n161",
+                  "name": "Users",
+                  "component": "Users",
+                  "componentPath": [
+                    "DataRoutes2",
+                    "RenderErrorBoundary",
+                    "Users"
+                  ],
+                  "sourceFile": "src/shared/layouts/base-layout/BaseLayout.tsx:109",
+                  "tag": "svg",
+                  "kind": "component",
+                  "rect": {
+                    "x": 185,
+                    "y": 1817,
+                    "w": 20,
+                    "h": 20
+                  },
+                  "styles": {}
+                },
+                {
+                  "id": "n162",
+                  "name": "A'zolar",
+                  "component": "RenderErrorBoundary",
+                  "componentPath": [
+                    "DataRoutes2",
+                    "RenderErrorBoundary"
+                  ],
+                  "sourceFile": "src/app/App.tsx:8",
+                  "tag": "span",
+                  "kind": "text",
+                  "text": "A'zolar",
+                  "classes": "tgui-c3e2e598bd70eee6 tgui-080a44e6ac3f4d27 tgui-809f1f8a3f64154d tgui-2916d621b0ea5857 tgui-aeab497081949a15",
+                  "rect": {
+                    "x": 178,
+                    "y": 1843,
+                    "w": 35,
+                    "h": 12
+                  },
+                  "styles": {
+                    "fontFamily": "system-ui",
+                    "fontSize": "10px",
+                    "fontWeight": "600",
+                    "lineHeight": "12px",
+                    "color": "#a2acb0"
+                  }
+                }
+              ]
+            },
+            {
+              "id": "n166",
+              "name": "button",
+              "component": "RenderErrorBoundary",
+              "componentPath": [
+                "DataRoutes2",
+                "RenderErrorBoundary"
+              ],
+              "sourceFile": "src/app/App.tsx:8",
+              "tag": "button",
+              "kind": "button",
+              "classes": "tgui-b5d680db78c4cc2e tgui-7c5d6c1f6bbe3eaf tgui-64cd0db020a9bacf",
+              "rect": {
+                "x": 233,
+                "y": 1803,
+                "w": 76,
+                "h": 68
+              },
+              "styles": {
+                "fontFamily": "Inter",
+                "fontSize": "16px",
+                "fontWeight": "400",
+                "lineHeight": "24px",
+                "color": "#a2acb0",
+                "padding": "12px 2px 16px 2px",
+                "gap": "4px"
+              },
+              "children": [
+                {
+                  "id": "n164",
+                  "name": "Trophy",
+                  "component": "Trophy",
+                  "componentPath": [
+                    "DataRoutes2",
+                    "RenderErrorBoundary",
+                    "Trophy"
+                  ],
+                  "sourceFile": "src/shared/layouts/base-layout/BaseLayout.tsx:109",
+                  "tag": "svg",
+                  "kind": "component",
+                  "rect": {
+                    "x": 261,
+                    "y": 1817,
+                    "w": 20,
+                    "h": 20
+                  },
+                  "styles": {}
+                },
+                {
+                  "id": "n165",
+                  "name": "Challenge",
+                  "component": "RenderErrorBoundary",
+                  "componentPath": [
+                    "DataRoutes2",
+                    "RenderErrorBoundary"
+                  ],
+                  "sourceFile": "src/app/App.tsx:8",
+                  "tag": "span",
+                  "kind": "text",
+                  "text": "Challenge",
+                  "classes": "tgui-c3e2e598bd70eee6 tgui-080a44e6ac3f4d27 tgui-809f1f8a3f64154d tgui-2916d621b0ea5857 tgui-aeab497081949a15",
+                  "rect": {
+                    "x": 246,
+                    "y": 1843,
+                    "w": 50,
+                    "h": 12
+                  },
+                  "styles": {
+                    "fontFamily": "system-ui",
+                    "fontSize": "10px",
+                    "fontWeight": "600",
+                    "lineHeight": "12px",
+                    "color": "#a2acb0"
+                  }
+                }
+              ]
+            },
+            {
+              "id": "n169",
+              "name": "button",
+              "component": "RenderErrorBoundary",
+              "componentPath": [
+                "DataRoutes2",
+                "RenderErrorBoundary"
+              ],
+              "sourceFile": "src/app/App.tsx:8",
+              "tag": "button",
+              "kind": "button",
+              "classes": "tgui-b5d680db78c4cc2e tgui-7c5d6c1f6bbe3eaf tgui-64cd0db020a9bacf",
+              "rect": {
+                "x": 310,
+                "y": 1803,
+                "w": 76,
+                "h": 68
+              },
+              "styles": {
+                "fontFamily": "Inter",
+                "fontSize": "16px",
+                "fontWeight": "400",
+                "lineHeight": "24px",
+                "color": "#a2acb0",
+                "padding": "12px 2px 16px 2px",
+                "gap": "4px"
+              },
+              "children": [
+                {
+                  "id": "n167",
+                  "name": "Settings",
+                  "component": "Settings",
+                  "componentPath": [
+                    "DataRoutes2",
+                    "RenderErrorBoundary",
+                    "Settings"
+                  ],
+                  "sourceFile": "src/shared/layouts/base-layout/BaseLayout.tsx:109",
+                  "tag": "svg",
+                  "kind": "component",
+                  "rect": {
+                    "x": 338,
+                    "y": 1817,
+                    "w": 20,
+                    "h": 20
+                  },
+                  "styles": {}
+                },
+                {
+                  "id": "n168",
+                  "name": "Sozlamalar",
+                  "component": "RenderErrorBoundary",
+                  "componentPath": [
+                    "DataRoutes2",
+                    "RenderErrorBoundary"
+                  ],
+                  "sourceFile": "src/app/App.tsx:8",
+                  "tag": "span",
+                  "kind": "text",
+                  "text": "Sozlamalar",
+                  "classes": "tgui-c3e2e598bd70eee6 tgui-080a44e6ac3f4d27 tgui-809f1f8a3f64154d tgui-2916d621b0ea5857 tgui-aeab497081949a15",
+                  "rect": {
+                    "x": 320,
+                    "y": 1843,
+                    "w": 56,
+                    "h": 12
+                  },
+                  "styles": {
+                    "fontFamily": "system-ui",
+                    "fontSize": "10px",
+                    "fontWeight": "600",
+                    "lineHeight": "12px",
+                    "color": "#a2acb0"
+                  }
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

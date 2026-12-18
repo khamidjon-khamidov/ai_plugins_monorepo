@@ -226,6 +226,239 @@ const DISABLE_ANIMATIONS_JS = `
 })();
 `;
 
+const EXTRACT_LAYERS_JS = `
+(() => {
+  const SKIP_COMPONENTS = new Set([
+    'RouterProvider', 'DataRouter', 'Router', 'RenderedRoute', 'Outlet', 'Routes', 'Route',
+    'QueryClientProvider', 'App', 'Providers', 'Pages', 'BaseLayout', 'ErrorBoundary',
+    'StrictMode', 'Suspense', 'Fragment', 'Provider', 'Consumer', 'Anonymous', 'Icon', 'LucideIcon'
+  ]);
+
+  function toHex(rgbStr) {
+    if (!rgbStr || rgbStr === 'transparent' || rgbStr === 'none') return undefined;
+    const m = rgbStr.match(/rgba?\\((\\d+),\\s*(\\d+),\\s*(\\d+)(?:,\\s*([\\d.]+))?\\)/);
+    if (!m) return undefined;
+    const r = Number(m[1]), g = Number(m[2]), b = Number(m[3]);
+    const a = m[4] !== undefined ? Number(m[4]) : 1;
+    if (a < 0.02) return undefined;
+    const hex = '#' + [r, g, b].map((n) => n.toString(16).padStart(2, '0')).join('');
+    return a < 0.99 ? hex + Math.round(a * 255).toString(16).padStart(2, '0') : hex;
+  }
+
+  function cleanSpacing(top, right, bottom, left) {
+    const vals = [top, right, bottom, left].map((v) => Math.round(parseFloat(v) || 0));
+    if (vals.every((v) => v === 0)) return undefined;
+    if (vals[0] === vals[1] && vals[1] === vals[2] && vals[2] === vals[3]) return vals[0] + 'px';
+    if (vals[0] === vals[2] && vals[1] === vals[3]) return vals[0] + 'px ' + vals[1] + 'px';
+    return vals.map((v) => v + 'px').join(' ');
+  }
+
+  function getFiber(el) {
+    for (const k of Object.keys(el)) {
+      if (k.startsWith('__reactFiber$')) return el[k];
+    }
+    return null;
+  }
+
+  function getComponentName(fiber) {
+    if (!fiber) return null;
+    let t = fiber.type;
+    if (!t || typeof t === 'string') return null;
+    if (typeof t === 'object') {
+      t = t.render || t.type || t;
+    }
+    const name = (typeof t === 'function' ? (t.displayName || t.name) : (t && (t.displayName || t.name))) || '';
+    if (!name || name.length < 2 || name.startsWith('_') || /^[a-z]/.test(name)) return null;
+    if (SKIP_COMPONENTS.has(name)) return null;
+    return name;
+  }
+
+  function getSourceFile(fiber) {
+    let cur = fiber;
+    let steps = 0;
+    while (cur && steps < 18) {
+      if (cur._debugSource && cur._debugSource.fileName) {
+        const raw = String(cur._debugSource.fileName);
+        const idx = raw.indexOf('/src/');
+        const rel = idx >= 0 ? raw.slice(idx + 1) : raw.split('/').slice(-3).join('/');
+        return cur._debugSource.lineNumber ? rel + ':' + cur._debugSource.lineNumber : rel;
+      }
+      if (cur._debugStack && cur._debugStack.stack) {
+        const m = String(cur._debugStack.stack).match(/(src\\/[^\\s:)]+\\.tsx?:\\d+)/);
+        if (m) return m[1];
+      }
+      cur = cur.return;
+      steps++;
+    }
+    return undefined;
+  }
+
+  function getReactInfo(el) {
+    const start = getFiber(el);
+    if (!start) return { component: undefined, componentPath: [], sourceFile: undefined };
+    const stack = [];
+    let nearestSource;
+    let cur = start.return;
+    let steps = 0;
+    while (cur && steps < 40) {
+      const name = getComponentName(cur);
+      if (name && (stack.length === 0 || stack[stack.length - 1] !== name)) {
+        stack.push(name);
+        if (!nearestSource) nearestSource = getSourceFile(cur);
+      }
+      cur = cur.return;
+      steps++;
+    }
+    stack.reverse();
+    return {
+      component: stack[stack.length - 1],
+      componentPath: stack.slice(-4),
+      sourceFile: nearestSource,
+    };
+  }
+
+  function directText(el) {
+    let out = '';
+    for (const node of el.childNodes) {
+      if (node.nodeType === 3) {
+        out += node.textContent || '';
+      }
+    }
+    return out.replace(/\\s+/g, ' ').trim();
+  }
+
+  let seq = 1;
+  let totalNodes = 0;
+  const MAX_NODES = 220;
+
+  function walk(el, parentComponent, parentRect) {
+    if (!el || totalNodes >= MAX_NODES) return [];
+    const tag = el.tagName ? el.tagName.toLowerCase() : '';
+    if (!tag || tag === 'script' || tag === 'style' || tag === 'link' || tag === 'meta' || tag === 'noscript') {
+      return [];
+    }
+
+    const cs = getComputedStyle(el);
+    if (cs.display === 'none' || cs.visibility === 'hidden' || parseFloat(cs.opacity) === 0) {
+      return [];
+    }
+
+    const r = el.getBoundingClientRect();
+    const w = Math.round(r.width);
+    const h = Math.round(r.height);
+    if (w < 4 || h < 4) return [];
+
+    const x = Math.round(r.left + window.scrollX);
+    const y = Math.round(r.top + window.scrollY);
+    const rect = { x, y, w, h };
+
+    const reactInfo = getReactInfo(el);
+    const isComponentBoundary = Boolean(reactInfo.component && reactInfo.component !== parentComponent);
+    const cls = typeof el.className === 'string' ? el.className : '';
+    const bgHex = toHex(cs.backgroundColor);
+    const borderW = parseFloat(cs.borderTopWidth) || 0;
+    const borderHex = borderW > 0 ? toHex(cs.borderTopColor) : undefined;
+    const radius = parseFloat(cs.borderTopLeftRadius) > 0 ? Math.round(parseFloat(cs.borderTopLeftRadius)) + 'px' : undefined;
+    const pad = cleanSpacing(cs.paddingTop, cs.paddingRight, cs.paddingBottom, cs.paddingLeft);
+    const gapVal = cs.gap && cs.gap !== 'normal' && parseFloat(cs.gap) > 0 ? Math.round(parseFloat(cs.gap)) + 'px' : undefined;
+    const dText = directText(el);
+    const fullText = (el.innerText || '').replace(/\\s+/g, ' ').trim().slice(0, 80);
+
+    const isInteractive = tag === 'button' || tag === 'a' || tag === 'input' || tag === 'select' || tag === 'textarea';
+    const isHeadingOrText = ['h1', 'h2', 'h3', 'h4', 'p', 'label'].includes(tag) || (tag === 'span' && dText.length > 0 && el.children.length === 0);
+    const isSemanticBox = ['main', 'header', 'nav', 'section', 'article', 'form', 'aside', 'dialog'].includes(tag);
+    const isVisualCard = cls.includes('kk-card') || Boolean(bgHex && (radius || borderHex || pad));
+    const isMedia = (tag === 'img' || tag === 'svg') && w >= 16 && h >= 16;
+
+    // Don't descend inside SVG internals
+    let children = [];
+    if (tag !== 'svg' && tag !== 'img') {
+      for (const child of el.children) {
+        const sub = walk(child, reactInfo.component || parentComponent, rect);
+        if (sub.length > 0) children.push(...sub);
+      }
+    }
+
+    const sameAsParent =
+      parentRect &&
+      Math.abs(parentRect.x - x) <= 1 &&
+      Math.abs(parentRect.y - y) <= 1 &&
+      Math.abs(parentRect.w - w) <= 1 &&
+      Math.abs(parentRect.h - h) <= 1;
+
+    const keep =
+      isComponentBoundary ||
+      isInteractive ||
+      isSemanticBox ||
+      isVisualCard ||
+      isMedia ||
+      (isHeadingOrText && (dText.length > 0 || fullText.length > 0));
+
+    // Collapse pure pass-through wrappers
+    if (!keep || (sameAsParent && !isComponentBoundary && !isInteractive && !isHeadingOrText && children.length > 0)) {
+      return children;
+    }
+
+    totalNodes++;
+    const kind = isInteractive
+      ? (tag === 'input' || tag === 'select' || tag === 'textarea' ? 'input' : 'button')
+      : isComponentBoundary
+        ? 'component'
+        : isMedia
+          ? 'image'
+          : isHeadingOrText && children.length === 0
+            ? 'text'
+            : isSemanticBox || isVisualCard
+              ? 'section'
+              : 'container';
+
+    const labelText = (dText || (children.length === 0 ? fullText : '')).slice(0, 44);
+    let name = reactInfo.component && isComponentBoundary
+      ? reactInfo.component
+      : labelText
+        ? (kind === 'button' ? 'Button · ' + labelText : labelText)
+        : (tag === 'nav' ? 'BottomNav' : tag === 'header' ? 'Header' : tag);
+
+    const styles = {};
+    if (kind === 'text' || kind === 'button' || dText.length > 0) {
+      const ff = (cs.fontFamily || '').split(',')[0].replace(/['"]/g, '').trim();
+      if (ff) styles.fontFamily = ff;
+      styles.fontSize = Math.round(parseFloat(cs.fontSize) || 14) + 'px';
+      styles.fontWeight = cs.fontWeight;
+      const lh = parseFloat(cs.lineHeight);
+      if (!Number.isNaN(lh)) styles.lineHeight = Math.round(lh) + 'px';
+      const col = toHex(cs.color);
+      if (col) styles.color = col;
+    }
+    if (bgHex) styles.background = bgHex;
+    if (radius) styles.borderRadius = radius;
+    if (pad) styles.padding = pad;
+    if (gapVal) styles.gap = gapVal;
+    if (borderHex) styles.border = Math.round(borderW) + 'px solid ' + borderHex;
+
+    const node = {
+      id: 'n' + (seq++),
+      name,
+      ...(reactInfo.component ? { component: reactInfo.component } : {}),
+      ...(reactInfo.componentPath.length > 0 ? { componentPath: reactInfo.componentPath } : {}),
+      ...(reactInfo.sourceFile ? { sourceFile: reactInfo.sourceFile } : {}),
+      tag,
+      kind,
+      ...(labelText ? { text: labelText } : {}),
+      ...(cls ? { classes: cls.trim().split(/\\s+/).slice(0, 8).join(' ') } : {}),
+      rect,
+      styles,
+      ...(children.length > 0 ? { children } : {}),
+    };
+    return [node];
+  }
+
+  const root = document.getElementById('root') || document.body;
+  const nodes = walk(root, undefined, null);
+  return { nodeCount: totalNodes, nodes };
+})();
+`;
+
 async function captureScreen(cdp, screen, opts) {
   const { width, height, deviceScaleFactor, maxSliceHeight } = opts.viewport;
   const { targetId } = await cdp.send('Target.createTarget', { url: 'about:blank' });
@@ -397,6 +630,37 @@ async function captureScreen(cdp, screen, opts) {
       await sleep(120);
     }
 
+    // Extract Figma-style component & DOM layer tree at exact screenshot coordinates
+    let layerCount = 0;
+    let hasLayers = false;
+    try {
+      const layerEval = await cdp.send('Runtime.evaluate', {
+        expression: EXTRACT_LAYERS_JS,
+        returnByValue: true,
+      }, sessionId);
+      const val = layerEval.result?.value;
+      if (val && Array.isArray(val.nodes) && val.nodes.length > 0) {
+        const layersDoc = {
+          version: 1,
+          screenId: screen.id,
+          width,
+          height: totalHeight,
+          capturedAt: formatTashkentTimestamp(new Date()),
+          nodeCount: val.nodeCount || val.nodes.length,
+          nodes: val.nodes,
+        };
+        fs.writeFileSync(
+          path.join(opts.layersDir, `${screen.id}.json`),
+          JSON.stringify(layersDoc, null, 2) + '\n',
+          'utf8'
+        );
+        layerCount = layersDoc.nodeCount;
+        hasLayers = true;
+      }
+    } catch (err) {
+      console.error(`  warning: layer extraction failed for ${screen.id}:`, err?.message || err);
+    }
+
     // Rotate any existing current PNG(s) to previous/
     const previousParts = rotateToPrevious(opts.currentDir, opts.previousDir, screen.id);
 
@@ -450,6 +714,8 @@ async function captureScreen(cdp, screen, opts) {
       parts,
       hasPrevious: previousParts.length > 0,
       previousParts,
+      hasLayers,
+      layerCount,
     };
   } finally {
     if (offFetch) offFetch();
@@ -467,8 +733,10 @@ async function main() {
   const outDir = args.outDir || path.join(os.homedir(), '.kashfiyotchim-board');
   const currentDir = path.join(outDir, 'current');
   const previousDir = path.join(outDir, 'previous');
+  const layersDir = path.join(outDir, 'layers');
   fs.mkdirSync(currentDir, { recursive: true });
   fs.mkdirSync(previousDir, { recursive: true });
+  fs.mkdirSync(layersDir, { recursive: true });
 
   const config = JSON.parse(fs.readFileSync(args.screensFile, 'utf8'));
   const viewport = config.viewport || { width: 390, height: 844, deviceScaleFactor: 1, maxSliceHeight: 4096 };
@@ -503,11 +771,12 @@ async function main() {
         baseUrl: args.baseUrl,
         currentDir,
         previousDir,
+        layersDir,
         runningChallenge: args.runningChallenge,
         detailUser: args.detailUser,
       });
       capturedById.set(screen.id, result);
-      console.log(`ok (${result.width}x${result.height}, ${result.parts.length} part${result.parts.length > 1 ? 's' : ''})`);
+      console.log(`ok (${result.width}x${result.height}, ${result.parts.length} part${result.parts.length > 1 ? 's' : ''}, ${result.layerCount || 0} layers)`);
     }
 
     // Merge into manifest.json atomically, preserving order from screens.json

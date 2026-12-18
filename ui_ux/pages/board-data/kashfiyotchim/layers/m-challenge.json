@@ -1,0 +1,1326 @@
+{
+  "version": 1,
+  "screenId": "m-challenge",
+  "width": 390,
+  "height": 844,
+  "capturedAt": "2026-12-18 04:59",
+  "nodeCount": 54,
+  "nodes": [
+    {
+      "id": "n9",
+      "name": "SpaceBackdrop",
+      "component": "SpaceBackdrop",
+      "componentPath": [
+        "SpaceBackdrop"
+      ],
+      "sourceFile": "src/app/providers/index.tsx:24",
+      "tag": "div",
+      "kind": "component",
+      "classes": "kk-space",
+      "rect": {
+        "x": 0,
+        "y": 0,
+        "w": 390,
+        "h": 844
+      },
+      "styles": {},
+      "children": [
+        {
+          "id": "n1",
+          "name": "Planet",
+          "component": "Planet",
+          "componentPath": [
+            "SpaceBackdrop",
+            "Planet"
+          ],
+          "sourceFile": "src/shared/ui/space-backdrop/index.tsx:140",
+          "tag": "svg",
+          "kind": "component",
+          "rect": {
+            "x": 269,
+            "y": 84,
+            "w": 148,
+            "h": 148
+          },
+          "styles": {}
+        },
+        {
+          "id": "n2",
+          "name": "Planet",
+          "component": "Planet",
+          "componentPath": [
+            "SpaceBackdrop",
+            "Planet"
+          ],
+          "sourceFile": "src/shared/ui/space-backdrop/index.tsx:140",
+          "tag": "svg",
+          "kind": "component",
+          "rect": {
+            "x": -39,
+            "y": 219,
+            "w": 125,
+            "h": 125
+          },
+          "styles": {}
+        },
+        {
+          "id": "n3",
+          "name": "Planet",
+          "component": "Planet",
+          "componentPath": [
+            "SpaceBackdrop",
+            "Planet"
+          ],
+          "sourceFile": "src/shared/ui/space-backdrop/index.tsx:140",
+          "tag": "svg",
+          "kind": "component",
+          "rect": {
+            "x": 261,
+            "y": 295,
+            "w": 35,
+            "h": 35
+          },
+          "styles": {}
+        },
+        {
+          "id": "n4",
+          "name": "Planet",
+          "component": "Planet",
+          "componentPath": [
+            "SpaceBackdrop",
+            "Planet"
+          ],
+          "sourceFile": "src/shared/ui/space-backdrop/index.tsx:140",
+          "tag": "svg",
+          "kind": "component",
+          "rect": {
+            "x": 156,
+            "y": 380,
+            "w": 55,
+            "h": 55
+          },
+          "styles": {}
+        },
+        {
+          "id": "n5",
+          "name": "Planet",
+          "component": "Planet",
+          "componentPath": [
+            "SpaceBackdrop",
+            "Planet"
+          ],
+          "sourceFile": "src/shared/ui/space-backdrop/index.tsx:140",
+          "tag": "svg",
+          "kind": "component",
+          "rect": {
+            "x": 293,
+            "y": 456,
+            "w": 140,
+            "h": 140
+          },
+          "styles": {}
+        },
+        {
+          "id": "n6",
+          "name": "Planet",
+          "component": "Planet",
+          "componentPath": [
+            "SpaceBackdrop",
+            "Planet"
+          ],
+          "sourceFile": "src/shared/ui/space-backdrop/index.tsx:140",
+          "tag": "svg",
+          "kind": "component",
+          "rect": {
+            "x": 78,
+            "y": 557,
+            "w": 43,
+            "h": 43
+          },
+          "styles": {}
+        },
+        {
+          "id": "n7",
+          "name": "Planet",
+          "component": "Planet",
+          "componentPath": [
+            "SpaceBackdrop",
+            "Planet"
+          ],
+          "sourceFile": "src/shared/ui/space-backdrop/index.tsx:140",
+          "tag": "svg",
+          "kind": "component",
+          "rect": {
+            "x": -35,
+            "y": 633,
+            "w": 133,
+            "h": 133
+          },
+          "styles": {}
+        },
+        {
+          "id": "n8",
+          "name": "Planet",
+          "component": "Planet",
+          "componentPath": [
+            "SpaceBackdrop",
+            "Planet"
+          ],
+          "sourceFile": "src/shared/ui/space-backdrop/index.tsx:140",
+          "tag": "svg",
+          "kind": "component",
+          "rect": {
+            "x": 269,
+            "y": 734,
+            "w": 59,
+            "h": 59
+          },
+          "styles": {}
+        }
+      ]
+    },
+    {
+      "id": "n54",
+      "name": "RenderErrorBoundary",
+      "component": "RenderErrorBoundary",
+      "componentPath": [
+        "DataRoutes2",
+        "RenderErrorBoundary"
+      ],
+      "sourceFile": "src/app/App.tsx:8",
+      "tag": "div",
+      "kind": "component",
+      "classes": "min-h-screen",
+      "rect": {
+        "x": 0,
+        "y": 0,
+        "w": 390,
+        "h": 844
+      },
+      "styles": {},
+      "children": [
+        {
+          "id": "n33",
+          "name": "ChallengeDetail",
+          "component": "ChallengeDetail",
+          "componentPath": [
+            "DataRoutes2",
+            "RenderErrorBoundary",
+            "ChallengeDetail"
+          ],
+          "sourceFile": "src/app/routes/index.tsx:18",
+          "tag": "main",
+          "kind": "component",
+          "classes": "kk-page",
+          "rect": {
+            "x": 0,
+            "y": 0,
+            "w": 390,
+            "h": 844
+          },
+          "styles": {
+            "padding": "0px 16px 104px 16px"
+          },
+          "children": [
+            {
+              "id": "n15",
+              "name": "AppHeader",
+              "component": "AppHeader",
+              "componentPath": [
+                "DataRoutes2",
+                "RenderErrorBoundary",
+                "ChallengeDetail",
+                "AppHeader"
+              ],
+              "sourceFile": "src/pages/challenges/ui/Challenges.tsx:70",
+              "tag": "header",
+              "kind": "component",
+              "classes": "grid grid-cols-[1fr_auto_1fr] items-start gap-2 pt-1 pb-1",
+              "rect": {
+                "x": 16,
+                "y": 0,
+                "w": 358,
+                "h": 92
+              },
+              "styles": {
+                "padding": "4px 0px",
+                "gap": "8px"
+              },
+              "children": [
+                {
+                  "id": "n11",
+                  "name": "button",
+                  "component": "AppHeader",
+                  "componentPath": [
+                    "DataRoutes2",
+                    "RenderErrorBoundary",
+                    "ChallengeDetail",
+                    "AppHeader"
+                  ],
+                  "sourceFile": "src/pages/challenges/ui/Challenges.tsx:70",
+                  "tag": "button",
+                  "kind": "button",
+                  "classes": "kk-pressable flex h-10 w-10 items-center justify-center kk-glass-button rounded-full",
+                  "rect": {
+                    "x": 16,
+                    "y": 36,
+                    "w": 40,
+                    "h": 40
+                  },
+                  "styles": {
+                    "fontFamily": "Inter",
+                    "fontSize": "16px",
+                    "fontWeight": "400",
+                    "lineHeight": "24px",
+                    "color": "#132f61",
+                    "borderRadius": "33554400px"
+                  },
+                  "children": [
+                    {
+                      "id": "n10",
+                      "name": "ArtIcon",
+                      "component": "ArtIcon",
+                      "componentPath": [
+                        "RenderErrorBoundary",
+                        "ChallengeDetail",
+                        "AppHeader",
+                        "ArtIcon"
+                      ],
+                      "sourceFile": "src/shared/ui/app-header/index.tsx:65",
+                      "tag": "span",
+                      "kind": "component",
+                      "classes": "block shrink-0",
+                      "rect": {
+                        "x": 26,
+                        "y": 46,
+                        "w": 20,
+                        "h": 20
+                      },
+                      "styles": {
+                        "background": "#2465bf"
+                      }
+                    }
+                  ]
+                },
+                {
+                  "id": "n12",
+                  "name": "ArtIcon",
+                  "component": "ArtIcon",
+                  "componentPath": [
+                    "RenderErrorBoundary",
+                    "ChallengeDetail",
+                    "AppHeader",
+                    "ArtIcon"
+                  ],
+                  "sourceFile": "src/shared/ui/app-header/index.tsx:76",
+                  "tag": "img",
+                  "kind": "component",
+                  "classes": "block shrink-0",
+                  "rect": {
+                    "x": 176,
+                    "y": 4,
+                    "w": 38,
+                    "h": 38
+                  },
+                  "styles": {}
+                },
+                {
+                  "id": "n13",
+                  "name": "Kashfiyotchim Klubi",
+                  "component": "AppHeader",
+                  "componentPath": [
+                    "DataRoutes2",
+                    "RenderErrorBoundary",
+                    "ChallengeDetail",
+                    "AppHeader"
+                  ],
+                  "sourceFile": "src/pages/challenges/ui/Challenges.tsx:70",
+                  "tag": "p",
+                  "kind": "text",
+                  "text": "Kashfiyotchim Klubi",
+                  "classes": "kk-title-gradient mt-0.5 text-title",
+                  "rect": {
+                    "x": 96,
+                    "y": 44,
+                    "w": 197,
+                    "h": 25
+                  },
+                  "styles": {
+                    "fontFamily": "Inter",
+                    "fontSize": "22px",
+                    "fontWeight": "600",
+                    "lineHeight": "25px",
+                    "color": "#1d4f97"
+                  }
+                },
+                {
+                  "id": "n14",
+                  "name": "Chellenj",
+                  "component": "AppHeader",
+                  "componentPath": [
+                    "DataRoutes2",
+                    "RenderErrorBoundary",
+                    "ChallengeDetail",
+                    "AppHeader"
+                  ],
+                  "sourceFile": "src/pages/challenges/ui/Challenges.tsx:70",
+                  "tag": "p",
+                  "kind": "text",
+                  "text": "Chellenj",
+                  "classes": "mt-0.5 text-caption font-normal text-text",
+                  "rect": {
+                    "x": 170,
+                    "y": 71,
+                    "w": 49,
+                    "h": 17
+                  },
+                  "styles": {
+                    "fontFamily": "Inter",
+                    "fontSize": "13px",
+                    "fontWeight": "400",
+                    "lineHeight": "17px",
+                    "color": "#132f61"
+                  }
+                }
+              ]
+            },
+            {
+              "id": "n32",
+              "name": "RunningChallengeCard",
+              "component": "RunningChallengeCard",
+              "componentPath": [
+                "DataRoutes2",
+                "RenderErrorBoundary",
+                "ChallengeDetail",
+                "RunningChallengeCard"
+              ],
+              "sourceFile": "src/pages/challenges/ui/Challenges.tsx:84",
+              "tag": "section",
+              "kind": "component",
+              "classes": "relative p-[calc(1rem+1px)]",
+              "rect": {
+                "x": 16,
+                "y": 104,
+                "w": 358,
+                "h": 376
+              },
+              "styles": {
+                "padding": "17px"
+              },
+              "children": [
+                {
+                  "id": "n16",
+                  "name": "ArtIcon",
+                  "component": "ArtIcon",
+                  "componentPath": [
+                    "RenderErrorBoundary",
+                    "ChallengeDetail",
+                    "RunningChallengeCard",
+                    "ArtIcon"
+                  ],
+                  "sourceFile": "src/pages/challenges/ui/Challenges.tsx:136",
+                  "tag": "img",
+                  "kind": "component",
+                  "classes": "block shrink-0 pointer-events-none absolute -right-12 -top-16 opacity-60",
+                  "rect": {
+                    "x": 251,
+                    "y": 41,
+                    "w": 170,
+                    "h": 170
+                  },
+                  "styles": {}
+                },
+                {
+                  "id": "n18",
+                  "name": "Faol challenge",
+                  "component": "RunningChallengeCard",
+                  "componentPath": [
+                    "DataRoutes2",
+                    "RenderErrorBoundary",
+                    "ChallengeDetail",
+                    "RunningChallengeCard"
+                  ],
+                  "sourceFile": "src/pages/challenges/ui/Challenges.tsx:84",
+                  "tag": "p",
+                  "kind": "container",
+                  "text": "Faol challenge",
+                  "classes": "flex items-center gap-1.5 text-micro uppercase tracking-[0.06em] text-accent",
+                  "rect": {
+                    "x": 33,
+                    "y": 121,
+                    "w": 324,
+                    "h": 14
+                  },
+                  "styles": {
+                    "fontFamily": "Inter",
+                    "fontSize": "11px",
+                    "fontWeight": "600",
+                    "lineHeight": "14px",
+                    "color": "#2465bf",
+                    "gap": "6px"
+                  },
+                  "children": [
+                    {
+                      "id": "n17",
+                      "name": "span",
+                      "component": "RunningChallengeCard",
+                      "componentPath": [
+                        "DataRoutes2",
+                        "RenderErrorBoundary",
+                        "ChallengeDetail",
+                        "RunningChallengeCard"
+                      ],
+                      "sourceFile": "src/pages/challenges/ui/Challenges.tsx:84",
+                      "tag": "span",
+                      "kind": "section",
+                      "classes": "relative inline-flex h-2 w-2 rounded-full bg-accent",
+                      "rect": {
+                        "x": 33,
+                        "y": 124,
+                        "w": 8,
+                        "h": 8
+                      },
+                      "styles": {
+                        "background": "#2465bf",
+                        "borderRadius": "33554400px"
+                      }
+                    }
+                  ]
+                },
+                {
+                  "id": "n19",
+                  "name": "Tishlar parvarishi",
+                  "component": "RunningChallengeCard",
+                  "componentPath": [
+                    "DataRoutes2",
+                    "RenderErrorBoundary",
+                    "ChallengeDetail",
+                    "RunningChallengeCard"
+                  ],
+                  "sourceFile": "src/pages/challenges/ui/Challenges.tsx:84",
+                  "tag": "h2",
+                  "kind": "text",
+                  "text": "Tishlar parvarishi",
+                  "classes": "mt-2 break-words text-title",
+                  "rect": {
+                    "x": 33,
+                    "y": 143,
+                    "w": 324,
+                    "h": 25
+                  },
+                  "styles": {
+                    "fontFamily": "Inter",
+                    "fontSize": "22px",
+                    "fontWeight": "600",
+                    "lineHeight": "25px",
+                    "color": "#132f61"
+                  }
+                },
+                {
+                  "id": "n20",
+                  "name": "Ona-bola har kuni tish tozalash odati shakll",
+                  "component": "RunningChallengeCard",
+                  "componentPath": [
+                    "DataRoutes2",
+                    "RenderErrorBoundary",
+                    "ChallengeDetail",
+                    "RunningChallengeCard"
+                  ],
+                  "sourceFile": "src/pages/challenges/ui/Challenges.tsx:84",
+                  "tag": "p",
+                  "kind": "text",
+                  "text": "Ona-bola har kuni tish tozalash odati shakll",
+                  "classes": "mt-1.5 text-body text-text-secondary",
+                  "rect": {
+                    "x": 33,
+                    "y": 174,
+                    "w": 324,
+                    "h": 42
+                  },
+                  "styles": {
+                    "fontFamily": "Inter",
+                    "fontSize": "15px",
+                    "fontWeight": "400",
+                    "lineHeight": "21px",
+                    "color": "#132f61c2"
+                  }
+                },
+                {
+                  "id": "n21",
+                  "name": "23/31 kun",
+                  "component": "RunningChallengeCard",
+                  "componentPath": [
+                    "DataRoutes2",
+                    "RenderErrorBoundary",
+                    "ChallengeDetail",
+                    "RunningChallengeCard"
+                  ],
+                  "sourceFile": "src/pages/challenges/ui/Challenges.tsx:84",
+                  "tag": "span",
+                  "kind": "text",
+                  "text": "23/31 kun",
+                  "rect": {
+                    "x": 33,
+                    "y": 233,
+                    "w": 62,
+                    "h": 17
+                  },
+                  "styles": {
+                    "fontFamily": "Inter",
+                    "fontSize": "13px",
+                    "fontWeight": "600",
+                    "lineHeight": "17px",
+                    "color": "#132f61"
+                  }
+                },
+                {
+                  "id": "n22",
+                  "name": "Clock",
+                  "component": "Clock",
+                  "componentPath": [
+                    "RenderErrorBoundary",
+                    "ChallengeDetail",
+                    "RunningChallengeCard",
+                    "Clock"
+                  ],
+                  "sourceFile": "src/pages/challenges/ui/Challenges.tsx:172",
+                  "tag": "svg",
+                  "kind": "component",
+                  "rect": {
+                    "x": 272,
+                    "y": 234,
+                    "w": 12,
+                    "h": 12
+                  },
+                  "styles": {}
+                },
+                {
+                  "id": "n23",
+                  "name": "div",
+                  "component": "RunningChallengeCard",
+                  "componentPath": [
+                    "DataRoutes2",
+                    "RenderErrorBoundary",
+                    "ChallengeDetail",
+                    "RunningChallengeCard"
+                  ],
+                  "sourceFile": "src/pages/challenges/ui/Challenges.tsx:84",
+                  "tag": "div",
+                  "kind": "section",
+                  "classes": "kk-pipe mt-2",
+                  "rect": {
+                    "x": 33,
+                    "y": 258,
+                    "w": 324,
+                    "h": 16
+                  },
+                  "styles": {
+                    "background": "#ffffff66",
+                    "borderRadius": "9999px"
+                  }
+                },
+                {
+                  "id": "n24",
+                  "name": "CalendarRange",
+                  "component": "CalendarRange",
+                  "componentPath": [
+                    "RenderErrorBoundary",
+                    "ChallengeDetail",
+                    "RunningChallengeCard",
+                    "CalendarRange"
+                  ],
+                  "sourceFile": "src/pages/challenges/ui/Challenges.tsx:195",
+                  "tag": "svg",
+                  "kind": "component",
+                  "rect": {
+                    "x": 33,
+                    "y": 288,
+                    "w": 14,
+                    "h": 14
+                  },
+                  "styles": {}
+                },
+                {
+                  "id": "n25",
+                  "name": "Users",
+                  "component": "Users",
+                  "componentPath": [
+                    "RenderErrorBoundary",
+                    "ChallengeDetail",
+                    "RunningChallengeCard",
+                    "Users"
+                  ],
+                  "sourceFile": "src/pages/challenges/ui/Challenges.tsx:199",
+                  "tag": "svg",
+                  "kind": "component",
+                  "rect": {
+                    "x": 214,
+                    "y": 288,
+                    "w": 14,
+                    "h": 14
+                  },
+                  "styles": {}
+                },
+                {
+                  "id": "n26",
+                  "name": "CalendarCheck",
+                  "component": "CalendarCheck",
+                  "componentPath": [
+                    "RenderErrorBoundary",
+                    "ChallengeDetail",
+                    "RunningChallengeCard",
+                    "CalendarCheck"
+                  ],
+                  "sourceFile": "src/pages/challenges/ui/Challenges.tsx:206",
+                  "tag": "svg",
+                  "kind": "component",
+                  "rect": {
+                    "x": 33,
+                    "y": 311,
+                    "w": 14,
+                    "h": 14
+                  },
+                  "styles": {}
+                },
+                {
+                  "id": "n27",
+                  "name": "Qoidalar",
+                  "component": "RunningChallengeCard",
+                  "componentPath": [
+                    "DataRoutes2",
+                    "RenderErrorBoundary",
+                    "ChallengeDetail",
+                    "RunningChallengeCard"
+                  ],
+                  "sourceFile": "src/pages/challenges/ui/Challenges.tsx:84",
+                  "tag": "p",
+                  "kind": "text",
+                  "text": "Qoidalar",
+                  "classes": "kk-label mb-1.5",
+                  "rect": {
+                    "x": 33,
+                    "y": 353,
+                    "w": 324,
+                    "h": 17
+                  },
+                  "styles": {
+                    "fontFamily": "Inter",
+                    "fontSize": "11px",
+                    "fontWeight": "700",
+                    "lineHeight": "17px",
+                    "color": "#132f61c2"
+                  }
+                },
+                {
+                  "id": "n28",
+                  "name": "Har kuni tishlar tozaligiga e’tibor beramiz)",
+                  "component": "RunningChallengeCard",
+                  "componentPath": [
+                    "DataRoutes2",
+                    "RenderErrorBoundary",
+                    "ChallengeDetail",
+                    "RunningChallengeCard"
+                  ],
+                  "sourceFile": "src/pages/challenges/ui/Challenges.tsx:84",
+                  "tag": "p",
+                  "kind": "text",
+                  "text": "Har kuni tishlar tozaligiga e’tibor beramiz)",
+                  "classes": "whitespace-pre-line text-caption font-normal leading-relaxed text-text-secondary",
+                  "rect": {
+                    "x": 33,
+                    "y": 375,
+                    "w": 324,
+                    "h": 21
+                  },
+                  "styles": {
+                    "fontFamily": "Inter",
+                    "fontSize": "13px",
+                    "fontWeight": "400",
+                    "lineHeight": "21px",
+                    "color": "#132f61c2"
+                  }
+                },
+                {
+                  "id": "n29",
+                  "name": "Sizning ballingiz",
+                  "component": "RunningChallengeCard",
+                  "componentPath": [
+                    "DataRoutes2",
+                    "RenderErrorBoundary",
+                    "ChallengeDetail",
+                    "RunningChallengeCard"
+                  ],
+                  "sourceFile": "src/pages/challenges/ui/Challenges.tsx:84",
+                  "tag": "span",
+                  "kind": "text",
+                  "text": "Sizning ballingiz",
+                  "classes": "text-body font-medium",
+                  "rect": {
+                    "x": 47,
+                    "y": 430,
+                    "w": 115,
+                    "h": 21
+                  },
+                  "styles": {
+                    "fontFamily": "Inter",
+                    "fontSize": "15px",
+                    "fontWeight": "500",
+                    "lineHeight": "21px",
+                    "color": "#132f61"
+                  }
+                },
+                {
+                  "id": "n30",
+                  "name": "17",
+                  "component": "RunningChallengeCard",
+                  "componentPath": [
+                    "DataRoutes2",
+                    "RenderErrorBoundary",
+                    "ChallengeDetail",
+                    "RunningChallengeCard"
+                  ],
+                  "sourceFile": "src/pages/challenges/ui/Challenges.tsx:84",
+                  "tag": "span",
+                  "kind": "text",
+                  "text": "17",
+                  "classes": "text-display tabular-nums",
+                  "rect": {
+                    "x": 281,
+                    "y": 423,
+                    "w": 34,
+                    "h": 27
+                  },
+                  "styles": {
+                    "fontFamily": "Inter",
+                    "fontSize": "27px",
+                    "fontWeight": "600",
+                    "lineHeight": "27px",
+                    "color": "#132f61"
+                  }
+                },
+                {
+                  "id": "n31",
+                  "name": "ball",
+                  "component": "RunningChallengeCard",
+                  "componentPath": [
+                    "DataRoutes2",
+                    "RenderErrorBoundary",
+                    "ChallengeDetail",
+                    "RunningChallengeCard"
+                  ],
+                  "sourceFile": "src/pages/challenges/ui/Challenges.tsx:84",
+                  "tag": "span",
+                  "kind": "text",
+                  "text": "ball",
+                  "classes": "text-caption text-text-secondary",
+                  "rect": {
+                    "x": 321,
+                    "y": 433,
+                    "w": 22,
+                    "h": 17
+                  },
+                  "styles": {
+                    "fontFamily": "Inter",
+                    "fontSize": "13px",
+                    "fontWeight": "500",
+                    "lineHeight": "17px",
+                    "color": "#132f61c2"
+                  }
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "n53",
+          "name": "TabBar",
+          "component": "TabBar",
+          "componentPath": [
+            "DataRoutes2",
+            "RenderErrorBoundary",
+            "TabBar"
+          ],
+          "sourceFile": "src/shared/layouts/base-layout/BaseLayout.tsx:208",
+          "tag": "nav",
+          "kind": "component",
+          "classes": "fixed inset-x-3 z-10 mx-auto max-w-lg",
+          "rect": {
+            "x": 12,
+            "y": 768,
+            "w": 366,
+            "h": 68
+          },
+          "styles": {},
+          "children": [
+            {
+              "id": "n34",
+              "name": "div",
+              "component": "TabBar",
+              "componentPath": [
+                "DataRoutes2",
+                "RenderErrorBoundary",
+                "TabBar"
+              ],
+              "sourceFile": "src/shared/layouts/base-layout/BaseLayout.tsx:208",
+              "tag": "div",
+              "kind": "section",
+              "classes": "kk-glass-bar absolute inset-0 rounded-[var(--radius-xl)]",
+              "rect": {
+                "x": 12,
+                "y": 768,
+                "w": 366,
+                "h": 68
+              },
+              "styles": {
+                "background": "#ffffff42",
+                "borderRadius": "24px"
+              }
+            },
+            {
+              "id": "n35",
+              "name": "Art",
+              "component": "Art",
+              "componentPath": [
+                "RenderErrorBoundary",
+                "TabBar",
+                "Comet",
+                "Art"
+              ],
+              "sourceFile": "src/shared/ui/glass-art/index.tsx:103",
+              "tag": "svg",
+              "kind": "component",
+              "rect": {
+                "x": 8,
+                "y": 772,
+                "w": 36,
+                "h": 36
+              },
+              "styles": {}
+            },
+            {
+              "id": "n36",
+              "name": "Art",
+              "component": "Art",
+              "componentPath": [
+                "RenderErrorBoundary",
+                "TabBar",
+                "RingedPlanet",
+                "Art"
+              ],
+              "sourceFile": "src/shared/ui/glass-art/index.tsx:31",
+              "tag": "svg",
+              "kind": "component",
+              "rect": {
+                "x": 122,
+                "y": 766,
+                "w": 32,
+                "h": 32
+              },
+              "styles": {}
+            },
+            {
+              "id": "n37",
+              "name": "Art",
+              "component": "Art",
+              "componentPath": [
+                "RenderErrorBoundary",
+                "TabBar",
+                "Sparkle",
+                "Art"
+              ],
+              "sourceFile": "src/shared/ui/glass-art/index.tsx:173",
+              "tag": "svg",
+              "kind": "component",
+              "rect": {
+                "x": 144,
+                "y": 816,
+                "w": 8,
+                "h": 8
+              },
+              "styles": {}
+            },
+            {
+              "id": "n38",
+              "name": "Art",
+              "component": "Art",
+              "componentPath": [
+                "RenderErrorBoundary",
+                "TabBar",
+                "CrescentMoon",
+                "Art"
+              ],
+              "sourceFile": "src/shared/ui/glass-art/index.tsx:75",
+              "tag": "svg",
+              "kind": "component",
+              "rect": {
+                "x": 239,
+                "y": 804,
+                "w": 28,
+                "h": 28
+              },
+              "styles": {}
+            },
+            {
+              "id": "n39",
+              "name": "Art",
+              "component": "Art",
+              "componentPath": [
+                "RenderErrorBoundary",
+                "TabBar",
+                "Sparkle",
+                "Art"
+              ],
+              "sourceFile": "src/shared/ui/glass-art/index.tsx:173",
+              "tag": "svg",
+              "kind": "component",
+              "rect": {
+                "x": 265,
+                "y": 780,
+                "w": 8,
+                "h": 8
+              },
+              "styles": {}
+            },
+            {
+              "id": "n40",
+              "name": "Art",
+              "component": "Art",
+              "componentPath": [
+                "RenderErrorBoundary",
+                "TabBar",
+                "DawnSun",
+                "Art"
+              ],
+              "sourceFile": "src/shared/ui/glass-art/index.tsx:138",
+              "tag": "svg",
+              "kind": "component",
+              "rect": {
+                "x": 342,
+                "y": 764,
+                "w": 40,
+                "h": 40
+              },
+              "styles": {}
+            },
+            {
+              "id": "n43",
+              "name": "button",
+              "component": "TabBar",
+              "componentPath": [
+                "DataRoutes2",
+                "RenderErrorBoundary",
+                "TabBar"
+              ],
+              "sourceFile": "src/shared/layouts/base-layout/BaseLayout.tsx:208",
+              "tag": "button",
+              "kind": "button",
+              "classes": "kk-pressable relative flex min-w-0 flex-1 flex-col items-center justify-center",
+              "rect": {
+                "x": 18,
+                "y": 768,
+                "w": 89,
+                "h": 68
+              },
+              "styles": {
+                "fontFamily": "Inter",
+                "fontSize": "16px",
+                "fontWeight": "400",
+                "lineHeight": "24px",
+                "color": "#132f61",
+                "gap": "4px"
+              },
+              "children": [
+                {
+                  "id": "n41",
+                  "name": "DiscoveryTabIcon",
+                  "component": "DiscoveryTabIcon",
+                  "componentPath": [
+                    "DataRoutes2",
+                    "RenderErrorBoundary",
+                    "TabBar",
+                    "DiscoveryTabIcon"
+                  ],
+                  "sourceFile": "src/shared/layouts/base-layout/BaseLayout.tsx:26",
+                  "tag": "svg",
+                  "kind": "component",
+                  "rect": {
+                    "x": 49,
+                    "y": 782,
+                    "w": 26,
+                    "h": 26
+                  },
+                  "styles": {}
+                },
+                {
+                  "id": "n42",
+                  "name": "Kashfiyot",
+                  "component": "TabBar",
+                  "componentPath": [
+                    "DataRoutes2",
+                    "RenderErrorBoundary",
+                    "TabBar"
+                  ],
+                  "sourceFile": "src/shared/layouts/base-layout/BaseLayout.tsx:208",
+                  "tag": "span",
+                  "kind": "text",
+                  "text": "Kashfiyot",
+                  "classes": "text-micro leading-none transition-colors duration-200 font-semibold text-accent-dark",
+                  "rect": {
+                    "x": 37,
+                    "y": 812,
+                    "w": 51,
+                    "h": 11
+                  },
+                  "styles": {
+                    "fontFamily": "Inter",
+                    "fontSize": "11px",
+                    "fontWeight": "600",
+                    "lineHeight": "11px",
+                    "color": "#1d4f97"
+                  }
+                }
+              ]
+            },
+            {
+              "id": "n46",
+              "name": "button",
+              "component": "TabBar",
+              "componentPath": [
+                "DataRoutes2",
+                "RenderErrorBoundary",
+                "TabBar"
+              ],
+              "sourceFile": "src/shared/layouts/base-layout/BaseLayout.tsx:208",
+              "tag": "button",
+              "kind": "button",
+              "classes": "kk-pressable relative flex min-w-0 flex-1 flex-col items-center justify-center",
+              "rect": {
+                "x": 107,
+                "y": 768,
+                "w": 89,
+                "h": 68
+              },
+              "styles": {
+                "fontFamily": "Inter",
+                "fontSize": "16px",
+                "fontWeight": "400",
+                "lineHeight": "24px",
+                "color": "#132f61",
+                "gap": "4px"
+              },
+              "children": [
+                {
+                  "id": "n44",
+                  "name": "CertificateTabIcon",
+                  "component": "CertificateTabIcon",
+                  "componentPath": [
+                    "DataRoutes2",
+                    "RenderErrorBoundary",
+                    "TabBar",
+                    "CertificateTabIcon"
+                  ],
+                  "sourceFile": "src/shared/layouts/base-layout/BaseLayout.tsx:33",
+                  "tag": "svg",
+                  "kind": "component",
+                  "rect": {
+                    "x": 138,
+                    "y": 782,
+                    "w": 26,
+                    "h": 26
+                  },
+                  "styles": {}
+                },
+                {
+                  "id": "n45",
+                  "name": "Sertifikat",
+                  "component": "TabBar",
+                  "componentPath": [
+                    "DataRoutes2",
+                    "RenderErrorBoundary",
+                    "TabBar"
+                  ],
+                  "sourceFile": "src/shared/layouts/base-layout/BaseLayout.tsx:208",
+                  "tag": "span",
+                  "kind": "text",
+                  "text": "Sertifikat",
+                  "classes": "text-micro leading-none transition-colors duration-200 font-medium text-text-secondary",
+                  "rect": {
+                    "x": 127,
+                    "y": 812,
+                    "w": 48,
+                    "h": 11
+                  },
+                  "styles": {
+                    "fontFamily": "Inter",
+                    "fontSize": "11px",
+                    "fontWeight": "500",
+                    "lineHeight": "11px",
+                    "color": "#132f61c2"
+                  }
+                }
+              ]
+            },
+            {
+              "id": "n49",
+              "name": "button",
+              "component": "TabBar",
+              "componentPath": [
+                "DataRoutes2",
+                "RenderErrorBoundary",
+                "TabBar"
+              ],
+              "sourceFile": "src/shared/layouts/base-layout/BaseLayout.tsx:208",
+              "tag": "button",
+              "kind": "button",
+              "classes": "kk-pressable relative flex min-w-0 flex-1 flex-col items-center justify-center",
+              "rect": {
+                "x": 195,
+                "y": 768,
+                "w": 89,
+                "h": 68
+              },
+              "styles": {
+                "fontFamily": "Inter",
+                "fontSize": "16px",
+                "fontWeight": "400",
+                "lineHeight": "24px",
+                "color": "#132f61",
+                "gap": "4px"
+              },
+              "children": [
+                {
+                  "id": "n47",
+                  "name": "TeamTabIcon",
+                  "component": "TeamTabIcon",
+                  "componentPath": [
+                    "DataRoutes2",
+                    "RenderErrorBoundary",
+                    "TabBar",
+                    "TeamTabIcon"
+                  ],
+                  "sourceFile": "src/shared/layouts/base-layout/BaseLayout.tsx:39",
+                  "tag": "svg",
+                  "kind": "component",
+                  "rect": {
+                    "x": 226,
+                    "y": 782,
+                    "w": 26,
+                    "h": 26
+                  },
+                  "styles": {}
+                },
+                {
+                  "id": "n48",
+                  "name": "Guruh",
+                  "component": "TabBar",
+                  "componentPath": [
+                    "DataRoutes2",
+                    "RenderErrorBoundary",
+                    "TabBar"
+                  ],
+                  "sourceFile": "src/shared/layouts/base-layout/BaseLayout.tsx:208",
+                  "tag": "span",
+                  "kind": "text",
+                  "text": "Guruh",
+                  "classes": "text-micro leading-none transition-colors duration-200 font-medium text-text-secondary",
+                  "rect": {
+                    "x": 223,
+                    "y": 812,
+                    "w": 33,
+                    "h": 11
+                  },
+                  "styles": {
+                    "fontFamily": "Inter",
+                    "fontSize": "11px",
+                    "fontWeight": "500",
+                    "lineHeight": "11px",
+                    "color": "#132f61c2"
+                  }
+                }
+              ]
+            },
+            {
+              "id": "n52",
+              "name": "button",
+              "component": "TabBar",
+              "componentPath": [
+                "DataRoutes2",
+                "RenderErrorBoundary",
+                "TabBar"
+              ],
+              "sourceFile": "src/shared/layouts/base-layout/BaseLayout.tsx:208",
+              "tag": "button",
+              "kind": "button",
+              "classes": "kk-pressable relative flex min-w-0 flex-1 flex-col items-center justify-center",
+              "rect": {
+                "x": 284,
+                "y": 768,
+                "w": 89,
+                "h": 68
+              },
+              "styles": {
+                "fontFamily": "Inter",
+                "fontSize": "16px",
+                "fontWeight": "400",
+                "lineHeight": "24px",
+                "color": "#132f61",
+                "gap": "4px"
+              },
+              "children": [
+                {
+                  "id": "n50",
+                  "name": "ProfileTabIcon",
+                  "component": "ProfileTabIcon",
+                  "componentPath": [
+                    "DataRoutes2",
+                    "RenderErrorBoundary",
+                    "TabBar",
+                    "ProfileTabIcon"
+                  ],
+                  "sourceFile": "src/shared/layouts/base-layout/BaseLayout.tsx:44",
+                  "tag": "svg",
+                  "kind": "component",
+                  "rect": {
+                    "x": 315,
+                    "y": 782,
+                    "w": 26,
+                    "h": 26
+                  },
+                  "styles": {}
+                },
+                {
+                  "id": "n51",
+                  "name": "Profil",
+                  "component": "TabBar",
+                  "componentPath": [
+                    "DataRoutes2",
+                    "RenderErrorBoundary",
+                    "TabBar"
+                  ],
+                  "sourceFile": "src/shared/layouts/base-layout/BaseLayout.tsx:208",
+                  "tag": "span",
+                  "kind": "text",
+                  "text": "Profil",
+                  "classes": "text-micro leading-none transition-colors duration-200 font-medium text-text-secondary",
+                  "rect": {
+                    "x": 314,
+                    "y": 812,
+                    "w": 28,
+                    "h": 11
+                  },
+                  "styles": {
+                    "fontFamily": "Inter",
+                    "fontSize": "11px",
+                    "fontWeight": "500",
+                    "lineHeight": "11px",
+                    "color": "#132f61c2"
+                  }
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

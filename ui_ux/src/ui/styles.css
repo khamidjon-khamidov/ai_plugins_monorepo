@@ -758,6 +758,297 @@ html, body, #root {
   z-index: 5;
 }
 
+/* ---------------- Figma Dev Mode Overlays (Hover, Select, Redlines) ---------------- */
+.fg-layer-overlay {
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
+  z-index: 8;
+}
+
+.fg-layer-box {
+  position: absolute;
+  pointer-events: none;
+  box-sizing: border-box;
+}
+
+.fg-layer-box.hovered {
+  outline: 1.5px solid var(--fg-blue);
+  background: rgba(13, 153, 255, 0.08);
+}
+
+.fg-layer-box.hovered.is-component {
+  outline: 1.5px solid #9747ff;
+  background: rgba(151, 71, 255, 0.09);
+}
+
+.fg-layer-box.selected {
+  outline: 2px solid var(--fg-blue);
+  background: rgba(13, 153, 255, 0.1);
+}
+
+.fg-layer-box.selected.is-component {
+  outline: 2px solid #9747ff;
+  background: rgba(151, 71, 255, 0.11);
+}
+
+.fg-layer-tag {
+  position: absolute;
+  top: -2px;
+  left: 0;
+  transform-origin: bottom left;
+  transform: translateY(-100%) scale(var(--inv-zoom, 1));
+  background: var(--fg-blue);
+  color: #ffffff;
+  font-family: var(--fg-mono);
+  font-size: 10px;
+  font-weight: 700;
+  padding: 2px 6px;
+  border-radius: 4px;
+  white-space: nowrap;
+  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.35);
+}
+
+.fg-layer-box.is-component .fg-layer-tag {
+  background: #9747ff;
+}
+
+/* Figma Redline Spacing Guides (Alt/Option held) */
+.fg-redline-h,
+.fg-redline-v {
+  position: absolute;
+  pointer-events: none;
+  z-index: 10;
+}
+
+.fg-redline-h {
+  height: 1.5px;
+  background: #f24822;
+}
+
+.fg-redline-v {
+  width: 1.5px;
+  background: #f24822;
+}
+
+.fg-redline-pill {
+  position: absolute;
+  left: 50%;
+  top: 50%;
+  transform: translate(-50%, -50%) scale(var(--inv-zoom, 1));
+  background: #f24822;
+  color: #ffffff;
+  font-family: var(--fg-mono);
+  font-size: 9.5px;
+  font-weight: 700;
+  padding: 1px 4px;
+  border-radius: 3px;
+  white-space: nowrap;
+  box-shadow: 0 1px 4px rgba(0, 0, 0, 0.35);
+}
+
+/* Expandable Real Component Layers in Left Sidebar */
+.fg-layer-row {
+  display: flex;
+  align-items: center;
+  gap: 2px;
+}
+
+.fg-expand-btn {
+  width: 18px;
+  height: 22px;
+  border: none;
+  background: transparent;
+  color: var(--fg-text-muted);
+  font-size: 10px;
+  cursor: pointer;
+  display: grid;
+  place-items: center;
+  flex-shrink: 0;
+  border-radius: 4px;
+  padding: 0;
+}
+
+.fg-expand-btn:hover {
+  background: var(--fg-chrome-hover);
+  color: var(--fg-text);
+}
+
+.fg-sublayer-item {
+  width: 100%;
+  border: none;
+  background: transparent;
+  color: var(--fg-text-dim);
+  font-family: inherit;
+  font-size: 11px;
+  padding: 3px 6px;
+  border-radius: 5px;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  gap: 5px;
+  text-align: left;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.fg-sublayer-item:hover {
+  background: var(--fg-chrome-hover);
+  color: var(--fg-text);
+}
+
+.fg-sublayer-item.selected {
+  background: var(--fg-blue-soft);
+  color: var(--fg-text);
+  font-weight: 600;
+}
+
+.fg-sublayer-item.is-component .fg-sublayer-glyph {
+  color: #a855f7;
+}
+
+.fg-sublayer-glyph {
+  font-family: var(--fg-mono);
+  font-size: 10px;
+  color: var(--fg-text-muted);
+  width: 12px;
+  text-align: center;
+  flex-shrink: 0;
+}
+
+/* Right Panel Tabs (Inspect | Izohlar) */
+.fg-right-tabs {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  border-bottom: 1px solid var(--fg-border-subtle);
+  background: var(--fg-chrome);
+}
+
+.fg-right-tab {
+  position: relative;
+  border: none;
+  background: transparent;
+  color: var(--fg-text-dim);
+  font-family: inherit;
+  font-size: 11.5px;
+  font-weight: 600;
+  padding: 9px 8px;
+  cursor: pointer;
+}
+
+.fg-right-tab:hover {
+  color: var(--fg-text);
+}
+
+.fg-right-tab[aria-selected="true"] {
+  color: var(--fg-text);
+}
+
+.fg-right-tab[aria-selected="true"]::after {
+  content: "";
+  position: absolute;
+  inset: auto 10px 0;
+  border-block-end: 2px solid var(--fg-blue);
+}
+
+.fg-inspect-body {
+  flex: 1;
+  overflow-y: auto;
+  padding: 10px 12px;
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.fg-inspect-section {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  padding-bottom: 10px;
+  border-bottom: 1px solid var(--fg-border-subtle);
+}
+
+.fg-inspect-section:last-child {
+  border-bottom: none;
+}
+
+.fg-inspect-label {
+  font-size: 10px;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.06em;
+  color: var(--fg-text-muted);
+}
+
+.fg-box-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 5px;
+}
+
+.fg-kv {
+  background: var(--fg-input);
+  border: 1px solid var(--fg-border-subtle);
+  border-radius: 6px;
+  padding: 4px 7px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 6px;
+  font-family: var(--fg-mono);
+  font-size: 11px;
+}
+
+.fg-kv span:first-child {
+  color: var(--fg-text-muted);
+}
+
+.fg-swatch-btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  padding: 4px 8px;
+  border-radius: 6px;
+  border: 1px solid var(--fg-border);
+  background: var(--fg-input);
+  color: var(--fg-text);
+  font-family: var(--fg-mono);
+  font-size: 11px;
+  cursor: pointer;
+}
+
+.fg-swatch-btn:hover {
+  border-color: var(--fg-blue);
+}
+
+.fg-swatch-chip {
+  width: 12px;
+  height: 12px;
+  border-radius: 3px;
+  border: 1px solid rgba(255, 255, 255, 0.25);
+  flex-shrink: 0;
+}
+
+.fg-comp-pill {
+  display: inline-flex;
+  align-items: center;
+  gap: 5px;
+  padding: 2px 7px;
+  border-radius: 5px;
+  background: rgba(151, 71, 255, 0.18);
+  color: #c084fc;
+  font-family: var(--fg-mono);
+  font-size: 11px;
+  font-weight: 700;
+  width: fit-content;
+}
+
+:root[data-theme="light"] .fg-comp-pill {
+  background: rgba(151, 71, 255, 0.12);
+  color: #7c3aed;
+}
+
 /* ---------------- Figma Comment Pins ---------------- */
 .fg-pin-anchor {
   position: absolute;

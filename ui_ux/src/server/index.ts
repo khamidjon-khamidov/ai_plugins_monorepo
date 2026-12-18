@@ -507,6 +507,50 @@ server.registerTool(
   }
 );
 
+// 5b. App-only tool: load component/DOM layer tree for Figma Dev Mode inspection
+server.registerTool(
+  'app_get_screen_layers',
+  {
+    title: 'Load Screen Layer Tree',
+    description: 'Reads layers/<screenId>.json for a project to power Figma Dev Mode hover boxes, redlines, and component inspection.',
+    inputSchema: {
+      projectId: z.string().optional(),
+      screenId: z.string(),
+    },
+    _meta: {
+      ui: { visibility: ['app'] },
+    } as Record<string, unknown>,
+  },
+  async (args) => {
+    if (!/^[a-z0-9][a-z0-9_-]*$/i.test(args.screenId)) {
+      return {
+        isError: true,
+        content: [{ type: 'text' as const, text: 'Invalid screenId' }],
+      };
+    }
+    const project = getProjectConfig(args.projectId);
+    const layerPath = path.join(getBoardDir(project), 'layers', `${args.screenId}.json`);
+    if (!fs.existsSync(layerPath)) {
+      return {
+        content: [{ type: 'text' as const, text: 'no layers' }],
+        structuredContent: { projectId: project.id, screenId: args.screenId, layers: null },
+      };
+    }
+    try {
+      const layers = JSON.parse(fs.readFileSync(layerPath, 'utf8'));
+      return {
+        content: [{ type: 'text' as const, text: `${args.screenId}: ${layers.nodeCount || 0} layers` }],
+        structuredContent: { projectId: project.id, screenId: args.screenId, layers },
+      };
+    } catch {
+      return {
+        content: [{ type: 'text' as const, text: 'invalid layers json' }],
+        structuredContent: { projectId: project.id, screenId: args.screenId, layers: null },
+      };
+    }
+  }
+);
+
 // 6. App-only tool: save / upsert a pin comment
 server.registerTool(
   'app_save_comment',
@@ -523,6 +567,7 @@ server.registerTool(
         screenName: z.string(),
         section: z.string().optional(),
         pin: z.object({ xPct: z.number(), yPct: z.number() }).optional(),
+        target: z.any().optional(),
         comment: z.string(),
         capturedAt: z.string(),
         messageText: z.string(),
