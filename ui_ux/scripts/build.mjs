@@ -52,12 +52,12 @@ function renderHtml({ staticMode }) {
     ? `<script>window.__DESIGN_BOARD_STATIC__=true;window.__DESIGN_BOARD_DATA_BASE__="./board-data";</script>`
     : '';
   return `<!DOCTYPE html>
-<html lang="uz">
+<html lang="en">
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <meta name="color-scheme" content="light dark" />
-  <title>Kashfiyotchim Design Board</title>
+  <title>Design Board</title>
   <style>${css}</style>
   ${bootScript}
 </head>

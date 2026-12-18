@@ -130,9 +130,9 @@ function saveStaticComments(projectId: string, list: BoardCommentRecord[]): void
 }
 
 function statusPill(status: BoardCommentRecord['status']): { text: string; cls: string } {
-  if (status === 'queued') return { text: 'Navbatda', cls: 'fg-pill fg-pill-amber' };
-  if (status === 'updated') return { text: 'Yangilandi', cls: 'fg-pill fg-pill-green' };
-  return { text: 'Yuborildi', cls: 'fg-pill fg-pill-blue' };
+  if (status === 'queued') return { text: 'Queued', cls: 'fg-pill fg-pill-amber' };
+  if (status === 'updated') return { text: 'Updated', cls: 'fg-pill fg-pill-green' };
+  return { text: 'Sent', cls: 'fg-pill fg-pill-blue' };
 }
 
 function flattenLayers(nodes: LayerNode[], out: LayerNode[] = []): LayerNode[] {
@@ -328,7 +328,7 @@ function ShadowDomFrame({ projectId, screen, version, staticMode, loadFrame }: S
     <div ref={hostRef} className="fg-shadow-host" style={{ width: ARTBOARD_DISPLAY_W, height: h }}>
       {!frameDoc && (
         <div className="fg-artboard-placeholder" style={{ height: h }}>
-          Komponentlar yuklanmoqda…
+          Loading components…
         </div>
       )}
     </div>
@@ -380,7 +380,7 @@ function ArtboardImages({ projectId, screen, version, staticMode, loadImage }: A
         if (!src) {
           return (
             <div key={part} className="fg-artboard-placeholder">
-              Yuklanmoqda…
+              Loading…
             </div>
           );
         }
@@ -1169,9 +1169,9 @@ export function DesignBoardApp() {
       if (staticMode || !canMessage) {
         try {
           await navigator.clipboard.writeText(messageText);
-          showToast(`Pin #${nextNum} qo‘yildi va prompt nusxalandi`);
+          showToast(`Pin #${nextNum} added & prompt copied`);
         } catch {
-          showToast(`Pin #${nextNum} qo‘yildi`);
+          showToast(`Pin #${nextNum} added`);
         }
         return;
       }
@@ -1186,7 +1186,7 @@ export function DesignBoardApp() {
         } catch {}
       }
       queueRef.current.push(record);
-      showToast(`Pin #${nextNum} chatga yuborilmoqda…`);
+      showToast(`Sending pin #${nextNum} to chat…`);
       void drainQueue();
     },
     [
@@ -1220,7 +1220,7 @@ export function DesignBoardApp() {
           });
         } catch {}
       }
-      showToast(nextResolved ? `Pin #${rec.pinNumber} hal qilindi` : `Pin #${rec.pinNumber} qayta ochildi`);
+      showToast(nextResolved ? `Pin #${rec.pinNumber} resolved` : `Pin #${rec.pinNumber} reopened`);
     },
     [staticMode, activeProjectId, showToast]
   );
@@ -1241,7 +1241,7 @@ export function DesignBoardApp() {
           });
         } catch {}
       }
-      showToast(`Pin #${rec.pinNumber} o‘chirildi`);
+      showToast(`Pin #${rec.pinNumber} deleted`);
     },
     [staticMode, activeProjectId, activePinId, showToast]
   );
@@ -1287,12 +1287,12 @@ export function DesignBoardApp() {
             applyProjectPayload(sc, prev);
             return sc.manifest ?? prev;
           });
-          showToast(screenId ? `${screenId} yangilandi` : `${activeProject?.name || activeProjectId} yangilandi`);
+          showToast(screenId ? `${screenId} refreshed` : `${activeProject?.name || activeProjectId} synced`);
         } else {
-          showToast(sc?.error || 'Yangilashda xatolik');
+          showToast(sc?.error || 'Sync failed');
         }
       } catch (err: any) {
-        showToast(err?.message || 'Yangilashda xatolik');
+        showToast(err?.message || 'Sync failed');
       } finally {
         setSyncing(false);
       }
@@ -1350,9 +1350,9 @@ export function DesignBoardApp() {
     const text = openComments.map((c) => c.messageText).join('\n\n---\n\n');
     try {
       await navigator.clipboard.writeText(text);
-      showToast(`${openComments.length} ta ochiq izoh nusxalandi`);
+      showToast(`Copied ${openComments.length} open comment${openComments.length === 1 ? '' : 's'}`);
     } catch {
-      showToast('Nusxalab bo‘lmadi');
+      showToast('Failed to copy');
     }
   }, [openComments, showToast]);
 
@@ -1444,8 +1444,8 @@ export function DesignBoardApp() {
             {allScreens.some((s) => s.hasFrame)
               ? '❖ Live DOM · Vector'
               : staticMode
-                ? 'Ochiq ko‘rish (kirishsiz)'
-                : 'Jonli · 3s'}
+                ? 'Public view (no login)'
+                : 'Live · 3s'}
           </span>
           {manifest?.updatedAtLocal && <span className="fg-pill">{manifest.updatedAtLocal}</span>}
         </div>
@@ -1489,91 +1489,15 @@ export function DesignBoardApp() {
           <button
             type="button"
             className={`fg-btn${rightOpen ? ' active' : ''}`}
-            title="Ekranlar va Izohlar paneli"
+            title="Toggle Sections & Comments panel"
             onClick={() => setRightOpen((v) => !v)}
           >
-            ☰ Ekranlar · 💬 {openComments.length}
+            ☰ Sections · 💬 {openComments.length}
           </button>
         </div>
       </header>
 
-      {/* Row 2: Multi-Feature Tabs Bar (each feature renders in its own horizontal row!) */}
-      {allScreens.length > 0 && (
-        <nav className="fg-featurebar" aria-label="Feature tabs">
-          <div className="fg-feature-scroll" role="tablist">
-            <button
-              type="button"
-              role="tab"
-              className="fg-ftab"
-              aria-selected={activeTab === 'all'}
-              onClick={() => setActiveTab('all')}
-            >
-              <span>Barchasi</span>
-              <span className="fg-ftab-count">{allScreens.length}</span>
-            </button>
-
-            {showSeparateGroupTabs &&
-              groupsDef.map((g) => {
-                const cnt = allScreens.filter((s) => (s.group || s.app) === g.id).length;
-                if (cnt === 0) return null;
-                const key = `group:${g.id}`;
-                return (
-                  <button
-                    key={key}
-                    type="button"
-                    role="tab"
-                    className="fg-ftab"
-                    aria-selected={activeTab === key}
-                    onClick={() => setActiveTab(key)}
-                  >
-                    <span>{g.label}</span>
-                    <span className="fg-ftab-count">{cnt}</span>
-                  </button>
-                );
-              })}
-
-            {featuresDef.length > 0 && <span className="fg-ftab-sep" aria-hidden="true" />}
-
-            {featuresDef.map((f) => {
-              const cnt = allScreens.filter((s) => (s.feature || s.group || s.app) === f.id).length;
-              if (cnt === 0) return null;
-              const key = `feature:${f.id}`;
-              return (
-                <button
-                  key={key}
-                  type="button"
-                  role="tab"
-                  className="fg-ftab"
-                  aria-selected={activeTab === key}
-                  onClick={() => setActiveTab(key)}
-                >
-                  <span className="fg-ftab-dot" style={{ background: f.color }} />
-                  <span>{f.label}</span>
-                  <span className="fg-ftab-count">{cnt}</span>
-                </button>
-              );
-            })}
-          </div>
-
-          {hasThemeVariants && (
-            <div className="fg-chip-row" style={{ flexShrink: 0 }} role="group" aria-label="Theme filter">
-              {(['all', 'light', 'dark'] as ThemeFilter[]).map((tf) => (
-                <button
-                  key={tf}
-                  type="button"
-                  className="fg-chip"
-                  aria-pressed={themeFilter === tf}
-                  onClick={() => setThemeFilter(tf)}
-                >
-                  {tf === 'all' ? 'All' : tf === 'light' ? '☀ Light' : '☾ Dark'}
-                </button>
-              ))}
-            </div>
-          )}
-        </nav>
-      )}
-
-      {/* Main 2-Pane Workspace: Full Infinite Figma Canvas + Unified Right Panel (Ekranlar & Izohlar) */}
+      {/* Main 2-Pane Workspace: Full Infinite Figma Canvas + Unified Right Panel (Sections & Comments) */}
       <div className="fg-workspace">
         <main
           ref={viewportRef}
@@ -1590,7 +1514,7 @@ export function DesignBoardApp() {
         >
           {tool === 'comment' && (
             <div className="fg-canvas-hint">
-              Pin qo‘yish uchun ekranning istalgan nuqtasiga bosing · Esc = bekor qilish
+              Click anywhere on a screen to drop a comment pin · Esc to cancel
             </div>
           )}
 
@@ -1606,7 +1530,7 @@ export function DesignBoardApp() {
                   <span className="fg-pill">{activeProject?.status === 'planned' ? 'Planned' : 'Empty'}</span>
                 </div>
                 <p style={{ margin: 0, color: 'var(--fg-text-dim)' }}>
-                  {activeProject?.tagline || 'Bu loyiha uchun hali ekranlar qo‘shilmagan.'}
+                  {activeProject?.tagline || 'No screens configured for this project yet.'}
                 </p>
                 <div style={{ display: 'flex', gap: 6, marginTop: 4 }}>
                   <button
@@ -1686,7 +1610,7 @@ export function DesignBoardApp() {
                           <span className="fg-artboard-dims">
                             {s.width}×{s.height}
                           </span>
-                          {isUpd && <span className="fg-pill fg-pill-green">Yangilandi</span>}
+                          {isUpd && <span className="fg-pill fg-pill-green">Updated</span>}
                         </button>
 
                         <div className="fg-artboard-toolbar">
@@ -1697,14 +1621,14 @@ export function DesignBoardApp() {
                                 aria-pressed={mode === 'current'}
                                 onClick={() => setCompareMode((p) => ({ ...p, [s.id]: 'current' }))}
                               >
-                                Keyin
+                                After
                               </button>
                               <button
                                 type="button"
                                 aria-pressed={mode === 'previous'}
                                 onClick={() => setCompareMode((p) => ({ ...p, [s.id]: 'previous' }))}
                               >
-                                Oldin
+                                Before
                               </button>
                               <button
                                 type="button"
@@ -1717,13 +1641,13 @@ export function DesignBoardApp() {
                           )}
                           <button
                             type="button"
-                            title="Pin comment on this frame"
+                            title="Add comment pin on this screen"
                             onClick={() => {
                               setTool('comment');
                               focusFrame(s.id, Math.max(camera.zoom, 0.72));
                             }}
                           >
-                            + Izoh
+                            + Comment
                           </button>
                           {!staticMode && (
                             <button
@@ -1765,8 +1689,8 @@ export function DesignBoardApp() {
                                 loadFrame={loadFrame}
                               />
                             </div>
-                            <span className="fg-wipe-tag" style={{ left: 10 }}>Oldin</span>
-                            <span className="fg-wipe-tag" style={{ right: 10 }}>Keyin</span>
+                            <span className="fg-wipe-tag" style={{ left: 10 }}>Before</span>
+                            <span className="fg-wipe-tag" style={{ right: 10 }}>After</span>
                             <div
                               className="fg-wipe-handle"
                               style={{ left: `${split}%` }}
@@ -1871,11 +1795,11 @@ export function DesignBoardApp() {
 
                 <select
                   className="fg-select"
-                  aria-label="Bo‘lim (Qayer)"
+                  aria-label="Section (optional)"
                   value={draftSection}
                   onChange={(e) => setDraftSection(e.target.value)}
                 >
-                  <option value="">Qayer (bo‘lim, ixtiyoriy)…</option>
+                  <option value="">Section (optional)…</option>
                   {(draftPin.screen.sections.length > 0
                     ? draftPin.screen.sections
                     : draftPin.screen.detectedSections || []
@@ -1889,7 +1813,7 @@ export function DesignBoardApp() {
                 <textarea
                   autoFocus
                   className="fg-textarea"
-                  placeholder="Buyruq yozing… (Enter = Yuborish)"
+                  placeholder="Write a command… (Enter to send)"
                   value={draftCommentText}
                   onChange={(e) => setDraftCommentText(e.target.value)}
                   onKeyDown={(e) => {
@@ -1902,10 +1826,10 @@ export function DesignBoardApp() {
 
                 <div className="fg-popover-foot">
                   <span className="fg-popover-coords">
-                    {staticMode ? 'Buferga nusxalanadi' : 'Chatga yuboriladi'}
+                    {staticMode ? 'Copies to clipboard' : 'Sends to chat'}
                   </span>
                   <button type="submit" className="fg-btn fg-btn-primary" disabled={!draftCommentText.trim()}>
-                    ↑ Yuborish
+                    ↑ Send
                   </button>
                 </div>
               </div>
@@ -1924,7 +1848,7 @@ export function DesignBoardApp() {
                   <button
                     type="button"
                     className="fg-btn fg-btn-sm"
-                    title={activePinRecord.resolved ? 'Qayta ochish' : 'Hal qilindi'}
+                    title={activePinRecord.resolved ? 'Reopen' : 'Resolve'}
                     onClick={() => void handleToggleResolve(activePinRecord)}
                   >
                     {activePinRecord.resolved ? '↺' : '✓'}
@@ -1932,10 +1856,10 @@ export function DesignBoardApp() {
                   <button
                     type="button"
                     className="fg-btn fg-btn-sm"
-                    title="Promptni nusxalash"
+                    title="Copy prompt"
                     onClick={async () => {
                       await navigator.clipboard.writeText(activePinRecord.messageText);
-                      showToast('Prompt nusxalandi');
+                      showToast('Prompt copied');
                     }}
                   >
                     ⧉
@@ -1943,7 +1867,7 @@ export function DesignBoardApp() {
                   <button
                     type="button"
                     className="fg-btn fg-btn-sm"
-                    title="O‘chirish"
+                    title="Delete"
                     onClick={() => void handleDeleteComment(activePinRecord)}
                   >
                     🗑
@@ -1960,7 +1884,7 @@ export function DesignBoardApp() {
                 )}
                 <div style={{ display: 'flex', alignItems: 'center', justifyContent: 'space-between', gap: 6 }}>
                   <span className="fg-pill">
-                    {activePinRecord.section || 'Umumiy'}
+                    {activePinRecord.section || 'General'}
                     {activePinRecord.pin
                       ? ` · ${Math.round(activePinRecord.pin.xPct)}%, ${Math.round(activePinRecord.pin.yPct)}%`
                       : ''}
@@ -1986,7 +1910,7 @@ export function DesignBoardApp() {
                   <input
                     type="text"
                     className="fg-search"
-                    placeholder="Javob yozish…"
+                    placeholder="Write a reply…"
                     value={replyDraft}
                     onChange={(e) => setReplyDraft(e.target.value)}
                   />
@@ -2022,7 +1946,7 @@ export function DesignBoardApp() {
               aria-pressed={tool === 'comment'}
               onClick={() => setTool('comment')}
             >
-              💬 Pin <span className="fg-kbd">C</span>
+              💬 Comment <span className="fg-kbd">C</span>
             </button>
             <span className="fg-dock-sep" />
             <button type="button" className="fg-tool-btn" onClick={fitAll}>
@@ -2031,9 +1955,9 @@ export function DesignBoardApp() {
           </div>
         </main>
 
-        {/* Single Unified Right Panel: Ekranlar (merged from left) + Izohlar */}
+        {/* Single Unified Right Panel: Sections (filters + screen rows) & Comments */}
         {rightOpen && (
-          <aside className="fg-comments-panel" aria-label="Ekranlar va Izohlar">
+          <aside className="fg-comments-panel" aria-label="Sections and Comments">
             <div className="fg-right-tabs" role="tablist">
               <button
                 type="button"
@@ -2042,7 +1966,7 @@ export function DesignBoardApp() {
                 aria-selected={rightTab === 'screens'}
                 onClick={() => setRightTab('screens')}
               >
-                # Ekranlar ({visibleScreens.length})
+                # Sections ({visibleScreens.length})
               </button>
               <button
                 type="button"
@@ -2051,7 +1975,7 @@ export function DesignBoardApp() {
                 aria-selected={rightTab === 'comments'}
                 onClick={() => setRightTab('comments')}
               >
-                💬 Izohlar ({openComments.length})
+                💬 Comments ({openComments.length})
               </button>
             </div>
 
@@ -2061,11 +1985,80 @@ export function DesignBoardApp() {
                   <input
                     type="search"
                     className="fg-search"
-                    placeholder="Frame qidirish…"
-                    aria-label="Frame qidirish"
+                    placeholder="Search screens…"
+                    aria-label="Search screens"
                     value={search}
                     onChange={(e) => setSearch(e.target.value)}
                   />
+
+                  {/* Scope filters (All / Member / Admin) under Sections */}
+                  <div className="fg-chip-row" role="group" aria-label="Scope filter">
+                    <button
+                      type="button"
+                      className="fg-chip"
+                      aria-pressed={activeTab === 'all'}
+                      onClick={() => setActiveTab('all')}
+                    >
+                      All ({allScreens.length})
+                    </button>
+                    {showSeparateGroupTabs &&
+                      groupsDef.map((g) => {
+                        const cnt = allScreens.filter((s) => (s.group || s.app) === g.id).length;
+                        if (cnt === 0) return null;
+                        const key = `group:${g.id}`;
+                        return (
+                          <button
+                            key={key}
+                            type="button"
+                            className="fg-chip"
+                            aria-pressed={activeTab === key}
+                            onClick={() => setActiveTab(key)}
+                          >
+                            {g.label} ({cnt})
+                          </button>
+                        );
+                      })}
+                  </div>
+
+                  {/* Feature filters under Sections (each feature is a separate row on the canvas) */}
+                  {featuresDef.length > 0 && (
+                    <div className="fg-chip-row" role="group" aria-label="Feature filter">
+                      {featuresDef.map((f) => {
+                        const cnt = allScreens.filter((s) => (s.feature || s.group || s.app) === f.id).length;
+                        if (cnt === 0) return null;
+                        const key = `feature:${f.id}`;
+                        return (
+                          <button
+                            key={key}
+                            type="button"
+                            className="fg-chip"
+                            aria-pressed={activeTab === key}
+                            onClick={() => setActiveTab(key)}
+                            style={{ display: 'inline-flex', alignItems: 'center', gap: 5 }}
+                          >
+                            <span className="fg-ftab-dot" style={{ background: f.color }} />
+                            <span>{f.label} ({cnt})</span>
+                          </button>
+                        );
+                      })}
+                    </div>
+                  )}
+
+                  {hasThemeVariants && (
+                    <div className="fg-chip-row" role="group" aria-label="Theme filter">
+                      {(['all', 'light', 'dark'] as ThemeFilter[]).map((tf) => (
+                        <button
+                          key={tf}
+                          type="button"
+                          className="fg-chip"
+                          aria-pressed={themeFilter === tf}
+                          onClick={() => setThemeFilter(tf)}
+                        >
+                          {tf === 'all' ? 'Light + Dark' : tf === 'light' ? '☀ Light' : '☾ Dark'}
+                        </button>
+                      ))}
+                    </div>
+                  )}
                 </div>
 
                 <div className="fg-layer-tree">
@@ -2112,7 +2105,7 @@ export function DesignBoardApp() {
               <>
                 <div className="fg-comments-head">
                   <div className="fg-comments-title-row">
-                    <strong>Izohlar ({comments.length})</strong>
+                    <strong>Comments ({comments.length})</strong>
                     <button
                       type="button"
                       className="fg-btn fg-btn-primary fg-btn-sm"
@@ -2128,7 +2121,7 @@ export function DesignBoardApp() {
                       aria-pressed={commentFilter === 'open'}
                       onClick={() => setCommentFilter('open')}
                     >
-                      Ochiq ({openComments.length})
+                      Open ({openComments.length})
                     </button>
                     <button
                       type="button"
@@ -2136,7 +2129,7 @@ export function DesignBoardApp() {
                       aria-pressed={commentFilter === 'resolved'}
                       onClick={() => setCommentFilter('resolved')}
                     >
-                      Hal ({comments.length - openComments.length})
+                      Resolved ({comments.length - openComments.length})
                     </button>
                     <button
                       type="button"
@@ -2144,7 +2137,7 @@ export function DesignBoardApp() {
                       aria-pressed={commentFilter === 'all'}
                       onClick={() => setCommentFilter('all')}
                     >
-                      Barchasi
+                      All
                     </button>
                   </div>
                 </div>
@@ -2152,9 +2145,9 @@ export function DesignBoardApp() {
                 <div className="fg-comments-list">
                   {filteredComments.length === 0 ? (
                     <div style={{ padding: 18, textAlign: 'center', color: 'var(--fg-text-muted)' }}>
-                      <p style={{ margin: '0 0 6px' }}>Izohlar hali yo‘q.</p>
+                      <p style={{ margin: '0 0 6px' }}>No comments yet.</p>
                       <p style={{ margin: 0, fontSize: 11 }}>
-                        <strong>C</strong> tugmasini bosing va istalgan ekran ustida pin qo‘ying.
+                        Press <strong>C</strong> and click any spot on a screen to drop a pin.
                       </p>
                     </div>
                   ) : (
@@ -2181,7 +2174,7 @@ export function DesignBoardApp() {
                           )}
                           <div style={{ fontSize: 12, lineHeight: 1.4 }}>{rec.comment}</div>
                           <div className="fg-comment-card-foot">
-                            <span>{rec.section || 'Umumiy'}</span>
+                            <span>{rec.section || 'General'}</span>
                             <span>
                               {rec.pin
                                 ? `${Math.round(rec.pin.xPct)}%, ${Math.round(rec.pin.yPct)}%`
@@ -2202,7 +2195,7 @@ export function DesignBoardApp() {
                       style={{ width: '100%' }}
                       onClick={() => void handleCopyAllOpen()}
                     >
-                      Ochiq izohlarni nusxalash ({openComments.length})
+                      Copy open comments ({openComments.length})
                     </button>
                   </div>
                 )}
