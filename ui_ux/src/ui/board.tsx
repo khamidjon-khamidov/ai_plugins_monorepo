@@ -27,6 +27,7 @@ import {
   IconCheckSquare,
   IconChevronDown,
   IconChevronRight,
+  IconCode,
   IconCopy,
   IconCursor,
   IconEdit,
@@ -38,7 +39,6 @@ import {
   IconMoon,
   IconPanelRight,
   IconPinPlus,
-  IconPlay,
   IconPlus,
   IconRefresh,
   IconRotateCcw,
@@ -2187,11 +2187,11 @@ export function DesignBoardApp() {
                         <button
                           type="button"
                           className="fg-section-implement"
-                          title="Implement this feature in chat and move it to Current"
+                          title={`Implement "${sec.title}" in chat and move to Current`}
+                          aria-label={`Implement ${sec.title}`}
                           onClick={() => setImplementTarget(sec)}
                         >
-                          <IconPlay size={10} />
-                          <span>Implement</span>
+                          <IconCode size={13} />
                         </button>
                       );
                     })()}
@@ -2959,10 +2959,10 @@ export function DesignBoardApp() {
                                             type="button"
                                             className="fg-tree-implement-btn"
                                             title={`Implement "${nf.title}" in chat and move to Current`}
+                                            aria-label={`Implement ${nf.title}`}
                                             onClick={() => setImplementTarget(nf)}
                                           >
-                                            <IconPlay size={9} />
-                                            <span>Implement</span>
+                                            <IconCode size={12} />
                                           </button>
                                           {!staticMode && (
                                             <button
@@ -3322,7 +3322,7 @@ export function DesignBoardApp() {
             <div className="fg-modal-head">
               <div className="fg-modal-title-wrap">
                 <span className="fg-modal-badge">
-                  <IconPlay size={11} />
+                  <IconCode size={13} />
                 </span>
                 <h1 id="fg-implement-title" className="fg-modal-title">
                   Implement “{implementTarget.title}”?
