@@ -30,6 +30,8 @@ function parseArgs(argv) {
     else if (k === '--app') { args.app = v; i++; }
     else if (k === '--base-url') { args.baseUrl = v; i++; }
     else if (k === '--screen') { args.screens.push(v); i++; }
+    else if (k === '--section') { args.section = v; i++; }
+    else if (k === '--section-title') { args.sectionTitle = v; i++; }
     else if (k === '--running-challenge') { args.runningChallenge = v; i++; }
     else if (k === '--detail-user') { args.detailUser = v; i++; }
     else if (k === '--chrome') { args.chrome = v; i++; }
@@ -843,10 +845,11 @@ async function captureScreen(cdp, screen, opts) {
         hasPreviousFrame = fs.existsSync(prevFramePath);
 
         // Deduplicate shared CSS & fonts into content-hashed files (10-20x smaller!)
+        const sharedCssDir = opts.sharedFramesDir || opts.framesDir;
         const cleanShadowCss = (fv.shadowCss || '').replace(/@font-face[^{]*\{[^}]*\}/g, '');
         const styleHash = crypto.createHash('sha1').update(cleanShadowCss).digest('hex').slice(0, 10);
         const styleRef = `_style-${styleHash}.css`;
-        const stylePath = path.join(opts.framesDir, styleRef);
+        const stylePath = path.join(sharedCssDir, styleRef);
         if (!fs.existsSync(stylePath)) {
           fs.writeFileSync(stylePath, cleanShadowCss, 'utf8');
         }
@@ -855,7 +858,7 @@ async function captureScreen(cdp, screen, opts) {
         if (fv.globalCss && fv.globalCss.trim()) {
           const gHash = crypto.createHash('sha1').update(fv.globalCss).digest('hex').slice(0, 10);
           globalRef = `_global-${gHash}.css`;
-          const globalPath = path.join(opts.framesDir, globalRef);
+          const globalPath = path.join(sharedCssDir, globalRef);
           if (!fs.existsSync(globalPath)) {
             fs.writeFileSync(globalPath, fv.globalCss, 'utf8');
           }
@@ -954,11 +957,17 @@ async function main() {
   }
 
   const outDir = args.outDir || path.join(os.homedir(), '.kashfiyotchim-board');
-  const currentDir = path.join(outDir, 'current');
-  const previousDir = path.join(outDir, 'previous');
-  const layersDir = path.join(outDir, 'layers');
-  const framesDir = path.join(outDir, 'frames');
-  const framesPrevDir = path.join(outDir, 'frames-previous');
+  const sectionId = args.section
+    ? String(args.section).toLowerCase().replace(/[^a-z0-9_-]+/g, '-').replace(/^-+|-+$/g, '')
+    : '';
+  const targetRoot = sectionId ? path.join(outDir, 'sections', sectionId) : outDir;
+  const sharedFramesDir = path.join(outDir, 'frames');
+  const currentDir = path.join(targetRoot, 'current');
+  const previousDir = path.join(targetRoot, 'previous');
+  const layersDir = path.join(targetRoot, 'layers');
+  const framesDir = path.join(targetRoot, 'frames');
+  const framesPrevDir = path.join(targetRoot, 'frames-previous');
+  fs.mkdirSync(sharedFramesDir, { recursive: true });
   fs.mkdirSync(currentDir, { recursive: true });
   fs.mkdirSync(previousDir, { recursive: true });
   fs.mkdirSync(layersDir, { recursive: true });
@@ -1000,46 +1009,90 @@ async function main() {
         previousDir,
         layersDir,
         framesDir,
+        sharedFramesDir,
         framesPrevDir,
         runningChallenge: args.runningChallenge,
         detailUser: args.detailUser,
       });
+      if (sectionId) result.featureSectionId = sectionId;
       capturedById.set(screen.id, result);
       console.log(`ok (${result.width}x${result.height}, ${result.layerCount || 0} layers, dom=${result.hasFrame ? 'yes' : 'no'})`);
     }
 
-    // Merge into manifest.json atomically, preserving order from screens.json
+    // Merge into manifest.json atomically.
+    // If --section is set, update/create that subsection under manifest.newFeatures without touching Current!
     const manifestPath = path.join(outDir, 'manifest.json');
-    let existingMap = new Map();
+    let oldManifest = null;
     if (fs.existsSync(manifestPath)) {
       try {
-        const old = JSON.parse(fs.readFileSync(manifestPath, 'utf8'));
-        for (const item of old.screens || []) {
-          existingMap.set(item.id, item);
-        }
+        oldManifest = JSON.parse(fs.readFileSync(manifestPath, 'utf8'));
       } catch {}
     }
 
-    const mergedScreens = [];
-    for (const def of allDefinitions) {
-      if (capturedById.has(def.id)) {
-        mergedScreens.push(capturedById.get(def.id));
-      } else if (existingMap.has(def.id)) {
-        const prev = existingMap.get(def.id);
-        mergedScreens.push({
-          ...prev,
-          hasPrevious: listExistingParts(previousDir, def.id).length > 0,
-          previousParts: listExistingParts(previousDir, def.id),
-        });
+    let mergedScreens = oldManifest?.screens || [];
+    let newFeatures = Array.isArray(oldManifest?.newFeatures) ? [...oldManifest.newFeatures] : [];
+    const nowIso = new Date().toISOString();
+    const nowLocal = formatTashkentTimestamp(new Date());
+
+    if (sectionId) {
+      const idx = newFeatures.findIndex((nf) => nf.id === sectionId);
+      const existingSection = idx >= 0 ? newFeatures[idx] : null;
+      const existingById = new Map((existingSection?.screens || []).map((s) => [s.id, s]));
+      for (const [sid, rec] of capturedById.entries()) {
+        existingById.set(sid, rec);
       }
+      // Preserve screens.json canonical ordering
+      const orderedSectionScreens = [];
+      for (const def of allDefinitions) {
+        if (existingById.has(def.id)) {
+          orderedSectionScreens.push(existingById.get(def.id));
+          existingById.delete(def.id);
+        }
+      }
+      for (const extra of existingById.values()) orderedSectionScreens.push(extra);
+
+      const defaultTitle =
+        args.sectionTitle ||
+        existingSection?.title ||
+        sectionId
+          .split(/[-_]+/)
+          .map((w) => (w ? w[0].toUpperCase() + w.slice(1) : ''))
+          .join(' ');
+
+      const updatedSection = {
+        id: sectionId,
+        title: defaultTitle,
+        createdAt: existingSection?.createdAt || nowLocal,
+        updatedAt: nowLocal,
+        screens: orderedSectionScreens,
+      };
+      if (idx >= 0) newFeatures[idx] = updatedSection;
+      else newFeatures.push(updatedSection);
+    } else {
+      const existingMap = new Map(mergedScreens.map((item) => [item.id, item]));
+      const nextScreens = [];
+      for (const def of allDefinitions) {
+        if (capturedById.has(def.id)) {
+          nextScreens.push(capturedById.get(def.id));
+        } else if (existingMap.has(def.id)) {
+          const prev = existingMap.get(def.id);
+          nextScreens.push({
+            ...prev,
+            hasPrevious: listExistingParts(previousDir, def.id).length > 0,
+            previousParts: listExistingParts(previousDir, def.id),
+          });
+        }
+      }
+      mergedScreens = nextScreens;
     }
 
     const manifest = {
-      version: 1,
-      updatedAt: new Date().toISOString(),
-      updatedAtLocal: formatTashkentTimestamp(new Date()),
+      version: 2,
+      updatedAt: nowIso,
+      updatedAtLocal: nowLocal,
       outputDir: outDir,
       screens: mergedScreens,
+      newFeatures,
     };
 
     const tmpManifest = `${manifestPath}.tmp.${process.pid}`;

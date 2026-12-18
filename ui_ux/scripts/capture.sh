@@ -35,6 +35,8 @@ BOARD_ADMIN_PORT=5703
 
 CAPTURE_ALL=false
 TARGET_SCREENS=()
+SECTION_ID=""
+SECTION_TITLE=""
 
 while [[ $# -gt 0 ]]; do
   case "$1" in
@@ -50,6 +52,14 @@ while [[ $# -gt 0 ]]; do
       TARGET_SCREENS+=("$2")
       shift 2
       ;;
+    --section)
+      SECTION_ID="$2"
+      shift 2
+      ;;
+    --section-title)
+      SECTION_TITLE="$2"
+      shift 2
+      ;;
     --repo)
       KASHFIYOTCHIM_DIR="$2"
       shift 2
@@ -59,7 +69,7 @@ while [[ $# -gt 0 ]]; do
       shift 2
       ;;
     -h|--help)
-      echo "Usage: $0 [--all] [--screen <id> ...] [--repo <kashfiyotchim-dir>] [--out <out-dir>]"
+      echo "Usage: $0 [--all] [--screen <id> ...] [--section <slug>] [--section-title <title>] [--repo <kashfiyotchim-dir>] [--out <out-dir>]"
       exit 0
       ;;
     *)
@@ -366,6 +376,14 @@ if [[ "$NEED_MEMBER" == true ]]; then
 
   wait_for_http "user_front" "http://127.0.0.1:${BOARD_USER_PORT}/" 30 "$LOG_DIR/user_front.log"
 
+  SECTION_ARGS=()
+  if [[ -n "$SECTION_ID" ]]; then
+    SECTION_ARGS+=(--section "$SECTION_ID")
+  fi
+  if [[ -n "$SECTION_TITLE" ]]; then
+    SECTION_ARGS+=(--section-title "$SECTION_TITLE")
+  fi
+
   echo "[design-board] Capturing Member screens..."
   node "$CDP_SCRIPT" \
     --screens-file "$SCREENS_FILE" \
@@ -374,6 +392,7 @@ if [[ "$NEED_MEMBER" == true ]]; then
     --base-url "http://127.0.0.1:${BOARD_USER_PORT}" \
     --running-challenge "$RUNNING_CHALLENGE_ID" \
     --detail-user "$DETAIL_USER_ID" \
+    ${SECTION_ARGS[@]+"${SECTION_ARGS[@]}"} \
     ${SCREEN_ARGS[@]+"${SCREEN_ARGS[@]}"}
 fi
 
@@ -394,6 +413,14 @@ if [[ "$NEED_ADMIN" == true ]]; then
 
   wait_for_http "admin_front" "http://127.0.0.1:${BOARD_ADMIN_PORT}/" 30 "$LOG_DIR/admin_front.log"
 
+  SECTION_ARGS=()
+  if [[ -n "$SECTION_ID" ]]; then
+    SECTION_ARGS+=(--section "$SECTION_ID")
+  fi
+  if [[ -n "$SECTION_TITLE" ]]; then
+    SECTION_ARGS+=(--section-title "$SECTION_TITLE")
+  fi
+
   echo "[design-board] Capturing Admin screens..."
   node "$CDP_SCRIPT" \
     --screens-file "$SCREENS_FILE" \
@@ -402,6 +429,7 @@ if [[ "$NEED_ADMIN" == true ]]; then
     --base-url "http://127.0.0.1:${BOARD_ADMIN_PORT}" \
     --running-challenge "$RUNNING_CHALLENGE_ID" \
     --detail-user "$DETAIL_USER_ID" \
+    ${SECTION_ARGS[@]+"${SECTION_ARGS[@]}"} \
     ${SCREEN_ARGS[@]+"${SCREEN_ARGS[@]}"}
 fi
 

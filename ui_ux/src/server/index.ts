@@ -124,6 +124,15 @@ function normalizeScreen(raw: any, project: ProjectConfigEntry): BoardScreen {
   };
 }
 
+function isSafeSectionId(id?: string): id is string {
+  return typeof id === 'string' && /^[a-z0-9][a-z0-9_-]{0,60}$/i.test(id);
+}
+
+function getSectionAssetRoot(project: ProjectConfigEntry, sectionId?: string): string {
+  const base = getBoardDir(project);
+  return isSafeSectionId(sectionId) ? path.join(base, 'sections', sectionId) : base;
+}
+
 function readManifestForProject(project: ProjectConfigEntry): {
   manifest: BoardManifest | null;
   mtimeMs: number;
@@ -134,6 +143,21 @@ function readManifestForProject(project: ProjectConfigEntry): {
     const stat = fs.statSync(manifestPath);
     const parsed = JSON.parse(fs.readFileSync(manifestPath, 'utf8'));
     const screens: BoardScreen[] = (parsed.screens || []).map((s: any) => normalizeScreen(s, project));
+    const newFeatures = Array.isArray(parsed.newFeatures)
+      ? parsed.newFeatures
+          .filter((nf: any) => nf && isSafeSectionId(nf.id))
+          .map((nf: any) => ({
+            id: String(nf.id),
+            title: String(nf.title || nf.id),
+            createdAt: String(nf.createdAt || parsed.updatedAtLocal || ''),
+            updatedAt: String(nf.updatedAt || parsed.updatedAtLocal || ''),
+            screens: (nf.screens || []).map((s: any) => ({
+              ...normalizeScreen(s, project),
+              featureSectionId: String(nf.id),
+            })),
+          }))
+      : [];
+
     const manifest: BoardManifest = {
       version: parsed.version || 2,
       projectId: project.id,
@@ -143,6 +167,7 @@ function readManifestForProject(project: ProjectConfigEntry): {
       groups: parsed.groups || project.groups,
       features: parsed.features || project.features || project.groups.map((g) => ({ ...g, group: g.id })),
       screens,
+      newFeatures,
     };
 
     const updatedSet = getUpdatedSet(project.id);
@@ -154,6 +179,17 @@ function readManifestForProject(project: ProjectConfigEntry): {
         markCommentsUpdatedForScreen(project, s.id);
       }
       seenCapturedAt.set(key, s.capturedAt);
+    }
+    for (const nf of newFeatures) {
+      for (const s of nf.screens) {
+        const key = `${project.id}:${nf.id}:${s.id}`;
+        const prev = seenCapturedAt.get(key);
+        if (prev && prev !== s.capturedAt) {
+          updatedSet.add(`${nf.id}:${s.id}`);
+          markCommentsUpdatedForScreen(project, s.id);
+        }
+        seenCapturedAt.set(key, s.capturedAt);
+      }
     }
 
     return { manifest, mtimeMs: Math.floor(stat.mtimeMs) };
@@ -343,6 +379,8 @@ server.registerTool(
       projectId: z.string().optional().describe('Project id ("kashfiyotchim" or "goal-tracker")'),
       screenId: z.string().optional().describe('Single screen id (e.g. m-home). Omit or set all=true for all screens.'),
       all: z.boolean().optional().describe('Capture/sync all screens for the project'),
+      sectionId: z.string().optional().describe('Optional New Features subsection slug (updates in place if it exists)'),
+      sectionTitle: z.string().optional().describe('Optional display title for a new subsection under New Features'),
     },
   },
   async (args) => {
@@ -354,6 +392,10 @@ server.registerTool(
       if (project.captureScript) {
         const scriptPath = path.join(PLUGIN_ROOT, project.captureScript);
         const cliArgs = args.screenId && !args.all ? ['--screen', args.screenId] : ['--all'];
+        if (isSafeSectionId(args.sectionId)) {
+          cliArgs.push('--section', args.sectionId);
+          if (args.sectionTitle) cliArgs.push('--section-title', args.sectionTitle);
+        }
         const res = await execFileAsync('bash', [scriptPath, ...cliArgs], {
           timeout: 300_000,
           maxBuffer: 10 * 1024 * 1024,
@@ -363,7 +405,13 @@ server.registerTool(
         stderr = res.stderr;
       } else if (project.syncScript) {
         const scriptPath = path.join(PLUGIN_ROOT, project.syncScript);
-        const res = await execFileAsync('node', [scriptPath, '--out', getBoardDir(project)], {
+        const cliArgs = ['--out', getBoardDir(project)];
+        if (isSafeSectionId(args.sectionId)) {
+          cliArgs.push('--section', args.sectionId);
+          if (args.sectionTitle) cliArgs.push('--section-title', args.sectionTitle);
+          if (args.screenId) cliArgs.push('--screens', args.screenId);
+        }
+        const res = await execFileAsync('node', [scriptPath, ...cliArgs], {
           timeout: 60_000,
           maxBuffer: 10 * 1024 * 1024,
         });
@@ -476,6 +524,7 @@ server.registerTool(
     description: 'Reads a single PNG slice from the project board directory as a data URL.',
     inputSchema: {
       projectId: z.string().optional(),
+      sectionId: z.string().optional(),
       version: z.enum(['current', 'previous']),
       part: z.string(),
     },
@@ -491,7 +540,8 @@ server.registerTool(
       };
     }
     const project = getProjectConfig(args.projectId);
-    const imgPath = path.join(getBoardDir(project), args.version, args.part);
+    const rootDir = getSectionAssetRoot(project, args.sectionId);
+    const imgPath = path.join(rootDir, args.version, args.part);
     if (!fs.existsSync(imgPath)) {
       return {
         isError: true,
@@ -521,6 +571,7 @@ server.registerTool(
     description: 'Reads layers/<screenId>.json for a project to power Figma Dev Mode hover boxes, redlines, and component inspection.',
     inputSchema: {
       projectId: z.string().optional(),
+      sectionId: z.string().optional(),
       screenId: z.string(),
     },
     _meta: {
@@ -535,7 +586,8 @@ server.registerTool(
       };
     }
     const project = getProjectConfig(args.projectId);
-    const layerPath = path.join(getBoardDir(project), 'layers', `${args.screenId}.json`);
+    const rootDir = getSectionAssetRoot(project, args.sectionId);
+    const layerPath = path.join(rootDir, 'layers', `${args.screenId}.json`);
     if (!fs.existsSync(layerPath)) {
       return {
         content: [{ type: 'text' as const, text: 'no layers' }],
@@ -565,6 +617,7 @@ server.registerTool(
     description: 'Reads frames/<screenId>.json (or frames-previous/<screenId>.json) for Shadow DOM vector rendering.',
     inputSchema: {
       projectId: z.string().optional(),
+      sectionId: z.string().optional(),
       screenId: z.string(),
       version: z.enum(['current', 'previous']).optional(),
     },
@@ -580,8 +633,9 @@ server.registerTool(
       };
     }
     const project = getProjectConfig(args.projectId);
+    const rootDir = getSectionAssetRoot(project, args.sectionId);
     const folder = args.version === 'previous' ? 'frames-previous' : 'frames';
-    const framePath = path.join(getBoardDir(project), folder, `${args.screenId}.json`);
+    const framePath = path.join(rootDir, folder, `${args.screenId}.json`);
     if (!fs.existsSync(framePath)) {
       return {
         content: [{ type: 'text' as const, text: 'no frame' }],
@@ -656,6 +710,8 @@ server.registerTool(
         pinNumber: z.number(),
         screenId: z.string(),
         screenName: z.string(),
+        featureSectionId: z.string().optional(),
+        featureSectionTitle: z.string().optional(),
         section: z.string().optional(),
         pin: z.object({ xPct: z.number(), yPct: z.number() }).optional(),
         target: z.any().optional(),
@@ -772,6 +828,98 @@ server.registerTool(
     return {
       content: [{ type: 'text' as const, text: 'updated' }],
       structuredContent: {
+        comments: readComments(project),
+        updatedScreenIds: [...getUpdatedSet(project.id)],
+      },
+    };
+  }
+);
+
+// 8. App-only tool: promote, rename, or delete a New Features subsection
+server.registerTool(
+  'app_manage_feature_section',
+  {
+    title: 'Manage New Features Subsection',
+    description: 'Promotes a New Features subsection into Current, renames it, or deletes it.',
+    inputSchema: {
+      projectId: z.string().optional(),
+      sectionId: z.string(),
+      action: z.enum(['promote', 'delete', 'rename']),
+      title: z.string().optional(),
+    },
+    _meta: {
+      ui: { visibility: ['app'] },
+    } as Record<string, unknown>,
+  },
+  async (args) => {
+    if (!isSafeSectionId(args.sectionId)) {
+      return { isError: true, content: [{ type: 'text' as const, text: 'Invalid sectionId' }] };
+    }
+    const project = getProjectConfig(args.projectId);
+    const boardDir = getBoardDir(project);
+    const manifestPath = path.join(boardDir, 'manifest.json');
+    if (!fs.existsSync(manifestPath)) {
+      return { isError: true, content: [{ type: 'text' as const, text: 'Manifest not found' }] };
+    }
+
+    const raw = JSON.parse(fs.readFileSync(manifestPath, 'utf8'));
+    const newFeatures: any[] = Array.isArray(raw.newFeatures) ? [...raw.newFeatures] : [];
+    const idx = newFeatures.findIndex((nf) => nf && nf.id === args.sectionId);
+    if (idx < 0) {
+      return { isError: true, content: [{ type: 'text' as const, text: 'Section not found' }] };
+    }
+
+    const sec = newFeatures[idx];
+    const secDir = path.join(boardDir, 'sections', args.sectionId);
+
+    if (args.action === 'rename' && args.title && args.title.trim()) {
+      sec.title = args.title.trim();
+      newFeatures[idx] = sec;
+    } else if (args.action === 'promote') {
+      // Copy section assets into Current and update manifest.screens
+      for (const sub of ['current', 'layers', 'frames']) {
+        const srcSub = path.join(secDir, sub);
+        const dstSub = path.join(boardDir, sub);
+        if (!fs.existsSync(srcSub)) continue;
+        fs.mkdirSync(dstSub, { recursive: true });
+        for (const f of fs.readdirSync(srcSub)) {
+          fs.copyFileSync(path.join(srcSub, f), path.join(dstSub, f));
+        }
+      }
+      const curScreens: any[] = Array.isArray(raw.screens) ? [...raw.screens] : [];
+      const curIdxById = new Map(curScreens.map((s, i) => [s.id, i]));
+      for (const s of sec.screens || []) {
+        const promoted = { ...s };
+        delete promoted.featureSectionId;
+        if (curIdxById.has(s.id)) {
+          curScreens[curIdxById.get(s.id)!] = promoted;
+        } else {
+          curScreens.push(promoted);
+        }
+      }
+      raw.screens = curScreens;
+      newFeatures.splice(idx, 1);
+      try { fs.rmSync(secDir, { recursive: true, force: true }); } catch {}
+    } else if (args.action === 'delete') {
+      newFeatures.splice(idx, 1);
+      try { fs.rmSync(secDir, { recursive: true, force: true }); } catch {}
+    }
+
+    raw.newFeatures = newFeatures;
+    raw.updatedAt = new Date().toISOString();
+    const tmp = `${manifestPath}.tmp.${process.pid}`;
+    fs.writeFileSync(tmp, JSON.stringify(raw, null, 2) + '\n', 'utf8');
+    fs.renameSync(tmp, manifestPath);
+
+    const { manifest, mtimeMs } = readManifestForProject(project);
+    return {
+      content: [{ type: 'text' as const, text: `Section ${args.sectionId} ${args.action}d` }],
+      structuredContent: {
+        ok: true,
+        activeProjectId: project.id,
+        projects: listProjectSummaries(),
+        manifest,
+        manifestMtimeMs: mtimeMs,
         comments: readComments(project),
         updatedScreenIds: [...getUpdatedSet(project.id)],
       },

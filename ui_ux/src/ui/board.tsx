@@ -7,7 +7,9 @@ import {
 import {
   formatBatchBoardCommentsMessage,
   formatBoardCommentMessage,
+  slugifySectionTitle,
   type BoardCommentRecord,
+  type BoardFeatureSection,
   type BoardManifest,
   type BoardScreen,
   type LayerNode,
@@ -84,11 +86,32 @@ interface CanvasFrameLayout {
 
 interface CanvasRowLayout {
   feature: ProjectFeatureDef;
+  /** Non-empty when this row represents a subsection inside "New Features" */
+  featureSectionId?: string;
   x: number;
   y: number;
   w: number;
   h: number;
   frames: CanvasFrameLayout[];
+}
+
+function screenKey(s: { id: string; featureSectionId?: string }): string {
+  return s.featureSectionId ? `${s.featureSectionId}::${s.id}` : s.id;
+}
+
+function suggestNewFeatureTitle(items: BoardCommentRecord[]): string {
+  const uniqueNames = Array.from(
+    new Set(
+      items.map((c) => {
+        const parts = c.screenName.split('·').map((p) => p.trim());
+        return parts[parts.length - 1] || c.screenName;
+      })
+    )
+  );
+  if (uniqueNames.length === 0) return 'UI Update';
+  if (uniqueNames.length === 1) return `${uniqueNames[0]} Update`;
+  if (uniqueNames.length === 2) return `${uniqueNames[0]} & ${uniqueNames[1]}`;
+  return `${uniqueNames[0]} + ${uniqueNames.length - 1} Screens`;
 }
 
 interface DraftPin {
@@ -274,6 +297,56 @@ function computeFeatureRowsLayout(
   };
 }
 
+function computeNewFeaturesLayout(
+  sections: BoardFeatureSection[]
+): { rows: CanvasRowLayout[]; bounds: { minX: number; minY: number; maxX: number; maxY: number } } {
+  const rows: CanvasRowLayout[] = [];
+  let cursorY = 76;
+  let maxX = 400;
+
+  for (const sec of sections) {
+    if (!sec.screens || sec.screens.length === 0) continue;
+    let cursorX = SECTION_PAD_X;
+    let maxFrameH = 0;
+    const frames: CanvasFrameLayout[] = [];
+
+    for (const s of sec.screens) {
+      const natW = s.width || 390;
+      const natH = s.height || 844;
+      const dispW = ARTBOARD_DISPLAY_W;
+      const dispH = Math.max(420, Math.round((natH / natW) * dispW));
+      frames.push({
+        screen: { ...s, featureSectionId: sec.id },
+        x: 60 + cursorX,
+        y: cursorY + SECTION_PAD_TOP,
+        w: dispW,
+        h: dispH,
+      });
+      cursorX += dispW + ARTBOARD_GAP_X;
+      if (dispH > maxFrameH) maxFrameH = dispH;
+    }
+
+    const rowW = cursorX - ARTBOARD_GAP_X + SECTION_PAD_X;
+    const rowH = SECTION_PAD_TOP + maxFrameH + SECTION_PAD_BOTTOM;
+    rows.push({
+      feature: { id: sec.id, label: sec.title, group: 'New Feature', color: '#8b5cf6' },
+      featureSectionId: sec.id,
+      x: 60,
+      y: cursorY,
+      w: rowW,
+      h: rowH,
+      frames,
+    });
+    maxX = Math.max(maxX, 60 + rowW);
+    cursorY += rowH + SECTION_GAP_Y;
+  }
+
+  return {
+    rows,
+    bounds: { minX: 40, minY: 20, maxX: maxX + 40, maxY: Math.max(cursorY, 500) },
+  };
+}
+
 interface ShadowDomFrameProps {
   projectId: string;
   screen: BoardScreen;
@@ -283,7 +356,8 @@ interface ShadowDomFrameProps {
     projectId: string,
     screenId: string,
     version: 'current' | 'previous',
-    cacheBust: string
+    cacheBust: string,
+    sectionId?: string
   ) => Promise<ScreenFrameDocument | null>;
 }
 
@@ -295,13 +369,13 @@ function ShadowDomFrame({ projectId, screen, version, staticMode, loadFrame }: S
   useEffect(() => {
     let cancelled = false;
     (async () => {
-      const doc = await loadFrame(projectId, screen.id, version, cacheBust);
+      const doc = await loadFrame(projectId, screen.id, version, cacheBust, screen.featureSectionId);
       if (!cancelled) setFrameDoc(doc);
     })();
     return () => {
       cancelled = true;
     };
-  }, [projectId, screen.id, version, cacheBust, staticMode, loadFrame]);
+  }, [projectId, screen.id, screen.featureSectionId, version, cacheBust, staticMode, loadFrame]);
 
   useEffect(() => {
     const host = hostRef.current;
@@ -377,7 +451,8 @@ interface ArtboardImagesProps {
     projectId: string,
     version: 'current' | 'previous',
     part: string,
-    cacheBust: string
+    cacheBust: string,
+    sectionId?: string
   ) => Promise<string | null>;
 }
 
@@ -393,7 +468,7 @@ function ArtboardImages({ projectId, screen, version, staticMode, loadImage }: A
     (async () => {
       const next: Record<string, string> = {};
       for (const part of parts) {
-        const u = await loadImage(projectId, version, part, cacheBust);
+        const u = await loadImage(projectId, version, part, cacheBust, screen.featureSectionId);
         if (cancelled) return;
         if (u) next[part] = u;
       }
@@ -402,13 +477,17 @@ function ArtboardImages({ projectId, screen, version, staticMode, loadImage }: A
     return () => {
       cancelled = true;
     };
-  }, [projectId, staticMode, version, parts.join('|'), cacheBust, loadImage]);
+  }, [projectId, staticMode, version, parts.join('|'), cacheBust, screen.featureSectionId, loadImage]);
+
+  const staticRoot = screen.featureSectionId
+    ? `${base}/${encodeURIComponent(projectId)}/sections/${encodeURIComponent(screen.featureSectionId)}`
+    : `${base}/${encodeURIComponent(projectId)}`;
 
   return (
     <>
       {parts.map((part, idx) => {
         const src = staticMode
-          ? `${base}/${encodeURIComponent(projectId)}/${version}/${encodeURIComponent(part)}?v=${encodeURIComponent(cacheBust)}`
+          ? `${staticRoot}/${version}/${encodeURIComponent(part)}?v=${encodeURIComponent(cacheBust)}`
           : urls[part];
         if (!src) {
           return (
@@ -516,6 +595,7 @@ export function DesignBoardApp() {
   const [editingTodoId, setEditingTodoId] = useState<string | null>(null);
   const [editTodoText, setEditTodoText] = useState('');
   const [replyDraft, setReplyDraft] = useState('');
+  const [newFeatureNameDraft, setNewFeatureNameDraft] = useState('');
   const [sendingBatch, setSendingBatch] = useState(false);
   const [toast, setToast] = useState<string | null>(null);
 
@@ -536,14 +616,22 @@ export function DesignBoardApp() {
 
   // Silent background layer loader so pin drops automatically attach exact React component + file path
   const fetchLayersSilent = useCallback(
-    async (projectId: string, screenId: string, cacheBust?: string): Promise<ScreenLayersDocument | null> => {
-      const key = `${projectId}:${screenId}`;
+    async (
+      projectId: string,
+      screenId: string,
+      cacheBust?: string,
+      sectionId?: string
+    ): Promise<ScreenLayersDocument | null> => {
+      const key = `${projectId}:${sectionId || 'current'}:${screenId}`;
       if (layersCacheRef.current.has(key)) return layersCacheRef.current.get(key) || null;
       try {
         if (staticMode) {
           const base = getDataBase();
+          const rootUrl = sectionId
+            ? `${base}/${encodeURIComponent(projectId)}/sections/${encodeURIComponent(sectionId)}`
+            : `${base}/${encodeURIComponent(projectId)}`;
           const res = await fetch(
-            `${base}/${encodeURIComponent(projectId)}/layers/${encodeURIComponent(screenId)}.json?v=${encodeURIComponent(cacheBust || '1')}`
+            `${rootUrl}/layers/${encodeURIComponent(screenId)}.json?v=${encodeURIComponent(cacheBust || '1')}`
           );
           const doc = res.ok ? ((await res.json()) as ScreenLayersDocument) : null;
           layersCacheRef.current.set(key, doc);
@@ -552,7 +640,7 @@ export function DesignBoardApp() {
         if (mcpAppRef.current) {
           const res = await mcpAppRef.current.callServerTool({
             name: 'app_get_screen_layers',
-            arguments: { projectId, screenId },
+            arguments: { projectId, screenId, ...(sectionId ? { sectionId } : {}) },
           });
           const doc = ((res?.structuredContent as any)?.layers as ScreenLayersDocument | null) || null;
           layersCacheRef.current.set(key, doc);
@@ -672,9 +760,10 @@ export function DesignBoardApp() {
       projectId: string,
       screenId: string,
       version: 'current' | 'previous',
-      cacheBust: string
+      cacheBust: string,
+      sectionId?: string
     ): Promise<ScreenFrameDocument | null> => {
-      const key = `${projectId}:${screenId}:${version}:${cacheBust}`;
+      const key = `${projectId}:${sectionId || 'current'}:${screenId}:${version}:${cacheBust}`;
       const hit = frameCacheRef.current.get(key);
       if (hit) return hit;
 
@@ -683,14 +772,17 @@ export function DesignBoardApp() {
         if (staticMode) {
           const base = getDataBase();
           const folder = version === 'previous' ? 'frames-previous' : 'frames';
+          const rootUrl = sectionId
+            ? `${base}/${encodeURIComponent(projectId)}/sections/${encodeURIComponent(sectionId)}`
+            : `${base}/${encodeURIComponent(projectId)}`;
           const res = await fetch(
-            `${base}/${encodeURIComponent(projectId)}/${folder}/${encodeURIComponent(screenId)}.json?v=${encodeURIComponent(cacheBust)}`
+            `${rootUrl}/${folder}/${encodeURIComponent(screenId)}.json?v=${encodeURIComponent(cacheBust)}`
           );
           if (res.ok) doc = (await res.json()) as ScreenFrameDocument;
         } else if (mcpAppRef.current) {
           const res = await mcpAppRef.current.callServerTool({
             name: 'app_get_screen_frame',
-            arguments: { projectId, screenId, version },
+            arguments: { projectId, screenId, version, ...(sectionId ? { sectionId } : {}) },
           });
           doc = ((res?.structuredContent as any)?.frame as ScreenFrameDocument | null) || null;
         }
@@ -723,9 +815,10 @@ export function DesignBoardApp() {
       projectId: string,
       version: 'current' | 'previous',
       part: string,
-      cacheBust: string
+      cacheBust: string,
+      sectionId?: string
     ): Promise<string | null> => {
-      const key = `${projectId}:${version}:${part}:${cacheBust}`;
+      const key = `${projectId}:${sectionId || 'current'}:${version}:${part}:${cacheBust}`;
       const hit = imageCacheRef.current.get(key);
       if (hit) return hit;
       const app = mcpAppRef.current;
@@ -733,7 +826,7 @@ export function DesignBoardApp() {
       try {
         const res = await app.callServerTool({
           name: 'app_get_screen_image',
-          arguments: { projectId, version, part },
+          arguments: { projectId, version, part, ...(sectionId ? { sectionId } : {}) },
         });
         const sc = res?.structuredContent as { dataUrl?: string } | undefined;
         if (sc?.dataUrl) {
@@ -829,6 +922,11 @@ export function DesignBoardApp() {
   }, [staticMode, activeProjectId, applyProjectPayload]);
 
   const allScreens = manifest?.screens || [];
+  const newFeatures = manifest?.newFeatures || [];
+  const totalNewFeatureScreens = useMemo(
+    () => newFeatures.reduce((acc, nf) => acc + (nf.screens?.length || 0), 0),
+    [newFeatures]
+  );
   const groupsDef = useMemo(
     () => manifest?.groups || activeProject?.groups || [],
     [manifest, activeProject]
@@ -851,7 +949,34 @@ export function DesignBoardApp() {
     [allScreens]
   );
 
+  const isViewingNewFeatures = activeTab === 'new-features' || activeTab.startsWith('nf:');
+
+  const visibleNewFeatures = useMemo<BoardFeatureSection[]>(() => {
+    const q = search.trim().toLowerCase();
+    const matchScreen = (s: BoardScreen) => {
+      if (themeFilter !== 'all' && s.theme && s.theme !== themeFilter) return false;
+      if (!q) return true;
+      return (
+        s.name.toLowerCase().includes(q) ||
+        s.id.toLowerCase().includes(q) ||
+        s.path.toLowerCase().includes(q) ||
+        (s.sourceCode || '').toLowerCase().includes(q) ||
+        s.sections.some((sec) => sec.toLowerCase().includes(q))
+      );
+    };
+    return newFeatures
+      .filter((nf) => (activeTab.startsWith('nf:') ? nf.id === activeTab.slice(3) : true))
+      .map((nf) => ({
+        ...nf,
+        screens: (nf.screens || []).filter(matchScreen),
+      }))
+      .filter((nf) => nf.screens.length > 0);
+  }, [newFeatures, activeTab, themeFilter, search]);
+
   const visibleScreens = useMemo(() => {
+    if (isViewingNewFeatures) {
+      return visibleNewFeatures.flatMap((nf) => nf.screens);
+    }
     const q = search.trim().toLowerCase();
     return allScreens.filter((s) => {
       const gid = s.group || s.app || 'main';
@@ -868,17 +993,20 @@ export function DesignBoardApp() {
         s.sections.some((sec) => sec.toLowerCase().includes(q))
       );
     });
-  }, [allScreens, activeTab, themeFilter, search]);
+  }, [allScreens, isViewingNewFeatures, visibleNewFeatures, activeTab, themeFilter, search]);
 
   const layout = useMemo(
-    () => computeFeatureRowsLayout(visibleScreens, featuresDef),
-    [visibleScreens, featuresDef]
+    () =>
+      isViewingNewFeatures
+        ? computeNewFeaturesLayout(visibleNewFeatures)
+        : computeFeatureRowsLayout(visibleScreens, featuresDef),
+    [isViewingNewFeatures, visibleNewFeatures, visibleScreens, featuresDef]
   );
 
   const frameMap = useMemo(() => {
     const m = new Map<string, CanvasFrameLayout>();
     for (const row of layout.rows) {
-      for (const f of row.frames) m.set(f.screen.id, f);
+      for (const f of row.frames) m.set(screenKey(f.screen), f);
     }
     return m;
   }, [layout]);
@@ -900,9 +1028,9 @@ export function DesignBoardApp() {
   }, [layout]);
 
   const focusFrame = useCallback(
-    (screenId: string, preferredZoom?: number) => {
+    (keyOrId: string, preferredZoom?: number) => {
       const vp = viewportRef.current;
-      const frame = frameMap.get(screenId);
+      const frame = frameMap.get(keyOrId);
       if (!vp || !frame) return;
       const vw = vp.clientWidth;
       const vh = vp.clientHeight;
@@ -916,29 +1044,41 @@ export function DesignBoardApp() {
         x: Math.round(vw / 2 - cx * z),
         y: Math.round(vh / 2 - cy * z),
       });
-      setSelectedScreenId(screenId);
+      setSelectedScreenId(keyOrId);
     },
     [frameMap]
   );
 
   const focusPin = useCallback(
     (rec: BoardCommentRecord) => {
-      const vp = viewportRef.current;
-      const frame = frameMap.get(rec.screenId);
-      if (!vp || !frame) return;
-      const vw = vp.clientWidth;
-      const vh = vp.clientHeight;
-      const z = Math.max(camera.zoom, 0.78);
-      const px = frame.x + ((rec.pin?.xPct ?? 50) / 100) * frame.w;
-      const py = frame.y + ((rec.pin?.yPct ?? 25) / 100) * frame.h;
-      setCamera({
-        zoom: Number(z.toFixed(3)),
-        x: Math.round(vw / 2 - px * z - 90),
-        y: Math.round(vh / 2 - py * z),
-      });
-      setSelectedScreenId(rec.screenId);
-      setActivePinId(rec.id);
-      setDraftPin(null);
+      const targetKey = rec.featureSectionId ? `${rec.featureSectionId}::${rec.screenId}` : rec.screenId;
+      const applyFocus = (frame: CanvasFrameLayout) => {
+        const vp = viewportRef.current;
+        if (!vp) return;
+        const vw = vp.clientWidth;
+        const vh = vp.clientHeight;
+        const z = Math.max(camera.zoom, 0.78);
+        const px = frame.x + ((rec.pin?.xPct ?? 50) / 100) * frame.w;
+        const py = frame.y + ((rec.pin?.yPct ?? 25) / 100) * frame.h;
+        setCamera({
+          zoom: Number(z.toFixed(3)),
+          x: Math.round(vw / 2 - px * z - 90),
+          y: Math.round(vh / 2 - py * z),
+        });
+        setSelectedScreenId(targetKey);
+        setActivePinId(rec.id);
+        setDraftPin(null);
+      };
+      const existing = frameMap.get(targetKey);
+      if (existing) {
+        applyFocus(existing);
+      } else {
+        // Switch canvas to the right section (Current vs New Features subsection)
+        setActiveTab(rec.featureSectionId ? `nf:${rec.featureSectionId}` : 'all');
+        setActivePinId(rec.id);
+        setSelectedScreenId(targetKey);
+        setDraftPin(null);
+      }
     },
     [frameMap, camera.zoom]
   );
@@ -1075,7 +1215,7 @@ export function DesignBoardApp() {
       if ((e.target as HTMLElement).closest('.fg-pin')) return;
 
       const s = frame.screen;
-      setSelectedScreenId(s.id);
+      setSelectedScreenId(screenKey(s));
 
       if (tool === 'comment') {
         const rect = e.currentTarget.getBoundingClientRect();
@@ -1085,7 +1225,7 @@ export function DesignBoardApp() {
         // Silently resolve exact underlying React component + file path to make AI fixes 100% accurate
         let target: TargetComponentInfo | undefined;
         if (s.hasLayers) {
-          const doc = await fetchLayersSilent(activeProjectId, s.id, s.capturedAt);
+          const doc = await fetchLayersSilent(activeProjectId, s.id, s.capturedAt, s.featureSectionId);
           if (doc) {
             const nx = (xPct / 100) * (doc.width || s.width || 390);
             const ny = (yPct / 100) * (doc.height || s.height || 844);
@@ -1121,6 +1261,11 @@ export function DesignBoardApp() {
       const projectName = activeProject?.name || manifest?.projectName || projectId;
       const nextNum = comments.reduce((max, c) => Math.max(max, c.pinNumber || 0), 0) + 1;
 
+      const nfId = draftPin.screen.featureSectionId;
+      const nfTitle = nfId
+        ? newFeatures.find((nf) => nf.id === nfId)?.title || nfId
+        : undefined;
+
       const messageText = formatBoardCommentMessage({
         projectId,
         projectName,
@@ -1133,6 +1278,9 @@ export function DesignBoardApp() {
         capturedAt: draftPin.screen.capturedAt,
         sourceCode: draftPin.target?.sourceFile || draftPin.screen.sourceCode,
         captureKey: draftPin.screen.captureKey,
+        ...(nfId && nfTitle
+          ? { targetFeatureSection: { id: nfId, title: nfTitle, isExisting: true } }
+          : {}),
       });
 
       const record: BoardCommentRecord = {
@@ -1141,6 +1289,7 @@ export function DesignBoardApp() {
         pinNumber: nextNum,
         screenId: draftPin.screen.id,
         screenName: draftPin.screen.name,
+        ...(nfId ? { featureSectionId: nfId, featureSectionTitle: nfTitle } : {}),
         section: draftSection || undefined,
         pin: draftPin.pin,
         target: draftPin.target,
@@ -1188,6 +1337,7 @@ export function DesignBoardApp() {
       activeProjectId,
       activeProject,
       manifest,
+      newFeatures,
       comments,
       staticMode,
       canMessage,
@@ -1314,13 +1464,17 @@ export function DesignBoardApp() {
   );
 
   const handleSyncProject = useCallback(
-    async (screenId?: string) => {
+    async (screenId?: string, sectionId?: string) => {
       if (staticMode || !mcpAppRef.current) return;
       setSyncing(true);
       try {
         const res = await mcpAppRef.current.callServerTool({
           name: 'capture_screens',
-          arguments: { projectId: activeProjectId, ...(screenId ? { screenId } : { all: true }) },
+          arguments: {
+            projectId: activeProjectId,
+            ...(screenId ? { screenId } : { all: true }),
+            ...(sectionId ? { sectionId } : {}),
+          },
         });
         const sc = res?.structuredContent as any;
         if (sc?.ok) {
@@ -1341,12 +1495,65 @@ export function DesignBoardApp() {
     [staticMode, activeProjectId, activeProject, applyProjectPayload, showToast]
   );
 
+  const handleManageFeatureSection = useCallback(
+    async (sectionId: string, action: 'promote' | 'delete', title?: string) => {
+      if (staticMode || !mcpAppRef.current) return;
+      try {
+        const res = await mcpAppRef.current.callServerTool({
+          name: 'app_manage_feature_section',
+          arguments: { projectId: activeProjectId, sectionId, action, ...(title ? { title } : {}) },
+        });
+        const sc = res?.structuredContent as any;
+        if (sc?.ok) {
+          setManifest((prev) => {
+            applyProjectPayload(sc, prev);
+            return sc.manifest ?? prev;
+          });
+          if (activeTab === `nf:${sectionId}`) setActiveTab('all');
+          showToast(
+            action === 'promote'
+              ? `Promoted "${title || sectionId}" into Current`
+              : `Removed "${title || sectionId}"`
+          );
+        }
+      } catch {
+        showToast(`Failed to ${action} section`);
+      }
+    },
+    [staticMode, activeProjectId, activeTab, applyProjectPayload, showToast]
+  );
+
   const openComments = useMemo(() => comments.filter((c) => !c.resolved), [comments]);
   const unsentComments = useMemo(() => comments.filter(isUnsentTodo), [comments]);
   const unsentScreenCount = useMemo(
     () => new Set(unsentComments.map((c) => c.screenId)).size,
     [unsentComments]
   );
+
+  // Routing rule:
+  // - If any unsent to-do belongs to an existing New Features subsection, update THAT subsection in place.
+  // - Otherwise (all pinned on Current), create a new subsection under New Features.
+  const targetFeatureSection = useMemo(() => {
+    if (unsentComments.length === 0) return null;
+    const existingPin = unsentComments.find((c) => Boolean(c.featureSectionId));
+    if (existingPin?.featureSectionId) {
+      const existingSection = newFeatures.find((nf) => nf.id === existingPin.featureSectionId);
+      return {
+        id: existingPin.featureSectionId,
+        title: existingSection?.title || existingPin.featureSectionTitle || existingPin.featureSectionId,
+        isExisting: true,
+      };
+    }
+    const autoTitle = suggestNewFeatureTitle(unsentComments);
+    const chosenTitle = newFeatureNameDraft.trim() || autoTitle;
+    return {
+      id: slugifySectionTitle(chosenTitle),
+      title: chosenTitle,
+      isExisting: false,
+      suggestedTitle: autoTitle,
+    };
+  }, [unsentComments, newFeatures, newFeatureNameDraft]);
+
   const filteredComments = useMemo(() => {
     if (commentFilter === 'open') return comments.filter((c) => !c.resolved);
     if (commentFilter === 'resolved') return comments.filter((c) => c.resolved);
@@ -1367,7 +1574,10 @@ export function DesignBoardApp() {
       wx = draftPin.worldX;
       wy = draftPin.worldY;
     } else if (activePinRecord) {
-      const f = frameMap.get(activePinRecord.screenId);
+      const k = activePinRecord.featureSectionId
+        ? `${activePinRecord.featureSectionId}::${activePinRecord.screenId}`
+        : activePinRecord.screenId;
+      const f = frameMap.get(k);
       if (f) {
         wx = f.x + ((activePinRecord.pin?.xPct ?? 50) / 100) * f.w;
         wy = f.y + ((activePinRecord.pin?.yPct ?? 20) / 100) * f.h;
@@ -1395,9 +1605,25 @@ export function DesignBoardApp() {
     (list: BoardCommentRecord[]) => {
       const projectName = activeProject?.name || manifest?.projectName || activeProjectId;
       const screenById = new Map((manifest?.screens || []).map((s) => [s.id, s]));
+      const existingPin = list.find((c) => Boolean(c.featureSectionId));
+      const routing = existingPin?.featureSectionId
+        ? {
+            id: existingPin.featureSectionId,
+            title:
+              newFeatures.find((nf) => nf.id === existingPin.featureSectionId)?.title ||
+              existingPin.featureSectionTitle ||
+              existingPin.featureSectionId,
+            isExisting: true,
+          }
+        : (() => {
+            const title = newFeatureNameDraft.trim() || suggestNewFeatureTitle(list);
+            return { id: slugifySectionTitle(title), title, isExisting: false };
+          })();
+
       return formatBatchBoardCommentsMessage({
         projectId: activeProjectId,
         projectName,
+        targetFeatureSection: routing,
         items: list.map((c) => {
           const scr = screenById.get(c.screenId);
           return {
@@ -1415,7 +1641,7 @@ export function DesignBoardApp() {
         }),
       });
     },
-    [activeProject, manifest, activeProjectId]
+    [activeProject, manifest, activeProjectId, newFeatures, newFeatureNameDraft]
   );
 
   const handleSendAllTodos = useCallback(async () => {
@@ -1443,6 +1669,7 @@ export function DesignBoardApp() {
             arguments: { projectId: activeProjectId, ids, status: 'sent' },
           });
         } catch {}
+        setNewFeatureNameDraft('');
         showToast(`Sent ${count} ${noun} to chat`);
       } catch {
         showToast('Failed to send batch to chat');
@@ -1460,6 +1687,7 @@ export function DesignBoardApp() {
         if (staticMode) saveStaticComments(activeProjectId, next);
         return next;
       });
+      setNewFeatureNameDraft('');
       showToast(`Copied ${count} ${noun} to clipboard`);
     } catch {
       showToast('Failed to copy prompt');
@@ -1686,35 +1914,58 @@ export function DesignBoardApp() {
 
           {layout.rows.length === 0 ? (
             <div className="fg-planned-empty">
-              <div className="fg-planned-card">
-                <div style={{ display: 'flex', alignItems: 'center', gap: 8 }}>
-                  <span
-                    className="fg-project-dot"
-                    style={{ background: activeProject?.accentColor || '#0d99ff', width: 10, height: 10 }}
-                  />
-                  <strong style={{ fontSize: 15 }}>{activeProject?.name || activeProjectId}</strong>
-                  <span className="fg-pill">{activeProject?.status === 'planned' ? 'Planned' : 'Empty'}</span>
+              {isViewingNewFeatures ? (
+                <div className="fg-planned-card">
+                  <div style={{ display: 'flex', alignItems: 'center', gap: 8 }}>
+                    <span className="fg-project-dot" style={{ background: '#8b5cf6', width: 9, height: 9 }} />
+                    <strong style={{ fontSize: 14 }}>New Features</strong>
+                    <span className="fg-pill">0 screens</span>
+                  </div>
+                  <p style={{ margin: 0, color: 'var(--fg-text-dim)' }}>
+                    Changes suggested from <strong>Current</strong> will open here as a new subsection.
+                    Follow-up edits inside any subsection update it in place.
+                  </p>
+                  <div style={{ display: 'flex', gap: 6, marginTop: 4 }}>
+                    <button
+                      type="button"
+                      className="fg-btn fg-btn-primary"
+                      onClick={() => setActiveTab('all')}
+                    >
+                      Back to Current
+                    </button>
+                  </div>
                 </div>
-                <p style={{ margin: 0, color: 'var(--fg-text-dim)' }}>
-                  {activeProject?.tagline || 'No screens configured for this project yet.'}
-                </p>
-                <div style={{ display: 'flex', gap: 6, marginTop: 4 }}>
-                  <button
-                    type="button"
-                    className="fg-btn fg-btn-primary"
-                    onClick={() => void loadProject('kashfiyotchim', true)}
-                  >
-                    Kashfiyotchim (19)
-                  </button>
-                  <button
-                    type="button"
-                    className="fg-btn"
-                    onClick={() => void loadProject('goal-tracker', true)}
-                  >
-                    Goal Tracker (26)
-                  </button>
+              ) : (
+                <div className="fg-planned-card">
+                  <div style={{ display: 'flex', alignItems: 'center', gap: 8 }}>
+                    <span
+                      className="fg-project-dot"
+                      style={{ background: activeProject?.accentColor || '#0d99ff', width: 10, height: 10 }}
+                    />
+                    <strong style={{ fontSize: 15 }}>{activeProject?.name || activeProjectId}</strong>
+                    <span className="fg-pill">{activeProject?.status === 'planned' ? 'Planned' : 'Empty'}</span>
+                  </div>
+                  <p style={{ margin: 0, color: 'var(--fg-text-dim)' }}>
+                    {activeProject?.tagline || 'No screens configured for this project yet.'}
+                  </p>
+                  <div style={{ display: 'flex', gap: 6, marginTop: 4 }}>
+                    <button
+                      type="button"
+                      className="fg-btn fg-btn-primary"
+                      onClick={() => void loadProject('kashfiyotchim', true)}
+                    >
+                      Kashfiyotchim (19)
+                    </button>
+                    <button
+                      type="button"
+                      className="fg-btn"
+                      onClick={() => void loadProject('goal-tracker', true)}
+                    >
+                      Goal Tracker (26)
+                    </button>
+                  </div>
                 </div>
-              </div>
+              )}
             </div>
           ) : (
             <div
@@ -1725,11 +1976,11 @@ export function DesignBoardApp() {
                 ['--label-scale' as any]: labelScale,
               }}
             >
-              {/* Separate Horizontal Figma Section Row per Feature */}
+              {/* Separate Horizontal Figma Section Row per Feature or New Features Subsection */}
               {layout.rows.map((row) => (
                 <div
-                  key={row.feature.id}
-                  className="fg-section-box"
+                  key={`${row.featureSectionId || 'cur'}:${row.feature.id}`}
+                  className={`fg-section-box${row.featureSectionId ? ' fg-section-box-nf' : ''}`}
                   style={{ left: row.x, top: row.y, width: row.w, height: row.h }}
                 >
                   <div className="fg-section-pill">
@@ -1742,6 +1993,19 @@ export function DesignBoardApp() {
                     )}
                     <span className="fg-section-title">{row.feature.label}</span>
                     <span className="fg-section-count">{row.frames.length}</span>
+                    {row.featureSectionId && !staticMode && (
+                      <button
+                        type="button"
+                        className="fg-section-promote"
+                        title="Promote this subsection's screens into Current"
+                        onClick={() =>
+                          void handleManageFeatureSection(row.featureSectionId!, 'promote', row.feature.label)
+                        }
+                      >
+                        <IconCheck size={11} />
+                        <span>Promote to Current</span>
+                      </button>
+                    )}
                   </div>
                 </div>
               ))}
@@ -1749,19 +2013,21 @@ export function DesignBoardApp() {
               {layout.rows.flatMap((row) =>
                 row.frames.map((frame) => {
                   const s = frame.screen;
-                  const isSel = selectedScreenId === s.id;
-                  const isUpd = updatedIds.has(s.id);
+                  const sKey = screenKey(s);
+                  const isSel = selectedScreenId === sKey;
+                  const isUpd = updatedIds.has(s.featureSectionId ? `${s.featureSectionId}:${s.id}` : s.id);
 
                   const framePins = comments.filter(
                     (c) =>
                       c.screenId === s.id &&
+                      (c.featureSectionId || '') === (s.featureSectionId || '') &&
                       (commentFilter === 'all' ||
                         (commentFilter === 'open' ? !c.resolved : Boolean(c.resolved)))
                   );
 
                   return (
                     <div
-                      key={s.id}
+                      key={sKey}
                       className={`fg-artboard-wrap${isSel ? ' selected' : ''}${isUpd ? ' updated' : ''}`}
                       style={{ left: frame.x, top: frame.y, width: frame.w }}
                     >
@@ -1769,8 +2035,8 @@ export function DesignBoardApp() {
                         <button
                           type="button"
                           className="fg-artboard-label"
-                          onClick={() => setSelectedScreenId(s.id)}
-                          onDoubleClick={() => focusFrame(s.id, 0.9)}
+                          onClick={() => setSelectedScreenId(sKey)}
+                          onDoubleClick={() => focusFrame(sKey, 0.9)}
                         >
                           <span className="fg-artboard-name">{s.name}</span>
                           <span className="fg-artboard-dims">
@@ -1786,7 +2052,7 @@ export function DesignBoardApp() {
                             title="Add to-do pin on this screen"
                             onClick={() => {
                               setTool('comment');
-                              focusFrame(s.id, Math.max(camera.zoom, 0.72));
+                              focusFrame(sKey, Math.max(camera.zoom, 0.72));
                             }}
                           >
                             <IconPinPlus size={12} />
@@ -1798,7 +2064,7 @@ export function DesignBoardApp() {
                               className="fg-artboard-action fg-artboard-icon-only"
                               title="Re-capture this screen"
                               aria-label={`Re-capture ${s.name}`}
-                              onClick={() => void handleSyncProject(s.id)}
+                              onClick={() => void handleSyncProject(s.id, s.featureSectionId)}
                             >
                               <IconRefresh size={12} />
                             </button>
@@ -1809,7 +2075,7 @@ export function DesignBoardApp() {
                       <div
                         className="fg-artboard-surface"
                         onClick={(e) => void handleArtboardClick(frame, e)}
-                        onDoubleClick={() => tool === 'select' && focusFrame(s.id, 0.9)}
+                        onDoubleClick={() => tool === 'select' && focusFrame(sKey, 0.9)}
                       >
                         <ArtboardContent
                           projectId={activeProjectId}
@@ -1854,7 +2120,7 @@ export function DesignBoardApp() {
                           );
                         })}
 
-                        {draftPin && draftPin.screen.id === s.id && (
+                        {draftPin && screenKey(draftPin.screen) === sKey && (
                           <div
                             className="fg-pin-anchor"
                             style={{ left: `${draftPin.pin.xPct}%`, top: `${draftPin.pin.yPct}%` }}
@@ -2239,7 +2505,7 @@ export function DesignBoardApp() {
                   )}
                 </div>
 
-                {/* Fully Expandable / Collapsible Tree: Current -> Member/Admin -> Features -> Screens */}
+                {/* Fully Expandable / Collapsible Tree: Current + New Features */}
                 <div className="fg-layer-tree">
                   {(() => {
                     const q = search.trim().toLowerCase();
@@ -2256,19 +2522,26 @@ export function DesignBoardApp() {
                     };
                     const searchedScreens = allScreens.filter(matchesSearch);
                     const currentCollapsed = Boolean(collapsedNodes['current']);
+                    const newFeaturesCollapsed = Boolean(collapsedNodes['new-features']);
 
-                    const renderScreenLeaf = (s: BoardScreen) => {
-                      const pinCount = openComments.filter((c) => c.screenId === s.id).length;
-                      const unsentCount = unsentComments.filter((c) => c.screenId === s.id).length;
-                      const isSel = selectedScreenId === s.id;
+                    const renderScreenLeaf = (s: BoardScreen, targetTabWhenMissing = 'all') => {
+                      const sKey = screenKey(s);
+                      const pinCount = openComments.filter(
+                        (c) => c.screenId === s.id && (c.featureSectionId || '') === (s.featureSectionId || '')
+                      ).length;
+                      const unsentCount = unsentComments.filter(
+                        (c) => c.screenId === s.id && (c.featureSectionId || '') === (s.featureSectionId || '')
+                      ).length;
+                      const isSel = selectedScreenId === sKey;
+                      const isUpd = updatedIds.has(s.featureSectionId ? `${s.featureSectionId}:${s.id}` : s.id);
                       return (
                         <button
-                          key={s.id}
+                          key={sKey}
                           type="button"
                           className={`fg-layer-item${isSel ? ' selected' : ''}`}
                           onClick={() => {
-                            if (!frameMap.has(s.id)) setActiveTab('all');
-                            setTimeout(() => focusFrame(s.id), 0);
+                            if (!frameMap.has(sKey)) setActiveTab(targetTabWhenMissing);
+                            setTimeout(() => focusFrame(sKey), 0);
                           }}
                         >
                           <span className="fg-layer-name">
@@ -2276,7 +2549,7 @@ export function DesignBoardApp() {
                             <span>{s.name}</span>
                           </span>
                           <span className="fg-layer-badges">
-                            {updatedIds.has(s.id) && <span className="fg-updated-dot" title="Updated" />}
+                            {isUpd && <span className="fg-updated-dot" title="Updated" />}
                             {pinCount > 0 && (
                               <span className={`fg-pin-dot-count${unsentCount > 0 ? '' : ' muted'}`}>
                                 {pinCount}
@@ -2319,7 +2592,7 @@ export function DesignBoardApp() {
                           </div>
                           {!isCollapsed && (
                             <div className="fg-tree-children">
-                              {screensInFeature.map(renderScreenLeaf)}
+                              {screensInFeature.map((s) => renderScreenLeaf(s, 'all'))}
                             </div>
                           )}
                         </div>
@@ -2327,92 +2600,197 @@ export function DesignBoardApp() {
                     };
 
                     return (
-                      <div className="fg-tree-branch fg-tree-root">
-                        <div className="fg-tree-row">
-                          <button
-                            type="button"
-                            className="fg-tree-toggle"
-                            aria-label={currentCollapsed ? 'Expand Current' : 'Collapse Current'}
-                            onClick={() => toggleCollapse('current')}
-                          >
-                            <IconChevronRight
-                              size={12}
-                              className={`fg-tree-chev${!currentCollapsed ? ' expanded' : ''}`}
-                            />
-                          </button>
-                          <button
-                            type="button"
-                            className={`fg-tree-node fg-tree-root-node${activeTab === 'all' ? ' active' : ''}`}
-                            onClick={() => setActiveTab('all')}
-                          >
-                            <span className="fg-tree-node-left">
-                              <span className="fg-tree-label">Current</span>
-                            </span>
-                            <span className="fg-tree-count">{searchedScreens.length}</span>
-                          </button>
+                      <>
+                        {/* Section 1: Current */}
+                        <div className="fg-tree-branch fg-tree-root">
+                          <div className="fg-tree-row">
+                            <button
+                              type="button"
+                              className="fg-tree-toggle"
+                              aria-label={currentCollapsed ? 'Expand Current' : 'Collapse Current'}
+                              onClick={() => toggleCollapse('current')}
+                            >
+                              <IconChevronRight
+                                size={12}
+                                className={`fg-tree-chev${!currentCollapsed ? ' expanded' : ''}`}
+                              />
+                            </button>
+                            <button
+                              type="button"
+                              className={`fg-tree-node fg-tree-root-node${activeTab === 'all' ? ' active' : ''}`}
+                              onClick={() => setActiveTab('all')}
+                            >
+                              <span className="fg-tree-node-left">
+                                <span className="fg-tree-label">Current</span>
+                              </span>
+                              <span className="fg-tree-count">{searchedScreens.length}</span>
+                            </button>
+                          </div>
+
+                          {!currentCollapsed && (
+                            <div className="fg-tree-children">
+                              {showSeparateGroupTabs
+                                ? groupsDef.map((g) => {
+                                    const gScreens = searchedScreens.filter((s) => (s.group || s.app) === g.id);
+                                    if (gScreens.length === 0) return null;
+                                    const gKey = `group:${g.id}`;
+                                    const gCollapsed = Boolean(collapsedNodes[gKey]);
+                                    const gFeatures = featuresDef.filter((f) => f.group === g.id);
+
+                                    return (
+                                      <div key={gKey} className="fg-tree-branch">
+                                        <div className="fg-tree-row">
+                                          <button
+                                            type="button"
+                                            className="fg-tree-toggle"
+                                            aria-label={gCollapsed ? `Expand ${g.label}` : `Collapse ${g.label}`}
+                                            onClick={() => toggleCollapse(gKey)}
+                                          >
+                                            <IconChevronRight
+                                              size={12}
+                                              className={`fg-tree-chev${!gCollapsed ? ' expanded' : ''}`}
+                                            />
+                                          </button>
+                                          <button
+                                            type="button"
+                                            className={`fg-tree-node fg-tree-group-node${activeTab === gKey ? ' active' : ''}`}
+                                            onClick={() => setActiveTab(activeTab === gKey ? 'all' : gKey)}
+                                          >
+                                            <span className="fg-tree-node-left">
+                                              <span className="fg-ftab-dot" style={{ background: g.color }} />
+                                              <span className="fg-tree-label">{g.label}</span>
+                                            </span>
+                                            <span className="fg-tree-count">{gScreens.length}</span>
+                                          </button>
+                                        </div>
+
+                                        {!gCollapsed && (
+                                          <div className="fg-tree-children">
+                                            {gFeatures.length > 0
+                                              ? gFeatures.map((f) =>
+                                                  renderFeatureBranch(
+                                                    f,
+                                                    gScreens.filter((s) => (s.feature || s.group || s.app) === f.id)
+                                                  )
+                                                )
+                                              : gScreens.map((s) => renderScreenLeaf(s, 'all'))}
+                                          </div>
+                                        )}
+                                      </div>
+                                    );
+                                  })
+                                : featuresDef.map((f) =>
+                                    renderFeatureBranch(
+                                      f,
+                                      searchedScreens.filter((s) => (s.feature || s.group || s.app) === f.id)
+                                    )
+                                  )}
+                            </div>
+                          )}
                         </div>
 
-                        {!currentCollapsed && (
-                          <div className="fg-tree-children">
-                            {showSeparateGroupTabs
-                              ? groupsDef.map((g) => {
-                                  const gScreens = searchedScreens.filter((s) => (s.group || s.app) === g.id);
-                                  if (gScreens.length === 0) return null;
-                                  const gKey = `group:${g.id}`;
-                                  const gCollapsed = Boolean(collapsedNodes[gKey]);
-                                  const gFeatures = featuresDef.filter((f) => f.group === g.id);
+                        {/* Section 2: New Features (proposed subsections; follow-ups update in place) */}
+                        <div className="fg-tree-branch fg-tree-root fg-tree-root-nf">
+                          <div className="fg-tree-row">
+                            <button
+                              type="button"
+                              className="fg-tree-toggle"
+                              aria-label={newFeaturesCollapsed ? 'Expand New Features' : 'Collapse New Features'}
+                              onClick={() => toggleCollapse('new-features')}
+                            >
+                              <IconChevronRight
+                                size={12}
+                                className={`fg-tree-chev${!newFeaturesCollapsed ? ' expanded' : ''}`}
+                              />
+                            </button>
+                            <button
+                              type="button"
+                              className={`fg-tree-node fg-tree-root-node${activeTab === 'new-features' ? ' active' : ''}`}
+                              onClick={() => setActiveTab(activeTab === 'new-features' ? 'all' : 'new-features')}
+                            >
+                              <span className="fg-tree-node-left">
+                                <span className="fg-ftab-dot" style={{ background: '#8b5cf6' }} />
+                                <span className="fg-tree-label">New Features</span>
+                              </span>
+                              <span className="fg-tree-count">{totalNewFeatureScreens}</span>
+                            </button>
+                          </div>
 
+                          {!newFeaturesCollapsed && (
+                            <div className="fg-tree-children">
+                              {newFeatures.length === 0 ? (
+                                <div className="fg-tree-empty-hint">
+                                  Changes sent from Current appear here
+                                </div>
+                              ) : (
+                                newFeatures.map((nf) => {
+                                  const nfScreens = (nf.screens || []).filter(matchesSearch);
+                                  const nfKey = `nf:${nf.id}`;
+                                  const nfCollapsed = Boolean(collapsedNodes[nfKey]);
                                   return (
-                                    <div key={gKey} className="fg-tree-branch">
-                                      <div className="fg-tree-row">
+                                    <div key={nfKey} className="fg-tree-branch">
+                                      <div className="fg-tree-row fg-tree-nf-row">
                                         <button
                                           type="button"
                                           className="fg-tree-toggle"
-                                          aria-label={gCollapsed ? `Expand ${g.label}` : `Collapse ${g.label}`}
-                                          onClick={() => toggleCollapse(gKey)}
+                                          aria-label={nfCollapsed ? `Expand ${nf.title}` : `Collapse ${nf.title}`}
+                                          onClick={() => toggleCollapse(nfKey)}
                                         >
                                           <IconChevronRight
                                             size={12}
-                                            className={`fg-tree-chev${!gCollapsed ? ' expanded' : ''}`}
+                                            className={`fg-tree-chev${!nfCollapsed ? ' expanded' : ''}`}
                                           />
                                         </button>
                                         <button
                                           type="button"
-                                          className={`fg-tree-node fg-tree-group-node${activeTab === gKey ? ' active' : ''}`}
-                                          onClick={() => setActiveTab(activeTab === gKey ? 'all' : gKey)}
+                                          className={`fg-tree-node${activeTab === nfKey ? ' active' : ''}`}
+                                          onClick={() => setActiveTab(activeTab === nfKey ? 'all' : nfKey)}
                                         >
                                           <span className="fg-tree-node-left">
-                                            <span className="fg-ftab-dot" style={{ background: g.color }} />
-                                            <span className="fg-tree-label">{g.label}</span>
+                                            <span className="fg-ftab-dot" style={{ background: '#a78bfa' }} />
+                                            <span className="fg-tree-label">{nf.title}</span>
                                           </span>
-                                          <span className="fg-tree-count">{gScreens.length}</span>
+                                          <span className="fg-tree-count">{nfScreens.length}</span>
                                         </button>
+                                        {!staticMode && (
+                                          <span className="fg-tree-nf-actions">
+                                            <button
+                                              type="button"
+                                              className="fg-icon-btn"
+                                              title="Promote to Current"
+                                              aria-label={`Promote ${nf.title} to Current`}
+                                              onClick={() => void handleManageFeatureSection(nf.id, 'promote', nf.title)}
+                                            >
+                                              <IconCheck size={11} />
+                                            </button>
+                                            <button
+                                              type="button"
+                                              className="fg-icon-btn fg-icon-btn-danger"
+                                              title="Delete subsection"
+                                              aria-label={`Delete ${nf.title}`}
+                                              onClick={() => void handleManageFeatureSection(nf.id, 'delete', nf.title)}
+                                            >
+                                              <IconTrash size={11} />
+                                            </button>
+                                          </span>
+                                        )}
                                       </div>
 
-                                      {!gCollapsed && (
+                                      {!nfCollapsed && (
                                         <div className="fg-tree-children">
-                                          {gFeatures.length > 0
-                                            ? gFeatures.map((f) =>
-                                                renderFeatureBranch(
-                                                  f,
-                                                  gScreens.filter((s) => (s.feature || s.group || s.app) === f.id)
-                                                )
-                                              )
-                                            : gScreens.map(renderScreenLeaf)}
+                                          {nfScreens.map((s) =>
+                                            renderScreenLeaf({ ...s, featureSectionId: nf.id }, nfKey)
+                                          )}
                                         </div>
                                       )}
                                     </div>
                                   );
                                 })
-                              : featuresDef.map((f) =>
-                                  renderFeatureBranch(
-                                    f,
-                                    searchedScreens.filter((s) => (s.feature || s.group || s.app) === f.id)
-                                  )
-                                )}
-                          </div>
-                        )}
-                      </div>
+                              )}
+                            </div>
+                          )}
+                        </div>
+                      </>
                     );
                   })()}
                 </div>
@@ -2559,6 +2937,9 @@ export function DesignBoardApp() {
 
                           <div className="fg-comment-card-foot">
                             <span className="fg-comment-card-meta">
+                              {rec.featureSectionTitle && (
+                                <span className="fg-nf-tag">{rec.featureSectionTitle} · </span>
+                              )}
                               {rec.section || 'General'}
                               {rec.target?.component ? ` · ${rec.target.component}` : ''}
                             </span>
@@ -2604,11 +2985,38 @@ export function DesignBoardApp() {
                   )}
                 </div>
 
-                {/* Sticky Batch Send Footer */}
+                {/* Sticky Batch Send Footer with New Features Routing */}
                 {(unsentComments.length > 0 || openComments.length > 0) && (
                   <div className="fg-comments-footer">
                     {unsentComments.length > 0 ? (
                       <>
+                        {targetFeatureSection && (
+                          <div className="fg-footer-routing">
+                            {targetFeatureSection.isExisting ? (
+                              <div className="fg-route-badge existing">
+                                <span className="fg-ftab-dot" style={{ background: '#8b5cf6' }} />
+                                <span className="fg-route-text">
+                                  Updates <strong>{targetFeatureSection.title}</strong> in place
+                                </span>
+                              </div>
+                            ) : (
+                              <label className="fg-route-input-wrap">
+                                <span className="fg-route-prefix">
+                                  <span className="fg-ftab-dot" style={{ background: '#8b5cf6' }} />
+                                  New Features →
+                                </span>
+                                <input
+                                  type="text"
+                                  className="fg-route-input"
+                                  placeholder={targetFeatureSection.title}
+                                  value={newFeatureNameDraft}
+                                  onChange={(e) => setNewFeatureNameDraft(e.target.value)}
+                                  aria-label="New Features subsection name"
+                                />
+                              </label>
+                            )}
+                          </div>
+                        )}
                         <div className="fg-footer-summary">
                           <span>
                             <strong>{unsentComments.length}</strong> unsent{' '}

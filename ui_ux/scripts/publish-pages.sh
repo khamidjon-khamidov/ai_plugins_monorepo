@@ -78,6 +78,14 @@ node -e '
         const feature = s.feature || (p.screenFeatureMap && p.screenFeatureMap[s.id]) || group;
         return { ...s, group, feature };
       });
+      m.newFeatures = (m.newFeatures || []).map((nf) => ({
+        ...nf,
+        screens: (nf.screens || []).map((s) => {
+          const group = s.group || s.app || (m.groups[0] && m.groups[0].id) || "main";
+          const feature = s.feature || (p.screenFeatureMap && p.screenFeatureMap[s.id]) || group;
+          return { ...s, group, feature, featureSectionId: nf.id };
+        }),
+      }));
 
       screenCount = m.screens.length;
       updatedAtLocal = m.updatedAtLocal;
@@ -89,24 +97,21 @@ node -e '
       fs.mkdirSync(path.join(projDest, "frames"), { recursive: true });
       fs.writeFileSync(path.join(projDest, "manifest.json"), JSON.stringify(m, null, 2) + "\n", "utf8");
 
-      const srcCurrent = path.join(boardDir, "current");
-      if (fs.existsSync(srcCurrent)) {
-        for (const f of fs.readdirSync(srcCurrent)) {
-          if (f.endsWith(".png")) {
-            fs.copyFileSync(path.join(srcCurrent, f), path.join(projDest, "current", f));
+      const copyDirFiles = (src, dst, exts) => {
+        if (!fs.existsSync(src)) return 0;
+        fs.mkdirSync(dst, { recursive: true });
+        let count = 0;
+        for (const f of fs.readdirSync(src)) {
+          if (exts.some((ext) => f.endsWith(ext))) {
+            fs.copyFileSync(path.join(src, f), path.join(dst, f));
+            count++;
           }
         }
-      }
-      const srcLayers = path.join(boardDir, "layers");
-      let layerFiles = 0;
-      if (fs.existsSync(srcLayers)) {
-        for (const f of fs.readdirSync(srcLayers)) {
-          if (f.endsWith(".json")) {
-            fs.copyFileSync(path.join(srcLayers, f), path.join(projDest, "layers", f));
-            layerFiles++;
-          }
-        }
-      }
+        return count;
+      };
+
+      copyDirFiles(path.join(boardDir, "current"), path.join(projDest, "current"), [".png"]);
+      const layerFiles = copyDirFiles(path.join(boardDir, "layers"), path.join(projDest, "layers"), [".json"]);
       let frameFiles = 0;
       const srcFrames = path.join(boardDir, "frames");
       if (fs.existsSync(srcFrames)) {
@@ -116,6 +121,14 @@ node -e '
             if (f.endsWith(".json")) frameFiles++;
           }
         }
+      }
+      // Copy any New Features subsection assets
+      for (const nf of m.newFeatures) {
+        const nfSrc = path.join(boardDir, "sections", nf.id);
+        const nfDst = path.join(projDest, "sections", nf.id);
+        copyDirFiles(path.join(nfSrc, "current"), path.join(nfDst, "current"), [".png"]);
+        copyDirFiles(path.join(nfSrc, "layers"), path.join(nfDst, "layers"), [".json"]);
+        copyDirFiles(path.join(nfSrc, "frames"), path.join(nfDst, "frames"), [".json", ".css"]);
       }
       console.log(`[publish-pages] Synced ${p.name}: ${screenCount} screens, ${layerFiles} layers, ${frameFiles} real DOM frames`);
     }

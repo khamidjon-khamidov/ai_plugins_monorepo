@@ -100,6 +100,16 @@ export interface BoardScreen {
   /** True when a real self-contained HTML/CSS/SVG DOM frame is available (rendered live via Shadow DOM, no PNG) */
   hasFrame?: boolean;
   hasPreviousFrame?: boolean;
+  /** Set when this screen belongs to a subsection under "New Features" rather than "Current" */
+  featureSectionId?: string;
+}
+
+export interface BoardFeatureSection {
+  id: string;
+  title: string;
+  createdAt: string;
+  updatedAt: string;
+  screens: BoardScreen[];
 }
 
 export interface BoardManifest {
@@ -112,6 +122,8 @@ export interface BoardManifest {
   groups?: ProjectGroupDef[];
   features?: ProjectFeatureDef[];
   screens: BoardScreen[];
+  /** Proposed / in-progress subsections grouped under "New Features" */
+  newFeatures?: BoardFeatureSection[];
 }
 
 export type CommentStatus = 'draft' | 'queued' | 'sent' | 'updated';
@@ -146,6 +158,9 @@ export interface BoardCommentRecord {
   pinNumber: number;
   screenId: string;
   screenName: string;
+  /** Optional New Features subsection id when pinned inside New Features (updates in place!) */
+  featureSectionId?: string;
+  featureSectionTitle?: string;
   section?: string;
   pin?: PinPosition;
   target?: TargetComponentInfo;
@@ -202,9 +217,18 @@ function summarizeTarget(target?: TargetComponentInfo): string[] {
   return lines;
 }
 
+export function slugifySectionTitle(title: string): string {
+  const slug = title
+    .toLowerCase()
+    .replace(/[^a-z0-9]+/g, '-')
+    .replace(/^-+|-+$/g, '')
+    .slice(0, 40);
+  return slug || `feature-${Date.now().toString(36)}`;
+}
+
 /**
  * Formats the exact chat message shape for a Design Board comment,
- * enriched with exact component name, source file, and styles when selected in Figma Dev Mode.
+ * enriched with exact component name, source file, and New Features subsection routing.
  */
 export function formatBoardCommentMessage(params: {
   projectId: string;
@@ -218,6 +242,12 @@ export function formatBoardCommentMessage(params: {
   capturedAt: string;
   sourceCode?: string;
   captureKey?: string;
+  /** Target subsection under New Features (new or existing) */
+  targetFeatureSection?: {
+    id: string;
+    title: string;
+    isExisting: boolean;
+  };
 }): string {
   const sectionSuffix = params.section && params.section.trim()
     ? ` — section: ${params.section.trim()}`
@@ -226,16 +256,26 @@ export function formatBoardCommentMessage(params: {
     ? ` (pin: x=${Math.round(params.pin.xPct)}%, y=${Math.round(params.pin.yPct)}%)`
     : '';
   const targetLines = summarizeTarget(params.target);
+  const nf = params.targetFeatureSection;
+  const nfFlag = nf
+    ? ` --section ${nf.id} --section-title "${nf.title.replace(/"/g, '\\"')}"`
+    : '';
+  const nfNote = nf
+    ? nf.isExisting
+      ? `Target section: Update existing "New Features → ${nf.title}" subsection (${nf.id}) in place — do NOT create a new subsection.`
+      : `Target section: Save into a new "New Features → ${nf.title}" subsection (${nf.id}), leaving Current untouched.`
+    : null;
 
   if (params.projectId === 'kashfiyotchim') {
     return [
       `[Design board] ${params.screenName}${sectionSuffix}${pinSuffix}`,
+      ...(nfNote ? [nfNote] : []),
       ...targetLines,
-      `Comment: ${params.comment.trim()}`,
+      `To Do: ${params.comment.trim()}`,
       `Screen id: ${params.screenId} · captured: ${params.capturedAt}`,
       `Fix it in the code (kashfiyotchim/user_front or admin_front), following that app's CLAUDE.md,`,
       `uncommitted on main, no deploy. Then run:`,
-      `kashfiyotchim/scripts/design-board/capture.sh --screen ${params.screenId}`,
+      `kashfiyotchim/scripts/design-board/capture.sh --screen ${params.screenId}${nfFlag}`,
       `and say in one line what changed.`,
     ].join('\n');
   }
@@ -243,22 +283,27 @@ export function formatBoardCommentMessage(params: {
   if (params.projectId === 'goal-tracker') {
     const codeLine = params.sourceCode ? ` · code: ${params.sourceCode}` : '';
     const onlyKey = params.captureKey || params.screenId.replace(/_dark$/, '');
+    const syncNfFlag = nf
+      ? ` --section ${nf.id} --section-title "${nf.title.replace(/"/g, '\\"')}" --screens ${params.screenId}`
+      : '';
     return [
       `[Design board · Goal Tracker] ${params.screenName}${sectionSuffix}${pinSuffix}`,
+      ...(nfNote ? [nfNote] : []),
       ...targetLines,
-      `Comment: ${params.comment.trim()}`,
+      `To Do: ${params.comment.trim()}`,
       `Screen id: ${params.screenId}${codeLine} · captured: ${params.capturedAt}`,
       `Fix it in goal-tracker (under lib/simple/), following CLAUDE.md,`,
       `uncommitted, no deploy. Then refresh the reference screenshot with:`,
       `ONLY=${onlyKey} sh dev_tools/screenshots.sh`,
-      `and run ui_ux/scripts/sync-goal-tracker.mjs, then say in one line what changed.`,
+      `and run node ui_ux/scripts/sync-goal-tracker.mjs${syncNfFlag}, then say in one line what changed.`,
     ].join('\n');
   }
 
   return [
     `[Design board · ${params.projectName}] ${params.screenName}${sectionSuffix}${pinSuffix}`,
+    ...(nfNote ? [nfNote] : []),
     ...targetLines,
-    `Comment: ${params.comment.trim()}`,
+    `To Do: ${params.comment.trim()}`,
     `Screen id: ${params.screenId} · captured: ${params.capturedAt}`,
     `Fix it in the ${params.projectName} codebase following its CLAUDE.md and re-capture this screen.`,
   ].join('\n');
@@ -266,12 +311,17 @@ export function formatBoardCommentMessage(params: {
 
 /**
  * Formats one or more saved To Do pins into a single consolidated chat prompt.
- * Single item uses the exact single-comment shape; multiple items are numbered cleanly
- * with deduplicated re-capture commands at the end.
+ * Routes changes from Current into a new subsection under "New Features", and routes
+ * follow-up changes from an existing New Features subsection back into that SAME subsection.
  */
 export function formatBatchBoardCommentsMessage(params: {
   projectId: string;
   projectName: string;
+  targetFeatureSection?: {
+    id: string;
+    title: string;
+    isExisting: boolean;
+  };
   items: Array<{
     screenId: string;
     screenName: string;
@@ -285,36 +335,43 @@ export function formatBatchBoardCommentsMessage(params: {
     messageText?: string;
   }>;
 }): string {
-  const { projectId, projectName, items } = params;
+  const { projectId, projectName, items, targetFeatureSection: nf } = params;
   if (items.length === 0) return '';
   if (items.length === 1) {
     const it = items[0];
-    return (
-      it.messageText ||
-      formatBoardCommentMessage({
-        projectId,
-        projectName,
-        screenName: it.screenName,
-        screenId: it.screenId,
-        section: it.section,
-        pin: it.pin,
-        target: it.target,
-        comment: it.comment,
-        capturedAt: it.capturedAt,
-        sourceCode: it.sourceCode,
-        captureKey: it.captureKey,
-      })
-    );
+    return formatBoardCommentMessage({
+      projectId,
+      projectName,
+      screenName: it.screenName,
+      screenId: it.screenId,
+      section: it.section,
+      pin: it.pin,
+      target: it.target,
+      comment: it.comment,
+      capturedAt: it.capturedAt,
+      sourceCode: it.sourceCode,
+      captureKey: it.captureKey,
+      targetFeatureSection: nf,
+    });
   }
 
   const uniqueScreens = Array.from(new Set(items.map((it) => it.screenId)));
   const headerTag =
     projectId === 'kashfiyotchim' ? '[Design board]' : `[Design board · ${projectName}]`;
+  const nfFlag = nf
+    ? ` --section ${nf.id} --section-title "${nf.title.replace(/"/g, '\\"')}"`
+    : '';
+  const nfLine = nf
+    ? nf.isExisting
+      ? `Target section: Update existing "New Features → ${nf.title}" subsection (${nf.id}) in place — do NOT create a new subsection.`
+      : `Target section: Save into a new "New Features → ${nf.title}" subsection (${nf.id}), leaving Current untouched.`
+    : null;
 
   const lines: string[] = [
     `${headerTag} Batch update — ${items.length} to-dos across ${uniqueScreens.length} ${
       uniqueScreens.length === 1 ? 'screen' : 'screens'
     }`,
+    ...(nfLine ? [nfLine] : []),
     '',
   ];
 
@@ -339,18 +396,21 @@ export function formatBatchBoardCommentsMessage(params: {
       `uncommitted on main, no deploy. Then re-capture the updated screens:`
     );
     for (const sid of uniqueScreens) {
-      lines.push(`kashfiyotchim/scripts/design-board/capture.sh --screen ${sid}`);
+      lines.push(`kashfiyotchim/scripts/design-board/capture.sh --screen ${sid}${nfFlag}`);
     }
     lines.push(`and summarize each change in one line.`);
   } else if (projectId === 'goal-tracker') {
     const keys = Array.from(
       new Set(items.map((it) => it.captureKey || it.screenId.replace(/_dark$/, '')))
     );
+    const syncNfFlag = nf
+      ? ` --section ${nf.id} --section-title "${nf.title.replace(/"/g, '\\"')}" --screens ${uniqueScreens.join(',')}`
+      : '';
     lines.push(
       `Apply all ${items.length} fixes in goal-tracker (under lib/simple/), following CLAUDE.md,`,
       `uncommitted, no deploy. Then refresh the reference screenshots with:`,
       `ONLY=${keys.join(',')} sh dev_tools/screenshots.sh`,
-      `and run ui_ux/scripts/sync-goal-tracker.mjs, then summarize each change in one line.`
+      `and run node ui_ux/scripts/sync-goal-tracker.mjs${syncNfFlag}, then summarize each change in one line.`
     );
   } else {
     lines.push(

@@ -1766,6 +1766,152 @@ textarea:focus-visible,
   opacity: 1;
 }
 
+.fg-tree-root-nf {
+  margin-top: 8px;
+  padding-top: 8px;
+  border-top: 1px solid var(--fg-border);
+}
+
+.fg-tree-empty-hint {
+  font-size: 11px;
+  line-height: 1.45;
+  color: var(--fg-text-muted);
+  padding: 5px 8px 6px;
+}
+
+.fg-tree-nf-row {
+  position: relative;
+}
+
+.fg-tree-nf-actions {
+  display: inline-flex;
+  align-items: center;
+  gap: 1px;
+  opacity: 0;
+  transition: opacity 120ms ease-out;
+  flex-shrink: 0;
+}
+
+.fg-tree-nf-row:hover .fg-tree-nf-actions,
+.fg-tree-nf-row:focus-within .fg-tree-nf-actions {
+  opacity: 1;
+}
+
+.fg-section-box-nf {
+  border-color: rgba(139, 92, 246, 0.24);
+  background: rgba(139, 92, 246, 0.03);
+}
+
+.fg-section-promote {
+  pointer-events: auto;
+  display: inline-flex;
+  align-items: center;
+  gap: 4px;
+  margin-left: 6px;
+  height: 20px;
+  padding: 0 7px;
+  border-radius: 5px;
+  border: 1px solid rgba(139, 92, 246, 0.35);
+  background: rgba(139, 92, 246, 0.14);
+  color: #a78bfa;
+  font-size: 10.5px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: background-color 120ms ease-out, color 120ms ease-out;
+}
+
+:root[data-theme='light'] .fg-section-promote {
+  color: #6d28d9;
+}
+
+.fg-section-promote:hover {
+  background: #8b5cf6;
+  border-color: #8b5cf6;
+  color: #ffffff;
+}
+
+.fg-nf-tag {
+  color: #a78bfa;
+  font-weight: 600;
+}
+
+:root[data-theme='light'] .fg-nf-tag {
+  color: #6d28d9;
+}
+
+/* Sticky Batch Send Footer Routing Indicator */
+.fg-footer-routing {
+  display: flex;
+  flex-direction: column;
+}
+
+.fg-route-badge {
+  display: flex;
+  align-items: center;
+  gap: 7px;
+  padding: 6px 9px;
+  border-radius: 8px;
+  background: rgba(139, 92, 246, 0.12);
+  border: 1px solid rgba(139, 92, 246, 0.28);
+  font-size: 11px;
+  color: var(--fg-text-dim);
+}
+
+.fg-route-badge strong {
+  color: var(--fg-text);
+  font-weight: 600;
+}
+
+.fg-route-text {
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.fg-route-input-wrap {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  padding: 4px 8px;
+  border-radius: 8px;
+  background: var(--fg-surface);
+  border: 1px solid var(--fg-border-strong);
+  font-size: 11px;
+  transition: border-color 120ms ease-out, box-shadow 120ms ease-out;
+}
+
+.fg-route-input-wrap:focus-within {
+  border-color: #8b5cf6;
+  box-shadow: 0 0 0 3px rgba(139, 92, 246, 0.22);
+}
+
+.fg-route-prefix {
+  display: inline-flex;
+  align-items: center;
+  gap: 5px;
+  color: var(--fg-text-muted);
+  font-weight: 500;
+  white-space: nowrap;
+  flex-shrink: 0;
+}
+
+.fg-route-input {
+  flex: 1;
+  min-width: 0;
+  border: 0;
+  background: transparent;
+  color: var(--fg-text);
+  font-size: 11.5px;
+  font-weight: 600;
+  padding: 2px 0;
+  outline: none;
+}
+
+.fg-route-input::placeholder {
+  color: var(--fg-text-dim);
+  font-weight: 500;
+}
+
 /* Sticky Batch Send Footer */
 .fg-comments-footer {
   padding: 10px 11px 12px;

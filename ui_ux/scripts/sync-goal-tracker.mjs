@@ -15,8 +15,8 @@ import path from 'node:path';
 
 const DEFAULT_SRC_CANDIDATES = [
   process.env.GOAL_TRACKER_SCREENSHOTS_DIR,
+  path.join(os.homedir(), 'IdeaProjects/mobile_platform/goal-tracker/design/screenshots'),
   path.join(os.homedir(), 'StudioProjects/mobile_platform-vb-agy/goal-tracker/design/screenshots'),
-  path.join(os.homedir(), 'StudioProjects/mobile_platform/goal-tracker/design/screenshots'),
   path.join(os.homedir(), 'StudioProjects/mobile_platform-vb/goal-tracker/design/screenshots'),
 ].filter(Boolean);
 
@@ -322,10 +322,16 @@ const GOAL_TRACKER_META = [
 ];
 
 function parseArgs(argv) {
-  const args = {};
+  const args = { screens: [] };
   for (let i = 2; i < argv.length; i++) {
     if (argv[i] === '--src') { args.src = argv[++i]; }
     else if (argv[i] === '--out') { args.out = argv[++i]; }
+    else if (argv[i] === '--section') { args.section = argv[++i]; }
+    else if (argv[i] === '--section-title') { args.sectionTitle = argv[++i]; }
+    else if (argv[i] === '--screens') {
+      const val = argv[++i] || '';
+      args.screens.push(...val.split(',').map((s) => s.trim()).filter(Boolean));
+    }
   }
   return args;
 }
@@ -370,9 +376,13 @@ function main() {
   }
 
   const outDir = args.out || DEFAULT_OUT;
-  const currentDir = path.join(outDir, 'current');
-  const previousDir = path.join(outDir, 'previous');
-  const layersDir = path.join(outDir, 'layers');
+  const sectionId = args.section
+    ? String(args.section).toLowerCase().replace(/[^a-z0-9_-]+/g, '-').replace(/^-+|-+$/g, '')
+    : '';
+  const targetRoot = sectionId ? path.join(outDir, 'sections', sectionId) : outDir;
+  const currentDir = path.join(targetRoot, 'current');
+  const previousDir = path.join(targetRoot, 'previous');
+  const layersDir = path.join(targetRoot, 'layers');
   const srcLayersDir = path.join(srcDir, 'layers');
   fs.mkdirSync(currentDir, { recursive: true });
   fs.mkdirSync(previousDir, { recursive: true });
@@ -380,10 +390,14 @@ function main() {
 
   const pngFiles = fs.readdirSync(srcDir).filter((f) => f.endsWith('.png')).sort();
   const metaById = new Map(GOAL_TRACKER_META.map((m) => [m.id, m]));
-  const orderedIds = [
+  let orderedIds = [
     ...GOAL_TRACKER_META.map((m) => m.id).filter((id) => pngFiles.includes(`${id}.png`)),
     ...pngFiles.map((f) => f.replace(/\.png$/, '')).filter((id) => !metaById.has(id)),
   ];
+  if (args.screens.length > 0) {
+    const wanted = new Set(args.screens);
+    orderedIds = orderedIds.filter((id) => wanted.has(id));
+  }
 
   const screens = [];
   let rotatedCount = 0;
@@ -453,15 +467,53 @@ function main() {
       previousParts: hasPrevious ? [filename] : [],
       hasLayers,
       layerCount,
+      ...(sectionId ? { featureSectionId: sectionId } : {}),
     });
+  }
+
+  const manifestPath = path.join(outDir, 'manifest.json');
+  let oldManifest = null;
+  if (fs.existsSync(manifestPath)) {
+    try {
+      oldManifest = JSON.parse(fs.readFileSync(manifestPath, 'utf8'));
+    } catch {}
+  }
+
+  const nowIso = new Date().toISOString();
+  const nowLocal = formatLocal(new Date());
+  let finalScreens = screens;
+  let newFeatures = Array.isArray(oldManifest?.newFeatures) ? [...oldManifest.newFeatures] : [];
+
+  if (sectionId) {
+    finalScreens = oldManifest?.screens || [];
+    const idx = newFeatures.findIndex((nf) => nf.id === sectionId);
+    const existingSection = idx >= 0 ? newFeatures[idx] : null;
+    const byId = new Map((existingSection?.screens || []).map((s) => [s.id, s]));
+    for (const sc of screens) byId.set(sc.id, sc);
+    const defaultTitle =
+      args.sectionTitle ||
+      existingSection?.title ||
+      sectionId
+        .split(/[-_]+/)
+        .map((w) => (w ? w[0].toUpperCase() + w.slice(1) : ''))
+        .join(' ');
+    const updatedSection = {
+      id: sectionId,
+      title: defaultTitle,
+      createdAt: existingSection?.createdAt || nowLocal,
+      updatedAt: nowLocal,
+      screens: Array.from(byId.values()),
+    };
+    if (idx >= 0) newFeatures[idx] = updatedSection;
+    else newFeatures.push(updatedSection);
   }
 
   const manifest = {
     version: 2,
     projectId: 'goal-tracker',
     projectName: 'Goal Tracker',
-    updatedAt: new Date().toISOString(),
-    updatedAtLocal: formatLocal(new Date()),
+    updatedAt: nowIso,
+    updatedAtLocal: nowLocal,
     outputDir: outDir,
     groups: [
       { id: 'todo', label: 'To Do', color: '#0d9488' },
@@ -470,15 +522,17 @@ function main() {
       { id: 'onboarding', label: 'Onboarding & Templates', color: '#8b5cf6' },
       { id: 'settings', label: 'Settings', color: '#64748b' },
     ],
-    screens,
+    screens: finalScreens,
+    newFeatures,
   };
 
-  const manifestPath = path.join(outDir, 'manifest.json');
   const tmpPath = `${manifestPath}.tmp.${process.pid}`;
   fs.writeFileSync(tmpPath, JSON.stringify(manifest, null, 2) + '\n', 'utf8');
   fs.renameSync(tmpPath, manifestPath);
 
-  console.log(`[sync-goal-tracker] Synced ${screens.length} screens (${rotatedCount} updated) from ${srcDir} -> ${outDir}`);
+  console.log(
+    `[sync-goal-tracker] Synced ${screens.length} screens${sectionId ? ` into section "${sectionId}"` : ''} (${rotatedCount} updated) from ${srcDir} -> ${targetRoot}`
+  );
 }
 
 main();
