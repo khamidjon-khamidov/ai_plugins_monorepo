@@ -2728,8 +2728,6 @@ export function DesignBoardApp() {
                       );
                     };
                     const searchedScreens = allScreens.filter(matchesSearch);
-                    const currentCollapsed = isNodeCollapsed('current', false);
-                    const newFeaturesCollapsed = isNodeCollapsed('new-features', false);
 
                     const renderScreenLeaf = (s: BoardScreen, targetTabWhenMissing = 'all') => {
                       const sKey = screenKey(s);
@@ -2808,194 +2806,164 @@ export function DesignBoardApp() {
 
                     return (
                       <>
-                        {/* Section 1: Current */}
-                        <div className="fg-tree-branch fg-tree-root">
-                          <div className="fg-tree-row">
-                            <button
-                              type="button"
-                              className="fg-tree-toggle"
-                              aria-label={currentCollapsed ? 'Expand Current' : 'Collapse Current'}
-                              onClick={() => toggleCollapse('current')}
-                            >
-                              <IconChevronRight
-                                size={12}
-                                className={`fg-tree-chev${!currentCollapsed ? ' expanded' : ''}`}
-                              />
-                            </button>
-                            <button
-                              type="button"
-                              className={`fg-tree-node fg-tree-root-node${activeTab === 'all' ? ' active' : ''}`}
-                              onClick={() => setActiveTab('all')}
-                            >
-                              <span className="fg-tree-node-left">
-                                <span className="fg-tree-label">Current</span>
-                              </span>
-                              <span className="fg-tree-count">{searchedScreens.length}</span>
-                            </button>
-                          </div>
+                        {/* Section 1: Current (permanent section heading, subsections at top level) */}
+                        <div className="fg-tree-section">
+                          <button
+                            type="button"
+                            className={`fg-tree-section-title${activeTab === 'all' ? ' active' : ''}`}
+                            onClick={() => setActiveTab('all')}
+                          >
+                            <span>Current</span>
+                            <span className="fg-tree-count">{searchedScreens.length}</span>
+                          </button>
 
-                          {!currentCollapsed && (
-                            <div className="fg-tree-children">
-                              {showSeparateGroupTabs
-                                ? groupsDef.map((g) => {
-                                    const gScreens = searchedScreens.filter((s) => (s.group || s.app) === g.id);
-                                    if (gScreens.length === 0) return null;
-                                    const gKey = `group:${g.id}`;
-                                    const gCollapsed = isNodeCollapsed(gKey, true);
-                                    const gFeatures = featuresDef.filter((f) => f.group === g.id);
+                          <div className="fg-tree-section-items">
+                            {showSeparateGroupTabs
+                              ? groupsDef.map((g) => {
+                                  const gScreens = searchedScreens.filter((s) => (s.group || s.app) === g.id);
+                                  if (gScreens.length === 0) return null;
+                                  const gKey = `group:${g.id}`;
+                                  const gCollapsed = isNodeCollapsed(gKey, true);
+                                  const gFeatures = featuresDef.filter((f) => f.group === g.id);
 
-                                    return (
-                                      <div key={gKey} className="fg-tree-branch">
-                                        <div className="fg-tree-row">
-                                          <button
-                                            type="button"
-                                            className="fg-tree-toggle"
-                                            aria-label={gCollapsed ? `Expand ${g.label}` : `Collapse ${g.label}`}
-                                            onClick={() => toggleCollapse(gKey, true)}
-                                          >
-                                            <IconChevronRight
-                                              size={12}
-                                              className={`fg-tree-chev${!gCollapsed ? ' expanded' : ''}`}
-                                            />
-                                          </button>
-                                          <button
-                                            type="button"
-                                            className={`fg-tree-node fg-tree-group-node${activeTab === gKey ? ' active' : ''}`}
-                                            onClick={() => setActiveTab(activeTab === gKey ? 'all' : gKey)}
-                                          >
-                                            <span className="fg-tree-node-left">
-                                              <span className="fg-ftab-dot" style={{ background: g.color }} />
-                                              <span className="fg-tree-label">{g.label}</span>
-                                            </span>
-                                            <span className="fg-tree-count">{gScreens.length}</span>
-                                          </button>
-                                        </div>
-
-                                        {!gCollapsed && (
-                                          <div className="fg-tree-children">
-                                            {gFeatures.length > 0
-                                              ? gFeatures.map((f) =>
-                                                  renderFeatureBranch(
-                                                    f,
-                                                    gScreens.filter((s) => (s.feature || s.group || s.app) === f.id)
-                                                  )
-                                                )
-                                              : gScreens.map((s) => renderScreenLeaf(s, 'all'))}
-                                          </div>
-                                        )}
-                                      </div>
-                                    );
-                                  })
-                                : featuresDef.map((f) =>
-                                    renderFeatureBranch(
-                                      f,
-                                      searchedScreens.filter((s) => (s.feature || s.group || s.app) === f.id)
-                                    )
-                                  )}
-                            </div>
-                          )}
-                        </div>
-
-                        {/* Section 2: New Features (proposed subsections; follow-ups update in place) */}
-                        <div className="fg-tree-branch fg-tree-root fg-tree-root-nf">
-                          <div className="fg-tree-row">
-                            <button
-                              type="button"
-                              className="fg-tree-toggle"
-                              aria-label={newFeaturesCollapsed ? 'Expand New Features' : 'Collapse New Features'}
-                              onClick={() => toggleCollapse('new-features')}
-                            >
-                              <IconChevronRight
-                                size={12}
-                                className={`fg-tree-chev${!newFeaturesCollapsed ? ' expanded' : ''}`}
-                              />
-                            </button>
-                            <button
-                              type="button"
-                              className={`fg-tree-node fg-tree-root-node${activeTab === 'new-features' ? ' active' : ''}`}
-                              onClick={() => setActiveTab(activeTab === 'new-features' ? 'all' : 'new-features')}
-                            >
-                              <span className="fg-tree-node-left">
-                                <span className="fg-ftab-dot" style={{ background: '#8b5cf6' }} />
-                                <span className="fg-tree-label">New Features</span>
-                              </span>
-                              <span className="fg-tree-count">{totalNewFeatureScreens}</span>
-                            </button>
-                          </div>
-
-                          {!newFeaturesCollapsed && (
-                            <div className="fg-tree-children">
-                              {newFeatures.length === 0 ? (
-                                <div className="fg-tree-empty-hint">
-                                  Changes sent from Current appear here
-                                </div>
-                              ) : (
-                                newFeatures.map((nf) => {
-                                  const nfScreens = (nf.screens || []).filter(matchesSearch);
-                                  const nfKey = `nf:${nf.id}`;
-                                  const nfCollapsed = isNodeCollapsed(nfKey, true);
                                   return (
-                                    <div key={nfKey} className="fg-tree-branch">
-                                      <div className="fg-tree-row fg-tree-nf-row">
+                                    <div key={gKey} className="fg-tree-branch">
+                                      <div className="fg-tree-row">
                                         <button
                                           type="button"
                                           className="fg-tree-toggle"
-                                          aria-label={nfCollapsed ? `Expand ${nf.title}` : `Collapse ${nf.title}`}
-                                          onClick={() => toggleCollapse(nfKey, true)}
+                                          aria-label={gCollapsed ? `Expand ${g.label}` : `Collapse ${g.label}`}
+                                          onClick={() => toggleCollapse(gKey, true)}
                                         >
                                           <IconChevronRight
                                             size={12}
-                                            className={`fg-tree-chev${!nfCollapsed ? ' expanded' : ''}`}
+                                            className={`fg-tree-chev${!gCollapsed ? ' expanded' : ''}`}
                                           />
                                         </button>
                                         <button
                                           type="button"
-                                          className={`fg-tree-node${activeTab === nfKey ? ' active' : ''}`}
-                                          onClick={() => setActiveTab(activeTab === nfKey ? 'all' : nfKey)}
+                                          className={`fg-tree-node fg-tree-group-node${activeTab === gKey ? ' active' : ''}`}
+                                          onClick={() => setActiveTab(activeTab === gKey ? 'all' : gKey)}
                                         >
                                           <span className="fg-tree-node-left">
-                                            <span className="fg-ftab-dot" style={{ background: '#a78bfa' }} />
-                                            <span className="fg-tree-label">{nf.title}</span>
+                                            <span className="fg-ftab-dot" style={{ background: g.color }} />
+                                            <span className="fg-tree-label">{g.label}</span>
                                           </span>
-                                          <span className="fg-tree-count">{nfScreens.length}</span>
+                                          <span className="fg-tree-count">{gScreens.length}</span>
                                         </button>
-                                        <span className="fg-tree-nf-inline-actions">
-                                          <button
-                                            type="button"
-                                            className="fg-tree-implement-btn"
-                                            title={`Implement "${nf.title}" in chat and move to Current`}
-                                            aria-label={`Implement ${nf.title}`}
-                                            onClick={() => setImplementTarget(nf)}
-                                          >
-                                            <IconCode size={12} />
-                                          </button>
-                                          {!staticMode && (
-                                            <button
-                                              type="button"
-                                              className="fg-icon-btn fg-icon-btn-danger fg-tree-nf-del"
-                                              title="Delete subsection"
-                                              aria-label={`Delete ${nf.title}`}
-                                              onClick={() => void handleManageFeatureSection(nf.id, 'delete', nf.title)}
-                                            >
-                                              <IconTrash size={11} />
-                                            </button>
-                                          )}
-                                        </span>
                                       </div>
 
-                                      {!nfCollapsed && (
+                                      {!gCollapsed && (
                                         <div className="fg-tree-children">
-                                          {nfScreens.map((s) =>
-                                            renderScreenLeaf({ ...s, featureSectionId: nf.id }, nfKey)
-                                          )}
+                                          {gFeatures.length > 0
+                                            ? gFeatures.map((f) =>
+                                                renderFeatureBranch(
+                                                  f,
+                                                  gScreens.filter((s) => (s.feature || s.group || s.app) === f.id)
+                                                )
+                                              )
+                                            : gScreens.map((s) => renderScreenLeaf(s, 'all'))}
                                         </div>
                                       )}
                                     </div>
                                   );
                                 })
-                              )}
-                            </div>
-                          )}
+                              : featuresDef.map((f) =>
+                                  renderFeatureBranch(
+                                    f,
+                                    searchedScreens.filter((s) => (s.feature || s.group || s.app) === f.id)
+                                  )
+                                )}
+                          </div>
+                        </div>
+
+                        <div className="fg-tree-divider" role="separator" />
+
+                        {/* Section 2: New Features (permanent section heading under divider, subsections at top level) */}
+                        <div className="fg-tree-section">
+                          <button
+                            type="button"
+                            className={`fg-tree-section-title${activeTab === 'new-features' ? ' active' : ''}`}
+                            onClick={() => setActiveTab(activeTab === 'new-features' ? 'all' : 'new-features')}
+                          >
+                            <span className="fg-tree-section-title-left">
+                              <span className="fg-ftab-dot" style={{ background: '#8b5cf6' }} />
+                              <span>New Features</span>
+                            </span>
+                            <span className="fg-tree-count">{totalNewFeatureScreens}</span>
+                          </button>
+
+                          <div className="fg-tree-section-items">
+                            {newFeatures.length === 0 ? (
+                              <div className="fg-tree-empty-hint">
+                                Changes sent from Current appear here
+                              </div>
+                            ) : (
+                              newFeatures.map((nf) => {
+                                const nfScreens = (nf.screens || []).filter(matchesSearch);
+                                const nfKey = `nf:${nf.id}`;
+                                const nfCollapsed = isNodeCollapsed(nfKey, true);
+                                return (
+                                  <div key={nfKey} className="fg-tree-branch">
+                                    <div className="fg-tree-row fg-tree-nf-row">
+                                      <button
+                                        type="button"
+                                        className="fg-tree-toggle"
+                                        aria-label={nfCollapsed ? `Expand ${nf.title}` : `Collapse ${nf.title}`}
+                                        onClick={() => toggleCollapse(nfKey, true)}
+                                      >
+                                        <IconChevronRight
+                                          size={12}
+                                          className={`fg-tree-chev${!nfCollapsed ? ' expanded' : ''}`}
+                                        />
+                                      </button>
+                                      <button
+                                        type="button"
+                                        className={`fg-tree-node${activeTab === nfKey ? ' active' : ''}`}
+                                        onClick={() => setActiveTab(activeTab === nfKey ? 'all' : nfKey)}
+                                      >
+                                        <span className="fg-tree-node-left">
+                                          <span className="fg-ftab-dot" style={{ background: '#a78bfa' }} />
+                                          <span className="fg-tree-label">{nf.title}</span>
+                                        </span>
+                                        <span className="fg-tree-count">{nfScreens.length}</span>
+                                      </button>
+                                      <span className="fg-tree-nf-inline-actions">
+                                        <button
+                                          type="button"
+                                          className="fg-tree-implement-btn"
+                                          title={`Implement "${nf.title}" in chat and move to Current`}
+                                          aria-label={`Implement ${nf.title}`}
+                                          onClick={() => setImplementTarget(nf)}
+                                        >
+                                          <IconCode size={12} />
+                                        </button>
+                                        {!staticMode && (
+                                          <button
+                                            type="button"
+                                            className="fg-icon-btn fg-icon-btn-danger fg-tree-nf-del"
+                                            title="Delete subsection"
+                                            aria-label={`Delete ${nf.title}`}
+                                            onClick={() => void handleManageFeatureSection(nf.id, 'delete', nf.title)}
+                                          >
+                                            <IconTrash size={11} />
+                                          </button>
+                                        )}
+                                      </span>
+                                    </div>
+
+                                    {!nfCollapsed && (
+                                      <div className="fg-tree-children">
+                                        {nfScreens.map((s) =>
+                                          renderScreenLeaf({ ...s, featureSectionId: nf.id }, nfKey)
+                                        )}
+                                      </div>
+                                    )}
+                                  </div>
+                                );
+                              })
+                            )}
+                          </div>
                         </div>
                       </>
                     );

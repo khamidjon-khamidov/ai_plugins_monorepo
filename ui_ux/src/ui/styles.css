@@ -1801,17 +1801,68 @@ textarea:focus-visible,
   opacity: 1;
 }
 
-.fg-tree-root-nf {
-  margin-top: 8px;
-  padding-top: 8px;
-  border-top: 1px solid var(--fg-border);
+.fg-tree-section {
+  display: flex;
+  flex-direction: column;
+  gap: 3px;
+}
+
+.fg-tree-section-title {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+  width: 100%;
+  padding: 5px 8px;
+  border: 0;
+  border-radius: 6px;
+  background: transparent;
+  color: var(--fg-text-muted);
+  font-size: 10.5px;
+  font-weight: 700;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  cursor: pointer;
+  text-align: left;
+  transition: background-color 120ms ease-out, color 120ms ease-out;
+}
+
+.fg-tree-section-title:hover {
+  background: var(--fg-surface-hover);
+  color: var(--fg-text);
+}
+
+.fg-tree-section-title.active {
+  color: var(--fg-blue);
+}
+
+.fg-tree-section-title.active .fg-tree-count {
+  color: var(--fg-blue);
+}
+
+.fg-tree-section-title-left {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+}
+
+.fg-tree-section-items {
+  display: flex;
+  flex-direction: column;
+  gap: 1px;
+}
+
+.fg-tree-divider {
+  height: 1px;
+  background: var(--fg-border);
+  margin: 10px 4px 8px;
 }
 
 .fg-tree-empty-hint {
   font-size: 11px;
   line-height: 1.45;
   color: var(--fg-text-muted);
-  padding: 5px 8px 6px;
+  padding: 4px 8px 6px;
 }
 
 .fg-tree-nf-row {

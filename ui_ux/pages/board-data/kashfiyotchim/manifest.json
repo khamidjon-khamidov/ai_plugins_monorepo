@@ -1,7 +1,7 @@
 {
   "version": 2,
-  "updatedAt": "2026-12-18T01:24:33.736Z",
-  "updatedAtLocal": "2026-12-18 06:24",
+  "updatedAt": "2026-12-18T01:29:16.004Z",
+  "updatedAtLocal": "2026-12-18 06:29",
   "screens": [
     {
       "id": "m-home",
@@ -750,6 +750,519 @@
           "featureSectionId": "kunlik-mashg-ulotlar-update",
           "group": "admin",
           "feature": "a-overview"
+        }
+      ]
+    },
+    {
+      "id": "subscriptions",
+      "title": "Obuna · Subscriptions",
+      "createdAt": "2026-12-18 06:28",
+      "updatedAt": "2026-12-18 06:29",
+      "screens": [
+        {
+          "id": "sub-m-welcome",
+          "app": "member",
+          "name": "Member · Xush kelibsiz (Obuna)",
+          "path": "/?poc=new",
+          "sections": [
+            "Hero va rasmlar",
+            "Klubga qo'shilish",
+            "Real natijalar",
+            "Klub asoschisi",
+            "Savol-javoblar"
+          ],
+          "detectedSections": [
+            "Kuniga 15 daqiqa — ekran o‘rniga jonli o‘yinlar.",
+            "«Klubga to‘langan pul o‘zini 100 barobar oqladi»",
+            "Bitta klubda butun yillik yechim",
+            "3 qadamda klubdasiz",
+            "Qo‘shilishdan oldin",
+            "Yilni ekran emas, iliq xotiralar bilan to‘ldiring."
+          ],
+          "capturedAt": "2026-12-18 06:28",
+          "capturedEpochMs": 1797557298985,
+          "width": 390,
+          "height": 3446,
+          "parts": [
+            "sub-m-welcome.png"
+          ],
+          "hasPrevious": false,
+          "previousParts": [],
+          "hasLayers": true,
+          "layerCount": 157,
+          "hasFrame": true,
+          "hasPreviousFrame": false,
+          "featureSectionId": "subscriptions",
+          "group": "member",
+          "feature": "member"
+        },
+        {
+          "id": "sub-m-profile-calm",
+          "app": "member",
+          "name": "Member · Profil (Obuna faol)",
+          "path": "/profile",
+          "sections": [
+            "Profil kartasi",
+            "Obuna kartasi",
+            "Klub asoschisi",
+            "So'nggi bonuslar"
+          ],
+          "detectedSections": [
+            "Kashfiyotchi Onajon Karimova"
+          ],
+          "capturedAt": "2026-12-18 06:28",
+          "capturedEpochMs": 1797557301003,
+          "width": 390,
+          "height": 1495,
+          "parts": [
+            "sub-m-profile-calm.png"
+          ],
+          "hasPrevious": false,
+          "previousParts": [],
+          "hasLayers": true,
+          "layerCount": 159,
+          "hasFrame": true,
+          "hasPreviousFrame": false,
+          "featureSectionId": "subscriptions",
+          "group": "member",
+          "feature": "member"
+        },
+        {
+          "id": "sub-m-home-ending",
+          "app": "member",
+          "name": "Member · Home (6 kun qoldi)",
+          "path": "/?poc=ending",
+          "sections": [
+            "Obuna tugayapti kartasi",
+            "Umumiy natijalar",
+            "Bugungi mashg'ulot",
+            "Mening yo'lim"
+          ],
+          "detectedSections": [
+            "Bugungi mashg‘ulotni bajaramizmi?",
+            "Mening yo‘lim",
+            "Bugungi hikoyalar"
+          ],
+          "capturedAt": "2026-12-18 06:28",
+          "capturedEpochMs": 1797557302991,
+          "width": 390,
+          "height": 1406,
+          "parts": [
+            "sub-m-home-ending.png"
+          ],
+          "hasPrevious": false,
+          "previousParts": [],
+          "hasLayers": true,
+          "layerCount": 131,
+          "hasFrame": true,
+          "hasPreviousFrame": false,
+          "featureSectionId": "subscriptions",
+          "group": "member",
+          "feature": "member"
+        },
+        {
+          "id": "sub-m-profile-ending",
+          "app": "member",
+          "name": "Member · Profil (Tez tugaydi)",
+          "path": "/profile?poc=ending",
+          "sections": [
+            "Profil kartasi",
+            "Obuna kartasi (to'q sariq)",
+            "Uzaytirish va Sovg'a"
+          ],
+          "detectedSections": [
+            "Kashfiyotchi Onajon Karimova"
+          ],
+          "capturedAt": "2026-12-18 06:28",
+          "capturedEpochMs": 1797557304961,
+          "width": 390,
+          "height": 1495,
+          "parts": [
+            "sub-m-profile-ending.png"
+          ],
+          "hasPrevious": false,
+          "previousParts": [],
+          "hasLayers": true,
+          "layerCount": 160,
+          "hasFrame": true,
+          "hasPreviousFrame": false,
+          "featureSectionId": "subscriptions",
+          "group": "member",
+          "feature": "member"
+        },
+        {
+          "id": "sub-m-home-lastday",
+          "app": "member",
+          "name": "Member · Home (Oxirgi kun)",
+          "path": "/?poc=lastday",
+          "sections": [
+            "Oxirgi kun ogohlantirishi",
+            "Umumiy natijalar",
+            "Bugungi mashg'ulot"
+          ],
+          "detectedSections": [
+            "Bugungi mashg‘ulotni bajaramizmi?",
+            "Mening yo‘lim",
+            "Bugungi hikoyalar"
+          ],
+          "capturedAt": "2026-12-18 06:28",
+          "capturedEpochMs": 1797557306923,
+          "width": 390,
+          "height": 1419,
+          "parts": [
+            "sub-m-home-lastday.png"
+          ],
+          "hasPrevious": false,
+          "previousParts": [],
+          "hasLayers": true,
+          "layerCount": 131,
+          "hasFrame": true,
+          "hasPreviousFrame": false,
+          "featureSectionId": "subscriptions",
+          "group": "member",
+          "feature": "member"
+        },
+        {
+          "id": "sub-m-home-ended",
+          "app": "member",
+          "name": "Member · Home (Obuna tugagan)",
+          "path": "/?poc=ended",
+          "sections": [
+            "Sizni sog'indik!",
+            "Obunani yangilash",
+            "Mening yo'lim"
+          ],
+          "detectedSections": [
+            "Sizni sog‘indik!",
+            "Mening yo‘lim",
+            "Bugungi hikoyalar"
+          ],
+          "capturedAt": "2026-12-18 06:28",
+          "capturedEpochMs": 1797557308954,
+          "width": 390,
+          "height": 1409,
+          "parts": [
+            "sub-m-home-ended.png"
+          ],
+          "hasPrevious": false,
+          "previousParts": [],
+          "hasLayers": true,
+          "layerCount": 128,
+          "hasFrame": true,
+          "hasPreviousFrame": false,
+          "featureSectionId": "subscriptions",
+          "group": "member",
+          "feature": "member"
+        },
+        {
+          "id": "sub-m-profile-ended",
+          "app": "member",
+          "name": "Member · Profil (Obuna tugagan)",
+          "path": "/profile?poc=ended",
+          "sections": [
+            "Profil kartasi",
+            "Obuna tugagan kartasi",
+            "Yangilash va Sovg'a"
+          ],
+          "detectedSections": [
+            "Kashfiyotchi Onajon Karimova"
+          ],
+          "capturedAt": "2026-12-18 06:28",
+          "capturedEpochMs": 1797557310953,
+          "width": 390,
+          "height": 1493,
+          "parts": [
+            "sub-m-profile-ended.png"
+          ],
+          "hasPrevious": false,
+          "previousParts": [],
+          "hasLayers": true,
+          "layerCount": 159,
+          "hasFrame": true,
+          "hasPreviousFrame": false,
+          "featureSectionId": "subscriptions",
+          "group": "member",
+          "feature": "member"
+        },
+        {
+          "id": "sub-m-notice-renewed",
+          "app": "member",
+          "name": "Member · Xabar (Obuna uzaytirildi)",
+          "path": "/?poc=renewed",
+          "sections": [
+            "Obuna uzaytirildi xabari",
+            "Umumiy natijalar"
+          ],
+          "detectedSections": [
+            "Bugungi mashg‘ulotni bajaramizmi?",
+            "Mening yo‘lim",
+            "Bugungi hikoyalar"
+          ],
+          "capturedAt": "2026-12-18 06:28",
+          "capturedEpochMs": 1797557312916,
+          "width": 390,
+          "height": 1319,
+          "parts": [
+            "sub-m-notice-renewed.png"
+          ],
+          "hasPrevious": false,
+          "previousParts": [],
+          "hasLayers": true,
+          "layerCount": 121,
+          "hasFrame": true,
+          "hasPreviousFrame": false,
+          "featureSectionId": "subscriptions",
+          "group": "member",
+          "feature": "member"
+        },
+        {
+          "id": "sub-m-notice-back",
+          "app": "member",
+          "name": "Member · Xabar (Klubga qaytdingiz)",
+          "path": "/?poc=back",
+          "sections": [
+            "Klubga qaytdingiz xabari",
+            "Bir martalik guruh havolasi"
+          ],
+          "detectedSections": [
+            "Bugungi mashg‘ulotni bajaramizmi?",
+            "Mening yo‘lim",
+            "Bugungi hikoyalar"
+          ],
+          "capturedAt": "2026-12-18 06:28",
+          "capturedEpochMs": 1797557314840,
+          "width": 390,
+          "height": 1385,
+          "parts": [
+            "sub-m-notice-back.png"
+          ],
+          "hasPrevious": false,
+          "previousParts": [],
+          "hasLayers": true,
+          "layerCount": 126,
+          "hasFrame": true,
+          "hasPreviousFrame": false,
+          "featureSectionId": "subscriptions",
+          "group": "member",
+          "feature": "member"
+        },
+        {
+          "id": "sub-m-notice-rejected",
+          "app": "member",
+          "name": "Member · Xabar (To'lov rad etildi)",
+          "path": "/?poc=rejected",
+          "sections": [
+            "To'lov tasdiqlanmadi xabari",
+            "Qayta to'lash / Do'konga yozish"
+          ],
+          "detectedSections": [
+            "Sizni sog‘indik!",
+            "Mening yo‘lim",
+            "Bugungi hikoyalar"
+          ],
+          "capturedAt": "2026-12-18 06:28",
+          "capturedEpochMs": 1797557317161,
+          "width": 390,
+          "height": 1591,
+          "parts": [
+            "sub-m-notice-rejected.png"
+          ],
+          "hasPrevious": false,
+          "previousParts": [],
+          "hasLayers": true,
+          "layerCount": 138,
+          "hasFrame": true,
+          "hasPreviousFrame": false,
+          "featureSectionId": "subscriptions",
+          "group": "member",
+          "feature": "member"
+        },
+        {
+          "id": "sub-a-users-active",
+          "app": "admin",
+          "name": "Admin · A'zolar (Obunasi bor)",
+          "path": "/users?view=ACTIVE",
+          "sections": [
+            "Sarlavha",
+            "4 ta obuna filtri",
+            "Obunasi bor a'zolar ro'yxati"
+          ],
+          "detectedSections": [
+            "A'zolar"
+          ],
+          "capturedAt": "2026-12-18 06:29",
+          "capturedEpochMs": 1797557345715,
+          "width": 390,
+          "height": 1574,
+          "parts": [
+            "sub-a-users-active.png"
+          ],
+          "hasPrevious": false,
+          "previousParts": [],
+          "hasLayers": true,
+          "layerCount": 162,
+          "hasFrame": true,
+          "hasPreviousFrame": false,
+          "featureSectionId": "subscriptions",
+          "group": "admin",
+          "feature": "admin"
+        },
+        {
+          "id": "sub-a-users-ending",
+          "app": "admin",
+          "name": "Admin · A'zolar (Tez tugaydi)",
+          "path": "/users?view=ENDING",
+          "sections": [
+            "4 ta obuna filtri",
+            "Bot eslatmasi izohi",
+            "7 kun ichida tugaydiganlar"
+          ],
+          "detectedSections": [
+            "A'zolar"
+          ],
+          "capturedAt": "2026-12-18 06:29",
+          "capturedEpochMs": 1797557347721,
+          "width": 390,
+          "height": 1049,
+          "parts": [
+            "sub-a-users-ending.png"
+          ],
+          "hasPrevious": false,
+          "previousParts": [],
+          "hasLayers": true,
+          "layerCount": 106,
+          "hasFrame": true,
+          "hasPreviousFrame": false,
+          "featureSectionId": "subscriptions",
+          "group": "admin",
+          "feature": "admin"
+        },
+        {
+          "id": "sub-a-users-none",
+          "app": "admin",
+          "name": "Admin · A'zolar (Obunasiz)",
+          "path": "/users?view=NONE",
+          "sections": [
+            "4 ta obuna filtri",
+            "Obunasizlar izohi",
+            "Obuna berish / Guruhdan chiqarish"
+          ],
+          "detectedSections": [
+            "A'zolar"
+          ],
+          "capturedAt": "2026-12-18 06:29",
+          "capturedEpochMs": 1797557349653,
+          "width": 390,
+          "height": 1102,
+          "parts": [
+            "sub-a-users-none.png"
+          ],
+          "hasPrevious": false,
+          "previousParts": [],
+          "hasLayers": true,
+          "layerCount": 107,
+          "hasFrame": true,
+          "hasPreviousFrame": false,
+          "featureSectionId": "subscriptions",
+          "group": "admin",
+          "feature": "admin"
+        },
+        {
+          "id": "sub-a-user-detail-owner",
+          "app": "admin",
+          "name": "Admin · A'zo obunasi (Egasi)",
+          "path": "/users/5103",
+          "sections": [
+            "A'zo kartasi",
+            "Obuna holati va tarixi",
+            "Obuna qo'shish tugmasi"
+          ],
+          "detectedSections": [
+            "Obuna",
+            "Bonus tarixi",
+            "Mashg'ulot tarixi"
+          ],
+          "capturedAt": "2026-12-18 06:29",
+          "capturedEpochMs": 1797557351585,
+          "width": 390,
+          "height": 1242,
+          "parts": [
+            "sub-a-user-detail-owner.png"
+          ],
+          "hasPrevious": false,
+          "previousParts": [],
+          "hasLayers": true,
+          "layerCount": 75,
+          "hasFrame": true,
+          "hasPreviousFrame": false,
+          "featureSectionId": "subscriptions",
+          "group": "admin",
+          "feature": "admin"
+        },
+        {
+          "id": "sub-a-add-subscription",
+          "app": "admin",
+          "name": "Admin · Obuna qo'shish (Sheet)",
+          "path": "/users/5103",
+          "sections": [
+            "Muddat tanlash",
+            "Yangi tugash sanasi",
+            "Sabab va saqlash"
+          ],
+          "detectedSections": [
+            "Obuna",
+            "Bonus tarixi",
+            "Mashg'ulot tarixi",
+            "Obuna qo‘shish"
+          ],
+          "capturedAt": "2026-12-18 06:29",
+          "capturedEpochMs": 1797557354052,
+          "width": 390,
+          "height": 844,
+          "parts": [
+            "sub-a-add-subscription.png"
+          ],
+          "hasPrevious": false,
+          "previousParts": [],
+          "hasLayers": true,
+          "layerCount": 106,
+          "hasFrame": true,
+          "hasPreviousFrame": false,
+          "featureSectionId": "subscriptions",
+          "group": "admin",
+          "feature": "admin"
+        },
+        {
+          "id": "sub-a-user-detail-staff",
+          "app": "admin",
+          "name": "Admin · A'zo obunasi (Xodim)",
+          "path": "/users/5103?role=admin",
+          "sections": [
+            "A'zo kartasi",
+            "Obuna tarixi",
+            "Faqat klub egasi qulfi"
+          ],
+          "detectedSections": [
+            "Obuna",
+            "Bonus tarixi",
+            "Mashg'ulot tarixi"
+          ],
+          "capturedAt": "2026-12-18 06:29",
+          "capturedEpochMs": 1797557356003,
+          "width": 390,
+          "height": 1186,
+          "parts": [
+            "sub-a-user-detail-staff.png"
+          ],
+          "hasPrevious": false,
+          "previousParts": [],
+          "hasLayers": true,
+          "layerCount": 73,
+          "hasFrame": true,
+          "hasPreviousFrame": false,
+          "featureSectionId": "subscriptions",
+          "group": "admin",
+          "feature": "admin"
         }
       ]
     }

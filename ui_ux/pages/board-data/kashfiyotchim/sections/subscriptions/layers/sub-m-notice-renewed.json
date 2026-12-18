@@ -1,0 +1,3155 @@
+{
+  "version": 1,
+  "screenId": "sub-m-notice-renewed",
+  "width": 390,
+  "height": 1319,
+  "capturedAt": "2026-12-18 06:28",
+  "nodeCount": 121,
+  "nodes": [
+    {
+      "id": "n9",
+      "name": "SpaceBackdrop",
+      "component": "SpaceBackdrop",
+      "componentPath": [
+        "SpaceBackdrop"
+      ],
+      "sourceFile": "src/app/providers/index.tsx:24",
+      "tag": "div",
+      "kind": "component",
+      "classes": "kk-space",
+      "rect": {
+        "x": 0,
+        "y": 0,
+        "w": 390,
+        "h": 1319
+      },
+      "styles": {},
+      "children": [
+        {
+          "id": "n1",
+          "name": "Planet",
+          "component": "Planet",
+          "componentPath": [
+            "SpaceBackdrop",
+            "Planet"
+          ],
+          "sourceFile": "src/shared/ui/space-backdrop/index.tsx:140",
+          "tag": "svg",
+          "kind": "component",
+          "rect": {
+            "x": 269,
+            "y": 132,
+            "w": 148,
+            "h": 148
+          },
+          "styles": {}
+        },
+        {
+          "id": "n2",
+          "name": "Planet",
+          "component": "Planet",
+          "componentPath": [
+            "SpaceBackdrop",
+            "Planet"
+          ],
+          "sourceFile": "src/shared/ui/space-backdrop/index.tsx:140",
+          "tag": "svg",
+          "kind": "component",
+          "rect": {
+            "x": -39,
+            "y": 343,
+            "w": 125,
+            "h": 125
+          },
+          "styles": {}
+        },
+        {
+          "id": "n3",
+          "name": "Planet",
+          "component": "Planet",
+          "componentPath": [
+            "SpaceBackdrop",
+            "Planet"
+          ],
+          "sourceFile": "src/shared/ui/space-backdrop/index.tsx:140",
+          "tag": "svg",
+          "kind": "component",
+          "rect": {
+            "x": 261,
+            "y": 462,
+            "w": 35,
+            "h": 35
+          },
+          "styles": {}
+        },
+        {
+          "id": "n4",
+          "name": "Planet",
+          "component": "Planet",
+          "componentPath": [
+            "SpaceBackdrop",
+            "Planet"
+          ],
+          "sourceFile": "src/shared/ui/space-backdrop/index.tsx:140",
+          "tag": "svg",
+          "kind": "component",
+          "rect": {
+            "x": 156,
+            "y": 594,
+            "w": 55,
+            "h": 55
+          },
+          "styles": {}
+        },
+        {
+          "id": "n5",
+          "name": "Planet",
+          "component": "Planet",
+          "componentPath": [
+            "SpaceBackdrop",
+            "Planet"
+          ],
+          "sourceFile": "src/shared/ui/space-backdrop/index.tsx:140",
+          "tag": "svg",
+          "kind": "component",
+          "rect": {
+            "x": 293,
+            "y": 712,
+            "w": 140,
+            "h": 140
+          },
+          "styles": {}
+        },
+        {
+          "id": "n6",
+          "name": "Planet",
+          "component": "Planet",
+          "componentPath": [
+            "SpaceBackdrop",
+            "Planet"
+          ],
+          "sourceFile": "src/shared/ui/space-backdrop/index.tsx:140",
+          "tag": "svg",
+          "kind": "component",
+          "rect": {
+            "x": 78,
+            "y": 871,
+            "w": 43,
+            "h": 43
+          },
+          "styles": {}
+        },
+        {
+          "id": "n7",
+          "name": "Planet",
+          "component": "Planet",
+          "componentPath": [
+            "SpaceBackdrop",
+            "Planet"
+          ],
+          "sourceFile": "src/shared/ui/space-backdrop/index.tsx:140",
+          "tag": "svg",
+          "kind": "component",
+          "rect": {
+            "x": -35,
+            "y": 989,
+            "w": 133,
+            "h": 133
+          },
+          "styles": {}
+        },
+        {
+          "id": "n8",
+          "name": "Planet",
+          "component": "Planet",
+          "componentPath": [
+            "SpaceBackdrop",
+            "Planet"
+          ],
+          "sourceFile": "src/shared/ui/space-backdrop/index.tsx:140",
+          "tag": "svg",
+          "kind": "component",
+          "rect": {
+            "x": 269,
+            "y": 1148,
+            "w": 59,
+            "h": 59
+          },
+          "styles": {}
+        }
+      ]
+    },
+    {
+      "id": "n121",
+      "name": "RenderErrorBoundary",
+      "component": "RenderErrorBoundary",
+      "componentPath": [
+        "DataRoutes2",
+        "RenderErrorBoundary"
+      ],
+      "sourceFile": "src/app/App.tsx:8",
+      "tag": "div",
+      "kind": "component",
+      "classes": "min-h-screen",
+      "rect": {
+        "x": 0,
+        "y": 0,
+        "w": 390,
+        "h": 1319
+      },
+      "styles": {},
+      "children": [
+        {
+          "id": "n100",
+          "name": "Home",
+          "component": "Home",
+          "componentPath": [
+            "DataRoutes2",
+            "RenderErrorBoundary",
+            "Home"
+          ],
+          "sourceFile": "src/app/routes/index.tsx:18",
+          "tag": "main",
+          "kind": "component",
+          "classes": "kk-page",
+          "rect": {
+            "x": 0,
+            "y": 0,
+            "w": 390,
+            "h": 1319
+          },
+          "styles": {
+            "padding": "0px 16px 104px 16px"
+          },
+          "children": [
+            {
+              "id": "n13",
+              "name": "AppHeader",
+              "component": "AppHeader",
+              "componentPath": [
+                "DataRoutes2",
+                "RenderErrorBoundary",
+                "Home",
+                "AppHeader"
+              ],
+              "sourceFile": "src/pages/home/ui/Home.tsx:110",
+              "tag": "header",
+              "kind": "component",
+              "classes": "grid grid-cols-[1fr_auto_1fr] items-start gap-2 pt-1 pb-1",
+              "rect": {
+                "x": 16,
+                "y": 0,
+                "w": 358,
+                "h": 92
+              },
+              "styles": {
+                "padding": "4px 0px",
+                "gap": "8px"
+              },
+              "children": [
+                {
+                  "id": "n10",
+                  "name": "ArtIcon",
+                  "component": "ArtIcon",
+                  "componentPath": [
+                    "RenderErrorBoundary",
+                    "Home",
+                    "AppHeader",
+                    "ArtIcon"
+                  ],
+                  "sourceFile": "src/shared/ui/app-header/index.tsx:76",
+                  "tag": "img",
+                  "kind": "component",
+                  "classes": "block shrink-0",
+                  "rect": {
+                    "x": 176,
+                    "y": 4,
+                    "w": 38,
+                    "h": 38
+                  },
+                  "styles": {}
+                },
+                {
+                  "id": "n11",
+                  "name": "Kashfiyotchim Klubi",
+                  "component": "AppHeader",
+                  "componentPath": [
+                    "DataRoutes2",
+                    "RenderErrorBoundary",
+                    "Home",
+                    "AppHeader"
+                  ],
+                  "sourceFile": "src/pages/home/ui/Home.tsx:110",
+                  "tag": "p",
+                  "kind": "text",
+                  "text": "Kashfiyotchim Klubi",
+                  "classes": "kk-title-gradient mt-0.5 text-title",
+                  "rect": {
+                    "x": 96,
+                    "y": 44,
+                    "w": 197,
+                    "h": 25
+                  },
+                  "styles": {
+                    "fontFamily": "Inter",
+                    "fontSize": "22px",
+                    "fontWeight": "600",
+                    "lineHeight": "25px",
+                    "color": "#1d4f97"
+                  }
+                },
+                {
+                  "id": "n12",
+                  "name": "Kichik qadamlar — katta natijalar",
+                  "component": "AppHeader",
+                  "componentPath": [
+                    "DataRoutes2",
+                    "RenderErrorBoundary",
+                    "Home",
+                    "AppHeader"
+                  ],
+                  "sourceFile": "src/pages/home/ui/Home.tsx:110",
+                  "tag": "p",
+                  "kind": "text",
+                  "text": "Kichik qadamlar — katta natijalar",
+                  "classes": "mt-0.5 text-caption font-normal text-text",
+                  "rect": {
+                    "x": 95,
+                    "y": 71,
+                    "w": 201,
+                    "h": 17
+                  },
+                  "styles": {
+                    "fontFamily": "Inter",
+                    "fontSize": "13px",
+                    "fontWeight": "400",
+                    "lineHeight": "17px",
+                    "color": "#132f61"
+                  }
+                }
+              ]
+            },
+            {
+              "id": "n20",
+              "name": "SubscriptionNotice",
+              "component": "SubscriptionNotice",
+              "componentPath": [
+                "DataRoutes2",
+                "RenderErrorBoundary",
+                "Home",
+                "SubscriptionNotice"
+              ],
+              "sourceFile": "src/pages/home/ui/Home.tsx:132",
+              "tag": "section",
+              "kind": "component",
+              "classes": "kk-card kk-enter relative mt-1 overflow-hidden px-4 py-3.5",
+              "rect": {
+                "x": 16,
+                "y": 96,
+                "w": 358,
+                "h": 107
+              },
+              "styles": {
+                "background": "#ffffff57",
+                "borderRadius": "24px",
+                "padding": "14px 16px",
+                "border": "1px solid #ffffffd9"
+              },
+              "children": [
+                {
+                  "id": "n15",
+                  "name": "button",
+                  "component": "SubscriptionNotice",
+                  "componentPath": [
+                    "DataRoutes2",
+                    "RenderErrorBoundary",
+                    "Home",
+                    "SubscriptionNotice"
+                  ],
+                  "sourceFile": "src/pages/home/ui/Home.tsx:132",
+                  "tag": "button",
+                  "kind": "button",
+                  "classes": "kk-pressable absolute right-2 top-2 flex h-8 w-8 items-center",
+                  "rect": {
+                    "x": 333,
+                    "y": 105,
+                    "w": 32,
+                    "h": 32
+                  },
+                  "styles": {
+                    "fontFamily": "Inter",
+                    "fontSize": "16px",
+                    "fontWeight": "400",
+                    "lineHeight": "24px",
+                    "color": "#132f61c2",
+                    "borderRadius": "33554400px"
+                  },
+                  "children": [
+                    {
+                      "id": "n14",
+                      "name": "svg",
+                      "component": "SubscriptionNotice",
+                      "componentPath": [
+                        "DataRoutes2",
+                        "RenderErrorBoundary",
+                        "Home",
+                        "SubscriptionNotice"
+                      ],
+                      "sourceFile": "src/pages/home/ui/Home.tsx:132",
+                      "tag": "svg",
+                      "kind": "image",
+                      "rect": {
+                        "x": 341,
+                        "y": 113,
+                        "w": 16,
+                        "h": 16
+                      },
+                      "styles": {}
+                    }
+                  ]
+                },
+                {
+                  "id": "n17",
+                  "name": "span",
+                  "component": "SubscriptionNotice",
+                  "componentPath": [
+                    "DataRoutes2",
+                    "RenderErrorBoundary",
+                    "Home",
+                    "SubscriptionNotice"
+                  ],
+                  "sourceFile": "src/pages/home/ui/Home.tsx:132",
+                  "tag": "span",
+                  "kind": "section",
+                  "classes": "mt-0.5 flex h-9 w-9 shrink-0 items-center justify-center rounded-full",
+                  "rect": {
+                    "x": 33,
+                    "y": 113,
+                    "w": 36,
+                    "h": 36
+                  },
+                  "styles": {
+                    "background": "#e3f3ea",
+                    "borderRadius": "33554400px"
+                  },
+                  "children": [
+                    {
+                      "id": "n16",
+                      "name": "Check",
+                      "component": "Check",
+                      "componentPath": [
+                        "RenderErrorBoundary",
+                        "Home",
+                        "SubscriptionNotice",
+                        "Check"
+                      ],
+                      "sourceFile": "src/entities/subscription/index.tsx:205",
+                      "tag": "svg",
+                      "kind": "component",
+                      "rect": {
+                        "x": 42,
+                        "y": 122,
+                        "w": 18,
+                        "h": 18
+                      },
+                      "styles": {}
+                    }
+                  ]
+                },
+                {
+                  "id": "n18",
+                  "name": "Obuna uzaytirildi",
+                  "component": "SubscriptionNotice",
+                  "componentPath": [
+                    "DataRoutes2",
+                    "RenderErrorBoundary",
+                    "Home",
+                    "SubscriptionNotice"
+                  ],
+                  "sourceFile": "src/pages/home/ui/Home.tsx:132",
+                  "tag": "span",
+                  "kind": "text",
+                  "text": "Obuna uzaytirildi",
+                  "classes": "block text-body font-bold text-text",
+                  "rect": {
+                    "x": 81,
+                    "y": 111,
+                    "w": 252,
+                    "h": 21
+                  },
+                  "styles": {
+                    "fontFamily": "Inter",
+                    "fontSize": "15px",
+                    "fontWeight": "700",
+                    "lineHeight": "21px",
+                    "color": "#132f61"
+                  }
+                },
+                {
+                  "id": "n19",
+                  "name": "Endi 20-martgacha. Yangi 3 oy eski sanaga qo",
+                  "component": "SubscriptionNotice",
+                  "componentPath": [
+                    "DataRoutes2",
+                    "RenderErrorBoundary",
+                    "Home",
+                    "SubscriptionNotice"
+                  ],
+                  "sourceFile": "src/pages/home/ui/Home.tsx:132",
+                  "tag": "span",
+                  "kind": "text",
+                  "text": "Endi 20-martgacha. Yangi 3 oy eski sanaga qo",
+                  "classes": "mt-0.5 block text-caption font-normal leading-snug text-text-secondary",
+                  "rect": {
+                    "x": 81,
+                    "y": 134,
+                    "w": 252,
+                    "h": 54
+                  },
+                  "styles": {
+                    "fontFamily": "Inter",
+                    "fontSize": "13px",
+                    "fontWeight": "400",
+                    "lineHeight": "18px",
+                    "color": "#132f61c2"
+                  }
+                }
+              ]
+            },
+            {
+              "id": "n35",
+              "name": "ProgressCard",
+              "component": "ProgressCard",
+              "componentPath": [
+                "DataRoutes2",
+                "RenderErrorBoundary",
+                "Home",
+                "ProgressCard"
+              ],
+              "sourceFile": "src/pages/home/ui/Home.tsx:139",
+              "tag": "section",
+              "kind": "component",
+              "classes": "kk-card kk-stat-in mt-2.5 grid grid-cols-2 divide-x divide-border py-3",
+              "rect": {
+                "x": 16,
+                "y": 213,
+                "w": 358,
+                "h": 74
+              },
+              "styles": {
+                "background": "#ffffff57",
+                "borderRadius": "24px",
+                "padding": "12px 0px",
+                "border": "1px solid #ffffffd9"
+              },
+              "children": [
+                {
+                  "id": "n27",
+                  "name": "Total",
+                  "component": "Total",
+                  "componentPath": [
+                    "RenderErrorBoundary",
+                    "Home",
+                    "ProgressCard",
+                    "Total"
+                  ],
+                  "sourceFile": "src/pages/home/ui/Home.tsx:268",
+                  "tag": "div",
+                  "kind": "component",
+                  "classes": "flex min-w-0 items-center gap-2.5 px-3 max-[359px]:gap-2 max-[359px]:px-2.5",
+                  "rect": {
+                    "x": 17,
+                    "y": 226,
+                    "w": 178,
+                    "h": 48
+                  },
+                  "styles": {
+                    "padding": "0px 12px",
+                    "gap": "10px"
+                  },
+                  "children": [
+                    {
+                      "id": "n22",
+                      "name": "span",
+                      "component": "Total",
+                      "componentPath": [
+                        "RenderErrorBoundary",
+                        "Home",
+                        "ProgressCard",
+                        "Total"
+                      ],
+                      "sourceFile": "src/pages/home/ui/Home.tsx:268",
+                      "tag": "span",
+                      "kind": "section",
+                      "classes": "flex h-11 w-11 shrink-0 items-center justify-center rounded-full max-[359px]:h-9",
+                      "rect": {
+                        "x": 29,
+                        "y": 228,
+                        "w": 44,
+                        "h": 44
+                      },
+                      "styles": {
+                        "background": "#fdeade",
+                        "borderRadius": "33554400px"
+                      },
+                      "children": [
+                        {
+                          "id": "n21",
+                          "name": "RocketIcon",
+                          "component": "RocketIcon",
+                          "componentPath": [
+                            "Home",
+                            "ProgressCard",
+                            "Total",
+                            "RocketIcon"
+                          ],
+                          "sourceFile": "src/pages/home/ui/Home.tsx:317",
+                          "tag": "svg",
+                          "kind": "component",
+                          "rect": {
+                            "x": 29,
+                            "y": 228,
+                            "w": 44,
+                            "h": 44
+                          },
+                          "styles": {}
+                        }
+                      ]
+                    },
+                    {
+                      "id": "n24",
+                      "name": "CountUp",
+                      "component": "CountUp",
+                      "componentPath": [
+                        "Home",
+                        "ProgressCard",
+                        "Total",
+                        "CountUp"
+                      ],
+                      "sourceFile": "src/pages/home/ui/Home.tsx:329",
+                      "tag": "span",
+                      "kind": "component",
+                      "classes": "inline-grid justify-items-end tabular-nums",
+                      "rect": {
+                        "x": 83,
+                        "y": 226,
+                        "w": 34,
+                        "h": 27
+                      },
+                      "styles": {},
+                      "children": [
+                        {
+                          "id": "n23",
+                          "name": "10",
+                          "component": "CountUp",
+                          "componentPath": [
+                            "Home",
+                            "ProgressCard",
+                            "Total",
+                            "CountUp"
+                          ],
+                          "sourceFile": "src/pages/home/ui/Home.tsx:329",
+                          "tag": "span",
+                          "kind": "text",
+                          "text": "10",
+                          "classes": "[grid-area:1/1]",
+                          "rect": {
+                            "x": 83,
+                            "y": 226,
+                            "w": 34,
+                            "h": 27
+                          },
+                          "styles": {
+                            "fontFamily": "Inter",
+                            "fontSize": "27px",
+                            "fontWeight": "600",
+                            "lineHeight": "27px",
+                            "color": "#132f61"
+                          }
+                        }
+                      ]
+                    },
+                    {
+                      "id": "n25",
+                      "name": "kun",
+                      "component": "Total",
+                      "componentPath": [
+                        "RenderErrorBoundary",
+                        "Home",
+                        "ProgressCard",
+                        "Total"
+                      ],
+                      "sourceFile": "src/pages/home/ui/Home.tsx:268",
+                      "tag": "span",
+                      "kind": "text",
+                      "text": "kun",
+                      "classes": "ml-1 text-caption text-text-secondary",
+                      "rect": {
+                        "x": 121,
+                        "y": 236,
+                        "w": 23,
+                        "h": 16
+                      },
+                      "styles": {
+                        "fontFamily": "Inter",
+                        "fontSize": "13px",
+                        "fontWeight": "500",
+                        "lineHeight": "17px",
+                        "color": "#132f61c2"
+                      }
+                    },
+                    {
+                      "id": "n26",
+                      "name": "Qatnashgan",
+                      "component": "Total",
+                      "componentPath": [
+                        "RenderErrorBoundary",
+                        "Home",
+                        "ProgressCard",
+                        "Total"
+                      ],
+                      "sourceFile": "src/pages/home/ui/Home.tsx:268",
+                      "tag": "span",
+                      "kind": "text",
+                      "text": "Qatnashgan",
+                      "classes": "mt-1 block text-caption text-text-secondary",
+                      "rect": {
+                        "x": 83,
+                        "y": 257,
+                        "w": 75,
+                        "h": 17
+                      },
+                      "styles": {
+                        "fontFamily": "Inter",
+                        "fontSize": "13px",
+                        "fontWeight": "500",
+                        "lineHeight": "17px",
+                        "color": "#132f61c2"
+                      }
+                    }
+                  ]
+                },
+                {
+                  "id": "n34",
+                  "name": "Total",
+                  "component": "Total",
+                  "componentPath": [
+                    "RenderErrorBoundary",
+                    "Home",
+                    "ProgressCard",
+                    "Total"
+                  ],
+                  "sourceFile": "src/pages/home/ui/Home.tsx:277",
+                  "tag": "div",
+                  "kind": "component",
+                  "classes": "flex min-w-0 items-center gap-2.5 px-3 max-[359px]:gap-2 max-[359px]:px-2.5",
+                  "rect": {
+                    "x": 195,
+                    "y": 226,
+                    "w": 178,
+                    "h": 48
+                  },
+                  "styles": {
+                    "padding": "0px 12px",
+                    "gap": "10px"
+                  },
+                  "children": [
+                    {
+                      "id": "n29",
+                      "name": "span",
+                      "component": "Total",
+                      "componentPath": [
+                        "RenderErrorBoundary",
+                        "Home",
+                        "ProgressCard",
+                        "Total"
+                      ],
+                      "sourceFile": "src/pages/home/ui/Home.tsx:277",
+                      "tag": "span",
+                      "kind": "section",
+                      "classes": "flex h-11 w-11 shrink-0 items-center justify-center rounded-full max-[359px]:h-9",
+                      "rect": {
+                        "x": 207,
+                        "y": 228,
+                        "w": 44,
+                        "h": 44
+                      },
+                      "styles": {
+                        "background": "#fef4dd",
+                        "borderRadius": "33554400px"
+                      },
+                      "children": [
+                        {
+                          "id": "n28",
+                          "name": "OrbitStarIcon",
+                          "component": "OrbitStarIcon",
+                          "componentPath": [
+                            "Home",
+                            "ProgressCard",
+                            "Total",
+                            "OrbitStarIcon"
+                          ],
+                          "sourceFile": "src/pages/home/ui/Home.tsx:317",
+                          "tag": "svg",
+                          "kind": "component",
+                          "rect": {
+                            "x": 207,
+                            "y": 228,
+                            "w": 44,
+                            "h": 44
+                          },
+                          "styles": {}
+                        }
+                      ]
+                    },
+                    {
+                      "id": "n31",
+                      "name": "CountUp",
+                      "component": "CountUp",
+                      "componentPath": [
+                        "Home",
+                        "ProgressCard",
+                        "Total",
+                        "CountUp"
+                      ],
+                      "sourceFile": "src/pages/home/ui/Home.tsx:329",
+                      "tag": "span",
+                      "kind": "component",
+                      "classes": "inline-grid justify-items-end tabular-nums",
+                      "rect": {
+                        "x": 261,
+                        "y": 226,
+                        "w": 34,
+                        "h": 27
+                      },
+                      "styles": {},
+                      "children": [
+                        {
+                          "id": "n30",
+                          "name": "92",
+                          "component": "CountUp",
+                          "componentPath": [
+                            "Home",
+                            "ProgressCard",
+                            "Total",
+                            "CountUp"
+                          ],
+                          "sourceFile": "src/pages/home/ui/Home.tsx:329",
+                          "tag": "span",
+                          "kind": "text",
+                          "text": "92",
+                          "classes": "[grid-area:1/1]",
+                          "rect": {
+                            "x": 261,
+                            "y": 226,
+                            "w": 34,
+                            "h": 27
+                          },
+                          "styles": {
+                            "fontFamily": "Inter",
+                            "fontSize": "27px",
+                            "fontWeight": "600",
+                            "lineHeight": "27px",
+                            "color": "#132f61"
+                          }
+                        }
+                      ]
+                    },
+                    {
+                      "id": "n32",
+                      "name": "ball",
+                      "component": "Total",
+                      "componentPath": [
+                        "RenderErrorBoundary",
+                        "Home",
+                        "ProgressCard",
+                        "Total"
+                      ],
+                      "sourceFile": "src/pages/home/ui/Home.tsx:277",
+                      "tag": "span",
+                      "kind": "text",
+                      "text": "ball",
+                      "classes": "ml-1 text-caption text-text-secondary",
+                      "rect": {
+                        "x": 299,
+                        "y": 236,
+                        "w": 22,
+                        "h": 16
+                      },
+                      "styles": {
+                        "fontFamily": "Inter",
+                        "fontSize": "13px",
+                        "fontWeight": "500",
+                        "lineHeight": "17px",
+                        "color": "#132f61c2"
+                      }
+                    },
+                    {
+                      "id": "n33",
+                      "name": "To‘plangan",
+                      "component": "Total",
+                      "componentPath": [
+                        "RenderErrorBoundary",
+                        "Home",
+                        "ProgressCard",
+                        "Total"
+                      ],
+                      "sourceFile": "src/pages/home/ui/Home.tsx:277",
+                      "tag": "span",
+                      "kind": "text",
+                      "text": "To‘plangan",
+                      "classes": "mt-1 block text-caption text-text-secondary",
+                      "rect": {
+                        "x": 261,
+                        "y": 257,
+                        "w": 68,
+                        "h": 17
+                      },
+                      "styles": {
+                        "fontFamily": "Inter",
+                        "fontSize": "13px",
+                        "fontWeight": "500",
+                        "lineHeight": "17px",
+                        "color": "#132f61c2"
+                      }
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "n42",
+              "name": "section",
+              "component": "Home",
+              "componentPath": [
+                "DataRoutes2",
+                "RenderErrorBoundary",
+                "Home"
+              ],
+              "sourceFile": "src/app/routes/index.tsx:18",
+              "tag": "section",
+              "kind": "section",
+              "classes": "relative mt-2.5",
+              "rect": {
+                "x": 16,
+                "y": 297,
+                "w": 358,
+                "h": 132
+              },
+              "styles": {},
+              "children": [
+                {
+                  "id": "n36",
+                  "name": "BlocksSceneBackdrop",
+                  "component": "BlocksSceneBackdrop",
+                  "componentPath": [
+                    "DataRoutes2",
+                    "RenderErrorBoundary",
+                    "Home",
+                    "BlocksSceneBackdrop"
+                  ],
+                  "sourceFile": "src/pages/home/ui/Home.tsx:163",
+                  "tag": "svg",
+                  "kind": "component",
+                  "rect": {
+                    "x": 17,
+                    "y": 298,
+                    "w": 356,
+                    "h": 130
+                  },
+                  "styles": {}
+                },
+                {
+                  "id": "n37",
+                  "name": "BlocksScene",
+                  "component": "BlocksScene",
+                  "componentPath": [
+                    "DataRoutes2",
+                    "RenderErrorBoundary",
+                    "Home",
+                    "BlocksScene"
+                  ],
+                  "sourceFile": "src/pages/home/ui/Home.tsx:172",
+                  "tag": "svg",
+                  "kind": "component",
+                  "rect": {
+                    "x": 20,
+                    "y": 303,
+                    "w": 122,
+                    "h": 120
+                  },
+                  "styles": {}
+                },
+                {
+                  "id": "n38",
+                  "name": "Bugungi mashg‘ulotni bajaramizmi?",
+                  "component": "Home",
+                  "componentPath": [
+                    "DataRoutes2",
+                    "RenderErrorBoundary",
+                    "Home"
+                  ],
+                  "sourceFile": "src/app/routes/index.tsx:18",
+                  "tag": "h2",
+                  "kind": "text",
+                  "text": "Bugungi mashg‘ulotni bajaramizmi?",
+                  "classes": "kk-hero-title text-callout text-text",
+                  "rect": {
+                    "x": 150,
+                    "y": 309,
+                    "w": 212,
+                    "h": 43
+                  },
+                  "styles": {
+                    "fontFamily": "Inter",
+                    "fontSize": "17px",
+                    "fontWeight": "600",
+                    "lineHeight": "21px",
+                    "color": "#132f61"
+                  }
+                },
+                {
+                  "id": "n41",
+                  "name": "ActivityButton",
+                  "component": "ActivityButton",
+                  "componentPath": [
+                    "DataRoutes2",
+                    "RenderErrorBoundary",
+                    "Home",
+                    "ActivityButton"
+                  ],
+                  "sourceFile": "src/pages/home/ui/Home.tsx:194",
+                  "tag": "button",
+                  "kind": "button",
+                  "classes": "kk-pressable relative flex items-center overflow-hidden text-left font-semibold kk-glass-button",
+                  "rect": {
+                    "x": 150,
+                    "y": 363,
+                    "w": 198,
+                    "h": 32
+                  },
+                  "styles": {
+                    "fontFamily": "Inter",
+                    "fontSize": "13px",
+                    "fontWeight": "600",
+                    "lineHeight": "17px",
+                    "color": "#132f61",
+                    "borderRadius": "33554400px",
+                    "padding": "4px 12px 4px 4px",
+                    "gap": "6px"
+                  },
+                  "children": [
+                    {
+                      "id": "n39",
+                      "name": "ArtIcon",
+                      "component": "ArtIcon",
+                      "componentPath": [
+                        "RenderErrorBoundary",
+                        "Home",
+                        "ActivityButton",
+                        "ArtIcon"
+                      ],
+                      "sourceFile": "src/entities/activity-button/ui/ActivityButton.tsx:95",
+                      "tag": "img",
+                      "kind": "component",
+                      "classes": "block shrink-0",
+                      "rect": {
+                        "x": 160,
+                        "y": 373,
+                        "w": 12,
+                        "h": 12
+                      },
+                      "styles": {}
+                    },
+                    {
+                      "id": "n40",
+                      "name": "Mashg‘ulotlarni bajarish",
+                      "component": "ActivityButton",
+                      "componentPath": [
+                        "DataRoutes2",
+                        "RenderErrorBoundary",
+                        "Home",
+                        "ActivityButton"
+                      ],
+                      "sourceFile": "src/pages/home/ui/Home.tsx:194",
+                      "tag": "span",
+                      "kind": "text",
+                      "text": "Mashg‘ulotlarni bajarish",
+                      "classes": "block",
+                      "rect": {
+                        "x": 184,
+                        "y": 371,
+                        "w": 152,
+                        "h": 17
+                      },
+                      "styles": {
+                        "fontFamily": "Inter",
+                        "fontSize": "13px",
+                        "fontWeight": "600",
+                        "lineHeight": "17px",
+                        "color": "#132f61"
+                      }
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "n59",
+              "name": "JourneyCard",
+              "component": "JourneyCard",
+              "componentPath": [
+                "DataRoutes2",
+                "RenderErrorBoundary",
+                "Home",
+                "JourneyCard"
+              ],
+              "sourceFile": "src/pages/home/ui/Home.tsx:206",
+              "tag": "div",
+              "kind": "component",
+              "classes": "relative",
+              "rect": {
+                "x": 16,
+                "y": 439,
+                "w": 358,
+                "h": 312
+              },
+              "styles": {},
+              "children": [
+                {
+                  "id": "n43",
+                  "name": "div",
+                  "component": "JourneyCard",
+                  "componentPath": [
+                    "DataRoutes2",
+                    "RenderErrorBoundary",
+                    "Home",
+                    "JourneyCard"
+                  ],
+                  "sourceFile": "src/pages/home/ui/Home.tsx:206",
+                  "tag": "div",
+                  "kind": "section",
+                  "classes": "kk-card kk-enter absolute inset-0 overflow-hidden",
+                  "rect": {
+                    "x": 16,
+                    "y": 439,
+                    "w": 358,
+                    "h": 312
+                  },
+                  "styles": {
+                    "background": "#ffffff57",
+                    "borderRadius": "24px",
+                    "border": "1px solid #ffffffd9"
+                  }
+                },
+                {
+                  "id": "n47",
+                  "name": "Header",
+                  "component": "JourneyCard",
+                  "componentPath": [
+                    "DataRoutes2",
+                    "RenderErrorBoundary",
+                    "Home",
+                    "JourneyCard"
+                  ],
+                  "sourceFile": "src/pages/home/ui/Home.tsx:206",
+                  "tag": "header",
+                  "kind": "section",
+                  "classes": "relative flex items-center gap-2.5 text-text",
+                  "rect": {
+                    "x": 28,
+                    "y": 451,
+                    "w": 334,
+                    "h": 44
+                  },
+                  "styles": {
+                    "gap": "10px"
+                  },
+                  "children": [
+                    {
+                      "id": "n44",
+                      "name": "ArtIcon",
+                      "component": "ArtIcon",
+                      "componentPath": [
+                        "RenderErrorBoundary",
+                        "Home",
+                        "JourneyCard",
+                        "ArtIcon"
+                      ],
+                      "sourceFile": "src/pages/home/ui/JourneyCard.tsx:43",
+                      "tag": "span",
+                      "kind": "component",
+                      "classes": "block shrink-0 pointer-events-none absolute -top-20 right-6 opacity-[0.1]",
+                      "rect": {
+                        "x": 188,
+                        "y": 371,
+                        "w": 150,
+                        "h": 150
+                      },
+                      "styles": {
+                        "background": "#f47c20"
+                      }
+                    },
+                    {
+                      "id": "n45",
+                      "name": "Art",
+                      "component": "Art",
+                      "componentPath": [
+                        "Home",
+                        "JourneyCard",
+                        "DawnSun",
+                        "Art"
+                      ],
+                      "sourceFile": "src/shared/ui/glass-art/index.tsx:138",
+                      "tag": "svg",
+                      "kind": "component",
+                      "rect": {
+                        "x": 28,
+                        "y": 451,
+                        "w": 44,
+                        "h": 44
+                      },
+                      "styles": {}
+                    },
+                    {
+                      "id": "n46",
+                      "name": "Mening yo‘lim",
+                      "component": "JourneyCard",
+                      "componentPath": [
+                        "DataRoutes2",
+                        "RenderErrorBoundary",
+                        "Home",
+                        "JourneyCard"
+                      ],
+                      "sourceFile": "src/pages/home/ui/Home.tsx:206",
+                      "tag": "h2",
+                      "kind": "text",
+                      "text": "Mening yo‘lim",
+                      "classes": "text-callout",
+                      "rect": {
+                        "x": 82,
+                        "y": 462,
+                        "w": 280,
+                        "h": 21
+                      },
+                      "styles": {
+                        "fontFamily": "Inter",
+                        "fontSize": "17px",
+                        "fontWeight": "600",
+                        "lineHeight": "21px",
+                        "color": "#132f61"
+                      }
+                    }
+                  ]
+                },
+                {
+                  "id": "n58",
+                  "name": "JourneyBody",
+                  "component": "JourneyBody",
+                  "componentPath": [
+                    "RenderErrorBoundary",
+                    "Home",
+                    "JourneyCard",
+                    "JourneyBody"
+                  ],
+                  "sourceFile": "src/pages/home/ui/JourneyCard.tsx:75",
+                  "tag": "div",
+                  "kind": "component",
+                  "classes": "relative mt-3 px-0.5",
+                  "rect": {
+                    "x": 28,
+                    "y": 507,
+                    "w": 334,
+                    "h": 232
+                  },
+                  "styles": {
+                    "padding": "0px 2px"
+                  },
+                  "children": [
+                    {
+                      "id": "n48",
+                      "name": "G‘amxo‘r ona",
+                      "component": "JourneyBody",
+                      "componentPath": [
+                        "RenderErrorBoundary",
+                        "Home",
+                        "JourneyCard",
+                        "JourneyBody"
+                      ],
+                      "sourceFile": "src/pages/home/ui/JourneyCard.tsx:75",
+                      "tag": "p",
+                      "kind": "text",
+                      "text": "G‘amxo‘r ona",
+                      "classes": "text-micro font-semibold uppercase tracking-[0.08em] text-activity",
+                      "rect": {
+                        "x": 30,
+                        "y": 507,
+                        "w": 330,
+                        "h": 14
+                      },
+                      "styles": {
+                        "fontFamily": "Inter",
+                        "fontSize": "11px",
+                        "fontWeight": "600",
+                        "lineHeight": "14px",
+                        "color": "#f47c20"
+                      }
+                    },
+                    {
+                      "id": "n52",
+                      "name": "p",
+                      "component": "JourneyBody",
+                      "componentPath": [
+                        "RenderErrorBoundary",
+                        "Home",
+                        "JourneyCard",
+                        "JourneyBody"
+                      ],
+                      "sourceFile": "src/pages/home/ui/JourneyCard.tsx:75",
+                      "tag": "p",
+                      "kind": "container",
+                      "classes": "mt-1 flex items-baseline gap-1.5 leading-none",
+                      "rect": {
+                        "x": 30,
+                        "y": 525,
+                        "w": 330,
+                        "h": 28
+                      },
+                      "styles": {
+                        "gap": "6px"
+                      },
+                      "children": [
+                        {
+                          "id": "n50",
+                          "name": "CountUp",
+                          "component": "CountUp",
+                          "componentPath": [
+                            "Home",
+                            "JourneyCard",
+                            "JourneyBody",
+                            "CountUp"
+                          ],
+                          "sourceFile": "src/pages/home/ui/JourneyCard.tsx:177",
+                          "tag": "span",
+                          "kind": "component",
+                          "classes": "inline-grid justify-items-end tabular-nums",
+                          "rect": {
+                            "x": 30,
+                            "y": 525,
+                            "w": 17,
+                            "h": 27
+                          },
+                          "styles": {},
+                          "children": [
+                            {
+                              "id": "n49",
+                              "name": "8",
+                              "component": "CountUp",
+                              "componentPath": [
+                                "Home",
+                                "JourneyCard",
+                                "JourneyBody",
+                                "CountUp"
+                              ],
+                              "sourceFile": "src/pages/home/ui/JourneyCard.tsx:177",
+                              "tag": "span",
+                              "kind": "text",
+                              "text": "8",
+                              "classes": "[grid-area:1/1]",
+                              "rect": {
+                                "x": 30,
+                                "y": 525,
+                                "w": 17,
+                                "h": 27
+                              },
+                              "styles": {
+                                "fontFamily": "Inter",
+                                "fontSize": "27px",
+                                "fontWeight": "600",
+                                "lineHeight": "27px",
+                                "color": "#132f61"
+                              }
+                            }
+                          ]
+                        },
+                        {
+                          "id": "n51",
+                          "name": "kun farzandim bilan yaqinroq",
+                          "component": "JourneyBody",
+                          "componentPath": [
+                            "RenderErrorBoundary",
+                            "Home",
+                            "JourneyCard",
+                            "JourneyBody"
+                          ],
+                          "sourceFile": "src/pages/home/ui/JourneyCard.tsx:75",
+                          "tag": "span",
+                          "kind": "text",
+                          "text": "kun farzandim bilan yaqinroq",
+                          "classes": "text-body font-medium text-text-secondary",
+                          "rect": {
+                            "x": 53,
+                            "y": 532,
+                            "w": 204,
+                            "h": 21
+                          },
+                          "styles": {
+                            "fontFamily": "Inter",
+                            "fontSize": "15px",
+                            "fontWeight": "500",
+                            "lineHeight": "21px",
+                            "color": "#132f61c2"
+                          }
+                        }
+                      ]
+                    },
+                    {
+                      "id": "n53",
+                      "name": "oxirgi 30 kunda",
+                      "component": "JourneyBody",
+                      "componentPath": [
+                        "RenderErrorBoundary",
+                        "Home",
+                        "JourneyCard",
+                        "JourneyBody"
+                      ],
+                      "sourceFile": "src/pages/home/ui/JourneyCard.tsx:75",
+                      "tag": "p",
+                      "kind": "text",
+                      "text": "oxirgi 30 kunda",
+                      "classes": "mt-1 text-micro font-medium text-text-secondary/55",
+                      "rect": {
+                        "x": 30,
+                        "y": 557,
+                        "w": 330,
+                        "h": 14
+                      },
+                      "styles": {
+                        "fontFamily": "Inter",
+                        "fontSize": "11px",
+                        "fontWeight": "500",
+                        "lineHeight": "14px"
+                      }
+                    },
+                    {
+                      "id": "n54",
+                      "name": "70%",
+                      "component": "JourneyBody",
+                      "componentPath": [
+                        "RenderErrorBoundary",
+                        "Home",
+                        "JourneyCard",
+                        "JourneyBody"
+                      ],
+                      "sourceFile": "src/pages/home/ui/JourneyCard.tsx:75",
+                      "tag": "span",
+                      "kind": "text",
+                      "text": "70%",
+                      "classes": "shrink-0 text-title font-semibold tabular-nums text-accent",
+                      "rect": {
+                        "x": 42,
+                        "y": 598,
+                        "w": 48,
+                        "h": 25
+                      },
+                      "styles": {
+                        "fontFamily": "Inter",
+                        "fontSize": "22px",
+                        "fontWeight": "600",
+                        "lineHeight": "25px",
+                        "color": "#2465bf"
+                      }
+                    },
+                    {
+                      "id": "n55",
+                      "name": "Siz klubdagi onalarning 70 foizidan ko‘proq ",
+                      "component": "JourneyBody",
+                      "componentPath": [
+                        "RenderErrorBoundary",
+                        "Home",
+                        "JourneyCard",
+                        "JourneyBody"
+                      ],
+                      "sourceFile": "src/pages/home/ui/JourneyCard.tsx:75",
+                      "tag": "span",
+                      "kind": "text",
+                      "text": "Siz klubdagi onalarning 70 foizidan ko‘proq ",
+                      "classes": "text-caption font-medium leading-snug text-text",
+                      "rect": {
+                        "x": 102,
+                        "y": 592,
+                        "w": 246,
+                        "h": 36
+                      },
+                      "styles": {
+                        "fontFamily": "Inter",
+                        "fontSize": "13px",
+                        "fontWeight": "500",
+                        "lineHeight": "18px",
+                        "color": "#132f61"
+                      }
+                    },
+                    {
+                      "id": "n57",
+                      "name": "Farzandim uchun",
+                      "component": "JourneyBody",
+                      "componentPath": [
+                        "RenderErrorBoundary",
+                        "Home",
+                        "JourneyCard",
+                        "JourneyBody"
+                      ],
+                      "sourceFile": "src/pages/home/ui/JourneyCard.tsx:75",
+                      "tag": "p",
+                      "kind": "container",
+                      "text": "Farzandim uchun",
+                      "classes": "flex items-center gap-1.5 text-micro font-semibold text-activity",
+                      "rect": {
+                        "x": 44,
+                        "y": 660,
+                        "w": 302,
+                        "h": 14
+                      },
+                      "styles": {
+                        "fontFamily": "Inter",
+                        "fontSize": "11px",
+                        "fontWeight": "600",
+                        "lineHeight": "14px",
+                        "color": "#f47c20",
+                        "gap": "6px"
+                      },
+                      "children": [
+                        {
+                          "id": "n56",
+                          "name": "Heart",
+                          "component": "Heart",
+                          "componentPath": [
+                            "Home",
+                            "JourneyCard",
+                            "JourneyBody",
+                            "Heart"
+                          ],
+                          "sourceFile": "src/pages/home/ui/JourneyCard.tsx:218",
+                          "tag": "svg",
+                          "kind": "component",
+                          "rect": {
+                            "x": 44,
+                            "y": 660,
+                            "w": 13,
+                            "h": 13
+                          },
+                          "styles": {}
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "n77",
+              "name": "HomeGroupOverview",
+              "component": "HomeGroupOverview",
+              "componentPath": [
+                "DataRoutes2",
+                "RenderErrorBoundary",
+                "Home",
+                "HomeGroupOverview"
+              ],
+              "sourceFile": "src/pages/home/ui/Home.tsx:222",
+              "tag": "button",
+              "kind": "button",
+              "classes": "kk-card kk-pressable-lg flex w-full items-center gap-3 px-3.5 py-3",
+              "rect": {
+                "x": 16,
+                "y": 761,
+                "w": 358,
+                "h": 87
+              },
+              "styles": {
+                "fontFamily": "Inter",
+                "fontSize": "16px",
+                "fontWeight": "400",
+                "lineHeight": "24px",
+                "color": "#132f61",
+                "background": "#ffffff57",
+                "borderRadius": "24px",
+                "padding": "12px 14px",
+                "gap": "12px",
+                "border": "1px solid #ffffffd9"
+              },
+              "children": [
+                {
+                  "id": "n61",
+                  "name": "GroupBadge",
+                  "component": "GroupBadge",
+                  "componentPath": [
+                    "RenderErrorBoundary",
+                    "Home",
+                    "HomeGroupOverview",
+                    "GroupBadge"
+                  ],
+                  "sourceFile": "src/pages/group/ui/GroupPage.tsx:67",
+                  "tag": "span",
+                  "kind": "component",
+                  "classes": "relative grid shrink-0 place-items-center rounded-full ring-2 ring-white/80",
+                  "rect": {
+                    "x": 31,
+                    "y": 781,
+                    "w": 46,
+                    "h": 46
+                  },
+                  "styles": {
+                    "borderRadius": "33554400px"
+                  },
+                  "children": [
+                    {
+                      "id": "n60",
+                      "name": "img",
+                      "component": "GroupBadge",
+                      "componentPath": [
+                        "RenderErrorBoundary",
+                        "Home",
+                        "HomeGroupOverview",
+                        "GroupBadge"
+                      ],
+                      "sourceFile": "src/pages/group/ui/GroupPage.tsx:67",
+                      "tag": "img",
+                      "kind": "image",
+                      "classes": "drop-shadow-[0_1px_1px_rgba(19,47,97,0.18)]",
+                      "rect": {
+                        "x": 38,
+                        "y": 788,
+                        "w": 33,
+                        "h": 33
+                      },
+                      "styles": {}
+                    }
+                  ]
+                },
+                {
+                  "id": "n62",
+                  "name": "Sizning guruhingiz",
+                  "component": "HomeGroupOverview",
+                  "componentPath": [
+                    "DataRoutes2",
+                    "RenderErrorBoundary",
+                    "Home",
+                    "HomeGroupOverview"
+                  ],
+                  "sourceFile": "src/pages/home/ui/Home.tsx:222",
+                  "tag": "span",
+                  "kind": "text",
+                  "text": "Sizning guruhingiz",
+                  "classes": "block text-micro font-semibold uppercase tracking-[0.08em] text-activity",
+                  "rect": {
+                    "x": 89,
+                    "y": 774,
+                    "w": 185,
+                    "h": 14
+                  },
+                  "styles": {
+                    "fontFamily": "Inter",
+                    "fontSize": "11px",
+                    "fontWeight": "600",
+                    "lineHeight": "14px",
+                    "color": "#f47c20"
+                  }
+                },
+                {
+                  "id": "n63",
+                  "name": "Ayiqcha",
+                  "component": "HomeGroupOverview",
+                  "componentPath": [
+                    "DataRoutes2",
+                    "RenderErrorBoundary",
+                    "Home",
+                    "HomeGroupOverview"
+                  ],
+                  "sourceFile": "src/pages/home/ui/Home.tsx:222",
+                  "tag": "span",
+                  "kind": "text",
+                  "text": "Ayiqcha",
+                  "classes": "block text-callout",
+                  "rect": {
+                    "x": 89,
+                    "y": 787,
+                    "w": 185,
+                    "h": 21
+                  },
+                  "styles": {
+                    "fontFamily": "Inter",
+                    "fontSize": "17px",
+                    "fontWeight": "600",
+                    "lineHeight": "21px",
+                    "color": "#132f61"
+                  }
+                },
+                {
+                  "id": "n65",
+                  "name": "MemberAvatar",
+                  "component": "MemberAvatar",
+                  "componentPath": [
+                    "RenderErrorBoundary",
+                    "Home",
+                    "HomeGroupOverview",
+                    "MemberAvatar"
+                  ],
+                  "sourceFile": "src/pages/group/ui/GroupPage.tsx:79",
+                  "tag": "span",
+                  "kind": "component",
+                  "classes": "block shrink-0 rounded-full",
+                  "rect": {
+                    "x": 89,
+                    "y": 813,
+                    "w": 22,
+                    "h": 22
+                  },
+                  "styles": {
+                    "borderRadius": "33554400px"
+                  },
+                  "children": [
+                    {
+                      "id": "n64",
+                      "name": "K",
+                      "component": "MemberAvatar",
+                      "componentPath": [
+                        "RenderErrorBoundary",
+                        "Home",
+                        "HomeGroupOverview",
+                        "MemberAvatar"
+                      ],
+                      "sourceFile": "src/pages/group/ui/GroupPage.tsx:79",
+                      "tag": "span",
+                      "kind": "text",
+                      "text": "K",
+                      "classes": "flex h-full w-full items-center justify-center rounded-full font-semibold",
+                      "rect": {
+                        "x": 89,
+                        "y": 813,
+                        "w": 22,
+                        "h": 22
+                      },
+                      "styles": {
+                        "fontFamily": "Inter",
+                        "fontSize": "8px",
+                        "fontWeight": "600",
+                        "lineHeight": "13px",
+                        "color": "#855c00",
+                        "background": "#fdf1cf",
+                        "borderRadius": "33554400px"
+                      }
+                    }
+                  ]
+                },
+                {
+                  "id": "n67",
+                  "name": "MemberAvatar",
+                  "component": "MemberAvatar",
+                  "componentPath": [
+                    "RenderErrorBoundary",
+                    "Home",
+                    "HomeGroupOverview",
+                    "MemberAvatar"
+                  ],
+                  "sourceFile": "src/pages/group/ui/GroupPage.tsx:79",
+                  "tag": "span",
+                  "kind": "component",
+                  "classes": "block shrink-0 rounded-full",
+                  "rect": {
+                    "x": 107,
+                    "y": 813,
+                    "w": 22,
+                    "h": 22
+                  },
+                  "styles": {
+                    "borderRadius": "33554400px"
+                  },
+                  "children": [
+                    {
+                      "id": "n66",
+                      "name": "D",
+                      "component": "MemberAvatar",
+                      "componentPath": [
+                        "RenderErrorBoundary",
+                        "Home",
+                        "HomeGroupOverview",
+                        "MemberAvatar"
+                      ],
+                      "sourceFile": "src/pages/group/ui/GroupPage.tsx:79",
+                      "tag": "span",
+                      "kind": "text",
+                      "text": "D",
+                      "classes": "flex h-full w-full items-center justify-center rounded-full font-semibold",
+                      "rect": {
+                        "x": 107,
+                        "y": 813,
+                        "w": 22,
+                        "h": 22
+                      },
+                      "styles": {
+                        "fontFamily": "Inter",
+                        "fontSize": "8px",
+                        "fontWeight": "600",
+                        "lineHeight": "13px",
+                        "color": "#b5345a",
+                        "background": "#fbe4ea",
+                        "borderRadius": "33554400px"
+                      }
+                    }
+                  ]
+                },
+                {
+                  "id": "n69",
+                  "name": "MemberAvatar",
+                  "component": "MemberAvatar",
+                  "componentPath": [
+                    "RenderErrorBoundary",
+                    "Home",
+                    "HomeGroupOverview",
+                    "MemberAvatar"
+                  ],
+                  "sourceFile": "src/pages/group/ui/GroupPage.tsx:79",
+                  "tag": "span",
+                  "kind": "component",
+                  "classes": "block shrink-0 rounded-full",
+                  "rect": {
+                    "x": 125,
+                    "y": 813,
+                    "w": 22,
+                    "h": 22
+                  },
+                  "styles": {
+                    "borderRadius": "33554400px"
+                  },
+                  "children": [
+                    {
+                      "id": "n68",
+                      "name": "M",
+                      "component": "MemberAvatar",
+                      "componentPath": [
+                        "RenderErrorBoundary",
+                        "Home",
+                        "HomeGroupOverview",
+                        "MemberAvatar"
+                      ],
+                      "sourceFile": "src/pages/group/ui/GroupPage.tsx:79",
+                      "tag": "span",
+                      "kind": "text",
+                      "text": "M",
+                      "classes": "flex h-full w-full items-center justify-center rounded-full font-semibold",
+                      "rect": {
+                        "x": 125,
+                        "y": 813,
+                        "w": 22,
+                        "h": 22
+                      },
+                      "styles": {
+                        "fontFamily": "Inter",
+                        "fontSize": "8px",
+                        "fontWeight": "600",
+                        "lineHeight": "13px",
+                        "color": "#2465bf",
+                        "background": "#e2edfb",
+                        "borderRadius": "33554400px"
+                      }
+                    }
+                  ]
+                },
+                {
+                  "id": "n71",
+                  "name": "MemberAvatar",
+                  "component": "MemberAvatar",
+                  "componentPath": [
+                    "RenderErrorBoundary",
+                    "Home",
+                    "HomeGroupOverview",
+                    "MemberAvatar"
+                  ],
+                  "sourceFile": "src/pages/group/ui/GroupPage.tsx:79",
+                  "tag": "span",
+                  "kind": "component",
+                  "classes": "block shrink-0 rounded-full",
+                  "rect": {
+                    "x": 143,
+                    "y": 813,
+                    "w": 22,
+                    "h": 22
+                  },
+                  "styles": {
+                    "borderRadius": "33554400px"
+                  },
+                  "children": [
+                    {
+                      "id": "n70",
+                      "name": "G",
+                      "component": "MemberAvatar",
+                      "componentPath": [
+                        "RenderErrorBoundary",
+                        "Home",
+                        "HomeGroupOverview",
+                        "MemberAvatar"
+                      ],
+                      "sourceFile": "src/pages/group/ui/GroupPage.tsx:79",
+                      "tag": "span",
+                      "kind": "text",
+                      "text": "G",
+                      "classes": "flex h-full w-full items-center justify-center rounded-full font-semibold",
+                      "rect": {
+                        "x": 143,
+                        "y": 813,
+                        "w": 22,
+                        "h": 22
+                      },
+                      "styles": {
+                        "fontFamily": "Inter",
+                        "fontSize": "8px",
+                        "fontWeight": "600",
+                        "lineHeight": "13px",
+                        "color": "#855c00",
+                        "background": "#fdf1cf",
+                        "borderRadius": "33554400px"
+                      }
+                    }
+                  ]
+                },
+                {
+                  "id": "n73",
+                  "name": "MemberAvatar",
+                  "component": "MemberAvatar",
+                  "componentPath": [
+                    "RenderErrorBoundary",
+                    "Home",
+                    "HomeGroupOverview",
+                    "MemberAvatar"
+                  ],
+                  "sourceFile": "src/pages/group/ui/GroupPage.tsx:79",
+                  "tag": "span",
+                  "kind": "component",
+                  "classes": "block shrink-0 rounded-full",
+                  "rect": {
+                    "x": 161,
+                    "y": 813,
+                    "w": 22,
+                    "h": 22
+                  },
+                  "styles": {
+                    "borderRadius": "33554400px"
+                  },
+                  "children": [
+                    {
+                      "id": "n72",
+                      "name": "K",
+                      "component": "MemberAvatar",
+                      "componentPath": [
+                        "RenderErrorBoundary",
+                        "Home",
+                        "HomeGroupOverview",
+                        "MemberAvatar"
+                      ],
+                      "sourceFile": "src/pages/group/ui/GroupPage.tsx:79",
+                      "tag": "span",
+                      "kind": "text",
+                      "text": "K",
+                      "classes": "flex h-full w-full items-center justify-center rounded-full font-semibold",
+                      "rect": {
+                        "x": 161,
+                        "y": 813,
+                        "w": 22,
+                        "h": 22
+                      },
+                      "styles": {
+                        "fontFamily": "Inter",
+                        "fontSize": "8px",
+                        "fontWeight": "600",
+                        "lineHeight": "13px",
+                        "color": "#b84f0b",
+                        "background": "#fde6d6",
+                        "borderRadius": "33554400px"
+                      }
+                    }
+                  ]
+                },
+                {
+                  "id": "n74",
+                  "name": "107",
+                  "component": "HomeGroupOverview",
+                  "componentPath": [
+                    "DataRoutes2",
+                    "RenderErrorBoundary",
+                    "Home",
+                    "HomeGroupOverview"
+                  ],
+                  "sourceFile": "src/pages/home/ui/Home.tsx:222",
+                  "tag": "span",
+                  "kind": "text",
+                  "text": "107",
+                  "classes": "text-title font-semibold tabular-nums",
+                  "rect": {
+                    "x": 288,
+                    "y": 785,
+                    "w": 41,
+                    "h": 25
+                  },
+                  "styles": {
+                    "fontFamily": "Inter",
+                    "fontSize": "22px",
+                    "fontWeight": "600",
+                    "lineHeight": "25px",
+                    "color": "#132f61"
+                  }
+                },
+                {
+                  "id": "n75",
+                  "name": "siz: +17",
+                  "component": "HomeGroupOverview",
+                  "componentPath": [
+                    "DataRoutes2",
+                    "RenderErrorBoundary",
+                    "Home",
+                    "HomeGroupOverview"
+                  ],
+                  "sourceFile": "src/pages/home/ui/Home.tsx:222",
+                  "tag": "span",
+                  "kind": "text",
+                  "text": "siz: +17",
+                  "classes": "text-micro font-medium tabular-nums text-activity",
+                  "rect": {
+                    "x": 286,
+                    "y": 810,
+                    "w": 43,
+                    "h": 14
+                  },
+                  "styles": {
+                    "fontFamily": "Inter",
+                    "fontSize": "11px",
+                    "fontWeight": "500",
+                    "lineHeight": "14px",
+                    "color": "#f47c20"
+                  }
+                },
+                {
+                  "id": "n76",
+                  "name": "ChevronRight",
+                  "component": "ChevronRight",
+                  "componentPath": [
+                    "RenderErrorBoundary",
+                    "Home",
+                    "HomeGroupOverview",
+                    "ChevronRight"
+                  ],
+                  "sourceFile": "src/pages/group/ui/GroupPage.tsx:94",
+                  "tag": "svg",
+                  "kind": "component",
+                  "rect": {
+                    "x": 341,
+                    "y": 795,
+                    "w": 18,
+                    "h": 18
+                  },
+                  "styles": {}
+                }
+              ]
+            },
+            {
+              "id": "n99",
+              "name": "StoriesCard",
+              "component": "StoriesCard",
+              "componentPath": [
+                "DataRoutes2",
+                "RenderErrorBoundary",
+                "Home",
+                "StoriesCard"
+              ],
+              "sourceFile": "src/pages/home/ui/Home.tsx:226",
+              "tag": "div",
+              "kind": "component",
+              "classes": "relative",
+              "rect": {
+                "x": 16,
+                "y": 858,
+                "w": 358,
+                "h": 285
+              },
+              "styles": {},
+              "children": [
+                {
+                  "id": "n78",
+                  "name": "div",
+                  "component": "StoriesCard",
+                  "componentPath": [
+                    "DataRoutes2",
+                    "RenderErrorBoundary",
+                    "Home",
+                    "StoriesCard"
+                  ],
+                  "sourceFile": "src/pages/home/ui/Home.tsx:226",
+                  "tag": "div",
+                  "kind": "section",
+                  "classes": "kk-card kk-enter absolute inset-0",
+                  "rect": {
+                    "x": 16,
+                    "y": 858,
+                    "w": 358,
+                    "h": 285
+                  },
+                  "styles": {
+                    "background": "#ffffff57",
+                    "borderRadius": "24px",
+                    "border": "1px solid #ffffffd9"
+                  }
+                },
+                {
+                  "id": "n81",
+                  "name": "Header",
+                  "component": "StoriesCard",
+                  "componentPath": [
+                    "DataRoutes2",
+                    "RenderErrorBoundary",
+                    "Home",
+                    "StoriesCard"
+                  ],
+                  "sourceFile": "src/pages/home/ui/Home.tsx:226",
+                  "tag": "header",
+                  "kind": "section",
+                  "classes": "flex items-center gap-3 text-text",
+                  "rect": {
+                    "x": 28,
+                    "y": 870,
+                    "w": 334,
+                    "h": 48
+                  },
+                  "styles": {
+                    "gap": "12px"
+                  },
+                  "children": [
+                    {
+                      "id": "n79",
+                      "name": "StorybookIcon",
+                      "component": "StorybookIcon",
+                      "componentPath": [
+                        "RenderErrorBoundary",
+                        "Home",
+                        "StoriesCard",
+                        "StorybookIcon"
+                      ],
+                      "sourceFile": "src/pages/home/ui/StoriesCard.tsx:53",
+                      "tag": "svg",
+                      "kind": "component",
+                      "rect": {
+                        "x": 22,
+                        "y": 864,
+                        "w": 60,
+                        "h": 60
+                      },
+                      "styles": {}
+                    },
+                    {
+                      "id": "n80",
+                      "name": "Bugungi hikoyalar",
+                      "component": "StoriesCard",
+                      "componentPath": [
+                        "DataRoutes2",
+                        "RenderErrorBoundary",
+                        "Home",
+                        "StoriesCard"
+                      ],
+                      "sourceFile": "src/pages/home/ui/Home.tsx:226",
+                      "tag": "h2",
+                      "kind": "text",
+                      "text": "Bugungi hikoyalar",
+                      "classes": "text-callout",
+                      "rect": {
+                        "x": 88,
+                        "y": 883,
+                        "w": 142,
+                        "h": 21
+                      },
+                      "styles": {
+                        "fontFamily": "Inter",
+                        "fontSize": "17px",
+                        "fontWeight": "600",
+                        "lineHeight": "21px",
+                        "color": "#132f61"
+                      }
+                    }
+                  ]
+                },
+                {
+                  "id": "n86",
+                  "name": "StoryRow",
+                  "component": "StoryRow",
+                  "componentPath": [
+                    "RenderErrorBoundary",
+                    "Home",
+                    "StoriesCard",
+                    "StoryRow"
+                  ],
+                  "sourceFile": "src/pages/home/ui/StoriesCard.tsx:75",
+                  "tag": "button",
+                  "kind": "button",
+                  "classes": "kk-pressable flex w-full items-center gap-3 py-3 text-left",
+                  "rect": {
+                    "x": 28,
+                    "y": 924,
+                    "w": 334,
+                    "h": 65
+                  },
+                  "styles": {
+                    "fontFamily": "Inter",
+                    "fontSize": "16px",
+                    "fontWeight": "400",
+                    "lineHeight": "24px",
+                    "color": "#132f61",
+                    "padding": "12px 0px",
+                    "gap": "12px"
+                  },
+                  "children": [
+                    {
+                      "id": "n82",
+                      "name": "1",
+                      "component": "StoryRow",
+                      "componentPath": [
+                        "RenderErrorBoundary",
+                        "Home",
+                        "StoriesCard",
+                        "StoryRow"
+                      ],
+                      "sourceFile": "src/pages/home/ui/StoriesCard.tsx:75",
+                      "tag": "span",
+                      "kind": "text",
+                      "text": "1",
+                      "classes": "flex h-8 w-8 shrink-0 items-center justify-center rounded-full text-caption",
+                      "rect": {
+                        "x": 28,
+                        "y": 940,
+                        "w": 32,
+                        "h": 32
+                      },
+                      "styles": {
+                        "fontFamily": "Inter",
+                        "fontSize": "13px",
+                        "fontWeight": "600",
+                        "lineHeight": "17px",
+                        "color": "#f47c20",
+                        "background": "#fdeade",
+                        "borderRadius": "33554400px"
+                      }
+                    },
+                    {
+                      "id": "n83",
+                      "name": "Ovozli xabar",
+                      "component": "StoryRow",
+                      "componentPath": [
+                        "RenderErrorBoundary",
+                        "Home",
+                        "StoriesCard",
+                        "StoryRow"
+                      ],
+                      "sourceFile": "src/pages/home/ui/StoriesCard.tsx:75",
+                      "tag": "span",
+                      "kind": "text",
+                      "text": "Ovozli xabar",
+                      "classes": "block text-body font-semibold leading-snug text-text",
+                      "rect": {
+                        "x": 72,
+                        "y": 936,
+                        "w": 266,
+                        "h": 21
+                      },
+                      "styles": {
+                        "fontFamily": "Inter",
+                        "fontSize": "15px",
+                        "fontWeight": "600",
+                        "lineHeight": "21px",
+                        "color": "#132f61"
+                      }
+                    },
+                    {
+                      "id": "n84",
+                      "name": "Buvimning tonggi maqoli",
+                      "component": "StoryRow",
+                      "componentPath": [
+                        "RenderErrorBoundary",
+                        "Home",
+                        "StoriesCard",
+                        "StoryRow"
+                      ],
+                      "sourceFile": "src/pages/home/ui/StoriesCard.tsx:75",
+                      "tag": "span",
+                      "kind": "text",
+                      "text": "Buvimning tonggi maqoli",
+                      "classes": "mt-0.5 block text-caption font-normal leading-snug text-text-secondary",
+                      "rect": {
+                        "x": 72,
+                        "y": 958,
+                        "w": 266,
+                        "h": 18
+                      },
+                      "styles": {
+                        "fontFamily": "Inter",
+                        "fontSize": "13px",
+                        "fontWeight": "400",
+                        "lineHeight": "18px",
+                        "color": "#132f61c2"
+                      }
+                    },
+                    {
+                      "id": "n85",
+                      "name": "ArtIcon",
+                      "component": "ArtIcon",
+                      "componentPath": [
+                        "Home",
+                        "StoriesCard",
+                        "StoryRow",
+                        "ArtIcon"
+                      ],
+                      "sourceFile": "src/pages/home/ui/StoriesCard.tsx:179",
+                      "tag": "span",
+                      "kind": "component",
+                      "classes": "block shrink-0 shrink-0 -rotate-90",
+                      "rect": {
+                        "x": 350,
+                        "y": 950,
+                        "w": 12,
+                        "h": 12
+                      },
+                      "styles": {
+                        "background": "#132f61c2"
+                      }
+                    }
+                  ]
+                },
+                {
+                  "id": "n91",
+                  "name": "StoryRow",
+                  "component": "StoryRow",
+                  "componentPath": [
+                    "RenderErrorBoundary",
+                    "Home",
+                    "StoriesCard",
+                    "StoryRow"
+                  ],
+                  "sourceFile": "src/pages/home/ui/StoriesCard.tsx:75",
+                  "tag": "button",
+                  "kind": "button",
+                  "classes": "kk-pressable flex w-full items-center gap-3 py-3 text-left",
+                  "rect": {
+                    "x": 28,
+                    "y": 989,
+                    "w": 334,
+                    "h": 65
+                  },
+                  "styles": {
+                    "fontFamily": "Inter",
+                    "fontSize": "16px",
+                    "fontWeight": "400",
+                    "lineHeight": "24px",
+                    "color": "#132f61",
+                    "padding": "12px 0px",
+                    "gap": "12px"
+                  },
+                  "children": [
+                    {
+                      "id": "n87",
+                      "name": "2",
+                      "component": "StoryRow",
+                      "componentPath": [
+                        "RenderErrorBoundary",
+                        "Home",
+                        "StoriesCard",
+                        "StoryRow"
+                      ],
+                      "sourceFile": "src/pages/home/ui/StoriesCard.tsx:75",
+                      "tag": "span",
+                      "kind": "text",
+                      "text": "2",
+                      "classes": "flex h-8 w-8 shrink-0 items-center justify-center rounded-full text-caption",
+                      "rect": {
+                        "x": 28,
+                        "y": 1005,
+                        "w": 32,
+                        "h": 32
+                      },
+                      "styles": {
+                        "fontFamily": "Inter",
+                        "fontSize": "13px",
+                        "fontWeight": "600",
+                        "lineHeight": "17px",
+                        "color": "#f47c20",
+                        "background": "#fdeade",
+                        "borderRadius": "33554400px"
+                      }
+                    },
+                    {
+                      "id": "n88",
+                      "name": "Quymoq",
+                      "component": "StoryRow",
+                      "componentPath": [
+                        "RenderErrorBoundary",
+                        "Home",
+                        "StoriesCard",
+                        "StoryRow"
+                      ],
+                      "sourceFile": "src/pages/home/ui/StoriesCard.tsx:75",
+                      "tag": "span",
+                      "kind": "text",
+                      "text": "Quymoq",
+                      "classes": "block text-body font-semibold leading-snug text-text",
+                      "rect": {
+                        "x": 72,
+                        "y": 1001,
+                        "w": 266,
+                        "h": 21
+                      },
+                      "styles": {
+                        "fontFamily": "Inter",
+                        "fontSize": "15px",
+                        "fontWeight": "600",
+                        "lineHeight": "21px",
+                        "color": "#132f61"
+                      }
+                    },
+                    {
+                      "id": "n89",
+                      "name": "Menga ishonasizmi?",
+                      "component": "StoryRow",
+                      "componentPath": [
+                        "RenderErrorBoundary",
+                        "Home",
+                        "StoriesCard",
+                        "StoryRow"
+                      ],
+                      "sourceFile": "src/pages/home/ui/StoriesCard.tsx:75",
+                      "tag": "span",
+                      "kind": "text",
+                      "text": "Menga ishonasizmi?",
+                      "classes": "mt-0.5 block text-caption font-normal leading-snug text-text-secondary",
+                      "rect": {
+                        "x": 72,
+                        "y": 1024,
+                        "w": 266,
+                        "h": 18
+                      },
+                      "styles": {
+                        "fontFamily": "Inter",
+                        "fontSize": "13px",
+                        "fontWeight": "400",
+                        "lineHeight": "18px",
+                        "color": "#132f61c2"
+                      }
+                    },
+                    {
+                      "id": "n90",
+                      "name": "ArtIcon",
+                      "component": "ArtIcon",
+                      "componentPath": [
+                        "Home",
+                        "StoriesCard",
+                        "StoryRow",
+                        "ArtIcon"
+                      ],
+                      "sourceFile": "src/pages/home/ui/StoriesCard.tsx:179",
+                      "tag": "span",
+                      "kind": "component",
+                      "classes": "block shrink-0 shrink-0 -rotate-90",
+                      "rect": {
+                        "x": 350,
+                        "y": 1015,
+                        "w": 12,
+                        "h": 12
+                      },
+                      "styles": {
+                        "background": "#132f61c2"
+                      }
+                    }
+                  ]
+                },
+                {
+                  "id": "n98",
+                  "name": "StoryRow",
+                  "component": "StoryRow",
+                  "componentPath": [
+                    "RenderErrorBoundary",
+                    "Home",
+                    "StoriesCard",
+                    "StoryRow"
+                  ],
+                  "sourceFile": "src/pages/home/ui/StoriesCard.tsx:75",
+                  "tag": "button",
+                  "kind": "button",
+                  "classes": "kk-pressable flex w-full items-center gap-3 py-3 text-left",
+                  "rect": {
+                    "x": 28,
+                    "y": 1055,
+                    "w": 334,
+                    "h": 82
+                  },
+                  "styles": {
+                    "fontFamily": "Inter",
+                    "fontSize": "16px",
+                    "fontWeight": "400",
+                    "lineHeight": "24px",
+                    "color": "#132f61",
+                    "padding": "12px 0px",
+                    "gap": "12px"
+                  },
+                  "children": [
+                    {
+                      "id": "n93",
+                      "name": "span",
+                      "component": "StoryRow",
+                      "componentPath": [
+                        "RenderErrorBoundary",
+                        "Home",
+                        "StoriesCard",
+                        "StoryRow"
+                      ],
+                      "sourceFile": "src/pages/home/ui/StoriesCard.tsx:75",
+                      "tag": "span",
+                      "kind": "section",
+                      "classes": "flex h-8 w-8 shrink-0 items-center justify-center rounded-full text-caption",
+                      "rect": {
+                        "x": 28,
+                        "y": 1080,
+                        "w": 32,
+                        "h": 32
+                      },
+                      "styles": {
+                        "background": "#f6f0ea",
+                        "borderRadius": "33554400px"
+                      },
+                      "children": [
+                        {
+                          "id": "n92",
+                          "name": "Lock",
+                          "component": "Lock",
+                          "componentPath": [
+                            "Home",
+                            "StoriesCard",
+                            "StoryRow",
+                            "Lock"
+                          ],
+                          "sourceFile": "src/pages/home/ui/StoriesCard.tsx:160",
+                          "tag": "svg",
+                          "kind": "component",
+                          "rect": {
+                            "x": 37,
+                            "y": 1089,
+                            "w": 14,
+                            "h": 14
+                          },
+                          "styles": {}
+                        }
+                      ]
+                    },
+                    {
+                      "id": "n94",
+                      "name": "Qorong‘i",
+                      "component": "StoryRow",
+                      "componentPath": [
+                        "RenderErrorBoundary",
+                        "Home",
+                        "StoriesCard",
+                        "StoryRow"
+                      ],
+                      "sourceFile": "src/pages/home/ui/StoriesCard.tsx:75",
+                      "tag": "span",
+                      "kind": "text",
+                      "text": "Qorong‘i",
+                      "classes": "block text-body font-semibold leading-snug text-text",
+                      "rect": {
+                        "x": 72,
+                        "y": 1067,
+                        "w": 266,
+                        "h": 21
+                      },
+                      "styles": {
+                        "fontFamily": "Inter",
+                        "fontSize": "15px",
+                        "fontWeight": "600",
+                        "lineHeight": "21px",
+                        "color": "#132f61"
+                      }
+                    },
+                    {
+                      "id": "n95",
+                      "name": "Ko‘rganini qiladi",
+                      "component": "StoryRow",
+                      "componentPath": [
+                        "RenderErrorBoundary",
+                        "Home",
+                        "StoriesCard",
+                        "StoryRow"
+                      ],
+                      "sourceFile": "src/pages/home/ui/StoriesCard.tsx:75",
+                      "tag": "span",
+                      "kind": "text",
+                      "text": "Ko‘rganini qiladi",
+                      "classes": "mt-0.5 block text-caption font-normal leading-snug text-text-secondary",
+                      "rect": {
+                        "x": 72,
+                        "y": 1089,
+                        "w": 266,
+                        "h": 18
+                      },
+                      "styles": {
+                        "fontFamily": "Inter",
+                        "fontSize": "13px",
+                        "fontWeight": "400",
+                        "lineHeight": "18px",
+                        "color": "#132f61c2"
+                      }
+                    },
+                    {
+                      "id": "n96",
+                      "name": "Mashg‘ulotdan so‘ng ochiladi",
+                      "component": "StoryRow",
+                      "componentPath": [
+                        "RenderErrorBoundary",
+                        "Home",
+                        "StoriesCard",
+                        "StoryRow"
+                      ],
+                      "sourceFile": "src/pages/home/ui/StoriesCard.tsx:75",
+                      "tag": "span",
+                      "kind": "text",
+                      "text": "Mashg‘ulotdan so‘ng ochiladi",
+                      "classes": "mt-1 block text-micro font-semibold text-activity",
+                      "rect": {
+                        "x": 72,
+                        "y": 1111,
+                        "w": 266,
+                        "h": 14
+                      },
+                      "styles": {
+                        "fontFamily": "Inter",
+                        "fontSize": "11px",
+                        "fontWeight": "600",
+                        "lineHeight": "14px",
+                        "color": "#f47c20"
+                      }
+                    },
+                    {
+                      "id": "n97",
+                      "name": "ArtIcon",
+                      "component": "ArtIcon",
+                      "componentPath": [
+                        "Home",
+                        "StoriesCard",
+                        "StoryRow",
+                        "ArtIcon"
+                      ],
+                      "sourceFile": "src/pages/home/ui/StoriesCard.tsx:179",
+                      "tag": "span",
+                      "kind": "component",
+                      "classes": "block shrink-0 shrink-0 -rotate-90",
+                      "rect": {
+                        "x": 350,
+                        "y": 1090,
+                        "w": 12,
+                        "h": 12
+                      },
+                      "styles": {
+                        "background": "#132f61c2"
+                      }
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "n120",
+          "name": "TabBar",
+          "component": "TabBar",
+          "componentPath": [
+            "DataRoutes2",
+            "RenderErrorBoundary",
+            "TabBar"
+          ],
+          "sourceFile": "src/shared/layouts/base-layout/BaseLayout.tsx:208",
+          "tag": "nav",
+          "kind": "component",
+          "classes": "fixed inset-x-3 z-10 mx-auto max-w-lg",
+          "rect": {
+            "x": 12,
+            "y": 1243,
+            "w": 366,
+            "h": 68
+          },
+          "styles": {},
+          "children": [
+            {
+              "id": "n101",
+              "name": "div",
+              "component": "TabBar",
+              "componentPath": [
+                "DataRoutes2",
+                "RenderErrorBoundary",
+                "TabBar"
+              ],
+              "sourceFile": "src/shared/layouts/base-layout/BaseLayout.tsx:208",
+              "tag": "div",
+              "kind": "section",
+              "classes": "kk-glass-bar absolute inset-0 rounded-[var(--radius-xl)]",
+              "rect": {
+                "x": 12,
+                "y": 1243,
+                "w": 366,
+                "h": 68
+              },
+              "styles": {
+                "background": "#ffffff42",
+                "borderRadius": "24px"
+              }
+            },
+            {
+              "id": "n102",
+              "name": "Art",
+              "component": "Art",
+              "componentPath": [
+                "RenderErrorBoundary",
+                "TabBar",
+                "Comet",
+                "Art"
+              ],
+              "sourceFile": "src/shared/ui/glass-art/index.tsx:103",
+              "tag": "svg",
+              "kind": "component",
+              "rect": {
+                "x": 8,
+                "y": 1247,
+                "w": 36,
+                "h": 36
+              },
+              "styles": {}
+            },
+            {
+              "id": "n103",
+              "name": "Art",
+              "component": "Art",
+              "componentPath": [
+                "RenderErrorBoundary",
+                "TabBar",
+                "RingedPlanet",
+                "Art"
+              ],
+              "sourceFile": "src/shared/ui/glass-art/index.tsx:31",
+              "tag": "svg",
+              "kind": "component",
+              "rect": {
+                "x": 122,
+                "y": 1241,
+                "w": 32,
+                "h": 32
+              },
+              "styles": {}
+            },
+            {
+              "id": "n104",
+              "name": "Art",
+              "component": "Art",
+              "componentPath": [
+                "RenderErrorBoundary",
+                "TabBar",
+                "Sparkle",
+                "Art"
+              ],
+              "sourceFile": "src/shared/ui/glass-art/index.tsx:173",
+              "tag": "svg",
+              "kind": "component",
+              "rect": {
+                "x": 144,
+                "y": 1291,
+                "w": 8,
+                "h": 8
+              },
+              "styles": {}
+            },
+            {
+              "id": "n105",
+              "name": "Art",
+              "component": "Art",
+              "componentPath": [
+                "RenderErrorBoundary",
+                "TabBar",
+                "CrescentMoon",
+                "Art"
+              ],
+              "sourceFile": "src/shared/ui/glass-art/index.tsx:75",
+              "tag": "svg",
+              "kind": "component",
+              "rect": {
+                "x": 239,
+                "y": 1279,
+                "w": 28,
+                "h": 28
+              },
+              "styles": {}
+            },
+            {
+              "id": "n106",
+              "name": "Art",
+              "component": "Art",
+              "componentPath": [
+                "RenderErrorBoundary",
+                "TabBar",
+                "Sparkle",
+                "Art"
+              ],
+              "sourceFile": "src/shared/ui/glass-art/index.tsx:173",
+              "tag": "svg",
+              "kind": "component",
+              "rect": {
+                "x": 265,
+                "y": 1255,
+                "w": 8,
+                "h": 8
+              },
+              "styles": {}
+            },
+            {
+              "id": "n107",
+              "name": "Art",
+              "component": "Art",
+              "componentPath": [
+                "RenderErrorBoundary",
+                "TabBar",
+                "DawnSun",
+                "Art"
+              ],
+              "sourceFile": "src/shared/ui/glass-art/index.tsx:138",
+              "tag": "svg",
+              "kind": "component",
+              "rect": {
+                "x": 342,
+                "y": 1239,
+                "w": 40,
+                "h": 40
+              },
+              "styles": {}
+            },
+            {
+              "id": "n110",
+              "name": "button",
+              "component": "TabBar",
+              "componentPath": [
+                "DataRoutes2",
+                "RenderErrorBoundary",
+                "TabBar"
+              ],
+              "sourceFile": "src/shared/layouts/base-layout/BaseLayout.tsx:208",
+              "tag": "button",
+              "kind": "button",
+              "classes": "kk-pressable relative flex min-w-0 flex-1 flex-col items-center justify-center",
+              "rect": {
+                "x": 18,
+                "y": 1243,
+                "w": 89,
+                "h": 68
+              },
+              "styles": {
+                "fontFamily": "Inter",
+                "fontSize": "16px",
+                "fontWeight": "400",
+                "lineHeight": "24px",
+                "color": "#132f61",
+                "gap": "4px"
+              },
+              "children": [
+                {
+                  "id": "n108",
+                  "name": "DiscoveryTabIcon",
+                  "component": "DiscoveryTabIcon",
+                  "componentPath": [
+                    "DataRoutes2",
+                    "RenderErrorBoundary",
+                    "TabBar",
+                    "DiscoveryTabIcon"
+                  ],
+                  "sourceFile": "src/shared/layouts/base-layout/BaseLayout.tsx:26",
+                  "tag": "svg",
+                  "kind": "component",
+                  "rect": {
+                    "x": 49,
+                    "y": 1257,
+                    "w": 26,
+                    "h": 26
+                  },
+                  "styles": {}
+                },
+                {
+                  "id": "n109",
+                  "name": "Kashfiyot",
+                  "component": "TabBar",
+                  "componentPath": [
+                    "DataRoutes2",
+                    "RenderErrorBoundary",
+                    "TabBar"
+                  ],
+                  "sourceFile": "src/shared/layouts/base-layout/BaseLayout.tsx:208",
+                  "tag": "span",
+                  "kind": "text",
+                  "text": "Kashfiyot",
+                  "classes": "text-micro leading-none transition-colors duration-200 font-semibold text-accent-dark",
+                  "rect": {
+                    "x": 37,
+                    "y": 1287,
+                    "w": 51,
+                    "h": 11
+                  },
+                  "styles": {
+                    "fontFamily": "Inter",
+                    "fontSize": "11px",
+                    "fontWeight": "600",
+                    "lineHeight": "11px",
+                    "color": "#1d4f97"
+                  }
+                }
+              ]
+            },
+            {
+              "id": "n113",
+              "name": "button",
+              "component": "TabBar",
+              "componentPath": [
+                "DataRoutes2",
+                "RenderErrorBoundary",
+                "TabBar"
+              ],
+              "sourceFile": "src/shared/layouts/base-layout/BaseLayout.tsx:208",
+              "tag": "button",
+              "kind": "button",
+              "classes": "kk-pressable relative flex min-w-0 flex-1 flex-col items-center justify-center",
+              "rect": {
+                "x": 107,
+                "y": 1243,
+                "w": 89,
+                "h": 68
+              },
+              "styles": {
+                "fontFamily": "Inter",
+                "fontSize": "16px",
+                "fontWeight": "400",
+                "lineHeight": "24px",
+                "color": "#132f61",
+                "gap": "4px"
+              },
+              "children": [
+                {
+                  "id": "n111",
+                  "name": "CertificateTabIcon",
+                  "component": "CertificateTabIcon",
+                  "componentPath": [
+                    "DataRoutes2",
+                    "RenderErrorBoundary",
+                    "TabBar",
+                    "CertificateTabIcon"
+                  ],
+                  "sourceFile": "src/shared/layouts/base-layout/BaseLayout.tsx:33",
+                  "tag": "svg",
+                  "kind": "component",
+                  "rect": {
+                    "x": 138,
+                    "y": 1257,
+                    "w": 26,
+                    "h": 26
+                  },
+                  "styles": {}
+                },
+                {
+                  "id": "n112",
+                  "name": "Sertifikat",
+                  "component": "TabBar",
+                  "componentPath": [
+                    "DataRoutes2",
+                    "RenderErrorBoundary",
+                    "TabBar"
+                  ],
+                  "sourceFile": "src/shared/layouts/base-layout/BaseLayout.tsx:208",
+                  "tag": "span",
+                  "kind": "text",
+                  "text": "Sertifikat",
+                  "classes": "text-micro leading-none transition-colors duration-200 font-medium text-text-secondary",
+                  "rect": {
+                    "x": 127,
+                    "y": 1287,
+                    "w": 48,
+                    "h": 11
+                  },
+                  "styles": {
+                    "fontFamily": "Inter",
+                    "fontSize": "11px",
+                    "fontWeight": "500",
+                    "lineHeight": "11px",
+                    "color": "#132f61c2"
+                  }
+                }
+              ]
+            },
+            {
+              "id": "n116",
+              "name": "button",
+              "component": "TabBar",
+              "componentPath": [
+                "DataRoutes2",
+                "RenderErrorBoundary",
+                "TabBar"
+              ],
+              "sourceFile": "src/shared/layouts/base-layout/BaseLayout.tsx:208",
+              "tag": "button",
+              "kind": "button",
+              "classes": "kk-pressable relative flex min-w-0 flex-1 flex-col items-center justify-center",
+              "rect": {
+                "x": 195,
+                "y": 1243,
+                "w": 89,
+                "h": 68
+              },
+              "styles": {
+                "fontFamily": "Inter",
+                "fontSize": "16px",
+                "fontWeight": "400",
+                "lineHeight": "24px",
+                "color": "#132f61",
+                "gap": "4px"
+              },
+              "children": [
+                {
+                  "id": "n114",
+                  "name": "TeamTabIcon",
+                  "component": "TeamTabIcon",
+                  "componentPath": [
+                    "DataRoutes2",
+                    "RenderErrorBoundary",
+                    "TabBar",
+                    "TeamTabIcon"
+                  ],
+                  "sourceFile": "src/shared/layouts/base-layout/BaseLayout.tsx:39",
+                  "tag": "svg",
+                  "kind": "component",
+                  "rect": {
+                    "x": 226,
+                    "y": 1257,
+                    "w": 26,
+                    "h": 26
+                  },
+                  "styles": {}
+                },
+                {
+                  "id": "n115",
+                  "name": "Guruh",
+                  "component": "TabBar",
+                  "componentPath": [
+                    "DataRoutes2",
+                    "RenderErrorBoundary",
+                    "TabBar"
+                  ],
+                  "sourceFile": "src/shared/layouts/base-layout/BaseLayout.tsx:208",
+                  "tag": "span",
+                  "kind": "text",
+                  "text": "Guruh",
+                  "classes": "text-micro leading-none transition-colors duration-200 font-medium text-text-secondary",
+                  "rect": {
+                    "x": 223,
+                    "y": 1287,
+                    "w": 33,
+                    "h": 11
+                  },
+                  "styles": {
+                    "fontFamily": "Inter",
+                    "fontSize": "11px",
+                    "fontWeight": "500",
+                    "lineHeight": "11px",
+                    "color": "#132f61c2"
+                  }
+                }
+              ]
+            },
+            {
+              "id": "n119",
+              "name": "button",
+              "component": "TabBar",
+              "componentPath": [
+                "DataRoutes2",
+                "RenderErrorBoundary",
+                "TabBar"
+              ],
+              "sourceFile": "src/shared/layouts/base-layout/BaseLayout.tsx:208",
+              "tag": "button",
+              "kind": "button",
+              "classes": "kk-pressable relative flex min-w-0 flex-1 flex-col items-center justify-center",
+              "rect": {
+                "x": 284,
+                "y": 1243,
+                "w": 89,
+                "h": 68
+              },
+              "styles": {
+                "fontFamily": "Inter",
+                "fontSize": "16px",
+                "fontWeight": "400",
+                "lineHeight": "24px",
+                "color": "#132f61",
+                "gap": "4px"
+              },
+              "children": [
+                {
+                  "id": "n117",
+                  "name": "ProfileTabIcon",
+                  "component": "ProfileTabIcon",
+                  "componentPath": [
+                    "DataRoutes2",
+                    "RenderErrorBoundary",
+                    "TabBar",
+                    "ProfileTabIcon"
+                  ],
+                  "sourceFile": "src/shared/layouts/base-layout/BaseLayout.tsx:44",
+                  "tag": "svg",
+                  "kind": "component",
+                  "rect": {
+                    "x": 315,
+                    "y": 1257,
+                    "w": 26,
+                    "h": 26
+                  },
+                  "styles": {}
+                },
+                {
+                  "id": "n118",
+                  "name": "Profil",
+                  "component": "TabBar",
+                  "componentPath": [
+                    "DataRoutes2",
+                    "RenderErrorBoundary",
+                    "TabBar"
+                  ],
+                  "sourceFile": "src/shared/layouts/base-layout/BaseLayout.tsx:208",
+                  "tag": "span",
+                  "kind": "text",
+                  "text": "Profil",
+                  "classes": "text-micro leading-none transition-colors duration-200 font-medium text-text-secondary",
+                  "rect": {
+                    "x": 314,
+                    "y": 1287,
+                    "w": 28,
+                    "h": 11
+                  },
+                  "styles": {
+                    "fontFamily": "Inter",
+                    "fontSize": "11px",
+                    "fontWeight": "500",
+                    "lineHeight": "11px",
+                    "color": "#132f61c2"
+                  }
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,4232 @@
+{
+  "version": 1,
+  "screenId": "sub-m-welcome",
+  "width": 390,
+  "height": 3446,
+  "capturedAt": "2026-12-18 06:28",
+  "nodeCount": 157,
+  "nodes": [
+    {
+      "id": "n9",
+      "name": "SpaceBackdrop",
+      "component": "SpaceBackdrop",
+      "componentPath": [
+        "SpaceBackdrop"
+      ],
+      "sourceFile": "src/app/providers/index.tsx:24",
+      "tag": "div",
+      "kind": "component",
+      "classes": "kk-space",
+      "rect": {
+        "x": 0,
+        "y": 0,
+        "w": 390,
+        "h": 3446
+      },
+      "styles": {},
+      "children": [
+        {
+          "id": "n1",
+          "name": "Planet",
+          "component": "Planet",
+          "componentPath": [
+            "SpaceBackdrop",
+            "Planet"
+          ],
+          "sourceFile": "src/shared/ui/space-backdrop/index.tsx:140",
+          "tag": "svg",
+          "kind": "component",
+          "rect": {
+            "x": 269,
+            "y": 345,
+            "w": 148,
+            "h": 148
+          },
+          "styles": {}
+        },
+        {
+          "id": "n2",
+          "name": "Planet",
+          "component": "Planet",
+          "componentPath": [
+            "SpaceBackdrop",
+            "Planet"
+          ],
+          "sourceFile": "src/shared/ui/space-backdrop/index.tsx:140",
+          "tag": "svg",
+          "kind": "component",
+          "rect": {
+            "x": -39,
+            "y": 896,
+            "w": 125,
+            "h": 125
+          },
+          "styles": {}
+        },
+        {
+          "id": "n3",
+          "name": "Planet",
+          "component": "Planet",
+          "componentPath": [
+            "SpaceBackdrop",
+            "Planet"
+          ],
+          "sourceFile": "src/shared/ui/space-backdrop/index.tsx:140",
+          "tag": "svg",
+          "kind": "component",
+          "rect": {
+            "x": 261,
+            "y": 1206,
+            "w": 35,
+            "h": 35
+          },
+          "styles": {}
+        },
+        {
+          "id": "n4",
+          "name": "Planet",
+          "component": "Planet",
+          "componentPath": [
+            "SpaceBackdrop",
+            "Planet"
+          ],
+          "sourceFile": "src/shared/ui/space-backdrop/index.tsx:140",
+          "tag": "svg",
+          "kind": "component",
+          "rect": {
+            "x": 156,
+            "y": 1551,
+            "w": 55,
+            "h": 55
+          },
+          "styles": {}
+        },
+        {
+          "id": "n5",
+          "name": "Planet",
+          "component": "Planet",
+          "componentPath": [
+            "SpaceBackdrop",
+            "Planet"
+          ],
+          "sourceFile": "src/shared/ui/space-backdrop/index.tsx:140",
+          "tag": "svg",
+          "kind": "component",
+          "rect": {
+            "x": 293,
+            "y": 1861,
+            "w": 140,
+            "h": 140
+          },
+          "styles": {}
+        },
+        {
+          "id": "n6",
+          "name": "Planet",
+          "component": "Planet",
+          "componentPath": [
+            "SpaceBackdrop",
+            "Planet"
+          ],
+          "sourceFile": "src/shared/ui/space-backdrop/index.tsx:140",
+          "tag": "svg",
+          "kind": "component",
+          "rect": {
+            "x": 78,
+            "y": 2274,
+            "w": 43,
+            "h": 43
+          },
+          "styles": {}
+        },
+        {
+          "id": "n7",
+          "name": "Planet",
+          "component": "Planet",
+          "componentPath": [
+            "SpaceBackdrop",
+            "Planet"
+          ],
+          "sourceFile": "src/shared/ui/space-backdrop/index.tsx:140",
+          "tag": "svg",
+          "kind": "component",
+          "rect": {
+            "x": -35,
+            "y": 2585,
+            "w": 133,
+            "h": 133
+          },
+          "styles": {}
+        },
+        {
+          "id": "n8",
+          "name": "Planet",
+          "component": "Planet",
+          "componentPath": [
+            "SpaceBackdrop",
+            "Planet"
+          ],
+          "sourceFile": "src/shared/ui/space-backdrop/index.tsx:140",
+          "tag": "svg",
+          "kind": "component",
+          "rect": {
+            "x": 269,
+            "y": 2998,
+            "w": 59,
+            "h": 59
+          },
+          "styles": {}
+        }
+      ]
+    },
+    {
+      "id": "n157",
+      "name": "RenderErrorBoundary",
+      "component": "RenderErrorBoundary",
+      "componentPath": [
+        "DataRoutes2",
+        "RenderErrorBoundary"
+      ],
+      "sourceFile": "src/app/App.tsx:8",
+      "tag": "div",
+      "kind": "component",
+      "classes": "min-h-screen",
+      "rect": {
+        "x": 0,
+        "y": 0,
+        "w": 390,
+        "h": 3446
+      },
+      "styles": {},
+      "children": [
+        {
+          "id": "n136",
+          "name": "ClubWelcome",
+          "component": "ClubWelcome",
+          "componentPath": [
+            "DataRoutes2",
+            "RenderErrorBoundary",
+            "Home",
+            "ClubWelcome"
+          ],
+          "sourceFile": "src/pages/home/ui/Home.tsx:97",
+          "tag": "main",
+          "kind": "component",
+          "classes": "kk-page",
+          "rect": {
+            "x": 0,
+            "y": 0,
+            "w": 390,
+            "h": 3446
+          },
+          "styles": {
+            "padding": "0px 16px 104px 16px"
+          },
+          "children": [
+            {
+              "id": "n13",
+              "name": "AppHeader",
+              "component": "AppHeader",
+              "componentPath": [
+                "RenderErrorBoundary",
+                "Home",
+                "ClubWelcome",
+                "AppHeader"
+              ],
+              "sourceFile": "src/pages/home/ui/ClubWelcome.tsx:201",
+              "tag": "header",
+              "kind": "component",
+              "classes": "grid grid-cols-[1fr_auto_1fr] items-start gap-2 pt-1 pb-1",
+              "rect": {
+                "x": 16,
+                "y": 0,
+                "w": 358,
+                "h": 92
+              },
+              "styles": {
+                "padding": "4px 0px",
+                "gap": "8px"
+              },
+              "children": [
+                {
+                  "id": "n10",
+                  "name": "ArtIcon",
+                  "component": "ArtIcon",
+                  "componentPath": [
+                    "Home",
+                    "ClubWelcome",
+                    "AppHeader",
+                    "ArtIcon"
+                  ],
+                  "sourceFile": "src/shared/ui/app-header/index.tsx:76",
+                  "tag": "img",
+                  "kind": "component",
+                  "classes": "block shrink-0",
+                  "rect": {
+                    "x": 176,
+                    "y": 4,
+                    "w": 38,
+                    "h": 38
+                  },
+                  "styles": {}
+                },
+                {
+                  "id": "n11",
+                  "name": "Kashfiyotchim Klubi",
+                  "component": "AppHeader",
+                  "componentPath": [
+                    "RenderErrorBoundary",
+                    "Home",
+                    "ClubWelcome",
+                    "AppHeader"
+                  ],
+                  "sourceFile": "src/pages/home/ui/ClubWelcome.tsx:201",
+                  "tag": "p",
+                  "kind": "text",
+                  "text": "Kashfiyotchim Klubi",
+                  "classes": "kk-title-gradient mt-0.5 text-title",
+                  "rect": {
+                    "x": 96,
+                    "y": 44,
+                    "w": 197,
+                    "h": 25
+                  },
+                  "styles": {
+                    "fontFamily": "Inter",
+                    "fontSize": "22px",
+                    "fontWeight": "600",
+                    "lineHeight": "25px",
+                    "color": "#1d4f97"
+                  }
+                },
+                {
+                  "id": "n12",
+                  "name": "Kichik qadamlar — katta natijalar",
+                  "component": "AppHeader",
+                  "componentPath": [
+                    "RenderErrorBoundary",
+                    "Home",
+                    "ClubWelcome",
+                    "AppHeader"
+                  ],
+                  "sourceFile": "src/pages/home/ui/ClubWelcome.tsx:201",
+                  "tag": "p",
+                  "kind": "text",
+                  "text": "Kichik qadamlar — katta natijalar",
+                  "classes": "mt-0.5 text-caption font-normal text-text",
+                  "rect": {
+                    "x": 95,
+                    "y": 71,
+                    "w": 201,
+                    "h": 17
+                  },
+                  "styles": {
+                    "fontFamily": "Inter",
+                    "fontSize": "13px",
+                    "fontWeight": "400",
+                    "lineHeight": "17px",
+                    "color": "#132f61"
+                  }
+                }
+              ]
+            },
+            {
+              "id": "n28",
+              "name": "section",
+              "component": "ClubWelcome",
+              "componentPath": [
+                "DataRoutes2",
+                "RenderErrorBoundary",
+                "Home",
+                "ClubWelcome"
+              ],
+              "sourceFile": "src/pages/home/ui/Home.tsx:97",
+              "tag": "section",
+              "kind": "section",
+              "classes": "kk-card kk-enter relative mt-2.5 overflow-hidden px-4 pb-4 pt-4",
+              "rect": {
+                "x": 16,
+                "y": 102,
+                "w": 358,
+                "h": 680
+              },
+              "styles": {
+                "background": "#ffffff57",
+                "borderRadius": "24px",
+                "padding": "16px",
+                "border": "1px solid #ffffffd9"
+              },
+              "children": [
+                {
+                  "id": "n15",
+                  "name": "1,5–6 yosh · onalar va bolalar klubi",
+                  "component": "ClubWelcome",
+                  "componentPath": [
+                    "DataRoutes2",
+                    "RenderErrorBoundary",
+                    "Home",
+                    "ClubWelcome"
+                  ],
+                  "sourceFile": "src/pages/home/ui/Home.tsx:97",
+                  "tag": "p",
+                  "kind": "container",
+                  "text": "1,5–6 yosh · onalar va bolalar klubi",
+                  "classes": "flex items-center gap-1.5 text-[0.6875rem] font-bold uppercase tracking-[0.08em] text-success",
+                  "rect": {
+                    "x": 33,
+                    "y": 119,
+                    "w": 324,
+                    "h": 17
+                  },
+                  "styles": {
+                    "fontFamily": "Inter",
+                    "fontSize": "11px",
+                    "fontWeight": "700",
+                    "lineHeight": "17px",
+                    "color": "#218653",
+                    "gap": "6px"
+                  },
+                  "children": [
+                    {
+                      "id": "n14",
+                      "name": "span",
+                      "component": "ClubWelcome",
+                      "componentPath": [
+                        "DataRoutes2",
+                        "RenderErrorBoundary",
+                        "Home",
+                        "ClubWelcome"
+                      ],
+                      "sourceFile": "src/pages/home/ui/Home.tsx:97",
+                      "tag": "span",
+                      "kind": "section",
+                      "classes": "h-1.5 w-1.5 rounded-full bg-success",
+                      "rect": {
+                        "x": 33,
+                        "y": 124,
+                        "w": 6,
+                        "h": 6
+                      },
+                      "styles": {
+                        "background": "#218653",
+                        "borderRadius": "33554400px"
+                      }
+                    }
+                  ]
+                },
+                {
+                  "id": "n17",
+                  "name": "Kuniga — ekran o‘rniga jonli o‘yinlar.",
+                  "component": "ClubWelcome",
+                  "componentPath": [
+                    "DataRoutes2",
+                    "RenderErrorBoundary",
+                    "Home",
+                    "ClubWelcome"
+                  ],
+                  "sourceFile": "src/pages/home/ui/Home.tsx:97",
+                  "tag": "h1",
+                  "kind": "container",
+                  "text": "Kuniga — ekran o‘rniga jonli o‘yinlar.",
+                  "classes": "mt-2.5 text-[2rem] font-semibold leading-[1.08] tracking-[-0.025em] text-text",
+                  "rect": {
+                    "x": 33,
+                    "y": 146,
+                    "w": 324,
+                    "h": 104
+                  },
+                  "styles": {
+                    "fontFamily": "Fraunces",
+                    "fontSize": "32px",
+                    "fontWeight": "600",
+                    "lineHeight": "35px",
+                    "color": "#132f61"
+                  },
+                  "children": [
+                    {
+                      "id": "n16",
+                      "name": "15 daqiqa",
+                      "component": "ClubWelcome",
+                      "componentPath": [
+                        "DataRoutes2",
+                        "RenderErrorBoundary",
+                        "Home",
+                        "ClubWelcome"
+                      ],
+                      "sourceFile": "src/pages/home/ui/Home.tsx:97",
+                      "tag": "span",
+                      "kind": "text",
+                      "text": "15 daqiqa",
+                      "classes": "shadow-[inset_0_-0.22em_0_rgba(246,182,47,0.48)]",
+                      "rect": {
+                        "x": 145,
+                        "y": 143,
+                        "w": 136,
+                        "h": 39
+                      },
+                      "styles": {
+                        "fontFamily": "Fraunces",
+                        "fontSize": "32px",
+                        "fontWeight": "600",
+                        "lineHeight": "35px",
+                        "color": "#132f61"
+                      }
+                    }
+                  ]
+                },
+                {
+                  "id": "n18",
+                  "name": "Har kuni farzandingiz bilan bitta qisqa mash",
+                  "component": "ClubWelcome",
+                  "componentPath": [
+                    "DataRoutes2",
+                    "RenderErrorBoundary",
+                    "Home",
+                    "ClubWelcome"
+                  ],
+                  "sourceFile": "src/pages/home/ui/Home.tsx:97",
+                  "tag": "p",
+                  "kind": "text",
+                  "text": "Har kuni farzandingiz bilan bitta qisqa mash",
+                  "classes": "mt-2.5 text-body font-normal leading-snug text-text-secondary",
+                  "rect": {
+                    "x": 33,
+                    "y": 259,
+                    "w": 324,
+                    "h": 83
+                  },
+                  "styles": {
+                    "fontFamily": "Inter",
+                    "fontSize": "15px",
+                    "fontWeight": "400",
+                    "lineHeight": "21px",
+                    "color": "#132f61c2"
+                  }
+                },
+                {
+                  "id": "n19",
+                  "name": "img",
+                  "component": "ClubWelcome",
+                  "componentPath": [
+                    "DataRoutes2",
+                    "RenderErrorBoundary",
+                    "Home",
+                    "ClubWelcome"
+                  ],
+                  "sourceFile": "src/pages/home/ui/Home.tsx:97",
+                  "tag": "img",
+                  "kind": "image",
+                  "classes": "block aspect-[4/3] w-full object-cover",
+                  "rect": {
+                    "x": 33,
+                    "y": 356,
+                    "w": 324,
+                    "h": 243
+                  },
+                  "styles": {}
+                },
+                {
+                  "id": "n20",
+                  "name": "Check",
+                  "component": "Check",
+                  "componentPath": [
+                    "RenderErrorBoundary",
+                    "Home",
+                    "ClubWelcome",
+                    "Check"
+                  ],
+                  "sourceFile": "src/pages/home/ui/ClubWelcome.tsx:252",
+                  "tag": "svg",
+                  "kind": "component",
+                  "rect": {
+                    "x": 33,
+                    "y": 614,
+                    "w": 15,
+                    "h": 15
+                  },
+                  "styles": {}
+                },
+                {
+                  "id": "n21",
+                  "name": "Check",
+                  "component": "Check",
+                  "componentPath": [
+                    "RenderErrorBoundary",
+                    "Home",
+                    "ClubWelcome",
+                    "Check"
+                  ],
+                  "sourceFile": "src/pages/home/ui/ClubWelcome.tsx:252",
+                  "tag": "svg",
+                  "kind": "component",
+                  "rect": {
+                    "x": 33,
+                    "y": 636,
+                    "w": 15,
+                    "h": 15
+                  },
+                  "styles": {}
+                },
+                {
+                  "id": "n22",
+                  "name": "Check",
+                  "component": "Check",
+                  "componentPath": [
+                    "RenderErrorBoundary",
+                    "Home",
+                    "ClubWelcome",
+                    "Check"
+                  ],
+                  "sourceFile": "src/pages/home/ui/ClubWelcome.tsx:252",
+                  "tag": "svg",
+                  "kind": "component",
+                  "rect": {
+                    "x": 33,
+                    "y": 659,
+                    "w": 15,
+                    "h": 15
+                  },
+                  "styles": {}
+                },
+                {
+                  "id": "n27",
+                  "name": "PrimaryJoin",
+                  "component": "PrimaryJoin",
+                  "componentPath": [
+                    "RenderErrorBoundary",
+                    "Home",
+                    "ClubWelcome",
+                    "PrimaryJoin"
+                  ],
+                  "sourceFile": "src/pages/home/ui/ClubWelcome.tsx:262",
+                  "tag": "div",
+                  "kind": "component",
+                  "classes": "mt-4",
+                  "rect": {
+                    "x": 33,
+                    "y": 691,
+                    "w": 324,
+                    "h": 74
+                  },
+                  "styles": {},
+                  "children": [
+                    {
+                      "id": "n25",
+                      "name": "button",
+                      "component": "PrimaryJoin",
+                      "componentPath": [
+                        "RenderErrorBoundary",
+                        "Home",
+                        "ClubWelcome",
+                        "PrimaryJoin"
+                      ],
+                      "sourceFile": "src/pages/home/ui/ClubWelcome.tsx:262",
+                      "tag": "button",
+                      "kind": "button",
+                      "classes": "kk-pressable relative flex w-full items-center justify-center gap-2 overflow-hidden",
+                      "rect": {
+                        "x": 33,
+                        "y": 691,
+                        "w": 324,
+                        "h": 52
+                      },
+                      "styles": {
+                        "fontFamily": "Inter",
+                        "fontSize": "16px",
+                        "fontWeight": "700",
+                        "lineHeight": "24px",
+                        "color": "#ffffff",
+                        "borderRadius": "33554400px",
+                        "padding": "14px 0px",
+                        "gap": "8px"
+                      },
+                      "children": [
+                        {
+                          "id": "n23",
+                          "name": "Klubga qo‘shilish",
+                          "component": "PrimaryJoin",
+                          "componentPath": [
+                            "RenderErrorBoundary",
+                            "Home",
+                            "ClubWelcome",
+                            "PrimaryJoin"
+                          ],
+                          "sourceFile": "src/pages/home/ui/ClubWelcome.tsx:262",
+                          "tag": "span",
+                          "kind": "text",
+                          "text": "Klubga qo‘shilish",
+                          "classes": "relative",
+                          "rect": {
+                            "x": 116,
+                            "y": 705,
+                            "w": 132,
+                            "h": 24
+                          },
+                          "styles": {
+                            "fontFamily": "Inter",
+                            "fontSize": "16px",
+                            "fontWeight": "700",
+                            "lineHeight": "24px",
+                            "color": "#ffffff"
+                          }
+                        },
+                        {
+                          "id": "n24",
+                          "name": "ArrowRight",
+                          "component": "ArrowRight",
+                          "componentPath": [
+                            "Home",
+                            "ClubWelcome",
+                            "PrimaryJoin",
+                            "ArrowRight"
+                          ],
+                          "sourceFile": "src/pages/home/ui/ClubWelcome.tsx:465",
+                          "tag": "svg",
+                          "kind": "component",
+                          "rect": {
+                            "x": 256,
+                            "y": 708,
+                            "w": 18,
+                            "h": 18
+                          },
+                          "styles": {}
+                        }
+                      ]
+                    },
+                    {
+                      "id": "n26",
+                      "name": "Muddatni Raqamli Dokon do‘konida tanlaysiz ·",
+                      "component": "PrimaryJoin",
+                      "componentPath": [
+                        "RenderErrorBoundary",
+                        "Home",
+                        "ClubWelcome",
+                        "PrimaryJoin"
+                      ],
+                      "sourceFile": "src/pages/home/ui/ClubWelcome.tsx:262",
+                      "tag": "p",
+                      "kind": "text",
+                      "text": "Muddatni Raqamli Dokon do‘konida tanlaysiz ·",
+                      "classes": "mt-2 text-center text-micro font-medium text-text-secondary",
+                      "rect": {
+                        "x": 33,
+                        "y": 751,
+                        "w": 324,
+                        "h": 14
+                      },
+                      "styles": {
+                        "fontFamily": "Inter",
+                        "fontSize": "11px",
+                        "fontWeight": "500",
+                        "lineHeight": "14px",
+                        "color": "#132f61c2"
+                      }
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "n38",
+              "name": "section",
+              "component": "ClubWelcome",
+              "componentPath": [
+                "DataRoutes2",
+                "RenderErrorBoundary",
+                "Home",
+                "ClubWelcome"
+              ],
+              "sourceFile": "src/pages/home/ui/Home.tsx:97",
+              "tag": "section",
+              "kind": "section",
+              "classes": "kk-enter mt-2.5 grid grid-cols-3 gap-2",
+              "rect": {
+                "x": 16,
+                "y": 792,
+                "w": 358,
+                "h": 80
+              },
+              "styles": {
+                "gap": "8px"
+              },
+              "children": [
+                {
+                  "id": "n31",
+                  "name": "div",
+                  "component": "ClubWelcome",
+                  "componentPath": [
+                    "DataRoutes2",
+                    "RenderErrorBoundary",
+                    "Home",
+                    "ClubWelcome"
+                  ],
+                  "sourceFile": "src/pages/home/ui/Home.tsx:97",
+                  "tag": "div",
+                  "kind": "section",
+                  "classes": "kk-card flex flex-col items-center px-2 py-3 text-center",
+                  "rect": {
+                    "x": 16,
+                    "y": 792,
+                    "w": 114,
+                    "h": 80
+                  },
+                  "styles": {
+                    "background": "#ffffff57",
+                    "borderRadius": "24px",
+                    "padding": "12px 8px",
+                    "border": "1px solid #ffffffd9"
+                  },
+                  "children": [
+                    {
+                      "id": "n29",
+                      "name": "15",
+                      "component": "ClubWelcome",
+                      "componentPath": [
+                        "DataRoutes2",
+                        "RenderErrorBoundary",
+                        "Home",
+                        "ClubWelcome"
+                      ],
+                      "sourceFile": "src/pages/home/ui/Home.tsx:97",
+                      "tag": "span",
+                      "kind": "text",
+                      "text": "15",
+                      "classes": "text-[1.375rem] font-semibold leading-none text-text",
+                      "rect": {
+                        "x": 61,
+                        "y": 805,
+                        "w": 23,
+                        "h": 22
+                      },
+                      "styles": {
+                        "fontFamily": "Fraunces",
+                        "fontSize": "22px",
+                        "fontWeight": "600",
+                        "lineHeight": "22px",
+                        "color": "#132f61"
+                      }
+                    },
+                    {
+                      "id": "n30",
+                      "name": "daqiqa kuniga",
+                      "component": "ClubWelcome",
+                      "componentPath": [
+                        "DataRoutes2",
+                        "RenderErrorBoundary",
+                        "Home",
+                        "ClubWelcome"
+                      ],
+                      "sourceFile": "src/pages/home/ui/Home.tsx:97",
+                      "tag": "span",
+                      "kind": "text",
+                      "text": "daqiqa kuniga",
+                      "classes": "mt-1 text-micro font-medium leading-tight text-text-secondary",
+                      "rect": {
+                        "x": 36,
+                        "y": 831,
+                        "w": 75,
+                        "h": 14
+                      },
+                      "styles": {
+                        "fontFamily": "Inter",
+                        "fontSize": "11px",
+                        "fontWeight": "500",
+                        "lineHeight": "14px",
+                        "color": "#132f61c2"
+                      }
+                    }
+                  ]
+                },
+                {
+                  "id": "n34",
+                  "name": "div",
+                  "component": "ClubWelcome",
+                  "componentPath": [
+                    "DataRoutes2",
+                    "RenderErrorBoundary",
+                    "Home",
+                    "ClubWelcome"
+                  ],
+                  "sourceFile": "src/pages/home/ui/Home.tsx:97",
+                  "tag": "div",
+                  "kind": "section",
+                  "classes": "kk-card flex flex-col items-center px-2 py-3 text-center",
+                  "rect": {
+                    "x": 138,
+                    "y": 792,
+                    "w": 114,
+                    "h": 80
+                  },
+                  "styles": {
+                    "background": "#ffffff57",
+                    "borderRadius": "24px",
+                    "padding": "12px 8px",
+                    "border": "1px solid #ffffffd9"
+                  },
+                  "children": [
+                    {
+                      "id": "n32",
+                      "name": "12",
+                      "component": "ClubWelcome",
+                      "componentPath": [
+                        "DataRoutes2",
+                        "RenderErrorBoundary",
+                        "Home",
+                        "ClubWelcome"
+                      ],
+                      "sourceFile": "src/pages/home/ui/Home.tsx:97",
+                      "tag": "span",
+                      "kind": "text",
+                      "text": "12",
+                      "classes": "text-[1.375rem] font-semibold leading-none text-text",
+                      "rect": {
+                        "x": 183,
+                        "y": 805,
+                        "w": 24,
+                        "h": 22
+                      },
+                      "styles": {
+                        "fontFamily": "Fraunces",
+                        "fontSize": "22px",
+                        "fontWeight": "600",
+                        "lineHeight": "22px",
+                        "color": "#132f61"
+                      }
+                    },
+                    {
+                      "id": "n33",
+                      "name": "oy, 12 mavzu",
+                      "component": "ClubWelcome",
+                      "componentPath": [
+                        "DataRoutes2",
+                        "RenderErrorBoundary",
+                        "Home",
+                        "ClubWelcome"
+                      ],
+                      "sourceFile": "src/pages/home/ui/Home.tsx:97",
+                      "tag": "span",
+                      "kind": "text",
+                      "text": "oy, 12 mavzu",
+                      "classes": "mt-1 text-micro font-medium leading-tight text-text-secondary",
+                      "rect": {
+                        "x": 161,
+                        "y": 831,
+                        "w": 68,
+                        "h": 14
+                      },
+                      "styles": {
+                        "fontFamily": "Inter",
+                        "fontSize": "11px",
+                        "fontWeight": "500",
+                        "lineHeight": "14px",
+                        "color": "#132f61c2"
+                      }
+                    }
+                  ]
+                },
+                {
+                  "id": "n37",
+                  "name": "div",
+                  "component": "ClubWelcome",
+                  "componentPath": [
+                    "DataRoutes2",
+                    "RenderErrorBoundary",
+                    "Home",
+                    "ClubWelcome"
+                  ],
+                  "sourceFile": "src/pages/home/ui/Home.tsx:97",
+                  "tag": "div",
+                  "kind": "section",
+                  "classes": "kk-card flex flex-col items-center px-2 py-3 text-center",
+                  "rect": {
+                    "x": 260,
+                    "y": 792,
+                    "w": 114,
+                    "h": 80
+                  },
+                  "styles": {
+                    "background": "#ffffff57",
+                    "borderRadius": "24px",
+                    "padding": "12px 8px",
+                    "border": "1px solid #ffffffd9"
+                  },
+                  "children": [
+                    {
+                      "id": "n35",
+                      "name": "1",
+                      "component": "ClubWelcome",
+                      "componentPath": [
+                        "DataRoutes2",
+                        "RenderErrorBoundary",
+                        "Home",
+                        "ClubWelcome"
+                      ],
+                      "sourceFile": "src/pages/home/ui/Home.tsx:97",
+                      "tag": "span",
+                      "kind": "text",
+                      "text": "1",
+                      "classes": "text-[1.375rem] font-semibold leading-none text-text",
+                      "rect": {
+                        "x": 312,
+                        "y": 805,
+                        "w": 10,
+                        "h": 22
+                      },
+                      "styles": {
+                        "fontFamily": "Fraunces",
+                        "fontSize": "22px",
+                        "fontWeight": "600",
+                        "lineHeight": "22px",
+                        "color": "#132f61"
+                      }
+                    },
+                    {
+                      "id": "n36",
+                      "name": "a’zolik — barcha bolalarga",
+                      "component": "ClubWelcome",
+                      "componentPath": [
+                        "DataRoutes2",
+                        "RenderErrorBoundary",
+                        "Home",
+                        "ClubWelcome"
+                      ],
+                      "sourceFile": "src/pages/home/ui/Home.tsx:97",
+                      "tag": "span",
+                      "kind": "text",
+                      "text": "a’zolik — barcha bolalarga",
+                      "classes": "mt-1 text-micro font-medium leading-tight text-text-secondary",
+                      "rect": {
+                        "x": 269,
+                        "y": 831,
+                        "w": 96,
+                        "h": 28
+                      },
+                      "styles": {
+                        "fontFamily": "Inter",
+                        "fontSize": "11px",
+                        "fontWeight": "500",
+                        "lineHeight": "14px",
+                        "color": "#132f61c2"
+                      }
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "n69",
+              "name": "RealResults",
+              "component": "RealResults",
+              "componentPath": [
+                "RenderErrorBoundary",
+                "Home",
+                "ClubWelcome",
+                "RealResults"
+              ],
+              "sourceFile": "src/pages/home/ui/ClubWelcome.tsx:285",
+              "tag": "section",
+              "kind": "component",
+              "classes": "kk-card kk-enter mt-2.5 py-4",
+              "rect": {
+                "x": 16,
+                "y": 882,
+                "w": 358,
+                "h": 353
+              },
+              "styles": {
+                "background": "#ffffff57",
+                "borderRadius": "24px",
+                "padding": "16px 0px",
+                "border": "1px solid #ffffffd9"
+              },
+              "children": [
+                {
+                  "id": "n39",
+                  "name": "Real natijalar · a’zolar ruxsati bilan",
+                  "component": "RealResults",
+                  "componentPath": [
+                    "RenderErrorBoundary",
+                    "Home",
+                    "ClubWelcome",
+                    "RealResults"
+                  ],
+                  "sourceFile": "src/pages/home/ui/ClubWelcome.tsx:285",
+                  "tag": "p",
+                  "kind": "text",
+                  "text": "Real natijalar · a’zolar ruxsati bilan",
+                  "classes": "px-4 text-[0.6875rem] font-bold uppercase tracking-[0.08em] text-activity",
+                  "rect": {
+                    "x": 17,
+                    "y": 899,
+                    "w": 356,
+                    "h": 17
+                  },
+                  "styles": {
+                    "fontFamily": "Inter",
+                    "fontSize": "11px",
+                    "fontWeight": "700",
+                    "lineHeight": "17px",
+                    "color": "#f47c20",
+                    "padding": "0px 16px"
+                  }
+                },
+                {
+                  "id": "n40",
+                  "name": "«Klubga to‘langan pul o‘zini 100 barobar oql",
+                  "component": "RealResults",
+                  "componentPath": [
+                    "RenderErrorBoundary",
+                    "Home",
+                    "ClubWelcome",
+                    "RealResults"
+                  ],
+                  "sourceFile": "src/pages/home/ui/ClubWelcome.tsx:285",
+                  "tag": "h2",
+                  "kind": "text",
+                  "text": "«Klubga to‘langan pul o‘zini 100 barobar oql",
+                  "classes": "mt-1 px-4 text-[1.5rem] font-semibold leading-tight text-text",
+                  "rect": {
+                    "x": 17,
+                    "y": 919,
+                    "w": 356,
+                    "h": 60
+                  },
+                  "styles": {
+                    "fontFamily": "Fraunces",
+                    "fontSize": "24px",
+                    "fontWeight": "600",
+                    "lineHeight": "30px",
+                    "color": "#132f61",
+                    "padding": "0px 16px"
+                  }
+                },
+                {
+                  "id": "n41",
+                  "name": "Gadjetdan uzoq",
+                  "component": "RealResults",
+                  "componentPath": [
+                    "RenderErrorBoundary",
+                    "Home",
+                    "ClubWelcome",
+                    "RealResults"
+                  ],
+                  "sourceFile": "src/pages/home/ui/ClubWelcome.tsx:285",
+                  "tag": "span",
+                  "kind": "text",
+                  "text": "Gadjetdan uzoq",
+                  "classes": "text-micro font-bold text-activity",
+                  "rect": {
+                    "x": 49,
+                    "y": 1007,
+                    "w": 234,
+                    "h": 14
+                  },
+                  "styles": {
+                    "fontFamily": "Inter",
+                    "fontSize": "11px",
+                    "fontWeight": "700",
+                    "lineHeight": "14px",
+                    "color": "#f47c20"
+                  }
+                },
+                {
+                  "id": "n42",
+                  "name": "Telefon emas, qog‘oz-qalam talashyapti",
+                  "component": "RealResults",
+                  "componentPath": [
+                    "RenderErrorBoundary",
+                    "Home",
+                    "ClubWelcome",
+                    "RealResults"
+                  ],
+                  "sourceFile": "src/pages/home/ui/ClubWelcome.tsx:285",
+                  "tag": "p",
+                  "kind": "text",
+                  "text": "Telefon emas, qog‘oz-qalam talashyapti",
+                  "classes": "mt-1 text-body font-bold leading-snug text-text",
+                  "rect": {
+                    "x": 49,
+                    "y": 1025,
+                    "w": 234,
+                    "h": 41
+                  },
+                  "styles": {
+                    "fontFamily": "Inter",
+                    "fontSize": "15px",
+                    "fontWeight": "700",
+                    "lineHeight": "21px",
+                    "color": "#132f61"
+                  }
+                },
+                {
+                  "id": "n43",
+                  "name": "«Ilgari “bugun nima ko‘ramiz?” deyishsa, end",
+                  "component": "RealResults",
+                  "componentPath": [
+                    "RenderErrorBoundary",
+                    "Home",
+                    "ClubWelcome",
+                    "RealResults"
+                  ],
+                  "sourceFile": "src/pages/home/ui/ClubWelcome.tsx:285",
+                  "tag": "p",
+                  "kind": "text",
+                  "text": "«Ilgari “bugun nima ko‘ramiz?” deyishsa, end",
+                  "classes": "mt-1.5 flex-1 text-caption font-normal leading-snug text-text-secondary",
+                  "rect": {
+                    "x": 49,
+                    "y": 1072,
+                    "w": 234,
+                    "h": 72
+                  },
+                  "styles": {
+                    "fontFamily": "Inter",
+                    "fontSize": "13px",
+                    "fontWeight": "400",
+                    "lineHeight": "18px",
+                    "color": "#132f61c2"
+                  }
+                },
+                {
+                  "id": "n45",
+                  "name": "MemberAvatar",
+                  "component": "MemberAvatar",
+                  "componentPath": [
+                    "Home",
+                    "ClubWelcome",
+                    "RealResults",
+                    "MemberAvatar"
+                  ],
+                  "sourceFile": "src/pages/home/ui/ClubWelcome.tsx:503",
+                  "tag": "span",
+                  "kind": "component",
+                  "classes": "block shrink-0 rounded-full",
+                  "rect": {
+                    "x": 49,
+                    "y": 1167,
+                    "w": 30,
+                    "h": 30
+                  },
+                  "styles": {
+                    "borderRadius": "33554400px"
+                  },
+                  "children": [
+                    {
+                      "id": "n44",
+                      "name": "IF",
+                      "component": "MemberAvatar",
+                      "componentPath": [
+                        "Home",
+                        "ClubWelcome",
+                        "RealResults",
+                        "MemberAvatar"
+                      ],
+                      "sourceFile": "src/pages/home/ui/ClubWelcome.tsx:503",
+                      "tag": "span",
+                      "kind": "text",
+                      "text": "IF",
+                      "classes": "flex h-full w-full items-center justify-center rounded-full font-semibold",
+                      "rect": {
+                        "x": 49,
+                        "y": 1167,
+                        "w": 30,
+                        "h": 30
+                      },
+                      "styles": {
+                        "fontFamily": "Inter",
+                        "fontSize": "11px",
+                        "fontWeight": "600",
+                        "lineHeight": "17px",
+                        "color": "#855c00",
+                        "background": "#fdf1cf",
+                        "borderRadius": "33554400px"
+                      }
+                    }
+                  ]
+                },
+                {
+                  "id": "n46",
+                  "name": "Ikki farzand onasi",
+                  "component": "RealResults",
+                  "componentPath": [
+                    "RenderErrorBoundary",
+                    "Home",
+                    "ClubWelcome",
+                    "RealResults"
+                  ],
+                  "sourceFile": "src/pages/home/ui/ClubWelcome.tsx:285",
+                  "tag": "p",
+                  "kind": "text",
+                  "text": "Ikki farzand onasi",
+                  "classes": "truncate text-caption font-semibold text-text",
+                  "rect": {
+                    "x": 89,
+                    "y": 1167,
+                    "w": 111,
+                    "h": 17
+                  },
+                  "styles": {
+                    "fontFamily": "Inter",
+                    "fontSize": "13px",
+                    "fontWeight": "600",
+                    "lineHeight": "17px",
+                    "color": "#132f61"
+                  }
+                },
+                {
+                  "id": "n47",
+                  "name": "2 oylik a’zo",
+                  "component": "RealResults",
+                  "componentPath": [
+                    "RenderErrorBoundary",
+                    "Home",
+                    "ClubWelcome",
+                    "RealResults"
+                  ],
+                  "sourceFile": "src/pages/home/ui/ClubWelcome.tsx:285",
+                  "tag": "p",
+                  "kind": "text",
+                  "text": "2 oylik a’zo",
+                  "classes": "truncate text-micro font-medium text-text-secondary",
+                  "rect": {
+                    "x": 89,
+                    "y": 1183,
+                    "w": 111,
+                    "h": 14
+                  },
+                  "styles": {
+                    "fontFamily": "Inter",
+                    "fontSize": "11px",
+                    "fontWeight": "500",
+                    "lineHeight": "14px",
+                    "color": "#132f61c2"
+                  }
+                },
+                {
+                  "id": "n48",
+                  "name": "Hissiyot va nutq",
+                  "component": "RealResults",
+                  "componentPath": [
+                    "RenderErrorBoundary",
+                    "Home",
+                    "ClubWelcome",
+                    "RealResults"
+                  ],
+                  "sourceFile": "src/pages/home/ui/ClubWelcome.tsx:285",
+                  "tag": "span",
+                  "kind": "text",
+                  "text": "Hissiyot va nutq",
+                  "classes": "text-micro font-bold text-activity",
+                  "rect": {
+                    "x": 325,
+                    "y": 1007,
+                    "w": 234,
+                    "h": 14
+                  },
+                  "styles": {
+                    "fontFamily": "Inter",
+                    "fontSize": "11px",
+                    "fontWeight": "700",
+                    "lineHeight": "14px",
+                    "color": "#f47c20"
+                  }
+                },
+                {
+                  "id": "n49",
+                  "name": "Tantrumlar kamaydi, «qo‘rqdim» deyishni o‘rg",
+                  "component": "RealResults",
+                  "componentPath": [
+                    "RenderErrorBoundary",
+                    "Home",
+                    "ClubWelcome",
+                    "RealResults"
+                  ],
+                  "sourceFile": "src/pages/home/ui/ClubWelcome.tsx:285",
+                  "tag": "p",
+                  "kind": "text",
+                  "text": "Tantrumlar kamaydi, «qo‘rqdim» deyishni o‘rg",
+                  "classes": "mt-1 text-body font-bold leading-snug text-text",
+                  "rect": {
+                    "x": 325,
+                    "y": 1025,
+                    "w": 234,
+                    "h": 41
+                  },
+                  "styles": {
+                    "fontFamily": "Inter",
+                    "fontSize": "15px",
+                    "fontWeight": "700",
+                    "lineHeight": "21px",
+                    "color": "#132f61"
+                  }
+                },
+                {
+                  "id": "n50",
+                  "name": "«Birinchi haftadanoq har kuni hissiyotlar ha",
+                  "component": "RealResults",
+                  "componentPath": [
+                    "RenderErrorBoundary",
+                    "Home",
+                    "ClubWelcome",
+                    "RealResults"
+                  ],
+                  "sourceFile": "src/pages/home/ui/ClubWelcome.tsx:285",
+                  "tag": "p",
+                  "kind": "text",
+                  "text": "«Birinchi haftadanoq har kuni hissiyotlar ha",
+                  "classes": "mt-1.5 flex-1 text-caption font-normal leading-snug text-text-secondary",
+                  "rect": {
+                    "x": 325,
+                    "y": 1072,
+                    "w": 234,
+                    "h": 72
+                  },
+                  "styles": {
+                    "fontFamily": "Inter",
+                    "fontSize": "13px",
+                    "fontWeight": "400",
+                    "lineHeight": "18px",
+                    "color": "#132f61c2"
+                  }
+                },
+                {
+                  "id": "n52",
+                  "name": "MemberAvatar",
+                  "component": "MemberAvatar",
+                  "componentPath": [
+                    "Home",
+                    "ClubWelcome",
+                    "RealResults",
+                    "MemberAvatar"
+                  ],
+                  "sourceFile": "src/pages/home/ui/ClubWelcome.tsx:503",
+                  "tag": "span",
+                  "kind": "component",
+                  "classes": "block shrink-0 rounded-full",
+                  "rect": {
+                    "x": 325,
+                    "y": 1167,
+                    "w": 30,
+                    "h": 30
+                  },
+                  "styles": {
+                    "borderRadius": "33554400px"
+                  },
+                  "children": [
+                    {
+                      "id": "n51",
+                      "name": "1Y",
+                      "component": "MemberAvatar",
+                      "componentPath": [
+                        "Home",
+                        "ClubWelcome",
+                        "RealResults",
+                        "MemberAvatar"
+                      ],
+                      "sourceFile": "src/pages/home/ui/ClubWelcome.tsx:503",
+                      "tag": "span",
+                      "kind": "text",
+                      "text": "1Y",
+                      "classes": "flex h-full w-full items-center justify-center rounded-full font-semibold",
+                      "rect": {
+                        "x": 325,
+                        "y": 1167,
+                        "w": 30,
+                        "h": 30
+                      },
+                      "styles": {
+                        "fontFamily": "Inter",
+                        "fontSize": "11px",
+                        "fontWeight": "600",
+                        "lineHeight": "17px",
+                        "color": "#b5345a",
+                        "background": "#fbe4ea",
+                        "borderRadius": "33554400px"
+                      }
+                    }
+                  ]
+                },
+                {
+                  "id": "n53",
+                  "name": "1 yosh 8 oylik o‘g‘il onasi",
+                  "component": "RealResults",
+                  "componentPath": [
+                    "RenderErrorBoundary",
+                    "Home",
+                    "ClubWelcome",
+                    "RealResults"
+                  ],
+                  "sourceFile": "src/pages/home/ui/ClubWelcome.tsx:285",
+                  "tag": "p",
+                  "kind": "text",
+                  "text": "1 yosh 8 oylik o‘g‘il onasi",
+                  "classes": "truncate text-caption font-semibold text-text",
+                  "rect": {
+                    "x": 365,
+                    "y": 1167,
+                    "w": 163,
+                    "h": 17
+                  },
+                  "styles": {
+                    "fontFamily": "Inter",
+                    "fontSize": "13px",
+                    "fontWeight": "600",
+                    "lineHeight": "17px",
+                    "color": "#132f61"
+                  }
+                },
+                {
+                  "id": "n54",
+                  "name": "«Hissiyotlar» mavzusi · 1-hafta",
+                  "component": "RealResults",
+                  "componentPath": [
+                    "RenderErrorBoundary",
+                    "Home",
+                    "ClubWelcome",
+                    "RealResults"
+                  ],
+                  "sourceFile": "src/pages/home/ui/ClubWelcome.tsx:285",
+                  "tag": "p",
+                  "kind": "text",
+                  "text": "«Hissiyotlar» mavzusi · 1-hafta",
+                  "classes": "truncate text-micro font-medium text-text-secondary",
+                  "rect": {
+                    "x": 365,
+                    "y": 1183,
+                    "w": 163,
+                    "h": 14
+                  },
+                  "styles": {
+                    "fontFamily": "Inter",
+                    "fontSize": "11px",
+                    "fontWeight": "500",
+                    "lineHeight": "14px",
+                    "color": "#132f61c2"
+                  }
+                },
+                {
+                  "id": "n55",
+                  "name": "Ona rivoji",
+                  "component": "RealResults",
+                  "componentPath": [
+                    "RenderErrorBoundary",
+                    "Home",
+                    "ClubWelcome",
+                    "RealResults"
+                  ],
+                  "sourceFile": "src/pages/home/ui/ClubWelcome.tsx:285",
+                  "tag": "span",
+                  "kind": "text",
+                  "text": "Ona rivoji",
+                  "classes": "text-micro font-bold text-activity",
+                  "rect": {
+                    "x": 600,
+                    "y": 1007,
+                    "w": 234,
+                    "h": 14
+                  },
+                  "styles": {
+                    "fontFamily": "Inter",
+                    "fontSize": "11px",
+                    "fontWeight": "700",
+                    "lineHeight": "14px",
+                    "color": "#f47c20"
+                  }
+                },
+                {
+                  "id": "n56",
+                  "name": "Ishlaydigan ona ham ulgurarkan",
+                  "component": "RealResults",
+                  "componentPath": [
+                    "RenderErrorBoundary",
+                    "Home",
+                    "ClubWelcome",
+                    "RealResults"
+                  ],
+                  "sourceFile": "src/pages/home/ui/ClubWelcome.tsx:285",
+                  "tag": "p",
+                  "kind": "text",
+                  "text": "Ishlaydigan ona ham ulgurarkan",
+                  "classes": "mt-1 text-body font-bold leading-snug text-text",
+                  "rect": {
+                    "x": 600,
+                    "y": 1025,
+                    "w": 234,
+                    "h": 21
+                  },
+                  "styles": {
+                    "fontFamily": "Inter",
+                    "fontSize": "15px",
+                    "fontWeight": "700",
+                    "lineHeight": "21px",
+                    "color": "#132f61"
+                  }
+                },
+                {
+                  "id": "n57",
+                  "name": "«Klubda maromiylikni yo‘lga qo‘ydik. O‘g‘lim",
+                  "component": "RealResults",
+                  "componentPath": [
+                    "RenderErrorBoundary",
+                    "Home",
+                    "ClubWelcome",
+                    "RealResults"
+                  ],
+                  "sourceFile": "src/pages/home/ui/ClubWelcome.tsx:285",
+                  "tag": "p",
+                  "kind": "text",
+                  "text": "«Klubda maromiylikni yo‘lga qo‘ydik. O‘g‘lim",
+                  "classes": "mt-1.5 flex-1 text-caption font-normal leading-snug text-text-secondary",
+                  "rect": {
+                    "x": 600,
+                    "y": 1051,
+                    "w": 234,
+                    "h": 92
+                  },
+                  "styles": {
+                    "fontFamily": "Inter",
+                    "fontSize": "13px",
+                    "fontWeight": "400",
+                    "lineHeight": "18px",
+                    "color": "#132f61c2"
+                  }
+                },
+                {
+                  "id": "n59",
+                  "name": "MemberAvatar",
+                  "component": "MemberAvatar",
+                  "componentPath": [
+                    "Home",
+                    "ClubWelcome",
+                    "RealResults",
+                    "MemberAvatar"
+                  ],
+                  "sourceFile": "src/pages/home/ui/ClubWelcome.tsx:503",
+                  "tag": "span",
+                  "kind": "component",
+                  "classes": "block shrink-0 rounded-full",
+                  "rect": {
+                    "x": 600,
+                    "y": 1167,
+                    "w": 30,
+                    "h": 30
+                  },
+                  "styles": {
+                    "borderRadius": "33554400px"
+                  },
+                  "children": [
+                    {
+                      "id": "n58",
+                      "name": "DI",
+                      "component": "MemberAvatar",
+                      "componentPath": [
+                        "Home",
+                        "ClubWelcome",
+                        "RealResults",
+                        "MemberAvatar"
+                      ],
+                      "sourceFile": "src/pages/home/ui/ClubWelcome.tsx:503",
+                      "tag": "span",
+                      "kind": "text",
+                      "text": "DI",
+                      "classes": "flex h-full w-full items-center justify-center rounded-full font-semibold",
+                      "rect": {
+                        "x": 600,
+                        "y": 1167,
+                        "w": 30,
+                        "h": 30
+                      },
+                      "styles": {
+                        "fontFamily": "Inter",
+                        "fontSize": "11px",
+                        "fontWeight": "600",
+                        "lineHeight": "17px",
+                        "color": "#5b46c0",
+                        "background": "#ece8fb",
+                        "borderRadius": "33554400px"
+                      }
+                    }
+                  ]
+                },
+                {
+                  "id": "n60",
+                  "name": "Davlat ishidagi ona",
+                  "component": "RealResults",
+                  "componentPath": [
+                    "RenderErrorBoundary",
+                    "Home",
+                    "ClubWelcome",
+                    "RealResults"
+                  ],
+                  "sourceFile": "src/pages/home/ui/ClubWelcome.tsx:285",
+                  "tag": "p",
+                  "kind": "text",
+                  "text": "Davlat ishidagi ona",
+                  "classes": "truncate text-caption font-semibold text-text",
+                  "rect": {
+                    "x": 640,
+                    "y": 1167,
+                    "w": 119,
+                    "h": 17
+                  },
+                  "styles": {
+                    "fontFamily": "Inter",
+                    "fontSize": "13px",
+                    "fontWeight": "600",
+                    "lineHeight": "17px",
+                    "color": "#132f61"
+                  }
+                },
+                {
+                  "id": "n61",
+                  "name": "Ishlaydigan ona",
+                  "component": "RealResults",
+                  "componentPath": [
+                    "RenderErrorBoundary",
+                    "Home",
+                    "ClubWelcome",
+                    "RealResults"
+                  ],
+                  "sourceFile": "src/pages/home/ui/ClubWelcome.tsx:285",
+                  "tag": "p",
+                  "kind": "text",
+                  "text": "Ishlaydigan ona",
+                  "classes": "truncate text-micro font-medium text-text-secondary",
+                  "rect": {
+                    "x": 640,
+                    "y": 1183,
+                    "w": 119,
+                    "h": 14
+                  },
+                  "styles": {
+                    "fontFamily": "Inter",
+                    "fontSize": "11px",
+                    "fontWeight": "500",
+                    "lineHeight": "14px",
+                    "color": "#132f61c2"
+                  }
+                },
+                {
+                  "id": "n62",
+                  "name": "Tartib",
+                  "component": "RealResults",
+                  "componentPath": [
+                    "RenderErrorBoundary",
+                    "Home",
+                    "ClubWelcome",
+                    "RealResults"
+                  ],
+                  "sourceFile": "src/pages/home/ui/ClubWelcome.tsx:285",
+                  "tag": "span",
+                  "kind": "text",
+                  "text": "Tartib",
+                  "classes": "text-micro font-bold text-activity",
+                  "rect": {
+                    "x": 876,
+                    "y": 1007,
+                    "w": 234,
+                    "h": 14
+                  },
+                  "styles": {
+                    "fontFamily": "Inter",
+                    "fontSize": "11px",
+                    "fontWeight": "700",
+                    "lineHeight": "14px",
+                    "color": "#f47c20"
+                  }
+                },
+                {
+                  "id": "n63",
+                  "name": "Bir yil: «nima qilsam?» deb o‘ylamaysiz",
+                  "component": "RealResults",
+                  "componentPath": [
+                    "RenderErrorBoundary",
+                    "Home",
+                    "ClubWelcome",
+                    "RealResults"
+                  ],
+                  "sourceFile": "src/pages/home/ui/ClubWelcome.tsx:285",
+                  "tag": "p",
+                  "kind": "text",
+                  "text": "Bir yil: «nima qilsam?» deb o‘ylamaysiz",
+                  "classes": "mt-1 text-body font-bold leading-snug text-text",
+                  "rect": {
+                    "x": 876,
+                    "y": 1025,
+                    "w": 234,
+                    "h": 41
+                  },
+                  "styles": {
+                    "fontFamily": "Inter",
+                    "fontSize": "15px",
+                    "fontWeight": "700",
+                    "lineHeight": "21px",
+                    "color": "#132f61"
+                  }
+                },
+                {
+                  "id": "n64",
+                  "name": "«Tayyor mavzular, topshiriqlar va kitoblar b",
+                  "component": "RealResults",
+                  "componentPath": [
+                    "RenderErrorBoundary",
+                    "Home",
+                    "ClubWelcome",
+                    "RealResults"
+                  ],
+                  "sourceFile": "src/pages/home/ui/ClubWelcome.tsx:285",
+                  "tag": "p",
+                  "kind": "text",
+                  "text": "«Tayyor mavzular, topshiriqlar va kitoblar b",
+                  "classes": "mt-1.5 flex-1 text-caption font-normal leading-snug text-text-secondary",
+                  "rect": {
+                    "x": 876,
+                    "y": 1072,
+                    "w": 234,
+                    "h": 72
+                  },
+                  "styles": {
+                    "fontFamily": "Inter",
+                    "fontSize": "13px",
+                    "fontWeight": "400",
+                    "lineHeight": "18px",
+                    "color": "#132f61c2"
+                  }
+                },
+                {
+                  "id": "n66",
+                  "name": "MemberAvatar",
+                  "component": "MemberAvatar",
+                  "componentPath": [
+                    "Home",
+                    "ClubWelcome",
+                    "RealResults",
+                    "MemberAvatar"
+                  ],
+                  "sourceFile": "src/pages/home/ui/ClubWelcome.tsx:503",
+                  "tag": "span",
+                  "kind": "component",
+                  "classes": "block shrink-0 rounded-full",
+                  "rect": {
+                    "x": 876,
+                    "y": 1167,
+                    "w": 30,
+                    "h": 30
+                  },
+                  "styles": {
+                    "borderRadius": "33554400px"
+                  },
+                  "children": [
+                    {
+                      "id": "n65",
+                      "name": "YO",
+                      "component": "MemberAvatar",
+                      "componentPath": [
+                        "Home",
+                        "ClubWelcome",
+                        "RealResults",
+                        "MemberAvatar"
+                      ],
+                      "sourceFile": "src/pages/home/ui/ClubWelcome.tsx:503",
+                      "tag": "span",
+                      "kind": "text",
+                      "text": "YO",
+                      "classes": "flex h-full w-full items-center justify-center rounded-full font-semibold",
+                      "rect": {
+                        "x": 876,
+                        "y": 1167,
+                        "w": 30,
+                        "h": 30
+                      },
+                      "styles": {
+                        "fontFamily": "Inter",
+                        "fontSize": "11px",
+                        "fontWeight": "600",
+                        "lineHeight": "17px",
+                        "color": "#b84f0b",
+                        "background": "#fde6d6",
+                        "borderRadius": "33554400px"
+                      }
+                    }
+                  ]
+                },
+                {
+                  "id": "n67",
+                  "name": "Yillik obunachi ona",
+                  "component": "RealResults",
+                  "componentPath": [
+                    "RenderErrorBoundary",
+                    "Home",
+                    "ClubWelcome",
+                    "RealResults"
+                  ],
+                  "sourceFile": "src/pages/home/ui/ClubWelcome.tsx:285",
+                  "tag": "p",
+                  "kind": "text",
+                  "text": "Yillik obunachi ona",
+                  "classes": "truncate text-caption font-semibold text-text",
+                  "rect": {
+                    "x": 916,
+                    "y": 1167,
+                    "w": 118,
+                    "h": 17
+                  },
+                  "styles": {
+                    "fontFamily": "Inter",
+                    "fontSize": "13px",
+                    "fontWeight": "600",
+                    "lineHeight": "17px",
+                    "color": "#132f61"
+                  }
+                },
+                {
+                  "id": "n68",
+                  "name": "1 yillik a’zo",
+                  "component": "RealResults",
+                  "componentPath": [
+                    "RenderErrorBoundary",
+                    "Home",
+                    "ClubWelcome",
+                    "RealResults"
+                  ],
+                  "sourceFile": "src/pages/home/ui/ClubWelcome.tsx:285",
+                  "tag": "p",
+                  "kind": "text",
+                  "text": "1 yillik a’zo",
+                  "classes": "truncate text-micro font-medium text-text-secondary",
+                  "rect": {
+                    "x": 916,
+                    "y": 1183,
+                    "w": 118,
+                    "h": 14
+                  },
+                  "styles": {
+                    "fontFamily": "Inter",
+                    "fontSize": "11px",
+                    "fontWeight": "500",
+                    "lineHeight": "14px",
+                    "color": "#132f61c2"
+                  }
+                }
+              ]
+            },
+            {
+              "id": "n93",
+              "name": "section",
+              "component": "ClubWelcome",
+              "componentPath": [
+                "DataRoutes2",
+                "RenderErrorBoundary",
+                "Home",
+                "ClubWelcome"
+              ],
+              "sourceFile": "src/pages/home/ui/Home.tsx:97",
+              "tag": "section",
+              "kind": "section",
+              "classes": "kk-card kk-enter mt-2.5 px-4 py-4",
+              "rect": {
+                "x": 16,
+                "y": 1244,
+                "w": 358,
+                "h": 847
+              },
+              "styles": {
+                "background": "#ffffff57",
+                "borderRadius": "24px",
+                "padding": "16px",
+                "border": "1px solid #ffffffd9"
+              },
+              "children": [
+                {
+                  "id": "n70",
+                  "name": "Bir qarashda klub",
+                  "component": "ClubWelcome",
+                  "componentPath": [
+                    "DataRoutes2",
+                    "RenderErrorBoundary",
+                    "Home",
+                    "ClubWelcome"
+                  ],
+                  "sourceFile": "src/pages/home/ui/Home.tsx:97",
+                  "tag": "p",
+                  "kind": "text",
+                  "text": "Bir qarashda klub",
+                  "classes": "text-[0.6875rem] font-bold uppercase tracking-[0.08em] text-activity",
+                  "rect": {
+                    "x": 33,
+                    "y": 1261,
+                    "w": 324,
+                    "h": 17
+                  },
+                  "styles": {
+                    "fontFamily": "Inter",
+                    "fontSize": "11px",
+                    "fontWeight": "700",
+                    "lineHeight": "17px",
+                    "color": "#f47c20"
+                  }
+                },
+                {
+                  "id": "n71",
+                  "name": "Bitta klubda butun yillik yechim",
+                  "component": "ClubWelcome",
+                  "componentPath": [
+                    "DataRoutes2",
+                    "RenderErrorBoundary",
+                    "Home",
+                    "ClubWelcome"
+                  ],
+                  "sourceFile": "src/pages/home/ui/Home.tsx:97",
+                  "tag": "h2",
+                  "kind": "text",
+                  "text": "Bitta klubda butun yillik yechim",
+                  "classes": "mt-1 text-[1.5rem] font-semibold leading-tight text-text",
+                  "rect": {
+                    "x": 33,
+                    "y": 1282,
+                    "w": 324,
+                    "h": 60
+                  },
+                  "styles": {
+                    "fontFamily": "Fraunces",
+                    "fontSize": "24px",
+                    "fontWeight": "600",
+                    "lineHeight": "30px",
+                    "color": "#132f61"
+                  }
+                },
+                {
+                  "id": "n72",
+                  "name": "img",
+                  "component": "ClubWelcome",
+                  "componentPath": [
+                    "DataRoutes2",
+                    "RenderErrorBoundary",
+                    "Home",
+                    "ClubWelcome"
+                  ],
+                  "sourceFile": "src/pages/home/ui/Home.tsx:97",
+                  "tag": "img",
+                  "kind": "image",
+                  "classes": "mt-3 block aspect-[16/9] w-full rounded-[var(--radius-lg)] object-cover",
+                  "rect": {
+                    "x": 33,
+                    "y": 1354,
+                    "w": 324,
+                    "h": 182
+                  },
+                  "styles": {
+                    "borderRadius": "20px"
+                  }
+                },
+                {
+                  "id": "n73",
+                  "name": "ArtIcon",
+                  "component": "ArtIcon",
+                  "componentPath": [
+                    "RenderErrorBoundary",
+                    "Home",
+                    "ClubWelcome",
+                    "ArtIcon"
+                  ],
+                  "sourceFile": "src/pages/home/ui/ClubWelcome.tsx:307",
+                  "tag": "img",
+                  "kind": "component",
+                  "classes": "block shrink-0",
+                  "rect": {
+                    "x": 41,
+                    "y": 1562,
+                    "w": 28,
+                    "h": 28
+                  },
+                  "styles": {}
+                },
+                {
+                  "id": "n74",
+                  "name": "Har kuni yangi mashg‘ulot",
+                  "component": "ClubWelcome",
+                  "componentPath": [
+                    "DataRoutes2",
+                    "RenderErrorBoundary",
+                    "Home",
+                    "ClubWelcome"
+                  ],
+                  "sourceFile": "src/pages/home/ui/Home.tsx:97",
+                  "tag": "p",
+                  "kind": "text",
+                  "text": "Har kuni yangi mashg‘ulot",
+                  "classes": "text-body font-semibold",
+                  "rect": {
+                    "x": 89,
+                    "y": 1554,
+                    "w": 268,
+                    "h": 21
+                  },
+                  "styles": {
+                    "fontFamily": "Inter",
+                    "fontSize": "15px",
+                    "fontWeight": "600",
+                    "lineHeight": "21px",
+                    "color": "#132f61"
+                  }
+                },
+                {
+                  "id": "n75",
+                  "name": "Uydagi oddiy narsalar bilan bajariladigan ij",
+                  "component": "ClubWelcome",
+                  "componentPath": [
+                    "DataRoutes2",
+                    "RenderErrorBoundary",
+                    "Home",
+                    "ClubWelcome"
+                  ],
+                  "sourceFile": "src/pages/home/ui/Home.tsx:97",
+                  "tag": "p",
+                  "kind": "text",
+                  "text": "Uydagi oddiy narsalar bilan bajariladigan ij",
+                  "classes": "mt-0.5 text-caption font-normal leading-snug text-text-secondary",
+                  "rect": {
+                    "x": 89,
+                    "y": 1577,
+                    "w": 268,
+                    "h": 36
+                  },
+                  "styles": {
+                    "fontFamily": "Inter",
+                    "fontSize": "13px",
+                    "fontWeight": "400",
+                    "lineHeight": "18px",
+                    "color": "#132f61c2"
+                  }
+                },
+                {
+                  "id": "n76",
+                  "name": "ArtIcon",
+                  "component": "ArtIcon",
+                  "componentPath": [
+                    "RenderErrorBoundary",
+                    "Home",
+                    "ClubWelcome",
+                    "ArtIcon"
+                  ],
+                  "sourceFile": "src/pages/home/ui/ClubWelcome.tsx:307",
+                  "tag": "img",
+                  "kind": "component",
+                  "classes": "block shrink-0",
+                  "rect": {
+                    "x": 41,
+                    "y": 1642,
+                    "w": 28,
+                    "h": 28
+                  },
+                  "styles": {}
+                },
+                {
+                  "id": "n77",
+                  "name": "Qiziqarli chellenjlar",
+                  "component": "ClubWelcome",
+                  "componentPath": [
+                    "DataRoutes2",
+                    "RenderErrorBoundary",
+                    "Home",
+                    "ClubWelcome"
+                  ],
+                  "sourceFile": "src/pages/home/ui/Home.tsx:97",
+                  "tag": "p",
+                  "kind": "text",
+                  "text": "Qiziqarli chellenjlar",
+                  "classes": "text-body font-semibold",
+                  "rect": {
+                    "x": 89,
+                    "y": 1634,
+                    "w": 268,
+                    "h": 21
+                  },
+                  "styles": {
+                    "fontFamily": "Inter",
+                    "fontSize": "15px",
+                    "fontWeight": "600",
+                    "lineHeight": "21px",
+                    "color": "#132f61"
+                  }
+                },
+                {
+                  "id": "n78",
+                  "name": "Jamoa bilan birga chellenjlarda qatnashing v",
+                  "component": "ClubWelcome",
+                  "componentPath": [
+                    "DataRoutes2",
+                    "RenderErrorBoundary",
+                    "Home",
+                    "ClubWelcome"
+                  ],
+                  "sourceFile": "src/pages/home/ui/Home.tsx:97",
+                  "tag": "p",
+                  "kind": "text",
+                  "text": "Jamoa bilan birga chellenjlarda qatnashing v",
+                  "classes": "mt-0.5 text-caption font-normal leading-snug text-text-secondary",
+                  "rect": {
+                    "x": 89,
+                    "y": 1657,
+                    "w": 268,
+                    "h": 36
+                  },
+                  "styles": {
+                    "fontFamily": "Inter",
+                    "fontSize": "13px",
+                    "fontWeight": "400",
+                    "lineHeight": "18px",
+                    "color": "#132f61c2"
+                  }
+                },
+                {
+                  "id": "n79",
+                  "name": "ArtIcon",
+                  "component": "ArtIcon",
+                  "componentPath": [
+                    "RenderErrorBoundary",
+                    "Home",
+                    "ClubWelcome",
+                    "ArtIcon"
+                  ],
+                  "sourceFile": "src/pages/home/ui/ClubWelcome.tsx:307",
+                  "tag": "img",
+                  "kind": "component",
+                  "classes": "block shrink-0",
+                  "rect": {
+                    "x": 41,
+                    "y": 1721,
+                    "w": 28,
+                    "h": 28
+                  },
+                  "styles": {}
+                },
+                {
+                  "id": "n80",
+                  "name": "Kunlik hikoyalar",
+                  "component": "ClubWelcome",
+                  "componentPath": [
+                    "DataRoutes2",
+                    "RenderErrorBoundary",
+                    "Home",
+                    "ClubWelcome"
+                  ],
+                  "sourceFile": "src/pages/home/ui/Home.tsx:97",
+                  "tag": "p",
+                  "kind": "text",
+                  "text": "Kunlik hikoyalar",
+                  "classes": "text-body font-semibold",
+                  "rect": {
+                    "x": 89,
+                    "y": 1713,
+                    "w": 268,
+                    "h": 21
+                  },
+                  "styles": {
+                    "fontFamily": "Inter",
+                    "fontSize": "15px",
+                    "fontWeight": "600",
+                    "lineHeight": "21px",
+                    "color": "#132f61"
+                  }
+                },
+                {
+                  "id": "n81",
+                  "name": "Har kuni farzandingiz bilan birga o‘qish uch",
+                  "component": "ClubWelcome",
+                  "componentPath": [
+                    "DataRoutes2",
+                    "RenderErrorBoundary",
+                    "Home",
+                    "ClubWelcome"
+                  ],
+                  "sourceFile": "src/pages/home/ui/Home.tsx:97",
+                  "tag": "p",
+                  "kind": "text",
+                  "text": "Har kuni farzandingiz bilan birga o‘qish uch",
+                  "classes": "mt-0.5 text-caption font-normal leading-snug text-text-secondary",
+                  "rect": {
+                    "x": 89,
+                    "y": 1736,
+                    "w": 268,
+                    "h": 36
+                  },
+                  "styles": {
+                    "fontFamily": "Inter",
+                    "fontSize": "13px",
+                    "fontWeight": "400",
+                    "lineHeight": "18px",
+                    "color": "#132f61c2"
+                  }
+                },
+                {
+                  "id": "n82",
+                  "name": "ArtIcon",
+                  "component": "ArtIcon",
+                  "componentPath": [
+                    "RenderErrorBoundary",
+                    "Home",
+                    "ClubWelcome",
+                    "ArtIcon"
+                  ],
+                  "sourceFile": "src/pages/home/ui/ClubWelcome.tsx:307",
+                  "tag": "img",
+                  "kind": "component",
+                  "classes": "block shrink-0",
+                  "rect": {
+                    "x": 41,
+                    "y": 1801,
+                    "w": 28,
+                    "h": 28
+                  },
+                  "styles": {}
+                },
+                {
+                  "id": "n83",
+                  "name": "Sertifikatlar",
+                  "component": "ClubWelcome",
+                  "componentPath": [
+                    "DataRoutes2",
+                    "RenderErrorBoundary",
+                    "Home",
+                    "ClubWelcome"
+                  ],
+                  "sourceFile": "src/pages/home/ui/Home.tsx:97",
+                  "tag": "p",
+                  "kind": "text",
+                  "text": "Sertifikatlar",
+                  "classes": "text-body font-semibold",
+                  "rect": {
+                    "x": 89,
+                    "y": 1793,
+                    "w": 268,
+                    "h": 21
+                  },
+                  "styles": {
+                    "fontFamily": "Inter",
+                    "fontSize": "15px",
+                    "fontWeight": "600",
+                    "lineHeight": "21px",
+                    "color": "#132f61"
+                  }
+                },
+                {
+                  "id": "n84",
+                  "name": "Mehringiz va mehnatingiz chiroyli sertifikat",
+                  "component": "ClubWelcome",
+                  "componentPath": [
+                    "DataRoutes2",
+                    "RenderErrorBoundary",
+                    "Home",
+                    "ClubWelcome"
+                  ],
+                  "sourceFile": "src/pages/home/ui/Home.tsx:97",
+                  "tag": "p",
+                  "kind": "text",
+                  "text": "Mehringiz va mehnatingiz chiroyli sertifikat",
+                  "classes": "mt-0.5 text-caption font-normal leading-snug text-text-secondary",
+                  "rect": {
+                    "x": 89,
+                    "y": 1816,
+                    "w": 268,
+                    "h": 36
+                  },
+                  "styles": {
+                    "fontFamily": "Inter",
+                    "fontSize": "13px",
+                    "fontWeight": "400",
+                    "lineHeight": "18px",
+                    "color": "#132f61c2"
+                  }
+                },
+                {
+                  "id": "n85",
+                  "name": "ArtIcon",
+                  "component": "ArtIcon",
+                  "componentPath": [
+                    "RenderErrorBoundary",
+                    "Home",
+                    "ClubWelcome",
+                    "ArtIcon"
+                  ],
+                  "sourceFile": "src/pages/home/ui/ClubWelcome.tsx:307",
+                  "tag": "img",
+                  "kind": "component",
+                  "classes": "block shrink-0",
+                  "rect": {
+                    "x": 41,
+                    "y": 1881,
+                    "w": 28,
+                    "h": 28
+                  },
+                  "styles": {}
+                },
+                {
+                  "id": "n86",
+                  "name": "Bonuslar — sovg‘alar uchun",
+                  "component": "ClubWelcome",
+                  "componentPath": [
+                    "DataRoutes2",
+                    "RenderErrorBoundary",
+                    "Home",
+                    "ClubWelcome"
+                  ],
+                  "sourceFile": "src/pages/home/ui/Home.tsx:97",
+                  "tag": "p",
+                  "kind": "text",
+                  "text": "Bonuslar — sovg‘alar uchun",
+                  "classes": "text-body font-semibold",
+                  "rect": {
+                    "x": 89,
+                    "y": 1873,
+                    "w": 268,
+                    "h": 21
+                  },
+                  "styles": {
+                    "fontFamily": "Inter",
+                    "fontSize": "15px",
+                    "fontWeight": "600",
+                    "lineHeight": "21px",
+                    "color": "#132f61"
+                  }
+                },
+                {
+                  "id": "n87",
+                  "name": "Har bir mashg‘ulot uchun bonus to‘playsiz, k",
+                  "component": "ClubWelcome",
+                  "componentPath": [
+                    "DataRoutes2",
+                    "RenderErrorBoundary",
+                    "Home",
+                    "ClubWelcome"
+                  ],
+                  "sourceFile": "src/pages/home/ui/Home.tsx:97",
+                  "tag": "p",
+                  "kind": "text",
+                  "text": "Har bir mashg‘ulot uchun bonus to‘playsiz, k",
+                  "classes": "mt-0.5 text-caption font-normal leading-snug text-text-secondary",
+                  "rect": {
+                    "x": 89,
+                    "y": 1896,
+                    "w": 268,
+                    "h": 36
+                  },
+                  "styles": {
+                    "fontFamily": "Inter",
+                    "fontSize": "13px",
+                    "fontWeight": "400",
+                    "lineHeight": "18px",
+                    "color": "#132f61c2"
+                  }
+                },
+                {
+                  "id": "n88",
+                  "name": "1,5–2,5 yosh",
+                  "component": "ClubWelcome",
+                  "componentPath": [
+                    "DataRoutes2",
+                    "RenderErrorBoundary",
+                    "Home",
+                    "ClubWelcome"
+                  ],
+                  "sourceFile": "src/pages/home/ui/Home.tsx:97",
+                  "tag": "span",
+                  "kind": "text",
+                  "text": "1,5–2,5 yosh",
+                  "classes": "rounded-full bg-activity-soft px-2.5 py-1 text-micro font-bold text-activity",
+                  "rect": {
+                    "x": 45,
+                    "y": 1956,
+                    "w": 88,
+                    "h": 22
+                  },
+                  "styles": {
+                    "fontFamily": "Inter",
+                    "fontSize": "11px",
+                    "fontWeight": "700",
+                    "lineHeight": "14px",
+                    "color": "#f47c20",
+                    "background": "#fdeade",
+                    "borderRadius": "33554400px",
+                    "padding": "4px 10px"
+                  }
+                },
+                {
+                  "id": "n89",
+                  "name": "2,5–4 yosh",
+                  "component": "ClubWelcome",
+                  "componentPath": [
+                    "DataRoutes2",
+                    "RenderErrorBoundary",
+                    "Home",
+                    "ClubWelcome"
+                  ],
+                  "sourceFile": "src/pages/home/ui/Home.tsx:97",
+                  "tag": "span",
+                  "kind": "text",
+                  "text": "2,5–4 yosh",
+                  "classes": "rounded-full bg-activity-soft px-2.5 py-1 text-micro font-bold text-activity",
+                  "rect": {
+                    "x": 139,
+                    "y": 1956,
+                    "w": 80,
+                    "h": 22
+                  },
+                  "styles": {
+                    "fontFamily": "Inter",
+                    "fontSize": "11px",
+                    "fontWeight": "700",
+                    "lineHeight": "14px",
+                    "color": "#f47c20",
+                    "background": "#fdeade",
+                    "borderRadius": "33554400px",
+                    "padding": "4px 10px"
+                  }
+                },
+                {
+                  "id": "n90",
+                  "name": "4–6 yosh",
+                  "component": "ClubWelcome",
+                  "componentPath": [
+                    "DataRoutes2",
+                    "RenderErrorBoundary",
+                    "Home",
+                    "ClubWelcome"
+                  ],
+                  "sourceFile": "src/pages/home/ui/Home.tsx:97",
+                  "tag": "span",
+                  "kind": "text",
+                  "text": "4–6 yosh",
+                  "classes": "rounded-full bg-activity-soft px-2.5 py-1 text-micro font-bold text-activity",
+                  "rect": {
+                    "x": 224,
+                    "y": 1956,
+                    "w": 69,
+                    "h": 22
+                  },
+                  "styles": {
+                    "fontFamily": "Inter",
+                    "fontSize": "11px",
+                    "fontWeight": "700",
+                    "lineHeight": "14px",
+                    "color": "#f47c20",
+                    "background": "#fdeade",
+                    "borderRadius": "33554400px",
+                    "padding": "4px 10px"
+                  }
+                },
+                {
+                  "id": "n91",
+                  "name": "Har xil yoshdagi bolalar — bir stolda",
+                  "component": "ClubWelcome",
+                  "componentPath": [
+                    "DataRoutes2",
+                    "RenderErrorBoundary",
+                    "Home",
+                    "ClubWelcome"
+                  ],
+                  "sourceFile": "src/pages/home/ui/Home.tsx:97",
+                  "tag": "p",
+                  "kind": "text",
+                  "text": "Har xil yoshdagi bolalar — bir stolda",
+                  "classes": "mt-2 text-body font-semibold",
+                  "rect": {
+                    "x": 45,
+                    "y": 1985,
+                    "w": 300,
+                    "h": 21
+                  },
+                  "styles": {
+                    "fontFamily": "Inter",
+                    "fontSize": "15px",
+                    "fontWeight": "600",
+                    "lineHeight": "21px",
+                    "color": "#132f61"
+                  }
+                },
+                {
+                  "id": "n92",
+                  "name": "Har bir o‘yin 3 yosh darajasiga moslangan. B",
+                  "component": "ClubWelcome",
+                  "componentPath": [
+                    "DataRoutes2",
+                    "RenderErrorBoundary",
+                    "Home",
+                    "ClubWelcome"
+                  ],
+                  "sourceFile": "src/pages/home/ui/Home.tsx:97",
+                  "tag": "p",
+                  "kind": "text",
+                  "text": "Har bir o‘yin 3 yosh darajasiga moslangan. B",
+                  "classes": "mt-0.5 text-caption font-normal leading-snug text-text-secondary",
+                  "rect": {
+                    "x": 45,
+                    "y": 2008,
+                    "w": 300,
+                    "h": 54
+                  },
+                  "styles": {
+                    "fontFamily": "Inter",
+                    "fontSize": "13px",
+                    "fontWeight": "400",
+                    "lineHeight": "18px",
+                    "color": "#132f61c2"
+                  }
+                }
+              ]
+            },
+            {
+              "id": "n104",
+              "name": "section",
+              "component": "ClubWelcome",
+              "componentPath": [
+                "DataRoutes2",
+                "RenderErrorBoundary",
+                "Home",
+                "ClubWelcome"
+              ],
+              "sourceFile": "src/pages/home/ui/Home.tsx:97",
+              "tag": "section",
+              "kind": "section",
+              "classes": "kk-card kk-enter mt-2.5 px-4 py-4",
+              "rect": {
+                "x": 16,
+                "y": 2101,
+                "w": 358,
+                "h": 288
+              },
+              "styles": {
+                "background": "#ffffff57",
+                "borderRadius": "24px",
+                "padding": "16px",
+                "border": "1px solid #ffffffd9"
+              },
+              "children": [
+                {
+                  "id": "n94",
+                  "name": "3 qadamda klubdasiz",
+                  "component": "ClubWelcome",
+                  "componentPath": [
+                    "DataRoutes2",
+                    "RenderErrorBoundary",
+                    "Home",
+                    "ClubWelcome"
+                  ],
+                  "sourceFile": "src/pages/home/ui/Home.tsx:97",
+                  "tag": "h2",
+                  "kind": "text",
+                  "text": "3 qadamda klubdasiz",
+                  "classes": "text-callout",
+                  "rect": {
+                    "x": 33,
+                    "y": 2118,
+                    "w": 324,
+                    "h": 21
+                  },
+                  "styles": {
+                    "fontFamily": "Inter",
+                    "fontSize": "17px",
+                    "fontWeight": "600",
+                    "lineHeight": "21px",
+                    "color": "#132f61"
+                  }
+                },
+                {
+                  "id": "n95",
+                  "name": "1",
+                  "component": "ClubWelcome",
+                  "componentPath": [
+                    "DataRoutes2",
+                    "RenderErrorBoundary",
+                    "Home",
+                    "ClubWelcome"
+                  ],
+                  "sourceFile": "src/pages/home/ui/Home.tsx:97",
+                  "tag": "span",
+                  "kind": "text",
+                  "text": "1",
+                  "classes": "relative flex h-8 w-8 shrink-0 items-center justify-center rounded-full",
+                  "rect": {
+                    "x": 33,
+                    "y": 2151,
+                    "w": 32,
+                    "h": 32
+                  },
+                  "styles": {
+                    "fontFamily": "Inter",
+                    "fontSize": "13px",
+                    "fontWeight": "700",
+                    "lineHeight": "17px",
+                    "color": "#ffffff",
+                    "borderRadius": "33554400px"
+                  }
+                },
+                {
+                  "id": "n96",
+                  "name": "Muddatni tanlang",
+                  "component": "ClubWelcome",
+                  "componentPath": [
+                    "DataRoutes2",
+                    "RenderErrorBoundary",
+                    "Home",
+                    "ClubWelcome"
+                  ],
+                  "sourceFile": "src/pages/home/ui/Home.tsx:97",
+                  "tag": "p",
+                  "kind": "text",
+                  "text": "Muddatni tanlang",
+                  "classes": "text-body font-semibold",
+                  "rect": {
+                    "x": 77,
+                    "y": 2155,
+                    "w": 280,
+                    "h": 21
+                  },
+                  "styles": {
+                    "fontFamily": "Inter",
+                    "fontSize": "15px",
+                    "fontWeight": "600",
+                    "lineHeight": "21px",
+                    "color": "#132f61"
+                  }
+                },
+                {
+                  "id": "n97",
+                  "name": "Raqamli Dokon do‘koni shu Telegramning o‘zid",
+                  "component": "ClubWelcome",
+                  "componentPath": [
+                    "DataRoutes2",
+                    "RenderErrorBoundary",
+                    "Home",
+                    "ClubWelcome"
+                  ],
+                  "sourceFile": "src/pages/home/ui/Home.tsx:97",
+                  "tag": "p",
+                  "kind": "text",
+                  "text": "Raqamli Dokon do‘koni shu Telegramning o‘zid",
+                  "classes": "mt-0.5 text-caption font-normal leading-snug text-text-secondary",
+                  "rect": {
+                    "x": 77,
+                    "y": 2178,
+                    "w": 280,
+                    "h": 36
+                  },
+                  "styles": {
+                    "fontFamily": "Inter",
+                    "fontSize": "13px",
+                    "fontWeight": "400",
+                    "lineHeight": "18px",
+                    "color": "#132f61c2"
+                  }
+                },
+                {
+                  "id": "n98",
+                  "name": "2",
+                  "component": "ClubWelcome",
+                  "componentPath": [
+                    "DataRoutes2",
+                    "RenderErrorBoundary",
+                    "Home",
+                    "ClubWelcome"
+                  ],
+                  "sourceFile": "src/pages/home/ui/Home.tsx:97",
+                  "tag": "span",
+                  "kind": "text",
+                  "text": "2",
+                  "classes": "relative flex h-8 w-8 shrink-0 items-center justify-center rounded-full",
+                  "rect": {
+                    "x": 33,
+                    "y": 2230,
+                    "w": 32,
+                    "h": 32
+                  },
+                  "styles": {
+                    "fontFamily": "Inter",
+                    "fontSize": "13px",
+                    "fontWeight": "700",
+                    "lineHeight": "17px",
+                    "color": "#ffffff",
+                    "borderRadius": "33554400px"
+                  }
+                },
+                {
+                  "id": "n99",
+                  "name": "To‘lab, chekni yuboring",
+                  "component": "ClubWelcome",
+                  "componentPath": [
+                    "DataRoutes2",
+                    "RenderErrorBoundary",
+                    "Home",
+                    "ClubWelcome"
+                  ],
+                  "sourceFile": "src/pages/home/ui/Home.tsx:97",
+                  "tag": "p",
+                  "kind": "text",
+                  "text": "To‘lab, chekni yuboring",
+                  "classes": "text-body font-semibold",
+                  "rect": {
+                    "x": 77,
+                    "y": 2234,
+                    "w": 280,
+                    "h": 21
+                  },
+                  "styles": {
+                    "fontFamily": "Inter",
+                    "fontSize": "15px",
+                    "fontWeight": "600",
+                    "lineHeight": "21px",
+                    "color": "#132f61"
+                  }
+                },
+                {
+                  "id": "n100",
+                  "name": "Chekni yuborishingiz bilan obuna boshlanadi ",
+                  "component": "ClubWelcome",
+                  "componentPath": [
+                    "DataRoutes2",
+                    "RenderErrorBoundary",
+                    "Home",
+                    "ClubWelcome"
+                  ],
+                  "sourceFile": "src/pages/home/ui/Home.tsx:97",
+                  "tag": "p",
+                  "kind": "text",
+                  "text": "Chekni yuborishingiz bilan obuna boshlanadi ",
+                  "classes": "mt-0.5 text-caption font-normal leading-snug text-text-secondary",
+                  "rect": {
+                    "x": 77,
+                    "y": 2257,
+                    "w": 280,
+                    "h": 36
+                  },
+                  "styles": {
+                    "fontFamily": "Inter",
+                    "fontSize": "13px",
+                    "fontWeight": "400",
+                    "lineHeight": "18px",
+                    "color": "#132f61c2"
+                  }
+                },
+                {
+                  "id": "n101",
+                  "name": "3",
+                  "component": "ClubWelcome",
+                  "componentPath": [
+                    "DataRoutes2",
+                    "RenderErrorBoundary",
+                    "Home",
+                    "ClubWelcome"
+                  ],
+                  "sourceFile": "src/pages/home/ui/Home.tsx:97",
+                  "tag": "span",
+                  "kind": "text",
+                  "text": "3",
+                  "classes": "relative flex h-8 w-8 shrink-0 items-center justify-center rounded-full",
+                  "rect": {
+                    "x": 33,
+                    "y": 2309,
+                    "w": 32,
+                    "h": 32
+                  },
+                  "styles": {
+                    "fontFamily": "Inter",
+                    "fontSize": "13px",
+                    "fontWeight": "700",
+                    "lineHeight": "17px",
+                    "color": "#ffffff",
+                    "borderRadius": "33554400px"
+                  }
+                },
+                {
+                  "id": "n102",
+                  "name": "Guruhga qo‘shiling",
+                  "component": "ClubWelcome",
+                  "componentPath": [
+                    "DataRoutes2",
+                    "RenderErrorBoundary",
+                    "Home",
+                    "ClubWelcome"
+                  ],
+                  "sourceFile": "src/pages/home/ui/Home.tsx:97",
+                  "tag": "p",
+                  "kind": "text",
+                  "text": "Guruhga qo‘shiling",
+                  "classes": "text-body font-semibold",
+                  "rect": {
+                    "x": 77,
+                    "y": 2313,
+                    "w": 280,
+                    "h": 21
+                  },
+                  "styles": {
+                    "fontFamily": "Inter",
+                    "fontSize": "15px",
+                    "fontWeight": "600",
+                    "lineHeight": "21px",
+                    "color": "#132f61"
+                  }
+                },
+                {
+                  "id": "n103",
+                  "name": "Havola shu zahoti keladi. Birinchi mashg‘ulo",
+                  "component": "ClubWelcome",
+                  "componentPath": [
+                    "DataRoutes2",
+                    "RenderErrorBoundary",
+                    "Home",
+                    "ClubWelcome"
+                  ],
+                  "sourceFile": "src/pages/home/ui/Home.tsx:97",
+                  "tag": "p",
+                  "kind": "text",
+                  "text": "Havola shu zahoti keladi. Birinchi mashg‘ulo",
+                  "classes": "mt-0.5 text-caption font-normal leading-snug text-text-secondary",
+                  "rect": {
+                    "x": 77,
+                    "y": 2336,
+                    "w": 280,
+                    "h": 36
+                  },
+                  "styles": {
+                    "fontFamily": "Inter",
+                    "fontSize": "13px",
+                    "fontWeight": "400",
+                    "lineHeight": "18px",
+                    "color": "#132f61c2"
+                  }
+                }
+              ]
+            },
+            {
+              "id": "n118",
+              "name": "FounderCard",
+              "component": "FounderCard",
+              "componentPath": [
+                "RenderErrorBoundary",
+                "Home",
+                "ClubWelcome",
+                "FounderCard"
+              ],
+              "sourceFile": "src/pages/home/ui/ClubWelcome.tsx:370",
+              "tag": "section",
+              "kind": "component",
+              "classes": "kk-card kk-enter mt-2.5 px-4 py-4",
+              "rect": {
+                "x": 16,
+                "y": 2399,
+                "w": 358,
+                "h": 330
+              },
+              "styles": {
+                "background": "#ffffff57",
+                "borderRadius": "24px",
+                "padding": "16px",
+                "border": "1px solid #ffffffd9"
+              },
+              "children": [
+                {
+                  "id": "n106",
+                  "name": "MemberAvatar",
+                  "component": "MemberAvatar",
+                  "componentPath": [
+                    "Home",
+                    "ClubWelcome",
+                    "FounderCard",
+                    "MemberAvatar"
+                  ],
+                  "sourceFile": "src/pages/home/ui/ClubWelcome.tsx:613",
+                  "tag": "span",
+                  "kind": "component",
+                  "classes": "block shrink-0 rounded-full",
+                  "rect": {
+                    "x": 33,
+                    "y": 2416,
+                    "w": 52,
+                    "h": 52
+                  },
+                  "styles": {
+                    "borderRadius": "33554400px"
+                  },
+                  "children": [
+                    {
+                      "id": "n105",
+                      "name": "GX",
+                      "component": "MemberAvatar",
+                      "componentPath": [
+                        "Home",
+                        "ClubWelcome",
+                        "FounderCard",
+                        "MemberAvatar"
+                      ],
+                      "sourceFile": "src/pages/home/ui/ClubWelcome.tsx:613",
+                      "tag": "span",
+                      "kind": "text",
+                      "text": "GX",
+                      "classes": "flex h-full w-full items-center justify-center rounded-full font-semibold",
+                      "rect": {
+                        "x": 33,
+                        "y": 2416,
+                        "w": 52,
+                        "h": 52
+                      },
+                      "styles": {
+                        "fontFamily": "Inter",
+                        "fontSize": "20px",
+                        "fontWeight": "600",
+                        "lineHeight": "30px",
+                        "color": "#b84f0b",
+                        "background": "#fde6d6",
+                        "borderRadius": "33554400px"
+                      }
+                    }
+                  ]
+                },
+                {
+                  "id": "n107",
+                  "name": "Klub asoschisi",
+                  "component": "FounderCard",
+                  "componentPath": [
+                    "RenderErrorBoundary",
+                    "Home",
+                    "ClubWelcome",
+                    "FounderCard"
+                  ],
+                  "sourceFile": "src/pages/home/ui/ClubWelcome.tsx:370",
+                  "tag": "p",
+                  "kind": "text",
+                  "text": "Klub asoschisi",
+                  "classes": "text-micro font-bold uppercase tracking-[0.08em] text-activity",
+                  "rect": {
+                    "x": 97,
+                    "y": 2424,
+                    "w": 161,
+                    "h": 14
+                  },
+                  "styles": {
+                    "fontFamily": "Inter",
+                    "fontSize": "11px",
+                    "fontWeight": "700",
+                    "lineHeight": "14px",
+                    "color": "#f47c20"
+                  }
+                },
+                {
+                  "id": "n108",
+                  "name": "Go‘zalxon Xamidova",
+                  "component": "FounderCard",
+                  "componentPath": [
+                    "RenderErrorBoundary",
+                    "Home",
+                    "ClubWelcome",
+                    "FounderCard"
+                  ],
+                  "sourceFile": "src/pages/home/ui/ClubWelcome.tsx:370",
+                  "tag": "p",
+                  "kind": "text",
+                  "text": "Go‘zalxon Xamidova",
+                  "classes": "truncate text-callout text-text",
+                  "rect": {
+                    "x": 97,
+                    "y": 2438,
+                    "w": 161,
+                    "h": 21
+                  },
+                  "styles": {
+                    "fontFamily": "Inter",
+                    "fontSize": "17px",
+                    "fontWeight": "600",
+                    "lineHeight": "21px",
+                    "color": "#132f61"
+                  }
+                },
+                {
+                  "id": "n109",
+                  "name": "Polsha va Estoniyada bolalar bilan ishlagan ",
+                  "component": "FounderCard",
+                  "componentPath": [
+                    "RenderErrorBoundary",
+                    "Home",
+                    "ClubWelcome",
+                    "FounderCard"
+                  ],
+                  "sourceFile": "src/pages/home/ui/ClubWelcome.tsx:370",
+                  "tag": "p",
+                  "kind": "text",
+                  "text": "Polsha va Estoniyada bolalar bilan ishlagan ",
+                  "classes": "mt-3 text-body font-normal leading-snug text-text-secondary",
+                  "rect": {
+                    "x": 33,
+                    "y": 2480,
+                    "w": 324,
+                    "h": 103
+                  },
+                  "styles": {
+                    "fontFamily": "Inter",
+                    "fontSize": "15px",
+                    "fontWeight": "400",
+                    "lineHeight": "21px",
+                    "color": "#132f61c2"
+                  }
+                },
+                {
+                  "id": "n110",
+                  "name": "span",
+                  "component": "FounderCard",
+                  "componentPath": [
+                    "RenderErrorBoundary",
+                    "Home",
+                    "ClubWelcome",
+                    "FounderCard"
+                  ],
+                  "sourceFile": "src/pages/home/ui/ClubWelcome.tsx:370",
+                  "tag": "span",
+                  "kind": "section",
+                  "classes": "h-1.5 w-1.5 shrink-0 rounded-full bg-activity",
+                  "rect": {
+                    "x": 33,
+                    "y": 2598,
+                    "w": 6,
+                    "h": 6
+                  },
+                  "styles": {
+                    "background": "#f47c20",
+                    "borderRadius": "33554400px"
+                  }
+                },
+                {
+                  "id": "n111",
+                  "name": "span",
+                  "component": "FounderCard",
+                  "componentPath": [
+                    "RenderErrorBoundary",
+                    "Home",
+                    "ClubWelcome",
+                    "FounderCard"
+                  ],
+                  "sourceFile": "src/pages/home/ui/ClubWelcome.tsx:370",
+                  "tag": "span",
+                  "kind": "section",
+                  "classes": "h-1.5 w-1.5 shrink-0 rounded-full bg-activity",
+                  "rect": {
+                    "x": 33,
+                    "y": 2619,
+                    "w": 6,
+                    "h": 6
+                  },
+                  "styles": {
+                    "background": "#f47c20",
+                    "borderRadius": "33554400px"
+                  }
+                },
+                {
+                  "id": "n112",
+                  "name": "span",
+                  "component": "FounderCard",
+                  "componentPath": [
+                    "RenderErrorBoundary",
+                    "Home",
+                    "ClubWelcome",
+                    "FounderCard"
+                  ],
+                  "sourceFile": "src/pages/home/ui/ClubWelcome.tsx:370",
+                  "tag": "span",
+                  "kind": "section",
+                  "classes": "h-1.5 w-1.5 shrink-0 rounded-full bg-activity",
+                  "rect": {
+                    "x": 33,
+                    "y": 2640,
+                    "w": 6,
+                    "h": 6
+                  },
+                  "styles": {
+                    "background": "#f47c20",
+                    "borderRadius": "33554400px"
+                  }
+                },
+                {
+                  "id": "n117",
+                  "name": "button",
+                  "component": "FounderCard",
+                  "componentPath": [
+                    "RenderErrorBoundary",
+                    "Home",
+                    "ClubWelcome",
+                    "FounderCard"
+                  ],
+                  "sourceFile": "src/pages/home/ui/ClubWelcome.tsx:370",
+                  "tag": "button",
+                  "kind": "button",
+                  "classes": "kk-pressable kk-glass-button mt-3 flex w-full items-center gap-2.5 rounded-full",
+                  "rect": {
+                    "x": 33,
+                    "y": 2663,
+                    "w": 324,
+                    "h": 48
+                  },
+                  "styles": {
+                    "fontFamily": "Inter",
+                    "fontSize": "16px",
+                    "fontWeight": "400",
+                    "lineHeight": "24px",
+                    "color": "#132f61",
+                    "borderRadius": "33554400px",
+                    "padding": "8px 14px 8px 8px",
+                    "gap": "10px"
+                  },
+                  "children": [
+                    {
+                      "id": "n114",
+                      "name": "span",
+                      "component": "FounderCard",
+                      "componentPath": [
+                        "RenderErrorBoundary",
+                        "Home",
+                        "ClubWelcome",
+                        "FounderCard"
+                      ],
+                      "sourceFile": "src/pages/home/ui/ClubWelcome.tsx:370",
+                      "tag": "span",
+                      "kind": "section",
+                      "classes": "flex h-8 w-8 shrink-0 items-center justify-center rounded-full bg-accent-soft",
+                      "rect": {
+                        "x": 41,
+                        "y": 2671,
+                        "w": 32,
+                        "h": 32
+                      },
+                      "styles": {
+                        "background": "#e2edfb",
+                        "borderRadius": "33554400px"
+                      },
+                      "children": [
+                        {
+                          "id": "n113",
+                          "name": "Send",
+                          "component": "Send",
+                          "componentPath": [
+                            "Home",
+                            "ClubWelcome",
+                            "FounderCard",
+                            "Send"
+                          ],
+                          "sourceFile": "src/pages/home/ui/ClubWelcome.tsx:644",
+                          "tag": "svg",
+                          "kind": "component",
+                          "rect": {
+                            "x": 50,
+                            "y": 2680,
+                            "w": 15,
+                            "h": 15
+                          },
+                          "styles": {}
+                        }
+                      ]
+                    },
+                    {
+                      "id": "n115",
+                      "name": "@GuzalMoonblog kanali",
+                      "component": "FounderCard",
+                      "componentPath": [
+                        "RenderErrorBoundary",
+                        "Home",
+                        "ClubWelcome",
+                        "FounderCard"
+                      ],
+                      "sourceFile": "src/pages/home/ui/ClubWelcome.tsx:370",
+                      "tag": "span",
+                      "kind": "text",
+                      "text": "@GuzalMoonblog kanali",
+                      "classes": "min-w-0 flex-1 truncate text-body font-semibold text-text",
+                      "rect": {
+                        "x": 83,
+                        "y": 2677,
+                        "w": 232,
+                        "h": 21
+                      },
+                      "styles": {
+                        "fontFamily": "Inter",
+                        "fontSize": "15px",
+                        "fontWeight": "600",
+                        "lineHeight": "21px",
+                        "color": "#132f61"
+                      }
+                    },
+                    {
+                      "id": "n116",
+                      "name": "ArtIcon",
+                      "component": "ArtIcon",
+                      "componentPath": [
+                        "Home",
+                        "ClubWelcome",
+                        "FounderCard",
+                        "ArtIcon"
+                      ],
+                      "sourceFile": "src/pages/home/ui/ClubWelcome.tsx:652",
+                      "tag": "span",
+                      "kind": "component",
+                      "classes": "block shrink-0",
+                      "rect": {
+                        "x": 325,
+                        "y": 2678,
+                        "w": 18,
+                        "h": 18
+                      },
+                      "styles": {
+                        "background": "#2465bf"
+                      }
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "n126",
+              "name": "section",
+              "component": "ClubWelcome",
+              "componentPath": [
+                "DataRoutes2",
+                "RenderErrorBoundary",
+                "Home",
+                "ClubWelcome"
+              ],
+              "sourceFile": "src/pages/home/ui/Home.tsx:97",
+              "tag": "section",
+              "kind": "section",
+              "classes": "kk-card kk-enter mt-2.5 px-4 py-4",
+              "rect": {
+                "x": 16,
+                "y": 2738,
+                "w": 358,
+                "h": 280
+              },
+              "styles": {
+                "background": "#ffffff57",
+                "borderRadius": "24px",
+                "padding": "16px",
+                "border": "1px solid #ffffffd9"
+              },
+              "children": [
+                {
+                  "id": "n119",
+                  "name": "Qo‘shilishdan oldin",
+                  "component": "ClubWelcome",
+                  "componentPath": [
+                    "DataRoutes2",
+                    "RenderErrorBoundary",
+                    "Home",
+                    "ClubWelcome"
+                  ],
+                  "sourceFile": "src/pages/home/ui/Home.tsx:97",
+                  "tag": "h2",
+                  "kind": "text",
+                  "text": "Qo‘shilishdan oldin",
+                  "classes": "text-callout",
+                  "rect": {
+                    "x": 33,
+                    "y": 2755,
+                    "w": 324,
+                    "h": 21
+                  },
+                  "styles": {
+                    "fontFamily": "Inter",
+                    "fontSize": "17px",
+                    "fontWeight": "600",
+                    "lineHeight": "21px",
+                    "color": "#132f61"
+                  }
+                },
+                {
+                  "id": "n120",
+                  "name": "Plus",
+                  "component": "Plus",
+                  "componentPath": [
+                    "RenderErrorBoundary",
+                    "Home",
+                    "ClubWelcome",
+                    "Plus"
+                  ],
+                  "sourceFile": "src/pages/home/ui/ClubWelcome.tsx:383",
+                  "tag": "svg",
+                  "kind": "component",
+                  "rect": {
+                    "x": 335,
+                    "y": 2803,
+                    "w": 25,
+                    "h": 25
+                  },
+                  "styles": {}
+                },
+                {
+                  "id": "n121",
+                  "name": "O‘yinlar kuniga atigi 15 daqiqa oladi va bos",
+                  "component": "ClubWelcome",
+                  "componentPath": [
+                    "DataRoutes2",
+                    "RenderErrorBoundary",
+                    "Home",
+                    "ClubWelcome"
+                  ],
+                  "sourceFile": "src/pages/home/ui/Home.tsx:97",
+                  "tag": "p",
+                  "kind": "text",
+                  "text": "O‘yinlar kuniga atigi 15 daqiqa oladi va bos",
+                  "classes": "mt-1.5 text-caption font-normal leading-snug text-text-secondary",
+                  "rect": {
+                    "x": 33,
+                    "y": 2843,
+                    "w": 324,
+                    "h": 54
+                  },
+                  "styles": {
+                    "fontFamily": "Inter",
+                    "fontSize": "13px",
+                    "fontWeight": "400",
+                    "lineHeight": "18px",
+                    "color": "#132f61c2"
+                  }
+                },
+                {
+                  "id": "n122",
+                  "name": "Plus",
+                  "component": "Plus",
+                  "componentPath": [
+                    "RenderErrorBoundary",
+                    "Home",
+                    "ClubWelcome",
+                    "Plus"
+                  ],
+                  "sourceFile": "src/pages/home/ui/ClubWelcome.tsx:383",
+                  "tag": "svg",
+                  "kind": "component",
+                  "rect": {
+                    "x": 339,
+                    "y": 2919,
+                    "w": 18,
+                    "h": 18
+                  },
+                  "styles": {}
+                },
+                {
+                  "id": "n123",
+                  "name": "Yo‘q. Hamma o‘yinlar uydagi oddiy narsalar —",
+                  "component": "ClubWelcome",
+                  "componentPath": [
+                    "DataRoutes2",
+                    "RenderErrorBoundary",
+                    "Home",
+                    "ClubWelcome"
+                  ],
+                  "sourceFile": "src/pages/home/ui/Home.tsx:97",
+                  "tag": "p",
+                  "kind": "text",
+                  "text": "Yo‘q. Hamma o‘yinlar uydagi oddiy narsalar —",
+                  "classes": "mt-1.5 text-caption font-normal leading-snug text-text-secondary",
+                  "rect": {
+                    "x": 33,
+                    "y": 2944,
+                    "w": 324,
+                    "h": 36
+                  },
+                  "styles": {
+                    "fontFamily": "Inter",
+                    "fontSize": "13px",
+                    "fontWeight": "400",
+                    "lineHeight": "18px",
+                    "color": "#132f61c2"
+                  }
+                },
+                {
+                  "id": "n124",
+                  "name": "Plus",
+                  "component": "Plus",
+                  "componentPath": [
+                    "RenderErrorBoundary",
+                    "Home",
+                    "ClubWelcome",
+                    "Plus"
+                  ],
+                  "sourceFile": "src/pages/home/ui/ClubWelcome.tsx:383",
+                  "tag": "svg",
+                  "kind": "component",
+                  "rect": {
+                    "x": 339,
+                    "y": 2971,
+                    "w": 18,
+                    "h": 18
+                  },
+                  "styles": {}
+                },
+                {
+                  "id": "n125",
+                  "name": "Ha. Har oyning mashg‘ulotlari 1,5–2,5, 2,5–4",
+                  "component": "ClubWelcome",
+                  "componentPath": [
+                    "DataRoutes2",
+                    "RenderErrorBoundary",
+                    "Home",
+                    "ClubWelcome"
+                  ],
+                  "sourceFile": "src/pages/home/ui/Home.tsx:97",
+                  "tag": "p",
+                  "kind": "text",
+                  "text": "Ha. Har oyning mashg‘ulotlari 1,5–2,5, 2,5–4",
+                  "classes": "mt-1.5 text-caption font-normal leading-snug text-text-secondary",
+                  "rect": {
+                    "x": 33,
+                    "y": 3007,
+                    "w": 324,
+                    "h": 54
+                  },
+                  "styles": {
+                    "fontFamily": "Inter",
+                    "fontSize": "13px",
+                    "fontWeight": "400",
+                    "lineHeight": "18px",
+                    "color": "#132f61c2"
+                  }
+                }
+              ]
+            },
+            {
+              "id": "n135",
+              "name": "section",
+              "component": "ClubWelcome",
+              "componentPath": [
+                "DataRoutes2",
+                "RenderErrorBoundary",
+                "Home",
+                "ClubWelcome"
+              ],
+              "sourceFile": "src/pages/home/ui/Home.tsx:97",
+              "tag": "section",
+              "kind": "section",
+              "classes": "kk-enter relative mt-2.5 overflow-hidden rounded-[var(--radius-xl,1.6rem)] px-5 pb-5 pt-6",
+              "rect": {
+                "x": 16,
+                "y": 3028,
+                "w": 358,
+                "h": 241
+              },
+              "styles": {
+                "borderRadius": "24px",
+                "padding": "24px 20px 20px 20px"
+              },
+              "children": [
+                {
+                  "id": "n127",
+                  "name": "Bugundan boshlang",
+                  "component": "ClubWelcome",
+                  "componentPath": [
+                    "DataRoutes2",
+                    "RenderErrorBoundary",
+                    "Home",
+                    "ClubWelcome"
+                  ],
+                  "sourceFile": "src/pages/home/ui/Home.tsx:97",
+                  "tag": "p",
+                  "kind": "text",
+                  "text": "Bugundan boshlang",
+                  "classes": "text-[0.6875rem] font-bold uppercase tracking-[0.1em] text-[#f6b62f]",
+                  "rect": {
+                    "x": 36,
+                    "y": 3052,
+                    "w": 318,
+                    "h": 17
+                  },
+                  "styles": {
+                    "fontFamily": "Inter",
+                    "fontSize": "11px",
+                    "fontWeight": "700",
+                    "lineHeight": "17px",
+                    "color": "#f6b62f"
+                  }
+                },
+                {
+                  "id": "n128",
+                  "name": "Yilni ekran emas, iliq xotiralar bilan to‘ld",
+                  "component": "ClubWelcome",
+                  "componentPath": [
+                    "DataRoutes2",
+                    "RenderErrorBoundary",
+                    "Home",
+                    "ClubWelcome"
+                  ],
+                  "sourceFile": "src/pages/home/ui/Home.tsx:97",
+                  "tag": "h2",
+                  "kind": "text",
+                  "text": "Yilni ekran emas, iliq xotiralar bilan to‘ld",
+                  "classes": "mt-2 text-[1.625rem] font-semibold leading-[1.12] text-[#fff8ee]",
+                  "rect": {
+                    "x": 36,
+                    "y": 3077,
+                    "w": 318,
+                    "h": 58
+                  },
+                  "styles": {
+                    "fontFamily": "Fraunces",
+                    "fontSize": "26px",
+                    "fontWeight": "600",
+                    "lineHeight": "29px",
+                    "color": "#fff8ee"
+                  }
+                },
+                {
+                  "id": "n129",
+                  "name": "Oz-oz, muntazamlik va mehr bilan.",
+                  "component": "ClubWelcome",
+                  "componentPath": [
+                    "DataRoutes2",
+                    "RenderErrorBoundary",
+                    "Home",
+                    "ClubWelcome"
+                  ],
+                  "sourceFile": "src/pages/home/ui/Home.tsx:97",
+                  "tag": "p",
+                  "kind": "text",
+                  "text": "Oz-oz, muntazamlik va mehr bilan.",
+                  "classes": "mt-2 text-caption font-normal text-white/70",
+                  "rect": {
+                    "x": 36,
+                    "y": 3143,
+                    "w": 318,
+                    "h": 17
+                  },
+                  "styles": {
+                    "fontFamily": "Inter",
+                    "fontSize": "13px",
+                    "fontWeight": "400",
+                    "lineHeight": "17px"
+                  }
+                },
+                {
+                  "id": "n134",
+                  "name": "PrimaryJoin",
+                  "component": "PrimaryJoin",
+                  "componentPath": [
+                    "RenderErrorBoundary",
+                    "Home",
+                    "ClubWelcome",
+                    "PrimaryJoin"
+                  ],
+                  "sourceFile": "src/pages/home/ui/ClubWelcome.tsx:408",
+                  "tag": "div",
+                  "kind": "component",
+                  "classes": "mt-4",
+                  "rect": {
+                    "x": 36,
+                    "y": 3176,
+                    "w": 318,
+                    "h": 74
+                  },
+                  "styles": {},
+                  "children": [
+                    {
+                      "id": "n132",
+                      "name": "button",
+                      "component": "PrimaryJoin",
+                      "componentPath": [
+                        "RenderErrorBoundary",
+                        "Home",
+                        "ClubWelcome",
+                        "PrimaryJoin"
+                      ],
+                      "sourceFile": "src/pages/home/ui/ClubWelcome.tsx:408",
+                      "tag": "button",
+                      "kind": "button",
+                      "classes": "kk-pressable relative flex w-full items-center justify-center gap-2 overflow-hidden",
+                      "rect": {
+                        "x": 36,
+                        "y": 3176,
+                        "w": 318,
+                        "h": 52
+                      },
+                      "styles": {
+                        "fontFamily": "Inter",
+                        "fontSize": "16px",
+                        "fontWeight": "700",
+                        "lineHeight": "24px",
+                        "color": "#ffffff",
+                        "borderRadius": "33554400px",
+                        "padding": "14px 0px",
+                        "gap": "8px"
+                      },
+                      "children": [
+                        {
+                          "id": "n130",
+                          "name": "Klubga qo‘shilish",
+                          "component": "PrimaryJoin",
+                          "componentPath": [
+                            "RenderErrorBoundary",
+                            "Home",
+                            "ClubWelcome",
+                            "PrimaryJoin"
+                          ],
+                          "sourceFile": "src/pages/home/ui/ClubWelcome.tsx:408",
+                          "tag": "span",
+                          "kind": "text",
+                          "text": "Klubga qo‘shilish",
+                          "classes": "relative",
+                          "rect": {
+                            "x": 116,
+                            "y": 3190,
+                            "w": 132,
+                            "h": 24
+                          },
+                          "styles": {
+                            "fontFamily": "Inter",
+                            "fontSize": "16px",
+                            "fontWeight": "700",
+                            "lineHeight": "24px",
+                            "color": "#ffffff"
+                          }
+                        },
+                        {
+                          "id": "n131",
+                          "name": "ArrowRight",
+                          "component": "ArrowRight",
+                          "componentPath": [
+                            "Home",
+                            "ClubWelcome",
+                            "PrimaryJoin",
+                            "ArrowRight"
+                          ],
+                          "sourceFile": "src/pages/home/ui/ClubWelcome.tsx:465",
+                          "tag": "svg",
+                          "kind": "component",
+                          "rect": {
+                            "x": 256,
+                            "y": 3193,
+                            "w": 18,
+                            "h": 18
+                          },
+                          "styles": {}
+                        }
+                      ]
+                    },
+                    {
+                      "id": "n133",
+                      "name": "Muddatni Raqamli Dokon do‘konida tanlaysiz ·",
+                      "component": "PrimaryJoin",
+                      "componentPath": [
+                        "RenderErrorBoundary",
+                        "Home",
+                        "ClubWelcome",
+                        "PrimaryJoin"
+                      ],
+                      "sourceFile": "src/pages/home/ui/ClubWelcome.tsx:408",
+                      "tag": "p",
+                      "kind": "text",
+                      "text": "Muddatni Raqamli Dokon do‘konida tanlaysiz ·",
+                      "classes": "mt-2 text-center text-micro font-medium text-white/60",
+                      "rect": {
+                        "x": 36,
+                        "y": 3236,
+                        "w": 318,
+                        "h": 14
+                      },
+                      "styles": {
+                        "fontFamily": "Inter",
+                        "fontSize": "11px",
+                        "fontWeight": "500",
+                        "lineHeight": "14px"
+                      }
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "n156",
+          "name": "TabBar",
+          "component": "TabBar",
+          "componentPath": [
+            "DataRoutes2",
+            "RenderErrorBoundary",
+            "TabBar"
+          ],
+          "sourceFile": "src/shared/layouts/base-layout/BaseLayout.tsx:208",
+          "tag": "nav",
+          "kind": "component",
+          "classes": "fixed inset-x-3 z-10 mx-auto max-w-lg",
+          "rect": {
+            "x": 12,
+            "y": 3370,
+            "w": 366,
+            "h": 68
+          },
+          "styles": {},
+          "children": [
+            {
+              "id": "n137",
+              "name": "div",
+              "component": "TabBar",
+              "componentPath": [
+                "DataRoutes2",
+                "RenderErrorBoundary",
+                "TabBar"
+              ],
+              "sourceFile": "src/shared/layouts/base-layout/BaseLayout.tsx:208",
+              "tag": "div",
+              "kind": "section",
+              "classes": "kk-glass-bar absolute inset-0 rounded-[var(--radius-xl)]",
+              "rect": {
+                "x": 12,
+                "y": 3370,
+                "w": 366,
+                "h": 68
+              },
+              "styles": {
+                "background": "#ffffff42",
+                "borderRadius": "24px"
+              }
+            },
+            {
+              "id": "n138",
+              "name": "Art",
+              "component": "Art",
+              "componentPath": [
+                "RenderErrorBoundary",
+                "TabBar",
+                "Comet",
+                "Art"
+              ],
+              "sourceFile": "src/shared/ui/glass-art/index.tsx:103",
+              "tag": "svg",
+              "kind": "component",
+              "rect": {
+                "x": 8,
+                "y": 3374,
+                "w": 36,
+                "h": 36
+              },
+              "styles": {}
+            },
+            {
+              "id": "n139",
+              "name": "Art",
+              "component": "Art",
+              "componentPath": [
+                "RenderErrorBoundary",
+                "TabBar",
+                "RingedPlanet",
+                "Art"
+              ],
+              "sourceFile": "src/shared/ui/glass-art/index.tsx:31",
+              "tag": "svg",
+              "kind": "component",
+              "rect": {
+                "x": 122,
+                "y": 3368,
+                "w": 32,
+                "h": 32
+              },
+              "styles": {}
+            },
+            {
+              "id": "n140",
+              "name": "Art",
+              "component": "Art",
+              "componentPath": [
+                "RenderErrorBoundary",
+                "TabBar",
+                "Sparkle",
+                "Art"
+              ],
+              "sourceFile": "src/shared/ui/glass-art/index.tsx:173",
+              "tag": "svg",
+              "kind": "component",
+              "rect": {
+                "x": 144,
+                "y": 3418,
+                "w": 8,
+                "h": 8
+              },
+              "styles": {}
+            },
+            {
+              "id": "n141",
+              "name": "Art",
+              "component": "Art",
+              "componentPath": [
+                "RenderErrorBoundary",
+                "TabBar",
+                "CrescentMoon",
+                "Art"
+              ],
+              "sourceFile": "src/shared/ui/glass-art/index.tsx:75",
+              "tag": "svg",
+              "kind": "component",
+              "rect": {
+                "x": 239,
+                "y": 3406,
+                "w": 28,
+                "h": 28
+              },
+              "styles": {}
+            },
+            {
+              "id": "n142",
+              "name": "Art",
+              "component": "Art",
+              "componentPath": [
+                "RenderErrorBoundary",
+                "TabBar",
+                "Sparkle",
+                "Art"
+              ],
+              "sourceFile": "src/shared/ui/glass-art/index.tsx:173",
+              "tag": "svg",
+              "kind": "component",
+              "rect": {
+                "x": 265,
+                "y": 3382,
+                "w": 8,
+                "h": 8
+              },
+              "styles": {}
+            },
+            {
+              "id": "n143",
+              "name": "Art",
+              "component": "Art",
+              "componentPath": [
+                "RenderErrorBoundary",
+                "TabBar",
+                "DawnSun",
+                "Art"
+              ],
+              "sourceFile": "src/shared/ui/glass-art/index.tsx:138",
+              "tag": "svg",
+              "kind": "component",
+              "rect": {
+                "x": 342,
+                "y": 3366,
+                "w": 40,
+                "h": 40
+              },
+              "styles": {}
+            },
+            {
+              "id": "n146",
+              "name": "button",
+              "component": "TabBar",
+              "componentPath": [
+                "DataRoutes2",
+                "RenderErrorBoundary",
+                "TabBar"
+              ],
+              "sourceFile": "src/shared/layouts/base-layout/BaseLayout.tsx:208",
+              "tag": "button",
+              "kind": "button",
+              "classes": "kk-pressable relative flex min-w-0 flex-1 flex-col items-center justify-center",
+              "rect": {
+                "x": 18,
+                "y": 3370,
+                "w": 89,
+                "h": 68
+              },
+              "styles": {
+                "fontFamily": "Inter",
+                "fontSize": "16px",
+                "fontWeight": "400",
+                "lineHeight": "24px",
+                "color": "#132f61",
+                "gap": "4px"
+              },
+              "children": [
+                {
+                  "id": "n144",
+                  "name": "DiscoveryTabIcon",
+                  "component": "DiscoveryTabIcon",
+                  "componentPath": [
+                    "DataRoutes2",
+                    "RenderErrorBoundary",
+                    "TabBar",
+                    "DiscoveryTabIcon"
+                  ],
+                  "sourceFile": "src/shared/layouts/base-layout/BaseLayout.tsx:26",
+                  "tag": "svg",
+                  "kind": "component",
+                  "rect": {
+                    "x": 49,
+                    "y": 3384,
+                    "w": 26,
+                    "h": 26
+                  },
+                  "styles": {}
+                },
+                {
+                  "id": "n145",
+                  "name": "Kashfiyot",
+                  "component": "TabBar",
+                  "componentPath": [
+                    "DataRoutes2",
+                    "RenderErrorBoundary",
+                    "TabBar"
+                  ],
+                  "sourceFile": "src/shared/layouts/base-layout/BaseLayout.tsx:208",
+                  "tag": "span",
+                  "kind": "text",
+                  "text": "Kashfiyot",
+                  "classes": "text-micro leading-none transition-colors duration-200 font-semibold text-accent-dark",
+                  "rect": {
+                    "x": 37,
+                    "y": 3414,
+                    "w": 51,
+                    "h": 11
+                  },
+                  "styles": {
+                    "fontFamily": "Inter",
+                    "fontSize": "11px",
+                    "fontWeight": "600",
+                    "lineHeight": "11px",
+                    "color": "#1d4f97"
+                  }
+                }
+              ]
+            },
+            {
+              "id": "n149",
+              "name": "button",
+              "component": "TabBar",
+              "componentPath": [
+                "DataRoutes2",
+                "RenderErrorBoundary",
+                "TabBar"
+              ],
+              "sourceFile": "src/shared/layouts/base-layout/BaseLayout.tsx:208",
+              "tag": "button",
+              "kind": "button",
+              "classes": "kk-pressable relative flex min-w-0 flex-1 flex-col items-center justify-center",
+              "rect": {
+                "x": 107,
+                "y": 3370,
+                "w": 89,
+                "h": 68
+              },
+              "styles": {
+                "fontFamily": "Inter",
+                "fontSize": "16px",
+                "fontWeight": "400",
+                "lineHeight": "24px",
+                "color": "#132f61",
+                "gap": "4px"
+              },
+              "children": [
+                {
+                  "id": "n147",
+                  "name": "CertificateTabIcon",
+                  "component": "CertificateTabIcon",
+                  "componentPath": [
+                    "DataRoutes2",
+                    "RenderErrorBoundary",
+                    "TabBar",
+                    "CertificateTabIcon"
+                  ],
+                  "sourceFile": "src/shared/layouts/base-layout/BaseLayout.tsx:33",
+                  "tag": "svg",
+                  "kind": "component",
+                  "rect": {
+                    "x": 138,
+                    "y": 3384,
+                    "w": 26,
+                    "h": 26
+                  },
+                  "styles": {}
+                },
+                {
+                  "id": "n148",
+                  "name": "Sertifikat",
+                  "component": "TabBar",
+                  "componentPath": [
+                    "DataRoutes2",
+                    "RenderErrorBoundary",
+                    "TabBar"
+                  ],
+                  "sourceFile": "src/shared/layouts/base-layout/BaseLayout.tsx:208",
+                  "tag": "span",
+                  "kind": "text",
+                  "text": "Sertifikat",
+                  "classes": "text-micro leading-none transition-colors duration-200 font-medium text-text-secondary",
+                  "rect": {
+                    "x": 127,
+                    "y": 3414,
+                    "w": 48,
+                    "h": 11
+                  },
+                  "styles": {
+                    "fontFamily": "Inter",
+                    "fontSize": "11px",
+                    "fontWeight": "500",
+                    "lineHeight": "11px",
+                    "color": "#132f61c2"
+                  }
+                }
+              ]
+            },
+            {
+              "id": "n152",
+              "name": "button",
+              "component": "TabBar",
+              "componentPath": [
+                "DataRoutes2",
+                "RenderErrorBoundary",
+                "TabBar"
+              ],
+              "sourceFile": "src/shared/layouts/base-layout/BaseLayout.tsx:208",
+              "tag": "button",
+              "kind": "button",
+              "classes": "kk-pressable relative flex min-w-0 flex-1 flex-col items-center justify-center",
+              "rect": {
+                "x": 195,
+                "y": 3370,
+                "w": 89,
+                "h": 68
+              },
+              "styles": {
+                "fontFamily": "Inter",
+                "fontSize": "16px",
+                "fontWeight": "400",
+                "lineHeight": "24px",
+                "color": "#132f61",
+                "gap": "4px"
+              },
+              "children": [
+                {
+                  "id": "n150",
+                  "name": "TeamTabIcon",
+                  "component": "TeamTabIcon",
+                  "componentPath": [
+                    "DataRoutes2",
+                    "RenderErrorBoundary",
+                    "TabBar",
+                    "TeamTabIcon"
+                  ],
+                  "sourceFile": "src/shared/layouts/base-layout/BaseLayout.tsx:39",
+                  "tag": "svg",
+                  "kind": "component",
+                  "rect": {
+                    "x": 226,
+                    "y": 3384,
+                    "w": 26,
+                    "h": 26
+                  },
+                  "styles": {}
+                },
+                {
+                  "id": "n151",
+                  "name": "Guruh",
+                  "component": "TabBar",
+                  "componentPath": [
+                    "DataRoutes2",
+                    "RenderErrorBoundary",
+                    "TabBar"
+                  ],
+                  "sourceFile": "src/shared/layouts/base-layout/BaseLayout.tsx:208",
+                  "tag": "span",
+                  "kind": "text",
+                  "text": "Guruh",
+                  "classes": "text-micro leading-none transition-colors duration-200 font-medium text-text-secondary",
+                  "rect": {
+                    "x": 223,
+                    "y": 3414,
+                    "w": 33,
+                    "h": 11
+                  },
+                  "styles": {
+                    "fontFamily": "Inter",
+                    "fontSize": "11px",
+                    "fontWeight": "500",
+                    "lineHeight": "11px",
+                    "color": "#132f61c2"
+                  }
+                }
+              ]
+            },
+            {
+              "id": "n155",
+              "name": "button",
+              "component": "TabBar",
+              "componentPath": [
+                "DataRoutes2",
+                "RenderErrorBoundary",
+                "TabBar"
+              ],
+              "sourceFile": "src/shared/layouts/base-layout/BaseLayout.tsx:208",
+              "tag": "button",
+              "kind": "button",
+              "classes": "kk-pressable relative flex min-w-0 flex-1 flex-col items-center justify-center",
+              "rect": {
+                "x": 284,
+                "y": 3370,
+                "w": 89,
+                "h": 68
+              },
+              "styles": {
+                "fontFamily": "Inter",
+                "fontSize": "16px",
+                "fontWeight": "400",
+                "lineHeight": "24px",
+                "color": "#132f61",
+                "gap": "4px"
+              },
+              "children": [
+                {
+                  "id": "n153",
+                  "name": "ProfileTabIcon",
+                  "component": "ProfileTabIcon",
+                  "componentPath": [
+                    "DataRoutes2",
+                    "RenderErrorBoundary",
+                    "TabBar",
+                    "ProfileTabIcon"
+                  ],
+                  "sourceFile": "src/shared/layouts/base-layout/BaseLayout.tsx:44",
+                  "tag": "svg",
+                  "kind": "component",
+                  "rect": {
+                    "x": 315,
+                    "y": 3384,
+                    "w": 26,
+                    "h": 26
+                  },
+                  "styles": {}
+                },
+                {
+                  "id": "n154",
+                  "name": "Profil",
+                  "component": "TabBar",
+                  "componentPath": [
+                    "DataRoutes2",
+                    "RenderErrorBoundary",
+                    "TabBar"
+                  ],
+                  "sourceFile": "src/shared/layouts/base-layout/BaseLayout.tsx:208",
+                  "tag": "span",
+                  "kind": "text",
+                  "text": "Profil",
+                  "classes": "text-micro leading-none transition-colors duration-200 font-medium text-text-secondary",
+                  "rect": {
+                    "x": 314,
+                    "y": 3414,
+                    "w": 28,
+                    "h": 11
+                  },
+                  "styles": {
+                    "fontFamily": "Inter",
+                    "fontSize": "11px",
+                    "fontWeight": "500",
+                    "lineHeight": "11px",
+                    "color": "#132f61c2"
+                  }
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
