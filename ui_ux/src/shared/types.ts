@@ -420,3 +420,68 @@ export function formatBatchBoardCommentsMessage(params: {
 
   return lines.join('\n');
 }
+
+/**
+ * Formats a chat command triggered when the user confirms "Implement" on a
+ * New Features subsection (after promoting it into Current and removing the draft subsection).
+ */
+export function formatImplementFeatureSectionMessage(params: {
+  projectId: string;
+  projectName: string;
+  section: BoardFeatureSection;
+  relatedTodos?: BoardCommentRecord[];
+}): string {
+  const { projectId, projectName, section, relatedTodos = [] } = params;
+  const headerTag =
+    projectId === 'kashfiyotchim'
+      ? '[Design board · Implement]'
+      : `[Design board · ${projectName} · Implement]`;
+
+  const screenList = section.screens || [];
+  const lines: string[] = [
+    `${headerTag} Implement "${section.title}" (${section.id})`,
+    `The user confirmed implementing this New Features subsection and moved its ${screenList.length} ${
+      screenList.length === 1 ? 'screen' : 'screens'
+    } into Current (removed from New Features).`,
+    '',
+    'Screens in this feature:',
+  ];
+
+  screenList.forEach((s, i) => {
+    const codeHint = s.sourceCode ? ` · code: ${s.sourceCode}` : '';
+    lines.push(`${i + 1}. ${s.name} (id: ${s.id}, path: ${s.path}${codeHint})`);
+  });
+
+  if (relatedTodos.length > 0) {
+    lines.push('', 'Requested changes / notes:');
+    relatedTodos.forEach((t, i) => {
+      const sec = t.section ? ` [${t.section}]` : '';
+      lines.push(`${i + 1}. ${t.screenName}${sec}: ${t.comment.trim()}`);
+    });
+  }
+
+  lines.push('');
+  if (projectId === 'kashfiyotchim') {
+    lines.push(
+      `Implement and finalize these changes cleanly in the Kashfiyotchim codebase (user_front / admin_front / backend if needed), following each app's CLAUDE.md.`,
+      `Run typechecks/tests to verify everything passes. Do NOT create a new subsection under New Features — if any screen changes further, refresh it directly in Current with:`,
+      ...screenList.map((s) => `kashfiyotchim/scripts/design-board/capture.sh --screen ${s.id}`),
+      `Leave uncommitted unless asked to commit/deploy, and summarize what was implemented.`
+    );
+  } else if (projectId === 'goal-tracker') {
+    const keys = Array.from(
+      new Set(screenList.map((s) => s.captureKey || s.id.replace(/_dark$/, '')))
+    );
+    lines.push(
+      `Implement and finalize these changes cleanly in goal-tracker following CLAUDE.md, write and run all relevant tests, and if any screen changes further refresh Current with:`,
+      `ONLY=${keys.join(',')} sh dev_tools/screenshots.sh`,
+      `and node ui_ux/scripts/sync-goal-tracker.mjs (without --section). Summarize what was implemented.`
+    );
+  } else {
+    lines.push(
+      `Implement and finalize these changes cleanly in ${projectName} following its CLAUDE.md, run tests, and update Current on the Design Board.`
+    );
+  }
+
+  return lines.join('\n');
+}

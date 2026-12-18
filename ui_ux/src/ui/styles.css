@@ -1818,17 +1818,51 @@ textarea:focus-visible,
   position: relative;
 }
 
-.fg-tree-nf-actions {
+.fg-tree-nf-inline-actions {
   display: inline-flex;
   align-items: center;
-  gap: 1px;
-  opacity: 0;
-  transition: opacity 120ms ease-out;
+  gap: 3px;
   flex-shrink: 0;
 }
 
-.fg-tree-nf-row:hover .fg-tree-nf-actions,
-.fg-tree-nf-row:focus-within .fg-tree-nf-actions {
+.fg-tree-implement-btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 4px;
+  height: 22px;
+  padding: 0 7px;
+  border-radius: 6px;
+  border: 1px solid rgba(139, 92, 246, 0.34);
+  background: rgba(139, 92, 246, 0.14);
+  color: #a78bfa;
+  font-size: 10.5px;
+  font-weight: 600;
+  cursor: pointer;
+  white-space: nowrap;
+  transition: background-color 120ms ease-out, border-color 120ms ease-out, color 120ms ease-out, transform 110ms ease-out;
+}
+
+:root[data-theme='light'] .fg-tree-implement-btn {
+  color: #6d28d9;
+}
+
+.fg-tree-implement-btn:hover {
+  background: #8b5cf6;
+  border-color: #8b5cf6;
+  color: #ffffff;
+}
+
+.fg-tree-implement-btn:active {
+  transform: scale(0.96);
+}
+
+.fg-tree-nf-del {
+  opacity: 0;
+  transition: opacity 120ms ease-out, background-color 120ms ease-out, color 120ms ease-out;
+}
+
+.fg-tree-nf-row:hover .fg-tree-nf-del,
+.fg-tree-nf-row:focus-within .fg-tree-nf-del {
   opacity: 1;
 }
 
@@ -1837,32 +1871,31 @@ textarea:focus-visible,
   background: rgba(139, 92, 246, 0.03);
 }
 
-.fg-section-promote {
+.fg-section-implement {
   pointer-events: auto;
   display: inline-flex;
   align-items: center;
-  gap: 4px;
+  gap: 5px;
   margin-left: 6px;
-  height: 20px;
-  padding: 0 7px;
-  border-radius: 5px;
-  border: 1px solid rgba(139, 92, 246, 0.35);
-  background: rgba(139, 92, 246, 0.14);
-  color: #a78bfa;
-  font-size: 10.5px;
+  height: 22px;
+  padding: 0 9px;
+  border-radius: 6px;
+  border: 1px solid transparent;
+  background: #8b5cf6;
+  color: #ffffff;
+  font-size: 11px;
   font-weight: 600;
   cursor: pointer;
-  transition: background-color 120ms ease-out, color 120ms ease-out;
+  box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.2), 0 1px 3px rgba(0, 0, 0, 0.24);
+  transition: background-color 120ms ease-out, transform 110ms ease-out;
 }
 
-:root[data-theme='light'] .fg-section-promote {
-  color: #6d28d9;
+.fg-section-implement:hover {
+  background: #7c3aed;
 }
 
-.fg-section-promote:hover {
-  background: #8b5cf6;
-  border-color: #8b5cf6;
-  color: #ffffff;
+.fg-section-implement:active {
+  transform: scale(0.96);
 }
 
 .fg-nf-tag {
@@ -1999,6 +2032,172 @@ textarea:focus-visible,
   font-size: 11.5px;
   font-weight: 500;
   color: var(--fg-green);
+}
+
+/* ============================================================================
+   Native Modal Confirmation Dialog (Top Layer)
+   ============================================================================ */
+
+dialog.fg-modal {
+  padding: 0;
+  border: 0;
+  background: transparent;
+  color: var(--fg-text);
+  max-width: min(440px, calc(100vw - 32px));
+  width: 100%;
+  overflow: visible;
+}
+
+dialog.fg-modal:modal {
+  overscroll-behavior: contain;
+}
+
+dialog.fg-modal[open] {
+  display: block;
+  animation: fg-modal-in 170ms var(--fg-ease-out);
+}
+
+dialog.fg-modal::backdrop {
+  background: rgba(6, 8, 12, 0.62);
+  backdrop-filter: blur(5px);
+  -webkit-backdrop-filter: blur(5px);
+  overflow: hidden;
+  overscroll-behavior: contain;
+}
+
+:root[data-theme='light'] dialog.fg-modal::backdrop {
+  background: rgba(15, 23, 42, 0.38);
+}
+
+.fg-modal-card {
+  background: var(--fg-elevated-solid);
+  border: 1px solid var(--fg-border-strong);
+  border-radius: 14px;
+  box-shadow: var(--fg-shadow-lg);
+  overflow: hidden;
+  display: flex;
+  flex-direction: column;
+}
+
+.fg-modal-head {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+  padding: 14px 14px 12px 16px;
+  border-bottom: 1px solid var(--fg-border);
+}
+
+.fg-modal-title-wrap {
+  display: flex;
+  align-items: center;
+  gap: 9px;
+  min-width: 0;
+}
+
+.fg-modal-badge {
+  width: 26px;
+  height: 26px;
+  border-radius: 8px;
+  background: rgba(139, 92, 246, 0.16);
+  color: #a78bfa;
+  display: grid;
+  place-items: center;
+  flex-shrink: 0;
+}
+
+:root[data-theme='light'] .fg-modal-badge {
+  color: #6d28d9;
+}
+
+.fg-modal-title {
+  margin: 0;
+  font-size: 14px;
+  font-weight: 600;
+  letter-spacing: -0.01em;
+  color: var(--fg-text);
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.fg-modal-body {
+  padding: 14px 16px 16px;
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.fg-modal-desc {
+  margin: 0;
+  font-size: 12.5px;
+  line-height: 1.55;
+  color: var(--fg-text-dim);
+}
+
+.fg-modal-desc strong {
+  color: var(--fg-text);
+  font-weight: 600;
+}
+
+.fg-modal-screen-list {
+  list-style: none;
+  margin: 0;
+  padding: 6px;
+  border-radius: 10px;
+  background: var(--fg-surface);
+  border: 1px solid var(--fg-border);
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+  max-height: 180px;
+  overflow-y: auto;
+}
+
+.fg-modal-screen-item {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  padding: 6px 8px;
+  border-radius: 6px;
+  font-size: 12px;
+}
+
+.fg-modal-screen-name {
+  font-weight: 500;
+  color: var(--fg-text);
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.fg-modal-screen-path {
+  margin-left: auto;
+  font-size: 11px;
+  font-family: var(--fg-mono);
+  color: var(--fg-text-muted);
+  flex-shrink: 0;
+}
+
+.fg-modal-foot {
+  display: flex;
+  align-items: center;
+  justify-content: flex-end;
+  gap: 8px;
+  padding: 12px 16px;
+  border-top: 1px solid var(--fg-border);
+  background: var(--fg-chrome);
+}
+
+@keyframes fg-modal-in {
+  from {
+    opacity: 0;
+    transform: scale(0.96);
+  }
+  to {
+    opacity: 1;
+    transform: scale(1);
+  }
 }
 
 /* ============================================================================

@@ -225,3 +225,11 @@ export function IconMinus({ size = 13, className }: IconProps) {
     </svg>
   );
 }
+
+export function IconPlay({ size = 12, className }: IconProps) {
+  return (
+    <svg {...base(size, className)}>
+      <path d="M4.5 3.25l8 4.75-8 4.75v-9.5z" fill="currentColor" strokeLinejoin="round" />
+    </svg>
+  );
+}

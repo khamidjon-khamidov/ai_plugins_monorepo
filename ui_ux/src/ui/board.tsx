@@ -7,6 +7,7 @@ import {
 import {
   formatBatchBoardCommentsMessage,
   formatBoardCommentMessage,
+  formatImplementFeatureSectionMessage,
   slugifySectionTitle,
   type BoardCommentRecord,
   type BoardFeatureSection,
@@ -37,6 +38,7 @@ import {
   IconMoon,
   IconPanelRight,
   IconPinPlus,
+  IconPlay,
   IconPlus,
   IconRefresh,
   IconRotateCcw,
@@ -608,6 +610,9 @@ export function DesignBoardApp() {
   const [replyDraft, setReplyDraft] = useState('');
   const [newFeatureNameDraft, setNewFeatureNameDraft] = useState('');
   const [sendingBatch, setSendingBatch] = useState(false);
+  const [implementTarget, setImplementTarget] = useState<BoardFeatureSection | null>(null);
+  const [implementing, setImplementing] = useState(false);
+  const implementDialogRef = useRef<HTMLDialogElement | null>(null);
   const [toast, setToast] = useState<string | null>(null);
 
   const activeProject = useMemo(
@@ -1577,6 +1582,129 @@ export function DesignBoardApp() {
     [staticMode, activeProjectId, activeTab, applyProjectPayload, showToast]
   );
 
+  // Sync native <dialog> top-layer modal open/close + Safari closedby="any" light-dismiss fallback
+  useEffect(() => {
+    const dialog = implementDialogRef.current;
+    if (!dialog) return;
+    if (implementTarget) {
+      if (!dialog.open) {
+        try {
+          dialog.showModal();
+        } catch {}
+      }
+    } else if (dialog.open) {
+      dialog.close();
+    }
+  }, [implementTarget]);
+
+  useEffect(() => {
+    const dialog = implementDialogRef.current;
+    if (!dialog || 'closedBy' in HTMLDialogElement.prototype) return;
+    let pressedOutside = false;
+    const isOutside = (e: PointerEvent) => {
+      const r = dialog.getBoundingClientRect();
+      return e.clientX < r.left || e.clientX > r.right || e.clientY < r.top || e.clientY > r.bottom;
+    };
+    const onDown = (e: PointerEvent) => {
+      pressedOutside = isOutside(e);
+    };
+    const onUp = (e: PointerEvent) => {
+      if (pressedOutside && isOutside(e) && dialog.open) dialog.close();
+      pressedOutside = false;
+    };
+    dialog.addEventListener('pointerdown', onDown);
+    dialog.addEventListener('pointerup', onUp);
+    return () => {
+      dialog.removeEventListener('pointerdown', onDown);
+      dialog.removeEventListener('pointerup', onUp);
+    };
+  }, []);
+
+  const handleConfirmImplement = useCallback(async () => {
+    if (!implementTarget || implementing) return;
+    const section = implementTarget;
+    const projectName = activeProject?.name || manifest?.projectName || activeProjectId;
+    const secScreenIds = new Set((section.screens || []).map((s) => s.id));
+    const relatedTodos = comments.filter(
+      (c) => !c.resolved && (c.featureSectionId === section.id || secScreenIds.has(c.screenId))
+    );
+
+    const cmdText = formatImplementFeatureSectionMessage({
+      projectId: activeProjectId,
+      projectName,
+      section,
+      relatedTodos,
+    });
+
+    setImplementing(true);
+    try {
+      if (!staticMode && canMessage && mcpAppRef.current) {
+        await mcpAppRef.current.sendMessage({
+          role: 'user',
+          content: [{ type: 'text', text: cmdText }],
+        });
+        const res = await mcpAppRef.current.callServerTool({
+          name: 'app_manage_feature_section',
+          arguments: {
+            projectId: activeProjectId,
+            sectionId: section.id,
+            action: 'promote',
+            title: section.title,
+          },
+        });
+        const sc = res?.structuredContent as any;
+        if (sc?.ok) {
+          setManifest((prev) => {
+            applyProjectPayload(sc, prev);
+            return sc.manifest ?? prev;
+          });
+        }
+        setActiveTab('all');
+        setImplementTarget(null);
+        showToast(`Sent implement command · "${section.title}" moved to Current`);
+      } else {
+        try {
+          await navigator.clipboard.writeText(cmdText);
+        } catch {}
+        // Promote into Current in-memory for immediate visual feedback in static viewer
+        setManifest((prev) => {
+          if (!prev) return prev;
+          const nextScreens = [...(prev.screens || [])];
+          const idxById = new Map(nextScreens.map((s, i) => [s.id, i]));
+          for (const s of section.screens || []) {
+            const promoted: BoardScreen = { ...s };
+            delete promoted.featureSectionId;
+            if (idxById.has(s.id)) nextScreens[idxById.get(s.id)!] = promoted;
+            else nextScreens.push(promoted);
+          }
+          return {
+            ...prev,
+            screens: nextScreens,
+            newFeatures: (prev.newFeatures || []).filter((nf) => nf.id !== section.id),
+          };
+        });
+        setActiveTab('all');
+        setImplementTarget(null);
+        showToast(`Implement command copied · "${section.title}" moved to Current`);
+      }
+    } catch {
+      showToast(`Failed to send implement command for "${section.title}"`);
+    } finally {
+      setImplementing(false);
+    }
+  }, [
+    implementTarget,
+    implementing,
+    activeProject,
+    manifest,
+    activeProjectId,
+    comments,
+    staticMode,
+    canMessage,
+    applyProjectPayload,
+    showToast,
+  ]);
+
   const openComments = useMemo(() => comments.filter((c) => !c.resolved), [comments]);
   const unsentComments = useMemo(() => comments.filter(isUnsentTodo), [comments]);
   const unsentScreenCount = useMemo(
@@ -2052,19 +2180,21 @@ export function DesignBoardApp() {
                     )}
                     <span className="fg-section-title">{row.feature.label}</span>
                     <span className="fg-section-count">{row.frames.length}</span>
-                    {row.featureSectionId && !staticMode && (
-                      <button
-                        type="button"
-                        className="fg-section-promote"
-                        title="Promote this subsection's screens into Current"
-                        onClick={() =>
-                          void handleManageFeatureSection(row.featureSectionId!, 'promote', row.feature.label)
-                        }
-                      >
-                        <IconCheck size={11} />
-                        <span>Promote to Current</span>
-                      </button>
-                    )}
+                    {row.featureSectionId && (() => {
+                      const sec = newFeatures.find((nf) => nf.id === row.featureSectionId);
+                      if (!sec) return null;
+                      return (
+                        <button
+                          type="button"
+                          className="fg-section-implement"
+                          title="Implement this feature in chat and move it to Current"
+                          onClick={() => setImplementTarget(sec)}
+                        >
+                          <IconPlay size={10} />
+                          <span>Implement</span>
+                        </button>
+                      );
+                    })()}
                   </div>
                 </div>
               ))}
@@ -2824,28 +2954,28 @@ export function DesignBoardApp() {
                                           </span>
                                           <span className="fg-tree-count">{nfScreens.length}</span>
                                         </button>
-                                        {!staticMode && (
-                                          <span className="fg-tree-nf-actions">
+                                        <span className="fg-tree-nf-inline-actions">
+                                          <button
+                                            type="button"
+                                            className="fg-tree-implement-btn"
+                                            title={`Implement "${nf.title}" in chat and move to Current`}
+                                            onClick={() => setImplementTarget(nf)}
+                                          >
+                                            <IconPlay size={9} />
+                                            <span>Implement</span>
+                                          </button>
+                                          {!staticMode && (
                                             <button
                                               type="button"
-                                              className="fg-icon-btn"
-                                              title="Promote to Current"
-                                              aria-label={`Promote ${nf.title} to Current`}
-                                              onClick={() => void handleManageFeatureSection(nf.id, 'promote', nf.title)}
-                                            >
-                                              <IconCheck size={11} />
-                                            </button>
-                                            <button
-                                              type="button"
-                                              className="fg-icon-btn fg-icon-btn-danger"
+                                              className="fg-icon-btn fg-icon-btn-danger fg-tree-nf-del"
                                               title="Delete subsection"
                                               aria-label={`Delete ${nf.title}`}
                                               onClick={() => void handleManageFeatureSection(nf.id, 'delete', nf.title)}
                                             >
                                               <IconTrash size={11} />
                                             </button>
-                                          </span>
-                                        )}
+                                          )}
+                                        </span>
                                       </div>
 
                                       {!nfCollapsed && (
@@ -3175,6 +3305,90 @@ export function DesignBoardApp() {
           </aside>
         )}
       </div>
+
+      {/* Native Modal Confirmation Dialog for Implementing a New Features Subsection */}
+      <dialog
+        ref={implementDialogRef}
+        className="fg-modal"
+        aria-labelledby="fg-implement-title"
+        {...({ closedby: 'any' } as any)}
+        onClose={() => {
+          if (implementDialogRef.current) implementDialogRef.current.returnValue = '';
+          setImplementTarget(null);
+        }}
+      >
+        {implementTarget && (
+          <div className="fg-modal-card">
+            <div className="fg-modal-head">
+              <div className="fg-modal-title-wrap">
+                <span className="fg-modal-badge">
+                  <IconPlay size={11} />
+                </span>
+                <h1 id="fg-implement-title" className="fg-modal-title">
+                  Implement “{implementTarget.title}”?
+                </h1>
+              </div>
+              <button
+                type="button"
+                className="fg-icon-btn"
+                aria-label="Close confirmation dialog"
+                onClick={() => setImplementTarget(null)}
+              >
+                <IconX size={14} />
+              </button>
+            </div>
+
+            <div className="fg-modal-body">
+              <p className="fg-modal-desc">
+                This will {canSendToChat ? 'send the implement command to the current chat' : 'copy the implement command'},
+                move{' '}
+                <strong>
+                  {implementTarget.screens.length}{' '}
+                  {implementTarget.screens.length === 1 ? 'screen' : 'screens'}
+                </strong>{' '}
+                into <strong>Current</strong>, and remove this subsection from <strong>New Features</strong>.
+              </p>
+
+              <ul className="fg-modal-screen-list">
+                {implementTarget.screens.map((sc) => (
+                  <li key={sc.id} className="fg-modal-screen-item">
+                    <IconFrame size={12} className="fg-frame-glyph" />
+                    <span className="fg-modal-screen-name">{sc.name}</span>
+                    <span className="fg-modal-screen-path">{sc.path}</span>
+                  </li>
+                ))}
+              </ul>
+            </div>
+
+            <div className="fg-modal-foot">
+              <button
+                type="button"
+                className="fg-btn"
+                autoFocus
+                disabled={implementing}
+                onClick={() => setImplementTarget(null)}
+              >
+                Cancel
+              </button>
+              <button
+                type="button"
+                className="fg-btn fg-btn-primary"
+                disabled={implementing}
+                onClick={() => void handleConfirmImplement()}
+              >
+                {canSendToChat ? <IconSend size={12} /> : <IconCopy size={12} />}
+                <span>
+                  {implementing
+                    ? 'Implementing…'
+                    : canSendToChat
+                      ? 'Confirm & Implement'
+                      : 'Confirm & Copy Command'}
+                </span>
+              </button>
+            </div>
+          </div>
+        )}
+      </dialog>
 
       {toast && (
         <div role="status" aria-live="polite" className="fg-toast">

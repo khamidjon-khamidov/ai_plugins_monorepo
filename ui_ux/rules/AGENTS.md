@@ -15,3 +15,6 @@ Whenever a user message starts with `[Design board]` or asks to open/refresh the
    - **Kashfiyotchim:** `kashfiyotchim/scripts/design-board/capture.sh --screen <screen-id> --section <slug> --section-title "<Title>"`
    - **Goal Tracker:** `ONLY=<capture-key> sh dev_tools/screenshots.sh` then `node ui_ux/scripts/sync-goal-tracker.mjs --section <slug> --section-title "<Title>" --screens <screen-id>`
    - Reply in one line per change summarizing what changed.
+5. **Handle `[Design board · Implement]` commands**:
+   - When the user clicks **Implement** on a `New Features` subsection and confirms, the board promotes that subsection into **`Current`** (removing it from **`New Features`**) and sends a `[Design board · Implement]` message in chat.
+   - Implement/finalize all changes from that subsection cleanly in the codebase following `CLAUDE.md`, run typechecks/tests, and if any screen changes further, refresh it directly in **`Current`** (without `--section`).
