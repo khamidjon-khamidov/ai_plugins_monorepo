@@ -521,6 +521,90 @@ html, body, #root {
   color: var(--fg-blue);
 }
 
+.fg-tree-branch {
+  display: flex;
+  flex-direction: column;
+  gap: 1px;
+}
+
+.fg-tree-row {
+  display: flex;
+  align-items: center;
+  gap: 2px;
+}
+
+.fg-tree-toggle {
+  width: 20px;
+  height: 24px;
+  border: none;
+  background: transparent;
+  color: var(--fg-text-muted);
+  font-size: 10px;
+  cursor: pointer;
+  display: grid;
+  place-items: center;
+  border-radius: 4px;
+  padding: 0;
+  flex-shrink: 0;
+}
+
+.fg-tree-toggle:hover {
+  background: var(--fg-chrome-hover);
+  color: var(--fg-text);
+}
+
+.fg-tree-node {
+  flex: 1;
+  min-width: 0;
+  border: none;
+  background: transparent;
+  color: var(--fg-text);
+  font-family: inherit;
+  font-size: 11.5px;
+  font-weight: 600;
+  padding: 4px 7px;
+  border-radius: 6px;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 6px;
+  text-align: left;
+}
+
+.fg-tree-node:hover {
+  background: var(--fg-chrome-hover);
+}
+
+.fg-tree-node.active {
+  background: var(--fg-blue-soft);
+  color: var(--fg-blue);
+}
+
+.fg-tree-node-left {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  min-width: 0;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.fg-tree-count {
+  font-size: 10.5px;
+  font-variant-numeric: tabular-nums;
+  color: var(--fg-text-muted);
+  flex-shrink: 0;
+}
+
+.fg-tree-children {
+  padding-left: 14px;
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+}
+
 .fg-layer-tree {
   flex: 1;
   overflow-y: auto;

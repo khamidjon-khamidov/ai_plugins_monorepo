@@ -463,6 +463,11 @@ export function DesignBoardApp() {
   const [themeFilter, setThemeFilter] = useState<ThemeFilter>('all');
   const [search, setSearch] = useState('');
   const [commentFilter, setCommentFilter] = useState<CommentFilter>('open');
+  // Collapsible tree state inside Sections (keyed by 'current', 'group:<id>', 'feature:<id>')
+  const [collapsedNodes, setCollapsedNodes] = useState<Record<string, boolean>>({});
+  const toggleCollapse = useCallback((nodeKey: string) => {
+    setCollapsedNodes((prev) => ({ ...prev, [nodeKey]: !prev[nodeKey] }));
+  }, []);
 
   // Figma canvas camera & tools
   const [camera, setCamera] = useState({ x: 30, y: 24, zoom: 0.52 });
@@ -1169,9 +1174,9 @@ export function DesignBoardApp() {
       if (staticMode || !canMessage) {
         try {
           await navigator.clipboard.writeText(messageText);
-          showToast(`Pin #${nextNum} added & prompt copied`);
+          showToast(`To-do #${nextNum} added & prompt copied`);
         } catch {
-          showToast(`Pin #${nextNum} added`);
+          showToast(`To-do #${nextNum} added`);
         }
         return;
       }
@@ -1186,7 +1191,7 @@ export function DesignBoardApp() {
         } catch {}
       }
       queueRef.current.push(record);
-      showToast(`Sending pin #${nextNum} to chat…`);
+      showToast(`Sending to-do #${nextNum} to chat…`);
       void drainQueue();
     },
     [
@@ -1220,7 +1225,7 @@ export function DesignBoardApp() {
           });
         } catch {}
       }
-      showToast(nextResolved ? `Pin #${rec.pinNumber} resolved` : `Pin #${rec.pinNumber} reopened`);
+      showToast(nextResolved ? `To-do #${rec.pinNumber} marked done` : `To-do #${rec.pinNumber} reopened`);
     },
     [staticMode, activeProjectId, showToast]
   );
@@ -1241,7 +1246,7 @@ export function DesignBoardApp() {
           });
         } catch {}
       }
-      showToast(`Pin #${rec.pinNumber} deleted`);
+      showToast(`To-do #${rec.pinNumber} deleted`);
     },
     [staticMode, activeProjectId, activePinId, showToast]
   );
@@ -1350,7 +1355,7 @@ export function DesignBoardApp() {
     const text = openComments.map((c) => c.messageText).join('\n\n---\n\n');
     try {
       await navigator.clipboard.writeText(text);
-      showToast(`Copied ${openComments.length} open comment${openComments.length === 1 ? '' : 's'}`);
+      showToast(`Copied ${openComments.length} open to-do${openComments.length === 1 ? '' : 's'}`);
     } catch {
       showToast('Failed to copy');
     }
@@ -1489,15 +1494,15 @@ export function DesignBoardApp() {
           <button
             type="button"
             className={`fg-btn${rightOpen ? ' active' : ''}`}
-            title="Toggle Sections & Comments panel"
+            title="Toggle Sections & To Do panel"
             onClick={() => setRightOpen((v) => !v)}
           >
-            ☰ Sections · 💬 {openComments.length}
+            ☰ Sections · ☑ {openComments.length}
           </button>
         </div>
       </header>
 
-      {/* Main 2-Pane Workspace: Full Infinite Figma Canvas + Unified Right Panel (Sections & Comments) */}
+      {/* Main 2-Pane Workspace: Full Infinite Figma Canvas + Unified Right Panel (Sections & To Do) */}
       <div className="fg-workspace">
         <main
           ref={viewportRef}
@@ -1514,7 +1519,7 @@ export function DesignBoardApp() {
         >
           {tool === 'comment' && (
             <div className="fg-canvas-hint">
-              Click anywhere on a screen to drop a comment pin · Esc to cancel
+              Click anywhere on a screen to add a to-do pin · Esc to cancel
             </div>
           )}
 
@@ -1641,13 +1646,13 @@ export function DesignBoardApp() {
                           )}
                           <button
                             type="button"
-                            title="Add comment pin on this screen"
+                            title="Add to-do pin on this screen"
                             onClick={() => {
                               setTool('comment');
                               focusFrame(s.id, Math.max(camera.zoom, 0.72));
                             }}
                           >
-                            + Comment
+                            + To Do
                           </button>
                           {!staticMode && (
                             <button
@@ -1946,7 +1951,7 @@ export function DesignBoardApp() {
               aria-pressed={tool === 'comment'}
               onClick={() => setTool('comment')}
             >
-              💬 Comment <span className="fg-kbd">C</span>
+              ☑ To Do <span className="fg-kbd">C</span>
             </button>
             <span className="fg-dock-sep" />
             <button type="button" className="fg-tool-btn" onClick={fitAll}>
@@ -1955,9 +1960,9 @@ export function DesignBoardApp() {
           </div>
         </main>
 
-        {/* Single Unified Right Panel: Sections (filters + screen rows) & Comments */}
+        {/* Single Unified Right Panel: Sections (expandable tree starting with Current) & To Do */}
         {rightOpen && (
-          <aside className="fg-comments-panel" aria-label="Sections and Comments">
+          <aside className="fg-comments-panel" aria-label="Sections and To Do">
             <div className="fg-right-tabs" role="tablist">
               <button
                 type="button"
@@ -1975,7 +1980,7 @@ export function DesignBoardApp() {
                 aria-selected={rightTab === 'comments'}
                 onClick={() => setRightTab('comments')}
               >
-                💬 Comments ({openComments.length})
+                ☑ To Do ({openComments.length})
               </button>
             </div>
 
@@ -1990,59 +1995,6 @@ export function DesignBoardApp() {
                     value={search}
                     onChange={(e) => setSearch(e.target.value)}
                   />
-
-                  {/* Scope filters (All / Member / Admin) under Sections */}
-                  <div className="fg-chip-row" role="group" aria-label="Scope filter">
-                    <button
-                      type="button"
-                      className="fg-chip"
-                      aria-pressed={activeTab === 'all'}
-                      onClick={() => setActiveTab('all')}
-                    >
-                      All ({allScreens.length})
-                    </button>
-                    {showSeparateGroupTabs &&
-                      groupsDef.map((g) => {
-                        const cnt = allScreens.filter((s) => (s.group || s.app) === g.id).length;
-                        if (cnt === 0) return null;
-                        const key = `group:${g.id}`;
-                        return (
-                          <button
-                            key={key}
-                            type="button"
-                            className="fg-chip"
-                            aria-pressed={activeTab === key}
-                            onClick={() => setActiveTab(key)}
-                          >
-                            {g.label} ({cnt})
-                          </button>
-                        );
-                      })}
-                  </div>
-
-                  {/* Feature filters under Sections (each feature is a separate row on the canvas) */}
-                  {featuresDef.length > 0 && (
-                    <div className="fg-chip-row" role="group" aria-label="Feature filter">
-                      {featuresDef.map((f) => {
-                        const cnt = allScreens.filter((s) => (s.feature || s.group || s.app) === f.id).length;
-                        if (cnt === 0) return null;
-                        const key = `feature:${f.id}`;
-                        return (
-                          <button
-                            key={key}
-                            type="button"
-                            className="fg-chip"
-                            aria-pressed={activeTab === key}
-                            onClick={() => setActiveTab(key)}
-                            style={{ display: 'inline-flex', alignItems: 'center', gap: 5 }}
-                          >
-                            <span className="fg-ftab-dot" style={{ background: f.color }} />
-                            <span>{f.label} ({cnt})</span>
-                          </button>
-                        );
-                      })}
-                    </div>
-                  )}
 
                   {hasThemeVariants && (
                     <div className="fg-chip-row" role="group" aria-label="Theme filter">
@@ -2061,51 +2013,175 @@ export function DesignBoardApp() {
                   )}
                 </div>
 
+                {/* Fully Expandable / Collapsible Tree: Current -> Member/Admin -> Features -> Screens */}
                 <div className="fg-layer-tree">
-                  {layout.rows.map((row) => (
-                    <div key={row.feature.id}>
-                      <div className="fg-layer-section-head">
-                        <span style={{ display: 'inline-flex', alignItems: 'center', gap: 6 }}>
-                          <span className="fg-ftab-dot" style={{ background: row.feature.color }} />
-                          <span>
-                            {row.feature.group && row.feature.group !== row.feature.id
-                              ? `${row.feature.group} · ${row.feature.label}`
-                              : row.feature.label}
+                  {(() => {
+                    const q = search.trim().toLowerCase();
+                    const matchesSearch = (s: BoardScreen) => {
+                      if (themeFilter !== 'all' && s.theme && s.theme !== themeFilter) return false;
+                      if (!q) return true;
+                      return (
+                        s.name.toLowerCase().includes(q) ||
+                        s.id.toLowerCase().includes(q) ||
+                        s.path.toLowerCase().includes(q) ||
+                        (s.sourceCode || '').toLowerCase().includes(q) ||
+                        s.sections.some((sec) => sec.toLowerCase().includes(q))
+                      );
+                    };
+                    const searchedScreens = allScreens.filter(matchesSearch);
+                    const currentCollapsed = Boolean(collapsedNodes['current']);
+
+                    const renderScreenLeaf = (s: BoardScreen) => {
+                      const pinCount = openComments.filter((c) => c.screenId === s.id).length;
+                      const isSel = selectedScreenId === s.id;
+                      return (
+                        <button
+                          key={s.id}
+                          type="button"
+                          className={`fg-layer-item${isSel ? ' selected' : ''}`}
+                          onClick={() => {
+                            if (!frameMap.has(s.id)) setActiveTab('all');
+                            setTimeout(() => focusFrame(s.id), 0);
+                          }}
+                        >
+                          <span className="fg-layer-name">
+                            <span className="fg-frame-glyph">#</span>
+                            <span>{s.name}</span>
                           </span>
-                        </span>
-                        <span>{row.frames.length}</span>
-                      </div>
-                      {row.frames.map((frame) => {
-                        const s = frame.screen;
-                        const pinCount = openComments.filter((c) => c.screenId === s.id).length;
-                        const isSel = selectedScreenId === s.id;
-                        return (
+                          <span className="fg-layer-badges">
+                            {updatedIds.has(s.id) && <span className="fg-pill fg-pill-green">●</span>}
+                            {pinCount > 0 && <span className="fg-pin-dot-count">{pinCount}</span>}
+                          </span>
+                        </button>
+                      );
+                    };
+
+                    const renderFeatureBranch = (f: ProjectFeatureDef, screensInFeature: BoardScreen[]) => {
+                      if (screensInFeature.length === 0) return null;
+                      const fKey = `feature:${f.id}`;
+                      const isCollapsed = Boolean(collapsedNodes[fKey]);
+                      return (
+                        <div key={fKey} className="fg-tree-branch">
+                          <div className="fg-tree-row">
+                            <button
+                              type="button"
+                              className="fg-tree-toggle"
+                              aria-label={isCollapsed ? `Expand ${f.label}` : `Collapse ${f.label}`}
+                              onClick={() => toggleCollapse(fKey)}
+                            >
+                              {isCollapsed ? '▸' : '▾'}
+                            </button>
+                            <button
+                              type="button"
+                              className={`fg-tree-node${activeTab === fKey ? ' active' : ''}`}
+                              onClick={() => setActiveTab(activeTab === fKey ? 'all' : fKey)}
+                            >
+                              <span className="fg-tree-node-left">
+                                <span className="fg-ftab-dot" style={{ background: f.color }} />
+                                <span>{f.label}</span>
+                              </span>
+                              <span className="fg-tree-count">{screensInFeature.length}</span>
+                            </button>
+                          </div>
+                          {!isCollapsed && (
+                            <div className="fg-tree-children">
+                              {screensInFeature.map(renderScreenLeaf)}
+                            </div>
+                          )}
+                        </div>
+                      );
+                    };
+
+                    return (
+                      <div className="fg-tree-branch">
+                        <div className="fg-tree-row">
                           <button
-                            key={s.id}
                             type="button"
-                            className={`fg-layer-item${isSel ? ' selected' : ''}`}
-                            onClick={() => focusFrame(s.id)}
+                            className="fg-tree-toggle"
+                            aria-label={currentCollapsed ? 'Expand Current' : 'Collapse Current'}
+                            onClick={() => toggleCollapse('current')}
                           >
-                            <span className="fg-layer-name">
-                              <span className="fg-frame-glyph">#</span>
-                              <span>{s.name}</span>
-                            </span>
-                            <span className="fg-layer-badges">
-                              {updatedIds.has(s.id) && <span className="fg-pill fg-pill-green">●</span>}
-                              {pinCount > 0 && <span className="fg-pin-dot-count">{pinCount}</span>}
-                            </span>
+                            {currentCollapsed ? '▸' : '▾'}
                           </button>
-                        );
-                      })}
-                    </div>
-                  ))}
+                          <button
+                            type="button"
+                            className={`fg-tree-node${activeTab === 'all' ? ' active' : ''}`}
+                            onClick={() => setActiveTab('all')}
+                          >
+                            <span className="fg-tree-node-left">
+                              <span>Current</span>
+                            </span>
+                            <span className="fg-tree-count">{searchedScreens.length}</span>
+                          </button>
+                        </div>
+
+                        {!currentCollapsed && (
+                          <div className="fg-tree-children">
+                            {showSeparateGroupTabs
+                              ? groupsDef.map((g) => {
+                                  const gScreens = searchedScreens.filter((s) => (s.group || s.app) === g.id);
+                                  if (gScreens.length === 0) return null;
+                                  const gKey = `group:${g.id}`;
+                                  const gCollapsed = Boolean(collapsedNodes[gKey]);
+                                  const gFeatures = featuresDef.filter((f) => f.group === g.id);
+
+                                  return (
+                                    <div key={gKey} className="fg-tree-branch">
+                                      <div className="fg-tree-row">
+                                        <button
+                                          type="button"
+                                          className="fg-tree-toggle"
+                                          aria-label={gCollapsed ? `Expand ${g.label}` : `Collapse ${g.label}`}
+                                          onClick={() => toggleCollapse(gKey)}
+                                        >
+                                          {gCollapsed ? '▸' : '▾'}
+                                        </button>
+                                        <button
+                                          type="button"
+                                          className={`fg-tree-node${activeTab === gKey ? ' active' : ''}`}
+                                          onClick={() => setActiveTab(activeTab === gKey ? 'all' : gKey)}
+                                        >
+                                          <span className="fg-tree-node-left">
+                                            <span className="fg-ftab-dot" style={{ background: g.color }} />
+                                            <span>{g.label}</span>
+                                          </span>
+                                          <span className="fg-tree-count">{gScreens.length}</span>
+                                        </button>
+                                      </div>
+
+                                      {!gCollapsed && (
+                                        <div className="fg-tree-children">
+                                          {gFeatures.length > 0
+                                            ? gFeatures.map((f) =>
+                                                renderFeatureBranch(
+                                                  f,
+                                                  gScreens.filter((s) => (s.feature || s.group || s.app) === f.id)
+                                                )
+                                              )
+                                            : gScreens.map(renderScreenLeaf)}
+                                        </div>
+                                      )}
+                                    </div>
+                                  );
+                                })
+                              : featuresDef.map((f) =>
+                                  renderFeatureBranch(
+                                    f,
+                                    searchedScreens.filter((s) => (s.feature || s.group || s.app) === f.id)
+                                  )
+                                )}
+                          </div>
+                        )}
+                      </div>
+                    );
+                  })()}
                 </div>
               </>
             ) : (
               <>
                 <div className="fg-comments-head">
                   <div className="fg-comments-title-row">
-                    <strong>Comments ({comments.length})</strong>
+                    <strong>To Do ({comments.length})</strong>
                     <button
                       type="button"
                       className="fg-btn fg-btn-primary fg-btn-sm"
@@ -2114,7 +2190,7 @@ export function DesignBoardApp() {
                       + Pin (C)
                     </button>
                   </div>
-                  <div className="fg-chip-row" role="group" aria-label="Comment filter">
+                  <div className="fg-chip-row" role="group" aria-label="To Do filter">
                     <button
                       type="button"
                       className="fg-chip"
@@ -2129,7 +2205,7 @@ export function DesignBoardApp() {
                       aria-pressed={commentFilter === 'resolved'}
                       onClick={() => setCommentFilter('resolved')}
                     >
-                      Resolved ({comments.length - openComments.length})
+                      Done ({comments.length - openComments.length})
                     </button>
                     <button
                       type="button"
@@ -2145,9 +2221,9 @@ export function DesignBoardApp() {
                 <div className="fg-comments-list">
                   {filteredComments.length === 0 ? (
                     <div style={{ padding: 18, textAlign: 'center', color: 'var(--fg-text-muted)' }}>
-                      <p style={{ margin: '0 0 6px' }}>No comments yet.</p>
+                      <p style={{ margin: '0 0 6px' }}>No to-dos yet.</p>
                       <p style={{ margin: 0, fontSize: 11 }}>
-                        Press <strong>C</strong> and click any spot on a screen to drop a pin.
+                        Press <strong>C</strong> and click any spot on a screen to add a to-do pin.
                       </p>
                     </div>
                   ) : (
@@ -2195,7 +2271,7 @@ export function DesignBoardApp() {
                       style={{ width: '100%' }}
                       onClick={() => void handleCopyAllOpen()}
                     >
-                      Copy open comments ({openComments.length})
+                      Copy open to-dos ({openComments.length})
                     </button>
                   </div>
                 )}
