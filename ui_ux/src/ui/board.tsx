@@ -1406,6 +1406,49 @@ export function DesignBoardApp() {
     [editTodoText, activeProject, manifest, activeProjectId, staticMode, showToast]
   );
 
+  const handleMarkUnsent = useCallback(
+    async (rec: BoardCommentRecord) => {
+      setComments((prev) => {
+        const next = prev.map((c) =>
+          c.id === rec.id ? { ...c, status: 'draft' as const, resolved: false } : c
+        );
+        if (staticMode) saveStaticComments(activeProjectId, next);
+        return next;
+      });
+      if (!staticMode && mcpAppRef.current) {
+        try {
+          await mcpAppRef.current.callServerTool({
+            name: 'app_update_comment',
+            arguments: { projectId: activeProjectId, id: rec.id, status: 'draft', resolved: false },
+          });
+        } catch {}
+      }
+      showToast(`To-do #${rec.pinNumber} marked unsent · ready to send again`);
+    },
+    [staticMode, activeProjectId, showToast]
+  );
+
+  const handleMarkAllSentUnsent = useCallback(async () => {
+    const sentOpen = comments.filter((c) => !c.resolved && !isUnsentTodo(c));
+    if (sentOpen.length === 0) return;
+    const ids = sentOpen.map((c) => c.id);
+    const idSet = new Set(ids);
+    setComments((prev) => {
+      const next = prev.map((c) => (idSet.has(c.id) ? { ...c, status: 'draft' as const } : c));
+      if (staticMode) saveStaticComments(activeProjectId, next);
+      return next;
+    });
+    if (!staticMode && mcpAppRef.current) {
+      try {
+        await mcpAppRef.current.callServerTool({
+          name: 'app_update_comment',
+          arguments: { projectId: activeProjectId, ids, status: 'draft' },
+        });
+      } catch {}
+    }
+    showToast(`Marked ${sentOpen.length} ${sentOpen.length === 1 ? 'to-do' : 'to-dos'} unsent`);
+  }, [comments, staticMode, activeProjectId, showToast]);
+
   const handleToggleResolve = useCallback(
     async (rec: BoardCommentRecord) => {
       const nextResolved = !rec.resolved;
@@ -1566,9 +1609,14 @@ export function DesignBoardApp() {
   }, [unsentComments, newFeatures, newFeatureNameDraft]);
 
   const filteredComments = useMemo(() => {
-    if (commentFilter === 'open') return comments.filter((c) => !c.resolved);
-    if (commentFilter === 'resolved') return comments.filter((c) => c.resolved);
-    return comments;
+    const base =
+      commentFilter === 'open'
+        ? comments.filter((c) => !c.resolved)
+        : commentFilter === 'resolved'
+          ? comments.filter((c) => c.resolved)
+          : comments;
+    const rank = (c: BoardCommentRecord) => (c.resolved ? 2 : isUnsentTodo(c) ? 0 : 1);
+    return [...base].sort((a, b) => rank(a) - rank(b) || a.pinNumber - b.pinNumber);
   }, [comments, commentFilter]);
 
   const activePinRecord = useMemo(
@@ -2303,9 +2351,22 @@ export function DesignBoardApp() {
                       ? ` · ${Math.round(activePinRecord.pin.xPct)}%, ${Math.round(activePinRecord.pin.yPct)}%`
                       : ''}
                   </span>
-                  <span className={statusPill(activePinRecord).cls}>
-                    {statusPill(activePinRecord).text}
-                  </span>
+                  <div style={{ display: 'inline-flex', alignItems: 'center', gap: 5 }}>
+                    {!isUnsentTodo(activePinRecord) && (
+                      <button
+                        type="button"
+                        className="fg-resend-pill"
+                        title="Mark as unsent to send again"
+                        onClick={() => void handleMarkUnsent(activePinRecord)}
+                      >
+                        <IconRotateCcw size={10} />
+                        <span>Mark unsent</span>
+                      </button>
+                    )}
+                    <span className={statusPill(activePinRecord).cls}>
+                      {statusPill(activePinRecord).text}
+                    </span>
+                  </div>
                 </div>
 
                 {editingTodoId === activePinRecord.id ? (
@@ -2902,7 +2963,23 @@ export function DesignBoardApp() {
                               </span>
                               <span className="fg-comment-screen-label">{rec.screenName}</span>
                             </span>
-                            <span className={st.cls}>{st.text}</span>
+                            <span
+                              className="fg-card-status-group"
+                              onClick={(e) => e.stopPropagation()}
+                            >
+                              {!isUnsent && (
+                                <button
+                                  type="button"
+                                  className="fg-resend-pill"
+                                  title="Mark as unsent to send again"
+                                  onClick={() => void handleMarkUnsent(rec)}
+                                >
+                                  <IconRotateCcw size={10} />
+                                  <span>Unsent</span>
+                                </button>
+                              )}
+                              <span className={st.cls}>{st.text}</span>
+                            </span>
                           </div>
 
                           {isEditing ? (
@@ -3067,16 +3144,28 @@ export function DesignBoardApp() {
                     ) : (
                       <div className="fg-footer-sent-row">
                         <span className="fg-footer-sent-label">
-                          <IconCheck size={12} /> All open to-dos sent
+                          <IconCheck size={12} /> All open sent
                         </span>
-                        <button
-                          type="button"
-                          className="fg-btn fg-btn-sm"
-                          onClick={() => void handleCopyAllOpen()}
-                        >
-                          <IconCopy size={12} />
-                          <span>Copy batch</span>
-                        </button>
+                        <div style={{ display: 'inline-flex', gap: 5 }}>
+                          <button
+                            type="button"
+                            className="fg-btn fg-btn-sm"
+                            title="Mark all sent to-dos as unsent so you can send them again"
+                            onClick={() => void handleMarkAllSentUnsent()}
+                          >
+                            <IconRotateCcw size={11} />
+                            <span>Mark unsent</span>
+                          </button>
+                          <button
+                            type="button"
+                            className="fg-btn fg-btn-sm fg-btn-icon"
+                            title="Copy batch prompt"
+                            aria-label="Copy batch prompt"
+                            onClick={() => void handleCopyAllOpen()}
+                          >
+                            <IconCopy size={12} />
+                          </button>
+                        </div>
                       </div>
                     )}
                   </div>

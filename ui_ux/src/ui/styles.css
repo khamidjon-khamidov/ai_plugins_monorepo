@@ -1674,6 +1674,7 @@ textarea:focus-visible,
 
 .fg-comment-card {
   width: 100%;
+  flex-shrink: 0;
   text-align: left;
   padding: 10px 11px;
   border-radius: 10px;
@@ -1725,6 +1726,40 @@ textarea:focus-visible,
   overflow: hidden;
   text-overflow: ellipsis;
   white-space: nowrap;
+}
+
+.fg-card-status-group {
+  display: inline-flex;
+  align-items: center;
+  gap: 5px;
+  flex-shrink: 0;
+}
+
+.fg-resend-pill {
+  display: inline-flex;
+  align-items: center;
+  gap: 4px;
+  height: 20px;
+  padding: 0 7px;
+  border-radius: 999px;
+  border: 1px solid var(--fg-border-strong);
+  background: var(--fg-elevated-solid);
+  color: var(--fg-text-dim);
+  font-size: 10.5px;
+  font-weight: 600;
+  cursor: pointer;
+  white-space: nowrap;
+  transition: background-color 120ms ease-out, border-color 120ms ease-out, color 120ms ease-out, transform 110ms ease-out;
+}
+
+.fg-resend-pill:hover {
+  background: var(--fg-blue-soft);
+  border-color: var(--fg-blue-border);
+  color: var(--fg-blue);
+}
+
+.fg-resend-pill:active {
+  transform: scale(0.96);
 }
 
 .fg-comment-card-body {
