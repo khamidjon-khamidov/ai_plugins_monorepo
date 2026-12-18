@@ -573,10 +573,21 @@ export function DesignBoardApp() {
   const [themeFilter, setThemeFilter] = useState<ThemeFilter>('all');
   const [search, setSearch] = useState('');
   const [commentFilter, setCommentFilter] = useState<CommentFilter>('open');
-  // Collapsible tree state inside Sections (keyed by 'current', 'group:<id>', 'feature:<id>')
+  // Collapsible tree state inside Sections:
+  // Top-level roots ('current', 'new-features') start expanded; all subsections & screens start collapsed.
   const [collapsedNodes, setCollapsedNodes] = useState<Record<string, boolean>>({});
-  const toggleCollapse = useCallback((nodeKey: string) => {
-    setCollapsedNodes((prev) => ({ ...prev, [nodeKey]: !prev[nodeKey] }));
+  const isNodeCollapsed = useCallback(
+    (nodeKey: string, defaultCollapsed = false) => {
+      if (search.trim()) return false;
+      return nodeKey in collapsedNodes ? collapsedNodes[nodeKey] : defaultCollapsed;
+    },
+    [collapsedNodes, search]
+  );
+  const toggleCollapse = useCallback((nodeKey: string, defaultCollapsed = false) => {
+    setCollapsedNodes((prev) => {
+      const cur = nodeKey in prev ? prev[nodeKey] : defaultCollapsed;
+      return { ...prev, [nodeKey]: !cur };
+    });
   }, []);
 
   // Figma canvas camera & tools
@@ -2521,8 +2532,8 @@ export function DesignBoardApp() {
                       );
                     };
                     const searchedScreens = allScreens.filter(matchesSearch);
-                    const currentCollapsed = Boolean(collapsedNodes['current']);
-                    const newFeaturesCollapsed = Boolean(collapsedNodes['new-features']);
+                    const currentCollapsed = isNodeCollapsed('current', false);
+                    const newFeaturesCollapsed = isNodeCollapsed('new-features', false);
 
                     const renderScreenLeaf = (s: BoardScreen, targetTabWhenMissing = 'all') => {
                       const sKey = screenKey(s);
@@ -2563,7 +2574,7 @@ export function DesignBoardApp() {
                     const renderFeatureBranch = (f: ProjectFeatureDef, screensInFeature: BoardScreen[]) => {
                       if (screensInFeature.length === 0) return null;
                       const fKey = `feature:${f.id}`;
-                      const isCollapsed = Boolean(collapsedNodes[fKey]);
+                      const isCollapsed = isNodeCollapsed(fKey, true);
                       return (
                         <div key={fKey} className="fg-tree-branch">
                           <div className="fg-tree-row">
@@ -2571,7 +2582,7 @@ export function DesignBoardApp() {
                               type="button"
                               className="fg-tree-toggle"
                               aria-label={isCollapsed ? `Expand ${f.label}` : `Collapse ${f.label}`}
-                              onClick={() => toggleCollapse(fKey)}
+                              onClick={() => toggleCollapse(fKey, true)}
                             >
                               <IconChevronRight
                                 size={12}
@@ -2634,7 +2645,7 @@ export function DesignBoardApp() {
                                     const gScreens = searchedScreens.filter((s) => (s.group || s.app) === g.id);
                                     if (gScreens.length === 0) return null;
                                     const gKey = `group:${g.id}`;
-                                    const gCollapsed = Boolean(collapsedNodes[gKey]);
+                                    const gCollapsed = isNodeCollapsed(gKey, true);
                                     const gFeatures = featuresDef.filter((f) => f.group === g.id);
 
                                     return (
@@ -2644,7 +2655,7 @@ export function DesignBoardApp() {
                                             type="button"
                                             className="fg-tree-toggle"
                                             aria-label={gCollapsed ? `Expand ${g.label}` : `Collapse ${g.label}`}
-                                            onClick={() => toggleCollapse(gKey)}
+                                            onClick={() => toggleCollapse(gKey, true)}
                                           >
                                             <IconChevronRight
                                               size={12}
@@ -2726,7 +2737,7 @@ export function DesignBoardApp() {
                                 newFeatures.map((nf) => {
                                   const nfScreens = (nf.screens || []).filter(matchesSearch);
                                   const nfKey = `nf:${nf.id}`;
-                                  const nfCollapsed = Boolean(collapsedNodes[nfKey]);
+                                  const nfCollapsed = isNodeCollapsed(nfKey, true);
                                   return (
                                     <div key={nfKey} className="fg-tree-branch">
                                       <div className="fg-tree-row fg-tree-nf-row">
@@ -2734,7 +2745,7 @@ export function DesignBoardApp() {
                                           type="button"
                                           className="fg-tree-toggle"
                                           aria-label={nfCollapsed ? `Expand ${nf.title}` : `Collapse ${nf.title}`}
-                                          onClick={() => toggleCollapse(nfKey)}
+                                          onClick={() => toggleCollapse(nfKey, true)}
                                         >
                                           <IconChevronRight
                                             size={12}
