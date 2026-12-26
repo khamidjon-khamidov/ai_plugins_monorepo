@@ -2,9 +2,9 @@
   "version": 1,
   "screenId": "m-home",
   "width": 390,
-  "height": 1208,
-  "capturedAt": "2026-12-18 05:06",
-  "nodeCount": 114,
+  "height": 1381,
+  "capturedAt": "2026-12-18 06:48",
+  "nodeCount": 135,
   "nodes": [
     {
       "id": "n9",
@@ -21,7 +21,7 @@
         "x": 0,
         "y": 0,
         "w": 390,
-        "h": 1208
+        "h": 1381
       },
       "styles": {},
       "children": [
@@ -38,7 +38,7 @@
           "kind": "component",
           "rect": {
             "x": 269,
-            "y": 121,
+            "y": 138,
             "w": 148,
             "h": 148
           },
@@ -57,7 +57,7 @@
           "kind": "component",
           "rect": {
             "x": -39,
-            "y": 314,
+            "y": 359,
             "w": 125,
             "h": 125
           },
@@ -76,7 +76,7 @@
           "kind": "component",
           "rect": {
             "x": 261,
-            "y": 423,
+            "y": 483,
             "w": 35,
             "h": 35
           },
@@ -95,7 +95,7 @@
           "kind": "component",
           "rect": {
             "x": 156,
-            "y": 544,
+            "y": 621,
             "w": 55,
             "h": 55
           },
@@ -114,7 +114,7 @@
           "kind": "component",
           "rect": {
             "x": 293,
-            "y": 652,
+            "y": 746,
             "w": 140,
             "h": 140
           },
@@ -133,7 +133,7 @@
           "kind": "component",
           "rect": {
             "x": 78,
-            "y": 797,
+            "y": 911,
             "w": 43,
             "h": 43
           },
@@ -152,7 +152,7 @@
           "kind": "component",
           "rect": {
             "x": -35,
-            "y": 906,
+            "y": 1036,
             "w": 133,
             "h": 133
           },
@@ -171,7 +171,7 @@
           "kind": "component",
           "rect": {
             "x": 269,
-            "y": 1051,
+            "y": 1201,
             "w": 59,
             "h": 59
           },
@@ -180,7 +180,7 @@
       ]
     },
     {
-      "id": "n114",
+      "id": "n135",
       "name": "RenderErrorBoundary",
       "component": "RenderErrorBoundary",
       "componentPath": [
@@ -195,12 +195,12 @@
         "x": 0,
         "y": 0,
         "w": 390,
-        "h": 1208
+        "h": 1381
       },
       "styles": {},
       "children": [
         {
-          "id": "n93",
+          "id": "n114",
           "name": "Home",
           "component": "Home",
           "componentPath": [
@@ -216,7 +216,7 @@
             "x": 0,
             "y": 0,
             "w": 390,
-            "h": 1208
+            "h": 1381
           },
           "styles": {
             "padding": "0px 16px 104px 16px"
@@ -1360,7 +1360,553 @@
               ]
             },
             {
-              "id": "n70",
+              "id": "n73",
+              "name": "CertificateCard",
+              "component": "CertificateCard",
+              "componentPath": [
+                "DataRoutes2",
+                "RenderErrorBoundary",
+                "Home",
+                "CertificateCard"
+              ],
+              "sourceFile": "src/pages/home/ui/Home.tsx:210",
+              "tag": "div",
+              "kind": "component",
+              "classes": "mt-2.5 relative",
+              "rect": {
+                "x": 16,
+                "y": 650,
+                "w": 358,
+                "h": 163
+              },
+              "styles": {},
+              "children": [
+                {
+                  "id": "n53",
+                  "name": "div",
+                  "component": "CertificateCard",
+                  "componentPath": [
+                    "DataRoutes2",
+                    "RenderErrorBoundary",
+                    "Home",
+                    "CertificateCard"
+                  ],
+                  "sourceFile": "src/pages/home/ui/Home.tsx:210",
+                  "tag": "div",
+                  "kind": "section",
+                  "classes": "kk-card kk-enter absolute inset-0",
+                  "rect": {
+                    "x": 16,
+                    "y": 650,
+                    "w": 358,
+                    "h": 163
+                  },
+                  "styles": {
+                    "background": "#ffffff57",
+                    "borderRadius": "24px",
+                    "border": "1px solid #ffffffd9"
+                  }
+                },
+                {
+                  "id": "n72",
+                  "name": "button",
+                  "component": "CertificateCard",
+                  "componentPath": [
+                    "DataRoutes2",
+                    "RenderErrorBoundary",
+                    "Home",
+                    "CertificateCard"
+                  ],
+                  "sourceFile": "src/pages/home/ui/Home.tsx:210",
+                  "tag": "button",
+                  "kind": "button",
+                  "classes": "kk-pressable-lg relative block w-full px-3 pb-3.5 pt-3 text-left",
+                  "rect": {
+                    "x": 16,
+                    "y": 650,
+                    "w": 358,
+                    "h": 163
+                  },
+                  "styles": {
+                    "fontFamily": "Inter",
+                    "fontSize": "16px",
+                    "fontWeight": "400",
+                    "lineHeight": "24px",
+                    "color": "#132f61",
+                    "padding": "12px 12px 14px 12px"
+                  },
+                  "children": [
+                    {
+                      "id": "n54",
+                      "name": "svg",
+                      "component": "CertificateCard",
+                      "componentPath": [
+                        "DataRoutes2",
+                        "RenderErrorBoundary",
+                        "Home",
+                        "CertificateCard"
+                      ],
+                      "sourceFile": "src/pages/home/ui/Home.tsx:210",
+                      "tag": "svg",
+                      "kind": "image",
+                      "rect": {
+                        "x": 41,
+                        "y": 675,
+                        "w": 22,
+                        "h": 22
+                      },
+                      "styles": {}
+                    },
+                    {
+                      "id": "n55",
+                      "name": "Sizning sertifikatingiz",
+                      "component": "CertificateCard",
+                      "componentPath": [
+                        "DataRoutes2",
+                        "RenderErrorBoundary",
+                        "Home",
+                        "CertificateCard"
+                      ],
+                      "sourceFile": "src/pages/home/ui/Home.tsx:210",
+                      "tag": "p",
+                      "kind": "text",
+                      "text": "Sizning sertifikatingiz",
+                      "classes": "text-micro font-semibold uppercase tracking-[0.08em] text-activity",
+                      "rect": {
+                        "x": 88,
+                        "y": 668,
+                        "w": 248,
+                        "h": 14
+                      },
+                      "styles": {
+                        "fontFamily": "Inter",
+                        "fontSize": "11px",
+                        "fontWeight": "600",
+                        "lineHeight": "14px",
+                        "color": "#f47c20"
+                      }
+                    },
+                    {
+                      "id": "n56",
+                      "name": "Dekabr kashfiyotchisi",
+                      "component": "CertificateCard",
+                      "componentPath": [
+                        "DataRoutes2",
+                        "RenderErrorBoundary",
+                        "Home",
+                        "CertificateCard"
+                      ],
+                      "sourceFile": "src/pages/home/ui/Home.tsx:210",
+                      "tag": "h2",
+                      "kind": "text",
+                      "text": "Dekabr kashfiyotchisi",
+                      "classes": "truncate text-callout",
+                      "rect": {
+                        "x": 88,
+                        "y": 682,
+                        "w": 248,
+                        "h": 21
+                      },
+                      "styles": {
+                        "fontFamily": "Inter",
+                        "fontSize": "17px",
+                        "fontWeight": "600",
+                        "lineHeight": "21px",
+                        "color": "#132f61"
+                      }
+                    },
+                    {
+                      "id": "n57",
+                      "name": "ArtIcon",
+                      "component": "ArtIcon",
+                      "componentPath": [
+                        "RenderErrorBoundary",
+                        "Home",
+                        "CertificateCard",
+                        "ArtIcon"
+                      ],
+                      "sourceFile": "src/pages/home/ui/CertificateCard.tsx:86",
+                      "tag": "span",
+                      "kind": "component",
+                      "classes": "block shrink-0 -rotate-90",
+                      "rect": {
+                        "x": 348,
+                        "y": 679,
+                        "w": 14,
+                        "h": 14
+                      },
+                      "styles": {
+                        "background": "#132f61c2"
+                      }
+                    },
+                    {
+                      "id": "n58",
+                      "name": "2 / 10 qadam",
+                      "component": "CertificateCard",
+                      "componentPath": [
+                        "DataRoutes2",
+                        "RenderErrorBoundary",
+                        "Home",
+                        "CertificateCard"
+                      ],
+                      "sourceFile": "src/pages/home/ui/Home.tsx:210",
+                      "tag": "span",
+                      "kind": "text",
+                      "text": "2 / 10 qadam",
+                      "rect": {
+                        "x": 28,
+                        "y": 722,
+                        "w": 80,
+                        "h": 17
+                      },
+                      "styles": {
+                        "fontFamily": "Inter",
+                        "fontSize": "13px",
+                        "fontWeight": "600",
+                        "lineHeight": "17px",
+                        "color": "#132f61"
+                      }
+                    },
+                    {
+                      "id": "n59",
+                      "name": "keyingi qadamga 1 mashg‘ulot",
+                      "component": "CertificateCard",
+                      "componentPath": [
+                        "DataRoutes2",
+                        "RenderErrorBoundary",
+                        "Home",
+                        "CertificateCard"
+                      ],
+                      "sourceFile": "src/pages/home/ui/Home.tsx:210",
+                      "tag": "span",
+                      "kind": "text",
+                      "text": "keyingi qadamga 1 mashg‘ulot",
+                      "classes": "text-activity",
+                      "rect": {
+                        "x": 173,
+                        "y": 722,
+                        "w": 189,
+                        "h": 17
+                      },
+                      "styles": {
+                        "fontFamily": "Inter",
+                        "fontSize": "13px",
+                        "fontWeight": "600",
+                        "lineHeight": "17px",
+                        "color": "#f47c20"
+                      }
+                    },
+                    {
+                      "id": "n70",
+                      "name": "DuoSteps",
+                      "component": "DuoSteps",
+                      "componentPath": [
+                        "RenderErrorBoundary",
+                        "Home",
+                        "CertificateCard",
+                        "DuoSteps"
+                      ],
+                      "sourceFile": "src/pages/home/ui/CertificateCard.tsx:117",
+                      "tag": "div",
+                      "kind": "component",
+                      "classes": "grid gap-1 mt-2",
+                      "rect": {
+                        "x": 28,
+                        "y": 747,
+                        "w": 334,
+                        "h": 10
+                      },
+                      "styles": {
+                        "gap": "4px"
+                      },
+                      "children": [
+                        {
+                          "id": "n60",
+                          "name": "DuoBar",
+                          "component": "DuoBar",
+                          "componentPath": [
+                            "Home",
+                            "CertificateCard",
+                            "DuoSteps",
+                            "DuoBar"
+                          ],
+                          "sourceFile": "src/entities/certificate/ui/DuoBar.tsx:79",
+                          "tag": "div",
+                          "kind": "component",
+                          "classes": "kk-duo-track relative overflow-hidden rounded-full",
+                          "rect": {
+                            "x": 28,
+                            "y": 747,
+                            "w": 30,
+                            "h": 10
+                          },
+                          "styles": {
+                            "background": "#132f6114",
+                            "borderRadius": "33554400px"
+                          }
+                        },
+                        {
+                          "id": "n61",
+                          "name": "DuoBar",
+                          "component": "DuoBar",
+                          "componentPath": [
+                            "Home",
+                            "CertificateCard",
+                            "DuoSteps",
+                            "DuoBar"
+                          ],
+                          "sourceFile": "src/entities/certificate/ui/DuoBar.tsx:79",
+                          "tag": "div",
+                          "kind": "component",
+                          "classes": "kk-duo-track relative overflow-hidden rounded-full",
+                          "rect": {
+                            "x": 62,
+                            "y": 747,
+                            "w": 30,
+                            "h": 10
+                          },
+                          "styles": {
+                            "background": "#132f6114",
+                            "borderRadius": "33554400px"
+                          }
+                        },
+                        {
+                          "id": "n62",
+                          "name": "DuoBar",
+                          "component": "DuoBar",
+                          "componentPath": [
+                            "Home",
+                            "CertificateCard",
+                            "DuoSteps",
+                            "DuoBar"
+                          ],
+                          "sourceFile": "src/entities/certificate/ui/DuoBar.tsx:79",
+                          "tag": "div",
+                          "kind": "component",
+                          "classes": "kk-duo-track relative overflow-hidden rounded-full",
+                          "rect": {
+                            "x": 96,
+                            "y": 747,
+                            "w": 30,
+                            "h": 10
+                          },
+                          "styles": {
+                            "background": "#132f6114",
+                            "borderRadius": "33554400px"
+                          }
+                        },
+                        {
+                          "id": "n63",
+                          "name": "DuoBar",
+                          "component": "DuoBar",
+                          "componentPath": [
+                            "Home",
+                            "CertificateCard",
+                            "DuoSteps",
+                            "DuoBar"
+                          ],
+                          "sourceFile": "src/entities/certificate/ui/DuoBar.tsx:79",
+                          "tag": "div",
+                          "kind": "component",
+                          "classes": "kk-duo-track relative overflow-hidden rounded-full",
+                          "rect": {
+                            "x": 129,
+                            "y": 747,
+                            "w": 30,
+                            "h": 10
+                          },
+                          "styles": {
+                            "background": "#132f6114",
+                            "borderRadius": "33554400px"
+                          }
+                        },
+                        {
+                          "id": "n64",
+                          "name": "DuoBar",
+                          "component": "DuoBar",
+                          "componentPath": [
+                            "Home",
+                            "CertificateCard",
+                            "DuoSteps",
+                            "DuoBar"
+                          ],
+                          "sourceFile": "src/entities/certificate/ui/DuoBar.tsx:79",
+                          "tag": "div",
+                          "kind": "component",
+                          "classes": "kk-duo-track relative overflow-hidden rounded-full",
+                          "rect": {
+                            "x": 163,
+                            "y": 747,
+                            "w": 30,
+                            "h": 10
+                          },
+                          "styles": {
+                            "background": "#132f6114",
+                            "borderRadius": "33554400px"
+                          }
+                        },
+                        {
+                          "id": "n65",
+                          "name": "DuoBar",
+                          "component": "DuoBar",
+                          "componentPath": [
+                            "Home",
+                            "CertificateCard",
+                            "DuoSteps",
+                            "DuoBar"
+                          ],
+                          "sourceFile": "src/entities/certificate/ui/DuoBar.tsx:79",
+                          "tag": "div",
+                          "kind": "component",
+                          "classes": "kk-duo-track relative overflow-hidden rounded-full",
+                          "rect": {
+                            "x": 197,
+                            "y": 747,
+                            "w": 30,
+                            "h": 10
+                          },
+                          "styles": {
+                            "background": "#132f6114",
+                            "borderRadius": "33554400px"
+                          }
+                        },
+                        {
+                          "id": "n66",
+                          "name": "DuoBar",
+                          "component": "DuoBar",
+                          "componentPath": [
+                            "Home",
+                            "CertificateCard",
+                            "DuoSteps",
+                            "DuoBar"
+                          ],
+                          "sourceFile": "src/entities/certificate/ui/DuoBar.tsx:79",
+                          "tag": "div",
+                          "kind": "component",
+                          "classes": "kk-duo-track relative overflow-hidden rounded-full",
+                          "rect": {
+                            "x": 231,
+                            "y": 747,
+                            "w": 30,
+                            "h": 10
+                          },
+                          "styles": {
+                            "background": "#132f6114",
+                            "borderRadius": "33554400px"
+                          }
+                        },
+                        {
+                          "id": "n67",
+                          "name": "DuoBar",
+                          "component": "DuoBar",
+                          "componentPath": [
+                            "Home",
+                            "CertificateCard",
+                            "DuoSteps",
+                            "DuoBar"
+                          ],
+                          "sourceFile": "src/entities/certificate/ui/DuoBar.tsx:79",
+                          "tag": "div",
+                          "kind": "component",
+                          "classes": "kk-duo-track relative overflow-hidden rounded-full",
+                          "rect": {
+                            "x": 265,
+                            "y": 747,
+                            "w": 30,
+                            "h": 10
+                          },
+                          "styles": {
+                            "background": "#132f6114",
+                            "borderRadius": "33554400px"
+                          }
+                        },
+                        {
+                          "id": "n68",
+                          "name": "DuoBar",
+                          "component": "DuoBar",
+                          "componentPath": [
+                            "Home",
+                            "CertificateCard",
+                            "DuoSteps",
+                            "DuoBar"
+                          ],
+                          "sourceFile": "src/entities/certificate/ui/DuoBar.tsx:79",
+                          "tag": "div",
+                          "kind": "component",
+                          "classes": "kk-duo-track relative overflow-hidden rounded-full",
+                          "rect": {
+                            "x": 298,
+                            "y": 747,
+                            "w": 30,
+                            "h": 10
+                          },
+                          "styles": {
+                            "background": "#132f6114",
+                            "borderRadius": "33554400px"
+                          }
+                        },
+                        {
+                          "id": "n69",
+                          "name": "DuoBar",
+                          "component": "DuoBar",
+                          "componentPath": [
+                            "Home",
+                            "CertificateCard",
+                            "DuoSteps",
+                            "DuoBar"
+                          ],
+                          "sourceFile": "src/entities/certificate/ui/DuoBar.tsx:79",
+                          "tag": "div",
+                          "kind": "component",
+                          "classes": "kk-duo-track relative overflow-hidden rounded-full",
+                          "rect": {
+                            "x": 332,
+                            "y": 747,
+                            "w": 30,
+                            "h": 10
+                          },
+                          "styles": {
+                            "background": "#132f6114",
+                            "borderRadius": "33554400px"
+                          }
+                        }
+                      ]
+                    },
+                    {
+                      "id": "n71",
+                      "name": "Har bir mashg‘ulot farzandingiz bilan yana b",
+                      "component": "CertificateCard",
+                      "componentPath": [
+                        "DataRoutes2",
+                        "RenderErrorBoundary",
+                        "Home",
+                        "CertificateCard"
+                      ],
+                      "sourceFile": "src/pages/home/ui/Home.tsx:210",
+                      "tag": "p",
+                      "kind": "text",
+                      "text": "Har bir mashg‘ulot farzandingiz bilan yana b",
+                      "classes": "mt-2 text-caption font-medium text-text-secondary",
+                      "rect": {
+                        "x": 28,
+                        "y": 765,
+                        "w": 334,
+                        "h": 34
+                      },
+                      "styles": {
+                        "fontFamily": "Inter",
+                        "fontSize": "13px",
+                        "fontWeight": "500",
+                        "lineHeight": "17px",
+                        "color": "#132f61c2"
+                      }
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "n91",
               "name": "HomeGroupOverview",
               "component": "HomeGroupOverview",
               "componentPath": [
@@ -1375,7 +1921,7 @@
               "classes": "kk-card kk-pressable-lg flex w-full items-center gap-3 px-3.5 py-3",
               "rect": {
                 "x": 16,
-                "y": 650,
+                "y": 823,
                 "w": 358,
                 "h": 87
               },
@@ -1393,7 +1939,7 @@
               },
               "children": [
                 {
-                  "id": "n54",
+                  "id": "n75",
                   "name": "GroupBadge",
                   "component": "GroupBadge",
                   "componentPath": [
@@ -1408,7 +1954,7 @@
                   "classes": "relative grid shrink-0 place-items-center rounded-full ring-2 ring-white/80",
                   "rect": {
                     "x": 31,
-                    "y": 670,
+                    "y": 843,
                     "w": 46,
                     "h": 46
                   },
@@ -1417,7 +1963,7 @@
                   },
                   "children": [
                     {
-                      "id": "n53",
+                      "id": "n74",
                       "name": "img",
                       "component": "GroupBadge",
                       "componentPath": [
@@ -1432,7 +1978,7 @@
                       "classes": "drop-shadow-[0_1px_1px_rgba(19,47,97,0.18)]",
                       "rect": {
                         "x": 38,
-                        "y": 677,
+                        "y": 850,
                         "w": 33,
                         "h": 33
                       },
@@ -1441,7 +1987,7 @@
                   ]
                 },
                 {
-                  "id": "n55",
+                  "id": "n76",
                   "name": "Sizning guruhingiz",
                   "component": "HomeGroupOverview",
                   "componentPath": [
@@ -1457,7 +2003,7 @@
                   "classes": "block text-micro font-semibold uppercase tracking-[0.08em] text-activity",
                   "rect": {
                     "x": 89,
-                    "y": 663,
+                    "y": 836,
                     "w": 185,
                     "h": 14
                   },
@@ -1470,7 +2016,7 @@
                   }
                 },
                 {
-                  "id": "n56",
+                  "id": "n77",
                   "name": "Ayiqcha",
                   "component": "HomeGroupOverview",
                   "componentPath": [
@@ -1486,7 +2032,7 @@
                   "classes": "block text-callout",
                   "rect": {
                     "x": 89,
-                    "y": 677,
+                    "y": 849,
                     "w": 185,
                     "h": 21
                   },
@@ -1499,7 +2045,7 @@
                   }
                 },
                 {
-                  "id": "n58",
+                  "id": "n79",
                   "name": "MemberAvatar",
                   "component": "MemberAvatar",
                   "componentPath": [
@@ -1514,7 +2060,7 @@
                   "classes": "block shrink-0 rounded-full",
                   "rect": {
                     "x": 89,
-                    "y": 702,
+                    "y": 875,
                     "w": 22,
                     "h": 22
                   },
@@ -1523,7 +2069,7 @@
                   },
                   "children": [
                     {
-                      "id": "n57",
+                      "id": "n78",
                       "name": "K",
                       "component": "MemberAvatar",
                       "componentPath": [
@@ -1539,7 +2085,7 @@
                       "classes": "flex h-full w-full items-center justify-center rounded-full font-semibold",
                       "rect": {
                         "x": 89,
-                        "y": 702,
+                        "y": 875,
                         "w": 22,
                         "h": 22
                       },
@@ -1556,7 +2102,7 @@
                   ]
                 },
                 {
-                  "id": "n60",
+                  "id": "n81",
                   "name": "MemberAvatar",
                   "component": "MemberAvatar",
                   "componentPath": [
@@ -1571,7 +2117,7 @@
                   "classes": "block shrink-0 rounded-full",
                   "rect": {
                     "x": 107,
-                    "y": 702,
+                    "y": 875,
                     "w": 22,
                     "h": 22
                   },
@@ -1580,7 +2126,7 @@
                   },
                   "children": [
                     {
-                      "id": "n59",
+                      "id": "n80",
                       "name": "D",
                       "component": "MemberAvatar",
                       "componentPath": [
@@ -1596,7 +2142,7 @@
                       "classes": "flex h-full w-full items-center justify-center rounded-full font-semibold",
                       "rect": {
                         "x": 107,
-                        "y": 702,
+                        "y": 875,
                         "w": 22,
                         "h": 22
                       },
@@ -1613,7 +2159,7 @@
                   ]
                 },
                 {
-                  "id": "n62",
+                  "id": "n83",
                   "name": "MemberAvatar",
                   "component": "MemberAvatar",
                   "componentPath": [
@@ -1628,7 +2174,7 @@
                   "classes": "block shrink-0 rounded-full",
                   "rect": {
                     "x": 125,
-                    "y": 702,
+                    "y": 875,
                     "w": 22,
                     "h": 22
                   },
@@ -1637,7 +2183,7 @@
                   },
                   "children": [
                     {
-                      "id": "n61",
+                      "id": "n82",
                       "name": "M",
                       "component": "MemberAvatar",
                       "componentPath": [
@@ -1653,7 +2199,7 @@
                       "classes": "flex h-full w-full items-center justify-center rounded-full font-semibold",
                       "rect": {
                         "x": 125,
-                        "y": 702,
+                        "y": 875,
                         "w": 22,
                         "h": 22
                       },
@@ -1670,7 +2216,7 @@
                   ]
                 },
                 {
-                  "id": "n64",
+                  "id": "n85",
                   "name": "MemberAvatar",
                   "component": "MemberAvatar",
                   "componentPath": [
@@ -1685,7 +2231,7 @@
                   "classes": "block shrink-0 rounded-full",
                   "rect": {
                     "x": 143,
-                    "y": 702,
+                    "y": 875,
                     "w": 22,
                     "h": 22
                   },
@@ -1694,7 +2240,7 @@
                   },
                   "children": [
                     {
-                      "id": "n63",
+                      "id": "n84",
                       "name": "G",
                       "component": "MemberAvatar",
                       "componentPath": [
@@ -1710,7 +2256,7 @@
                       "classes": "flex h-full w-full items-center justify-center rounded-full font-semibold",
                       "rect": {
                         "x": 143,
-                        "y": 702,
+                        "y": 875,
                         "w": 22,
                         "h": 22
                       },
@@ -1727,7 +2273,7 @@
                   ]
                 },
                 {
-                  "id": "n66",
+                  "id": "n87",
                   "name": "MemberAvatar",
                   "component": "MemberAvatar",
                   "componentPath": [
@@ -1742,7 +2288,7 @@
                   "classes": "block shrink-0 rounded-full",
                   "rect": {
                     "x": 161,
-                    "y": 702,
+                    "y": 875,
                     "w": 22,
                     "h": 22
                   },
@@ -1751,7 +2297,7 @@
                   },
                   "children": [
                     {
-                      "id": "n65",
+                      "id": "n86",
                       "name": "K",
                       "component": "MemberAvatar",
                       "componentPath": [
@@ -1767,7 +2313,7 @@
                       "classes": "flex h-full w-full items-center justify-center rounded-full font-semibold",
                       "rect": {
                         "x": 161,
-                        "y": 702,
+                        "y": 875,
                         "w": 22,
                         "h": 22
                       },
@@ -1784,7 +2330,7 @@
                   ]
                 },
                 {
-                  "id": "n67",
+                  "id": "n88",
                   "name": "107",
                   "component": "HomeGroupOverview",
                   "componentPath": [
@@ -1800,7 +2346,7 @@
                   "classes": "text-title font-semibold tabular-nums",
                   "rect": {
                     "x": 288,
-                    "y": 674,
+                    "y": 847,
                     "w": 41,
                     "h": 25
                   },
@@ -1813,7 +2359,7 @@
                   }
                 },
                 {
-                  "id": "n68",
+                  "id": "n89",
                   "name": "siz: +17",
                   "component": "HomeGroupOverview",
                   "componentPath": [
@@ -1829,7 +2375,7 @@
                   "classes": "text-micro font-medium tabular-nums text-activity",
                   "rect": {
                     "x": 286,
-                    "y": 699,
+                    "y": 872,
                     "w": 43,
                     "h": 14
                   },
@@ -1842,7 +2388,7 @@
                   }
                 },
                 {
-                  "id": "n69",
+                  "id": "n90",
                   "name": "ChevronRight",
                   "component": "ChevronRight",
                   "componentPath": [
@@ -1856,7 +2402,7 @@
                   "kind": "component",
                   "rect": {
                     "x": 341,
-                    "y": 684,
+                    "y": 857,
                     "w": 18,
                     "h": 18
                   },
@@ -1865,7 +2411,7 @@
               ]
             },
             {
-              "id": "n92",
+              "id": "n113",
               "name": "StoriesCard",
               "component": "StoriesCard",
               "componentPath": [
@@ -1880,14 +2426,14 @@
               "classes": "relative",
               "rect": {
                 "x": 16,
-                "y": 747,
+                "y": 920,
                 "w": 358,
                 "h": 285
               },
               "styles": {},
               "children": [
                 {
-                  "id": "n71",
+                  "id": "n92",
                   "name": "div",
                   "component": "StoriesCard",
                   "componentPath": [
@@ -1902,7 +2448,7 @@
                   "classes": "kk-card kk-enter absolute inset-0",
                   "rect": {
                     "x": 16,
-                    "y": 747,
+                    "y": 920,
                     "w": 358,
                     "h": 285
                   },
@@ -1913,7 +2459,7 @@
                   }
                 },
                 {
-                  "id": "n74",
+                  "id": "n95",
                   "name": "Header",
                   "component": "StoriesCard",
                   "componentPath": [
@@ -1928,7 +2474,7 @@
                   "classes": "flex items-center gap-3 text-text",
                   "rect": {
                     "x": 28,
-                    "y": 759,
+                    "y": 932,
                     "w": 334,
                     "h": 48
                   },
@@ -1937,7 +2483,7 @@
                   },
                   "children": [
                     {
-                      "id": "n72",
+                      "id": "n93",
                       "name": "StorybookIcon",
                       "component": "StorybookIcon",
                       "componentPath": [
@@ -1951,14 +2497,14 @@
                       "kind": "component",
                       "rect": {
                         "x": 22,
-                        "y": 753,
+                        "y": 926,
                         "w": 60,
                         "h": 60
                       },
                       "styles": {}
                     },
                     {
-                      "id": "n73",
+                      "id": "n94",
                       "name": "Bugungi hikoyalar",
                       "component": "StoriesCard",
                       "componentPath": [
@@ -1974,7 +2520,7 @@
                       "classes": "text-callout",
                       "rect": {
                         "x": 88,
-                        "y": 772,
+                        "y": 945,
                         "w": 142,
                         "h": 21
                       },
@@ -1989,7 +2535,7 @@
                   ]
                 },
                 {
-                  "id": "n79",
+                  "id": "n100",
                   "name": "StoryRow",
                   "component": "StoryRow",
                   "componentPath": [
@@ -2004,7 +2550,7 @@
                   "classes": "kk-pressable flex w-full items-center gap-3 py-3 text-left",
                   "rect": {
                     "x": 28,
-                    "y": 813,
+                    "y": 986,
                     "w": 334,
                     "h": 65
                   },
@@ -2019,7 +2565,7 @@
                   },
                   "children": [
                     {
-                      "id": "n75",
+                      "id": "n96",
                       "name": "1",
                       "component": "StoryRow",
                       "componentPath": [
@@ -2035,7 +2581,7 @@
                       "classes": "flex h-8 w-8 shrink-0 items-center justify-center rounded-full text-caption",
                       "rect": {
                         "x": 28,
-                        "y": 829,
+                        "y": 1002,
                         "w": 32,
                         "h": 32
                       },
@@ -2050,7 +2596,7 @@
                       }
                     },
                     {
-                      "id": "n76",
+                      "id": "n97",
                       "name": "Ovozli xabar",
                       "component": "StoryRow",
                       "componentPath": [
@@ -2066,7 +2612,7 @@
                       "classes": "block text-body font-semibold leading-snug text-text",
                       "rect": {
                         "x": 72,
-                        "y": 825,
+                        "y": 998,
                         "w": 266,
                         "h": 21
                       },
@@ -2079,7 +2625,7 @@
                       }
                     },
                     {
-                      "id": "n77",
+                      "id": "n98",
                       "name": "Buvimning tonggi maqoli",
                       "component": "StoryRow",
                       "componentPath": [
@@ -2095,7 +2641,7 @@
                       "classes": "mt-0.5 block text-caption font-normal leading-snug text-text-secondary",
                       "rect": {
                         "x": 72,
-                        "y": 848,
+                        "y": 1020,
                         "w": 266,
                         "h": 18
                       },
@@ -2108,7 +2654,7 @@
                       }
                     },
                     {
-                      "id": "n78",
+                      "id": "n99",
                       "name": "ArtIcon",
                       "component": "ArtIcon",
                       "componentPath": [
@@ -2123,7 +2669,7 @@
                       "classes": "block shrink-0 shrink-0 -rotate-90",
                       "rect": {
                         "x": 350,
-                        "y": 839,
+                        "y": 1012,
                         "w": 12,
                         "h": 12
                       },
@@ -2134,7 +2680,7 @@
                   ]
                 },
                 {
-                  "id": "n84",
+                  "id": "n105",
                   "name": "StoryRow",
                   "component": "StoryRow",
                   "componentPath": [
@@ -2149,7 +2695,7 @@
                   "classes": "kk-pressable flex w-full items-center gap-3 py-3 text-left",
                   "rect": {
                     "x": 28,
-                    "y": 878,
+                    "y": 1051,
                     "w": 334,
                     "h": 65
                   },
@@ -2164,7 +2710,7 @@
                   },
                   "children": [
                     {
-                      "id": "n80",
+                      "id": "n101",
                       "name": "2",
                       "component": "StoryRow",
                       "componentPath": [
@@ -2180,7 +2726,7 @@
                       "classes": "flex h-8 w-8 shrink-0 items-center justify-center rounded-full text-caption",
                       "rect": {
                         "x": 28,
-                        "y": 895,
+                        "y": 1067,
                         "w": 32,
                         "h": 32
                       },
@@ -2195,7 +2741,7 @@
                       }
                     },
                     {
-                      "id": "n81",
+                      "id": "n102",
                       "name": "Quymoq",
                       "component": "StoryRow",
                       "componentPath": [
@@ -2211,7 +2757,7 @@
                       "classes": "block text-body font-semibold leading-snug text-text",
                       "rect": {
                         "x": 72,
-                        "y": 890,
+                        "y": 1063,
                         "w": 266,
                         "h": 21
                       },
@@ -2224,7 +2770,7 @@
                       }
                     },
                     {
-                      "id": "n82",
+                      "id": "n103",
                       "name": "Menga ishonasizmi?",
                       "component": "StoryRow",
                       "componentPath": [
@@ -2240,7 +2786,7 @@
                       "classes": "mt-0.5 block text-caption font-normal leading-snug text-text-secondary",
                       "rect": {
                         "x": 72,
-                        "y": 913,
+                        "y": 1086,
                         "w": 266,
                         "h": 18
                       },
@@ -2253,7 +2799,7 @@
                       }
                     },
                     {
-                      "id": "n83",
+                      "id": "n104",
                       "name": "ArtIcon",
                       "component": "ArtIcon",
                       "componentPath": [
@@ -2268,7 +2814,7 @@
                       "classes": "block shrink-0 shrink-0 -rotate-90",
                       "rect": {
                         "x": 350,
-                        "y": 905,
+                        "y": 1077,
                         "w": 12,
                         "h": 12
                       },
@@ -2279,7 +2825,7 @@
                   ]
                 },
                 {
-                  "id": "n91",
+                  "id": "n112",
                   "name": "StoryRow",
                   "component": "StoryRow",
                   "componentPath": [
@@ -2294,7 +2840,7 @@
                   "classes": "kk-pressable flex w-full items-center gap-3 py-3 text-left",
                   "rect": {
                     "x": 28,
-                    "y": 944,
+                    "y": 1117,
                     "w": 334,
                     "h": 82
                   },
@@ -2309,7 +2855,7 @@
                   },
                   "children": [
                     {
-                      "id": "n86",
+                      "id": "n107",
                       "name": "span",
                       "component": "StoryRow",
                       "componentPath": [
@@ -2324,7 +2870,7 @@
                       "classes": "flex h-8 w-8 shrink-0 items-center justify-center rounded-full text-caption",
                       "rect": {
                         "x": 28,
-                        "y": 969,
+                        "y": 1142,
                         "w": 32,
                         "h": 32
                       },
@@ -2334,7 +2880,7 @@
                       },
                       "children": [
                         {
-                          "id": "n85",
+                          "id": "n106",
                           "name": "Lock",
                           "component": "Lock",
                           "componentPath": [
@@ -2348,7 +2894,7 @@
                           "kind": "component",
                           "rect": {
                             "x": 37,
-                            "y": 978,
+                            "y": 1151,
                             "w": 14,
                             "h": 14
                           },
@@ -2357,7 +2903,7 @@
                       ]
                     },
                     {
-                      "id": "n87",
+                      "id": "n108",
                       "name": "Qorong‘i",
                       "component": "StoryRow",
                       "componentPath": [
@@ -2373,7 +2919,7 @@
                       "classes": "block text-body font-semibold leading-snug text-text",
                       "rect": {
                         "x": 72,
-                        "y": 956,
+                        "y": 1129,
                         "w": 266,
                         "h": 21
                       },
@@ -2386,7 +2932,7 @@
                       }
                     },
                     {
-                      "id": "n88",
+                      "id": "n109",
                       "name": "Ko‘rganini qiladi",
                       "component": "StoryRow",
                       "componentPath": [
@@ -2402,7 +2948,7 @@
                       "classes": "mt-0.5 block text-caption font-normal leading-snug text-text-secondary",
                       "rect": {
                         "x": 72,
-                        "y": 979,
+                        "y": 1151,
                         "w": 266,
                         "h": 18
                       },
@@ -2415,7 +2961,7 @@
                       }
                     },
                     {
-                      "id": "n89",
+                      "id": "n110",
                       "name": "Mashg‘ulotdan so‘ng ochiladi",
                       "component": "StoryRow",
                       "componentPath": [
@@ -2431,7 +2977,7 @@
                       "classes": "mt-1 block text-micro font-semibold text-activity",
                       "rect": {
                         "x": 72,
-                        "y": 1000,
+                        "y": 1173,
                         "w": 266,
                         "h": 14
                       },
@@ -2444,7 +2990,7 @@
                       }
                     },
                     {
-                      "id": "n90",
+                      "id": "n111",
                       "name": "ArtIcon",
                       "component": "ArtIcon",
                       "componentPath": [
@@ -2459,7 +3005,7 @@
                       "classes": "block shrink-0 shrink-0 -rotate-90",
                       "rect": {
                         "x": 350,
-                        "y": 979,
+                        "y": 1152,
                         "w": 12,
                         "h": 12
                       },
@@ -2474,7 +3020,7 @@
           ]
         },
         {
-          "id": "n113",
+          "id": "n134",
           "name": "TabBar",
           "component": "TabBar",
           "componentPath": [
@@ -2488,14 +3034,14 @@
           "classes": "fixed inset-x-3 z-10 mx-auto max-w-lg",
           "rect": {
             "x": 12,
-            "y": 1132,
+            "y": 1305,
             "w": 366,
             "h": 68
           },
           "styles": {},
           "children": [
             {
-              "id": "n94",
+              "id": "n115",
               "name": "div",
               "component": "TabBar",
               "componentPath": [
@@ -2509,7 +3055,7 @@
               "classes": "kk-glass-bar absolute inset-0 rounded-[var(--radius-xl)]",
               "rect": {
                 "x": 12,
-                "y": 1132,
+                "y": 1305,
                 "w": 366,
                 "h": 68
               },
@@ -2519,7 +3065,7 @@
               }
             },
             {
-              "id": "n95",
+              "id": "n116",
               "name": "Art",
               "component": "Art",
               "componentPath": [
@@ -2533,14 +3079,14 @@
               "kind": "component",
               "rect": {
                 "x": 8,
-                "y": 1136,
+                "y": 1309,
                 "w": 36,
                 "h": 36
               },
               "styles": {}
             },
             {
-              "id": "n96",
+              "id": "n117",
               "name": "Art",
               "component": "Art",
               "componentPath": [
@@ -2554,14 +3100,14 @@
               "kind": "component",
               "rect": {
                 "x": 122,
-                "y": 1130,
+                "y": 1303,
                 "w": 32,
                 "h": 32
               },
               "styles": {}
             },
             {
-              "id": "n97",
+              "id": "n118",
               "name": "Art",
               "component": "Art",
               "componentPath": [
@@ -2575,14 +3121,14 @@
               "kind": "component",
               "rect": {
                 "x": 144,
-                "y": 1180,
+                "y": 1353,
                 "w": 8,
                 "h": 8
               },
               "styles": {}
             },
             {
-              "id": "n98",
+              "id": "n119",
               "name": "Art",
               "component": "Art",
               "componentPath": [
@@ -2596,14 +3142,14 @@
               "kind": "component",
               "rect": {
                 "x": 239,
-                "y": 1168,
+                "y": 1341,
                 "w": 28,
                 "h": 28
               },
               "styles": {}
             },
             {
-              "id": "n99",
+              "id": "n120",
               "name": "Art",
               "component": "Art",
               "componentPath": [
@@ -2617,14 +3163,14 @@
               "kind": "component",
               "rect": {
                 "x": 265,
-                "y": 1144,
+                "y": 1317,
                 "w": 8,
                 "h": 8
               },
               "styles": {}
             },
             {
-              "id": "n100",
+              "id": "n121",
               "name": "Art",
               "component": "Art",
               "componentPath": [
@@ -2638,14 +3184,14 @@
               "kind": "component",
               "rect": {
                 "x": 342,
-                "y": 1128,
+                "y": 1301,
                 "w": 40,
                 "h": 40
               },
               "styles": {}
             },
             {
-              "id": "n103",
+              "id": "n124",
               "name": "button",
               "component": "TabBar",
               "componentPath": [
@@ -2659,7 +3205,7 @@
               "classes": "kk-pressable relative flex min-w-0 flex-1 flex-col items-center justify-center",
               "rect": {
                 "x": 18,
-                "y": 1132,
+                "y": 1305,
                 "w": 89,
                 "h": 68
               },
@@ -2673,7 +3219,7 @@
               },
               "children": [
                 {
-                  "id": "n101",
+                  "id": "n122",
                   "name": "DiscoveryTabIcon",
                   "component": "DiscoveryTabIcon",
                   "componentPath": [
@@ -2687,14 +3233,14 @@
                   "kind": "component",
                   "rect": {
                     "x": 49,
-                    "y": 1146,
+                    "y": 1319,
                     "w": 26,
                     "h": 26
                   },
                   "styles": {}
                 },
                 {
-                  "id": "n102",
+                  "id": "n123",
                   "name": "Kashfiyot",
                   "component": "TabBar",
                   "componentPath": [
@@ -2709,7 +3255,7 @@
                   "classes": "text-micro leading-none transition-colors duration-200 font-semibold text-accent-dark",
                   "rect": {
                     "x": 37,
-                    "y": 1176,
+                    "y": 1349,
                     "w": 51,
                     "h": 11
                   },
@@ -2724,7 +3270,7 @@
               ]
             },
             {
-              "id": "n106",
+              "id": "n127",
               "name": "button",
               "component": "TabBar",
               "componentPath": [
@@ -2738,7 +3284,7 @@
               "classes": "kk-pressable relative flex min-w-0 flex-1 flex-col items-center justify-center",
               "rect": {
                 "x": 107,
-                "y": 1132,
+                "y": 1305,
                 "w": 89,
                 "h": 68
               },
@@ -2752,7 +3298,7 @@
               },
               "children": [
                 {
-                  "id": "n104",
+                  "id": "n125",
                   "name": "CertificateTabIcon",
                   "component": "CertificateTabIcon",
                   "componentPath": [
@@ -2766,14 +3312,14 @@
                   "kind": "component",
                   "rect": {
                     "x": 138,
-                    "y": 1146,
+                    "y": 1319,
                     "w": 26,
                     "h": 26
                   },
                   "styles": {}
                 },
                 {
-                  "id": "n105",
+                  "id": "n126",
                   "name": "Sertifikat",
                   "component": "TabBar",
                   "componentPath": [
@@ -2788,7 +3334,7 @@
                   "classes": "text-micro leading-none transition-colors duration-200 font-medium text-text-secondary",
                   "rect": {
                     "x": 127,
-                    "y": 1176,
+                    "y": 1349,
                     "w": 48,
                     "h": 11
                   },
@@ -2803,7 +3349,7 @@
               ]
             },
             {
-              "id": "n109",
+              "id": "n130",
               "name": "button",
               "component": "TabBar",
               "componentPath": [
@@ -2817,7 +3363,7 @@
               "classes": "kk-pressable relative flex min-w-0 flex-1 flex-col items-center justify-center",
               "rect": {
                 "x": 195,
-                "y": 1132,
+                "y": 1305,
                 "w": 89,
                 "h": 68
               },
@@ -2831,7 +3377,7 @@
               },
               "children": [
                 {
-                  "id": "n107",
+                  "id": "n128",
                   "name": "TeamTabIcon",
                   "component": "TeamTabIcon",
                   "componentPath": [
@@ -2845,14 +3391,14 @@
                   "kind": "component",
                   "rect": {
                     "x": 226,
-                    "y": 1146,
+                    "y": 1319,
                     "w": 26,
                     "h": 26
                   },
                   "styles": {}
                 },
                 {
-                  "id": "n108",
+                  "id": "n129",
                   "name": "Guruh",
                   "component": "TabBar",
                   "componentPath": [
@@ -2867,7 +3413,7 @@
                   "classes": "text-micro leading-none transition-colors duration-200 font-medium text-text-secondary",
                   "rect": {
                     "x": 223,
-                    "y": 1176,
+                    "y": 1349,
                     "w": 33,
                     "h": 11
                   },
@@ -2882,7 +3428,7 @@
               ]
             },
             {
-              "id": "n112",
+              "id": "n133",
               "name": "button",
               "component": "TabBar",
               "componentPath": [
@@ -2896,7 +3442,7 @@
               "classes": "kk-pressable relative flex min-w-0 flex-1 flex-col items-center justify-center",
               "rect": {
                 "x": 284,
-                "y": 1132,
+                "y": 1305,
                 "w": 89,
                 "h": 68
               },
@@ -2910,7 +3456,7 @@
               },
               "children": [
                 {
-                  "id": "n110",
+                  "id": "n131",
                   "name": "ProfileTabIcon",
                   "component": "ProfileTabIcon",
                   "componentPath": [
@@ -2924,14 +3470,14 @@
                   "kind": "component",
                   "rect": {
                     "x": 315,
-                    "y": 1146,
+                    "y": 1319,
                     "w": 26,
                     "h": 26
                   },
                   "styles": {}
                 },
                 {
-                  "id": "n111",
+                  "id": "n132",
                   "name": "Profil",
                   "component": "TabBar",
                   "componentPath": [
@@ -2946,7 +3492,7 @@
                   "classes": "text-micro leading-none transition-colors duration-200 font-medium text-text-secondary",
                   "rect": {
                     "x": 314,
-                    "y": 1176,
+                    "y": 1349,
                     "w": 28,
                     "h": 11
                   },

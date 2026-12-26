@@ -1,0 +1,2399 @@
+{
+  "version": 1,
+  "screenId": "c-cart",
+  "width": 390,
+  "height": 1312,
+  "capturedAt": "2026-12-24 19:12",
+  "nodeCount": 91,
+  "nodes": [
+    {
+      "id": "n9",
+      "name": "MarketBackdrop",
+      "component": "MarketBackdrop",
+      "componentPath": [
+        "MarketBackdrop"
+      ],
+      "sourceFile": "src/app/providers/index.tsx:33",
+      "tag": "div",
+      "kind": "component",
+      "classes": "rd-backdrop",
+      "rect": {
+        "x": 0,
+        "y": 0,
+        "w": 390,
+        "h": 1312
+      },
+      "styles": {},
+      "children": [
+        {
+          "id": "n1",
+          "name": "BackdropPiece",
+          "component": "BackdropPiece",
+          "componentPath": [
+            "MarketBackdrop",
+            "BackdropPiece"
+          ],
+          "sourceFile": "src/shared/ui/market-backdrop/index.tsx:228",
+          "tag": "svg",
+          "kind": "component",
+          "rect": {
+            "x": 285,
+            "y": 92,
+            "w": 133,
+            "h": 133
+          },
+          "styles": {}
+        },
+        {
+          "id": "n2",
+          "name": "BackdropPiece",
+          "component": "BackdropPiece",
+          "componentPath": [
+            "MarketBackdrop",
+            "BackdropPiece"
+          ],
+          "sourceFile": "src/shared/ui/market-backdrop/index.tsx:228",
+          "tag": "svg",
+          "kind": "component",
+          "rect": {
+            "x": -35,
+            "y": 328,
+            "w": 125,
+            "h": 125
+          },
+          "styles": {}
+        },
+        {
+          "id": "n3",
+          "name": "BackdropPiece",
+          "component": "BackdropPiece",
+          "componentPath": [
+            "MarketBackdrop",
+            "BackdropPiece"
+          ],
+          "sourceFile": "src/shared/ui/market-backdrop/index.tsx:228",
+          "tag": "svg",
+          "kind": "component",
+          "rect": {
+            "x": 269,
+            "y": 485,
+            "w": 43,
+            "h": 43
+          },
+          "styles": {}
+        },
+        {
+          "id": "n4",
+          "name": "BackdropPiece",
+          "component": "BackdropPiece",
+          "componentPath": [
+            "MarketBackdrop",
+            "BackdropPiece"
+          ],
+          "sourceFile": "src/shared/ui/market-backdrop/index.tsx:228",
+          "tag": "svg",
+          "kind": "component",
+          "rect": {
+            "x": 133,
+            "y": 590,
+            "w": 59,
+            "h": 59
+          },
+          "styles": {}
+        },
+        {
+          "id": "n5",
+          "name": "BackdropPiece",
+          "component": "BackdropPiece",
+          "componentPath": [
+            "MarketBackdrop",
+            "BackdropPiece"
+          ],
+          "sourceFile": "src/shared/ui/market-backdrop/index.tsx:228",
+          "tag": "svg",
+          "kind": "component",
+          "rect": {
+            "x": 293,
+            "y": 708,
+            "w": 133,
+            "h": 133
+          },
+          "styles": {}
+        },
+        {
+          "id": "n6",
+          "name": "BackdropPiece",
+          "component": "BackdropPiece",
+          "componentPath": [
+            "MarketBackdrop",
+            "BackdropPiece"
+          ],
+          "sourceFile": "src/shared/ui/market-backdrop/index.tsx:228",
+          "tag": "svg",
+          "kind": "component",
+          "rect": {
+            "x": 74,
+            "y": 879,
+            "w": 47,
+            "h": 47
+          },
+          "styles": {}
+        },
+        {
+          "id": "n7",
+          "name": "BackdropPiece",
+          "component": "BackdropPiece",
+          "componentPath": [
+            "MarketBackdrop",
+            "BackdropPiece"
+          ],
+          "sourceFile": "src/shared/ui/market-backdrop/index.tsx:228",
+          "tag": "svg",
+          "kind": "component",
+          "rect": {
+            "x": -31,
+            "y": 984,
+            "w": 109,
+            "h": 109
+          },
+          "styles": {}
+        },
+        {
+          "id": "n8",
+          "name": "BackdropPiece",
+          "component": "BackdropPiece",
+          "componentPath": [
+            "MarketBackdrop",
+            "BackdropPiece"
+          ],
+          "sourceFile": "src/shared/ui/market-backdrop/index.tsx:228",
+          "tag": "svg",
+          "kind": "component",
+          "rect": {
+            "x": 269,
+            "y": 1141,
+            "w": 66,
+            "h": 66
+          },
+          "styles": {}
+        }
+      ]
+    },
+    {
+      "id": "n91",
+      "name": "RenderErrorBoundary",
+      "component": "RenderErrorBoundary",
+      "componentPath": [
+        "RouterProvider2",
+        "DataRoutes2",
+        "RenderErrorBoundary"
+      ],
+      "sourceFile": "src/app/App.tsx:30",
+      "tag": "div",
+      "kind": "component",
+      "rect": {
+        "x": 0,
+        "y": 0,
+        "w": 390,
+        "h": 1328
+      },
+      "styles": {},
+      "children": [
+        {
+          "id": "n90",
+          "name": "Cart",
+          "component": "Cart",
+          "componentPath": [
+            "RouterProvider2",
+            "DataRoutes2",
+            "RenderErrorBoundary",
+            "Cart"
+          ],
+          "sourceFile": "src/app/routes/routes.tsx:83",
+          "tag": "div",
+          "kind": "component",
+          "classes": "_cart_p1moh_1",
+          "rect": {
+            "x": 0,
+            "y": 0,
+            "w": 390,
+            "h": 1328
+          },
+          "styles": {
+            "padding": "16px 0px 0px 0px"
+          },
+          "children": [
+            {
+              "id": "n14",
+              "name": "Header",
+              "component": "Cart",
+              "componentPath": [
+                "RouterProvider2",
+                "DataRoutes2",
+                "RenderErrorBoundary",
+                "Cart"
+              ],
+              "sourceFile": "src/app/routes/routes.tsx:83",
+              "tag": "header",
+              "kind": "section",
+              "classes": "_cart-header_p1moh_9 rd-rise",
+              "rect": {
+                "x": 16,
+                "y": 16,
+                "w": 358,
+                "h": 51
+              },
+              "styles": {
+                "gap": "12px"
+              },
+              "children": [
+                {
+                  "id": "n10",
+                  "name": "Savat",
+                  "component": "Cart",
+                  "componentPath": [
+                    "RouterProvider2",
+                    "DataRoutes2",
+                    "RenderErrorBoundary",
+                    "Cart"
+                  ],
+                  "sourceFile": "src/app/routes/routes.tsx:83",
+                  "tag": "h1",
+                  "kind": "text",
+                  "text": "Savat",
+                  "classes": "_cart-title_p1moh_19",
+                  "rect": {
+                    "x": 16,
+                    "y": 16,
+                    "w": 201,
+                    "h": 30
+                  },
+                  "styles": {
+                    "fontFamily": "Inter",
+                    "fontSize": "27px",
+                    "fontWeight": "600",
+                    "lineHeight": "30px",
+                    "color": "#132f61"
+                  }
+                },
+                {
+                  "id": "n11",
+                  "name": "Ziyo Akademiyasi · 3ta mahsulot",
+                  "component": "Cart",
+                  "componentPath": [
+                    "RouterProvider2",
+                    "DataRoutes2",
+                    "RenderErrorBoundary",
+                    "Cart"
+                  ],
+                  "sourceFile": "src/app/routes/routes.tsx:83",
+                  "tag": "p",
+                  "kind": "text",
+                  "text": "Ziyo Akademiyasi · 3ta mahsulot",
+                  "classes": "_cart-subtitle_p1moh_26",
+                  "rect": {
+                    "x": 16,
+                    "y": 50,
+                    "w": 201,
+                    "h": 17
+                  },
+                  "styles": {
+                    "fontFamily": "Inter",
+                    "fontSize": "13px",
+                    "fontWeight": "500",
+                    "lineHeight": "17px",
+                    "color": "#132f61b8"
+                  }
+                },
+                {
+                  "id": "n13",
+                  "name": "button",
+                  "component": "Cart",
+                  "componentPath": [
+                    "RouterProvider2",
+                    "DataRoutes2",
+                    "RenderErrorBoundary",
+                    "Cart"
+                  ],
+                  "sourceFile": "src/app/routes/routes.tsx:83",
+                  "tag": "button",
+                  "kind": "button",
+                  "classes": "_cart-clear_p1moh_36 rd-glass-button rd-press",
+                  "rect": {
+                    "x": 334,
+                    "y": 21,
+                    "w": 40,
+                    "h": 40
+                  },
+                  "styles": {
+                    "fontFamily": "Inter",
+                    "fontSize": "16px",
+                    "fontWeight": "400",
+                    "lineHeight": "16px",
+                    "color": "#d4373c",
+                    "borderRadius": "50px",
+                    "padding": "1px 6px"
+                  },
+                  "children": [
+                    {
+                      "id": "n12",
+                      "name": "Line",
+                      "component": "Line",
+                      "componentPath": [
+                        "RenderErrorBoundary",
+                        "Cart",
+                        "TrashIcon",
+                        "Line"
+                      ],
+                      "sourceFile": "src/shared/ui/icons/index.tsx:88",
+                      "tag": "svg",
+                      "kind": "component",
+                      "rect": {
+                        "x": 345,
+                        "y": 32,
+                        "w": 18,
+                        "h": 18
+                      },
+                      "styles": {}
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "n16",
+              "name": "ProductTypeInfo",
+              "component": "ProductTypeInfo",
+              "componentPath": [
+                "DataRoutes2",
+                "RenderErrorBoundary",
+                "Cart",
+                "ProductTypeInfo"
+              ],
+              "sourceFile": "src/pages/cart/ui/Cart.tsx:481",
+              "tag": "div",
+              "kind": "component",
+              "classes": "product-type-info",
+              "rect": {
+                "x": 16,
+                "y": 87,
+                "w": 123,
+                "h": 28
+              },
+              "styles": {},
+              "children": [
+                {
+                  "id": "n15",
+                  "name": "Primitive.button.Slot",
+                  "component": "Primitive.button.Slot",
+                  "componentPath": [
+                    "DialogProvider",
+                    "DialogTrigger",
+                    "Primitive.button",
+                    "Primitive.button.Slot"
+                  ],
+                  "sourceFile": "src/entities/product-type-info/ui/ProductTypeInfo.tsx:34",
+                  "tag": "button",
+                  "kind": "button",
+                  "text": "Narsa/Buyum",
+                  "classes": "product-type-info__trigger product-type-info__trigger_title",
+                  "rect": {
+                    "x": 16,
+                    "y": 87,
+                    "w": 123,
+                    "h": 28
+                  },
+                  "styles": {
+                    "fontFamily": "Inter",
+                    "fontSize": "16px",
+                    "fontWeight": "600",
+                    "lineHeight": "20px",
+                    "color": "#132f61",
+                    "padding": "4px 0px",
+                    "gap": "4px"
+                  }
+                }
+              ]
+            },
+            {
+              "id": "n17",
+              "name": "Bu mahsulot sizga yetkazib berish xizmati or",
+              "component": "Cart",
+              "componentPath": [
+                "RouterProvider2",
+                "DataRoutes2",
+                "RenderErrorBoundary",
+                "Cart"
+              ],
+              "sourceFile": "src/app/routes/routes.tsx:83",
+              "tag": "p",
+              "kind": "text",
+              "text": "Bu mahsulot sizga yetkazib berish xizmati or",
+              "classes": "_product-type-description_p1moh_384",
+              "rect": {
+                "x": 16,
+                "y": 115,
+                "w": 358,
+                "h": 18
+              },
+              "styles": {
+                "fontFamily": "Inter",
+                "fontSize": "13px",
+                "fontWeight": "400",
+                "lineHeight": "18px",
+                "color": "#132f61b8"
+              }
+            },
+            {
+              "id": "n31",
+              "name": "div",
+              "component": "Cart",
+              "componentPath": [
+                "RouterProvider2",
+                "DataRoutes2",
+                "RenderErrorBoundary",
+                "Cart"
+              ],
+              "sourceFile": "src/app/routes/routes.tsx:83",
+              "tag": "div",
+              "kind": "section",
+              "classes": "_cart-item_p1moh_49 rd-card",
+              "rect": {
+                "x": 12,
+                "y": 140,
+                "w": 366,
+                "h": 125
+              },
+              "styles": {
+                "background": "#ffffff66",
+                "borderRadius": "24px",
+                "padding": "8px",
+                "gap": "12px",
+                "border": "1px solid #ffffffd9"
+              },
+              "children": [
+                {
+                  "id": "n19",
+                  "name": "SmartImage",
+                  "component": "SmartImage",
+                  "componentPath": [
+                    "DataRoutes2",
+                    "RenderErrorBoundary",
+                    "Cart",
+                    "SmartImage"
+                  ],
+                  "sourceFile": "src/pages/cart/ui/Cart.tsx:379",
+                  "tag": "div",
+                  "kind": "component",
+                  "classes": "rd-image",
+                  "rect": {
+                    "x": 21,
+                    "y": 149,
+                    "w": 92,
+                    "h": 92
+                  },
+                  "styles": {},
+                  "children": [
+                    {
+                      "id": "n18",
+                      "name": "img",
+                      "component": "SmartImage",
+                      "componentPath": [
+                        "DataRoutes2",
+                        "RenderErrorBoundary",
+                        "Cart",
+                        "SmartImage"
+                      ],
+                      "sourceFile": "src/pages/cart/ui/Cart.tsx:379",
+                      "tag": "img",
+                      "kind": "image",
+                      "rect": {
+                        "x": 21,
+                        "y": 149,
+                        "w": 92,
+                        "h": 92
+                      },
+                      "styles": {}
+                    }
+                  ]
+                },
+                {
+                  "id": "n20",
+                  "name": "Boshlang'ich ingliz tili mashq daftari",
+                  "component": "Cart",
+                  "componentPath": [
+                    "RouterProvider2",
+                    "DataRoutes2",
+                    "RenderErrorBoundary",
+                    "Cart"
+                  ],
+                  "sourceFile": "src/app/routes/routes.tsx:83",
+                  "tag": "p",
+                  "kind": "text",
+                  "text": "Boshlang'ich ingliz tili mashq daftari",
+                  "classes": "_cart-item-name_p1moh_293",
+                  "rect": {
+                    "x": 125,
+                    "y": 152,
+                    "w": 240,
+                    "h": 17
+                  },
+                  "styles": {
+                    "fontFamily": "Inter",
+                    "fontSize": "13px",
+                    "fontWeight": "500",
+                    "lineHeight": "17px",
+                    "color": "#132f61"
+                  }
+                },
+                {
+                  "id": "n22",
+                  "name": "p",
+                  "component": "Cart",
+                  "componentPath": [
+                    "RouterProvider2",
+                    "DataRoutes2",
+                    "RenderErrorBoundary",
+                    "Cart"
+                  ],
+                  "sourceFile": "src/app/routes/routes.tsx:83",
+                  "tag": "p",
+                  "kind": "container",
+                  "classes": "_cart-item-discount_p1moh_311",
+                  "rect": {
+                    "x": 125,
+                    "y": 174,
+                    "w": 240,
+                    "h": 18
+                  },
+                  "styles": {},
+                  "children": [
+                    {
+                      "id": "n21",
+                      "name": "65 ming UZS",
+                      "component": "Cart",
+                      "componentPath": [
+                        "RouterProvider2",
+                        "DataRoutes2",
+                        "RenderErrorBoundary",
+                        "Cart"
+                      ],
+                      "sourceFile": "src/app/routes/routes.tsx:83",
+                      "tag": "span",
+                      "kind": "text",
+                      "text": "65 ming UZS",
+                      "rect": {
+                        "x": 125,
+                        "y": 174,
+                        "w": 91,
+                        "h": 18
+                      },
+                      "styles": {
+                        "fontFamily": "Inter",
+                        "fontSize": "15px",
+                        "fontWeight": "600",
+                        "lineHeight": "18px",
+                        "color": "#c93c15"
+                      }
+                    }
+                  ]
+                },
+                {
+                  "id": "n24",
+                  "name": "DiscountCountdown",
+                  "component": "DiscountCountdown",
+                  "componentPath": [
+                    "DataRoutes2",
+                    "RenderErrorBoundary",
+                    "Cart",
+                    "DiscountCountdown"
+                  ],
+                  "sourceFile": "src/pages/cart/ui/Cart.tsx:408",
+                  "tag": "span",
+                  "kind": "component",
+                  "classes": "discount-countdown discount-countdown--inline",
+                  "rect": {
+                    "x": 125,
+                    "y": 199,
+                    "w": 240,
+                    "h": 12
+                  },
+                  "styles": {
+                    "gap": "4px"
+                  },
+                  "children": [
+                    {
+                      "id": "n23",
+                      "name": "3 kun qoldi",
+                      "component": "DiscountCountdown",
+                      "componentPath": [
+                        "DataRoutes2",
+                        "RenderErrorBoundary",
+                        "Cart",
+                        "DiscountCountdown"
+                      ],
+                      "sourceFile": "src/pages/cart/ui/Cart.tsx:408",
+                      "tag": "span",
+                      "kind": "text",
+                      "text": "3 kun qoldi",
+                      "rect": {
+                        "x": 141,
+                        "y": 199,
+                        "w": 64,
+                        "h": 12
+                      },
+                      "styles": {
+                        "fontFamily": "Inter",
+                        "fontSize": "12px",
+                        "fontWeight": "600",
+                        "lineHeight": "12px",
+                        "color": "#132f61b8"
+                      }
+                    }
+                  ]
+                },
+                {
+                  "id": "n26",
+                  "name": "button",
+                  "component": "Cart",
+                  "componentPath": [
+                    "RouterProvider2",
+                    "DataRoutes2",
+                    "RenderErrorBoundary",
+                    "Cart"
+                  ],
+                  "sourceFile": "src/app/routes/routes.tsx:83",
+                  "tag": "button",
+                  "kind": "button",
+                  "rect": {
+                    "x": 125,
+                    "y": 218,
+                    "w": 36,
+                    "h": 36
+                  },
+                  "styles": {
+                    "fontFamily": "Inter",
+                    "fontSize": "16px",
+                    "fontWeight": "400",
+                    "lineHeight": "16px",
+                    "color": "#132f61",
+                    "padding": "1px 6px"
+                  },
+                  "children": [
+                    {
+                      "id": "n25",
+                      "name": "Line",
+                      "component": "Line",
+                      "componentPath": [
+                        "RenderErrorBoundary",
+                        "Cart",
+                        "MinusIcon",
+                        "Line"
+                      ],
+                      "sourceFile": "src/shared/ui/icons/index.tsx:78",
+                      "tag": "svg",
+                      "kind": "component",
+                      "rect": {
+                        "x": 136,
+                        "y": 228,
+                        "w": 15,
+                        "h": 15
+                      },
+                      "styles": {}
+                    }
+                  ]
+                },
+                {
+                  "id": "n27",
+                  "name": "1",
+                  "component": "Cart",
+                  "componentPath": [
+                    "RouterProvider2",
+                    "DataRoutes2",
+                    "RenderErrorBoundary",
+                    "Cart"
+                  ],
+                  "sourceFile": "src/app/routes/routes.tsx:83",
+                  "tag": "p",
+                  "kind": "text",
+                  "text": "1",
+                  "classes": "_cart-item-counter__value_p1moh_357 rd-pop",
+                  "rect": {
+                    "x": 161,
+                    "y": 229,
+                    "w": 20,
+                    "h": 13
+                  },
+                  "styles": {
+                    "fontFamily": "Inter",
+                    "fontSize": "13px",
+                    "fontWeight": "600",
+                    "lineHeight": "13px",
+                    "color": "#132f61"
+                  }
+                },
+                {
+                  "id": "n29",
+                  "name": "button",
+                  "component": "Cart",
+                  "componentPath": [
+                    "RouterProvider2",
+                    "DataRoutes2",
+                    "RenderErrorBoundary",
+                    "Cart"
+                  ],
+                  "sourceFile": "src/app/routes/routes.tsx:83",
+                  "tag": "button",
+                  "kind": "button",
+                  "rect": {
+                    "x": 181,
+                    "y": 218,
+                    "w": 36,
+                    "h": 36
+                  },
+                  "styles": {
+                    "fontFamily": "Inter",
+                    "fontSize": "16px",
+                    "fontWeight": "400",
+                    "lineHeight": "16px",
+                    "color": "#132f61",
+                    "padding": "1px 6px"
+                  },
+                  "children": [
+                    {
+                      "id": "n28",
+                      "name": "Line",
+                      "component": "Line",
+                      "componentPath": [
+                        "RenderErrorBoundary",
+                        "Cart",
+                        "PlusIcon",
+                        "Line"
+                      ],
+                      "sourceFile": "src/shared/ui/icons/index.tsx:73",
+                      "tag": "svg",
+                      "kind": "component",
+                      "rect": {
+                        "x": 192,
+                        "y": 228,
+                        "w": 15,
+                        "h": 15
+                      },
+                      "styles": {}
+                    }
+                  ]
+                },
+                {
+                  "id": "n30",
+                  "name": "5-7 yosh",
+                  "component": "Cart",
+                  "componentPath": [
+                    "RouterProvider2",
+                    "DataRoutes2",
+                    "RenderErrorBoundary",
+                    "Cart"
+                  ],
+                  "sourceFile": "src/app/routes/routes.tsx:83",
+                  "tag": "p",
+                  "kind": "text",
+                  "text": "5-7 yosh",
+                  "classes": "_cart-item-categories_p1moh_342",
+                  "rect": {
+                    "x": 225,
+                    "y": 229,
+                    "w": 46,
+                    "h": 14
+                  },
+                  "styles": {
+                    "fontFamily": "Inter",
+                    "fontSize": "11px",
+                    "fontWeight": "500",
+                    "lineHeight": "14px",
+                    "color": "#132f61b8"
+                  }
+                }
+              ]
+            },
+            {
+              "id": "n33",
+              "name": "ProductTypeInfo",
+              "component": "ProductTypeInfo",
+              "componentPath": [
+                "DataRoutes2",
+                "RenderErrorBoundary",
+                "Cart",
+                "ProductTypeInfo"
+              ],
+              "sourceFile": "src/pages/cart/ui/Cart.tsx:481",
+              "tag": "div",
+              "kind": "component",
+              "classes": "product-type-info",
+              "rect": {
+                "x": 16,
+                "y": 285,
+                "w": 176,
+                "h": 28
+              },
+              "styles": {},
+              "children": [
+                {
+                  "id": "n32",
+                  "name": "Primitive.button.Slot",
+                  "component": "Primitive.button.Slot",
+                  "componentPath": [
+                    "DialogProvider",
+                    "DialogTrigger",
+                    "Primitive.button",
+                    "Primitive.button.Slot"
+                  ],
+                  "sourceFile": "src/entities/product-type-info/ui/ProductTypeInfo.tsx:34",
+                  "tag": "button",
+                  "kind": "button",
+                  "text": "Onlayn Kurs/Vebinar",
+                  "classes": "product-type-info__trigger product-type-info__trigger_title",
+                  "rect": {
+                    "x": 16,
+                    "y": 285,
+                    "w": 176,
+                    "h": 28
+                  },
+                  "styles": {
+                    "fontFamily": "Inter",
+                    "fontSize": "16px",
+                    "fontWeight": "600",
+                    "lineHeight": "20px",
+                    "color": "#132f61",
+                    "padding": "4px 0px",
+                    "gap": "4px"
+                  }
+                }
+              ]
+            },
+            {
+              "id": "n34",
+              "name": "To'lov tasdiqlangach, bu mahsulot shu yerda ",
+              "component": "Cart",
+              "componentPath": [
+                "RouterProvider2",
+                "DataRoutes2",
+                "RenderErrorBoundary",
+                "Cart"
+              ],
+              "sourceFile": "src/app/routes/routes.tsx:83",
+              "tag": "p",
+              "kind": "text",
+              "text": "To'lov tasdiqlangach, bu mahsulot shu yerda ",
+              "classes": "_product-type-description_p1moh_384",
+              "rect": {
+                "x": 16,
+                "y": 313,
+                "w": 358,
+                "h": 35
+              },
+              "styles": {
+                "fontFamily": "Inter",
+                "fontSize": "13px",
+                "fontWeight": "400",
+                "lineHeight": "18px",
+                "color": "#132f61b8"
+              }
+            },
+            {
+              "id": "n46",
+              "name": "div",
+              "component": "Cart",
+              "componentPath": [
+                "RouterProvider2",
+                "DataRoutes2",
+                "RenderErrorBoundary",
+                "Cart"
+              ],
+              "sourceFile": "src/app/routes/routes.tsx:83",
+              "tag": "div",
+              "kind": "section",
+              "classes": "_cart-item_p1moh_49 rd-card",
+              "rect": {
+                "x": 12,
+                "y": 356,
+                "w": 366,
+                "h": 125
+              },
+              "styles": {
+                "background": "#ffffff66",
+                "borderRadius": "24px",
+                "padding": "8px",
+                "gap": "12px",
+                "border": "1px solid #ffffffd9"
+              },
+              "children": [
+                {
+                  "id": "n36",
+                  "name": "SmartImage",
+                  "component": "SmartImage",
+                  "componentPath": [
+                    "DataRoutes2",
+                    "RenderErrorBoundary",
+                    "Cart",
+                    "SmartImage"
+                  ],
+                  "sourceFile": "src/pages/cart/ui/Cart.tsx:379",
+                  "tag": "div",
+                  "kind": "component",
+                  "classes": "rd-image",
+                  "rect": {
+                    "x": 21,
+                    "y": 365,
+                    "w": 92,
+                    "h": 92
+                  },
+                  "styles": {},
+                  "children": [
+                    {
+                      "id": "n35",
+                      "name": "img",
+                      "component": "SmartImage",
+                      "componentPath": [
+                        "DataRoutes2",
+                        "RenderErrorBoundary",
+                        "Cart",
+                        "SmartImage"
+                      ],
+                      "sourceFile": "src/pages/cart/ui/Cart.tsx:379",
+                      "tag": "img",
+                      "kind": "image",
+                      "rect": {
+                        "x": 21,
+                        "y": 365,
+                        "w": 92,
+                        "h": 92
+                      },
+                      "styles": {}
+                    }
+                  ]
+                },
+                {
+                  "id": "n37",
+                  "name": "30 kunlik o'qish odati kursi",
+                  "component": "Cart",
+                  "componentPath": [
+                    "RouterProvider2",
+                    "DataRoutes2",
+                    "RenderErrorBoundary",
+                    "Cart"
+                  ],
+                  "sourceFile": "src/app/routes/routes.tsx:83",
+                  "tag": "p",
+                  "kind": "text",
+                  "text": "30 kunlik o'qish odati kursi",
+                  "classes": "_cart-item-name_p1moh_293",
+                  "rect": {
+                    "x": 125,
+                    "y": 368,
+                    "w": 240,
+                    "h": 17
+                  },
+                  "styles": {
+                    "fontFamily": "Inter",
+                    "fontSize": "13px",
+                    "fontWeight": "500",
+                    "lineHeight": "17px",
+                    "color": "#132f61"
+                  }
+                },
+                {
+                  "id": "n39",
+                  "name": "p",
+                  "component": "Cart",
+                  "componentPath": [
+                    "RouterProvider2",
+                    "DataRoutes2",
+                    "RenderErrorBoundary",
+                    "Cart"
+                  ],
+                  "sourceFile": "src/app/routes/routes.tsx:83",
+                  "tag": "p",
+                  "kind": "container",
+                  "classes": "_cart-item-discount_p1moh_311",
+                  "rect": {
+                    "x": 125,
+                    "y": 390,
+                    "w": 240,
+                    "h": 18
+                  },
+                  "styles": {},
+                  "children": [
+                    {
+                      "id": "n38",
+                      "name": "130 ming UZS",
+                      "component": "Cart",
+                      "componentPath": [
+                        "RouterProvider2",
+                        "DataRoutes2",
+                        "RenderErrorBoundary",
+                        "Cart"
+                      ],
+                      "sourceFile": "src/app/routes/routes.tsx:83",
+                      "tag": "span",
+                      "kind": "text",
+                      "text": "130 ming UZS",
+                      "rect": {
+                        "x": 125,
+                        "y": 390,
+                        "w": 98,
+                        "h": 18
+                      },
+                      "styles": {
+                        "fontFamily": "Inter",
+                        "fontSize": "15px",
+                        "fontWeight": "600",
+                        "lineHeight": "18px",
+                        "color": "#c93c15"
+                      }
+                    }
+                  ]
+                },
+                {
+                  "id": "n41",
+                  "name": "DiscountCountdown",
+                  "component": "DiscountCountdown",
+                  "componentPath": [
+                    "DataRoutes2",
+                    "RenderErrorBoundary",
+                    "Cart",
+                    "DiscountCountdown"
+                  ],
+                  "sourceFile": "src/pages/cart/ui/Cart.tsx:408",
+                  "tag": "span",
+                  "kind": "component",
+                  "classes": "discount-countdown discount-countdown--inline discount-countdown--urgent",
+                  "rect": {
+                    "x": 125,
+                    "y": 415,
+                    "w": 240,
+                    "h": 12
+                  },
+                  "styles": {
+                    "gap": "4px"
+                  },
+                  "children": [
+                    {
+                      "id": "n40",
+                      "name": "12 soat qoldi",
+                      "component": "DiscountCountdown",
+                      "componentPath": [
+                        "DataRoutes2",
+                        "RenderErrorBoundary",
+                        "Cart",
+                        "DiscountCountdown"
+                      ],
+                      "sourceFile": "src/pages/cart/ui/Cart.tsx:408",
+                      "tag": "span",
+                      "kind": "text",
+                      "text": "12 soat qoldi",
+                      "rect": {
+                        "x": 141,
+                        "y": 415,
+                        "w": 72,
+                        "h": 12
+                      },
+                      "styles": {
+                        "fontFamily": "Inter",
+                        "fontSize": "12px",
+                        "fontWeight": "600",
+                        "lineHeight": "12px",
+                        "color": "#d4373c"
+                      }
+                    }
+                  ]
+                },
+                {
+                  "id": "n43",
+                  "name": "button",
+                  "component": "Cart",
+                  "componentPath": [
+                    "RouterProvider2",
+                    "DataRoutes2",
+                    "RenderErrorBoundary",
+                    "Cart"
+                  ],
+                  "sourceFile": "src/app/routes/routes.tsx:83",
+                  "tag": "button",
+                  "kind": "button",
+                  "rect": {
+                    "x": 125,
+                    "y": 434,
+                    "w": 36,
+                    "h": 36
+                  },
+                  "styles": {
+                    "fontFamily": "Inter",
+                    "fontSize": "16px",
+                    "fontWeight": "400",
+                    "lineHeight": "16px",
+                    "color": "#132f61",
+                    "padding": "1px 6px"
+                  },
+                  "children": [
+                    {
+                      "id": "n42",
+                      "name": "Line",
+                      "component": "Line",
+                      "componentPath": [
+                        "RenderErrorBoundary",
+                        "Cart",
+                        "MinusIcon",
+                        "Line"
+                      ],
+                      "sourceFile": "src/shared/ui/icons/index.tsx:78",
+                      "tag": "svg",
+                      "kind": "component",
+                      "rect": {
+                        "x": 136,
+                        "y": 444,
+                        "w": 15,
+                        "h": 15
+                      },
+                      "styles": {}
+                    }
+                  ]
+                },
+                {
+                  "id": "n44",
+                  "name": "1",
+                  "component": "Cart",
+                  "componentPath": [
+                    "RouterProvider2",
+                    "DataRoutes2",
+                    "RenderErrorBoundary",
+                    "Cart"
+                  ],
+                  "sourceFile": "src/app/routes/routes.tsx:83",
+                  "tag": "p",
+                  "kind": "text",
+                  "text": "1",
+                  "classes": "_cart-item-counter__value_p1moh_357 rd-pop",
+                  "rect": {
+                    "x": 161,
+                    "y": 445,
+                    "w": 20,
+                    "h": 13
+                  },
+                  "styles": {
+                    "fontFamily": "Inter",
+                    "fontSize": "13px",
+                    "fontWeight": "600",
+                    "lineHeight": "13px",
+                    "color": "#132f61"
+                  }
+                },
+                {
+                  "id": "n45",
+                  "name": "Standart",
+                  "component": "Cart",
+                  "componentPath": [
+                    "RouterProvider2",
+                    "DataRoutes2",
+                    "RenderErrorBoundary",
+                    "Cart"
+                  ],
+                  "sourceFile": "src/app/routes/routes.tsx:83",
+                  "tag": "p",
+                  "kind": "text",
+                  "text": "Standart",
+                  "classes": "_cart-item-categories_p1moh_342",
+                  "rect": {
+                    "x": 189,
+                    "y": 445,
+                    "w": 45,
+                    "h": 14
+                  },
+                  "styles": {
+                    "fontFamily": "Inter",
+                    "fontSize": "11px",
+                    "fontWeight": "500",
+                    "lineHeight": "14px",
+                    "color": "#132f61b8"
+                  }
+                }
+              ]
+            },
+            {
+              "id": "n57",
+              "name": "div",
+              "component": "Cart",
+              "componentPath": [
+                "RouterProvider2",
+                "DataRoutes2",
+                "RenderErrorBoundary",
+                "Cart"
+              ],
+              "sourceFile": "src/app/routes/routes.tsx:83",
+              "tag": "div",
+              "kind": "section",
+              "classes": "_cart-item_p1moh_49 rd-card",
+              "rect": {
+                "x": 12,
+                "y": 489,
+                "w": 366,
+                "h": 125
+              },
+              "styles": {
+                "background": "#ffffff66",
+                "borderRadius": "24px",
+                "padding": "8px",
+                "gap": "12px",
+                "border": "1px solid #ffffffd9"
+              },
+              "children": [
+                {
+                  "id": "n48",
+                  "name": "SmartImage",
+                  "component": "SmartImage",
+                  "componentPath": [
+                    "DataRoutes2",
+                    "RenderErrorBoundary",
+                    "Cart",
+                    "SmartImage"
+                  ],
+                  "sourceFile": "src/pages/cart/ui/Cart.tsx:379",
+                  "tag": "div",
+                  "kind": "component",
+                  "classes": "rd-image",
+                  "rect": {
+                    "x": 21,
+                    "y": 498,
+                    "w": 92,
+                    "h": 92
+                  },
+                  "styles": {},
+                  "children": [
+                    {
+                      "id": "n47",
+                      "name": "img",
+                      "component": "SmartImage",
+                      "componentPath": [
+                        "DataRoutes2",
+                        "RenderErrorBoundary",
+                        "Cart",
+                        "SmartImage"
+                      ],
+                      "sourceFile": "src/pages/cart/ui/Cart.tsx:379",
+                      "tag": "img",
+                      "kind": "image",
+                      "rect": {
+                        "x": 21,
+                        "y": 498,
+                        "w": 92,
+                        "h": 92
+                      },
+                      "styles": {}
+                    }
+                  ]
+                },
+                {
+                  "id": "n49",
+                  "name": "Farzand bilan sog'lom muloqot kursi",
+                  "component": "Cart",
+                  "componentPath": [
+                    "RouterProvider2",
+                    "DataRoutes2",
+                    "RenderErrorBoundary",
+                    "Cart"
+                  ],
+                  "sourceFile": "src/app/routes/routes.tsx:83",
+                  "tag": "p",
+                  "kind": "text",
+                  "text": "Farzand bilan sog'lom muloqot kursi",
+                  "classes": "_cart-item-name_p1moh_293",
+                  "rect": {
+                    "x": 125,
+                    "y": 501,
+                    "w": 240,
+                    "h": 17
+                  },
+                  "styles": {
+                    "fontFamily": "Inter",
+                    "fontSize": "13px",
+                    "fontWeight": "500",
+                    "lineHeight": "17px",
+                    "color": "#132f61"
+                  }
+                },
+                {
+                  "id": "n51",
+                  "name": "p",
+                  "component": "Cart",
+                  "componentPath": [
+                    "RouterProvider2",
+                    "DataRoutes2",
+                    "RenderErrorBoundary",
+                    "Cart"
+                  ],
+                  "sourceFile": "src/app/routes/routes.tsx:83",
+                  "tag": "p",
+                  "kind": "container",
+                  "classes": "_cart-item-discount_p1moh_311",
+                  "rect": {
+                    "x": 125,
+                    "y": 523,
+                    "w": 240,
+                    "h": 18
+                  },
+                  "styles": {},
+                  "children": [
+                    {
+                      "id": "n50",
+                      "name": "165 ming UZS",
+                      "component": "Cart",
+                      "componentPath": [
+                        "RouterProvider2",
+                        "DataRoutes2",
+                        "RenderErrorBoundary",
+                        "Cart"
+                      ],
+                      "sourceFile": "src/app/routes/routes.tsx:83",
+                      "tag": "span",
+                      "kind": "text",
+                      "text": "165 ming UZS",
+                      "rect": {
+                        "x": 125,
+                        "y": 523,
+                        "w": 97,
+                        "h": 18
+                      },
+                      "styles": {
+                        "fontFamily": "Inter",
+                        "fontSize": "15px",
+                        "fontWeight": "600",
+                        "lineHeight": "18px",
+                        "color": "#c93c15"
+                      }
+                    }
+                  ]
+                },
+                {
+                  "id": "n53",
+                  "name": "DiscountCountdown",
+                  "component": "DiscountCountdown",
+                  "componentPath": [
+                    "DataRoutes2",
+                    "RenderErrorBoundary",
+                    "Cart",
+                    "DiscountCountdown"
+                  ],
+                  "sourceFile": "src/pages/cart/ui/Cart.tsx:408",
+                  "tag": "span",
+                  "kind": "component",
+                  "classes": "discount-countdown discount-countdown--inline",
+                  "rect": {
+                    "x": 125,
+                    "y": 548,
+                    "w": 240,
+                    "h": 12
+                  },
+                  "styles": {
+                    "gap": "4px"
+                  },
+                  "children": [
+                    {
+                      "id": "n52",
+                      "name": "1 kun qoldi",
+                      "component": "DiscountCountdown",
+                      "componentPath": [
+                        "DataRoutes2",
+                        "RenderErrorBoundary",
+                        "Cart",
+                        "DiscountCountdown"
+                      ],
+                      "sourceFile": "src/pages/cart/ui/Cart.tsx:408",
+                      "tag": "span",
+                      "kind": "text",
+                      "text": "1 kun qoldi",
+                      "rect": {
+                        "x": 141,
+                        "y": 548,
+                        "w": 61,
+                        "h": 12
+                      },
+                      "styles": {
+                        "fontFamily": "Inter",
+                        "fontSize": "12px",
+                        "fontWeight": "600",
+                        "lineHeight": "12px",
+                        "color": "#132f61b8"
+                      }
+                    }
+                  ]
+                },
+                {
+                  "id": "n55",
+                  "name": "button",
+                  "component": "Cart",
+                  "componentPath": [
+                    "RouterProvider2",
+                    "DataRoutes2",
+                    "RenderErrorBoundary",
+                    "Cart"
+                  ],
+                  "sourceFile": "src/app/routes/routes.tsx:83",
+                  "tag": "button",
+                  "kind": "button",
+                  "rect": {
+                    "x": 125,
+                    "y": 567,
+                    "w": 36,
+                    "h": 36
+                  },
+                  "styles": {
+                    "fontFamily": "Inter",
+                    "fontSize": "16px",
+                    "fontWeight": "400",
+                    "lineHeight": "16px",
+                    "color": "#132f61",
+                    "padding": "1px 6px"
+                  },
+                  "children": [
+                    {
+                      "id": "n54",
+                      "name": "Line",
+                      "component": "Line",
+                      "componentPath": [
+                        "RenderErrorBoundary",
+                        "Cart",
+                        "MinusIcon",
+                        "Line"
+                      ],
+                      "sourceFile": "src/shared/ui/icons/index.tsx:78",
+                      "tag": "svg",
+                      "kind": "component",
+                      "rect": {
+                        "x": 136,
+                        "y": 577,
+                        "w": 15,
+                        "h": 15
+                      },
+                      "styles": {}
+                    }
+                  ]
+                },
+                {
+                  "id": "n56",
+                  "name": "1",
+                  "component": "Cart",
+                  "componentPath": [
+                    "RouterProvider2",
+                    "DataRoutes2",
+                    "RenderErrorBoundary",
+                    "Cart"
+                  ],
+                  "sourceFile": "src/app/routes/routes.tsx:83",
+                  "tag": "p",
+                  "kind": "text",
+                  "text": "1",
+                  "classes": "_cart-item-counter__value_p1moh_357 rd-pop",
+                  "rect": {
+                    "x": 161,
+                    "y": 578,
+                    "w": 20,
+                    "h": 13
+                  },
+                  "styles": {
+                    "fontFamily": "Inter",
+                    "fontSize": "13px",
+                    "fontWeight": "600",
+                    "lineHeight": "13px",
+                    "color": "#132f61"
+                  }
+                }
+              ]
+            },
+            {
+              "id": "n64",
+              "name": "div",
+              "component": "Cart",
+              "componentPath": [
+                "RouterProvider2",
+                "DataRoutes2",
+                "RenderErrorBoundary",
+                "Cart"
+              ],
+              "sourceFile": "src/app/routes/routes.tsx:83",
+              "tag": "div",
+              "kind": "section",
+              "classes": "_cart-nudge_p1moh_55 rd-card rd-rise",
+              "rect": {
+                "x": 12,
+                "y": 626,
+                "w": 366,
+                "h": 114
+              },
+              "styles": {
+                "background": "#ffffff66",
+                "borderRadius": "24px",
+                "padding": "12px 12px 12px 10px",
+                "gap": "10px",
+                "border": "1px solid #ffffffd9"
+              },
+              "children": [
+                {
+                  "id": "n61",
+                  "name": "button",
+                  "component": "Cart",
+                  "componentPath": [
+                    "RouterProvider2",
+                    "DataRoutes2",
+                    "RenderErrorBoundary",
+                    "Cart"
+                  ],
+                  "sourceFile": "src/app/routes/routes.tsx:83",
+                  "tag": "button",
+                  "kind": "button",
+                  "classes": "_cart-nudge__text_p1moh_62",
+                  "rect": {
+                    "x": 23,
+                    "y": 639,
+                    "w": 231,
+                    "h": 88
+                  },
+                  "styles": {
+                    "fontFamily": "Inter",
+                    "fontSize": "13px",
+                    "fontWeight": "500",
+                    "lineHeight": "18px",
+                    "color": "#132f61",
+                    "gap": "10px"
+                  },
+                  "children": [
+                    {
+                      "id": "n59",
+                      "name": "span",
+                      "component": "Cart",
+                      "componentPath": [
+                        "RouterProvider2",
+                        "DataRoutes2",
+                        "RenderErrorBoundary",
+                        "Cart"
+                      ],
+                      "sourceFile": "src/app/routes/routes.tsx:83",
+                      "tag": "span",
+                      "kind": "section",
+                      "classes": "_cart-nudge__icon_p1moh_79",
+                      "rect": {
+                        "x": 23,
+                        "y": 664,
+                        "w": 36,
+                        "h": 36
+                      },
+                      "styles": {
+                        "background": "#ffe6da",
+                        "borderRadius": "14px"
+                      },
+                      "children": [
+                        {
+                          "id": "n58",
+                          "name": "Line",
+                          "component": "Line",
+                          "componentPath": [
+                            "RenderErrorBoundary",
+                            "Cart",
+                            "GiftIcon",
+                            "Line"
+                          ],
+                          "sourceFile": "src/shared/ui/icons/index.tsx:49",
+                          "tag": "svg",
+                          "kind": "component",
+                          "rect": {
+                            "x": 32,
+                            "y": 673,
+                            "w": 18,
+                            "h": 18
+                          },
+                          "styles": {}
+                        }
+                      ]
+                    },
+                    {
+                      "id": "n60",
+                      "name": "«Oila kutubxonasi kitoblar ro'yxati» ni qo's",
+                      "component": "Cart",
+                      "componentPath": [
+                        "RouterProvider2",
+                        "DataRoutes2",
+                        "RenderErrorBoundary",
+                        "Cart"
+                      ],
+                      "sourceFile": "src/app/routes/routes.tsx:83",
+                      "tag": "span",
+                      "kind": "text",
+                      "text": "«Oila kutubxonasi kitoblar ro'yxati» ni qo's",
+                      "rect": {
+                        "x": 69,
+                        "y": 639,
+                        "w": 185,
+                        "h": 88
+                      },
+                      "styles": {
+                        "fontFamily": "Inter",
+                        "fontSize": "13px",
+                        "fontWeight": "500",
+                        "lineHeight": "18px",
+                        "color": "#132f61"
+                      }
+                    }
+                  ]
+                },
+                {
+                  "id": "n63",
+                  "name": "Button · Qo'shish",
+                  "component": "Cart",
+                  "componentPath": [
+                    "RouterProvider2",
+                    "DataRoutes2",
+                    "RenderErrorBoundary",
+                    "Cart"
+                  ],
+                  "sourceFile": "src/app/routes/routes.tsx:83",
+                  "tag": "button",
+                  "kind": "button",
+                  "text": "Qo'shish",
+                  "classes": "_cart-nudge__add_p1moh_90 rd-cta rd-press",
+                  "rect": {
+                    "x": 264,
+                    "y": 662,
+                    "w": 101,
+                    "h": 40
+                  },
+                  "styles": {
+                    "fontFamily": "Inter",
+                    "fontSize": "13px",
+                    "fontWeight": "600",
+                    "lineHeight": "13px",
+                    "color": "#ffffff",
+                    "borderRadius": "999px",
+                    "padding": "0px 14px",
+                    "gap": "4px"
+                  },
+                  "children": [
+                    {
+                      "id": "n62",
+                      "name": "Line",
+                      "component": "Line",
+                      "componentPath": [
+                        "RenderErrorBoundary",
+                        "Cart",
+                        "PlusIcon",
+                        "Line"
+                      ],
+                      "sourceFile": "src/shared/ui/icons/index.tsx:73",
+                      "tag": "svg",
+                      "kind": "component",
+                      "rect": {
+                        "x": 278,
+                        "y": 675,
+                        "w": 15,
+                        "h": 15
+                      },
+                      "styles": {}
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "n80",
+              "name": "div",
+              "component": "Cart",
+              "componentPath": [
+                "RouterProvider2",
+                "DataRoutes2",
+                "RenderErrorBoundary",
+                "Cart"
+              ],
+              "sourceFile": "src/app/routes/routes.tsx:83",
+              "tag": "div",
+              "kind": "section",
+              "classes": "_cart-summary_p1moh_106 rd-card rd-rise",
+              "rect": {
+                "x": 12,
+                "y": 749,
+                "w": 366,
+                "h": 452
+              },
+              "styles": {
+                "background": "#ffffff66",
+                "borderRadius": "24px",
+                "padding": "16px",
+                "border": "1px solid #ffffffd9"
+              },
+              "children": [
+                {
+                  "id": "n65",
+                  "name": "Hisob-kitob",
+                  "component": "Cart",
+                  "componentPath": [
+                    "RouterProvider2",
+                    "DataRoutes2",
+                    "RenderErrorBoundary",
+                    "Cart"
+                  ],
+                  "sourceFile": "src/app/routes/routes.tsx:83",
+                  "tag": "p",
+                  "kind": "text",
+                  "text": "Hisob-kitob",
+                  "classes": "_cart-summary__title_p1moh_115",
+                  "rect": {
+                    "x": 29,
+                    "y": 766,
+                    "w": 332,
+                    "h": 16
+                  },
+                  "styles": {
+                    "fontFamily": "Inter",
+                    "fontSize": "16px",
+                    "fontWeight": "600",
+                    "lineHeight": "16px",
+                    "color": "#132f61"
+                  }
+                },
+                {
+                  "id": "n66",
+                  "name": "Mahsulotlar (3 dona)",
+                  "component": "Cart",
+                  "componentPath": [
+                    "RouterProvider2",
+                    "DataRoutes2",
+                    "RenderErrorBoundary",
+                    "Cart"
+                  ],
+                  "sourceFile": "src/app/routes/routes.tsx:83",
+                  "tag": "span",
+                  "kind": "text",
+                  "text": "Mahsulotlar (3 dona)",
+                  "rect": {
+                    "x": 29,
+                    "y": 797,
+                    "w": 129,
+                    "h": 17
+                  },
+                  "styles": {
+                    "fontFamily": "Inter",
+                    "fontSize": "13px",
+                    "fontWeight": "500",
+                    "lineHeight": "17px",
+                    "color": "#132f61b8"
+                  }
+                },
+                {
+                  "id": "n67",
+                  "name": "525 ming UZS",
+                  "component": "Cart",
+                  "componentPath": [
+                    "RouterProvider2",
+                    "DataRoutes2",
+                    "RenderErrorBoundary",
+                    "Cart"
+                  ],
+                  "sourceFile": "src/app/routes/routes.tsx:83",
+                  "tag": "span",
+                  "kind": "text",
+                  "text": "525 ming UZS",
+                  "classes": "rd-number",
+                  "rect": {
+                    "x": 272,
+                    "y": 797,
+                    "w": 89,
+                    "h": 17
+                  },
+                  "styles": {
+                    "fontFamily": "Inter",
+                    "fontSize": "13px",
+                    "fontWeight": "500",
+                    "lineHeight": "17px",
+                    "color": "#132f61b8"
+                  }
+                },
+                {
+                  "id": "n68",
+                  "name": "−31%",
+                  "component": "Cart",
+                  "componentPath": [
+                    "RouterProvider2",
+                    "DataRoutes2",
+                    "RenderErrorBoundary",
+                    "Cart"
+                  ],
+                  "sourceFile": "src/app/routes/routes.tsx:83",
+                  "tag": "span",
+                  "kind": "text",
+                  "text": "−31%",
+                  "classes": "_cart-summary__badge_p1moh_147",
+                  "rect": {
+                    "x": 96,
+                    "y": 823,
+                    "w": 40,
+                    "h": 16
+                  },
+                  "styles": {
+                    "fontFamily": "Inter",
+                    "fontSize": "11px",
+                    "fontWeight": "700",
+                    "lineHeight": "14px",
+                    "color": "#218653",
+                    "background": "#21865321",
+                    "borderRadius": "7px",
+                    "padding": "1px 5px"
+                  }
+                },
+                {
+                  "id": "n69",
+                  "name": "−165 ming UZS",
+                  "component": "Cart",
+                  "componentPath": [
+                    "RouterProvider2",
+                    "DataRoutes2",
+                    "RenderErrorBoundary",
+                    "Cart"
+                  ],
+                  "sourceFile": "src/app/routes/routes.tsx:83",
+                  "tag": "span",
+                  "kind": "text",
+                  "text": "−165 ming UZS",
+                  "classes": "rd-number",
+                  "rect": {
+                    "x": 263,
+                    "y": 822,
+                    "w": 98,
+                    "h": 17
+                  },
+                  "styles": {
+                    "fontFamily": "Inter",
+                    "fontSize": "13px",
+                    "fontWeight": "600",
+                    "lineHeight": "17px",
+                    "color": "#218653"
+                  }
+                },
+                {
+                  "id": "n70",
+                  "name": "Line",
+                  "component": "Line",
+                  "componentPath": [
+                    "RenderErrorBoundary",
+                    "Cart",
+                    "GiftIcon",
+                    "Line"
+                  ],
+                  "sourceFile": "src/shared/ui/icons/index.tsx:49",
+                  "tag": "svg",
+                  "kind": "component",
+                  "rect": {
+                    "x": 29,
+                    "y": 848,
+                    "w": 14,
+                    "h": 14
+                  },
+                  "styles": {}
+                },
+                {
+                  "id": "n71",
+                  "name": "−45 ming UZS",
+                  "component": "Cart",
+                  "componentPath": [
+                    "RouterProvider2",
+                    "DataRoutes2",
+                    "RenderErrorBoundary",
+                    "Cart"
+                  ],
+                  "sourceFile": "src/app/routes/routes.tsx:83",
+                  "tag": "span",
+                  "kind": "text",
+                  "text": "−45 ming UZS",
+                  "classes": "rd-number",
+                  "rect": {
+                    "x": 271,
+                    "y": 847,
+                    "w": 90,
+                    "h": 17
+                  },
+                  "styles": {
+                    "fontFamily": "Inter",
+                    "fontSize": "13px",
+                    "fontWeight": "600",
+                    "lineHeight": "17px",
+                    "color": "#218653"
+                  }
+                },
+                {
+                  "id": "n72",
+                  "name": "Jami to'lov",
+                  "component": "Cart",
+                  "componentPath": [
+                    "RouterProvider2",
+                    "DataRoutes2",
+                    "RenderErrorBoundary",
+                    "Cart"
+                  ],
+                  "sourceFile": "src/app/routes/routes.tsx:83",
+                  "tag": "span",
+                  "kind": "text",
+                  "text": "Jami to'lov",
+                  "rect": {
+                    "x": 29,
+                    "y": 897,
+                    "w": 103,
+                    "h": 27
+                  },
+                  "styles": {
+                    "fontFamily": "Inter",
+                    "fontSize": "21px",
+                    "fontWeight": "600",
+                    "lineHeight": "27px",
+                    "color": "#132f61"
+                  }
+                },
+                {
+                  "id": "n73",
+                  "name": "RollingNumber",
+                  "component": "RollingNumber",
+                  "componentPath": [
+                    "DataRoutes2",
+                    "RenderErrorBoundary",
+                    "Cart",
+                    "RollingNumber"
+                  ],
+                  "sourceFile": "src/pages/cart/ui/Cart.tsx:601",
+                  "tag": "span",
+                  "kind": "component",
+                  "text": "315 ming",
+                  "classes": "rd-number",
+                  "rect": {
+                    "x": 238,
+                    "y": 907,
+                    "w": 92,
+                    "h": 25
+                  },
+                  "styles": {
+                    "fontFamily": "Inter",
+                    "fontSize": "21px",
+                    "fontWeight": "600",
+                    "lineHeight": "27px",
+                    "color": "#132f61"
+                  }
+                },
+                {
+                  "id": "n74",
+                  "name": "UZS",
+                  "component": "Cart",
+                  "componentPath": [
+                    "RouterProvider2",
+                    "DataRoutes2",
+                    "RenderErrorBoundary",
+                    "Cart"
+                  ],
+                  "sourceFile": "src/app/routes/routes.tsx:83",
+                  "tag": "span",
+                  "kind": "text",
+                  "text": "UZS",
+                  "classes": "_cart-summary__currency_p1moh_156",
+                  "rect": {
+                    "x": 335,
+                    "y": 914,
+                    "w": 26,
+                    "h": 16
+                  },
+                  "styles": {
+                    "fontFamily": "Inter",
+                    "fontSize": "13px",
+                    "fontWeight": "500",
+                    "lineHeight": "17px",
+                    "color": "#132f61b8"
+                  }
+                },
+                {
+                  "id": "n76",
+                  "name": "DiscountEndsNote",
+                  "component": "DiscountEndsNote",
+                  "componentPath": [
+                    "DataRoutes2",
+                    "RenderErrorBoundary",
+                    "Cart",
+                    "DiscountEndsNote"
+                  ],
+                  "sourceFile": "src/pages/cart/ui/Cart.tsx:610",
+                  "tag": "p",
+                  "kind": "component",
+                  "text": "Chegirma tugashiga 12 soat qoldi",
+                  "classes": "_cart-summary__deadline_p1moh_179",
+                  "rect": {
+                    "x": 29,
+                    "y": 941,
+                    "w": 332,
+                    "h": 17
+                  },
+                  "styles": {
+                    "fontFamily": "Inter",
+                    "fontSize": "13px",
+                    "fontWeight": "600",
+                    "lineHeight": "17px",
+                    "color": "#c93c15",
+                    "gap": "4px"
+                  },
+                  "children": [
+                    {
+                      "id": "n75",
+                      "name": "Line",
+                      "component": "Line",
+                      "componentPath": [
+                        "Cart",
+                        "DiscountEndsNote",
+                        "ClockIcon",
+                        "Line"
+                      ],
+                      "sourceFile": "src/shared/ui/icons/index.tsx:153",
+                      "tag": "svg",
+                      "kind": "component",
+                      "rect": {
+                        "x": 135,
+                        "y": 942,
+                        "w": 14,
+                        "h": 14
+                      },
+                      "styles": {}
+                    }
+                  ]
+                },
+                {
+                  "id": "n77",
+                  "name": "Keyin nima bo'ladi?",
+                  "component": "Cart",
+                  "componentPath": [
+                    "RouterProvider2",
+                    "DataRoutes2",
+                    "RenderErrorBoundary",
+                    "Cart"
+                  ],
+                  "sourceFile": "src/app/routes/routes.tsx:83",
+                  "tag": "p",
+                  "kind": "text",
+                  "text": "Keyin nima bo'ladi?",
+                  "classes": "_cart-next__title_p1moh_202",
+                  "rect": {
+                    "x": 29,
+                    "y": 985,
+                    "w": 332,
+                    "h": 13
+                  },
+                  "styles": {
+                    "fontFamily": "Inter",
+                    "fontSize": "13px",
+                    "fontWeight": "600",
+                    "lineHeight": "13px",
+                    "color": "#132f61"
+                  }
+                },
+                {
+                  "id": "n79",
+                  "name": "Button · Savol bormi? Sotuvchiga yozing",
+                  "component": "Cart",
+                  "componentPath": [
+                    "RouterProvider2",
+                    "DataRoutes2",
+                    "RenderErrorBoundary",
+                    "Cart"
+                  ],
+                  "sourceFile": "src/app/routes/routes.tsx:83",
+                  "tag": "button",
+                  "kind": "button",
+                  "text": "Savol bormi? Sotuvchiga yozing",
+                  "classes": "_cart-contact_p1moh_239 rd-press",
+                  "rect": {
+                    "x": 29,
+                    "y": 1149,
+                    "w": 332,
+                    "h": 44
+                  },
+                  "styles": {
+                    "fontFamily": "Inter",
+                    "fontSize": "13px",
+                    "fontWeight": "600",
+                    "lineHeight": "17px",
+                    "color": "#132f61",
+                    "padding": "1px 6px"
+                  },
+                  "children": [
+                    {
+                      "id": "n78",
+                      "name": "Line",
+                      "component": "Line",
+                      "componentPath": [
+                        "RenderErrorBoundary",
+                        "Cart",
+                        "ChatIcon",
+                        "Line"
+                      ],
+                      "sourceFile": "src/shared/ui/icons/index.tsx:147",
+                      "tag": "svg",
+                      "kind": "component",
+                      "rect": {
+                        "x": 84,
+                        "y": 1162,
+                        "w": 16,
+                        "h": 16
+                      },
+                      "styles": {}
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "n89",
+              "name": "MarketFooterAction",
+              "component": "MarketFooterAction",
+              "componentPath": [
+                "DataRoutes2",
+                "RenderErrorBoundary",
+                "Cart",
+                "MarketFooterAction"
+              ],
+              "sourceFile": "src/pages/cart/ui/Cart.tsx:668",
+              "tag": "div",
+              "kind": "component",
+              "classes": "_market-footer-action_w977u_1 rd-dock",
+              "rect": {
+                "x": 10,
+                "y": 1222,
+                "w": 370,
+                "h": 82
+              },
+              "styles": {
+                "background": "#ffffff6b",
+                "borderRadius": "26px",
+                "padding": "8px",
+                "gap": "4px"
+              },
+              "children": [
+                {
+                  "id": "n81",
+                  "name": "Line",
+                  "component": "Line",
+                  "componentPath": [
+                    "Cart",
+                    "MarketFooterAction",
+                    "BagIcon",
+                    "Line"
+                  ],
+                  "sourceFile": "src/shared/ui/icons/index.tsx:43",
+                  "tag": "svg",
+                  "kind": "component",
+                  "rect": {
+                    "x": 31,
+                    "y": 1243,
+                    "w": 22,
+                    "h": 22
+                  },
+                  "styles": {}
+                },
+                {
+                  "id": "n82",
+                  "name": "3",
+                  "component": "MarketFooterAction",
+                  "componentPath": [
+                    "DataRoutes2",
+                    "RenderErrorBoundary",
+                    "Cart",
+                    "MarketFooterAction"
+                  ],
+                  "sourceFile": "src/pages/cart/ui/Cart.tsx:668",
+                  "tag": "span",
+                  "kind": "text",
+                  "text": "3",
+                  "classes": "_market-footer-action__badge_w977u_33 rd-pop",
+                  "rect": {
+                    "x": 50,
+                    "y": 1226,
+                    "w": 20,
+                    "h": 20
+                  },
+                  "styles": {
+                    "fontFamily": "Inter",
+                    "fontSize": "11px",
+                    "fontWeight": "700",
+                    "lineHeight": "11px",
+                    "color": "#ffffff",
+                    "borderRadius": "999px",
+                    "padding": "0px 5px"
+                  }
+                },
+                {
+                  "id": "n83",
+                  "name": "RollingNumber",
+                  "component": "RollingNumber",
+                  "componentPath": [
+                    "RenderErrorBoundary",
+                    "Cart",
+                    "MarketFooterAction",
+                    "RollingNumber"
+                  ],
+                  "sourceFile": "src/entities/market-footer-action/ui/MarketFooterAction.tsx:96",
+                  "tag": "span",
+                  "kind": "component",
+                  "text": "315 ming",
+                  "classes": "rd-number",
+                  "rect": {
+                    "x": 76,
+                    "y": 1235,
+                    "w": 73,
+                    "h": 20
+                  },
+                  "styles": {
+                    "fontFamily": "Inter",
+                    "fontSize": "16px",
+                    "fontWeight": "600",
+                    "lineHeight": "19px",
+                    "color": "#132f61"
+                  }
+                },
+                {
+                  "id": "n84",
+                  "name": "UZS",
+                  "component": "MarketFooterAction",
+                  "componentPath": [
+                    "DataRoutes2",
+                    "RenderErrorBoundary",
+                    "Cart",
+                    "MarketFooterAction"
+                  ],
+                  "sourceFile": "src/pages/cart/ui/Cart.tsx:668",
+                  "tag": "span",
+                  "kind": "text",
+                  "text": "UZS",
+                  "classes": "_market-footer-action__total_currency_w977u_67",
+                  "rect": {
+                    "x": 153,
+                    "y": 1240,
+                    "w": 22,
+                    "h": 14
+                  },
+                  "styles": {
+                    "fontFamily": "Inter",
+                    "fontSize": "11px",
+                    "fontWeight": "500",
+                    "lineHeight": "13px",
+                    "color": "#132f61b8"
+                  }
+                },
+                {
+                  "id": "n85",
+                  "name": "SparkleMark",
+                  "component": "SparkleMark",
+                  "componentPath": [
+                    "RenderErrorBoundary",
+                    "Cart",
+                    "MarketFooterAction",
+                    "SparkleMark"
+                  ],
+                  "sourceFile": "src/entities/market-footer-action/ui/MarketFooterAction.tsx:108",
+                  "tag": "svg",
+                  "kind": "component",
+                  "rect": {
+                    "x": 76,
+                    "y": 1259,
+                    "w": 12,
+                    "h": 12
+                  },
+                  "styles": {}
+                },
+                {
+                  "id": "n87",
+                  "name": "Button · Sotib olish",
+                  "component": "MarketFooterAction",
+                  "componentPath": [
+                    "DataRoutes2",
+                    "RenderErrorBoundary",
+                    "Cart",
+                    "MarketFooterAction"
+                  ],
+                  "sourceFile": "src/pages/cart/ui/Cart.tsx:668",
+                  "tag": "button",
+                  "kind": "button",
+                  "text": "Sotib olish",
+                  "classes": "_market-footer-action__cta_w977u_91 rd-cta rd-sheen rd-press",
+                  "rect": {
+                    "x": 250,
+                    "y": 1230,
+                    "w": 122,
+                    "h": 48
+                  },
+                  "styles": {
+                    "fontFamily": "Inter",
+                    "fontSize": "15px",
+                    "fontWeight": "600",
+                    "lineHeight": "15px",
+                    "color": "#ffffff",
+                    "borderRadius": "18px",
+                    "padding": "0px 12px 0px 16px",
+                    "gap": "4px"
+                  },
+                  "children": [
+                    {
+                      "id": "n86",
+                      "name": "Line",
+                      "component": "Line",
+                      "componentPath": [
+                        "Cart",
+                        "MarketFooterAction",
+                        "ChevronIcon",
+                        "Line"
+                      ],
+                      "sourceFile": "src/shared/ui/icons/index.tsx:83",
+                      "tag": "svg",
+                      "kind": "component",
+                      "rect": {
+                        "x": 344,
+                        "y": 1246,
+                        "w": 16,
+                        "h": 16
+                      },
+                      "styles": {}
+                    }
+                  ]
+                },
+                {
+                  "id": "n88",
+                  "name": "@RaqamliDokonSotuvchiBot",
+                  "component": "MarketFooterAction",
+                  "componentPath": [
+                    "DataRoutes2",
+                    "RenderErrorBoundary",
+                    "Cart",
+                    "MarketFooterAction"
+                  ],
+                  "sourceFile": "src/pages/cart/ui/Cart.tsx:668",
+                  "tag": "p",
+                  "kind": "text",
+                  "text": "@RaqamliDokonSotuvchiBot",
+                  "classes": "_market-footer-action__powered-by_w977u_120",
+                  "rect": {
+                    "x": 127,
+                    "y": 1283,
+                    "w": 136,
+                    "h": 13
+                  },
+                  "styles": {
+                    "fontFamily": "Inter",
+                    "fontSize": "10px",
+                    "fontWeight": "500",
+                    "lineHeight": "12px",
+                    "color": "#132f617a",
+                    "padding": "0px 0px 1px 0px"
+                  }
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,3910 @@
+{
+  "version": 1,
+  "screenId": "a-products",
+  "width": 390,
+  "height": 1653,
+  "capturedAt": "2026-12-24 20:12",
+  "nodeCount": 138,
+  "nodes": [
+    {
+      "id": "n138",
+      "name": "RenderErrorBoundary",
+      "component": "RenderErrorBoundary",
+      "componentPath": [
+        "DataRoutes",
+        "RenderErrorBoundary"
+      ],
+      "sourceFile": "src/app/App.tsx:8",
+      "tag": "div",
+      "kind": "component",
+      "classes": "min-h-screen",
+      "rect": {
+        "x": 0,
+        "y": 0,
+        "w": 390,
+        "h": 1653
+      },
+      "styles": {},
+      "children": [
+        {
+          "id": "n122",
+          "name": "MarketDetail",
+          "component": "MarketDetail",
+          "componentPath": [
+            "DataRoutes",
+            "RenderErrorBoundary",
+            "MarketDetail"
+          ],
+          "sourceFile": "src/shared/layouts/base-layout/BaseLayout.tsx:65",
+          "tag": "div",
+          "kind": "component",
+          "classes": "rd-container-x min-h-screen pb-28",
+          "rect": {
+            "x": 0,
+            "y": 0,
+            "w": 390,
+            "h": 1653
+          },
+          "styles": {
+            "padding": "16px 16px 112px 16px"
+          },
+          "children": [
+            {
+              "id": "n5",
+              "name": "Header",
+              "component": "MarketDetail",
+              "componentPath": [
+                "DataRoutes",
+                "RenderErrorBoundary",
+                "MarketDetail"
+              ],
+              "sourceFile": "src/shared/layouts/base-layout/BaseLayout.tsx:65",
+              "tag": "header",
+              "kind": "section",
+              "classes": "mb-3.5 flex items-center justify-between gap-2",
+              "rect": {
+                "x": 16,
+                "y": 16,
+                "w": 358,
+                "h": 49
+              },
+              "styles": {
+                "gap": "8px"
+              },
+              "children": [
+                {
+                  "id": "n1",
+                  "name": "Mahsulotlar",
+                  "component": "MarketDetail",
+                  "componentPath": [
+                    "DataRoutes",
+                    "RenderErrorBoundary",
+                    "MarketDetail"
+                  ],
+                  "sourceFile": "src/shared/layouts/base-layout/BaseLayout.tsx:65",
+                  "tag": "h1",
+                  "kind": "text",
+                  "text": "Mahsulotlar",
+                  "classes": "text-[22px] font-bold tracking-[-0.025em] text-text",
+                  "rect": {
+                    "x": 16,
+                    "y": 16,
+                    "w": 226,
+                    "h": 33
+                  },
+                  "styles": {
+                    "fontFamily": "Inter",
+                    "fontSize": "22px",
+                    "fontWeight": "700",
+                    "lineHeight": "33px",
+                    "color": "#132f61"
+                  }
+                },
+                {
+                  "id": "n2",
+                  "name": "10 ta sotuvda · 4 ta katalog · 2 ta kombo",
+                  "component": "MarketDetail",
+                  "componentPath": [
+                    "DataRoutes",
+                    "RenderErrorBoundary",
+                    "MarketDetail"
+                  ],
+                  "sourceFile": "src/shared/layouts/base-layout/BaseLayout.tsx:65",
+                  "tag": "p",
+                  "kind": "text",
+                  "text": "10 ta sotuvda · 4 ta katalog · 2 ta kombo",
+                  "classes": "text-xs text-text-tertiary",
+                  "rect": {
+                    "x": 16,
+                    "y": 49,
+                    "w": 226,
+                    "h": 16
+                  },
+                  "styles": {
+                    "fontFamily": "Inter",
+                    "fontSize": "12px",
+                    "fontWeight": "400",
+                    "lineHeight": "16px",
+                    "color": "#64748b"
+                  }
+                },
+                {
+                  "id": "n4",
+                  "name": "Button · Qo'shish",
+                  "component": "MarketDetail",
+                  "componentPath": [
+                    "DataRoutes",
+                    "RenderErrorBoundary",
+                    "MarketDetail"
+                  ],
+                  "sourceFile": "src/shared/layouts/base-layout/BaseLayout.tsx:65",
+                  "tag": "button",
+                  "kind": "button",
+                  "text": "Qo'shish",
+                  "classes": "rd-cta rd-press inline-flex h-9 shrink-0 items-center gap-1 rounded-full",
+                  "rect": {
+                    "x": 275,
+                    "y": 23,
+                    "w": 99,
+                    "h": 36
+                  },
+                  "styles": {
+                    "fontFamily": "Inter",
+                    "fontSize": "13px",
+                    "fontWeight": "600",
+                    "lineHeight": "19px",
+                    "color": "#ffffff",
+                    "borderRadius": "33554400px",
+                    "padding": "0px 14px",
+                    "gap": "4px"
+                  },
+                  "children": [
+                    {
+                      "id": "n3",
+                      "name": "Plus",
+                      "component": "Plus",
+                      "componentPath": [
+                        "DataRoutes",
+                        "RenderErrorBoundary",
+                        "MarketDetail",
+                        "Plus"
+                      ],
+                      "sourceFile": "src/pages/market/market-detail/ui/MarketDetail.tsx:514",
+                      "tag": "svg",
+                      "kind": "component",
+                      "rect": {
+                        "x": 289,
+                        "y": 33,
+                        "w": 15,
+                        "h": 15
+                      },
+                      "styles": {}
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "n121",
+              "name": "RDTabs",
+              "component": "RDTabs",
+              "componentPath": [
+                "DataRoutes",
+                "RenderErrorBoundary",
+                "MarketDetail",
+                "RDTabs"
+              ],
+              "sourceFile": "src/pages/market/market-detail/ui/MarketDetail.tsx:528",
+              "tag": "div",
+              "kind": "component",
+              "rect": {
+                "x": 16,
+                "y": 79,
+                "w": 358,
+                "h": 1462
+              },
+              "styles": {},
+              "children": [
+                {
+                  "id": "n7",
+                  "name": "Button · Sotuvda",
+                  "component": "RDTabs",
+                  "componentPath": [
+                    "DataRoutes",
+                    "RenderErrorBoundary",
+                    "MarketDetail",
+                    "RDTabs"
+                  ],
+                  "sourceFile": "src/pages/market/market-detail/ui/MarketDetail.tsx:528",
+                  "tag": "button",
+                  "kind": "button",
+                  "text": "Sotuvda",
+                  "classes": "rd-press flex h-9 shrink-0 items-center gap-1.5 rounded-full px-4",
+                  "rect": {
+                    "x": 16,
+                    "y": 81,
+                    "w": 109,
+                    "h": 36
+                  },
+                  "styles": {
+                    "fontFamily": "Inter",
+                    "fontSize": "14px",
+                    "fontWeight": "600",
+                    "lineHeight": "20px",
+                    "color": "#ffffff",
+                    "background": "#132f61",
+                    "borderRadius": "33554400px",
+                    "padding": "0px 16px",
+                    "gap": "6px"
+                  },
+                  "children": [
+                    {
+                      "id": "n6",
+                      "name": "10",
+                      "component": "RDTabs",
+                      "componentPath": [
+                        "DataRoutes",
+                        "RenderErrorBoundary",
+                        "MarketDetail",
+                        "RDTabs"
+                      ],
+                      "sourceFile": "src/pages/market/market-detail/ui/MarketDetail.tsx:528",
+                      "tag": "span",
+                      "kind": "text",
+                      "text": "10",
+                      "classes": "rd-number text-xs text-white/70",
+                      "rect": {
+                        "x": 94,
+                        "y": 91,
+                        "w": 16,
+                        "h": 16
+                      },
+                      "styles": {
+                        "fontFamily": "Inter",
+                        "fontSize": "12px",
+                        "fontWeight": "600",
+                        "lineHeight": "16px"
+                      }
+                    }
+                  ]
+                },
+                {
+                  "id": "n9",
+                  "name": "Button · Kataloglar",
+                  "component": "RDTabs",
+                  "componentPath": [
+                    "DataRoutes",
+                    "RenderErrorBoundary",
+                    "MarketDetail",
+                    "RDTabs"
+                  ],
+                  "sourceFile": "src/pages/market/market-detail/ui/MarketDetail.tsx:528",
+                  "tag": "button",
+                  "kind": "button",
+                  "text": "Kataloglar",
+                  "classes": "rd-press flex h-9 shrink-0 items-center gap-1.5 rounded-full px-4",
+                  "rect": {
+                    "x": 133,
+                    "y": 81,
+                    "w": 117,
+                    "h": 36
+                  },
+                  "styles": {
+                    "fontFamily": "Inter",
+                    "fontSize": "14px",
+                    "fontWeight": "600",
+                    "lineHeight": "20px",
+                    "color": "#4e5f7e",
+                    "background": "#ffffff",
+                    "borderRadius": "33554400px",
+                    "padding": "0px 16px",
+                    "gap": "6px",
+                    "border": "1px solid #132f6117"
+                  },
+                  "children": [
+                    {
+                      "id": "n8",
+                      "name": "4",
+                      "component": "RDTabs",
+                      "componentPath": [
+                        "DataRoutes",
+                        "RenderErrorBoundary",
+                        "MarketDetail",
+                        "RDTabs"
+                      ],
+                      "sourceFile": "src/pages/market/market-detail/ui/MarketDetail.tsx:528",
+                      "tag": "span",
+                      "kind": "text",
+                      "text": "4",
+                      "classes": "rd-number text-xs text-text-tertiary",
+                      "rect": {
+                        "x": 226,
+                        "y": 91,
+                        "w": 8,
+                        "h": 16
+                      },
+                      "styles": {
+                        "fontFamily": "Inter",
+                        "fontSize": "12px",
+                        "fontWeight": "600",
+                        "lineHeight": "16px",
+                        "color": "#64748b"
+                      }
+                    }
+                  ]
+                },
+                {
+                  "id": "n11",
+                  "name": "Button · Kombolar",
+                  "component": "RDTabs",
+                  "componentPath": [
+                    "DataRoutes",
+                    "RenderErrorBoundary",
+                    "MarketDetail",
+                    "RDTabs"
+                  ],
+                  "sourceFile": "src/pages/market/market-detail/ui/MarketDetail.tsx:528",
+                  "tag": "button",
+                  "kind": "button",
+                  "text": "Kombolar",
+                  "classes": "rd-press flex h-9 shrink-0 items-center gap-1.5 rounded-full px-4",
+                  "rect": {
+                    "x": 258,
+                    "y": 81,
+                    "w": 113,
+                    "h": 36
+                  },
+                  "styles": {
+                    "fontFamily": "Inter",
+                    "fontSize": "14px",
+                    "fontWeight": "600",
+                    "lineHeight": "20px",
+                    "color": "#4e5f7e",
+                    "background": "#ffffff",
+                    "borderRadius": "33554400px",
+                    "padding": "0px 16px",
+                    "gap": "6px",
+                    "border": "1px solid #132f6117"
+                  },
+                  "children": [
+                    {
+                      "id": "n10",
+                      "name": "2",
+                      "component": "RDTabs",
+                      "componentPath": [
+                        "DataRoutes",
+                        "RenderErrorBoundary",
+                        "MarketDetail",
+                        "RDTabs"
+                      ],
+                      "sourceFile": "src/pages/market/market-detail/ui/MarketDetail.tsx:528",
+                      "tag": "span",
+                      "kind": "text",
+                      "text": "2",
+                      "classes": "rd-number text-xs text-text-tertiary",
+                      "rect": {
+                        "x": 346,
+                        "y": 91,
+                        "w": 8,
+                        "h": 16
+                      },
+                      "styles": {
+                        "fontFamily": "Inter",
+                        "fontSize": "12px",
+                        "fontWeight": "600",
+                        "lineHeight": "16px",
+                        "color": "#64748b"
+                      }
+                    }
+                  ]
+                },
+                {
+                  "id": "n13",
+                  "name": "Button · Arxiv",
+                  "component": "RDTabs",
+                  "componentPath": [
+                    "DataRoutes",
+                    "RenderErrorBoundary",
+                    "MarketDetail",
+                    "RDTabs"
+                  ],
+                  "sourceFile": "src/pages/market/market-detail/ui/MarketDetail.tsx:528",
+                  "tag": "button",
+                  "kind": "button",
+                  "text": "Arxiv",
+                  "classes": "rd-press flex h-9 shrink-0 items-center gap-1.5 rounded-full px-4",
+                  "rect": {
+                    "x": 379,
+                    "y": 81,
+                    "w": 84,
+                    "h": 36
+                  },
+                  "styles": {
+                    "fontFamily": "Inter",
+                    "fontSize": "14px",
+                    "fontWeight": "600",
+                    "lineHeight": "20px",
+                    "color": "#4e5f7e",
+                    "background": "#ffffff",
+                    "borderRadius": "33554400px",
+                    "padding": "0px 16px",
+                    "gap": "6px",
+                    "border": "1px solid #132f6117"
+                  },
+                  "children": [
+                    {
+                      "id": "n12",
+                      "name": "1",
+                      "component": "RDTabs",
+                      "componentPath": [
+                        "DataRoutes",
+                        "RenderErrorBoundary",
+                        "MarketDetail",
+                        "RDTabs"
+                      ],
+                      "sourceFile": "src/pages/market/market-detail/ui/MarketDetail.tsx:528",
+                      "tag": "span",
+                      "kind": "text",
+                      "text": "1",
+                      "classes": "rd-number text-xs text-text-tertiary",
+                      "rect": {
+                        "x": 438,
+                        "y": 91,
+                        "w": 8,
+                        "h": 16
+                      },
+                      "styles": {
+                        "fontFamily": "Inter",
+                        "fontSize": "12px",
+                        "fontWeight": "600",
+                        "lineHeight": "16px",
+                        "color": "#64748b"
+                      }
+                    }
+                  ]
+                },
+                {
+                  "id": "n16",
+                  "name": "div",
+                  "component": "RDTabs",
+                  "componentPath": [
+                    "DataRoutes",
+                    "RenderErrorBoundary",
+                    "MarketDetail",
+                    "RDTabs"
+                  ],
+                  "sourceFile": "src/pages/market/market-detail/ui/MarketDetail.tsx:528",
+                  "tag": "div",
+                  "kind": "section",
+                  "classes": "flex h-10 items-center gap-2 rounded-[13px] border border-border bg-surface",
+                  "rect": {
+                    "x": 16,
+                    "y": 133,
+                    "w": 358,
+                    "h": 40
+                  },
+                  "styles": {
+                    "background": "#ffffff",
+                    "borderRadius": "13px",
+                    "padding": "0px 12px",
+                    "gap": "8px",
+                    "border": "1px solid #132f6117"
+                  },
+                  "children": [
+                    {
+                      "id": "n14",
+                      "name": "Search",
+                      "component": "Search",
+                      "componentPath": [
+                        "RenderErrorBoundary",
+                        "MarketDetail",
+                        "RDTabs",
+                        "Search"
+                      ],
+                      "sourceFile": "src/pages/market/market-detail/ui/MarketDetail.tsx:293",
+                      "tag": "svg",
+                      "kind": "component",
+                      "rect": {
+                        "x": 29,
+                        "y": 146,
+                        "w": 15,
+                        "h": 15
+                      },
+                      "styles": {}
+                    },
+                    {
+                      "id": "n15",
+                      "name": "input",
+                      "component": "RDTabs",
+                      "componentPath": [
+                        "DataRoutes",
+                        "RenderErrorBoundary",
+                        "MarketDetail",
+                        "RDTabs"
+                      ],
+                      "sourceFile": "src/pages/market/market-detail/ui/MarketDetail.tsx:528",
+                      "tag": "input",
+                      "kind": "input",
+                      "classes": "w-full bg-transparent text-[13.5px] text-text outline-none placeholder:text-text-tertiary",
+                      "rect": {
+                        "x": 52,
+                        "y": 143,
+                        "w": 309,
+                        "h": 20
+                      },
+                      "styles": {}
+                    }
+                  ]
+                },
+                {
+                  "id": "n17",
+                  "name": "Button · Hammasi",
+                  "component": "RDTabs",
+                  "componentPath": [
+                    "DataRoutes",
+                    "RenderErrorBoundary",
+                    "MarketDetail",
+                    "RDTabs"
+                  ],
+                  "sourceFile": "src/pages/market/market-detail/ui/MarketDetail.tsx:528",
+                  "tag": "button",
+                  "kind": "button",
+                  "text": "Hammasi",
+                  "classes": "shrink-0 rounded-full px-2.5 py-1 text-[11.5px] font-medium transition-colors bg-owner/12",
+                  "rect": {
+                    "x": 16,
+                    "y": 183,
+                    "w": 72,
+                    "h": 27
+                  },
+                  "styles": {
+                    "fontFamily": "Inter",
+                    "fontSize": "12px",
+                    "fontWeight": "600",
+                    "lineHeight": "17px",
+                    "color": "#132f61",
+                    "borderRadius": "33554400px",
+                    "padding": "4px 10px"
+                  }
+                },
+                {
+                  "id": "n18",
+                  "name": "Button · Kurslar",
+                  "component": "RDTabs",
+                  "componentPath": [
+                    "DataRoutes",
+                    "RenderErrorBoundary",
+                    "MarketDetail",
+                    "RDTabs"
+                  ],
+                  "sourceFile": "src/pages/market/market-detail/ui/MarketDetail.tsx:528",
+                  "tag": "button",
+                  "kind": "button",
+                  "text": "Kurslar",
+                  "classes": "shrink-0 rounded-full px-2.5 py-1 text-[11.5px] font-medium transition-colors bg-surface/80",
+                  "rect": {
+                    "x": 94,
+                    "y": 183,
+                    "w": 61,
+                    "h": 27
+                  },
+                  "styles": {
+                    "fontFamily": "Inter",
+                    "fontSize": "12px",
+                    "fontWeight": "500",
+                    "lineHeight": "17px",
+                    "color": "#4e5f7e",
+                    "borderRadius": "33554400px",
+                    "padding": "4px 10px",
+                    "border": "1px solid #132f6117"
+                  }
+                },
+                {
+                  "id": "n19",
+                  "name": "Button · PDF",
+                  "component": "RDTabs",
+                  "componentPath": [
+                    "DataRoutes",
+                    "RenderErrorBoundary",
+                    "MarketDetail",
+                    "RDTabs"
+                  ],
+                  "sourceFile": "src/pages/market/market-detail/ui/MarketDetail.tsx:528",
+                  "tag": "button",
+                  "kind": "button",
+                  "text": "PDF",
+                  "classes": "shrink-0 rounded-full px-2.5 py-1 text-[11.5px] font-medium transition-colors bg-surface/80",
+                  "rect": {
+                    "x": 161,
+                    "y": 183,
+                    "w": 44,
+                    "h": 27
+                  },
+                  "styles": {
+                    "fontFamily": "Inter",
+                    "fontSize": "12px",
+                    "fontWeight": "500",
+                    "lineHeight": "17px",
+                    "color": "#4e5f7e",
+                    "borderRadius": "33554400px",
+                    "padding": "4px 10px",
+                    "border": "1px solid #132f6117"
+                  }
+                },
+                {
+                  "id": "n20",
+                  "name": "Button · Buyum",
+                  "component": "RDTabs",
+                  "componentPath": [
+                    "DataRoutes",
+                    "RenderErrorBoundary",
+                    "MarketDetail",
+                    "RDTabs"
+                  ],
+                  "sourceFile": "src/pages/market/market-detail/ui/MarketDetail.tsx:528",
+                  "tag": "button",
+                  "kind": "button",
+                  "text": "Buyum",
+                  "classes": "shrink-0 rounded-full px-2.5 py-1 text-[11.5px] font-medium transition-colors bg-surface/80",
+                  "rect": {
+                    "x": 211,
+                    "y": 183,
+                    "w": 60,
+                    "h": 27
+                  },
+                  "styles": {
+                    "fontFamily": "Inter",
+                    "fontSize": "12px",
+                    "fontWeight": "500",
+                    "lineHeight": "17px",
+                    "color": "#4e5f7e",
+                    "borderRadius": "33554400px",
+                    "padding": "4px 10px",
+                    "border": "1px solid #132f6117"
+                  }
+                },
+                {
+                  "id": "n21",
+                  "name": "Button · Chegirmali",
+                  "component": "RDTabs",
+                  "componentPath": [
+                    "DataRoutes",
+                    "RenderErrorBoundary",
+                    "MarketDetail",
+                    "RDTabs"
+                  ],
+                  "sourceFile": "src/pages/market/market-detail/ui/MarketDetail.tsx:528",
+                  "tag": "button",
+                  "kind": "button",
+                  "text": "Chegirmali",
+                  "classes": "shrink-0 rounded-full px-2.5 py-1 text-[11.5px] font-medium transition-colors bg-surface/80",
+                  "rect": {
+                    "x": 277,
+                    "y": 183,
+                    "w": 81,
+                    "h": 27
+                  },
+                  "styles": {
+                    "fontFamily": "Inter",
+                    "fontSize": "12px",
+                    "fontWeight": "500",
+                    "lineHeight": "17px",
+                    "color": "#4e5f7e",
+                    "borderRadius": "33554400px",
+                    "padding": "4px 10px",
+                    "border": "1px solid #132f6117"
+                  }
+                },
+                {
+                  "id": "n22",
+                  "name": "Button · Sovg'a",
+                  "component": "RDTabs",
+                  "componentPath": [
+                    "DataRoutes",
+                    "RenderErrorBoundary",
+                    "MarketDetail",
+                    "RDTabs"
+                  ],
+                  "sourceFile": "src/pages/market/market-detail/ui/MarketDetail.tsx:528",
+                  "tag": "button",
+                  "kind": "button",
+                  "text": "Sovg'a",
+                  "classes": "shrink-0 rounded-full px-2.5 py-1 text-[11.5px] font-medium transition-colors bg-surface/80",
+                  "rect": {
+                    "x": 365,
+                    "y": 183,
+                    "w": 60,
+                    "h": 27
+                  },
+                  "styles": {
+                    "fontFamily": "Inter",
+                    "fontSize": "12px",
+                    "fontWeight": "500",
+                    "lineHeight": "17px",
+                    "color": "#4e5f7e",
+                    "borderRadius": "33554400px",
+                    "padding": "4px 10px",
+                    "border": "1px solid #132f6117"
+                  }
+                },
+                {
+                  "id": "n36",
+                  "name": "ProductCard",
+                  "component": "ProductCard",
+                  "componentPath": [
+                    "RenderErrorBoundary",
+                    "MarketDetail",
+                    "RDTabs",
+                    "ProductCard"
+                  ],
+                  "sourceFile": "src/pages/market/market-detail/ui/MarketDetail.tsx:349",
+                  "tag": "article",
+                  "kind": "component",
+                  "classes": "rd-card rd-press flex h-full cursor-pointer flex-col overflow-hidden p-2",
+                  "rect": {
+                    "x": 16,
+                    "y": 226,
+                    "w": 174,
+                    "h": 277
+                  },
+                  "styles": {
+                    "background": "#ffffff",
+                    "borderRadius": "20px",
+                    "padding": "8px",
+                    "border": "1px solid #132f6117"
+                  },
+                  "children": [
+                    {
+                      "id": "n26",
+                      "name": "div",
+                      "component": "ProductCard",
+                      "componentPath": [
+                        "RenderErrorBoundary",
+                        "MarketDetail",
+                        "RDTabs",
+                        "ProductCard"
+                      ],
+                      "sourceFile": "src/pages/market/market-detail/ui/MarketDetail.tsx:349",
+                      "tag": "div",
+                      "kind": "section",
+                      "classes": "relative aspect-[4/3] overflow-hidden rounded-[12px] bg-bg-subtle",
+                      "rect": {
+                        "x": 25,
+                        "y": 235,
+                        "w": 156,
+                        "h": 117
+                      },
+                      "styles": {
+                        "background": "#f3ede4",
+                        "borderRadius": "12px"
+                      },
+                      "children": [
+                        {
+                          "id": "n23",
+                          "name": "img",
+                          "component": "ProductCard",
+                          "componentPath": [
+                            "RenderErrorBoundary",
+                            "MarketDetail",
+                            "RDTabs",
+                            "ProductCard"
+                          ],
+                          "sourceFile": "src/pages/market/market-detail/ui/MarketDetail.tsx:349",
+                          "tag": "img",
+                          "kind": "image",
+                          "classes": "h-full w-full object-cover",
+                          "rect": {
+                            "x": 25,
+                            "y": 235,
+                            "w": 156,
+                            "h": 117
+                          },
+                          "styles": {}
+                        },
+                        {
+                          "id": "n24",
+                          "name": "−32%",
+                          "component": "ProductCard",
+                          "componentPath": [
+                            "RenderErrorBoundary",
+                            "MarketDetail",
+                            "RDTabs",
+                            "ProductCard"
+                          ],
+                          "sourceFile": "src/pages/market/market-detail/ui/MarketDetail.tsx:349",
+                          "tag": "span",
+                          "kind": "text",
+                          "text": "−32%",
+                          "classes": "rd-number absolute left-1.5 top-1.5 rounded-full bg-accent px-2 py-0.5",
+                          "rect": {
+                            "x": 31,
+                            "y": 241,
+                            "w": 47,
+                            "h": 20
+                          },
+                          "styles": {
+                            "fontFamily": "Inter",
+                            "fontSize": "11px",
+                            "fontWeight": "700",
+                            "lineHeight": "16px",
+                            "color": "#ffffff",
+                            "background": "#ee5128",
+                            "borderRadius": "33554400px",
+                            "padding": "2px 8px"
+                          }
+                        },
+                        {
+                          "id": "n25",
+                          "name": "Kurs",
+                          "component": "ProductCard",
+                          "componentPath": [
+                            "RenderErrorBoundary",
+                            "MarketDetail",
+                            "RDTabs",
+                            "ProductCard"
+                          ],
+                          "sourceFile": "src/pages/market/market-detail/ui/MarketDetail.tsx:349",
+                          "tag": "span",
+                          "kind": "text",
+                          "text": "Kurs",
+                          "classes": "absolute bottom-1.5 left-1.5 rounded-md bg-white/90 px-1.5 py-0.5 text-[10px]",
+                          "rect": {
+                            "x": 31,
+                            "y": 327,
+                            "w": 34,
+                            "h": 19
+                          },
+                          "styles": {
+                            "fontFamily": "Inter",
+                            "fontSize": "10px",
+                            "fontWeight": "600",
+                            "lineHeight": "15px",
+                            "color": "#132f61",
+                            "borderRadius": "14px",
+                            "padding": "2px 6px"
+                          }
+                        }
+                      ]
+                    },
+                    {
+                      "id": "n27",
+                      "name": "30 kunlik o'qish odati kursi",
+                      "component": "ProductCard",
+                      "componentPath": [
+                        "RenderErrorBoundary",
+                        "MarketDetail",
+                        "RDTabs",
+                        "ProductCard"
+                      ],
+                      "sourceFile": "src/pages/market/market-detail/ui/MarketDetail.tsx:349",
+                      "tag": "h3",
+                      "kind": "text",
+                      "text": "30 kunlik o'qish odati kursi",
+                      "classes": "line-clamp-2 min-h-[34px] text-[13px] font-semibold leading-[1.3] text-text break-words",
+                      "rect": {
+                        "x": 29,
+                        "y": 360,
+                        "w": 148,
+                        "h": 34
+                      },
+                      "styles": {
+                        "fontFamily": "Inter",
+                        "fontSize": "13px",
+                        "fontWeight": "600",
+                        "lineHeight": "17px",
+                        "color": "#132f61"
+                      }
+                    },
+                    {
+                      "id": "n28",
+                      "name": "130 ming",
+                      "component": "ProductCard",
+                      "componentPath": [
+                        "RenderErrorBoundary",
+                        "MarketDetail",
+                        "RDTabs",
+                        "ProductCard"
+                      ],
+                      "sourceFile": "src/pages/market/market-detail/ui/MarketDetail.tsx:349",
+                      "tag": "span",
+                      "kind": "text",
+                      "text": "130 ming",
+                      "classes": "whitespace-nowrap text-[13.5px] font-bold text-text",
+                      "rect": {
+                        "x": 29,
+                        "y": 400,
+                        "w": 63,
+                        "h": 20
+                      },
+                      "styles": {
+                        "fontFamily": "Inter",
+                        "fontSize": "14px",
+                        "fontWeight": "700",
+                        "lineHeight": "20px",
+                        "color": "#132f61"
+                      }
+                    },
+                    {
+                      "id": "n29",
+                      "name": "190 ming",
+                      "component": "ProductCard",
+                      "componentPath": [
+                        "RenderErrorBoundary",
+                        "MarketDetail",
+                        "RDTabs",
+                        "ProductCard"
+                      ],
+                      "sourceFile": "src/pages/market/market-detail/ui/MarketDetail.tsx:349",
+                      "tag": "span",
+                      "kind": "text",
+                      "text": "190 ming",
+                      "classes": "whitespace-nowrap text-[11px] text-text-tertiary line-through",
+                      "rect": {
+                        "x": 98,
+                        "y": 403,
+                        "w": 50,
+                        "h": 17
+                      },
+                      "styles": {
+                        "fontFamily": "Inter",
+                        "fontSize": "11px",
+                        "fontWeight": "400",
+                        "lineHeight": "17px",
+                        "color": "#64748b"
+                      }
+                    },
+                    {
+                      "id": "n31",
+                      "name": "DiscountDeadlineStatus",
+                      "component": "DiscountDeadlineStatus",
+                      "componentPath": [
+                        "MarketDetail",
+                        "RDTabs",
+                        "ProductCard",
+                        "DiscountDeadlineStatus"
+                      ],
+                      "sourceFile": "src/entities/product-card/ui/ProductCard.tsx:148",
+                      "tag": "p",
+                      "kind": "component",
+                      "text": "12 soat qoldi",
+                      "classes": "flex items-center gap-1 text-xs font-medium text-danger",
+                      "rect": {
+                        "x": 29,
+                        "y": 421,
+                        "w": 148,
+                        "h": 16
+                      },
+                      "styles": {
+                        "fontFamily": "Inter",
+                        "fontSize": "12px",
+                        "fontWeight": "500",
+                        "lineHeight": "16px",
+                        "color": "#d4373c",
+                        "gap": "4px"
+                      },
+                      "children": [
+                        {
+                          "id": "n30",
+                          "name": "Clock",
+                          "component": "Clock",
+                          "componentPath": [
+                            "RDTabs",
+                            "ProductCard",
+                            "DiscountDeadlineStatus",
+                            "Clock"
+                          ],
+                          "sourceFile": "src/shared/ui/discount-deadline/index.tsx:138",
+                          "tag": "svg",
+                          "kind": "component",
+                          "rect": {
+                            "x": 29,
+                            "y": 423,
+                            "w": 12,
+                            "h": 12
+                          },
+                          "styles": {}
+                        }
+                      ]
+                    },
+                    {
+                      "id": "n33",
+                      "name": "SalesDeadlineStatus",
+                      "component": "SalesDeadlineStatus",
+                      "componentPath": [
+                        "MarketDetail",
+                        "RDTabs",
+                        "ProductCard",
+                        "SalesDeadlineStatus"
+                      ],
+                      "sourceFile": "src/entities/product-card/ui/ProductCard.tsx:149",
+                      "tag": "p",
+                      "kind": "component",
+                      "text": "Qabul: 8 kun qoldi",
+                      "classes": "flex items-center gap-1 text-xs font-medium text-text-secondary",
+                      "rect": {
+                        "x": 29,
+                        "y": 437,
+                        "w": 148,
+                        "h": 16
+                      },
+                      "styles": {
+                        "fontFamily": "Inter",
+                        "fontSize": "12px",
+                        "fontWeight": "500",
+                        "lineHeight": "16px",
+                        "color": "#4e5f7e",
+                        "gap": "4px"
+                      },
+                      "children": [
+                        {
+                          "id": "n32",
+                          "name": "Clock",
+                          "component": "Clock",
+                          "componentPath": [
+                            "RDTabs",
+                            "ProductCard",
+                            "SalesDeadlineStatus",
+                            "Clock"
+                          ],
+                          "sourceFile": "src/shared/ui/sales-deadline/index.tsx:158",
+                          "tag": "svg",
+                          "kind": "component",
+                          "rect": {
+                            "x": 29,
+                            "y": 439,
+                            "w": 12,
+                            "h": 12
+                          },
+                          "styles": {}
+                        }
+                      ]
+                    },
+                    {
+                      "id": "n35",
+                      "name": "Button · Ulashish",
+                      "component": "ProductCard",
+                      "componentPath": [
+                        "RenderErrorBoundary",
+                        "MarketDetail",
+                        "RDTabs",
+                        "ProductCard"
+                      ],
+                      "sourceFile": "src/pages/market/market-detail/ui/MarketDetail.tsx:349",
+                      "tag": "button",
+                      "kind": "button",
+                      "text": "Ulashish",
+                      "classes": "rd-press mt-2.5 inline-flex h-8 w-full items-center justify-center gap-1",
+                      "rect": {
+                        "x": 29,
+                        "y": 463,
+                        "w": 148,
+                        "h": 32
+                      },
+                      "styles": {
+                        "fontFamily": "Inter",
+                        "fontSize": "12px",
+                        "fontWeight": "600",
+                        "lineHeight": "16px",
+                        "color": "#132f61",
+                        "background": "#f8f4ee",
+                        "borderRadius": "10px",
+                        "gap": "4px",
+                        "border": "1px solid #132f6117"
+                      },
+                      "children": [
+                        {
+                          "id": "n34",
+                          "name": "Share2",
+                          "component": "Share2",
+                          "componentPath": [
+                            "MarketDetail",
+                            "RDTabs",
+                            "ProductCard",
+                            "Share2"
+                          ],
+                          "sourceFile": "src/entities/product-card/ui/ProductCard.tsx:163",
+                          "tag": "svg",
+                          "kind": "component",
+                          "rect": {
+                            "x": 70,
+                            "y": 472,
+                            "w": 13,
+                            "h": 13
+                          },
+                          "styles": {}
+                        }
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "id": "n48",
+                  "name": "ProductCard",
+                  "component": "ProductCard",
+                  "componentPath": [
+                    "RenderErrorBoundary",
+                    "MarketDetail",
+                    "RDTabs",
+                    "ProductCard"
+                  ],
+                  "sourceFile": "src/pages/market/market-detail/ui/MarketDetail.tsx:349",
+                  "tag": "article",
+                  "kind": "component",
+                  "classes": "rd-card rd-press flex h-full cursor-pointer flex-col overflow-hidden p-2",
+                  "rect": {
+                    "x": 200,
+                    "y": 226,
+                    "w": 174,
+                    "h": 277
+                  },
+                  "styles": {
+                    "background": "#ffffff",
+                    "borderRadius": "20px",
+                    "padding": "8px",
+                    "border": "1px solid #132f6117"
+                  },
+                  "children": [
+                    {
+                      "id": "n40",
+                      "name": "div",
+                      "component": "ProductCard",
+                      "componentPath": [
+                        "RenderErrorBoundary",
+                        "MarketDetail",
+                        "RDTabs",
+                        "ProductCard"
+                      ],
+                      "sourceFile": "src/pages/market/market-detail/ui/MarketDetail.tsx:349",
+                      "tag": "div",
+                      "kind": "section",
+                      "classes": "relative aspect-[4/3] overflow-hidden rounded-[12px] bg-bg-subtle",
+                      "rect": {
+                        "x": 209,
+                        "y": 235,
+                        "w": 156,
+                        "h": 117
+                      },
+                      "styles": {
+                        "background": "#f3ede4",
+                        "borderRadius": "12px"
+                      },
+                      "children": [
+                        {
+                          "id": "n37",
+                          "name": "img",
+                          "component": "ProductCard",
+                          "componentPath": [
+                            "RenderErrorBoundary",
+                            "MarketDetail",
+                            "RDTabs",
+                            "ProductCard"
+                          ],
+                          "sourceFile": "src/pages/market/market-detail/ui/MarketDetail.tsx:349",
+                          "tag": "img",
+                          "kind": "image",
+                          "classes": "h-full w-full object-cover",
+                          "rect": {
+                            "x": 209,
+                            "y": 235,
+                            "w": 156,
+                            "h": 117
+                          },
+                          "styles": {}
+                        },
+                        {
+                          "id": "n38",
+                          "name": "−31%",
+                          "component": "ProductCard",
+                          "componentPath": [
+                            "RenderErrorBoundary",
+                            "MarketDetail",
+                            "RDTabs",
+                            "ProductCard"
+                          ],
+                          "sourceFile": "src/pages/market/market-detail/ui/MarketDetail.tsx:349",
+                          "tag": "span",
+                          "kind": "text",
+                          "text": "−31%",
+                          "classes": "rd-number absolute left-1.5 top-1.5 rounded-full bg-accent px-2 py-0.5",
+                          "rect": {
+                            "x": 215,
+                            "y": 241,
+                            "w": 47,
+                            "h": 20
+                          },
+                          "styles": {
+                            "fontFamily": "Inter",
+                            "fontSize": "11px",
+                            "fontWeight": "700",
+                            "lineHeight": "16px",
+                            "color": "#ffffff",
+                            "background": "#ee5128",
+                            "borderRadius": "33554400px",
+                            "padding": "2px 8px"
+                          }
+                        },
+                        {
+                          "id": "n39",
+                          "name": "Kurs",
+                          "component": "ProductCard",
+                          "componentPath": [
+                            "RenderErrorBoundary",
+                            "MarketDetail",
+                            "RDTabs",
+                            "ProductCard"
+                          ],
+                          "sourceFile": "src/pages/market/market-detail/ui/MarketDetail.tsx:349",
+                          "tag": "span",
+                          "kind": "text",
+                          "text": "Kurs",
+                          "classes": "absolute bottom-1.5 left-1.5 rounded-md bg-white/90 px-1.5 py-0.5 text-[10px]",
+                          "rect": {
+                            "x": 215,
+                            "y": 327,
+                            "w": 34,
+                            "h": 19
+                          },
+                          "styles": {
+                            "fontFamily": "Inter",
+                            "fontSize": "10px",
+                            "fontWeight": "600",
+                            "lineHeight": "15px",
+                            "color": "#132f61",
+                            "borderRadius": "14px",
+                            "padding": "2px 6px"
+                          }
+                        }
+                      ]
+                    },
+                    {
+                      "id": "n41",
+                      "name": "Farzand bilan sog'lom muloqot kursi",
+                      "component": "ProductCard",
+                      "componentPath": [
+                        "RenderErrorBoundary",
+                        "MarketDetail",
+                        "RDTabs",
+                        "ProductCard"
+                      ],
+                      "sourceFile": "src/pages/market/market-detail/ui/MarketDetail.tsx:349",
+                      "tag": "h3",
+                      "kind": "text",
+                      "text": "Farzand bilan sog'lom muloqot kursi",
+                      "classes": "line-clamp-2 min-h-[34px] text-[13px] font-semibold leading-[1.3] text-text break-words",
+                      "rect": {
+                        "x": 213,
+                        "y": 360,
+                        "w": 148,
+                        "h": 34
+                      },
+                      "styles": {
+                        "fontFamily": "Inter",
+                        "fontSize": "13px",
+                        "fontWeight": "600",
+                        "lineHeight": "17px",
+                        "color": "#132f61"
+                      }
+                    },
+                    {
+                      "id": "n42",
+                      "name": "165 ming",
+                      "component": "ProductCard",
+                      "componentPath": [
+                        "RenderErrorBoundary",
+                        "MarketDetail",
+                        "RDTabs",
+                        "ProductCard"
+                      ],
+                      "sourceFile": "src/pages/market/market-detail/ui/MarketDetail.tsx:349",
+                      "tag": "span",
+                      "kind": "text",
+                      "text": "165 ming",
+                      "classes": "whitespace-nowrap text-[13.5px] font-bold text-text",
+                      "rect": {
+                        "x": 213,
+                        "y": 400,
+                        "w": 63,
+                        "h": 20
+                      },
+                      "styles": {
+                        "fontFamily": "Inter",
+                        "fontSize": "14px",
+                        "fontWeight": "700",
+                        "lineHeight": "20px",
+                        "color": "#132f61"
+                      }
+                    },
+                    {
+                      "id": "n43",
+                      "name": "240 ming",
+                      "component": "ProductCard",
+                      "componentPath": [
+                        "RenderErrorBoundary",
+                        "MarketDetail",
+                        "RDTabs",
+                        "ProductCard"
+                      ],
+                      "sourceFile": "src/pages/market/market-detail/ui/MarketDetail.tsx:349",
+                      "tag": "span",
+                      "kind": "text",
+                      "text": "240 ming",
+                      "classes": "whitespace-nowrap text-[11px] text-text-tertiary line-through",
+                      "rect": {
+                        "x": 282,
+                        "y": 403,
+                        "w": 50,
+                        "h": 17
+                      },
+                      "styles": {
+                        "fontFamily": "Inter",
+                        "fontSize": "11px",
+                        "fontWeight": "400",
+                        "lineHeight": "17px",
+                        "color": "#64748b"
+                      }
+                    },
+                    {
+                      "id": "n45",
+                      "name": "DiscountDeadlineStatus",
+                      "component": "DiscountDeadlineStatus",
+                      "componentPath": [
+                        "MarketDetail",
+                        "RDTabs",
+                        "ProductCard",
+                        "DiscountDeadlineStatus"
+                      ],
+                      "sourceFile": "src/entities/product-card/ui/ProductCard.tsx:148",
+                      "tag": "p",
+                      "kind": "component",
+                      "text": "1 kun qoldi",
+                      "classes": "flex items-center gap-1 text-xs font-medium text-text-secondary",
+                      "rect": {
+                        "x": 213,
+                        "y": 421,
+                        "w": 148,
+                        "h": 16
+                      },
+                      "styles": {
+                        "fontFamily": "Inter",
+                        "fontSize": "12px",
+                        "fontWeight": "500",
+                        "lineHeight": "16px",
+                        "color": "#4e5f7e",
+                        "gap": "4px"
+                      },
+                      "children": [
+                        {
+                          "id": "n44",
+                          "name": "Clock",
+                          "component": "Clock",
+                          "componentPath": [
+                            "RDTabs",
+                            "ProductCard",
+                            "DiscountDeadlineStatus",
+                            "Clock"
+                          ],
+                          "sourceFile": "src/shared/ui/discount-deadline/index.tsx:138",
+                          "tag": "svg",
+                          "kind": "component",
+                          "rect": {
+                            "x": 213,
+                            "y": 423,
+                            "w": 12,
+                            "h": 12
+                          },
+                          "styles": {}
+                        }
+                      ]
+                    },
+                    {
+                      "id": "n47",
+                      "name": "Button · Ulashish",
+                      "component": "ProductCard",
+                      "componentPath": [
+                        "RenderErrorBoundary",
+                        "MarketDetail",
+                        "RDTabs",
+                        "ProductCard"
+                      ],
+                      "sourceFile": "src/pages/market/market-detail/ui/MarketDetail.tsx:349",
+                      "tag": "button",
+                      "kind": "button",
+                      "text": "Ulashish",
+                      "classes": "rd-press mt-2.5 inline-flex h-8 w-full items-center justify-center gap-1",
+                      "rect": {
+                        "x": 213,
+                        "y": 463,
+                        "w": 148,
+                        "h": 32
+                      },
+                      "styles": {
+                        "fontFamily": "Inter",
+                        "fontSize": "12px",
+                        "fontWeight": "600",
+                        "lineHeight": "16px",
+                        "color": "#132f61",
+                        "background": "#f8f4ee",
+                        "borderRadius": "10px",
+                        "gap": "4px",
+                        "border": "1px solid #132f6117"
+                      },
+                      "children": [
+                        {
+                          "id": "n46",
+                          "name": "Share2",
+                          "component": "Share2",
+                          "componentPath": [
+                            "MarketDetail",
+                            "RDTabs",
+                            "ProductCard",
+                            "Share2"
+                          ],
+                          "sourceFile": "src/entities/product-card/ui/ProductCard.tsx:163",
+                          "tag": "svg",
+                          "kind": "component",
+                          "rect": {
+                            "x": 254,
+                            "y": 472,
+                            "w": 13,
+                            "h": 13
+                          },
+                          "styles": {}
+                        }
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "id": "n60",
+                  "name": "ProductCard",
+                  "component": "ProductCard",
+                  "componentPath": [
+                    "RenderErrorBoundary",
+                    "MarketDetail",
+                    "RDTabs",
+                    "ProductCard"
+                  ],
+                  "sourceFile": "src/pages/market/market-detail/ui/MarketDetail.tsx:349",
+                  "tag": "article",
+                  "kind": "component",
+                  "classes": "rd-card rd-press flex h-full cursor-pointer flex-col overflow-hidden p-2",
+                  "rect": {
+                    "x": 16,
+                    "y": 514,
+                    "w": 174,
+                    "h": 261
+                  },
+                  "styles": {
+                    "background": "#ffffff",
+                    "borderRadius": "20px",
+                    "padding": "8px",
+                    "border": "1px solid #132f6117"
+                  },
+                  "children": [
+                    {
+                      "id": "n52",
+                      "name": "div",
+                      "component": "ProductCard",
+                      "componentPath": [
+                        "RenderErrorBoundary",
+                        "MarketDetail",
+                        "RDTabs",
+                        "ProductCard"
+                      ],
+                      "sourceFile": "src/pages/market/market-detail/ui/MarketDetail.tsx:349",
+                      "tag": "div",
+                      "kind": "section",
+                      "classes": "relative aspect-[4/3] overflow-hidden rounded-[12px] bg-bg-subtle",
+                      "rect": {
+                        "x": 25,
+                        "y": 523,
+                        "w": 156,
+                        "h": 117
+                      },
+                      "styles": {
+                        "background": "#f3ede4",
+                        "borderRadius": "12px"
+                      },
+                      "children": [
+                        {
+                          "id": "n49",
+                          "name": "img",
+                          "component": "ProductCard",
+                          "componentPath": [
+                            "RenderErrorBoundary",
+                            "MarketDetail",
+                            "RDTabs",
+                            "ProductCard"
+                          ],
+                          "sourceFile": "src/pages/market/market-detail/ui/MarketDetail.tsx:349",
+                          "tag": "img",
+                          "kind": "image",
+                          "classes": "h-full w-full object-cover",
+                          "rect": {
+                            "x": 25,
+                            "y": 523,
+                            "w": 156,
+                            "h": 117
+                          },
+                          "styles": {}
+                        },
+                        {
+                          "id": "n50",
+                          "name": "−32%",
+                          "component": "ProductCard",
+                          "componentPath": [
+                            "RenderErrorBoundary",
+                            "MarketDetail",
+                            "RDTabs",
+                            "ProductCard"
+                          ],
+                          "sourceFile": "src/pages/market/market-detail/ui/MarketDetail.tsx:349",
+                          "tag": "span",
+                          "kind": "text",
+                          "text": "−32%",
+                          "classes": "rd-number absolute left-1.5 top-1.5 rounded-full bg-accent px-2 py-0.5",
+                          "rect": {
+                            "x": 31,
+                            "y": 529,
+                            "w": 47,
+                            "h": 20
+                          },
+                          "styles": {
+                            "fontFamily": "Inter",
+                            "fontSize": "11px",
+                            "fontWeight": "700",
+                            "lineHeight": "16px",
+                            "color": "#ffffff",
+                            "background": "#ee5128",
+                            "borderRadius": "33554400px",
+                            "padding": "2px 8px"
+                          }
+                        },
+                        {
+                          "id": "n51",
+                          "name": "Buyum",
+                          "component": "ProductCard",
+                          "componentPath": [
+                            "RenderErrorBoundary",
+                            "MarketDetail",
+                            "RDTabs",
+                            "ProductCard"
+                          ],
+                          "sourceFile": "src/pages/market/market-detail/ui/MarketDetail.tsx:349",
+                          "tag": "span",
+                          "kind": "text",
+                          "text": "Buyum",
+                          "classes": "absolute bottom-1.5 left-1.5 rounded-md bg-white/90 px-1.5 py-0.5 text-[10px]",
+                          "rect": {
+                            "x": 31,
+                            "y": 615,
+                            "w": 46,
+                            "h": 19
+                          },
+                          "styles": {
+                            "fontFamily": "Inter",
+                            "fontSize": "10px",
+                            "fontWeight": "600",
+                            "lineHeight": "15px",
+                            "color": "#132f61",
+                            "borderRadius": "14px",
+                            "padding": "2px 6px"
+                          }
+                        }
+                      ]
+                    },
+                    {
+                      "id": "n53",
+                      "name": "Boshlang'ich ingliz tili mashq daftari",
+                      "component": "ProductCard",
+                      "componentPath": [
+                        "RenderErrorBoundary",
+                        "MarketDetail",
+                        "RDTabs",
+                        "ProductCard"
+                      ],
+                      "sourceFile": "src/pages/market/market-detail/ui/MarketDetail.tsx:349",
+                      "tag": "h3",
+                      "kind": "text",
+                      "text": "Boshlang'ich ingliz tili mashq daftari",
+                      "classes": "line-clamp-2 min-h-[34px] text-[13px] font-semibold leading-[1.3] text-text break-words",
+                      "rect": {
+                        "x": 29,
+                        "y": 648,
+                        "w": 148,
+                        "h": 34
+                      },
+                      "styles": {
+                        "fontFamily": "Inter",
+                        "fontSize": "13px",
+                        "fontWeight": "600",
+                        "lineHeight": "17px",
+                        "color": "#132f61"
+                      }
+                    },
+                    {
+                      "id": "n54",
+                      "name": "65 ming",
+                      "component": "ProductCard",
+                      "componentPath": [
+                        "RenderErrorBoundary",
+                        "MarketDetail",
+                        "RDTabs",
+                        "ProductCard"
+                      ],
+                      "sourceFile": "src/pages/market/market-detail/ui/MarketDetail.tsx:349",
+                      "tag": "span",
+                      "kind": "text",
+                      "text": "65 ming",
+                      "classes": "whitespace-nowrap text-[13.5px] font-bold text-text",
+                      "rect": {
+                        "x": 29,
+                        "y": 688,
+                        "w": 54,
+                        "h": 20
+                      },
+                      "styles": {
+                        "fontFamily": "Inter",
+                        "fontSize": "14px",
+                        "fontWeight": "700",
+                        "lineHeight": "20px",
+                        "color": "#132f61"
+                      }
+                    },
+                    {
+                      "id": "n55",
+                      "name": "95 ming",
+                      "component": "ProductCard",
+                      "componentPath": [
+                        "RenderErrorBoundary",
+                        "MarketDetail",
+                        "RDTabs",
+                        "ProductCard"
+                      ],
+                      "sourceFile": "src/pages/market/market-detail/ui/MarketDetail.tsx:349",
+                      "tag": "span",
+                      "kind": "text",
+                      "text": "95 ming",
+                      "classes": "whitespace-nowrap text-[11px] text-text-tertiary line-through",
+                      "rect": {
+                        "x": 89,
+                        "y": 691,
+                        "w": 43,
+                        "h": 17
+                      },
+                      "styles": {
+                        "fontFamily": "Inter",
+                        "fontSize": "11px",
+                        "fontWeight": "400",
+                        "lineHeight": "17px",
+                        "color": "#64748b"
+                      }
+                    },
+                    {
+                      "id": "n57",
+                      "name": "DiscountDeadlineStatus",
+                      "component": "DiscountDeadlineStatus",
+                      "componentPath": [
+                        "MarketDetail",
+                        "RDTabs",
+                        "ProductCard",
+                        "DiscountDeadlineStatus"
+                      ],
+                      "sourceFile": "src/entities/product-card/ui/ProductCard.tsx:148",
+                      "tag": "p",
+                      "kind": "component",
+                      "text": "3 kun qoldi",
+                      "classes": "flex items-center gap-1 text-xs font-medium text-text-secondary",
+                      "rect": {
+                        "x": 29,
+                        "y": 708,
+                        "w": 148,
+                        "h": 16
+                      },
+                      "styles": {
+                        "fontFamily": "Inter",
+                        "fontSize": "12px",
+                        "fontWeight": "500",
+                        "lineHeight": "16px",
+                        "color": "#4e5f7e",
+                        "gap": "4px"
+                      },
+                      "children": [
+                        {
+                          "id": "n56",
+                          "name": "Clock",
+                          "component": "Clock",
+                          "componentPath": [
+                            "RDTabs",
+                            "ProductCard",
+                            "DiscountDeadlineStatus",
+                            "Clock"
+                          ],
+                          "sourceFile": "src/shared/ui/discount-deadline/index.tsx:138",
+                          "tag": "svg",
+                          "kind": "component",
+                          "rect": {
+                            "x": 29,
+                            "y": 710,
+                            "w": 12,
+                            "h": 12
+                          },
+                          "styles": {}
+                        }
+                      ]
+                    },
+                    {
+                      "id": "n59",
+                      "name": "Button · Ulashish",
+                      "component": "ProductCard",
+                      "componentPath": [
+                        "RenderErrorBoundary",
+                        "MarketDetail",
+                        "RDTabs",
+                        "ProductCard"
+                      ],
+                      "sourceFile": "src/pages/market/market-detail/ui/MarketDetail.tsx:349",
+                      "tag": "button",
+                      "kind": "button",
+                      "text": "Ulashish",
+                      "classes": "rd-press mt-2.5 inline-flex h-8 w-full items-center justify-center gap-1",
+                      "rect": {
+                        "x": 29,
+                        "y": 734,
+                        "w": 148,
+                        "h": 32
+                      },
+                      "styles": {
+                        "fontFamily": "Inter",
+                        "fontSize": "12px",
+                        "fontWeight": "600",
+                        "lineHeight": "16px",
+                        "color": "#132f61",
+                        "background": "#f8f4ee",
+                        "borderRadius": "10px",
+                        "gap": "4px",
+                        "border": "1px solid #132f6117"
+                      },
+                      "children": [
+                        {
+                          "id": "n58",
+                          "name": "Share2",
+                          "component": "Share2",
+                          "componentPath": [
+                            "MarketDetail",
+                            "RDTabs",
+                            "ProductCard",
+                            "Share2"
+                          ],
+                          "sourceFile": "src/entities/product-card/ui/ProductCard.tsx:163",
+                          "tag": "svg",
+                          "kind": "component",
+                          "rect": {
+                            "x": 70,
+                            "y": 744,
+                            "w": 13,
+                            "h": 13
+                          },
+                          "styles": {}
+                        }
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "id": "n68",
+                  "name": "ProductCard",
+                  "component": "ProductCard",
+                  "componentPath": [
+                    "RenderErrorBoundary",
+                    "MarketDetail",
+                    "RDTabs",
+                    "ProductCard"
+                  ],
+                  "sourceFile": "src/pages/market/market-detail/ui/MarketDetail.tsx:349",
+                  "tag": "article",
+                  "kind": "component",
+                  "classes": "rd-card rd-press flex h-full cursor-pointer flex-col overflow-hidden p-2",
+                  "rect": {
+                    "x": 200,
+                    "y": 514,
+                    "w": 174,
+                    "h": 261
+                  },
+                  "styles": {
+                    "background": "#ffffff",
+                    "borderRadius": "20px",
+                    "padding": "8px",
+                    "border": "1px solid #132f6117"
+                  },
+                  "children": [
+                    {
+                      "id": "n63",
+                      "name": "div",
+                      "component": "ProductCard",
+                      "componentPath": [
+                        "RenderErrorBoundary",
+                        "MarketDetail",
+                        "RDTabs",
+                        "ProductCard"
+                      ],
+                      "sourceFile": "src/pages/market/market-detail/ui/MarketDetail.tsx:349",
+                      "tag": "div",
+                      "kind": "section",
+                      "classes": "relative aspect-[4/3] overflow-hidden rounded-[12px] bg-bg-subtle",
+                      "rect": {
+                        "x": 209,
+                        "y": 523,
+                        "w": 156,
+                        "h": 117
+                      },
+                      "styles": {
+                        "background": "#f3ede4",
+                        "borderRadius": "12px"
+                      },
+                      "children": [
+                        {
+                          "id": "n61",
+                          "name": "img",
+                          "component": "ProductCard",
+                          "componentPath": [
+                            "RenderErrorBoundary",
+                            "MarketDetail",
+                            "RDTabs",
+                            "ProductCard"
+                          ],
+                          "sourceFile": "src/pages/market/market-detail/ui/MarketDetail.tsx:349",
+                          "tag": "img",
+                          "kind": "image",
+                          "classes": "h-full w-full object-cover",
+                          "rect": {
+                            "x": 209,
+                            "y": 523,
+                            "w": 156,
+                            "h": 117
+                          },
+                          "styles": {}
+                        },
+                        {
+                          "id": "n62",
+                          "name": "PDF",
+                          "component": "ProductCard",
+                          "componentPath": [
+                            "RenderErrorBoundary",
+                            "MarketDetail",
+                            "RDTabs",
+                            "ProductCard"
+                          ],
+                          "sourceFile": "src/pages/market/market-detail/ui/MarketDetail.tsx:349",
+                          "tag": "span",
+                          "kind": "text",
+                          "text": "PDF",
+                          "classes": "absolute bottom-1.5 left-1.5 rounded-md bg-white/90 px-1.5 py-0.5 text-[10px]",
+                          "rect": {
+                            "x": 215,
+                            "y": 615,
+                            "w": 32,
+                            "h": 19
+                          },
+                          "styles": {
+                            "fontFamily": "Inter",
+                            "fontSize": "10px",
+                            "fontWeight": "600",
+                            "lineHeight": "15px",
+                            "color": "#132f61",
+                            "borderRadius": "14px",
+                            "padding": "2px 6px"
+                          }
+                        }
+                      ]
+                    },
+                    {
+                      "id": "n64",
+                      "name": "Montessori uy mashg'ulotlari (0-6 yosh)",
+                      "component": "ProductCard",
+                      "componentPath": [
+                        "RenderErrorBoundary",
+                        "MarketDetail",
+                        "RDTabs",
+                        "ProductCard"
+                      ],
+                      "sourceFile": "src/pages/market/market-detail/ui/MarketDetail.tsx:349",
+                      "tag": "h3",
+                      "kind": "text",
+                      "text": "Montessori uy mashg'ulotlari (0-6 yosh)",
+                      "classes": "line-clamp-2 min-h-[34px] text-[13px] font-semibold leading-[1.3] text-text break-words",
+                      "rect": {
+                        "x": 213,
+                        "y": 648,
+                        "w": 148,
+                        "h": 34
+                      },
+                      "styles": {
+                        "fontFamily": "Inter",
+                        "fontSize": "13px",
+                        "fontWeight": "600",
+                        "lineHeight": "17px",
+                        "color": "#132f61"
+                      }
+                    },
+                    {
+                      "id": "n65",
+                      "name": "88 ming so'm",
+                      "component": "ProductCard",
+                      "componentPath": [
+                        "RenderErrorBoundary",
+                        "MarketDetail",
+                        "RDTabs",
+                        "ProductCard"
+                      ],
+                      "sourceFile": "src/pages/market/market-detail/ui/MarketDetail.tsx:349",
+                      "tag": "span",
+                      "kind": "text",
+                      "text": "88 ming so'm",
+                      "classes": "whitespace-nowrap text-[13.5px] font-bold text-text",
+                      "rect": {
+                        "x": 213,
+                        "y": 688,
+                        "w": 90,
+                        "h": 20
+                      },
+                      "styles": {
+                        "fontFamily": "Inter",
+                        "fontSize": "14px",
+                        "fontWeight": "700",
+                        "lineHeight": "20px",
+                        "color": "#132f61"
+                      }
+                    },
+                    {
+                      "id": "n67",
+                      "name": "Button · Ulashish",
+                      "component": "ProductCard",
+                      "componentPath": [
+                        "RenderErrorBoundary",
+                        "MarketDetail",
+                        "RDTabs",
+                        "ProductCard"
+                      ],
+                      "sourceFile": "src/pages/market/market-detail/ui/MarketDetail.tsx:349",
+                      "tag": "button",
+                      "kind": "button",
+                      "text": "Ulashish",
+                      "classes": "rd-press mt-2.5 inline-flex h-8 w-full items-center justify-center gap-1",
+                      "rect": {
+                        "x": 213,
+                        "y": 734,
+                        "w": 148,
+                        "h": 32
+                      },
+                      "styles": {
+                        "fontFamily": "Inter",
+                        "fontSize": "12px",
+                        "fontWeight": "600",
+                        "lineHeight": "16px",
+                        "color": "#132f61",
+                        "background": "#f8f4ee",
+                        "borderRadius": "10px",
+                        "gap": "4px",
+                        "border": "1px solid #132f6117"
+                      },
+                      "children": [
+                        {
+                          "id": "n66",
+                          "name": "Share2",
+                          "component": "Share2",
+                          "componentPath": [
+                            "MarketDetail",
+                            "RDTabs",
+                            "ProductCard",
+                            "Share2"
+                          ],
+                          "sourceFile": "src/entities/product-card/ui/ProductCard.tsx:163",
+                          "tag": "svg",
+                          "kind": "component",
+                          "rect": {
+                            "x": 254,
+                            "y": 744,
+                            "w": 13,
+                            "h": 13
+                          },
+                          "styles": {}
+                        }
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "id": "n76",
+                  "name": "ProductCard",
+                  "component": "ProductCard",
+                  "componentPath": [
+                    "RenderErrorBoundary",
+                    "MarketDetail",
+                    "RDTabs",
+                    "ProductCard"
+                  ],
+                  "sourceFile": "src/pages/market/market-detail/ui/MarketDetail.tsx:349",
+                  "tag": "article",
+                  "kind": "component",
+                  "classes": "rd-card rd-press flex h-full cursor-pointer flex-col overflow-hidden p-2",
+                  "rect": {
+                    "x": 16,
+                    "y": 785,
+                    "w": 174,
+                    "h": 245
+                  },
+                  "styles": {
+                    "background": "#ffffff",
+                    "borderRadius": "20px",
+                    "padding": "8px",
+                    "border": "1px solid #132f6117"
+                  },
+                  "children": [
+                    {
+                      "id": "n71",
+                      "name": "div",
+                      "component": "ProductCard",
+                      "componentPath": [
+                        "RenderErrorBoundary",
+                        "MarketDetail",
+                        "RDTabs",
+                        "ProductCard"
+                      ],
+                      "sourceFile": "src/pages/market/market-detail/ui/MarketDetail.tsx:349",
+                      "tag": "div",
+                      "kind": "section",
+                      "classes": "relative aspect-[4/3] overflow-hidden rounded-[12px] bg-bg-subtle",
+                      "rect": {
+                        "x": 25,
+                        "y": 794,
+                        "w": 156,
+                        "h": 117
+                      },
+                      "styles": {
+                        "background": "#f3ede4",
+                        "borderRadius": "12px"
+                      },
+                      "children": [
+                        {
+                          "id": "n69",
+                          "name": "img",
+                          "component": "ProductCard",
+                          "componentPath": [
+                            "RenderErrorBoundary",
+                            "MarketDetail",
+                            "RDTabs",
+                            "ProductCard"
+                          ],
+                          "sourceFile": "src/pages/market/market-detail/ui/MarketDetail.tsx:349",
+                          "tag": "img",
+                          "kind": "image",
+                          "classes": "h-full w-full object-cover",
+                          "rect": {
+                            "x": 25,
+                            "y": 794,
+                            "w": 156,
+                            "h": 117
+                          },
+                          "styles": {}
+                        },
+                        {
+                          "id": "n70",
+                          "name": "Buyum",
+                          "component": "ProductCard",
+                          "componentPath": [
+                            "RenderErrorBoundary",
+                            "MarketDetail",
+                            "RDTabs",
+                            "ProductCard"
+                          ],
+                          "sourceFile": "src/pages/market/market-detail/ui/MarketDetail.tsx:349",
+                          "tag": "span",
+                          "kind": "text",
+                          "text": "Buyum",
+                          "classes": "absolute bottom-1.5 left-1.5 rounded-md bg-white/90 px-1.5 py-0.5 text-[10px]",
+                          "rect": {
+                            "x": 31,
+                            "y": 886,
+                            "w": 46,
+                            "h": 19
+                          },
+                          "styles": {
+                            "fontFamily": "Inter",
+                            "fontSize": "10px",
+                            "fontWeight": "600",
+                            "lineHeight": "15px",
+                            "color": "#132f61",
+                            "borderRadius": "14px",
+                            "padding": "2px 6px"
+                          }
+                        }
+                      ]
+                    },
+                    {
+                      "id": "n72",
+                      "name": "Mantiqiy fikrlash o'yin kartalari (50 ta)",
+                      "component": "ProductCard",
+                      "componentPath": [
+                        "RenderErrorBoundary",
+                        "MarketDetail",
+                        "RDTabs",
+                        "ProductCard"
+                      ],
+                      "sourceFile": "src/pages/market/market-detail/ui/MarketDetail.tsx:349",
+                      "tag": "h3",
+                      "kind": "text",
+                      "text": "Mantiqiy fikrlash o'yin kartalari (50 ta)",
+                      "classes": "line-clamp-2 min-h-[34px] text-[13px] font-semibold leading-[1.3] text-text break-words",
+                      "rect": {
+                        "x": 29,
+                        "y": 919,
+                        "w": 148,
+                        "h": 34
+                      },
+                      "styles": {
+                        "fontFamily": "Inter",
+                        "fontSize": "13px",
+                        "fontWeight": "600",
+                        "lineHeight": "17px",
+                        "color": "#132f61"
+                      }
+                    },
+                    {
+                      "id": "n73",
+                      "name": "115 ming so'm",
+                      "component": "ProductCard",
+                      "componentPath": [
+                        "RenderErrorBoundary",
+                        "MarketDetail",
+                        "RDTabs",
+                        "ProductCard"
+                      ],
+                      "sourceFile": "src/pages/market/market-detail/ui/MarketDetail.tsx:349",
+                      "tag": "span",
+                      "kind": "text",
+                      "text": "115 ming so'm",
+                      "classes": "whitespace-nowrap text-[13.5px] font-bold text-text",
+                      "rect": {
+                        "x": 29,
+                        "y": 959,
+                        "w": 99,
+                        "h": 20
+                      },
+                      "styles": {
+                        "fontFamily": "Inter",
+                        "fontSize": "14px",
+                        "fontWeight": "700",
+                        "lineHeight": "20px",
+                        "color": "#132f61"
+                      }
+                    },
+                    {
+                      "id": "n75",
+                      "name": "Button · Ulashish",
+                      "component": "ProductCard",
+                      "componentPath": [
+                        "RenderErrorBoundary",
+                        "MarketDetail",
+                        "RDTabs",
+                        "ProductCard"
+                      ],
+                      "sourceFile": "src/pages/market/market-detail/ui/MarketDetail.tsx:349",
+                      "tag": "button",
+                      "kind": "button",
+                      "text": "Ulashish",
+                      "classes": "rd-press mt-2.5 inline-flex h-8 w-full items-center justify-center gap-1",
+                      "rect": {
+                        "x": 29,
+                        "y": 989,
+                        "w": 148,
+                        "h": 32
+                      },
+                      "styles": {
+                        "fontFamily": "Inter",
+                        "fontSize": "12px",
+                        "fontWeight": "600",
+                        "lineHeight": "16px",
+                        "color": "#132f61",
+                        "background": "#f8f4ee",
+                        "borderRadius": "10px",
+                        "gap": "4px",
+                        "border": "1px solid #132f6117"
+                      },
+                      "children": [
+                        {
+                          "id": "n74",
+                          "name": "Share2",
+                          "component": "Share2",
+                          "componentPath": [
+                            "MarketDetail",
+                            "RDTabs",
+                            "ProductCard",
+                            "Share2"
+                          ],
+                          "sourceFile": "src/entities/product-card/ui/ProductCard.tsx:163",
+                          "tag": "svg",
+                          "kind": "component",
+                          "rect": {
+                            "x": 70,
+                            "y": 999,
+                            "w": 13,
+                            "h": 13
+                          },
+                          "styles": {}
+                        }
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "id": "n84",
+                  "name": "ProductCard",
+                  "component": "ProductCard",
+                  "componentPath": [
+                    "RenderErrorBoundary",
+                    "MarketDetail",
+                    "RDTabs",
+                    "ProductCard"
+                  ],
+                  "sourceFile": "src/pages/market/market-detail/ui/MarketDetail.tsx:349",
+                  "tag": "article",
+                  "kind": "component",
+                  "classes": "rd-card rd-press flex h-full cursor-pointer flex-col overflow-hidden p-2",
+                  "rect": {
+                    "x": 200,
+                    "y": 785,
+                    "w": 174,
+                    "h": 245
+                  },
+                  "styles": {
+                    "background": "#ffffff",
+                    "borderRadius": "20px",
+                    "padding": "8px",
+                    "border": "1px solid #132f6117"
+                  },
+                  "children": [
+                    {
+                      "id": "n79",
+                      "name": "div",
+                      "component": "ProductCard",
+                      "componentPath": [
+                        "RenderErrorBoundary",
+                        "MarketDetail",
+                        "RDTabs",
+                        "ProductCard"
+                      ],
+                      "sourceFile": "src/pages/market/market-detail/ui/MarketDetail.tsx:349",
+                      "tag": "div",
+                      "kind": "section",
+                      "classes": "relative aspect-[4/3] overflow-hidden rounded-[12px] bg-bg-subtle",
+                      "rect": {
+                        "x": 209,
+                        "y": 794,
+                        "w": 156,
+                        "h": 117
+                      },
+                      "styles": {
+                        "background": "#f3ede4",
+                        "borderRadius": "12px"
+                      },
+                      "children": [
+                        {
+                          "id": "n77",
+                          "name": "img",
+                          "component": "ProductCard",
+                          "componentPath": [
+                            "RenderErrorBoundary",
+                            "MarketDetail",
+                            "RDTabs",
+                            "ProductCard"
+                          ],
+                          "sourceFile": "src/pages/market/market-detail/ui/MarketDetail.tsx:349",
+                          "tag": "img",
+                          "kind": "image",
+                          "classes": "h-full w-full object-cover",
+                          "rect": {
+                            "x": 209,
+                            "y": 794,
+                            "w": 156,
+                            "h": 117
+                          },
+                          "styles": {}
+                        },
+                        {
+                          "id": "n78",
+                          "name": "PDF",
+                          "component": "ProductCard",
+                          "componentPath": [
+                            "RenderErrorBoundary",
+                            "MarketDetail",
+                            "RDTabs",
+                            "ProductCard"
+                          ],
+                          "sourceFile": "src/pages/market/market-detail/ui/MarketDetail.tsx:349",
+                          "tag": "span",
+                          "kind": "text",
+                          "text": "PDF",
+                          "classes": "absolute bottom-1.5 left-1.5 rounded-md bg-white/90 px-1.5 py-0.5 text-[10px]",
+                          "rect": {
+                            "x": 215,
+                            "y": 886,
+                            "w": 32,
+                            "h": 19
+                          },
+                          "styles": {
+                            "fontFamily": "Inter",
+                            "fontSize": "10px",
+                            "fontWeight": "600",
+                            "lineHeight": "15px",
+                            "color": "#132f61",
+                            "borderRadius": "14px",
+                            "padding": "2px 6px"
+                          }
+                        }
+                      ]
+                    },
+                    {
+                      "id": "n80",
+                      "name": "Oila kutubxonasi kitoblar ro'yxati",
+                      "component": "ProductCard",
+                      "componentPath": [
+                        "RenderErrorBoundary",
+                        "MarketDetail",
+                        "RDTabs",
+                        "ProductCard"
+                      ],
+                      "sourceFile": "src/pages/market/market-detail/ui/MarketDetail.tsx:349",
+                      "tag": "h3",
+                      "kind": "text",
+                      "text": "Oila kutubxonasi kitoblar ro'yxati",
+                      "classes": "line-clamp-2 min-h-[34px] text-[13px] font-semibold leading-[1.3] text-text break-words",
+                      "rect": {
+                        "x": 213,
+                        "y": 919,
+                        "w": 148,
+                        "h": 34
+                      },
+                      "styles": {
+                        "fontFamily": "Inter",
+                        "fontSize": "13px",
+                        "fontWeight": "600",
+                        "lineHeight": "17px",
+                        "color": "#132f61"
+                      }
+                    },
+                    {
+                      "id": "n81",
+                      "name": "45 ming so'm",
+                      "component": "ProductCard",
+                      "componentPath": [
+                        "RenderErrorBoundary",
+                        "MarketDetail",
+                        "RDTabs",
+                        "ProductCard"
+                      ],
+                      "sourceFile": "src/pages/market/market-detail/ui/MarketDetail.tsx:349",
+                      "tag": "span",
+                      "kind": "text",
+                      "text": "45 ming so'm",
+                      "classes": "whitespace-nowrap text-[13.5px] font-bold text-text",
+                      "rect": {
+                        "x": 213,
+                        "y": 959,
+                        "w": 90,
+                        "h": 20
+                      },
+                      "styles": {
+                        "fontFamily": "Inter",
+                        "fontSize": "14px",
+                        "fontWeight": "700",
+                        "lineHeight": "20px",
+                        "color": "#132f61"
+                      }
+                    },
+                    {
+                      "id": "n83",
+                      "name": "Button · Ulashish",
+                      "component": "ProductCard",
+                      "componentPath": [
+                        "RenderErrorBoundary",
+                        "MarketDetail",
+                        "RDTabs",
+                        "ProductCard"
+                      ],
+                      "sourceFile": "src/pages/market/market-detail/ui/MarketDetail.tsx:349",
+                      "tag": "button",
+                      "kind": "button",
+                      "text": "Ulashish",
+                      "classes": "rd-press mt-2.5 inline-flex h-8 w-full items-center justify-center gap-1",
+                      "rect": {
+                        "x": 213,
+                        "y": 989,
+                        "w": 148,
+                        "h": 32
+                      },
+                      "styles": {
+                        "fontFamily": "Inter",
+                        "fontSize": "12px",
+                        "fontWeight": "600",
+                        "lineHeight": "16px",
+                        "color": "#132f61",
+                        "background": "#f8f4ee",
+                        "borderRadius": "10px",
+                        "gap": "4px",
+                        "border": "1px solid #132f6117"
+                      },
+                      "children": [
+                        {
+                          "id": "n82",
+                          "name": "Share2",
+                          "component": "Share2",
+                          "componentPath": [
+                            "MarketDetail",
+                            "RDTabs",
+                            "ProductCard",
+                            "Share2"
+                          ],
+                          "sourceFile": "src/entities/product-card/ui/ProductCard.tsx:163",
+                          "tag": "svg",
+                          "kind": "component",
+                          "rect": {
+                            "x": 254,
+                            "y": 999,
+                            "w": 13,
+                            "h": 13
+                          },
+                          "styles": {}
+                        }
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "id": "n93",
+                  "name": "ProductCard",
+                  "component": "ProductCard",
+                  "componentPath": [
+                    "RenderErrorBoundary",
+                    "MarketDetail",
+                    "RDTabs",
+                    "ProductCard"
+                  ],
+                  "sourceFile": "src/pages/market/market-detail/ui/MarketDetail.tsx:349",
+                  "tag": "article",
+                  "kind": "component",
+                  "classes": "rd-card rd-press flex h-full cursor-pointer flex-col overflow-hidden p-2",
+                  "rect": {
+                    "x": 16,
+                    "y": 1040,
+                    "w": 174,
+                    "h": 245
+                  },
+                  "styles": {
+                    "background": "#ffffff",
+                    "borderRadius": "20px",
+                    "padding": "8px",
+                    "border": "1px solid #132f6117"
+                  },
+                  "children": [
+                    {
+                      "id": "n88",
+                      "name": "div",
+                      "component": "ProductCard",
+                      "componentPath": [
+                        "RenderErrorBoundary",
+                        "MarketDetail",
+                        "RDTabs",
+                        "ProductCard"
+                      ],
+                      "sourceFile": "src/pages/market/market-detail/ui/MarketDetail.tsx:349",
+                      "tag": "div",
+                      "kind": "section",
+                      "classes": "relative aspect-[4/3] overflow-hidden rounded-[12px] bg-bg-subtle",
+                      "rect": {
+                        "x": 25,
+                        "y": 1049,
+                        "w": 156,
+                        "h": 117
+                      },
+                      "styles": {
+                        "background": "#f3ede4",
+                        "borderRadius": "12px"
+                      },
+                      "children": [
+                        {
+                          "id": "n85",
+                          "name": "img",
+                          "component": "ProductCard",
+                          "componentPath": [
+                            "RenderErrorBoundary",
+                            "MarketDetail",
+                            "RDTabs",
+                            "ProductCard"
+                          ],
+                          "sourceFile": "src/pages/market/market-detail/ui/MarketDetail.tsx:349",
+                          "tag": "img",
+                          "kind": "image",
+                          "classes": "h-full w-full object-cover",
+                          "rect": {
+                            "x": 25,
+                            "y": 1049,
+                            "w": 156,
+                            "h": 117
+                          },
+                          "styles": {}
+                        },
+                        {
+                          "id": "n86",
+                          "name": "Sovg'a",
+                          "component": "ProductCard",
+                          "componentPath": [
+                            "RenderErrorBoundary",
+                            "MarketDetail",
+                            "RDTabs",
+                            "ProductCard"
+                          ],
+                          "sourceFile": "src/pages/market/market-detail/ui/MarketDetail.tsx:349",
+                          "tag": "span",
+                          "kind": "text",
+                          "text": "Sovg'a",
+                          "classes": "absolute left-1.5 top-1.5 rounded-full bg-[#edf7f1] px-2 py-0.5 text-[10.5px]",
+                          "rect": {
+                            "x": 31,
+                            "y": 1055,
+                            "w": 52,
+                            "h": 20
+                          },
+                          "styles": {
+                            "fontFamily": "Inter",
+                            "fontSize": "11px",
+                            "fontWeight": "700",
+                            "lineHeight": "16px",
+                            "color": "#218653",
+                            "background": "#edf7f1",
+                            "borderRadius": "33554400px",
+                            "padding": "2px 8px"
+                          }
+                        },
+                        {
+                          "id": "n87",
+                          "name": "PDF",
+                          "component": "ProductCard",
+                          "componentPath": [
+                            "RenderErrorBoundary",
+                            "MarketDetail",
+                            "RDTabs",
+                            "ProductCard"
+                          ],
+                          "sourceFile": "src/pages/market/market-detail/ui/MarketDetail.tsx:349",
+                          "tag": "span",
+                          "kind": "text",
+                          "text": "PDF",
+                          "classes": "absolute bottom-1.5 left-1.5 rounded-md bg-white/90 px-1.5 py-0.5 text-[10px]",
+                          "rect": {
+                            "x": 31,
+                            "y": 1141,
+                            "w": 32,
+                            "h": 19
+                          },
+                          "styles": {
+                            "fontFamily": "Inter",
+                            "fontSize": "10px",
+                            "fontWeight": "600",
+                            "lineHeight": "15px",
+                            "color": "#132f61",
+                            "borderRadius": "14px",
+                            "padding": "2px 6px"
+                          }
+                        }
+                      ]
+                    },
+                    {
+                      "id": "n89",
+                      "name": "30 kunlik o'qish cheklisti (PDF)",
+                      "component": "ProductCard",
+                      "componentPath": [
+                        "RenderErrorBoundary",
+                        "MarketDetail",
+                        "RDTabs",
+                        "ProductCard"
+                      ],
+                      "sourceFile": "src/pages/market/market-detail/ui/MarketDetail.tsx:349",
+                      "tag": "h3",
+                      "kind": "text",
+                      "text": "30 kunlik o'qish cheklisti (PDF)",
+                      "classes": "line-clamp-2 min-h-[34px] text-[13px] font-semibold leading-[1.3] text-text break-words",
+                      "rect": {
+                        "x": 29,
+                        "y": 1174,
+                        "w": 148,
+                        "h": 34
+                      },
+                      "styles": {
+                        "fontFamily": "Inter",
+                        "fontSize": "13px",
+                        "fontWeight": "600",
+                        "lineHeight": "17px",
+                        "color": "#132f61"
+                      }
+                    },
+                    {
+                      "id": "n90",
+                      "name": "Sovg'a",
+                      "component": "ProductCard",
+                      "componentPath": [
+                        "RenderErrorBoundary",
+                        "MarketDetail",
+                        "RDTabs",
+                        "ProductCard"
+                      ],
+                      "sourceFile": "src/pages/market/market-detail/ui/MarketDetail.tsx:349",
+                      "tag": "span",
+                      "kind": "text",
+                      "text": "Sovg'a",
+                      "classes": "text-[13.5px] font-bold text-success",
+                      "rect": {
+                        "x": 29,
+                        "y": 1214,
+                        "w": 46,
+                        "h": 20
+                      },
+                      "styles": {
+                        "fontFamily": "Inter",
+                        "fontSize": "14px",
+                        "fontWeight": "700",
+                        "lineHeight": "20px",
+                        "color": "#218653"
+                      }
+                    },
+                    {
+                      "id": "n92",
+                      "name": "Button · Ulashish",
+                      "component": "ProductCard",
+                      "componentPath": [
+                        "RenderErrorBoundary",
+                        "MarketDetail",
+                        "RDTabs",
+                        "ProductCard"
+                      ],
+                      "sourceFile": "src/pages/market/market-detail/ui/MarketDetail.tsx:349",
+                      "tag": "button",
+                      "kind": "button",
+                      "text": "Ulashish",
+                      "classes": "rd-press mt-2.5 inline-flex h-8 w-full items-center justify-center gap-1",
+                      "rect": {
+                        "x": 29,
+                        "y": 1244,
+                        "w": 148,
+                        "h": 32
+                      },
+                      "styles": {
+                        "fontFamily": "Inter",
+                        "fontSize": "12px",
+                        "fontWeight": "600",
+                        "lineHeight": "16px",
+                        "color": "#132f61",
+                        "background": "#f8f4ee",
+                        "borderRadius": "10px",
+                        "gap": "4px",
+                        "border": "1px solid #132f6117"
+                      },
+                      "children": [
+                        {
+                          "id": "n91",
+                          "name": "Share2",
+                          "component": "Share2",
+                          "componentPath": [
+                            "MarketDetail",
+                            "RDTabs",
+                            "ProductCard",
+                            "Share2"
+                          ],
+                          "sourceFile": "src/entities/product-card/ui/ProductCard.tsx:163",
+                          "tag": "svg",
+                          "kind": "component",
+                          "rect": {
+                            "x": 70,
+                            "y": 1254,
+                            "w": 13,
+                            "h": 13
+                          },
+                          "styles": {}
+                        }
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "id": "n102",
+                  "name": "ProductCard",
+                  "component": "ProductCard",
+                  "componentPath": [
+                    "RenderErrorBoundary",
+                    "MarketDetail",
+                    "RDTabs",
+                    "ProductCard"
+                  ],
+                  "sourceFile": "src/pages/market/market-detail/ui/MarketDetail.tsx:349",
+                  "tag": "article",
+                  "kind": "component",
+                  "classes": "rd-card rd-press flex h-full cursor-pointer flex-col overflow-hidden p-2",
+                  "rect": {
+                    "x": 200,
+                    "y": 1040,
+                    "w": 174,
+                    "h": 245
+                  },
+                  "styles": {
+                    "background": "#ffffff",
+                    "borderRadius": "20px",
+                    "padding": "8px",
+                    "border": "1px solid #132f6117"
+                  },
+                  "children": [
+                    {
+                      "id": "n97",
+                      "name": "div",
+                      "component": "ProductCard",
+                      "componentPath": [
+                        "RenderErrorBoundary",
+                        "MarketDetail",
+                        "RDTabs",
+                        "ProductCard"
+                      ],
+                      "sourceFile": "src/pages/market/market-detail/ui/MarketDetail.tsx:349",
+                      "tag": "div",
+                      "kind": "section",
+                      "classes": "relative aspect-[4/3] overflow-hidden rounded-[12px] bg-bg-subtle",
+                      "rect": {
+                        "x": 209,
+                        "y": 1049,
+                        "w": 156,
+                        "h": 117
+                      },
+                      "styles": {
+                        "background": "#f3ede4",
+                        "borderRadius": "12px"
+                      },
+                      "children": [
+                        {
+                          "id": "n94",
+                          "name": "img",
+                          "component": "ProductCard",
+                          "componentPath": [
+                            "RenderErrorBoundary",
+                            "MarketDetail",
+                            "RDTabs",
+                            "ProductCard"
+                          ],
+                          "sourceFile": "src/pages/market/market-detail/ui/MarketDetail.tsx:349",
+                          "tag": "img",
+                          "kind": "image",
+                          "classes": "h-full w-full object-cover",
+                          "rect": {
+                            "x": 209,
+                            "y": 1049,
+                            "w": 156,
+                            "h": 117
+                          },
+                          "styles": {}
+                        },
+                        {
+                          "id": "n95",
+                          "name": "Sovg'a",
+                          "component": "ProductCard",
+                          "componentPath": [
+                            "RenderErrorBoundary",
+                            "MarketDetail",
+                            "RDTabs",
+                            "ProductCard"
+                          ],
+                          "sourceFile": "src/pages/market/market-detail/ui/MarketDetail.tsx:349",
+                          "tag": "span",
+                          "kind": "text",
+                          "text": "Sovg'a",
+                          "classes": "absolute left-1.5 top-1.5 rounded-full bg-[#edf7f1] px-2 py-0.5 text-[10.5px]",
+                          "rect": {
+                            "x": 215,
+                            "y": 1055,
+                            "w": 52,
+                            "h": 20
+                          },
+                          "styles": {
+                            "fontFamily": "Inter",
+                            "fontSize": "11px",
+                            "fontWeight": "700",
+                            "lineHeight": "16px",
+                            "color": "#218653",
+                            "background": "#edf7f1",
+                            "borderRadius": "33554400px",
+                            "padding": "2px 8px"
+                          }
+                        },
+                        {
+                          "id": "n96",
+                          "name": "PDF",
+                          "component": "ProductCard",
+                          "componentPath": [
+                            "RenderErrorBoundary",
+                            "MarketDetail",
+                            "RDTabs",
+                            "ProductCard"
+                          ],
+                          "sourceFile": "src/pages/market/market-detail/ui/MarketDetail.tsx:349",
+                          "tag": "span",
+                          "kind": "text",
+                          "text": "PDF",
+                          "classes": "absolute bottom-1.5 left-1.5 rounded-md bg-white/90 px-1.5 py-0.5 text-[10px]",
+                          "rect": {
+                            "x": 215,
+                            "y": 1141,
+                            "w": 32,
+                            "h": 19
+                          },
+                          "styles": {
+                            "fontFamily": "Inter",
+                            "fontSize": "10px",
+                            "fontWeight": "600",
+                            "lineHeight": "15px",
+                            "color": "#132f61",
+                            "borderRadius": "14px",
+                            "padding": "2px 6px"
+                          }
+                        }
+                      ]
+                    },
+                    {
+                      "id": "n98",
+                      "name": "Uy sharoitida 20 ta mantiqiy o'yin",
+                      "component": "ProductCard",
+                      "componentPath": [
+                        "RenderErrorBoundary",
+                        "MarketDetail",
+                        "RDTabs",
+                        "ProductCard"
+                      ],
+                      "sourceFile": "src/pages/market/market-detail/ui/MarketDetail.tsx:349",
+                      "tag": "h3",
+                      "kind": "text",
+                      "text": "Uy sharoitida 20 ta mantiqiy o'yin",
+                      "classes": "line-clamp-2 min-h-[34px] text-[13px] font-semibold leading-[1.3] text-text break-words",
+                      "rect": {
+                        "x": 213,
+                        "y": 1174,
+                        "w": 148,
+                        "h": 34
+                      },
+                      "styles": {
+                        "fontFamily": "Inter",
+                        "fontSize": "13px",
+                        "fontWeight": "600",
+                        "lineHeight": "17px",
+                        "color": "#132f61"
+                      }
+                    },
+                    {
+                      "id": "n99",
+                      "name": "Sovg'a",
+                      "component": "ProductCard",
+                      "componentPath": [
+                        "RenderErrorBoundary",
+                        "MarketDetail",
+                        "RDTabs",
+                        "ProductCard"
+                      ],
+                      "sourceFile": "src/pages/market/market-detail/ui/MarketDetail.tsx:349",
+                      "tag": "span",
+                      "kind": "text",
+                      "text": "Sovg'a",
+                      "classes": "text-[13.5px] font-bold text-success",
+                      "rect": {
+                        "x": 213,
+                        "y": 1214,
+                        "w": 46,
+                        "h": 20
+                      },
+                      "styles": {
+                        "fontFamily": "Inter",
+                        "fontSize": "14px",
+                        "fontWeight": "700",
+                        "lineHeight": "20px",
+                        "color": "#218653"
+                      }
+                    },
+                    {
+                      "id": "n101",
+                      "name": "Button · Ulashish",
+                      "component": "ProductCard",
+                      "componentPath": [
+                        "RenderErrorBoundary",
+                        "MarketDetail",
+                        "RDTabs",
+                        "ProductCard"
+                      ],
+                      "sourceFile": "src/pages/market/market-detail/ui/MarketDetail.tsx:349",
+                      "tag": "button",
+                      "kind": "button",
+                      "text": "Ulashish",
+                      "classes": "rd-press mt-2.5 inline-flex h-8 w-full items-center justify-center gap-1",
+                      "rect": {
+                        "x": 213,
+                        "y": 1244,
+                        "w": 148,
+                        "h": 32
+                      },
+                      "styles": {
+                        "fontFamily": "Inter",
+                        "fontSize": "12px",
+                        "fontWeight": "600",
+                        "lineHeight": "16px",
+                        "color": "#132f61",
+                        "background": "#f8f4ee",
+                        "borderRadius": "10px",
+                        "gap": "4px",
+                        "border": "1px solid #132f6117"
+                      },
+                      "children": [
+                        {
+                          "id": "n100",
+                          "name": "Share2",
+                          "component": "Share2",
+                          "componentPath": [
+                            "MarketDetail",
+                            "RDTabs",
+                            "ProductCard",
+                            "Share2"
+                          ],
+                          "sourceFile": "src/entities/product-card/ui/ProductCard.tsx:163",
+                          "tag": "svg",
+                          "kind": "component",
+                          "rect": {
+                            "x": 254,
+                            "y": 1254,
+                            "w": 13,
+                            "h": 13
+                          },
+                          "styles": {}
+                        }
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "id": "n111",
+                  "name": "ProductCard",
+                  "component": "ProductCard",
+                  "componentPath": [
+                    "RenderErrorBoundary",
+                    "MarketDetail",
+                    "RDTabs",
+                    "ProductCard"
+                  ],
+                  "sourceFile": "src/pages/market/market-detail/ui/MarketDetail.tsx:349",
+                  "tag": "article",
+                  "kind": "component",
+                  "classes": "rd-card rd-press flex h-full cursor-pointer flex-col overflow-hidden p-2",
+                  "rect": {
+                    "x": 16,
+                    "y": 1295,
+                    "w": 174,
+                    "h": 245
+                  },
+                  "styles": {
+                    "background": "#ffffff",
+                    "borderRadius": "20px",
+                    "padding": "8px",
+                    "border": "1px solid #132f6117"
+                  },
+                  "children": [
+                    {
+                      "id": "n106",
+                      "name": "div",
+                      "component": "ProductCard",
+                      "componentPath": [
+                        "RenderErrorBoundary",
+                        "MarketDetail",
+                        "RDTabs",
+                        "ProductCard"
+                      ],
+                      "sourceFile": "src/pages/market/market-detail/ui/MarketDetail.tsx:349",
+                      "tag": "div",
+                      "kind": "section",
+                      "classes": "relative aspect-[4/3] overflow-hidden rounded-[12px] bg-bg-subtle",
+                      "rect": {
+                        "x": 25,
+                        "y": 1304,
+                        "w": 156,
+                        "h": 117
+                      },
+                      "styles": {
+                        "background": "#f3ede4",
+                        "borderRadius": "12px"
+                      },
+                      "children": [
+                        {
+                          "id": "n103",
+                          "name": "img",
+                          "component": "ProductCard",
+                          "componentPath": [
+                            "RenderErrorBoundary",
+                            "MarketDetail",
+                            "RDTabs",
+                            "ProductCard"
+                          ],
+                          "sourceFile": "src/pages/market/market-detail/ui/MarketDetail.tsx:349",
+                          "tag": "img",
+                          "kind": "image",
+                          "classes": "h-full w-full object-cover",
+                          "rect": {
+                            "x": 25,
+                            "y": 1304,
+                            "w": 156,
+                            "h": 117
+                          },
+                          "styles": {}
+                        },
+                        {
+                          "id": "n104",
+                          "name": "Sovg'a",
+                          "component": "ProductCard",
+                          "componentPath": [
+                            "RenderErrorBoundary",
+                            "MarketDetail",
+                            "RDTabs",
+                            "ProductCard"
+                          ],
+                          "sourceFile": "src/pages/market/market-detail/ui/MarketDetail.tsx:349",
+                          "tag": "span",
+                          "kind": "text",
+                          "text": "Sovg'a",
+                          "classes": "absolute left-1.5 top-1.5 rounded-full bg-[#edf7f1] px-2 py-0.5 text-[10.5px]",
+                          "rect": {
+                            "x": 31,
+                            "y": 1310,
+                            "w": 52,
+                            "h": 20
+                          },
+                          "styles": {
+                            "fontFamily": "Inter",
+                            "fontSize": "11px",
+                            "fontWeight": "700",
+                            "lineHeight": "16px",
+                            "color": "#218653",
+                            "background": "#edf7f1",
+                            "borderRadius": "33554400px",
+                            "padding": "2px 8px"
+                          }
+                        },
+                        {
+                          "id": "n105",
+                          "name": "Kurs",
+                          "component": "ProductCard",
+                          "componentPath": [
+                            "RenderErrorBoundary",
+                            "MarketDetail",
+                            "RDTabs",
+                            "ProductCard"
+                          ],
+                          "sourceFile": "src/pages/market/market-detail/ui/MarketDetail.tsx:349",
+                          "tag": "span",
+                          "kind": "text",
+                          "text": "Kurs",
+                          "classes": "absolute bottom-1.5 left-1.5 rounded-md bg-white/90 px-1.5 py-0.5 text-[10px]",
+                          "rect": {
+                            "x": 31,
+                            "y": 1396,
+                            "w": 34,
+                            "h": 19
+                          },
+                          "styles": {
+                            "fontFamily": "Inter",
+                            "fontSize": "10px",
+                            "fontWeight": "600",
+                            "lineHeight": "15px",
+                            "color": "#132f61",
+                            "borderRadius": "14px",
+                            "padding": "2px 6px"
+                          }
+                        }
+                      ]
+                    },
+                    {
+                      "id": "n107",
+                      "name": "Bepul tanishuv vebinari: Diqqatni jamlash",
+                      "component": "ProductCard",
+                      "componentPath": [
+                        "RenderErrorBoundary",
+                        "MarketDetail",
+                        "RDTabs",
+                        "ProductCard"
+                      ],
+                      "sourceFile": "src/pages/market/market-detail/ui/MarketDetail.tsx:349",
+                      "tag": "h3",
+                      "kind": "text",
+                      "text": "Bepul tanishuv vebinari: Diqqatni jamlash",
+                      "classes": "line-clamp-2 min-h-[34px] text-[13px] font-semibold leading-[1.3] text-text break-words",
+                      "rect": {
+                        "x": 29,
+                        "y": 1429,
+                        "w": 148,
+                        "h": 34
+                      },
+                      "styles": {
+                        "fontFamily": "Inter",
+                        "fontSize": "13px",
+                        "fontWeight": "600",
+                        "lineHeight": "17px",
+                        "color": "#132f61"
+                      }
+                    },
+                    {
+                      "id": "n108",
+                      "name": "Sovg'a",
+                      "component": "ProductCard",
+                      "componentPath": [
+                        "RenderErrorBoundary",
+                        "MarketDetail",
+                        "RDTabs",
+                        "ProductCard"
+                      ],
+                      "sourceFile": "src/pages/market/market-detail/ui/MarketDetail.tsx:349",
+                      "tag": "span",
+                      "kind": "text",
+                      "text": "Sovg'a",
+                      "classes": "text-[13.5px] font-bold text-success",
+                      "rect": {
+                        "x": 29,
+                        "y": 1469,
+                        "w": 46,
+                        "h": 20
+                      },
+                      "styles": {
+                        "fontFamily": "Inter",
+                        "fontSize": "14px",
+                        "fontWeight": "700",
+                        "lineHeight": "20px",
+                        "color": "#218653"
+                      }
+                    },
+                    {
+                      "id": "n110",
+                      "name": "Button · Ulashish",
+                      "component": "ProductCard",
+                      "componentPath": [
+                        "RenderErrorBoundary",
+                        "MarketDetail",
+                        "RDTabs",
+                        "ProductCard"
+                      ],
+                      "sourceFile": "src/pages/market/market-detail/ui/MarketDetail.tsx:349",
+                      "tag": "button",
+                      "kind": "button",
+                      "text": "Ulashish",
+                      "classes": "rd-press mt-2.5 inline-flex h-8 w-full items-center justify-center gap-1",
+                      "rect": {
+                        "x": 29,
+                        "y": 1500,
+                        "w": 148,
+                        "h": 32
+                      },
+                      "styles": {
+                        "fontFamily": "Inter",
+                        "fontSize": "12px",
+                        "fontWeight": "600",
+                        "lineHeight": "16px",
+                        "color": "#132f61",
+                        "background": "#f8f4ee",
+                        "borderRadius": "10px",
+                        "gap": "4px",
+                        "border": "1px solid #132f6117"
+                      },
+                      "children": [
+                        {
+                          "id": "n109",
+                          "name": "Share2",
+                          "component": "Share2",
+                          "componentPath": [
+                            "MarketDetail",
+                            "RDTabs",
+                            "ProductCard",
+                            "Share2"
+                          ],
+                          "sourceFile": "src/entities/product-card/ui/ProductCard.tsx:163",
+                          "tag": "svg",
+                          "kind": "component",
+                          "rect": {
+                            "x": 70,
+                            "y": 1509,
+                            "w": 13,
+                            "h": 13
+                          },
+                          "styles": {}
+                        }
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "id": "n120",
+                  "name": "ProductCard",
+                  "component": "ProductCard",
+                  "componentPath": [
+                    "RenderErrorBoundary",
+                    "MarketDetail",
+                    "RDTabs",
+                    "ProductCard"
+                  ],
+                  "sourceFile": "src/pages/market/market-detail/ui/MarketDetail.tsx:349",
+                  "tag": "article",
+                  "kind": "component",
+                  "classes": "rd-card rd-press flex h-full cursor-pointer flex-col overflow-hidden p-2",
+                  "rect": {
+                    "x": 200,
+                    "y": 1295,
+                    "w": 174,
+                    "h": 245
+                  },
+                  "styles": {
+                    "background": "#ffffff",
+                    "borderRadius": "20px",
+                    "padding": "8px",
+                    "border": "1px solid #132f6117"
+                  },
+                  "children": [
+                    {
+                      "id": "n115",
+                      "name": "div",
+                      "component": "ProductCard",
+                      "componentPath": [
+                        "RenderErrorBoundary",
+                        "MarketDetail",
+                        "RDTabs",
+                        "ProductCard"
+                      ],
+                      "sourceFile": "src/pages/market/market-detail/ui/MarketDetail.tsx:349",
+                      "tag": "div",
+                      "kind": "section",
+                      "classes": "relative aspect-[4/3] overflow-hidden rounded-[12px] bg-bg-subtle",
+                      "rect": {
+                        "x": 209,
+                        "y": 1304,
+                        "w": 156,
+                        "h": 117
+                      },
+                      "styles": {
+                        "background": "#f3ede4",
+                        "borderRadius": "12px"
+                      },
+                      "children": [
+                        {
+                          "id": "n112",
+                          "name": "img",
+                          "component": "ProductCard",
+                          "componentPath": [
+                            "RenderErrorBoundary",
+                            "MarketDetail",
+                            "RDTabs",
+                            "ProductCard"
+                          ],
+                          "sourceFile": "src/pages/market/market-detail/ui/MarketDetail.tsx:349",
+                          "tag": "img",
+                          "kind": "image",
+                          "classes": "h-full w-full object-cover",
+                          "rect": {
+                            "x": 209,
+                            "y": 1304,
+                            "w": 156,
+                            "h": 117
+                          },
+                          "styles": {}
+                        },
+                        {
+                          "id": "n113",
+                          "name": "Sovg'a",
+                          "component": "ProductCard",
+                          "componentPath": [
+                            "RenderErrorBoundary",
+                            "MarketDetail",
+                            "RDTabs",
+                            "ProductCard"
+                          ],
+                          "sourceFile": "src/pages/market/market-detail/ui/MarketDetail.tsx:349",
+                          "tag": "span",
+                          "kind": "text",
+                          "text": "Sovg'a",
+                          "classes": "absolute left-1.5 top-1.5 rounded-full bg-[#edf7f1] px-2 py-0.5 text-[10.5px]",
+                          "rect": {
+                            "x": 215,
+                            "y": 1310,
+                            "w": 52,
+                            "h": 20
+                          },
+                          "styles": {
+                            "fontFamily": "Inter",
+                            "fontSize": "11px",
+                            "fontWeight": "700",
+                            "lineHeight": "16px",
+                            "color": "#218653",
+                            "background": "#edf7f1",
+                            "borderRadius": "33554400px",
+                            "padding": "2px 8px"
+                          }
+                        },
+                        {
+                          "id": "n114",
+                          "name": "PDF",
+                          "component": "ProductCard",
+                          "componentPath": [
+                            "RenderErrorBoundary",
+                            "MarketDetail",
+                            "RDTabs",
+                            "ProductCard"
+                          ],
+                          "sourceFile": "src/pages/market/market-detail/ui/MarketDetail.tsx:349",
+                          "tag": "span",
+                          "kind": "text",
+                          "text": "PDF",
+                          "classes": "absolute bottom-1.5 left-1.5 rounded-md bg-white/90 px-1.5 py-0.5 text-[10px]",
+                          "rect": {
+                            "x": 215,
+                            "y": 1396,
+                            "w": 32,
+                            "h": 19
+                          },
+                          "styles": {
+                            "fontFamily": "Inter",
+                            "fontSize": "10px",
+                            "fontWeight": "600",
+                            "lineHeight": "15px",
+                            "color": "#132f61",
+                            "borderRadius": "14px",
+                            "padding": "2px 6px"
+                          }
+                        }
+                      ]
+                    },
+                    {
+                      "id": "n116",
+                      "name": "Uxlashdan oldingi 10 ta audio ertak",
+                      "component": "ProductCard",
+                      "componentPath": [
+                        "RenderErrorBoundary",
+                        "MarketDetail",
+                        "RDTabs",
+                        "ProductCard"
+                      ],
+                      "sourceFile": "src/pages/market/market-detail/ui/MarketDetail.tsx:349",
+                      "tag": "h3",
+                      "kind": "text",
+                      "text": "Uxlashdan oldingi 10 ta audio ertak",
+                      "classes": "line-clamp-2 min-h-[34px] text-[13px] font-semibold leading-[1.3] text-text break-words",
+                      "rect": {
+                        "x": 213,
+                        "y": 1429,
+                        "w": 148,
+                        "h": 34
+                      },
+                      "styles": {
+                        "fontFamily": "Inter",
+                        "fontSize": "13px",
+                        "fontWeight": "600",
+                        "lineHeight": "17px",
+                        "color": "#132f61"
+                      }
+                    },
+                    {
+                      "id": "n117",
+                      "name": "Sovg'a",
+                      "component": "ProductCard",
+                      "componentPath": [
+                        "RenderErrorBoundary",
+                        "MarketDetail",
+                        "RDTabs",
+                        "ProductCard"
+                      ],
+                      "sourceFile": "src/pages/market/market-detail/ui/MarketDetail.tsx:349",
+                      "tag": "span",
+                      "kind": "text",
+                      "text": "Sovg'a",
+                      "classes": "text-[13.5px] font-bold text-success",
+                      "rect": {
+                        "x": 213,
+                        "y": 1469,
+                        "w": 46,
+                        "h": 20
+                      },
+                      "styles": {
+                        "fontFamily": "Inter",
+                        "fontSize": "14px",
+                        "fontWeight": "700",
+                        "lineHeight": "20px",
+                        "color": "#218653"
+                      }
+                    },
+                    {
+                      "id": "n119",
+                      "name": "Button · Ulashish",
+                      "component": "ProductCard",
+                      "componentPath": [
+                        "RenderErrorBoundary",
+                        "MarketDetail",
+                        "RDTabs",
+                        "ProductCard"
+                      ],
+                      "sourceFile": "src/pages/market/market-detail/ui/MarketDetail.tsx:349",
+                      "tag": "button",
+                      "kind": "button",
+                      "text": "Ulashish",
+                      "classes": "rd-press mt-2.5 inline-flex h-8 w-full items-center justify-center gap-1",
+                      "rect": {
+                        "x": 213,
+                        "y": 1500,
+                        "w": 148,
+                        "h": 32
+                      },
+                      "styles": {
+                        "fontFamily": "Inter",
+                        "fontSize": "12px",
+                        "fontWeight": "600",
+                        "lineHeight": "16px",
+                        "color": "#132f61",
+                        "background": "#f8f4ee",
+                        "borderRadius": "10px",
+                        "gap": "4px",
+                        "border": "1px solid #132f6117"
+                      },
+                      "children": [
+                        {
+                          "id": "n118",
+                          "name": "Share2",
+                          "component": "Share2",
+                          "componentPath": [
+                            "MarketDetail",
+                            "RDTabs",
+                            "ProductCard",
+                            "Share2"
+                          ],
+                          "sourceFile": "src/entities/product-card/ui/ProductCard.tsx:163",
+                          "tag": "svg",
+                          "kind": "component",
+                          "rect": {
+                            "x": 254,
+                            "y": 1509,
+                            "w": 13,
+                            "h": 13
+                          },
+                          "styles": {}
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "n137",
+          "name": "OwnerDock",
+          "component": "OwnerDock",
+          "componentPath": [
+            "DataRoutes",
+            "RenderErrorBoundary",
+            "MarketDetail",
+            "OwnerDock"
+          ],
+          "sourceFile": "src/pages/market/market-detail/ui/MarketDetail.tsx:566",
+          "tag": "nav",
+          "kind": "component",
+          "classes": "rd-dock grid gap-1",
+          "rect": {
+            "x": 12,
+            "y": 1583,
+            "w": 366,
+            "h": 62
+          },
+          "styles": {
+            "background": "#ffffffe0",
+            "borderRadius": "22px",
+            "padding": "6px",
+            "gap": "4px",
+            "border": "1px solid #132f6117"
+          },
+          "children": [
+            {
+              "id": "n125",
+              "name": "button",
+              "component": "OwnerDock",
+              "componentPath": [
+                "DataRoutes",
+                "RenderErrorBoundary",
+                "MarketDetail",
+                "OwnerDock"
+              ],
+              "sourceFile": "src/pages/market/market-detail/ui/MarketDetail.tsx:566",
+              "tag": "button",
+              "kind": "button",
+              "classes": "rd-press relative flex h-12 min-w-0 flex-col items-center justify-center",
+              "rect": {
+                "x": 19,
+                "y": 1590,
+                "w": 85,
+                "h": 48
+              },
+              "styles": {
+                "fontFamily": "Inter",
+                "fontSize": "11px",
+                "fontWeight": "600",
+                "lineHeight": "16px",
+                "color": "#4e5f7e",
+                "borderRadius": "16px",
+                "gap": "2px"
+              },
+              "children": [
+                {
+                  "id": "n123",
+                  "name": "House",
+                  "component": "House",
+                  "componentPath": [
+                    "RenderErrorBoundary",
+                    "MarketDetail",
+                    "OwnerDock",
+                    "House"
+                  ],
+                  "sourceFile": "src/pages/market/market-detail/ui/MarketDetail.tsx:457",
+                  "tag": "svg",
+                  "kind": "component",
+                  "rect": {
+                    "x": 52,
+                    "y": 1598,
+                    "w": 19,
+                    "h": 19
+                  },
+                  "styles": {}
+                },
+                {
+                  "id": "n124",
+                  "name": "Asosiy",
+                  "component": "OwnerDock",
+                  "componentPath": [
+                    "DataRoutes",
+                    "RenderErrorBoundary",
+                    "MarketDetail",
+                    "OwnerDock"
+                  ],
+                  "sourceFile": "src/pages/market/market-detail/ui/MarketDetail.tsx:566",
+                  "tag": "span",
+                  "kind": "text",
+                  "text": "Asosiy",
+                  "classes": "max-w-full truncate px-0.5 leading-none",
+                  "rect": {
+                    "x": 42,
+                    "y": 1620,
+                    "w": 38,
+                    "h": 11
+                  },
+                  "styles": {
+                    "fontFamily": "Inter",
+                    "fontSize": "11px",
+                    "fontWeight": "600",
+                    "lineHeight": "11px",
+                    "color": "#4e5f7e",
+                    "padding": "0px 2px"
+                  }
+                }
+              ]
+            },
+            {
+              "id": "n129",
+              "name": "button",
+              "component": "OwnerDock",
+              "componentPath": [
+                "DataRoutes",
+                "RenderErrorBoundary",
+                "MarketDetail",
+                "OwnerDock"
+              ],
+              "sourceFile": "src/pages/market/market-detail/ui/MarketDetail.tsx:566",
+              "tag": "button",
+              "kind": "button",
+              "classes": "rd-press relative flex h-12 min-w-0 flex-col items-center justify-center",
+              "rect": {
+                "x": 108,
+                "y": 1590,
+                "w": 85,
+                "h": 48
+              },
+              "styles": {
+                "fontFamily": "Inter",
+                "fontSize": "11px",
+                "fontWeight": "600",
+                "lineHeight": "16px",
+                "color": "#4e5f7e",
+                "borderRadius": "16px",
+                "gap": "2px"
+              },
+              "children": [
+                {
+                  "id": "n126",
+                  "name": "ShoppingBag",
+                  "component": "ShoppingBag",
+                  "componentPath": [
+                    "RenderErrorBoundary",
+                    "MarketDetail",
+                    "OwnerDock",
+                    "ShoppingBag"
+                  ],
+                  "sourceFile": "src/pages/market/market-detail/ui/MarketDetail.tsx:465",
+                  "tag": "svg",
+                  "kind": "component",
+                  "rect": {
+                    "x": 141,
+                    "y": 1598,
+                    "w": 19,
+                    "h": 19
+                  },
+                  "styles": {}
+                },
+                {
+                  "id": "n127",
+                  "name": "2",
+                  "component": "OwnerDock",
+                  "componentPath": [
+                    "DataRoutes",
+                    "RenderErrorBoundary",
+                    "MarketDetail",
+                    "OwnerDock"
+                  ],
+                  "sourceFile": "src/pages/market/market-detail/ui/MarketDetail.tsx:566",
+                  "tag": "span",
+                  "kind": "text",
+                  "text": "2",
+                  "classes": "rd-number absolute -right-2.5 -top-1.5 min-w-[16px] rounded-full bg-accent px-1",
+                  "rect": {
+                    "x": 154,
+                    "y": 1592,
+                    "w": 16,
+                    "h": 16
+                  },
+                  "styles": {
+                    "fontFamily": "Inter",
+                    "fontSize": "10px",
+                    "fontWeight": "700",
+                    "lineHeight": "16px",
+                    "color": "#ffffff",
+                    "background": "#ee5128",
+                    "borderRadius": "33554400px",
+                    "padding": "0px 4px"
+                  }
+                },
+                {
+                  "id": "n128",
+                  "name": "Buyurtmalar",
+                  "component": "OwnerDock",
+                  "componentPath": [
+                    "DataRoutes",
+                    "RenderErrorBoundary",
+                    "MarketDetail",
+                    "OwnerDock"
+                  ],
+                  "sourceFile": "src/pages/market/market-detail/ui/MarketDetail.tsx:566",
+                  "tag": "span",
+                  "kind": "text",
+                  "text": "Buyurtmalar",
+                  "classes": "max-w-full truncate px-0.5 leading-none",
+                  "rect": {
+                    "x": 117,
+                    "y": 1620,
+                    "w": 66,
+                    "h": 11
+                  },
+                  "styles": {
+                    "fontFamily": "Inter",
+                    "fontSize": "11px",
+                    "fontWeight": "600",
+                    "lineHeight": "11px",
+                    "color": "#4e5f7e",
+                    "padding": "0px 2px"
+                  }
+                }
+              ]
+            },
+            {
+              "id": "n132",
+              "name": "button",
+              "component": "OwnerDock",
+              "componentPath": [
+                "DataRoutes",
+                "RenderErrorBoundary",
+                "MarketDetail",
+                "OwnerDock"
+              ],
+              "sourceFile": "src/pages/market/market-detail/ui/MarketDetail.tsx:566",
+              "tag": "button",
+              "kind": "button",
+              "classes": "rd-press relative flex h-12 min-w-0 flex-col items-center justify-center",
+              "rect": {
+                "x": 197,
+                "y": 1590,
+                "w": 85,
+                "h": 48
+              },
+              "styles": {
+                "fontFamily": "Inter",
+                "fontSize": "11px",
+                "fontWeight": "600",
+                "lineHeight": "16px",
+                "color": "#ffffff",
+                "background": "#132f61",
+                "borderRadius": "16px",
+                "gap": "2px"
+              },
+              "children": [
+                {
+                  "id": "n130",
+                  "name": "Package",
+                  "component": "Package",
+                  "componentPath": [
+                    "RenderErrorBoundary",
+                    "MarketDetail",
+                    "OwnerDock",
+                    "Package"
+                  ],
+                  "sourceFile": "src/pages/market/market-detail/ui/MarketDetail.tsx:474",
+                  "tag": "svg",
+                  "kind": "component",
+                  "rect": {
+                    "x": 230,
+                    "y": 1598,
+                    "w": 19,
+                    "h": 19
+                  },
+                  "styles": {}
+                },
+                {
+                  "id": "n131",
+                  "name": "Mahsulotlar",
+                  "component": "OwnerDock",
+                  "componentPath": [
+                    "DataRoutes",
+                    "RenderErrorBoundary",
+                    "MarketDetail",
+                    "OwnerDock"
+                  ],
+                  "sourceFile": "src/pages/market/market-detail/ui/MarketDetail.tsx:566",
+                  "tag": "span",
+                  "kind": "text",
+                  "text": "Mahsulotlar",
+                  "classes": "max-w-full truncate px-0.5 leading-none",
+                  "rect": {
+                    "x": 207,
+                    "y": 1620,
+                    "w": 64,
+                    "h": 11
+                  },
+                  "styles": {
+                    "fontFamily": "Inter",
+                    "fontSize": "11px",
+                    "fontWeight": "600",
+                    "lineHeight": "11px",
+                    "color": "#ffffff",
+                    "padding": "0px 2px"
+                  }
+                }
+              ]
+            },
+            {
+              "id": "n136",
+              "name": "button",
+              "component": "OwnerDock",
+              "componentPath": [
+                "DataRoutes",
+                "RenderErrorBoundary",
+                "MarketDetail",
+                "OwnerDock"
+              ],
+              "sourceFile": "src/pages/market/market-detail/ui/MarketDetail.tsx:566",
+              "tag": "button",
+              "kind": "button",
+              "classes": "rd-press relative flex h-12 min-w-0 flex-col items-center justify-center",
+              "rect": {
+                "x": 286,
+                "y": 1590,
+                "w": 85,
+                "h": 48
+              },
+              "styles": {
+                "fontFamily": "Inter",
+                "fontSize": "11px",
+                "fontWeight": "600",
+                "lineHeight": "16px",
+                "color": "#4e5f7e",
+                "borderRadius": "16px",
+                "gap": "2px"
+              },
+              "children": [
+                {
+                  "id": "n133",
+                  "name": "Settings",
+                  "component": "Settings",
+                  "componentPath": [
+                    "RenderErrorBoundary",
+                    "MarketDetail",
+                    "OwnerDock",
+                    "Settings"
+                  ],
+                  "sourceFile": "src/pages/market/market-detail/ui/MarketDetail.tsx:481",
+                  "tag": "svg",
+                  "kind": "component",
+                  "rect": {
+                    "x": 319,
+                    "y": 1598,
+                    "w": 19,
+                    "h": 19
+                  },
+                  "styles": {}
+                },
+                {
+                  "id": "n134",
+                  "name": "span",
+                  "component": "OwnerDock",
+                  "componentPath": [
+                    "DataRoutes",
+                    "RenderErrorBoundary",
+                    "MarketDetail",
+                    "OwnerDock"
+                  ],
+                  "sourceFile": "src/pages/market/market-detail/ui/MarketDetail.tsx:566",
+                  "tag": "span",
+                  "kind": "section",
+                  "classes": "absolute -right-1 -top-0.5 h-2 w-2 rounded-full bg-accent ring-2",
+                  "rect": {
+                    "x": 334,
+                    "y": 1596,
+                    "w": 8,
+                    "h": 8
+                  },
+                  "styles": {
+                    "background": "#ee5128",
+                    "borderRadius": "33554400px"
+                  }
+                },
+                {
+                  "id": "n135",
+                  "name": "Sozlamalar",
+                  "component": "OwnerDock",
+                  "componentPath": [
+                    "DataRoutes",
+                    "RenderErrorBoundary",
+                    "MarketDetail",
+                    "OwnerDock"
+                  ],
+                  "sourceFile": "src/pages/market/market-detail/ui/MarketDetail.tsx:566",
+                  "tag": "span",
+                  "kind": "text",
+                  "text": "Sozlamalar",
+                  "classes": "max-w-full truncate px-0.5 leading-none",
+                  "rect": {
+                    "x": 298,
+                    "y": 1620,
+                    "w": 60,
+                    "h": 11
+                  },
+                  "styles": {
+                    "fontFamily": "Inter",
+                    "fontSize": "11px",
+                    "fontWeight": "600",
+                    "lineHeight": "11px",
+                    "color": "#4e5f7e",
+                    "padding": "0px 2px"
+                  }
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

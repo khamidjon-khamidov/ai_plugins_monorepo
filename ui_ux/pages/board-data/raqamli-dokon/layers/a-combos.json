@@ -1,0 +1,1617 @@
+{
+  "version": 1,
+  "screenId": "a-combos",
+  "width": 390,
+  "height": 844,
+  "capturedAt": "2026-12-24 20:12",
+  "nodeCount": 57,
+  "nodes": [
+    {
+      "id": "n57",
+      "name": "RenderErrorBoundary",
+      "component": "RenderErrorBoundary",
+      "componentPath": [
+        "DataRoutes",
+        "RenderErrorBoundary"
+      ],
+      "sourceFile": "src/app/App.tsx:8",
+      "tag": "div",
+      "kind": "component",
+      "classes": "min-h-screen",
+      "rect": {
+        "x": 0,
+        "y": 0,
+        "w": 390,
+        "h": 844
+      },
+      "styles": {},
+      "children": [
+        {
+          "id": "n41",
+          "name": "MarketDetail",
+          "component": "MarketDetail",
+          "componentPath": [
+            "DataRoutes",
+            "RenderErrorBoundary",
+            "MarketDetail"
+          ],
+          "sourceFile": "src/shared/layouts/base-layout/BaseLayout.tsx:65",
+          "tag": "div",
+          "kind": "component",
+          "classes": "rd-container-x min-h-screen pb-28",
+          "rect": {
+            "x": 0,
+            "y": 0,
+            "w": 390,
+            "h": 844
+          },
+          "styles": {
+            "padding": "16px 16px 112px 16px"
+          },
+          "children": [
+            {
+              "id": "n5",
+              "name": "Header",
+              "component": "MarketDetail",
+              "componentPath": [
+                "DataRoutes",
+                "RenderErrorBoundary",
+                "MarketDetail"
+              ],
+              "sourceFile": "src/shared/layouts/base-layout/BaseLayout.tsx:65",
+              "tag": "header",
+              "kind": "section",
+              "classes": "mb-3.5 flex items-center justify-between gap-2",
+              "rect": {
+                "x": 16,
+                "y": 16,
+                "w": 358,
+                "h": 49
+              },
+              "styles": {
+                "gap": "8px"
+              },
+              "children": [
+                {
+                  "id": "n1",
+                  "name": "Mahsulotlar",
+                  "component": "MarketDetail",
+                  "componentPath": [
+                    "DataRoutes",
+                    "RenderErrorBoundary",
+                    "MarketDetail"
+                  ],
+                  "sourceFile": "src/shared/layouts/base-layout/BaseLayout.tsx:65",
+                  "tag": "h1",
+                  "kind": "text",
+                  "text": "Mahsulotlar",
+                  "classes": "text-[22px] font-bold tracking-[-0.025em] text-text",
+                  "rect": {
+                    "x": 16,
+                    "y": 16,
+                    "w": 226,
+                    "h": 33
+                  },
+                  "styles": {
+                    "fontFamily": "Inter",
+                    "fontSize": "22px",
+                    "fontWeight": "700",
+                    "lineHeight": "33px",
+                    "color": "#132f61"
+                  }
+                },
+                {
+                  "id": "n2",
+                  "name": "10 ta sotuvda · 4 ta katalog · 2 ta kombo",
+                  "component": "MarketDetail",
+                  "componentPath": [
+                    "DataRoutes",
+                    "RenderErrorBoundary",
+                    "MarketDetail"
+                  ],
+                  "sourceFile": "src/shared/layouts/base-layout/BaseLayout.tsx:65",
+                  "tag": "p",
+                  "kind": "text",
+                  "text": "10 ta sotuvda · 4 ta katalog · 2 ta kombo",
+                  "classes": "text-xs text-text-tertiary",
+                  "rect": {
+                    "x": 16,
+                    "y": 49,
+                    "w": 226,
+                    "h": 16
+                  },
+                  "styles": {
+                    "fontFamily": "Inter",
+                    "fontSize": "12px",
+                    "fontWeight": "400",
+                    "lineHeight": "16px",
+                    "color": "#64748b"
+                  }
+                },
+                {
+                  "id": "n4",
+                  "name": "Button · Qo'shish",
+                  "component": "MarketDetail",
+                  "componentPath": [
+                    "DataRoutes",
+                    "RenderErrorBoundary",
+                    "MarketDetail"
+                  ],
+                  "sourceFile": "src/shared/layouts/base-layout/BaseLayout.tsx:65",
+                  "tag": "button",
+                  "kind": "button",
+                  "text": "Qo'shish",
+                  "classes": "rd-cta rd-press inline-flex h-9 shrink-0 items-center gap-1 rounded-full",
+                  "rect": {
+                    "x": 275,
+                    "y": 23,
+                    "w": 99,
+                    "h": 36
+                  },
+                  "styles": {
+                    "fontFamily": "Inter",
+                    "fontSize": "13px",
+                    "fontWeight": "600",
+                    "lineHeight": "19px",
+                    "color": "#ffffff",
+                    "borderRadius": "33554400px",
+                    "padding": "0px 14px",
+                    "gap": "4px"
+                  },
+                  "children": [
+                    {
+                      "id": "n3",
+                      "name": "Plus",
+                      "component": "Plus",
+                      "componentPath": [
+                        "DataRoutes",
+                        "RenderErrorBoundary",
+                        "MarketDetail",
+                        "Plus"
+                      ],
+                      "sourceFile": "src/pages/market/market-detail/ui/MarketDetail.tsx:514",
+                      "tag": "svg",
+                      "kind": "component",
+                      "rect": {
+                        "x": 289,
+                        "y": 33,
+                        "w": 15,
+                        "h": 15
+                      },
+                      "styles": {}
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "n40",
+              "name": "RDTabs",
+              "component": "RDTabs",
+              "componentPath": [
+                "DataRoutes",
+                "RenderErrorBoundary",
+                "MarketDetail",
+                "RDTabs"
+              ],
+              "sourceFile": "src/pages/market/market-detail/ui/MarketDetail.tsx:528",
+              "tag": "div",
+              "kind": "component",
+              "rect": {
+                "x": 16,
+                "y": 79,
+                "w": 358,
+                "h": 278
+              },
+              "styles": {},
+              "children": [
+                {
+                  "id": "n7",
+                  "name": "Button · Sotuvda",
+                  "component": "RDTabs",
+                  "componentPath": [
+                    "DataRoutes",
+                    "RenderErrorBoundary",
+                    "MarketDetail",
+                    "RDTabs"
+                  ],
+                  "sourceFile": "src/pages/market/market-detail/ui/MarketDetail.tsx:528",
+                  "tag": "button",
+                  "kind": "button",
+                  "text": "Sotuvda",
+                  "classes": "rd-press flex h-9 shrink-0 items-center gap-1.5 rounded-full px-4",
+                  "rect": {
+                    "x": 16,
+                    "y": 81,
+                    "w": 111,
+                    "h": 36
+                  },
+                  "styles": {
+                    "fontFamily": "Inter",
+                    "fontSize": "14px",
+                    "fontWeight": "600",
+                    "lineHeight": "20px",
+                    "color": "#4e5f7e",
+                    "background": "#ffffff",
+                    "borderRadius": "33554400px",
+                    "padding": "0px 16px",
+                    "gap": "6px",
+                    "border": "1px solid #132f6117"
+                  },
+                  "children": [
+                    {
+                      "id": "n6",
+                      "name": "10",
+                      "component": "RDTabs",
+                      "componentPath": [
+                        "DataRoutes",
+                        "RenderErrorBoundary",
+                        "MarketDetail",
+                        "RDTabs"
+                      ],
+                      "sourceFile": "src/pages/market/market-detail/ui/MarketDetail.tsx:528",
+                      "tag": "span",
+                      "kind": "text",
+                      "text": "10",
+                      "classes": "rd-number text-xs text-text-tertiary",
+                      "rect": {
+                        "x": 95,
+                        "y": 91,
+                        "w": 16,
+                        "h": 16
+                      },
+                      "styles": {
+                        "fontFamily": "Inter",
+                        "fontSize": "12px",
+                        "fontWeight": "600",
+                        "lineHeight": "16px",
+                        "color": "#64748b"
+                      }
+                    }
+                  ]
+                },
+                {
+                  "id": "n9",
+                  "name": "Button · Kataloglar",
+                  "component": "RDTabs",
+                  "componentPath": [
+                    "DataRoutes",
+                    "RenderErrorBoundary",
+                    "MarketDetail",
+                    "RDTabs"
+                  ],
+                  "sourceFile": "src/pages/market/market-detail/ui/MarketDetail.tsx:528",
+                  "tag": "button",
+                  "kind": "button",
+                  "text": "Kataloglar",
+                  "classes": "rd-press flex h-9 shrink-0 items-center gap-1.5 rounded-full px-4",
+                  "rect": {
+                    "x": 135,
+                    "y": 81,
+                    "w": 117,
+                    "h": 36
+                  },
+                  "styles": {
+                    "fontFamily": "Inter",
+                    "fontSize": "14px",
+                    "fontWeight": "600",
+                    "lineHeight": "20px",
+                    "color": "#4e5f7e",
+                    "background": "#ffffff",
+                    "borderRadius": "33554400px",
+                    "padding": "0px 16px",
+                    "gap": "6px",
+                    "border": "1px solid #132f6117"
+                  },
+                  "children": [
+                    {
+                      "id": "n8",
+                      "name": "4",
+                      "component": "RDTabs",
+                      "componentPath": [
+                        "DataRoutes",
+                        "RenderErrorBoundary",
+                        "MarketDetail",
+                        "RDTabs"
+                      ],
+                      "sourceFile": "src/pages/market/market-detail/ui/MarketDetail.tsx:528",
+                      "tag": "span",
+                      "kind": "text",
+                      "text": "4",
+                      "classes": "rd-number text-xs text-text-tertiary",
+                      "rect": {
+                        "x": 228,
+                        "y": 91,
+                        "w": 8,
+                        "h": 16
+                      },
+                      "styles": {
+                        "fontFamily": "Inter",
+                        "fontSize": "12px",
+                        "fontWeight": "600",
+                        "lineHeight": "16px",
+                        "color": "#64748b"
+                      }
+                    }
+                  ]
+                },
+                {
+                  "id": "n11",
+                  "name": "Button · Kombolar",
+                  "component": "RDTabs",
+                  "componentPath": [
+                    "DataRoutes",
+                    "RenderErrorBoundary",
+                    "MarketDetail",
+                    "RDTabs"
+                  ],
+                  "sourceFile": "src/pages/market/market-detail/ui/MarketDetail.tsx:528",
+                  "tag": "button",
+                  "kind": "button",
+                  "text": "Kombolar",
+                  "classes": "rd-press flex h-9 shrink-0 items-center gap-1.5 rounded-full px-4",
+                  "rect": {
+                    "x": 260,
+                    "y": 81,
+                    "w": 111,
+                    "h": 36
+                  },
+                  "styles": {
+                    "fontFamily": "Inter",
+                    "fontSize": "14px",
+                    "fontWeight": "600",
+                    "lineHeight": "20px",
+                    "color": "#ffffff",
+                    "background": "#132f61",
+                    "borderRadius": "33554400px",
+                    "padding": "0px 16px",
+                    "gap": "6px"
+                  },
+                  "children": [
+                    {
+                      "id": "n10",
+                      "name": "2",
+                      "component": "RDTabs",
+                      "componentPath": [
+                        "DataRoutes",
+                        "RenderErrorBoundary",
+                        "MarketDetail",
+                        "RDTabs"
+                      ],
+                      "sourceFile": "src/pages/market/market-detail/ui/MarketDetail.tsx:528",
+                      "tag": "span",
+                      "kind": "text",
+                      "text": "2",
+                      "classes": "rd-number text-xs text-white/70",
+                      "rect": {
+                        "x": 347,
+                        "y": 91,
+                        "w": 8,
+                        "h": 16
+                      },
+                      "styles": {
+                        "fontFamily": "Inter",
+                        "fontSize": "12px",
+                        "fontWeight": "600",
+                        "lineHeight": "16px"
+                      }
+                    }
+                  ]
+                },
+                {
+                  "id": "n13",
+                  "name": "Button · Arxiv",
+                  "component": "RDTabs",
+                  "componentPath": [
+                    "DataRoutes",
+                    "RenderErrorBoundary",
+                    "MarketDetail",
+                    "RDTabs"
+                  ],
+                  "sourceFile": "src/pages/market/market-detail/ui/MarketDetail.tsx:528",
+                  "tag": "button",
+                  "kind": "button",
+                  "text": "Arxiv",
+                  "classes": "rd-press flex h-9 shrink-0 items-center gap-1.5 rounded-full px-4",
+                  "rect": {
+                    "x": 379,
+                    "y": 81,
+                    "w": 84,
+                    "h": 36
+                  },
+                  "styles": {
+                    "fontFamily": "Inter",
+                    "fontSize": "14px",
+                    "fontWeight": "600",
+                    "lineHeight": "20px",
+                    "color": "#4e5f7e",
+                    "background": "#ffffff",
+                    "borderRadius": "33554400px",
+                    "padding": "0px 16px",
+                    "gap": "6px",
+                    "border": "1px solid #132f6117"
+                  },
+                  "children": [
+                    {
+                      "id": "n12",
+                      "name": "1",
+                      "component": "RDTabs",
+                      "componentPath": [
+                        "DataRoutes",
+                        "RenderErrorBoundary",
+                        "MarketDetail",
+                        "RDTabs"
+                      ],
+                      "sourceFile": "src/pages/market/market-detail/ui/MarketDetail.tsx:528",
+                      "tag": "span",
+                      "kind": "text",
+                      "text": "1",
+                      "classes": "rd-number text-xs text-text-tertiary",
+                      "rect": {
+                        "x": 438,
+                        "y": 91,
+                        "w": 8,
+                        "h": 16
+                      },
+                      "styles": {
+                        "fontFamily": "Inter",
+                        "fontSize": "12px",
+                        "fontWeight": "600",
+                        "lineHeight": "16px",
+                        "color": "#64748b"
+                      }
+                    }
+                  ]
+                },
+                {
+                  "id": "n39",
+                  "name": "CombosView",
+                  "component": "CombosView",
+                  "componentPath": [
+                    "RenderErrorBoundary",
+                    "MarketDetail",
+                    "RDTabs",
+                    "CombosView"
+                  ],
+                  "sourceFile": "src/pages/market/market-detail/ui/MarketDetail.tsx:420",
+                  "tag": "div",
+                  "kind": "component",
+                  "classes": "my-5 flex flex-col gap-2.5",
+                  "rect": {
+                    "x": 16,
+                    "y": 141,
+                    "w": 358,
+                    "h": 216
+                  },
+                  "styles": {
+                    "gap": "10px"
+                  },
+                  "children": [
+                    {
+                      "id": "n25",
+                      "name": "ComboCard",
+                      "component": "ComboCard",
+                      "componentPath": [
+                        "MarketDetail",
+                        "RDTabs",
+                        "CombosView",
+                        "ComboCard"
+                      ],
+                      "sourceFile": "src/widgets/combos-view/ui/CombosView.tsx:62",
+                      "tag": "div",
+                      "kind": "component",
+                      "classes": "flex w-full items-center gap-3 rounded-2xl border border-border bg-surface",
+                      "rect": {
+                        "x": 16,
+                        "y": 141,
+                        "w": 358,
+                        "h": 95
+                      },
+                      "styles": {
+                        "background": "#ffffff",
+                        "borderRadius": "16px",
+                        "padding": "12px",
+                        "gap": "12px",
+                        "border": "1px solid #132f6117"
+                      },
+                      "children": [
+                        {
+                          "id": "n16",
+                          "name": "ComboThumbs",
+                          "component": "ComboThumbs",
+                          "componentPath": [
+                            "RDTabs",
+                            "CombosView",
+                            "ComboCard",
+                            "ComboThumbs"
+                          ],
+                          "sourceFile": "src/entities/combo-card/ui/ComboCard.tsx:42",
+                          "tag": "div",
+                          "kind": "component",
+                          "classes": "relative shrink-0",
+                          "rect": {
+                            "x": 29,
+                            "y": 165,
+                            "w": 68,
+                            "h": 48
+                          },
+                          "styles": {},
+                          "children": [
+                            {
+                              "id": "n14",
+                              "name": "img",
+                              "component": "ComboThumbs",
+                              "componentPath": [
+                                "RDTabs",
+                                "CombosView",
+                                "ComboCard",
+                                "ComboThumbs"
+                              ],
+                              "sourceFile": "src/entities/combo-card/ui/ComboCard.tsx:42",
+                              "tag": "img",
+                              "kind": "image",
+                              "classes": "absolute top-0 rounded-xl object-cover border-2 border-surface bg-bg-subtle",
+                              "rect": {
+                                "x": 29,
+                                "y": 165,
+                                "w": 48,
+                                "h": 48
+                              },
+                              "styles": {
+                                "background": "#f3ede4",
+                                "borderRadius": "24px",
+                                "border": "2px solid #ffffff"
+                              }
+                            },
+                            {
+                              "id": "n15",
+                              "name": "img",
+                              "component": "ComboThumbs",
+                              "componentPath": [
+                                "RDTabs",
+                                "CombosView",
+                                "ComboCard",
+                                "ComboThumbs"
+                              ],
+                              "sourceFile": "src/entities/combo-card/ui/ComboCard.tsx:42",
+                              "tag": "img",
+                              "kind": "image",
+                              "classes": "absolute top-0 rounded-xl object-cover border-2 border-surface bg-bg-subtle shadow-sm",
+                              "rect": {
+                                "x": 49,
+                                "y": 165,
+                                "w": 48,
+                                "h": 48
+                              },
+                              "styles": {
+                                "background": "#f3ede4",
+                                "borderRadius": "24px",
+                                "border": "2px solid #ffffff"
+                              }
+                            }
+                          ]
+                        },
+                        {
+                          "id": "n17",
+                          "name": "Ota-ona to'plami",
+                          "component": "ComboCard",
+                          "componentPath": [
+                            "MarketDetail",
+                            "RDTabs",
+                            "CombosView",
+                            "ComboCard"
+                          ],
+                          "sourceFile": "src/widgets/combos-view/ui/CombosView.tsx:62",
+                          "tag": "p",
+                          "kind": "text",
+                          "text": "Ota-ona to'plami",
+                          "classes": "truncate text-[15px] font-semibold leading-snug text-text",
+                          "rect": {
+                            "x": 109,
+                            "y": 154,
+                            "w": 208,
+                            "h": 21
+                          },
+                          "styles": {
+                            "fontFamily": "Inter",
+                            "fontSize": "15px",
+                            "fontWeight": "600",
+                            "lineHeight": "21px",
+                            "color": "#132f61"
+                          }
+                        },
+                        {
+                          "id": "n18",
+                          "name": "250 ming so'm",
+                          "component": "ComboCard",
+                          "componentPath": [
+                            "MarketDetail",
+                            "RDTabs",
+                            "CombosView",
+                            "ComboCard"
+                          ],
+                          "sourceFile": "src/widgets/combos-view/ui/CombosView.tsx:62",
+                          "tag": "span",
+                          "kind": "text",
+                          "text": "250 ming so'm",
+                          "classes": "text-sm font-semibold text-text",
+                          "rect": {
+                            "x": 109,
+                            "y": 179,
+                            "w": 101,
+                            "h": 20
+                          },
+                          "styles": {
+                            "fontFamily": "Inter",
+                            "fontSize": "14px",
+                            "fontWeight": "600",
+                            "lineHeight": "20px",
+                            "color": "#132f61"
+                          }
+                        },
+                        {
+                          "id": "n19",
+                          "name": "295 ming",
+                          "component": "ComboCard",
+                          "componentPath": [
+                            "MarketDetail",
+                            "RDTabs",
+                            "CombosView",
+                            "ComboCard"
+                          ],
+                          "sourceFile": "src/widgets/combos-view/ui/CombosView.tsx:62",
+                          "tag": "span",
+                          "kind": "text",
+                          "text": "295 ming",
+                          "classes": "text-xs text-text-secondary line-through",
+                          "rect": {
+                            "x": 217,
+                            "y": 182,
+                            "w": 54,
+                            "h": 16
+                          },
+                          "styles": {
+                            "fontFamily": "Inter",
+                            "fontSize": "12px",
+                            "fontWeight": "400",
+                            "lineHeight": "16px",
+                            "color": "#4e5f7e"
+                          }
+                        },
+                        {
+                          "id": "n20",
+                          "name": "−15%",
+                          "component": "ComboCard",
+                          "componentPath": [
+                            "MarketDetail",
+                            "RDTabs",
+                            "CombosView",
+                            "ComboCard"
+                          ],
+                          "sourceFile": "src/widgets/combos-view/ui/CombosView.tsx:62",
+                          "tag": "span",
+                          "kind": "text",
+                          "text": "−15%",
+                          "classes": "text-xs font-semibold text-danger",
+                          "rect": {
+                            "x": 277,
+                            "y": 182,
+                            "w": 35,
+                            "h": 16
+                          },
+                          "styles": {
+                            "fontFamily": "Inter",
+                            "fontSize": "12px",
+                            "fontWeight": "600",
+                            "lineHeight": "16px",
+                            "color": "#d4373c"
+                          }
+                        },
+                        {
+                          "id": "n21",
+                          "name": "Faol",
+                          "component": "ComboCard",
+                          "componentPath": [
+                            "MarketDetail",
+                            "RDTabs",
+                            "CombosView",
+                            "ComboCard"
+                          ],
+                          "sourceFile": "src/widgets/combos-view/ui/CombosView.tsx:62",
+                          "tag": "span",
+                          "kind": "text",
+                          "text": "Faol",
+                          "classes": "rounded-full px-2 py-0.5 text-[11px] font-semibold bg-success/10 text-success",
+                          "rect": {
+                            "x": 109,
+                            "y": 203,
+                            "w": 38,
+                            "h": 21
+                          },
+                          "styles": {
+                            "fontFamily": "Inter",
+                            "fontSize": "11px",
+                            "fontWeight": "600",
+                            "lineHeight": "17px",
+                            "color": "#218653",
+                            "borderRadius": "33554400px",
+                            "padding": "2px 8px"
+                          }
+                        },
+                        {
+                          "id": "n22",
+                          "name": "2 ta mahsulot · 2 kun qoldi",
+                          "component": "ComboCard",
+                          "componentPath": [
+                            "MarketDetail",
+                            "RDTabs",
+                            "CombosView",
+                            "ComboCard"
+                          ],
+                          "sourceFile": "src/widgets/combos-view/ui/CombosView.tsx:62",
+                          "tag": "span",
+                          "kind": "text",
+                          "text": "2 ta mahsulot · 2 kun qoldi",
+                          "classes": "text-[11px] text-text-secondary",
+                          "rect": {
+                            "x": 153,
+                            "y": 205,
+                            "w": 137,
+                            "h": 17
+                          },
+                          "styles": {
+                            "fontFamily": "Inter",
+                            "fontSize": "11px",
+                            "fontWeight": "400",
+                            "lineHeight": "17px",
+                            "color": "#4e5f7e"
+                          }
+                        },
+                        {
+                          "id": "n24",
+                          "name": "button",
+                          "component": "ComboCard",
+                          "componentPath": [
+                            "MarketDetail",
+                            "RDTabs",
+                            "CombosView",
+                            "ComboCard"
+                          ],
+                          "sourceFile": "src/widgets/combos-view/ui/CombosView.tsx:62",
+                          "tag": "button",
+                          "kind": "button",
+                          "classes": "tgui-b5d680db78c4cc2e tgui-34eb6f8b96874d40 tgui-dda0e80fdf796ba5 tgui-93cba8aff2e72079",
+                          "rect": {
+                            "x": 329,
+                            "y": 173,
+                            "w": 32,
+                            "h": 32
+                          },
+                          "styles": {
+                            "fontFamily": "Inter",
+                            "fontSize": "16px",
+                            "fontWeight": "400",
+                            "lineHeight": "24px",
+                            "color": "#ee5128",
+                            "background": "#f8f4ee",
+                            "borderRadius": "12px",
+                            "padding": "8px"
+                          },
+                          "children": [
+                            {
+                              "id": "n23",
+                              "name": "SvgShareIcon",
+                              "component": "SvgShareIcon",
+                              "componentPath": [
+                                "RDTabs",
+                                "CombosView",
+                                "ComboCard",
+                                "SvgShareIcon"
+                              ],
+                              "sourceFile": "src/entities/combo-card/ui/ComboCard.tsx:84",
+                              "tag": "svg",
+                              "kind": "component",
+                              "rect": {
+                                "x": 337,
+                                "y": 181,
+                                "w": 16,
+                                "h": 16
+                              },
+                              "styles": {}
+                            }
+                          ]
+                        }
+                      ]
+                    },
+                    {
+                      "id": "n38",
+                      "name": "ComboCard",
+                      "component": "ComboCard",
+                      "componentPath": [
+                        "MarketDetail",
+                        "RDTabs",
+                        "CombosView",
+                        "ComboCard"
+                      ],
+                      "sourceFile": "src/widgets/combos-view/ui/CombosView.tsx:62",
+                      "tag": "div",
+                      "kind": "component",
+                      "classes": "flex w-full items-center gap-3 rounded-2xl border border-border bg-surface",
+                      "rect": {
+                        "x": 16,
+                        "y": 246,
+                        "w": 358,
+                        "h": 111
+                      },
+                      "styles": {
+                        "background": "#ffffff",
+                        "borderRadius": "16px",
+                        "padding": "12px",
+                        "gap": "12px",
+                        "border": "1px solid #132f6117"
+                      },
+                      "children": [
+                        {
+                          "id": "n29",
+                          "name": "ComboThumbs",
+                          "component": "ComboThumbs",
+                          "componentPath": [
+                            "RDTabs",
+                            "CombosView",
+                            "ComboCard",
+                            "ComboThumbs"
+                          ],
+                          "sourceFile": "src/entities/combo-card/ui/ComboCard.tsx:42",
+                          "tag": "div",
+                          "kind": "component",
+                          "classes": "relative shrink-0",
+                          "rect": {
+                            "x": 29,
+                            "y": 278,
+                            "w": 88,
+                            "h": 48
+                          },
+                          "styles": {},
+                          "children": [
+                            {
+                              "id": "n26",
+                              "name": "img",
+                              "component": "ComboThumbs",
+                              "componentPath": [
+                                "RDTabs",
+                                "CombosView",
+                                "ComboCard",
+                                "ComboThumbs"
+                              ],
+                              "sourceFile": "src/entities/combo-card/ui/ComboCard.tsx:42",
+                              "tag": "img",
+                              "kind": "image",
+                              "classes": "absolute top-0 rounded-xl object-cover border-2 border-surface bg-bg-subtle",
+                              "rect": {
+                                "x": 29,
+                                "y": 278,
+                                "w": 48,
+                                "h": 48
+                              },
+                              "styles": {
+                                "background": "#f3ede4",
+                                "borderRadius": "24px",
+                                "border": "2px solid #ffffff"
+                              }
+                            },
+                            {
+                              "id": "n27",
+                              "name": "img",
+                              "component": "ComboThumbs",
+                              "componentPath": [
+                                "RDTabs",
+                                "CombosView",
+                                "ComboCard",
+                                "ComboThumbs"
+                              ],
+                              "sourceFile": "src/entities/combo-card/ui/ComboCard.tsx:42",
+                              "tag": "img",
+                              "kind": "image",
+                              "classes": "absolute top-0 rounded-xl object-cover border-2 border-surface bg-bg-subtle shadow-sm",
+                              "rect": {
+                                "x": 49,
+                                "y": 278,
+                                "w": 48,
+                                "h": 48
+                              },
+                              "styles": {
+                                "background": "#f3ede4",
+                                "borderRadius": "24px",
+                                "border": "2px solid #ffffff"
+                              }
+                            },
+                            {
+                              "id": "n28",
+                              "name": "img",
+                              "component": "ComboThumbs",
+                              "componentPath": [
+                                "RDTabs",
+                                "CombosView",
+                                "ComboCard",
+                                "ComboThumbs"
+                              ],
+                              "sourceFile": "src/entities/combo-card/ui/ComboCard.tsx:42",
+                              "tag": "img",
+                              "kind": "image",
+                              "classes": "absolute top-0 rounded-xl object-cover border-2 border-surface bg-bg-subtle shadow-sm",
+                              "rect": {
+                                "x": 69,
+                                "y": 278,
+                                "w": 48,
+                                "h": 48
+                              },
+                              "styles": {
+                                "background": "#f3ede4",
+                                "borderRadius": "24px",
+                                "border": "2px solid #ffffff"
+                              }
+                            }
+                          ]
+                        },
+                        {
+                          "id": "n30",
+                          "name": "Kitobxon bola to'plami",
+                          "component": "ComboCard",
+                          "componentPath": [
+                            "MarketDetail",
+                            "RDTabs",
+                            "CombosView",
+                            "ComboCard"
+                          ],
+                          "sourceFile": "src/widgets/combos-view/ui/CombosView.tsx:62",
+                          "tag": "p",
+                          "kind": "text",
+                          "text": "Kitobxon bola to'plami",
+                          "classes": "truncate text-[15px] font-semibold leading-snug text-text",
+                          "rect": {
+                            "x": 129,
+                            "y": 259,
+                            "w": 188,
+                            "h": 21
+                          },
+                          "styles": {
+                            "fontFamily": "Inter",
+                            "fontSize": "15px",
+                            "fontWeight": "600",
+                            "lineHeight": "21px",
+                            "color": "#132f61"
+                          }
+                        },
+                        {
+                          "id": "n31",
+                          "name": "340 ming so'm",
+                          "component": "ComboCard",
+                          "componentPath": [
+                            "MarketDetail",
+                            "RDTabs",
+                            "CombosView",
+                            "ComboCard"
+                          ],
+                          "sourceFile": "src/widgets/combos-view/ui/CombosView.tsx:62",
+                          "tag": "span",
+                          "kind": "text",
+                          "text": "340 ming so'm",
+                          "classes": "text-sm font-semibold text-text",
+                          "rect": {
+                            "x": 129,
+                            "y": 284,
+                            "w": 101,
+                            "h": 20
+                          },
+                          "styles": {
+                            "fontFamily": "Inter",
+                            "fontSize": "14px",
+                            "fontWeight": "600",
+                            "lineHeight": "20px",
+                            "color": "#132f61"
+                          }
+                        },
+                        {
+                          "id": "n32",
+                          "name": "420 ming",
+                          "component": "ComboCard",
+                          "componentPath": [
+                            "MarketDetail",
+                            "RDTabs",
+                            "CombosView",
+                            "ComboCard"
+                          ],
+                          "sourceFile": "src/widgets/combos-view/ui/CombosView.tsx:62",
+                          "tag": "span",
+                          "kind": "text",
+                          "text": "420 ming",
+                          "classes": "text-xs text-text-secondary line-through",
+                          "rect": {
+                            "x": 237,
+                            "y": 287,
+                            "w": 54,
+                            "h": 16
+                          },
+                          "styles": {
+                            "fontFamily": "Inter",
+                            "fontSize": "12px",
+                            "fontWeight": "400",
+                            "lineHeight": "16px",
+                            "color": "#4e5f7e"
+                          }
+                        },
+                        {
+                          "id": "n33",
+                          "name": "−19%",
+                          "component": "ComboCard",
+                          "componentPath": [
+                            "MarketDetail",
+                            "RDTabs",
+                            "CombosView",
+                            "ComboCard"
+                          ],
+                          "sourceFile": "src/widgets/combos-view/ui/CombosView.tsx:62",
+                          "tag": "span",
+                          "kind": "text",
+                          "text": "−19%",
+                          "classes": "text-xs font-semibold text-danger",
+                          "rect": {
+                            "x": 129,
+                            "y": 304,
+                            "w": 35,
+                            "h": 16
+                          },
+                          "styles": {
+                            "fontFamily": "Inter",
+                            "fontSize": "12px",
+                            "fontWeight": "600",
+                            "lineHeight": "16px",
+                            "color": "#d4373c"
+                          }
+                        },
+                        {
+                          "id": "n34",
+                          "name": "Faol",
+                          "component": "ComboCard",
+                          "componentPath": [
+                            "MarketDetail",
+                            "RDTabs",
+                            "CombosView",
+                            "ComboCard"
+                          ],
+                          "sourceFile": "src/widgets/combos-view/ui/CombosView.tsx:62",
+                          "tag": "span",
+                          "kind": "text",
+                          "text": "Faol",
+                          "classes": "rounded-full px-2 py-0.5 text-[11px] font-semibold bg-success/10 text-success",
+                          "rect": {
+                            "x": 129,
+                            "y": 324,
+                            "w": 38,
+                            "h": 21
+                          },
+                          "styles": {
+                            "fontFamily": "Inter",
+                            "fontSize": "11px",
+                            "fontWeight": "600",
+                            "lineHeight": "17px",
+                            "color": "#218653",
+                            "borderRadius": "33554400px",
+                            "padding": "2px 8px"
+                          }
+                        },
+                        {
+                          "id": "n35",
+                          "name": "3 ta mahsulot · 5 kun qoldi",
+                          "component": "ComboCard",
+                          "componentPath": [
+                            "MarketDetail",
+                            "RDTabs",
+                            "CombosView",
+                            "ComboCard"
+                          ],
+                          "sourceFile": "src/widgets/combos-view/ui/CombosView.tsx:62",
+                          "tag": "span",
+                          "kind": "text",
+                          "text": "3 ta mahsulot · 5 kun qoldi",
+                          "classes": "text-[11px] text-text-secondary",
+                          "rect": {
+                            "x": 173,
+                            "y": 326,
+                            "w": 137,
+                            "h": 17
+                          },
+                          "styles": {
+                            "fontFamily": "Inter",
+                            "fontSize": "11px",
+                            "fontWeight": "400",
+                            "lineHeight": "17px",
+                            "color": "#4e5f7e"
+                          }
+                        },
+                        {
+                          "id": "n37",
+                          "name": "button",
+                          "component": "ComboCard",
+                          "componentPath": [
+                            "MarketDetail",
+                            "RDTabs",
+                            "CombosView",
+                            "ComboCard"
+                          ],
+                          "sourceFile": "src/widgets/combos-view/ui/CombosView.tsx:62",
+                          "tag": "button",
+                          "kind": "button",
+                          "classes": "tgui-b5d680db78c4cc2e tgui-34eb6f8b96874d40 tgui-dda0e80fdf796ba5 tgui-93cba8aff2e72079",
+                          "rect": {
+                            "x": 329,
+                            "y": 286,
+                            "w": 32,
+                            "h": 32
+                          },
+                          "styles": {
+                            "fontFamily": "Inter",
+                            "fontSize": "16px",
+                            "fontWeight": "400",
+                            "lineHeight": "24px",
+                            "color": "#ee5128",
+                            "background": "#f8f4ee",
+                            "borderRadius": "12px",
+                            "padding": "8px"
+                          },
+                          "children": [
+                            {
+                              "id": "n36",
+                              "name": "SvgShareIcon",
+                              "component": "SvgShareIcon",
+                              "componentPath": [
+                                "RDTabs",
+                                "CombosView",
+                                "ComboCard",
+                                "SvgShareIcon"
+                              ],
+                              "sourceFile": "src/entities/combo-card/ui/ComboCard.tsx:84",
+                              "tag": "svg",
+                              "kind": "component",
+                              "rect": {
+                                "x": 337,
+                                "y": 294,
+                                "w": 16,
+                                "h": 16
+                              },
+                              "styles": {}
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "n56",
+          "name": "OwnerDock",
+          "component": "OwnerDock",
+          "componentPath": [
+            "DataRoutes",
+            "RenderErrorBoundary",
+            "MarketDetail",
+            "OwnerDock"
+          ],
+          "sourceFile": "src/pages/market/market-detail/ui/MarketDetail.tsx:566",
+          "tag": "nav",
+          "kind": "component",
+          "classes": "rd-dock grid gap-1",
+          "rect": {
+            "x": 12,
+            "y": 774,
+            "w": 366,
+            "h": 62
+          },
+          "styles": {
+            "background": "#ffffffe0",
+            "borderRadius": "22px",
+            "padding": "6px",
+            "gap": "4px",
+            "border": "1px solid #132f6117"
+          },
+          "children": [
+            {
+              "id": "n44",
+              "name": "button",
+              "component": "OwnerDock",
+              "componentPath": [
+                "DataRoutes",
+                "RenderErrorBoundary",
+                "MarketDetail",
+                "OwnerDock"
+              ],
+              "sourceFile": "src/pages/market/market-detail/ui/MarketDetail.tsx:566",
+              "tag": "button",
+              "kind": "button",
+              "classes": "rd-press relative flex h-12 min-w-0 flex-col items-center justify-center",
+              "rect": {
+                "x": 19,
+                "y": 781,
+                "w": 85,
+                "h": 48
+              },
+              "styles": {
+                "fontFamily": "Inter",
+                "fontSize": "11px",
+                "fontWeight": "600",
+                "lineHeight": "16px",
+                "color": "#4e5f7e",
+                "borderRadius": "16px",
+                "gap": "2px"
+              },
+              "children": [
+                {
+                  "id": "n42",
+                  "name": "House",
+                  "component": "House",
+                  "componentPath": [
+                    "RenderErrorBoundary",
+                    "MarketDetail",
+                    "OwnerDock",
+                    "House"
+                  ],
+                  "sourceFile": "src/pages/market/market-detail/ui/MarketDetail.tsx:457",
+                  "tag": "svg",
+                  "kind": "component",
+                  "rect": {
+                    "x": 52,
+                    "y": 789,
+                    "w": 19,
+                    "h": 19
+                  },
+                  "styles": {}
+                },
+                {
+                  "id": "n43",
+                  "name": "Asosiy",
+                  "component": "OwnerDock",
+                  "componentPath": [
+                    "DataRoutes",
+                    "RenderErrorBoundary",
+                    "MarketDetail",
+                    "OwnerDock"
+                  ],
+                  "sourceFile": "src/pages/market/market-detail/ui/MarketDetail.tsx:566",
+                  "tag": "span",
+                  "kind": "text",
+                  "text": "Asosiy",
+                  "classes": "max-w-full truncate px-0.5 leading-none",
+                  "rect": {
+                    "x": 42,
+                    "y": 811,
+                    "w": 38,
+                    "h": 11
+                  },
+                  "styles": {
+                    "fontFamily": "Inter",
+                    "fontSize": "11px",
+                    "fontWeight": "600",
+                    "lineHeight": "11px",
+                    "color": "#4e5f7e",
+                    "padding": "0px 2px"
+                  }
+                }
+              ]
+            },
+            {
+              "id": "n48",
+              "name": "button",
+              "component": "OwnerDock",
+              "componentPath": [
+                "DataRoutes",
+                "RenderErrorBoundary",
+                "MarketDetail",
+                "OwnerDock"
+              ],
+              "sourceFile": "src/pages/market/market-detail/ui/MarketDetail.tsx:566",
+              "tag": "button",
+              "kind": "button",
+              "classes": "rd-press relative flex h-12 min-w-0 flex-col items-center justify-center",
+              "rect": {
+                "x": 108,
+                "y": 781,
+                "w": 85,
+                "h": 48
+              },
+              "styles": {
+                "fontFamily": "Inter",
+                "fontSize": "11px",
+                "fontWeight": "600",
+                "lineHeight": "16px",
+                "color": "#4e5f7e",
+                "borderRadius": "16px",
+                "gap": "2px"
+              },
+              "children": [
+                {
+                  "id": "n45",
+                  "name": "ShoppingBag",
+                  "component": "ShoppingBag",
+                  "componentPath": [
+                    "RenderErrorBoundary",
+                    "MarketDetail",
+                    "OwnerDock",
+                    "ShoppingBag"
+                  ],
+                  "sourceFile": "src/pages/market/market-detail/ui/MarketDetail.tsx:465",
+                  "tag": "svg",
+                  "kind": "component",
+                  "rect": {
+                    "x": 141,
+                    "y": 789,
+                    "w": 19,
+                    "h": 19
+                  },
+                  "styles": {}
+                },
+                {
+                  "id": "n46",
+                  "name": "2",
+                  "component": "OwnerDock",
+                  "componentPath": [
+                    "DataRoutes",
+                    "RenderErrorBoundary",
+                    "MarketDetail",
+                    "OwnerDock"
+                  ],
+                  "sourceFile": "src/pages/market/market-detail/ui/MarketDetail.tsx:566",
+                  "tag": "span",
+                  "kind": "text",
+                  "text": "2",
+                  "classes": "rd-number absolute -right-2.5 -top-1.5 min-w-[16px] rounded-full bg-accent px-1",
+                  "rect": {
+                    "x": 154,
+                    "y": 783,
+                    "w": 16,
+                    "h": 16
+                  },
+                  "styles": {
+                    "fontFamily": "Inter",
+                    "fontSize": "10px",
+                    "fontWeight": "700",
+                    "lineHeight": "16px",
+                    "color": "#ffffff",
+                    "background": "#ee5128",
+                    "borderRadius": "33554400px",
+                    "padding": "0px 4px"
+                  }
+                },
+                {
+                  "id": "n47",
+                  "name": "Buyurtmalar",
+                  "component": "OwnerDock",
+                  "componentPath": [
+                    "DataRoutes",
+                    "RenderErrorBoundary",
+                    "MarketDetail",
+                    "OwnerDock"
+                  ],
+                  "sourceFile": "src/pages/market/market-detail/ui/MarketDetail.tsx:566",
+                  "tag": "span",
+                  "kind": "text",
+                  "text": "Buyurtmalar",
+                  "classes": "max-w-full truncate px-0.5 leading-none",
+                  "rect": {
+                    "x": 117,
+                    "y": 811,
+                    "w": 66,
+                    "h": 11
+                  },
+                  "styles": {
+                    "fontFamily": "Inter",
+                    "fontSize": "11px",
+                    "fontWeight": "600",
+                    "lineHeight": "11px",
+                    "color": "#4e5f7e",
+                    "padding": "0px 2px"
+                  }
+                }
+              ]
+            },
+            {
+              "id": "n51",
+              "name": "button",
+              "component": "OwnerDock",
+              "componentPath": [
+                "DataRoutes",
+                "RenderErrorBoundary",
+                "MarketDetail",
+                "OwnerDock"
+              ],
+              "sourceFile": "src/pages/market/market-detail/ui/MarketDetail.tsx:566",
+              "tag": "button",
+              "kind": "button",
+              "classes": "rd-press relative flex h-12 min-w-0 flex-col items-center justify-center",
+              "rect": {
+                "x": 197,
+                "y": 781,
+                "w": 85,
+                "h": 48
+              },
+              "styles": {
+                "fontFamily": "Inter",
+                "fontSize": "11px",
+                "fontWeight": "600",
+                "lineHeight": "16px",
+                "color": "#ffffff",
+                "background": "#132f61",
+                "borderRadius": "16px",
+                "gap": "2px"
+              },
+              "children": [
+                {
+                  "id": "n49",
+                  "name": "Package",
+                  "component": "Package",
+                  "componentPath": [
+                    "RenderErrorBoundary",
+                    "MarketDetail",
+                    "OwnerDock",
+                    "Package"
+                  ],
+                  "sourceFile": "src/pages/market/market-detail/ui/MarketDetail.tsx:474",
+                  "tag": "svg",
+                  "kind": "component",
+                  "rect": {
+                    "x": 230,
+                    "y": 789,
+                    "w": 19,
+                    "h": 19
+                  },
+                  "styles": {}
+                },
+                {
+                  "id": "n50",
+                  "name": "Mahsulotlar",
+                  "component": "OwnerDock",
+                  "componentPath": [
+                    "DataRoutes",
+                    "RenderErrorBoundary",
+                    "MarketDetail",
+                    "OwnerDock"
+                  ],
+                  "sourceFile": "src/pages/market/market-detail/ui/MarketDetail.tsx:566",
+                  "tag": "span",
+                  "kind": "text",
+                  "text": "Mahsulotlar",
+                  "classes": "max-w-full truncate px-0.5 leading-none",
+                  "rect": {
+                    "x": 207,
+                    "y": 811,
+                    "w": 64,
+                    "h": 11
+                  },
+                  "styles": {
+                    "fontFamily": "Inter",
+                    "fontSize": "11px",
+                    "fontWeight": "600",
+                    "lineHeight": "11px",
+                    "color": "#ffffff",
+                    "padding": "0px 2px"
+                  }
+                }
+              ]
+            },
+            {
+              "id": "n55",
+              "name": "button",
+              "component": "OwnerDock",
+              "componentPath": [
+                "DataRoutes",
+                "RenderErrorBoundary",
+                "MarketDetail",
+                "OwnerDock"
+              ],
+              "sourceFile": "src/pages/market/market-detail/ui/MarketDetail.tsx:566",
+              "tag": "button",
+              "kind": "button",
+              "classes": "rd-press relative flex h-12 min-w-0 flex-col items-center justify-center",
+              "rect": {
+                "x": 286,
+                "y": 781,
+                "w": 85,
+                "h": 48
+              },
+              "styles": {
+                "fontFamily": "Inter",
+                "fontSize": "11px",
+                "fontWeight": "600",
+                "lineHeight": "16px",
+                "color": "#4e5f7e",
+                "borderRadius": "16px",
+                "gap": "2px"
+              },
+              "children": [
+                {
+                  "id": "n52",
+                  "name": "Settings",
+                  "component": "Settings",
+                  "componentPath": [
+                    "RenderErrorBoundary",
+                    "MarketDetail",
+                    "OwnerDock",
+                    "Settings"
+                  ],
+                  "sourceFile": "src/pages/market/market-detail/ui/MarketDetail.tsx:481",
+                  "tag": "svg",
+                  "kind": "component",
+                  "rect": {
+                    "x": 319,
+                    "y": 789,
+                    "w": 19,
+                    "h": 19
+                  },
+                  "styles": {}
+                },
+                {
+                  "id": "n53",
+                  "name": "span",
+                  "component": "OwnerDock",
+                  "componentPath": [
+                    "DataRoutes",
+                    "RenderErrorBoundary",
+                    "MarketDetail",
+                    "OwnerDock"
+                  ],
+                  "sourceFile": "src/pages/market/market-detail/ui/MarketDetail.tsx:566",
+                  "tag": "span",
+                  "kind": "section",
+                  "classes": "absolute -right-1 -top-0.5 h-2 w-2 rounded-full bg-accent ring-2",
+                  "rect": {
+                    "x": 334,
+                    "y": 787,
+                    "w": 8,
+                    "h": 8
+                  },
+                  "styles": {
+                    "background": "#ee5128",
+                    "borderRadius": "33554400px"
+                  }
+                },
+                {
+                  "id": "n54",
+                  "name": "Sozlamalar",
+                  "component": "OwnerDock",
+                  "componentPath": [
+                    "DataRoutes",
+                    "RenderErrorBoundary",
+                    "MarketDetail",
+                    "OwnerDock"
+                  ],
+                  "sourceFile": "src/pages/market/market-detail/ui/MarketDetail.tsx:566",
+                  "tag": "span",
+                  "kind": "text",
+                  "text": "Sozlamalar",
+                  "classes": "max-w-full truncate px-0.5 leading-none",
+                  "rect": {
+                    "x": 298,
+                    "y": 811,
+                    "w": 60,
+                    "h": 11
+                  },
+                  "styles": {
+                    "fontFamily": "Inter",
+                    "fontSize": "11px",
+                    "fontWeight": "600",
+                    "lineHeight": "11px",
+                    "color": "#4e5f7e",
+                    "padding": "0px 2px"
+                  }
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

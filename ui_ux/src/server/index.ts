@@ -405,14 +405,16 @@ server.registerTool(
         stderr = res.stderr;
       } else if (project.syncScript) {
         const scriptPath = path.join(PLUGIN_ROOT, project.syncScript);
-        const cliArgs = ['--out', getBoardDir(project)];
+        const cliArgs = ['--out', getBoardDir(project), '--export'];
+        if (args.screenId && !args.all) {
+          cliArgs.push('--screens', args.screenId);
+        }
         if (isSafeSectionId(args.sectionId)) {
           cliArgs.push('--section', args.sectionId);
           if (args.sectionTitle) cliArgs.push('--section-title', args.sectionTitle);
-          if (args.screenId) cliArgs.push('--screens', args.screenId);
         }
         const res = await execFileAsync('node', [scriptPath, ...cliArgs], {
-          timeout: 60_000,
+          timeout: 180_000,
           maxBuffer: 10 * 1024 * 1024,
         });
         stdout = res.stdout;

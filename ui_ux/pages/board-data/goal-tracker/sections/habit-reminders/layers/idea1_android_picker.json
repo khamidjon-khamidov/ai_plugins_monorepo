@@ -1,0 +1,564 @@
+{
+  "version": 1,
+  "screenId": "idea1_android_picker",
+  "width": 390,
+  "height": 844,
+  "capturedAt": "2026-12-26 16:32",
+  "nodeCount": 25,
+  "nodes": [
+    {
+      "id": "n1",
+      "name": "ModalBarrier",
+      "component": "ModalBarrier",
+      "componentPath": [
+        "ModalBarrier"
+      ],
+      "tag": "ModalBarrier",
+      "kind": "component",
+      "rect": {
+        "x": 0,
+        "y": 0,
+        "w": 390,
+        "h": 844
+      },
+      "styles": {}
+    },
+    {
+      "id": "n2",
+      "name": "Set reminder",
+      "component": "Text",
+      "componentPath": [
+        "Text"
+      ],
+      "tag": "Text",
+      "kind": "text",
+      "text": "Set reminder",
+      "rect": {
+        "x": 34,
+        "y": 252,
+        "w": 322,
+        "h": 27
+      },
+      "styles": {
+        "fontSize": "19px",
+        "fontWeight": "700",
+        "color": "#1d1d1f",
+        "fontFamily": "Inter"
+      }
+    },
+    {
+      "id": "n4",
+      "name": "PickChip",
+      "component": "PickChip",
+      "componentPath": [
+        "PickChip"
+      ],
+      "sourceFile": "lib/simple/widgets.dart",
+      "tag": "PickChip",
+      "kind": "component",
+      "rect": {
+        "x": 34,
+        "y": 293,
+        "w": 65,
+        "h": 32
+      },
+      "styles": {},
+      "children": [
+        {
+          "id": "n3",
+          "name": "08:00",
+          "component": "Text",
+          "componentPath": [
+            "PickChip",
+            "Text"
+          ],
+          "sourceFile": "lib/simple/widgets.dart",
+          "tag": "Text",
+          "kind": "text",
+          "text": "08:00",
+          "rect": {
+            "x": 46,
+            "y": 299,
+            "w": 41,
+            "h": 20
+          },
+          "styles": {
+            "fontSize": "14px",
+            "fontWeight": "500",
+            "color": "#1d1d1f",
+            "fontFamily": "Inter"
+          }
+        }
+      ]
+    },
+    {
+      "id": "n6",
+      "name": "PickChip",
+      "component": "PickChip",
+      "componentPath": [
+        "PickChip"
+      ],
+      "sourceFile": "lib/simple/widgets.dart",
+      "tag": "PickChip",
+      "kind": "component",
+      "rect": {
+        "x": 105,
+        "y": 293,
+        "w": 66,
+        "h": 32
+      },
+      "styles": {},
+      "children": [
+        {
+          "id": "n5",
+          "name": "09:00",
+          "component": "Text",
+          "componentPath": [
+            "PickChip",
+            "Text"
+          ],
+          "sourceFile": "lib/simple/widgets.dart",
+          "tag": "Text",
+          "kind": "text",
+          "text": "09:00",
+          "rect": {
+            "x": 117,
+            "y": 299,
+            "w": 42,
+            "h": 20
+          },
+          "styles": {
+            "fontSize": "14px",
+            "fontWeight": "600",
+            "color": "#1e47a8",
+            "fontFamily": "Inter"
+          }
+        }
+      ]
+    },
+    {
+      "id": "n8",
+      "name": "PickChip",
+      "component": "PickChip",
+      "componentPath": [
+        "PickChip"
+      ],
+      "sourceFile": "lib/simple/widgets.dart",
+      "tag": "PickChip",
+      "kind": "component",
+      "rect": {
+        "x": 178,
+        "y": 293,
+        "w": 62,
+        "h": 32
+      },
+      "styles": {},
+      "children": [
+        {
+          "id": "n7",
+          "name": "13:00",
+          "component": "Text",
+          "componentPath": [
+            "PickChip",
+            "Text"
+          ],
+          "sourceFile": "lib/simple/widgets.dart",
+          "tag": "Text",
+          "kind": "text",
+          "text": "13:00",
+          "rect": {
+            "x": 190,
+            "y": 299,
+            "w": 38,
+            "h": 20
+          },
+          "styles": {
+            "fontSize": "14px",
+            "fontWeight": "500",
+            "color": "#1d1d1f",
+            "fontFamily": "Inter"
+          }
+        }
+      ]
+    },
+    {
+      "id": "n10",
+      "name": "PickChip",
+      "component": "PickChip",
+      "componentPath": [
+        "PickChip"
+      ],
+      "sourceFile": "lib/simple/widgets.dart",
+      "tag": "PickChip",
+      "kind": "component",
+      "rect": {
+        "x": 246,
+        "y": 293,
+        "w": 62,
+        "h": 32
+      },
+      "styles": {},
+      "children": [
+        {
+          "id": "n9",
+          "name": "18:00",
+          "component": "Text",
+          "componentPath": [
+            "PickChip",
+            "Text"
+          ],
+          "sourceFile": "lib/simple/widgets.dart",
+          "tag": "Text",
+          "kind": "text",
+          "text": "18:00",
+          "rect": {
+            "x": 258,
+            "y": 299,
+            "w": 38,
+            "h": 20
+          },
+          "styles": {
+            "fontSize": "14px",
+            "fontWeight": "500",
+            "color": "#1d1d1f",
+            "fontFamily": "Inter"
+          }
+        }
+      ]
+    },
+    {
+      "id": "n12",
+      "name": "PickChip",
+      "component": "PickChip",
+      "componentPath": [
+        "PickChip"
+      ],
+      "sourceFile": "lib/simple/widgets.dart",
+      "tag": "PickChip",
+      "kind": "component",
+      "rect": {
+        "x": 34,
+        "y": 331,
+        "w": 62,
+        "h": 32
+      },
+      "styles": {},
+      "children": [
+        {
+          "id": "n11",
+          "name": "21:00",
+          "component": "Text",
+          "componentPath": [
+            "PickChip",
+            "Text"
+          ],
+          "sourceFile": "lib/simple/widgets.dart",
+          "tag": "Text",
+          "kind": "text",
+          "text": "21:00",
+          "rect": {
+            "x": 46,
+            "y": 337,
+            "w": 38,
+            "h": 20
+          },
+          "styles": {
+            "fontSize": "14px",
+            "fontWeight": "500",
+            "color": "#1d1d1f",
+            "fontFamily": "Inter"
+          }
+        }
+      ]
+    },
+    {
+      "id": "n13",
+      "name": "08",
+      "component": "Text",
+      "componentPath": [
+        "Text"
+      ],
+      "tag": "Text",
+      "kind": "text",
+      "text": "08",
+      "rect": {
+        "x": 149,
+        "y": 386,
+        "w": 21,
+        "h": 23
+      },
+      "styles": {
+        "fontSize": "16px",
+        "fontWeight": "500",
+        "color": "#6e6e73",
+        "fontFamily": "Inter"
+      }
+    },
+    {
+      "id": "n14",
+      "name": "09",
+      "component": "Text",
+      "componentPath": [
+        "Text"
+      ],
+      "tag": "Text",
+      "kind": "text",
+      "text": "09",
+      "rect": {
+        "x": 146,
+        "y": 419,
+        "w": 28,
+        "h": 30
+      },
+      "styles": {
+        "fontSize": "21px",
+        "fontWeight": "700",
+        "color": "#1d1d1f",
+        "fontFamily": "Inter"
+      }
+    },
+    {
+      "id": "n15",
+      "name": "10",
+      "component": "Text",
+      "componentPath": [
+        "Text"
+      ],
+      "tag": "Text",
+      "kind": "text",
+      "text": "10",
+      "rect": {
+        "x": 151,
+        "y": 458,
+        "w": 17,
+        "h": 23
+      },
+      "styles": {
+        "fontSize": "16px",
+        "fontWeight": "500",
+        "color": "#6e6e73",
+        "fontFamily": "Inter"
+      }
+    },
+    {
+      "id": "n16",
+      "name": ":",
+      "component": "Text",
+      "componentPath": [
+        "Text"
+      ],
+      "tag": "Text",
+      "kind": "text",
+      "text": ":",
+      "rect": {
+        "x": 192,
+        "y": 419,
+        "w": 7,
+        "h": 29
+      },
+      "styles": {
+        "fontSize": "20px",
+        "fontWeight": "700",
+        "color": "#1d1d1f",
+        "fontFamily": "Inter"
+      }
+    },
+    {
+      "id": "n17",
+      "name": "59",
+      "component": "Text",
+      "componentPath": [
+        "Text"
+      ],
+      "tag": "Text",
+      "kind": "text",
+      "text": "59",
+      "rect": {
+        "x": 220,
+        "y": 386,
+        "w": 20,
+        "h": 23
+      },
+      "styles": {
+        "fontSize": "16px",
+        "fontWeight": "500",
+        "color": "#6e6e73",
+        "fontFamily": "Inter"
+      }
+    },
+    {
+      "id": "n18",
+      "name": "00",
+      "component": "Text",
+      "componentPath": [
+        "Text"
+      ],
+      "tag": "Text",
+      "kind": "text",
+      "text": "00",
+      "rect": {
+        "x": 216,
+        "y": 419,
+        "w": 28,
+        "h": 30
+      },
+      "styles": {
+        "fontSize": "21px",
+        "fontWeight": "700",
+        "color": "#1d1d1f",
+        "fontFamily": "Inter"
+      }
+    },
+    {
+      "id": "n19",
+      "name": "01",
+      "component": "Text",
+      "componentPath": [
+        "Text"
+      ],
+      "tag": "Text",
+      "kind": "text",
+      "text": "01",
+      "rect": {
+        "x": 222,
+        "y": 458,
+        "w": 17,
+        "h": 23
+      },
+      "styles": {
+        "fontSize": "16px",
+        "fontWeight": "500",
+        "color": "#6e6e73",
+        "fontFamily": "Inter"
+      }
+    },
+    {
+      "id": "n20",
+      "name": "SvgPicture",
+      "component": "SvgPicture",
+      "componentPath": [
+        "SvgPicture"
+      ],
+      "tag": "SvgPicture",
+      "kind": "image",
+      "rect": {
+        "x": 34,
+        "y": 520,
+        "w": 15,
+        "h": 15
+      },
+      "styles": {}
+    },
+    {
+      "id": "n21",
+      "name": "Mon, Wed, Fri, 09:00",
+      "component": "Text",
+      "componentPath": [
+        "Text"
+      ],
+      "tag": "Text",
+      "kind": "text",
+      "text": "Mon, Wed, Fri, 09:00",
+      "rect": {
+        "x": 55,
+        "y": 518,
+        "w": 142,
+        "h": 19
+      },
+      "styles": {
+        "fontSize": "14px",
+        "fontWeight": "600",
+        "color": "#1e47a8",
+        "fontFamily": "Inter"
+      }
+    },
+    {
+      "id": "n23",
+      "name": "TextButton",
+      "component": "TextButton",
+      "componentPath": [
+        "TextButton"
+      ],
+      "tag": "TextButton",
+      "kind": "button",
+      "rect": {
+        "x": 144,
+        "y": 549,
+        "w": 77,
+        "h": 48
+      },
+      "styles": {},
+      "children": [
+        {
+          "id": "n22",
+          "name": "Cancel",
+          "component": "Text",
+          "componentPath": [
+            "TextButton",
+            "Text"
+          ],
+          "tag": "Text",
+          "kind": "text",
+          "text": "Cancel",
+          "rect": {
+            "x": 158,
+            "y": 562,
+            "w": 49,
+            "h": 21
+          },
+          "styles": {
+            "fontSize": "15px",
+            "fontWeight": "600",
+            "fontFamily": "Inter"
+          }
+        }
+      ]
+    },
+    {
+      "id": "n24",
+      "name": "Set reminder",
+      "component": "Text",
+      "componentPath": [
+        "Text"
+      ],
+      "tag": "Text",
+      "kind": "text",
+      "text": "Set reminder",
+      "rect": {
+        "x": 245,
+        "y": 562,
+        "w": 93,
+        "h": 21
+      },
+      "styles": {
+        "fontSize": "15px",
+        "fontWeight": "600",
+        "color": "#ffffff",
+        "fontFamily": "Inter"
+      }
+    },
+    {
+      "id": "n25",
+      "name": "Idea 1 · Android dialog · Read-only days",
+      "component": "Text",
+      "componentPath": [
+        "Text"
+      ],
+      "tag": "Text",
+      "kind": "text",
+      "text": "Idea 1 · Android dialog · Read-only days",
+      "rect": {
+        "x": 76,
+        "y": 46,
+        "w": 238,
+        "h": 17
+      },
+      "styles": {
+        "fontSize": "12px",
+        "fontWeight": "600",
+        "color": "#ffffff",
+        "fontFamily": "Inter"
+      }
+    }
+  ]
+}

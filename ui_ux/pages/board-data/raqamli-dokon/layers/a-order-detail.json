@@ -1,0 +1,2071 @@
+{
+  "version": 1,
+  "screenId": "a-order-detail",
+  "width": 390,
+  "height": 1513,
+  "capturedAt": "2026-12-24 20:13",
+  "nodeCount": 77,
+  "nodes": [
+    {
+      "id": "n77",
+      "name": "RenderErrorBoundary",
+      "component": "RenderErrorBoundary",
+      "componentPath": [
+        "DataRoutes",
+        "RenderErrorBoundary"
+      ],
+      "sourceFile": "src/app/App.tsx:8",
+      "tag": "div",
+      "kind": "component",
+      "classes": "min-h-screen",
+      "rect": {
+        "x": 0,
+        "y": 0,
+        "w": 390,
+        "h": 1513
+      },
+      "styles": {},
+      "children": [
+        {
+          "id": "n76",
+          "name": "OrderDetail",
+          "component": "OrderDetail",
+          "componentPath": [
+            "DataRoutes",
+            "RenderErrorBoundary",
+            "OrderDetail"
+          ],
+          "sourceFile": "src/shared/layouts/base-layout/BaseLayout.tsx:65",
+          "tag": "div",
+          "kind": "component",
+          "classes": "rd-container-x",
+          "rect": {
+            "x": 0,
+            "y": 0,
+            "w": 390,
+            "h": 1513
+          },
+          "styles": {
+            "padding": "16px 16px 104px 16px"
+          },
+          "children": [
+            {
+              "id": "n7",
+              "name": "Header",
+              "component": "OrderDetail",
+              "componentPath": [
+                "DataRoutes",
+                "RenderErrorBoundary",
+                "OrderDetail"
+              ],
+              "sourceFile": "src/shared/layouts/base-layout/BaseLayout.tsx:65",
+              "tag": "header",
+              "kind": "section",
+              "classes": "flex items-start justify-between gap-2",
+              "rect": {
+                "x": 16,
+                "y": 16,
+                "w": 358,
+                "h": 57
+              },
+              "styles": {
+                "gap": "8px"
+              },
+              "children": [
+                {
+                  "id": "n1",
+                  "name": "Buyurtma #9001",
+                  "component": "OrderDetail",
+                  "componentPath": [
+                    "DataRoutes",
+                    "RenderErrorBoundary",
+                    "OrderDetail"
+                  ],
+                  "sourceFile": "src/shared/layouts/base-layout/BaseLayout.tsx:65",
+                  "tag": "h1",
+                  "kind": "text",
+                  "text": "Buyurtma #9001",
+                  "classes": "rd-number text-[22px] font-bold tracking-[-0.025em] text-text",
+                  "rect": {
+                    "x": 16,
+                    "y": 16,
+                    "w": 172,
+                    "h": 33
+                  },
+                  "styles": {
+                    "fontFamily": "Inter",
+                    "fontSize": "22px",
+                    "fontWeight": "700",
+                    "lineHeight": "33px",
+                    "color": "#132f61"
+                  }
+                },
+                {
+                  "id": "n3",
+                  "name": "button",
+                  "component": "OrderDetail",
+                  "componentPath": [
+                    "DataRoutes",
+                    "RenderErrorBoundary",
+                    "OrderDetail"
+                  ],
+                  "sourceFile": "src/shared/layouts/base-layout/BaseLayout.tsx:65",
+                  "tag": "button",
+                  "kind": "button",
+                  "classes": "flex h-7 w-7 items-center justify-center rounded-lg border border-border",
+                  "rect": {
+                    "x": 196,
+                    "y": 19,
+                    "w": 28,
+                    "h": 28
+                  },
+                  "styles": {
+                    "fontFamily": "Inter",
+                    "fontSize": "16px",
+                    "fontWeight": "400",
+                    "lineHeight": "24px",
+                    "color": "#64748b",
+                    "background": "#ffffff",
+                    "borderRadius": "20px",
+                    "border": "1px solid #132f6117"
+                  },
+                  "children": [
+                    {
+                      "id": "n2",
+                      "name": "Copy",
+                      "component": "Copy",
+                      "componentPath": [
+                        "DataRoutes",
+                        "RenderErrorBoundary",
+                        "OrderDetail",
+                        "Copy"
+                      ],
+                      "sourceFile": "src/pages/order/order-detail/ui/OrderDetail.tsx:188",
+                      "tag": "svg",
+                      "kind": "component",
+                      "rect": {
+                        "x": 204,
+                        "y": 26,
+                        "w": 13,
+                        "h": 13
+                      },
+                      "styles": {}
+                    }
+                  ]
+                },
+                {
+                  "id": "n5",
+                  "name": "OrderPlacedTime",
+                  "component": "OrderPlacedTime",
+                  "componentPath": [
+                    "DataRoutes",
+                    "RenderErrorBoundary",
+                    "OrderDetail",
+                    "OrderPlacedTime"
+                  ],
+                  "sourceFile": "src/pages/order/order-detail/ui/OrderDetail.tsx:193",
+                  "tag": "div",
+                  "kind": "component",
+                  "classes": "flex items-center gap-1.5 text-[13px] text-text-secondary tabular-nums",
+                  "rect": {
+                    "x": 16,
+                    "y": 53,
+                    "w": 103,
+                    "h": 20
+                  },
+                  "styles": {
+                    "gap": "6px"
+                  },
+                  "children": [
+                    {
+                      "id": "n4",
+                      "name": "Clock3",
+                      "component": "Clock3",
+                      "componentPath": [
+                        "RenderErrorBoundary",
+                        "OrderDetail",
+                        "OrderPlacedTime",
+                        "Clock3"
+                      ],
+                      "sourceFile": "src/shared/ui/order-placed-time/index.tsx:12",
+                      "tag": "svg",
+                      "kind": "component",
+                      "rect": {
+                        "x": 16,
+                        "y": 56,
+                        "w": 13,
+                        "h": 13
+                      },
+                      "styles": {}
+                    }
+                  ]
+                },
+                {
+                  "id": "n6",
+                  "name": "Tekshirish",
+                  "component": "OrderDetail",
+                  "componentPath": [
+                    "DataRoutes",
+                    "RenderErrorBoundary",
+                    "OrderDetail"
+                  ],
+                  "sourceFile": "src/shared/layouts/base-layout/BaseLayout.tsx:65",
+                  "tag": "span",
+                  "kind": "text",
+                  "text": "Tekshirish",
+                  "classes": "shrink-0 rounded-full px-2.5 py-1 text-xs font-semibold bg-[#fff1ec] text-accent",
+                  "rect": {
+                    "x": 294,
+                    "y": 16,
+                    "w": 80,
+                    "h": 24
+                  },
+                  "styles": {
+                    "fontFamily": "Inter",
+                    "fontSize": "12px",
+                    "fontWeight": "600",
+                    "lineHeight": "16px",
+                    "color": "#ee5128",
+                    "background": "#fff1ec",
+                    "borderRadius": "33554400px",
+                    "padding": "4px 10px"
+                  }
+                }
+              ]
+            },
+            {
+              "id": "n10",
+              "name": "div",
+              "component": "OrderDetail",
+              "componentPath": [
+                "DataRoutes",
+                "RenderErrorBoundary",
+                "OrderDetail"
+              ],
+              "sourceFile": "src/shared/layouts/base-layout/BaseLayout.tsx:65",
+              "tag": "div",
+              "kind": "section",
+              "classes": "rd-card flex items-center justify-between px-3.5 py-2.5 text-[11.5px] font-semibold",
+              "rect": {
+                "x": 16,
+                "y": 87,
+                "w": 358,
+                "h": 42
+              },
+              "styles": {
+                "background": "#ffffff",
+                "borderRadius": "20px",
+                "padding": "10px 14px",
+                "border": "1px solid #132f6117"
+              },
+              "children": [
+                {
+                  "id": "n8",
+                  "name": "1",
+                  "component": "OrderDetail",
+                  "componentPath": [
+                    "DataRoutes",
+                    "RenderErrorBoundary",
+                    "OrderDetail"
+                  ],
+                  "sourceFile": "src/shared/layouts/base-layout/BaseLayout.tsx:65",
+                  "tag": "span",
+                  "kind": "text",
+                  "text": "1",
+                  "classes": "flex h-5 w-5 items-center justify-center rounded-full text-[10px] bg-accent",
+                  "rect": {
+                    "x": 31,
+                    "y": 98,
+                    "w": 20,
+                    "h": 20
+                  },
+                  "styles": {
+                    "fontFamily": "Inter",
+                    "fontSize": "10px",
+                    "fontWeight": "600",
+                    "lineHeight": "15px",
+                    "color": "#ffffff",
+                    "background": "#ee5128",
+                    "borderRadius": "33554400px"
+                  }
+                },
+                {
+                  "id": "n9",
+                  "name": "2",
+                  "component": "OrderDetail",
+                  "componentPath": [
+                    "DataRoutes",
+                    "RenderErrorBoundary",
+                    "OrderDetail"
+                  ],
+                  "sourceFile": "src/shared/layouts/base-layout/BaseLayout.tsx:65",
+                  "tag": "span",
+                  "kind": "text",
+                  "text": "2",
+                  "classes": "flex h-5 w-5 items-center justify-center rounded-full text-[10px] bg-bg-subtle",
+                  "rect": {
+                    "x": 279,
+                    "y": 98,
+                    "w": 20,
+                    "h": 20
+                  },
+                  "styles": {
+                    "fontFamily": "Inter",
+                    "fontSize": "10px",
+                    "fontWeight": "600",
+                    "lineHeight": "15px",
+                    "color": "#64748b",
+                    "background": "#f3ede4",
+                    "borderRadius": "33554400px"
+                  }
+                }
+              ]
+            },
+            {
+              "id": "n16",
+              "name": "section",
+              "component": "OrderDetail",
+              "componentPath": [
+                "DataRoutes",
+                "RenderErrorBoundary",
+                "OrderDetail"
+              ],
+              "sourceFile": "src/shared/layouts/base-layout/BaseLayout.tsx:65",
+              "tag": "section",
+              "kind": "section",
+              "classes": "rd-card p-3.5",
+              "rect": {
+                "x": 16,
+                "y": 141,
+                "w": 358,
+                "h": 313
+              },
+              "styles": {
+                "background": "#ffffff",
+                "borderRadius": "20px",
+                "padding": "14px",
+                "border": "1px solid #132f6117"
+              },
+              "children": [
+                {
+                  "id": "n11",
+                  "name": "To'lov cheki",
+                  "component": "OrderDetail",
+                  "componentPath": [
+                    "DataRoutes",
+                    "RenderErrorBoundary",
+                    "OrderDetail"
+                  ],
+                  "sourceFile": "src/shared/layouts/base-layout/BaseLayout.tsx:65",
+                  "tag": "span",
+                  "kind": "text",
+                  "text": "To'lov cheki",
+                  "classes": "text-xs font-semibold text-text-secondary",
+                  "rect": {
+                    "x": 31,
+                    "y": 166,
+                    "w": 70,
+                    "h": 16
+                  },
+                  "styles": {
+                    "fontFamily": "Inter",
+                    "fontSize": "12px",
+                    "fontWeight": "600",
+                    "lineHeight": "16px",
+                    "color": "#4e5f7e"
+                  }
+                },
+                {
+                  "id": "n12",
+                  "name": "🎁 Ota-ona to'plami: −45 ming so'm",
+                  "component": "OrderDetail",
+                  "componentPath": [
+                    "DataRoutes",
+                    "RenderErrorBoundary",
+                    "OrderDetail"
+                  ],
+                  "sourceFile": "src/shared/layouts/base-layout/BaseLayout.tsx:65",
+                  "tag": "span",
+                  "kind": "text",
+                  "text": "🎁 Ota-ona to'plami: −45 ming so'm",
+                  "classes": "block text-[11px] font-semibold text-success",
+                  "rect": {
+                    "x": 167,
+                    "y": 186,
+                    "w": 192,
+                    "h": 17
+                  },
+                  "styles": {
+                    "fontFamily": "Inter",
+                    "fontSize": "11px",
+                    "fontWeight": "600",
+                    "lineHeight": "17px",
+                    "color": "#218653"
+                  }
+                },
+                {
+                  "id": "n15",
+                  "name": "button",
+                  "component": "OrderDetail",
+                  "componentPath": [
+                    "DataRoutes",
+                    "RenderErrorBoundary",
+                    "OrderDetail"
+                  ],
+                  "sourceFile": "src/shared/layouts/base-layout/BaseLayout.tsx:65",
+                  "tag": "button",
+                  "kind": "button",
+                  "classes": "relative mt-2.5 block w-full overflow-hidden rounded-[14px] border border-border",
+                  "rect": {
+                    "x": 31,
+                    "y": 212,
+                    "w": 328,
+                    "h": 226
+                  },
+                  "styles": {
+                    "fontFamily": "Inter",
+                    "fontSize": "16px",
+                    "fontWeight": "400",
+                    "lineHeight": "24px",
+                    "color": "#132f61",
+                    "background": "#f3ede4",
+                    "borderRadius": "14px",
+                    "border": "1px solid #132f6117"
+                  },
+                  "children": [
+                    {
+                      "id": "n13",
+                      "name": "img",
+                      "component": "OrderDetail",
+                      "componentPath": [
+                        "DataRoutes",
+                        "RenderErrorBoundary",
+                        "OrderDetail"
+                      ],
+                      "sourceFile": "src/shared/layouts/base-layout/BaseLayout.tsx:65",
+                      "tag": "img",
+                      "kind": "image",
+                      "classes": "max-h-56 w-full object-cover",
+                      "rect": {
+                        "x": 32,
+                        "y": 213,
+                        "w": 326,
+                        "h": 224
+                      },
+                      "styles": {}
+                    },
+                    {
+                      "id": "n14",
+                      "name": "ZoomIn",
+                      "component": "ZoomIn",
+                      "componentPath": [
+                        "DataRoutes",
+                        "RenderErrorBoundary",
+                        "OrderDetail",
+                        "ZoomIn"
+                      ],
+                      "sourceFile": "src/pages/order/order-detail/ui/OrderDetail.tsx:315",
+                      "tag": "svg",
+                      "kind": "component",
+                      "rect": {
+                        "x": 247,
+                        "y": 411,
+                        "w": 12,
+                        "h": 12
+                      },
+                      "styles": {}
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "n41",
+              "name": "CourseAccessCard",
+              "component": "CourseAccessCard",
+              "componentPath": [
+                "DataRoutes",
+                "RenderErrorBoundary",
+                "OrderDetail",
+                "CourseAccessCard"
+              ],
+              "sourceFile": "src/pages/order/order-detail/ui/OrderDetail.tsx:326",
+              "tag": "section",
+              "kind": "component",
+              "classes": "rd-reveal flex flex-col overflow-hidden rounded-2xl border border-border bg-surface",
+              "rect": {
+                "x": 16,
+                "y": 465,
+                "w": 358,
+                "h": 406
+              },
+              "styles": {
+                "background": "#ffffff",
+                "borderRadius": "16px",
+                "border": "1px solid #132f6117"
+              },
+              "children": [
+                {
+                  "id": "n21",
+                  "name": "div",
+                  "component": "CourseAccessCard",
+                  "componentPath": [
+                    "DataRoutes",
+                    "RenderErrorBoundary",
+                    "OrderDetail",
+                    "CourseAccessCard"
+                  ],
+                  "sourceFile": "src/pages/order/order-detail/ui/OrderDetail.tsx:326",
+                  "tag": "div",
+                  "kind": "section",
+                  "classes": "flex gap-3 p-4 bg-[#fef7e6] text-[#b45309]",
+                  "rect": {
+                    "x": 17,
+                    "y": 466,
+                    "w": 356,
+                    "h": 147
+                  },
+                  "styles": {
+                    "background": "#fef7e6",
+                    "padding": "16px",
+                    "gap": "12px"
+                  },
+                  "children": [
+                    {
+                      "id": "n17",
+                      "name": "LockOpen",
+                      "component": "LockOpen",
+                      "componentPath": [
+                        "RenderErrorBoundary",
+                        "OrderDetail",
+                        "CourseAccessCard",
+                        "LockOpen"
+                      ],
+                      "sourceFile": "src/entities/course-access/ui/CourseAccessCard.tsx:76",
+                      "tag": "svg",
+                      "kind": "component",
+                      "rect": {
+                        "x": 42,
+                        "y": 491,
+                        "w": 18,
+                        "h": 18
+                      },
+                      "styles": {}
+                    },
+                    {
+                      "id": "n18",
+                      "name": "Kurs havolasi oldindan berilgan",
+                      "component": "CourseAccessCard",
+                      "componentPath": [
+                        "DataRoutes",
+                        "RenderErrorBoundary",
+                        "OrderDetail",
+                        "CourseAccessCard"
+                      ],
+                      "sourceFile": "src/pages/order/order-detail/ui/OrderDetail.tsx:326",
+                      "tag": "span",
+                      "kind": "text",
+                      "text": "Kurs havolasi oldindan berilgan",
+                      "classes": "text-[15px] font-semibold",
+                      "rect": {
+                        "x": 81,
+                        "y": 482,
+                        "w": 276,
+                        "h": 23
+                      },
+                      "styles": {
+                        "fontFamily": "Inter",
+                        "fontSize": "15px",
+                        "fontWeight": "600",
+                        "lineHeight": "23px",
+                        "color": "#b45309"
+                      }
+                    },
+                    {
+                      "id": "n19",
+                      "name": "Havola chek bilan darhol berildi va xaridor ",
+                      "component": "CourseAccessCard",
+                      "componentPath": [
+                        "DataRoutes",
+                        "RenderErrorBoundary",
+                        "OrderDetail",
+                        "CourseAccessCard"
+                      ],
+                      "sourceFile": "src/pages/order/order-detail/ui/OrderDetail.tsx:326",
+                      "tag": "span",
+                      "kind": "text",
+                      "text": "Havola chek bilan darhol berildi va xaridor ",
+                      "classes": "text-[13px] leading-[1.4] text-text",
+                      "rect": {
+                        "x": 81,
+                        "y": 507,
+                        "w": 276,
+                        "h": 73
+                      },
+                      "styles": {
+                        "fontFamily": "Inter",
+                        "fontSize": "13px",
+                        "fontWeight": "400",
+                        "lineHeight": "18px",
+                        "color": "#132f61"
+                      }
+                    },
+                    {
+                      "id": "n20",
+                      "name": "Yetkazildi: Bugun, 13:12",
+                      "component": "CourseAccessCard",
+                      "componentPath": [
+                        "DataRoutes",
+                        "RenderErrorBoundary",
+                        "OrderDetail",
+                        "CourseAccessCard"
+                      ],
+                      "sourceFile": "src/pages/order/order-detail/ui/OrderDetail.tsx:326",
+                      "tag": "span",
+                      "kind": "text",
+                      "text": "Yetkazildi: Bugun, 13:12",
+                      "classes": "text-xs tabular-nums text-text-secondary",
+                      "rect": {
+                        "x": 81,
+                        "y": 581,
+                        "w": 276,
+                        "h": 16
+                      },
+                      "styles": {
+                        "fontFamily": "Inter",
+                        "fontSize": "12px",
+                        "fontWeight": "400",
+                        "lineHeight": "16px",
+                        "color": "#4e5f7e"
+                      }
+                    }
+                  ]
+                },
+                {
+                  "id": "n31",
+                  "name": "CourseAccessRow",
+                  "component": "CourseAccessRow",
+                  "componentPath": [
+                    "RenderErrorBoundary",
+                    "OrderDetail",
+                    "CourseAccessCard",
+                    "CourseAccessRow"
+                  ],
+                  "sourceFile": "src/entities/course-access/ui/CourseAccessCard.tsx:91",
+                  "tag": "li",
+                  "kind": "component",
+                  "classes": "flex flex-col gap-2 px-4 py-3",
+                  "rect": {
+                    "x": 17,
+                    "y": 613,
+                    "w": 356,
+                    "h": 129
+                  },
+                  "styles": {
+                    "padding": "12px 16px",
+                    "gap": "8px"
+                  },
+                  "children": [
+                    {
+                      "id": "n22",
+                      "name": "30 kunlik o'qish odati kursi",
+                      "component": "CourseAccessRow",
+                      "componentPath": [
+                        "RenderErrorBoundary",
+                        "OrderDetail",
+                        "CourseAccessCard",
+                        "CourseAccessRow"
+                      ],
+                      "sourceFile": "src/entities/course-access/ui/CourseAccessCard.tsx:91",
+                      "tag": "span",
+                      "kind": "text",
+                      "text": "30 kunlik o'qish odati kursi",
+                      "classes": "text-sm font-medium text-text [overflow-wrap:anywhere]",
+                      "rect": {
+                        "x": 33,
+                        "y": 625,
+                        "w": 324,
+                        "h": 20
+                      },
+                      "styles": {
+                        "fontFamily": "Inter",
+                        "fontSize": "14px",
+                        "fontWeight": "500",
+                        "lineHeight": "20px",
+                        "color": "#132f61"
+                      }
+                    },
+                    {
+                      "id": "n27",
+                      "name": "div",
+                      "component": "CourseAccessRow",
+                      "componentPath": [
+                        "RenderErrorBoundary",
+                        "OrderDetail",
+                        "CourseAccessCard",
+                        "CourseAccessRow"
+                      ],
+                      "sourceFile": "src/entities/course-access/ui/CourseAccessCard.tsx:91",
+                      "tag": "div",
+                      "kind": "section",
+                      "classes": "flex items-center gap-2 rounded-xl bg-bg-subtle py-1.5 pl-3 pr-1.5",
+                      "rect": {
+                        "x": 33,
+                        "y": 653,
+                        "w": 324,
+                        "h": 44
+                      },
+                      "styles": {
+                        "background": "#f3ede4",
+                        "borderRadius": "24px",
+                        "padding": "6px 6px 6px 12px",
+                        "gap": "8px"
+                      },
+                      "children": [
+                        {
+                          "id": "n23",
+                          "name": "Link2",
+                          "component": "Link2",
+                          "componentPath": [
+                            "OrderDetail",
+                            "CourseAccessCard",
+                            "CourseAccessRow",
+                            "Link2"
+                          ],
+                          "sourceFile": "src/entities/course-access/ui/CourseAccessCard.tsx:118",
+                          "tag": "svg",
+                          "kind": "component",
+                          "rect": {
+                            "x": 45,
+                            "y": 668,
+                            "w": 14,
+                            "h": 14
+                          },
+                          "styles": {}
+                        },
+                        {
+                          "id": "n24",
+                          "name": "t.me/+ZiyoCourseLink201",
+                          "component": "CourseAccessRow",
+                          "componentPath": [
+                            "RenderErrorBoundary",
+                            "OrderDetail",
+                            "CourseAccessCard",
+                            "CourseAccessRow"
+                          ],
+                          "sourceFile": "src/entities/course-access/ui/CourseAccessCard.tsx:91",
+                          "tag": "span",
+                          "kind": "text",
+                          "text": "t.me/+ZiyoCourseLink201",
+                          "classes": "min-w-0 flex-1 truncate font-mono text-xs text-text",
+                          "rect": {
+                            "x": 67,
+                            "y": 667,
+                            "w": 244,
+                            "h": 16
+                          },
+                          "styles": {
+                            "fontFamily": "ui-monospace",
+                            "fontSize": "12px",
+                            "fontWeight": "400",
+                            "lineHeight": "16px",
+                            "color": "#132f61"
+                          }
+                        },
+                        {
+                          "id": "n26",
+                          "name": "button",
+                          "component": "CourseAccessRow",
+                          "componentPath": [
+                            "RenderErrorBoundary",
+                            "OrderDetail",
+                            "CourseAccessCard",
+                            "CourseAccessRow"
+                          ],
+                          "sourceFile": "src/entities/course-access/ui/CourseAccessCard.tsx:91",
+                          "tag": "button",
+                          "kind": "button",
+                          "classes": "flex size-8 flex-none items-center justify-center rounded-lg text-text-secondary transition-transform",
+                          "rect": {
+                            "x": 319,
+                            "y": 659,
+                            "w": 32,
+                            "h": 32
+                          },
+                          "styles": {
+                            "fontFamily": "Inter",
+                            "fontSize": "16px",
+                            "fontWeight": "400",
+                            "lineHeight": "24px",
+                            "color": "#4e5f7e",
+                            "borderRadius": "20px"
+                          },
+                          "children": [
+                            {
+                              "id": "n25",
+                              "name": "Copy",
+                              "component": "Copy",
+                              "componentPath": [
+                                "OrderDetail",
+                                "CourseAccessCard",
+                                "CourseAccessRow",
+                                "Copy"
+                              ],
+                              "sourceFile": "src/entities/course-access/ui/CourseAccessCard.tsx:142",
+                              "tag": "svg",
+                              "kind": "component",
+                              "rect": {
+                                "x": 328,
+                                "y": 668,
+                                "w": 15,
+                                "h": 15
+                              },
+                              "styles": {}
+                            }
+                          ]
+                        }
+                      ]
+                    },
+                    {
+                      "id": "n30",
+                      "name": "JoinStatus",
+                      "component": "JoinStatus",
+                      "componentPath": [
+                        "OrderDetail",
+                        "CourseAccessCard",
+                        "CourseAccessRow",
+                        "JoinStatus"
+                      ],
+                      "sourceFile": "src/entities/course-access/ui/CourseAccessCard.tsx:147",
+                      "tag": "span",
+                      "kind": "component",
+                      "classes": "inline-flex max-w-full items-center gap-1.5 self-start rounded-full font-medium px-2.5",
+                      "rect": {
+                        "x": 33,
+                        "y": 705,
+                        "w": 215,
+                        "h": 24
+                      },
+                      "styles": {
+                        "borderRadius": "33554400px",
+                        "padding": "4px 10px",
+                        "gap": "6px"
+                      },
+                      "children": [
+                        {
+                          "id": "n28",
+                          "name": "UserCheck",
+                          "component": "UserCheck",
+                          "componentPath": [
+                            "CourseAccessCard",
+                            "CourseAccessRow",
+                            "JoinStatus",
+                            "UserCheck"
+                          ],
+                          "sourceFile": "src/entities/course-access/ui/CourseAccessCard.tsx:226",
+                          "tag": "svg",
+                          "kind": "component",
+                          "rect": {
+                            "x": 43,
+                            "y": 711,
+                            "w": 13,
+                            "h": 13
+                          },
+                          "styles": {}
+                        },
+                        {
+                          "id": "n29",
+                          "name": "Xaridor qo'shildi · Bugun, 14:12",
+                          "component": "JoinStatus",
+                          "componentPath": [
+                            "OrderDetail",
+                            "CourseAccessCard",
+                            "CourseAccessRow",
+                            "JoinStatus"
+                          ],
+                          "sourceFile": "src/entities/course-access/ui/CourseAccessCard.tsx:147",
+                          "tag": "span",
+                          "kind": "text",
+                          "text": "Xaridor qo'shildi · Bugun, 14:12",
+                          "classes": "truncate",
+                          "rect": {
+                            "x": 62,
+                            "y": 709,
+                            "w": 176,
+                            "h": 16
+                          },
+                          "styles": {
+                            "fontFamily": "Inter",
+                            "fontSize": "12px",
+                            "fontWeight": "500",
+                            "lineHeight": "16px",
+                            "color": "#218653"
+                          }
+                        }
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "id": "n40",
+                  "name": "CourseAccessRow",
+                  "component": "CourseAccessRow",
+                  "componentPath": [
+                    "RenderErrorBoundary",
+                    "OrderDetail",
+                    "CourseAccessCard",
+                    "CourseAccessRow"
+                  ],
+                  "sourceFile": "src/entities/course-access/ui/CourseAccessCard.tsx:91",
+                  "tag": "li",
+                  "kind": "component",
+                  "classes": "flex flex-col gap-2 px-4 py-3",
+                  "rect": {
+                    "x": 17,
+                    "y": 742,
+                    "w": 356,
+                    "h": 128
+                  },
+                  "styles": {
+                    "padding": "12px 16px",
+                    "gap": "8px"
+                  },
+                  "children": [
+                    {
+                      "id": "n32",
+                      "name": "Farzand bilan sog'lom muloqot kursi",
+                      "component": "CourseAccessRow",
+                      "componentPath": [
+                        "RenderErrorBoundary",
+                        "OrderDetail",
+                        "CourseAccessCard",
+                        "CourseAccessRow"
+                      ],
+                      "sourceFile": "src/entities/course-access/ui/CourseAccessCard.tsx:91",
+                      "tag": "span",
+                      "kind": "text",
+                      "text": "Farzand bilan sog'lom muloqot kursi",
+                      "classes": "text-sm font-medium text-text [overflow-wrap:anywhere]",
+                      "rect": {
+                        "x": 33,
+                        "y": 754,
+                        "w": 324,
+                        "h": 20
+                      },
+                      "styles": {
+                        "fontFamily": "Inter",
+                        "fontSize": "14px",
+                        "fontWeight": "500",
+                        "lineHeight": "20px",
+                        "color": "#132f61"
+                      }
+                    },
+                    {
+                      "id": "n37",
+                      "name": "div",
+                      "component": "CourseAccessRow",
+                      "componentPath": [
+                        "RenderErrorBoundary",
+                        "OrderDetail",
+                        "CourseAccessCard",
+                        "CourseAccessRow"
+                      ],
+                      "sourceFile": "src/entities/course-access/ui/CourseAccessCard.tsx:91",
+                      "tag": "div",
+                      "kind": "section",
+                      "classes": "flex items-center gap-2 rounded-xl bg-bg-subtle py-1.5 pl-3 pr-1.5",
+                      "rect": {
+                        "x": 33,
+                        "y": 782,
+                        "w": 324,
+                        "h": 44
+                      },
+                      "styles": {
+                        "background": "#f3ede4",
+                        "borderRadius": "24px",
+                        "padding": "6px 6px 6px 12px",
+                        "gap": "8px"
+                      },
+                      "children": [
+                        {
+                          "id": "n33",
+                          "name": "Link2",
+                          "component": "Link2",
+                          "componentPath": [
+                            "OrderDetail",
+                            "CourseAccessCard",
+                            "CourseAccessRow",
+                            "Link2"
+                          ],
+                          "sourceFile": "src/entities/course-access/ui/CourseAccessCard.tsx:118",
+                          "tag": "svg",
+                          "kind": "component",
+                          "rect": {
+                            "x": 45,
+                            "y": 797,
+                            "w": 14,
+                            "h": 14
+                          },
+                          "styles": {}
+                        },
+                        {
+                          "id": "n34",
+                          "name": "t.me/+ZiyoCourseLink202",
+                          "component": "CourseAccessRow",
+                          "componentPath": [
+                            "RenderErrorBoundary",
+                            "OrderDetail",
+                            "CourseAccessCard",
+                            "CourseAccessRow"
+                          ],
+                          "sourceFile": "src/entities/course-access/ui/CourseAccessCard.tsx:91",
+                          "tag": "span",
+                          "kind": "text",
+                          "text": "t.me/+ZiyoCourseLink202",
+                          "classes": "min-w-0 flex-1 truncate font-mono text-xs text-text",
+                          "rect": {
+                            "x": 67,
+                            "y": 796,
+                            "w": 244,
+                            "h": 16
+                          },
+                          "styles": {
+                            "fontFamily": "ui-monospace",
+                            "fontSize": "12px",
+                            "fontWeight": "400",
+                            "lineHeight": "16px",
+                            "color": "#132f61"
+                          }
+                        },
+                        {
+                          "id": "n36",
+                          "name": "button",
+                          "component": "CourseAccessRow",
+                          "componentPath": [
+                            "RenderErrorBoundary",
+                            "OrderDetail",
+                            "CourseAccessCard",
+                            "CourseAccessRow"
+                          ],
+                          "sourceFile": "src/entities/course-access/ui/CourseAccessCard.tsx:91",
+                          "tag": "button",
+                          "kind": "button",
+                          "classes": "flex size-8 flex-none items-center justify-center rounded-lg text-text-secondary transition-transform",
+                          "rect": {
+                            "x": 319,
+                            "y": 788,
+                            "w": 32,
+                            "h": 32
+                          },
+                          "styles": {
+                            "fontFamily": "Inter",
+                            "fontSize": "16px",
+                            "fontWeight": "400",
+                            "lineHeight": "24px",
+                            "color": "#4e5f7e",
+                            "borderRadius": "20px"
+                          },
+                          "children": [
+                            {
+                              "id": "n35",
+                              "name": "Copy",
+                              "component": "Copy",
+                              "componentPath": [
+                                "OrderDetail",
+                                "CourseAccessCard",
+                                "CourseAccessRow",
+                                "Copy"
+                              ],
+                              "sourceFile": "src/entities/course-access/ui/CourseAccessCard.tsx:142",
+                              "tag": "svg",
+                              "kind": "component",
+                              "rect": {
+                                "x": 328,
+                                "y": 797,
+                                "w": 15,
+                                "h": 15
+                              },
+                              "styles": {}
+                            }
+                          ]
+                        }
+                      ]
+                    },
+                    {
+                      "id": "n39",
+                      "name": "JoinStatus",
+                      "component": "JoinStatus",
+                      "componentPath": [
+                        "OrderDetail",
+                        "CourseAccessCard",
+                        "CourseAccessRow",
+                        "JoinStatus"
+                      ],
+                      "sourceFile": "src/entities/course-access/ui/CourseAccessCard.tsx:147",
+                      "tag": "span",
+                      "kind": "component",
+                      "text": "Hali qo'shilmagan",
+                      "classes": "inline-flex max-w-full items-center gap-1.5 self-start rounded-full font-medium px-2.5",
+                      "rect": {
+                        "x": 33,
+                        "y": 834,
+                        "w": 141,
+                        "h": 24
+                      },
+                      "styles": {
+                        "fontFamily": "Inter",
+                        "fontSize": "12px",
+                        "fontWeight": "500",
+                        "lineHeight": "16px",
+                        "color": "#4e5f7e",
+                        "background": "#f3ede4",
+                        "borderRadius": "33554400px",
+                        "padding": "4px 10px",
+                        "gap": "6px"
+                      },
+                      "children": [
+                        {
+                          "id": "n38",
+                          "name": "UserRound",
+                          "component": "UserRound",
+                          "componentPath": [
+                            "CourseAccessCard",
+                            "CourseAccessRow",
+                            "JoinStatus",
+                            "UserRound"
+                          ],
+                          "sourceFile": "src/entities/course-access/ui/CourseAccessCard.tsx:212",
+                          "tag": "svg",
+                          "kind": "component",
+                          "rect": {
+                            "x": 43,
+                            "y": 840,
+                            "w": 13,
+                            "h": 13
+                          },
+                          "styles": {}
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "n51",
+              "name": "section",
+              "component": "OrderDetail",
+              "componentPath": [
+                "DataRoutes",
+                "RenderErrorBoundary",
+                "OrderDetail"
+              ],
+              "sourceFile": "src/shared/layouts/base-layout/BaseLayout.tsx:65",
+              "tag": "section",
+              "kind": "section",
+              "classes": "rd-card p-3.5",
+              "rect": {
+                "x": 16,
+                "y": 883,
+                "w": 358,
+                "h": 302
+              },
+              "styles": {
+                "background": "#ffffff",
+                "borderRadius": "20px",
+                "padding": "14px",
+                "border": "1px solid #132f6117"
+              },
+              "children": [
+                {
+                  "id": "n42",
+                  "name": "Mahsulotlar (2)",
+                  "component": "OrderDetail",
+                  "componentPath": [
+                    "DataRoutes",
+                    "RenderErrorBoundary",
+                    "OrderDetail"
+                  ],
+                  "sourceFile": "src/shared/layouts/base-layout/BaseLayout.tsx:65",
+                  "tag": "h2",
+                  "kind": "text",
+                  "text": "Mahsulotlar (2)",
+                  "classes": "text-[13px] font-semibold text-text-secondary",
+                  "rect": {
+                    "x": 31,
+                    "y": 898,
+                    "w": 328,
+                    "h": 20
+                  },
+                  "styles": {
+                    "fontFamily": "Inter",
+                    "fontSize": "13px",
+                    "fontWeight": "600",
+                    "lineHeight": "20px",
+                    "color": "#4e5f7e"
+                  }
+                },
+                {
+                  "id": "n43",
+                  "name": "130 ming so'm",
+                  "component": "OrderDetail",
+                  "componentPath": [
+                    "DataRoutes",
+                    "RenderErrorBoundary",
+                    "OrderDetail"
+                  ],
+                  "sourceFile": "src/shared/layouts/base-layout/BaseLayout.tsx:65",
+                  "tag": "span",
+                  "kind": "text",
+                  "text": "130 ming so'm",
+                  "classes": "rd-number shrink-0 font-semibold text-text",
+                  "rect": {
+                    "x": 265,
+                    "y": 928,
+                    "w": 94,
+                    "h": 20
+                  },
+                  "styles": {
+                    "fontFamily": "Inter",
+                    "fontSize": "13px",
+                    "fontWeight": "600",
+                    "lineHeight": "20px",
+                    "color": "#132f61"
+                  }
+                },
+                {
+                  "id": "n44",
+                  "name": "165 ming so'm",
+                  "component": "OrderDetail",
+                  "componentPath": [
+                    "DataRoutes",
+                    "RenderErrorBoundary",
+                    "OrderDetail"
+                  ],
+                  "sourceFile": "src/shared/layouts/base-layout/BaseLayout.tsx:65",
+                  "tag": "span",
+                  "kind": "text",
+                  "text": "165 ming so'm",
+                  "classes": "rd-number shrink-0 font-semibold text-text",
+                  "rect": {
+                    "x": 265,
+                    "y": 973,
+                    "w": 94,
+                    "h": 20
+                  },
+                  "styles": {
+                    "fontFamily": "Inter",
+                    "fontSize": "13px",
+                    "fontWeight": "600",
+                    "lineHeight": "20px",
+                    "color": "#132f61"
+                  }
+                },
+                {
+                  "id": "n45",
+                  "name": "🎁 Ota-ona to'plami",
+                  "component": "OrderDetail",
+                  "componentPath": [
+                    "DataRoutes",
+                    "RenderErrorBoundary",
+                    "OrderDetail"
+                  ],
+                  "sourceFile": "src/shared/layouts/base-layout/BaseLayout.tsx:65",
+                  "tag": "span",
+                  "kind": "text",
+                  "text": "🎁 Ota-ona to'plami",
+                  "rect": {
+                    "x": 31,
+                    "y": 1047,
+                    "w": 115,
+                    "h": 16
+                  },
+                  "styles": {
+                    "fontFamily": "Inter",
+                    "fontSize": "12px",
+                    "fontWeight": "600",
+                    "lineHeight": "16px",
+                    "color": "#218653"
+                  }
+                },
+                {
+                  "id": "n46",
+                  "name": "−45 ming so'm",
+                  "component": "OrderDetail",
+                  "componentPath": [
+                    "DataRoutes",
+                    "RenderErrorBoundary",
+                    "OrderDetail"
+                  ],
+                  "sourceFile": "src/shared/layouts/base-layout/BaseLayout.tsx:65",
+                  "tag": "span",
+                  "kind": "text",
+                  "text": "−45 ming so'm",
+                  "classes": "rd-number",
+                  "rect": {
+                    "x": 272,
+                    "y": 1047,
+                    "w": 87,
+                    "h": 16
+                  },
+                  "styles": {
+                    "fontFamily": "Inter",
+                    "fontSize": "12px",
+                    "fontWeight": "600",
+                    "lineHeight": "16px",
+                    "color": "#218653"
+                  }
+                },
+                {
+                  "id": "n47",
+                  "name": "Jami",
+                  "component": "OrderDetail",
+                  "componentPath": [
+                    "DataRoutes",
+                    "RenderErrorBoundary",
+                    "OrderDetail"
+                  ],
+                  "sourceFile": "src/shared/layouts/base-layout/BaseLayout.tsx:65",
+                  "tag": "span",
+                  "kind": "text",
+                  "text": "Jami",
+                  "rect": {
+                    "x": 31,
+                    "y": 1082,
+                    "w": 34,
+                    "h": 22
+                  },
+                  "styles": {
+                    "fontFamily": "Inter",
+                    "fontSize": "15px",
+                    "fontWeight": "700",
+                    "lineHeight": "22px",
+                    "color": "#132f61"
+                  }
+                },
+                {
+                  "id": "n48",
+                  "name": "250 ming so'm",
+                  "component": "OrderDetail",
+                  "componentPath": [
+                    "DataRoutes",
+                    "RenderErrorBoundary",
+                    "OrderDetail"
+                  ],
+                  "sourceFile": "src/shared/layouts/base-layout/BaseLayout.tsx:65",
+                  "tag": "span",
+                  "kind": "text",
+                  "text": "250 ming so'm",
+                  "classes": "rd-number",
+                  "rect": {
+                    "x": 253,
+                    "y": 1082,
+                    "w": 106,
+                    "h": 22
+                  },
+                  "styles": {
+                    "fontFamily": "Inter",
+                    "fontSize": "15px",
+                    "fontWeight": "700",
+                    "lineHeight": "22px",
+                    "color": "#132f61"
+                  }
+                },
+                {
+                  "id": "n50",
+                  "name": "div",
+                  "component": "OrderDetail",
+                  "componentPath": [
+                    "DataRoutes",
+                    "RenderErrorBoundary",
+                    "OrderDetail"
+                  ],
+                  "sourceFile": "src/shared/layouts/base-layout/BaseLayout.tsx:65",
+                  "tag": "div",
+                  "kind": "section",
+                  "classes": "mt-3 rounded-xl bg-bg p-2.5 text-xs",
+                  "rect": {
+                    "x": 31,
+                    "y": 1116,
+                    "w": 328,
+                    "h": 54
+                  },
+                  "styles": {
+                    "background": "#f8f4ee",
+                    "borderRadius": "24px",
+                    "padding": "10px"
+                  },
+                  "children": [
+                    {
+                      "id": "n49",
+                      "name": "Payme orqali to'ladim, tekshirib bering",
+                      "component": "OrderDetail",
+                      "componentPath": [
+                        "DataRoutes",
+                        "RenderErrorBoundary",
+                        "OrderDetail"
+                      ],
+                      "sourceFile": "src/shared/layouts/base-layout/BaseLayout.tsx:65",
+                      "tag": "p",
+                      "kind": "text",
+                      "text": "Payme orqali to'ladim, tekshirib bering",
+                      "classes": "mt-0.5 text-text-secondary",
+                      "rect": {
+                        "x": 41,
+                        "y": 1144,
+                        "w": 308,
+                        "h": 16
+                      },
+                      "styles": {
+                        "fontFamily": "Inter",
+                        "fontSize": "12px",
+                        "fontWeight": "400",
+                        "lineHeight": "16px",
+                        "color": "#4e5f7e"
+                      }
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "n63",
+              "name": "BuyerCard",
+              "component": "BuyerCard",
+              "componentPath": [
+                "DataRoutes",
+                "RenderErrorBoundary",
+                "OrderDetail",
+                "BuyerCard"
+              ],
+              "sourceFile": "src/pages/order/order-detail/ui/OrderDetail.tsx:445",
+              "tag": "section",
+              "kind": "component",
+              "classes": "rd-reveal flex flex-col gap-3 rounded-2xl border border-border bg-surface",
+              "rect": {
+                "x": 16,
+                "y": 1197,
+                "w": 358,
+                "h": 134
+              },
+              "styles": {
+                "background": "#ffffff",
+                "borderRadius": "16px",
+                "padding": "16px",
+                "gap": "12px",
+                "border": "1px solid #132f6117"
+              },
+              "children": [
+                {
+                  "id": "n58",
+                  "name": "PersonIdentity",
+                  "component": "PersonIdentity",
+                  "componentPath": [
+                    "RenderErrorBoundary",
+                    "OrderDetail",
+                    "BuyerCard",
+                    "PersonIdentity"
+                  ],
+                  "sourceFile": "src/entities/buyer-card/ui/BuyerCard.tsx:31",
+                  "tag": "div",
+                  "kind": "component",
+                  "classes": "flex items-center gap-3",
+                  "rect": {
+                    "x": 33,
+                    "y": 1214,
+                    "w": 324,
+                    "h": 48
+                  },
+                  "styles": {
+                    "gap": "12px"
+                  },
+                  "children": [
+                    {
+                      "id": "n53",
+                      "name": "UserAvatar",
+                      "component": "UserAvatar",
+                      "componentPath": [
+                        "OrderDetail",
+                        "BuyerCard",
+                        "PersonIdentity",
+                        "UserAvatar"
+                      ],
+                      "sourceFile": "src/entities/person/ui/PersonIdentity.tsx:93",
+                      "tag": "span",
+                      "kind": "component",
+                      "classes": "relative shrink-0 inline-flex items-center justify-center rounded-full overflow-hidden text-white",
+                      "rect": {
+                        "x": 33,
+                        "y": 1214,
+                        "w": 48,
+                        "h": 48
+                      },
+                      "styles": {
+                        "background": "#f3ede4",
+                        "borderRadius": "33554400px"
+                      },
+                      "children": [
+                        {
+                          "id": "n52",
+                          "name": "img",
+                          "component": "UserAvatar",
+                          "componentPath": [
+                            "OrderDetail",
+                            "BuyerCard",
+                            "PersonIdentity",
+                            "UserAvatar"
+                          ],
+                          "sourceFile": "src/entities/person/ui/PersonIdentity.tsx:93",
+                          "tag": "img",
+                          "kind": "image",
+                          "classes": "w-full h-full object-cover",
+                          "rect": {
+                            "x": 33,
+                            "y": 1214,
+                            "w": 48,
+                            "h": 48
+                          },
+                          "styles": {}
+                        }
+                      ]
+                    },
+                    {
+                      "id": "n54",
+                      "name": "Dilnoza Rustamova",
+                      "component": "PersonIdentity",
+                      "componentPath": [
+                        "RenderErrorBoundary",
+                        "OrderDetail",
+                        "BuyerCard",
+                        "PersonIdentity"
+                      ],
+                      "sourceFile": "src/entities/buyer-card/ui/BuyerCard.tsx:31",
+                      "tag": "span",
+                      "kind": "text",
+                      "text": "Dilnoza Rustamova",
+                      "classes": "truncate font-semibold text-text text-base",
+                      "rect": {
+                        "x": 93,
+                        "y": 1215,
+                        "w": 264,
+                        "h": 24
+                      },
+                      "styles": {
+                        "fontFamily": "Inter",
+                        "fontSize": "16px",
+                        "fontWeight": "600",
+                        "lineHeight": "24px",
+                        "color": "#132f61"
+                      }
+                    },
+                    {
+                      "id": "n55",
+                      "name": "AtSign",
+                      "component": "AtSign",
+                      "componentPath": [
+                        "OrderDetail",
+                        "BuyerCard",
+                        "PersonIdentity",
+                        "AtSign"
+                      ],
+                      "sourceFile": "src/entities/person/ui/PersonIdentity.tsx:108",
+                      "tag": "svg",
+                      "kind": "component",
+                      "rect": {
+                        "x": 93,
+                        "y": 1245,
+                        "w": 13,
+                        "h": 13
+                      },
+                      "styles": {}
+                    },
+                    {
+                      "id": "n57",
+                      "name": "Button · ID 501234",
+                      "component": "PersonIdentity",
+                      "componentPath": [
+                        "RenderErrorBoundary",
+                        "OrderDetail",
+                        "BuyerCard",
+                        "PersonIdentity"
+                      ],
+                      "sourceFile": "src/entities/buyer-card/ui/BuyerCard.tsx:31",
+                      "tag": "button",
+                      "kind": "button",
+                      "text": "ID 501234",
+                      "classes": "inline-flex shrink-0 items-center gap-1 rounded-md bg-bg-subtle px-1.5 py-0.5",
+                      "rect": {
+                        "x": 176,
+                        "y": 1241,
+                        "w": 84,
+                        "h": 20
+                      },
+                      "styles": {
+                        "fontFamily": "Inter",
+                        "fontSize": "11px",
+                        "fontWeight": "400",
+                        "lineHeight": "16px",
+                        "color": "#4e5f7e",
+                        "background": "#f3ede4",
+                        "borderRadius": "14px",
+                        "padding": "2px 6px",
+                        "gap": "4px"
+                      },
+                      "children": [
+                        {
+                          "id": "n56",
+                          "name": "Copy",
+                          "component": "Copy",
+                          "componentPath": [
+                            "OrderDetail",
+                            "BuyerCard",
+                            "PersonIdentity",
+                            "Copy"
+                          ],
+                          "sourceFile": "src/entities/person/ui/PersonIdentity.tsx:68",
+                          "tag": "svg",
+                          "kind": "component",
+                          "rect": {
+                            "x": 242,
+                            "y": 1245,
+                            "w": 11,
+                            "h": 11
+                          },
+                          "styles": {}
+                        }
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "id": "n60",
+                  "name": "Button · Telegramda",
+                  "component": "BuyerCard",
+                  "componentPath": [
+                    "DataRoutes",
+                    "RenderErrorBoundary",
+                    "OrderDetail",
+                    "BuyerCard"
+                  ],
+                  "sourceFile": "src/pages/order/order-detail/ui/OrderDetail.tsx:445",
+                  "tag": "button",
+                  "kind": "button",
+                  "text": "Telegramda",
+                  "classes": "flex min-h-10 flex-1 items-center justify-center gap-1.5 whitespace-nowrap rounded-xl",
+                  "rect": {
+                    "x": 33,
+                    "y": 1274,
+                    "w": 157,
+                    "h": 40
+                  },
+                  "styles": {
+                    "fontFamily": "Inter",
+                    "fontSize": "14px",
+                    "fontWeight": "500",
+                    "lineHeight": "20px",
+                    "color": "#ee5128",
+                    "borderRadius": "24px",
+                    "padding": "0px 12px",
+                    "gap": "6px"
+                  },
+                  "children": [
+                    {
+                      "id": "n59",
+                      "name": "MessageCircle",
+                      "component": "MessageCircle",
+                      "componentPath": [
+                        "RenderErrorBoundary",
+                        "OrderDetail",
+                        "BuyerCard",
+                        "MessageCircle"
+                      ],
+                      "sourceFile": "src/entities/buyer-card/ui/BuyerCard.tsx:52",
+                      "tag": "svg",
+                      "kind": "component",
+                      "rect": {
+                        "x": 61,
+                        "y": 1286,
+                        "w": 16,
+                        "h": 16
+                      },
+                      "styles": {}
+                    }
+                  ]
+                },
+                {
+                  "id": "n62",
+                  "name": "Button · Bot orqali",
+                  "component": "BuyerCard",
+                  "componentPath": [
+                    "DataRoutes",
+                    "RenderErrorBoundary",
+                    "OrderDetail",
+                    "BuyerCard"
+                  ],
+                  "sourceFile": "src/pages/order/order-detail/ui/OrderDetail.tsx:445",
+                  "tag": "button",
+                  "kind": "button",
+                  "text": "Bot orqali",
+                  "classes": "flex min-h-10 flex-1 items-center justify-center gap-1.5 whitespace-nowrap rounded-xl",
+                  "rect": {
+                    "x": 198,
+                    "y": 1274,
+                    "w": 159,
+                    "h": 40
+                  },
+                  "styles": {
+                    "fontFamily": "Inter",
+                    "fontSize": "14px",
+                    "fontWeight": "500",
+                    "lineHeight": "20px",
+                    "color": "#132f61",
+                    "background": "#ffffff",
+                    "borderRadius": "24px",
+                    "padding": "0px 12px",
+                    "gap": "6px",
+                    "border": "1px solid #132f6117"
+                  },
+                  "children": [
+                    {
+                      "id": "n61",
+                      "name": "Send",
+                      "component": "Send",
+                      "componentPath": [
+                        "RenderErrorBoundary",
+                        "OrderDetail",
+                        "BuyerCard",
+                        "Send"
+                      ],
+                      "sourceFile": "src/entities/buyer-card/ui/BuyerCard.tsx:64",
+                      "tag": "svg",
+                      "kind": "component",
+                      "rect": {
+                        "x": 235,
+                        "y": 1287,
+                        "w": 15,
+                        "h": 15
+                      },
+                      "styles": {}
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "n68",
+              "name": "section",
+              "component": "OrderDetail",
+              "componentPath": [
+                "DataRoutes",
+                "RenderErrorBoundary",
+                "OrderDetail"
+              ],
+              "sourceFile": "src/shared/layouts/base-layout/BaseLayout.tsx:65",
+              "tag": "section",
+              "kind": "section",
+              "classes": "rd-card overflow-hidden",
+              "rect": {
+                "x": 16,
+                "y": 1343,
+                "w": 358,
+                "h": 66
+              },
+              "styles": {
+                "background": "#ffffff",
+                "borderRadius": "20px",
+                "border": "1px solid #132f6117"
+              },
+              "children": [
+                {
+                  "id": "n67",
+                  "name": "label",
+                  "component": "OrderDetail",
+                  "componentPath": [
+                    "DataRoutes",
+                    "RenderErrorBoundary",
+                    "OrderDetail"
+                  ],
+                  "sourceFile": "src/shared/layouts/base-layout/BaseLayout.tsx:65",
+                  "tag": "label",
+                  "kind": "container",
+                  "classes": "tgui-b5d680db78c4cc2e tgui-34eb6f8b96874d40 tgui-b8dfba0b5c3d054c tgui-7b5bccbb645b495f tgui-6c49dadccf648a5b",
+                  "rect": {
+                    "x": 17,
+                    "y": 1344,
+                    "w": 356,
+                    "h": 64
+                  },
+                  "styles": {
+                    "padding": "0px 16px",
+                    "gap": "16px"
+                  },
+                  "children": [
+                    {
+                      "id": "n64",
+                      "name": "Du",
+                      "component": "Du",
+                      "componentPath": [
+                        "DataRoutes",
+                        "RenderErrorBoundary",
+                        "OrderDetail",
+                        "Du"
+                      ],
+                      "sourceFile": "src/pages/order/order-detail/ui/OrderDetail.tsx:457",
+                      "tag": "svg",
+                      "kind": "component",
+                      "rect": {
+                        "x": 33,
+                        "y": 1366,
+                        "w": 20,
+                        "h": 20
+                      },
+                      "styles": {}
+                    },
+                    {
+                      "id": "n65",
+                      "name": "Sinov buyurtmasi",
+                      "component": "OrderDetail",
+                      "componentPath": [
+                        "DataRoutes",
+                        "RenderErrorBoundary",
+                        "OrderDetail"
+                      ],
+                      "sourceFile": "src/shared/layouts/base-layout/BaseLayout.tsx:65",
+                      "tag": "span",
+                      "kind": "text",
+                      "text": "Sinov buyurtmasi",
+                      "classes": "tgui-1c6d7865a76a19bc",
+                      "rect": {
+                        "x": 69,
+                        "y": 1356,
+                        "w": 131,
+                        "h": 22
+                      },
+                      "styles": {
+                        "fontFamily": "system-ui",
+                        "fontSize": "17px",
+                        "fontWeight": "400",
+                        "lineHeight": "22px",
+                        "color": "#132f61"
+                      }
+                    },
+                    {
+                      "id": "n66",
+                      "name": "Statistika hisob-kitobiga qo'shilmaydi",
+                      "component": "OrderDetail",
+                      "componentPath": [
+                        "DataRoutes",
+                        "RenderErrorBoundary",
+                        "OrderDetail"
+                      ],
+                      "sourceFile": "src/shared/layouts/base-layout/BaseLayout.tsx:65",
+                      "tag": "span",
+                      "kind": "text",
+                      "text": "Statistika hisob-kitobiga qo'shilmaydi",
+                      "classes": "tgui-c3e2e598bd70eee6 tgui-080a44e6ac3f4d27 tgui-5b8bdfbd2af10f59 tgui-2916d621b0ea5857 tgui-fc059ed3ac5799a6",
+                      "rect": {
+                        "x": 69,
+                        "y": 1380,
+                        "w": 288,
+                        "h": 16
+                      },
+                      "styles": {
+                        "fontFamily": "system-ui",
+                        "fontSize": "13px",
+                        "fontWeight": "400",
+                        "lineHeight": "16px",
+                        "color": "#4e5f7e"
+                      }
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "n75",
+              "name": "div",
+              "component": "OrderDetail",
+              "componentPath": [
+                "DataRoutes",
+                "RenderErrorBoundary",
+                "OrderDetail"
+              ],
+              "sourceFile": "src/shared/layouts/base-layout/BaseLayout.tsx:65",
+              "tag": "div",
+              "kind": "section",
+              "classes": "tgui-7a5facec9dc28fae tgui-01790b7e59088ea5 bg-bg border-t border-border",
+              "rect": {
+                "x": 0,
+                "y": 1444,
+                "w": 390,
+                "h": 69
+              },
+              "styles": {
+                "background": "#f8f4eee0",
+                "border": "1px solid #132f6117"
+              },
+              "children": [
+                {
+                  "id": "n71",
+                  "name": "OrderPaymentActionModal",
+                  "component": "OrderPaymentActionModal",
+                  "componentPath": [
+                    "DataRoutes",
+                    "RenderErrorBoundary",
+                    "OrderDetail",
+                    "OrderPaymentActionModal"
+                  ],
+                  "sourceFile": "src/pages/order/order-detail/ui/OrderDetail.tsx:488",
+                  "tag": "div",
+                  "kind": "component",
+                  "rect": {
+                    "x": 16,
+                    "y": 1457,
+                    "w": 174,
+                    "h": 44
+                  },
+                  "styles": {},
+                  "children": [
+                    {
+                      "id": "n70",
+                      "name": "Button · Rad etish",
+                      "component": "OrderPaymentActionModal",
+                      "componentPath": [
+                        "DataRoutes",
+                        "RenderErrorBoundary",
+                        "OrderDetail",
+                        "OrderPaymentActionModal"
+                      ],
+                      "sourceFile": "src/pages/order/order-detail/ui/OrderDetail.tsx:488",
+                      "tag": "button",
+                      "kind": "button",
+                      "text": "Rad etish",
+                      "classes": "rd-press flex h-11 w-full items-center justify-center gap-1.5 rounded-[14px]",
+                      "rect": {
+                        "x": 16,
+                        "y": 1457,
+                        "w": 174,
+                        "h": 44
+                      },
+                      "styles": {
+                        "fontFamily": "Inter",
+                        "fontSize": "14px",
+                        "fontWeight": "600",
+                        "lineHeight": "20px",
+                        "color": "#d4373c",
+                        "background": "#fef2f2",
+                        "borderRadius": "14px",
+                        "gap": "6px",
+                        "border": "1px solid #f5c2c4"
+                      },
+                      "children": [
+                        {
+                          "id": "n69",
+                          "name": "svg",
+                          "component": "OrderPaymentActionModal",
+                          "componentPath": [
+                            "DataRoutes",
+                            "RenderErrorBoundary",
+                            "OrderDetail",
+                            "OrderPaymentActionModal"
+                          ],
+                          "sourceFile": "src/pages/order/order-detail/ui/OrderDetail.tsx:488",
+                          "tag": "svg",
+                          "kind": "image",
+                          "rect": {
+                            "x": 62,
+                            "y": 1471,
+                            "w": 16,
+                            "h": 16
+                          },
+                          "styles": {}
+                        }
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "id": "n74",
+                  "name": "OrderPaymentActionModal",
+                  "component": "OrderPaymentActionModal",
+                  "componentPath": [
+                    "DataRoutes",
+                    "RenderErrorBoundary",
+                    "OrderDetail",
+                    "OrderPaymentActionModal"
+                  ],
+                  "sourceFile": "src/pages/order/order-detail/ui/OrderDetail.tsx:502",
+                  "tag": "div",
+                  "kind": "component",
+                  "rect": {
+                    "x": 200,
+                    "y": 1457,
+                    "w": 174,
+                    "h": 44
+                  },
+                  "styles": {},
+                  "children": [
+                    {
+                      "id": "n73",
+                      "name": "Button · Tasdiqlash",
+                      "component": "OrderPaymentActionModal",
+                      "componentPath": [
+                        "DataRoutes",
+                        "RenderErrorBoundary",
+                        "OrderDetail",
+                        "OrderPaymentActionModal"
+                      ],
+                      "sourceFile": "src/pages/order/order-detail/ui/OrderDetail.tsx:502",
+                      "tag": "button",
+                      "kind": "button",
+                      "text": "Tasdiqlash",
+                      "classes": "rd-cta rd-press flex h-11 w-full items-center justify-center gap-1.5",
+                      "rect": {
+                        "x": 200,
+                        "y": 1457,
+                        "w": 174,
+                        "h": 44
+                      },
+                      "styles": {
+                        "fontFamily": "Inter",
+                        "fontSize": "14px",
+                        "fontWeight": "600",
+                        "lineHeight": "20px",
+                        "color": "#ffffff",
+                        "borderRadius": "14px",
+                        "gap": "6px"
+                      },
+                      "children": [
+                        {
+                          "id": "n72",
+                          "name": "Check",
+                          "component": "Check",
+                          "componentPath": [
+                            "RenderErrorBoundary",
+                            "OrderDetail",
+                            "OrderPaymentActionModal",
+                            "Check"
+                          ],
+                          "sourceFile": "src/pages/order/order-detail/ui/OrderDetail.tsx:512",
+                          "tag": "svg",
+                          "kind": "component",
+                          "rect": {
+                            "x": 241,
+                            "y": 1471,
+                            "w": 16,
+                            "h": 16
+                          },
+                          "styles": {}
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

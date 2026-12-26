@@ -5,7 +5,7 @@
     {
       "id": "kashfiyotchim",
       "name": "Kashfiyotchim",
-      "tagline": "Member & Admin Telegram Mini Apps (19 screens)",
+      "tagline": "Member & Admin Telegram Mini Apps (25 screens)",
       "status": "active",
       "accentColor": "#2465bf",
       "platform": "Telegram Mini App · React/TS",
@@ -61,43 +61,28 @@
           "color": "#c026d3"
         }
       ],
-      "screenCount": 19,
-      "updatedAtLocal": "2026-12-18 06:35"
+      "screenCount": 25,
+      "updatedAtLocal": "2026-12-20 03:00"
     },
     {
       "id": "goal-tracker",
       "name": "Goal Tracker",
-      "tagline": "Flutter Mobile App · Light & Dark Screens (26 screens)",
+      "tagline": "Flutter Mobile App · Live Components (26 screens)",
       "status": "active",
       "accentColor": "#0d9488",
-      "platform": "Flutter · Android / iOS",
+      "platform": "Flutter · Live Components",
       "codeHint": "goal-tracker/lib/simple/",
-      "captureCommandTemplate": "ONLY={{screenId}} sh dev_tools/screenshots.sh",
+      "captureCommandTemplate": "ONLY={{screenId}} sh dev_tools/export_design_board.sh",
       "groups": [
         {
-          "id": "todo",
-          "label": "To Do",
-          "color": "#0d9488"
+          "id": "android",
+          "label": "Android",
+          "color": "#16a34a"
         },
         {
-          "id": "goals",
-          "label": "Goals",
-          "color": "#2563eb"
-        },
-        {
-          "id": "notes",
-          "label": "Notes",
-          "color": "#d97706"
-        },
-        {
-          "id": "onboarding",
-          "label": "Onboarding & Templates",
-          "color": "#8b5cf6"
-        },
-        {
-          "id": "settings",
-          "label": "Settings",
-          "color": "#64748b"
+          "id": "ios",
+          "label": "iOS",
+          "color": "#2b5fd9"
         }
       ],
       "features": [
@@ -132,8 +117,8 @@
           "color": "#64748b"
         }
       ],
-      "screenCount": 26,
-      "updatedAtLocal": "2026-12-18 06:38"
+      "screenCount": 53,
+      "updatedAtLocal": "2026-12-26 21:36"
     },
     {
       "id": "voice-bridge",
@@ -149,15 +134,17 @@
     {
       "id": "raqamli-dokon",
       "name": "Raqamli Dokon",
-      "tagline": "Client & Admin Telegram Mini Apps",
-      "status": "planned",
-      "accentColor": "#059669",
+      "tagline": "Client & Admin Telegram Mini Apps (36 screens)",
+      "status": "active",
+      "accentColor": "#ee5128",
       "platform": "Telegram Mini App · React/TS",
+      "codeHint": "front/client/src or front/admin/src",
+      "captureCommandTemplate": "scripts/design-board/capture.sh --screen {{screenId}}",
       "groups": [
         {
           "id": "client",
           "label": "Client",
-          "color": "#059669"
+          "color": "#ee5128"
         },
         {
           "id": "admin",
@@ -165,8 +152,58 @@
           "color": "#2563eb"
         }
       ],
-      "features": [],
-      "screenCount": 0
+      "features": [
+        {
+          "id": "c-storefront",
+          "label": "Storefront & Catalog",
+          "group": "client",
+          "color": "#ee5128"
+        },
+        {
+          "id": "c-product",
+          "label": "Product & Combos",
+          "group": "client",
+          "color": "#f97316"
+        },
+        {
+          "id": "c-checkout",
+          "label": "Cart, Checkout & Orders",
+          "group": "client",
+          "color": "#ea580c"
+        },
+        {
+          "id": "a-markets",
+          "label": "Markets & Onboarding",
+          "group": "admin",
+          "color": "#2563eb"
+        },
+        {
+          "id": "a-catalog",
+          "label": "Products, Catalogs & Combos",
+          "group": "admin",
+          "color": "#3b82f6"
+        },
+        {
+          "id": "a-orders",
+          "label": "Orders & Monitoring",
+          "group": "admin",
+          "color": "#7c3aed"
+        },
+        {
+          "id": "a-stats",
+          "label": "Statistics & Sales",
+          "group": "admin",
+          "color": "#0d9488"
+        },
+        {
+          "id": "a-settings-fee",
+          "label": "Settings, Channels & Fees",
+          "group": "admin",
+          "color": "#0284c7"
+        }
+      ],
+      "screenCount": 36,
+      "updatedAtLocal": "2026-12-24 20:37"
     },
     {
       "id": "vazifa",

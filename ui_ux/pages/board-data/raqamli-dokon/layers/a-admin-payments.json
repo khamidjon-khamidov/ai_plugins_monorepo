@@ -1,0 +1,1614 @@
+{
+  "version": 1,
+  "screenId": "a-admin-payments",
+  "width": 390,
+  "height": 844,
+  "capturedAt": "2026-12-24 20:14",
+  "nodeCount": 56,
+  "nodes": [
+    {
+      "id": "n56",
+      "name": "RenderErrorBoundary",
+      "component": "RenderErrorBoundary",
+      "componentPath": [
+        "DataRoutes",
+        "RenderErrorBoundary"
+      ],
+      "sourceFile": "src/app/App.tsx:8",
+      "tag": "div",
+      "kind": "component",
+      "classes": "min-h-screen",
+      "rect": {
+        "x": 0,
+        "y": 0,
+        "w": 390,
+        "h": 844
+      },
+      "styles": {},
+      "children": [
+        {
+          "id": "n55",
+          "name": "MarketList",
+          "component": "MarketList",
+          "componentPath": [
+            "DataRoutes",
+            "RenderErrorBoundary",
+            "MarketList"
+          ],
+          "sourceFile": "src/shared/layouts/base-layout/BaseLayout.tsx:65",
+          "tag": "div",
+          "kind": "component",
+          "classes": "w-full rd-container",
+          "rect": {
+            "x": 0,
+            "y": 0,
+            "w": 390,
+            "h": 729
+          },
+          "styles": {
+            "padding": "16px"
+          },
+          "children": [
+            {
+              "id": "n3",
+              "name": "ScreenTitle",
+              "component": "ScreenTitle",
+              "componentPath": [
+                "DataRoutes",
+                "RenderErrorBoundary",
+                "MarketList",
+                "ScreenTitle"
+              ],
+              "sourceFile": "src/pages/market/market-list/ui/MarketList.tsx:236",
+              "tag": "header",
+              "kind": "component",
+              "classes": "rd-rise flex items-end justify-between gap-3 pb-1",
+              "rect": {
+                "x": 16,
+                "y": 16,
+                "w": 244,
+                "h": 59
+              },
+              "styles": {
+                "padding": "0px 0px 4px 0px",
+                "gap": "12px"
+              },
+              "children": [
+                {
+                  "id": "n1",
+                  "name": "Platforma",
+                  "component": "ScreenTitle",
+                  "componentPath": [
+                    "DataRoutes",
+                    "RenderErrorBoundary",
+                    "MarketList",
+                    "ScreenTitle"
+                  ],
+                  "sourceFile": "src/pages/market/market-list/ui/MarketList.tsx:236",
+                  "tag": "h1",
+                  "kind": "text",
+                  "text": "Platforma",
+                  "classes": "text-[1.625rem] font-semibold leading-tight tracking-[-0.025em] text-text",
+                  "rect": {
+                    "x": 16,
+                    "y": 16,
+                    "w": 244,
+                    "h": 33
+                  },
+                  "styles": {
+                    "fontFamily": "Inter",
+                    "fontSize": "26px",
+                    "fontWeight": "600",
+                    "lineHeight": "33px",
+                    "color": "#132f61"
+                  }
+                },
+                {
+                  "id": "n2",
+                  "name": "Barcha do'konlar · Admin boshqaruvi",
+                  "component": "ScreenTitle",
+                  "componentPath": [
+                    "DataRoutes",
+                    "RenderErrorBoundary",
+                    "MarketList",
+                    "ScreenTitle"
+                  ],
+                  "sourceFile": "src/pages/market/market-list/ui/MarketList.tsx:236",
+                  "tag": "p",
+                  "kind": "text",
+                  "text": "Barcha do'konlar · Admin boshqaruvi",
+                  "classes": "mt-0.5 text-sm text-text-secondary",
+                  "rect": {
+                    "x": 16,
+                    "y": 51,
+                    "w": 244,
+                    "h": 20
+                  },
+                  "styles": {
+                    "fontFamily": "Inter",
+                    "fontSize": "14px",
+                    "fontWeight": "400",
+                    "lineHeight": "20px",
+                    "color": "#4e5f7e"
+                  }
+                }
+              ]
+            },
+            {
+              "id": "n4",
+              "name": "Admin",
+              "component": "MarketList",
+              "componentPath": [
+                "DataRoutes",
+                "RenderErrorBoundary",
+                "MarketList"
+              ],
+              "sourceFile": "src/shared/layouts/base-layout/BaseLayout.tsx:65",
+              "tag": "span",
+              "kind": "text",
+              "text": "Admin",
+              "classes": "mt-1 rounded-full bg-owner px-2.5 py-1 text-[11px] font-semibold text-white",
+              "rect": {
+                "x": 320,
+                "y": 20,
+                "w": 54,
+                "h": 25
+              },
+              "styles": {
+                "fontFamily": "Inter",
+                "fontSize": "11px",
+                "fontWeight": "600",
+                "lineHeight": "17px",
+                "color": "#ffffff",
+                "background": "#132f61",
+                "borderRadius": "33554400px",
+                "padding": "4px 10px"
+              }
+            },
+            {
+              "id": "n8",
+              "name": "div",
+              "component": "MarketList",
+              "componentPath": [
+                "DataRoutes",
+                "RenderErrorBoundary",
+                "MarketList"
+              ],
+              "sourceFile": "src/shared/layouts/base-layout/BaseLayout.tsx:65",
+              "tag": "div",
+              "kind": "section",
+              "classes": "mt-3.5 grid grid-cols-2 gap-1 rounded-[14px] bg-[#ede5da] p-1 text-[13px]",
+              "rect": {
+                "x": 16,
+                "y": 89,
+                "w": 358,
+                "h": 44
+              },
+              "styles": {
+                "background": "#ede5da",
+                "borderRadius": "14px",
+                "padding": "4px",
+                "gap": "4px"
+              },
+              "children": [
+                {
+                  "id": "n5",
+                  "name": "Button · Do'konlar (3)",
+                  "component": "MarketList",
+                  "componentPath": [
+                    "DataRoutes",
+                    "RenderErrorBoundary",
+                    "MarketList"
+                  ],
+                  "sourceFile": "src/shared/layouts/base-layout/BaseLayout.tsx:65",
+                  "tag": "button",
+                  "kind": "button",
+                  "text": "Do'konlar (3)",
+                  "classes": "h-9 rounded-[10px] transition-colors text-text-secondary",
+                  "rect": {
+                    "x": 20,
+                    "y": 93,
+                    "w": 173,
+                    "h": 36
+                  },
+                  "styles": {
+                    "fontFamily": "Inter",
+                    "fontSize": "13px",
+                    "fontWeight": "600",
+                    "lineHeight": "20px",
+                    "color": "#4e5f7e",
+                    "borderRadius": "10px"
+                  }
+                },
+                {
+                  "id": "n7",
+                  "name": "Button · To'lovlar",
+                  "component": "MarketList",
+                  "componentPath": [
+                    "DataRoutes",
+                    "RenderErrorBoundary",
+                    "MarketList"
+                  ],
+                  "sourceFile": "src/shared/layouts/base-layout/BaseLayout.tsx:65",
+                  "tag": "button",
+                  "kind": "button",
+                  "text": "To'lovlar",
+                  "classes": "flex h-9 items-center justify-center gap-1.5 rounded-[10px] transition-colors bg-white",
+                  "rect": {
+                    "x": 197,
+                    "y": 93,
+                    "w": 173,
+                    "h": 36
+                  },
+                  "styles": {
+                    "fontFamily": "Inter",
+                    "fontSize": "13px",
+                    "fontWeight": "600",
+                    "lineHeight": "20px",
+                    "color": "#132f61",
+                    "background": "#ffffff",
+                    "borderRadius": "10px",
+                    "gap": "6px"
+                  },
+                  "children": [
+                    {
+                      "id": "n6",
+                      "name": "2",
+                      "component": "MarketList",
+                      "componentPath": [
+                        "DataRoutes",
+                        "RenderErrorBoundary",
+                        "MarketList"
+                      ],
+                      "sourceFile": "src/shared/layouts/base-layout/BaseLayout.tsx:65",
+                      "tag": "span",
+                      "kind": "text",
+                      "text": "2",
+                      "classes": "rd-number rounded-full bg-accent px-1.5 py-0.5 text-[10.5px] font-bold text-white",
+                      "rect": {
+                        "x": 304,
+                        "y": 101,
+                        "w": 19,
+                        "h": 20
+                      },
+                      "styles": {
+                        "fontFamily": "Inter",
+                        "fontSize": "11px",
+                        "fontWeight": "700",
+                        "lineHeight": "16px",
+                        "color": "#ffffff",
+                        "background": "#ee5128",
+                        "borderRadius": "33554400px",
+                        "padding": "2px 6px"
+                      }
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "n54",
+              "name": "AdminPayments",
+              "component": "AdminPayments",
+              "componentPath": [
+                "DataRoutes",
+                "RenderErrorBoundary",
+                "MarketList",
+                "AdminPayments"
+              ],
+              "sourceFile": "src/pages/market/market-list/ui/MarketList.tsx:298",
+              "tag": "div",
+              "kind": "component",
+              "rect": {
+                "x": 16,
+                "y": 149,
+                "w": 358,
+                "h": 564
+              },
+              "styles": {},
+              "children": [
+                {
+                  "id": "n11",
+                  "name": "div",
+                  "component": "AdminPayments",
+                  "componentPath": [
+                    "DataRoutes",
+                    "RenderErrorBoundary",
+                    "MarketList",
+                    "AdminPayments"
+                  ],
+                  "sourceFile": "src/pages/market/market-list/ui/MarketList.tsx:298",
+                  "tag": "div",
+                  "kind": "section",
+                  "classes": "rd-card flex flex-col items-center gap-0.5 px-2.5 py-2.5 text-center",
+                  "rect": {
+                    "x": 16,
+                    "y": 157,
+                    "w": 114,
+                    "h": 64
+                  },
+                  "styles": {
+                    "background": "#ffffff",
+                    "borderRadius": "20px",
+                    "padding": "10px",
+                    "gap": "2px",
+                    "border": "1px solid #132f6117"
+                  },
+                  "children": [
+                    {
+                      "id": "n9",
+                      "name": "2",
+                      "component": "AdminPayments",
+                      "componentPath": [
+                        "DataRoutes",
+                        "RenderErrorBoundary",
+                        "MarketList",
+                        "AdminPayments"
+                      ],
+                      "sourceFile": "src/pages/market/market-list/ui/MarketList.tsx:298",
+                      "tag": "span",
+                      "kind": "text",
+                      "text": "2",
+                      "classes": "rd-number max-w-full truncate text-lg font-bold leading-6 text-accent",
+                      "rect": {
+                        "x": 67,
+                        "y": 168,
+                        "w": 12,
+                        "h": 24
+                      },
+                      "styles": {
+                        "fontFamily": "Inter",
+                        "fontSize": "18px",
+                        "fontWeight": "700",
+                        "lineHeight": "24px",
+                        "color": "#ee5128"
+                      }
+                    },
+                    {
+                      "id": "n10",
+                      "name": "Tekshirish",
+                      "component": "AdminPayments",
+                      "componentPath": [
+                        "DataRoutes",
+                        "RenderErrorBoundary",
+                        "MarketList",
+                        "AdminPayments"
+                      ],
+                      "sourceFile": "src/pages/market/market-list/ui/MarketList.tsx:298",
+                      "tag": "span",
+                      "kind": "text",
+                      "text": "Tekshirish",
+                      "classes": "truncate text-[11px] font-medium leading-4 text-text-secondary",
+                      "rect": {
+                        "x": 46,
+                        "y": 194,
+                        "w": 54,
+                        "h": 16
+                      },
+                      "styles": {
+                        "fontFamily": "Inter",
+                        "fontSize": "11px",
+                        "fontWeight": "500",
+                        "lineHeight": "16px",
+                        "color": "#4e5f7e"
+                      }
+                    }
+                  ]
+                },
+                {
+                  "id": "n14",
+                  "name": "div",
+                  "component": "AdminPayments",
+                  "componentPath": [
+                    "DataRoutes",
+                    "RenderErrorBoundary",
+                    "MarketList",
+                    "AdminPayments"
+                  ],
+                  "sourceFile": "src/pages/market/market-list/ui/MarketList.tsx:298",
+                  "tag": "div",
+                  "kind": "section",
+                  "classes": "rd-card flex flex-col items-center gap-0.5 px-2.5 py-2.5 text-center",
+                  "rect": {
+                    "x": 138,
+                    "y": 157,
+                    "w": 114,
+                    "h": 64
+                  },
+                  "styles": {
+                    "background": "#ffffff",
+                    "borderRadius": "20px",
+                    "padding": "10px",
+                    "gap": "2px",
+                    "border": "1px solid #132f6117"
+                  },
+                  "children": [
+                    {
+                      "id": "n12",
+                      "name": "1",
+                      "component": "AdminPayments",
+                      "componentPath": [
+                        "DataRoutes",
+                        "RenderErrorBoundary",
+                        "MarketList",
+                        "AdminPayments"
+                      ],
+                      "sourceFile": "src/pages/market/market-list/ui/MarketList.tsx:298",
+                      "tag": "span",
+                      "kind": "text",
+                      "text": "1",
+                      "classes": "rd-number max-w-full truncate text-lg font-bold leading-6 text-text",
+                      "rect": {
+                        "x": 189,
+                        "y": 168,
+                        "w": 12,
+                        "h": 24
+                      },
+                      "styles": {
+                        "fontFamily": "Inter",
+                        "fontSize": "18px",
+                        "fontWeight": "700",
+                        "lineHeight": "24px",
+                        "color": "#132f61"
+                      }
+                    },
+                    {
+                      "id": "n13",
+                      "name": "Qarzdorlar",
+                      "component": "AdminPayments",
+                      "componentPath": [
+                        "DataRoutes",
+                        "RenderErrorBoundary",
+                        "MarketList",
+                        "AdminPayments"
+                      ],
+                      "sourceFile": "src/pages/market/market-list/ui/MarketList.tsx:298",
+                      "tag": "span",
+                      "kind": "text",
+                      "text": "Qarzdorlar",
+                      "classes": "truncate text-[11px] font-medium leading-4 text-text-secondary",
+                      "rect": {
+                        "x": 167,
+                        "y": 194,
+                        "w": 56,
+                        "h": 16
+                      },
+                      "styles": {
+                        "fontFamily": "Inter",
+                        "fontSize": "11px",
+                        "fontWeight": "500",
+                        "lineHeight": "16px",
+                        "color": "#4e5f7e"
+                      }
+                    }
+                  ]
+                },
+                {
+                  "id": "n17",
+                  "name": "div",
+                  "component": "AdminPayments",
+                  "componentPath": [
+                    "DataRoutes",
+                    "RenderErrorBoundary",
+                    "MarketList",
+                    "AdminPayments"
+                  ],
+                  "sourceFile": "src/pages/market/market-list/ui/MarketList.tsx:298",
+                  "tag": "div",
+                  "kind": "section",
+                  "classes": "rd-card flex flex-col items-center gap-0.5 px-2.5 py-2.5 text-center",
+                  "rect": {
+                    "x": 260,
+                    "y": 157,
+                    "w": 114,
+                    "h": 64
+                  },
+                  "styles": {
+                    "background": "#ffffff",
+                    "borderRadius": "20px",
+                    "padding": "10px",
+                    "gap": "2px",
+                    "border": "1px solid #132f6117"
+                  },
+                  "children": [
+                    {
+                      "id": "n15",
+                      "name": "150 ming",
+                      "component": "AdminPayments",
+                      "componentPath": [
+                        "DataRoutes",
+                        "RenderErrorBoundary",
+                        "MarketList",
+                        "AdminPayments"
+                      ],
+                      "sourceFile": "src/pages/market/market-list/ui/MarketList.tsx:298",
+                      "tag": "span",
+                      "kind": "text",
+                      "text": "150 ming",
+                      "classes": "rd-number max-w-full truncate text-lg font-bold leading-6 text-text",
+                      "rect": {
+                        "x": 275,
+                        "y": 168,
+                        "w": 83,
+                        "h": 24
+                      },
+                      "styles": {
+                        "fontFamily": "Inter",
+                        "fontSize": "18px",
+                        "fontWeight": "700",
+                        "lineHeight": "24px",
+                        "color": "#132f61"
+                      }
+                    },
+                    {
+                      "id": "n16",
+                      "name": "Jami qarz",
+                      "component": "AdminPayments",
+                      "componentPath": [
+                        "DataRoutes",
+                        "RenderErrorBoundary",
+                        "MarketList",
+                        "AdminPayments"
+                      ],
+                      "sourceFile": "src/pages/market/market-list/ui/MarketList.tsx:298",
+                      "tag": "span",
+                      "kind": "text",
+                      "text": "Jami qarz",
+                      "classes": "truncate text-[11px] font-medium leading-4 text-text-secondary",
+                      "rect": {
+                        "x": 291,
+                        "y": 194,
+                        "w": 52,
+                        "h": 16
+                      },
+                      "styles": {
+                        "fontFamily": "Inter",
+                        "fontSize": "11px",
+                        "fontWeight": "500",
+                        "lineHeight": "16px",
+                        "color": "#4e5f7e"
+                      }
+                    }
+                  ]
+                },
+                {
+                  "id": "n24",
+                  "name": "PillTabs",
+                  "component": "PillTabs",
+                  "componentPath": [
+                    "RenderErrorBoundary",
+                    "MarketList",
+                    "AdminPayments",
+                    "PillTabs"
+                  ],
+                  "sourceFile": "src/widgets/admin-payments/ui/AdminPayments.tsx:200",
+                  "tag": "div",
+                  "kind": "component",
+                  "classes": "-mx-4 flex gap-2 overflow-x-auto px-4 pb-1 pt-0.5 [scrollbar-width:none]",
+                  "rect": {
+                    "x": 0,
+                    "y": 237,
+                    "w": 390,
+                    "h": 42
+                  },
+                  "styles": {
+                    "padding": "2px 16px 4px 16px",
+                    "gap": "8px"
+                  },
+                  "children": [
+                    {
+                      "id": "n19",
+                      "name": "Button · Tekshirish",
+                      "component": "PillTabs",
+                      "componentPath": [
+                        "RenderErrorBoundary",
+                        "MarketList",
+                        "AdminPayments",
+                        "PillTabs"
+                      ],
+                      "sourceFile": "src/widgets/admin-payments/ui/AdminPayments.tsx:200",
+                      "tag": "button",
+                      "kind": "button",
+                      "text": "Tekshirish",
+                      "classes": "rd-press flex h-9 shrink-0 items-center gap-1.5 rounded-full px-4",
+                      "rect": {
+                        "x": 16,
+                        "y": 239,
+                        "w": 128,
+                        "h": 36
+                      },
+                      "styles": {
+                        "fontFamily": "Inter",
+                        "fontSize": "14px",
+                        "fontWeight": "600",
+                        "lineHeight": "20px",
+                        "color": "#ffffff",
+                        "background": "#132f61",
+                        "borderRadius": "33554400px",
+                        "padding": "0px 16px",
+                        "gap": "6px"
+                      },
+                      "children": [
+                        {
+                          "id": "n18",
+                          "name": "2",
+                          "component": "PillTabs",
+                          "componentPath": [
+                            "RenderErrorBoundary",
+                            "MarketList",
+                            "AdminPayments",
+                            "PillTabs"
+                          ],
+                          "sourceFile": "src/widgets/admin-payments/ui/AdminPayments.tsx:200",
+                          "tag": "span",
+                          "kind": "text",
+                          "text": "2",
+                          "classes": "rd-number min-w-5 rounded-full px-1.5 text-center text-xs leading-5 bg-accent",
+                          "rect": {
+                            "x": 108,
+                            "y": 247,
+                            "w": 20,
+                            "h": 20
+                          },
+                          "styles": {
+                            "fontFamily": "Inter",
+                            "fontSize": "12px",
+                            "fontWeight": "600",
+                            "lineHeight": "20px",
+                            "color": "#ffffff",
+                            "background": "#ee5128",
+                            "borderRadius": "33554400px",
+                            "padding": "0px 6px"
+                          }
+                        }
+                      ]
+                    },
+                    {
+                      "id": "n21",
+                      "name": "Button · Qarzdorlar",
+                      "component": "PillTabs",
+                      "componentPath": [
+                        "RenderErrorBoundary",
+                        "MarketList",
+                        "AdminPayments",
+                        "PillTabs"
+                      ],
+                      "sourceFile": "src/widgets/admin-payments/ui/AdminPayments.tsx:200",
+                      "tag": "button",
+                      "kind": "button",
+                      "text": "Qarzdorlar",
+                      "classes": "rd-press flex h-9 shrink-0 items-center gap-1.5 rounded-full px-4",
+                      "rect": {
+                        "x": 152,
+                        "y": 239,
+                        "w": 132,
+                        "h": 36
+                      },
+                      "styles": {
+                        "fontFamily": "Inter",
+                        "fontSize": "14px",
+                        "fontWeight": "600",
+                        "lineHeight": "20px",
+                        "color": "#4e5f7e",
+                        "background": "#ffffff",
+                        "borderRadius": "33554400px",
+                        "padding": "0px 16px",
+                        "gap": "6px",
+                        "border": "1px solid #132f6117"
+                      },
+                      "children": [
+                        {
+                          "id": "n20",
+                          "name": "1",
+                          "component": "PillTabs",
+                          "componentPath": [
+                            "RenderErrorBoundary",
+                            "MarketList",
+                            "AdminPayments",
+                            "PillTabs"
+                          ],
+                          "sourceFile": "src/widgets/admin-payments/ui/AdminPayments.tsx:200",
+                          "tag": "span",
+                          "kind": "text",
+                          "text": "1",
+                          "classes": "rd-number min-w-5 rounded-full px-1.5 text-center text-xs leading-5 bg-white/70",
+                          "rect": {
+                            "x": 247,
+                            "y": 247,
+                            "w": 20,
+                            "h": 20
+                          },
+                          "styles": {
+                            "fontFamily": "Inter",
+                            "fontSize": "12px",
+                            "fontWeight": "600",
+                            "lineHeight": "20px",
+                            "color": "#132f61",
+                            "borderRadius": "33554400px",
+                            "padding": "0px 6px"
+                          }
+                        }
+                      ]
+                    },
+                    {
+                      "id": "n22",
+                      "name": "Button · Tarix",
+                      "component": "PillTabs",
+                      "componentPath": [
+                        "RenderErrorBoundary",
+                        "MarketList",
+                        "AdminPayments",
+                        "PillTabs"
+                      ],
+                      "sourceFile": "src/widgets/admin-payments/ui/AdminPayments.tsx:200",
+                      "tag": "button",
+                      "kind": "button",
+                      "text": "Tarix",
+                      "classes": "rd-press flex h-9 shrink-0 items-center gap-1.5 rounded-full px-4",
+                      "rect": {
+                        "x": 292,
+                        "y": 239,
+                        "w": 68,
+                        "h": 36
+                      },
+                      "styles": {
+                        "fontFamily": "Inter",
+                        "fontSize": "14px",
+                        "fontWeight": "600",
+                        "lineHeight": "20px",
+                        "color": "#4e5f7e",
+                        "background": "#ffffff",
+                        "borderRadius": "33554400px",
+                        "padding": "0px 16px",
+                        "gap": "6px",
+                        "border": "1px solid #132f6117"
+                      }
+                    },
+                    {
+                      "id": "n23",
+                      "name": "Button · Tariflar",
+                      "component": "PillTabs",
+                      "componentPath": [
+                        "RenderErrorBoundary",
+                        "MarketList",
+                        "AdminPayments",
+                        "PillTabs"
+                      ],
+                      "sourceFile": "src/widgets/admin-payments/ui/AdminPayments.tsx:200",
+                      "tag": "button",
+                      "kind": "button",
+                      "text": "Tariflar",
+                      "classes": "rd-press flex h-9 shrink-0 items-center gap-1.5 rounded-full px-4",
+                      "rect": {
+                        "x": 368,
+                        "y": 239,
+                        "w": 82,
+                        "h": 36
+                      },
+                      "styles": {
+                        "fontFamily": "Inter",
+                        "fontSize": "14px",
+                        "fontWeight": "600",
+                        "lineHeight": "20px",
+                        "color": "#4e5f7e",
+                        "background": "#ffffff",
+                        "borderRadius": "33554400px",
+                        "padding": "0px 16px",
+                        "gap": "6px",
+                        "border": "1px solid #132f6117"
+                      }
+                    }
+                  ]
+                },
+                {
+                  "id": "n53",
+                  "name": "SettingsSection",
+                  "component": "SettingsSection",
+                  "componentPath": [
+                    "RenderErrorBoundary",
+                    "MarketList",
+                    "AdminPayments",
+                    "SettingsSection"
+                  ],
+                  "sourceFile": "src/widgets/admin-payments/ui/AdminPayments.tsx:212",
+                  "tag": "section",
+                  "kind": "component",
+                  "classes": "rd-reveal flex flex-col gap-2",
+                  "rect": {
+                    "x": 16,
+                    "y": 295,
+                    "w": 358,
+                    "h": 378
+                  },
+                  "styles": {
+                    "gap": "8px"
+                  },
+                  "children": [
+                    {
+                      "id": "n25",
+                      "name": "Tekshirish kutilmoqda · 2",
+                      "component": "SettingsSection",
+                      "componentPath": [
+                        "RenderErrorBoundary",
+                        "MarketList",
+                        "AdminPayments",
+                        "SettingsSection"
+                      ],
+                      "sourceFile": "src/widgets/admin-payments/ui/AdminPayments.tsx:212",
+                      "tag": "span",
+                      "kind": "text",
+                      "text": "Tekshirish kutilmoqda · 2",
+                      "classes": "tgui-c3e2e598bd70eee6 tgui-080a44e6ac3f4d27 tgui-809f1f8a3f64154d tgui-c602097b30e4ede9 tgui-2916d621b0ea5857 text-text-secondary px-1 block",
+                      "rect": {
+                        "x": 16,
+                        "y": 295,
+                        "w": 358,
+                        "h": 16
+                      },
+                      "styles": {
+                        "fontFamily": "system-ui",
+                        "fontSize": "13px",
+                        "fontWeight": "600",
+                        "lineHeight": "16px",
+                        "color": "#4e5f7e",
+                        "padding": "0px 4px"
+                      }
+                    },
+                    {
+                      "id": "n52",
+                      "name": "div",
+                      "component": "SettingsSection",
+                      "componentPath": [
+                        "RenderErrorBoundary",
+                        "MarketList",
+                        "AdminPayments",
+                        "SettingsSection"
+                      ],
+                      "sourceFile": "src/widgets/admin-payments/ui/AdminPayments.tsx:212",
+                      "tag": "div",
+                      "kind": "section",
+                      "classes": "flex flex-col gap-4 rounded-2xl border border-border bg-surface p-4",
+                      "rect": {
+                        "x": 16,
+                        "y": 319,
+                        "w": 358,
+                        "h": 354
+                      },
+                      "styles": {
+                        "background": "#ffffff",
+                        "borderRadius": "16px",
+                        "padding": "16px",
+                        "gap": "16px",
+                        "border": "1px solid #132f6117"
+                      },
+                      "children": [
+                        {
+                          "id": "n28",
+                          "name": "button",
+                          "component": "SettingsSection",
+                          "componentPath": [
+                            "RenderErrorBoundary",
+                            "MarketList",
+                            "AdminPayments",
+                            "SettingsSection"
+                          ],
+                          "sourceFile": "src/widgets/admin-payments/ui/AdminPayments.tsx:212",
+                          "tag": "button",
+                          "kind": "button",
+                          "classes": "shrink-0",
+                          "rect": {
+                            "x": 33,
+                            "y": 336,
+                            "w": 64,
+                            "h": 80
+                          },
+                          "styles": {
+                            "fontFamily": "Inter",
+                            "fontSize": "16px",
+                            "fontWeight": "400",
+                            "lineHeight": "24px",
+                            "color": "#132f61"
+                          },
+                          "children": [
+                            {
+                              "id": "n27",
+                              "name": "ReceiptThumb",
+                              "component": "ReceiptThumb",
+                              "componentPath": [
+                                "MarketList",
+                                "AdminPayments",
+                                "SettingsSection",
+                                "ReceiptThumb"
+                              ],
+                              "sourceFile": "src/widgets/admin-payments/ui/AdminPayments.tsx:234",
+                              "tag": "span",
+                              "kind": "component",
+                              "classes": "block shrink-0 overflow-hidden rounded-lg border border-border bg-bg-subtle h-20",
+                              "rect": {
+                                "x": 33,
+                                "y": 336,
+                                "w": 64,
+                                "h": 80
+                              },
+                              "styles": {
+                                "background": "#f3ede4",
+                                "borderRadius": "20px",
+                                "border": "1px solid #132f6117"
+                              },
+                              "children": [
+                                {
+                                  "id": "n26",
+                                  "name": "img",
+                                  "component": "ReceiptThumb",
+                                  "componentPath": [
+                                    "MarketList",
+                                    "AdminPayments",
+                                    "SettingsSection",
+                                    "ReceiptThumb"
+                                  ],
+                                  "sourceFile": "src/widgets/admin-payments/ui/AdminPayments.tsx:234",
+                                  "tag": "img",
+                                  "kind": "image",
+                                  "classes": "h-full w-full object-cover",
+                                  "rect": {
+                                    "x": 34,
+                                    "y": 337,
+                                    "w": 62,
+                                    "h": 78
+                                  },
+                                  "styles": {}
+                                }
+                              ]
+                            }
+                          ]
+                        },
+                        {
+                          "id": "n34",
+                          "name": "button",
+                          "component": "SettingsSection",
+                          "componentPath": [
+                            "RenderErrorBoundary",
+                            "MarketList",
+                            "AdminPayments",
+                            "SettingsSection"
+                          ],
+                          "sourceFile": "src/widgets/admin-payments/ui/AdminPayments.tsx:212",
+                          "tag": "button",
+                          "kind": "button",
+                          "classes": "flex min-w-0 flex-1 items-start gap-2 text-left transition-transform duration-150",
+                          "rect": {
+                            "x": 109,
+                            "y": 336,
+                            "w": 248,
+                            "h": 79
+                          },
+                          "styles": {
+                            "fontFamily": "Inter",
+                            "fontSize": "16px",
+                            "fontWeight": "400",
+                            "lineHeight": "24px",
+                            "color": "#132f61",
+                            "gap": "8px"
+                          },
+                          "children": [
+                            {
+                              "id": "n29",
+                              "name": "#1033 Huzur Kitoblari",
+                              "component": "SettingsSection",
+                              "componentPath": [
+                                "RenderErrorBoundary",
+                                "MarketList",
+                                "AdminPayments",
+                                "SettingsSection"
+                              ],
+                              "sourceFile": "src/widgets/admin-payments/ui/AdminPayments.tsx:212",
+                              "tag": "span",
+                              "kind": "text",
+                              "text": "#1033 Huzur Kitoblari",
+                              "classes": "block truncate text-[14.5px] font-bold text-text",
+                              "rect": {
+                                "x": 109,
+                                "y": 336,
+                                "w": 223,
+                                "h": 22
+                              },
+                              "styles": {
+                                "fontFamily": "Inter",
+                                "fontSize": "15px",
+                                "fontWeight": "700",
+                                "lineHeight": "22px",
+                                "color": "#132f61"
+                              }
+                            },
+                            {
+                              "id": "n30",
+                              "name": "@azizbek_huzur",
+                              "component": "SettingsSection",
+                              "componentPath": [
+                                "RenderErrorBoundary",
+                                "MarketList",
+                                "AdminPayments",
+                                "SettingsSection"
+                              ],
+                              "sourceFile": "src/widgets/admin-payments/ui/AdminPayments.tsx:212",
+                              "tag": "span",
+                              "kind": "text",
+                              "text": "@azizbek_huzur",
+                              "classes": "block truncate text-xs text-text-secondary",
+                              "rect": {
+                                "x": 109,
+                                "y": 357,
+                                "w": 223,
+                                "h": 16
+                              },
+                              "styles": {
+                                "fontFamily": "Inter",
+                                "fontSize": "12px",
+                                "fontWeight": "400",
+                                "lineHeight": "16px",
+                                "color": "#4e5f7e"
+                              }
+                            },
+                            {
+                              "id": "n31",
+                              "name": "765 ming so'm",
+                              "component": "SettingsSection",
+                              "componentPath": [
+                                "RenderErrorBoundary",
+                                "MarketList",
+                                "AdminPayments",
+                                "SettingsSection"
+                              ],
+                              "sourceFile": "src/widgets/admin-payments/ui/AdminPayments.tsx:212",
+                              "tag": "span",
+                              "kind": "text",
+                              "text": "765 ming so'm",
+                              "classes": "rd-number font-bold",
+                              "rect": {
+                                "x": 109,
+                                "y": 378,
+                                "w": 102,
+                                "h": 17
+                              },
+                              "styles": {
+                                "fontFamily": "Inter",
+                                "fontSize": "14px",
+                                "fontWeight": "700",
+                                "lineHeight": "20px",
+                                "color": "#132f61"
+                              }
+                            },
+                            {
+                              "id": "n32",
+                              "name": "24.12.2026 14:14",
+                              "component": "SettingsSection",
+                              "componentPath": [
+                                "RenderErrorBoundary",
+                                "MarketList",
+                                "AdminPayments",
+                                "SettingsSection"
+                              ],
+                              "sourceFile": "src/widgets/admin-payments/ui/AdminPayments.tsx:212",
+                              "tag": "span",
+                              "kind": "text",
+                              "text": "24.12.2026 14:14",
+                              "classes": "block text-[11.5px] text-text-tertiary",
+                              "rect": {
+                                "x": 109,
+                                "y": 397,
+                                "w": 223,
+                                "h": 17
+                              },
+                              "styles": {
+                                "fontFamily": "Inter",
+                                "fontSize": "12px",
+                                "fontWeight": "400",
+                                "lineHeight": "17px",
+                                "color": "#64748b"
+                              }
+                            },
+                            {
+                              "id": "n33",
+                              "name": "ChevronRight",
+                              "component": "ChevronRight",
+                              "componentPath": [
+                                "MarketList",
+                                "AdminPayments",
+                                "SettingsSection",
+                                "ChevronRight"
+                              ],
+                              "sourceFile": "src/widgets/admin-payments/ui/AdminPayments.tsx:258",
+                              "tag": "svg",
+                              "kind": "component",
+                              "rect": {
+                                "x": 340,
+                                "y": 340,
+                                "w": 17,
+                                "h": 17
+                              },
+                              "styles": {}
+                            }
+                          ]
+                        },
+                        {
+                          "id": "n36",
+                          "name": "Button · Rad etish",
+                          "component": "SettingsSection",
+                          "componentPath": [
+                            "RenderErrorBoundary",
+                            "MarketList",
+                            "AdminPayments",
+                            "SettingsSection"
+                          ],
+                          "sourceFile": "src/widgets/admin-payments/ui/AdminPayments.tsx:212",
+                          "tag": "button",
+                          "kind": "button",
+                          "text": "Rad etish",
+                          "classes": "rd-press flex h-10 items-center justify-center gap-1.5 rounded-xl border",
+                          "rect": {
+                            "x": 33,
+                            "y": 428,
+                            "w": 158,
+                            "h": 40
+                          },
+                          "styles": {
+                            "fontFamily": "Inter",
+                            "fontSize": "14px",
+                            "fontWeight": "600",
+                            "lineHeight": "20px",
+                            "color": "#d4373c",
+                            "background": "#fef2f2",
+                            "borderRadius": "24px",
+                            "gap": "6px",
+                            "border": "1px solid #f5c2c4"
+                          },
+                          "children": [
+                            {
+                              "id": "n35",
+                              "name": "svg",
+                              "component": "SettingsSection",
+                              "componentPath": [
+                                "RenderErrorBoundary",
+                                "MarketList",
+                                "AdminPayments",
+                                "SettingsSection"
+                              ],
+                              "sourceFile": "src/widgets/admin-payments/ui/AdminPayments.tsx:212",
+                              "tag": "svg",
+                              "kind": "image",
+                              "rect": {
+                                "x": 70,
+                                "y": 440,
+                                "w": 16,
+                                "h": 16
+                              },
+                              "styles": {}
+                            }
+                          ]
+                        },
+                        {
+                          "id": "n38",
+                          "name": "button",
+                          "component": "SettingsSection",
+                          "componentPath": [
+                            "RenderErrorBoundary",
+                            "MarketList",
+                            "AdminPayments",
+                            "SettingsSection"
+                          ],
+                          "sourceFile": "src/widgets/admin-payments/ui/AdminPayments.tsx:212",
+                          "tag": "button",
+                          "kind": "button",
+                          "classes": "tgui-b5d680db78c4cc2e tgui-34eb6f8b96874d40 tgui-117e77cd385a9c8d tgui-8a1ca9efa24f4809 tgui-1a16a49d89076ff4 tgui-55e8aa7f5cea2280",
+                          "rect": {
+                            "x": 199,
+                            "y": 428,
+                            "w": 158,
+                            "h": 42
+                          },
+                          "styles": {
+                            "fontFamily": "Inter",
+                            "fontSize": "16px",
+                            "fontWeight": "400",
+                            "lineHeight": "24px",
+                            "color": "#ffffff",
+                            "background": "#ee5128",
+                            "borderRadius": "12px",
+                            "padding": "8px 14px",
+                            "gap": "8px"
+                          },
+                          "children": [
+                            {
+                              "id": "n37",
+                              "name": "Check",
+                              "component": "Check",
+                              "componentPath": [
+                                "MarketList",
+                                "AdminPayments",
+                                "SettingsSection",
+                                "Check"
+                              ],
+                              "sourceFile": "src/widgets/admin-payments/ui/AdminPayments.tsx:276",
+                              "tag": "svg",
+                              "kind": "component",
+                              "rect": {
+                                "x": 228,
+                                "y": 441,
+                                "w": 16,
+                                "h": 16
+                              },
+                              "styles": {}
+                            }
+                          ]
+                        },
+                        {
+                          "id": "n41",
+                          "name": "button",
+                          "component": "SettingsSection",
+                          "componentPath": [
+                            "RenderErrorBoundary",
+                            "MarketList",
+                            "AdminPayments",
+                            "SettingsSection"
+                          ],
+                          "sourceFile": "src/widgets/admin-payments/ui/AdminPayments.tsx:212",
+                          "tag": "button",
+                          "kind": "button",
+                          "classes": "shrink-0",
+                          "rect": {
+                            "x": 33,
+                            "y": 503,
+                            "w": 64,
+                            "h": 80
+                          },
+                          "styles": {
+                            "fontFamily": "Inter",
+                            "fontSize": "16px",
+                            "fontWeight": "400",
+                            "lineHeight": "24px",
+                            "color": "#132f61"
+                          },
+                          "children": [
+                            {
+                              "id": "n40",
+                              "name": "ReceiptThumb",
+                              "component": "ReceiptThumb",
+                              "componentPath": [
+                                "MarketList",
+                                "AdminPayments",
+                                "SettingsSection",
+                                "ReceiptThumb"
+                              ],
+                              "sourceFile": "src/widgets/admin-payments/ui/AdminPayments.tsx:234",
+                              "tag": "span",
+                              "kind": "component",
+                              "classes": "block shrink-0 overflow-hidden rounded-lg border border-border bg-bg-subtle h-20",
+                              "rect": {
+                                "x": 33,
+                                "y": 503,
+                                "w": 64,
+                                "h": 80
+                              },
+                              "styles": {
+                                "background": "#f3ede4",
+                                "borderRadius": "20px",
+                                "border": "1px solid #132f6117"
+                              },
+                              "children": [
+                                {
+                                  "id": "n39",
+                                  "name": "img",
+                                  "component": "ReceiptThumb",
+                                  "componentPath": [
+                                    "MarketList",
+                                    "AdminPayments",
+                                    "SettingsSection",
+                                    "ReceiptThumb"
+                                  ],
+                                  "sourceFile": "src/widgets/admin-payments/ui/AdminPayments.tsx:234",
+                                  "tag": "img",
+                                  "kind": "image",
+                                  "classes": "h-full w-full object-cover",
+                                  "rect": {
+                                    "x": 34,
+                                    "y": 504,
+                                    "w": 62,
+                                    "h": 78
+                                  },
+                                  "styles": {}
+                                }
+                              ]
+                            }
+                          ]
+                        },
+                        {
+                          "id": "n47",
+                          "name": "button",
+                          "component": "SettingsSection",
+                          "componentPath": [
+                            "RenderErrorBoundary",
+                            "MarketList",
+                            "AdminPayments",
+                            "SettingsSection"
+                          ],
+                          "sourceFile": "src/widgets/admin-payments/ui/AdminPayments.tsx:212",
+                          "tag": "button",
+                          "kind": "button",
+                          "classes": "flex min-w-0 flex-1 items-start gap-2 text-left transition-transform duration-150",
+                          "rect": {
+                            "x": 109,
+                            "y": 503,
+                            "w": 248,
+                            "h": 99
+                          },
+                          "styles": {
+                            "fontFamily": "Inter",
+                            "fontSize": "16px",
+                            "fontWeight": "400",
+                            "lineHeight": "24px",
+                            "color": "#132f61",
+                            "gap": "8px"
+                          },
+                          "children": [
+                            {
+                              "id": "n42",
+                              "name": "#1040 Yangi Bilim Kurslari",
+                              "component": "SettingsSection",
+                              "componentPath": [
+                                "RenderErrorBoundary",
+                                "MarketList",
+                                "AdminPayments",
+                                "SettingsSection"
+                              ],
+                              "sourceFile": "src/widgets/admin-payments/ui/AdminPayments.tsx:212",
+                              "tag": "span",
+                              "kind": "text",
+                              "text": "#1040 Yangi Bilim Kurslari",
+                              "classes": "block truncate text-[14.5px] font-bold text-text",
+                              "rect": {
+                                "x": 109,
+                                "y": 503,
+                                "w": 223,
+                                "h": 22
+                              },
+                              "styles": {
+                                "fontFamily": "Inter",
+                                "fontSize": "15px",
+                                "fontWeight": "700",
+                                "lineHeight": "22px",
+                                "color": "#132f61"
+                              }
+                            },
+                            {
+                              "id": "n43",
+                              "name": "@oydin_edu",
+                              "component": "SettingsSection",
+                              "componentPath": [
+                                "RenderErrorBoundary",
+                                "MarketList",
+                                "AdminPayments",
+                                "SettingsSection"
+                              ],
+                              "sourceFile": "src/widgets/admin-payments/ui/AdminPayments.tsx:212",
+                              "tag": "span",
+                              "kind": "text",
+                              "text": "@oydin_edu",
+                              "classes": "block truncate text-xs text-text-secondary",
+                              "rect": {
+                                "x": 109,
+                                "y": 524,
+                                "w": 223,
+                                "h": 16
+                              },
+                              "styles": {
+                                "fontFamily": "Inter",
+                                "fontSize": "12px",
+                                "fontWeight": "400",
+                                "lineHeight": "16px",
+                                "color": "#4e5f7e"
+                              }
+                            },
+                            {
+                              "id": "n44",
+                              "name": "450 ming so'm",
+                              "component": "SettingsSection",
+                              "componentPath": [
+                                "RenderErrorBoundary",
+                                "MarketList",
+                                "AdminPayments",
+                                "SettingsSection"
+                              ],
+                              "sourceFile": "src/widgets/admin-payments/ui/AdminPayments.tsx:212",
+                              "tag": "span",
+                              "kind": "text",
+                              "text": "450 ming so'm",
+                              "classes": "rd-number font-bold",
+                              "rect": {
+                                "x": 109,
+                                "y": 545,
+                                "w": 102,
+                                "h": 17
+                              },
+                              "styles": {
+                                "fontFamily": "Inter",
+                                "fontSize": "14px",
+                                "fontWeight": "700",
+                                "lineHeight": "20px",
+                                "color": "#132f61"
+                              }
+                            },
+                            {
+                              "id": "n45",
+                              "name": "24.12.2026 11:14",
+                              "component": "SettingsSection",
+                              "componentPath": [
+                                "RenderErrorBoundary",
+                                "MarketList",
+                                "AdminPayments",
+                                "SettingsSection"
+                              ],
+                              "sourceFile": "src/widgets/admin-payments/ui/AdminPayments.tsx:212",
+                              "tag": "span",
+                              "kind": "text",
+                              "text": "24.12.2026 11:14",
+                              "classes": "block text-[11.5px] text-text-tertiary",
+                              "rect": {
+                                "x": 109,
+                                "y": 584,
+                                "w": 223,
+                                "h": 17
+                              },
+                              "styles": {
+                                "fontFamily": "Inter",
+                                "fontSize": "12px",
+                                "fontWeight": "400",
+                                "lineHeight": "17px",
+                                "color": "#64748b"
+                              }
+                            },
+                            {
+                              "id": "n46",
+                              "name": "ChevronRight",
+                              "component": "ChevronRight",
+                              "componentPath": [
+                                "MarketList",
+                                "AdminPayments",
+                                "SettingsSection",
+                                "ChevronRight"
+                              ],
+                              "sourceFile": "src/widgets/admin-payments/ui/AdminPayments.tsx:258",
+                              "tag": "svg",
+                              "kind": "component",
+                              "rect": {
+                                "x": 340,
+                                "y": 507,
+                                "w": 17,
+                                "h": 17
+                              },
+                              "styles": {}
+                            }
+                          ]
+                        },
+                        {
+                          "id": "n49",
+                          "name": "Button · Rad etish",
+                          "component": "SettingsSection",
+                          "componentPath": [
+                            "RenderErrorBoundary",
+                            "MarketList",
+                            "AdminPayments",
+                            "SettingsSection"
+                          ],
+                          "sourceFile": "src/widgets/admin-payments/ui/AdminPayments.tsx:212",
+                          "tag": "button",
+                          "kind": "button",
+                          "text": "Rad etish",
+                          "classes": "rd-press flex h-10 items-center justify-center gap-1.5 rounded-xl border",
+                          "rect": {
+                            "x": 33,
+                            "y": 614,
+                            "w": 158,
+                            "h": 40
+                          },
+                          "styles": {
+                            "fontFamily": "Inter",
+                            "fontSize": "14px",
+                            "fontWeight": "600",
+                            "lineHeight": "20px",
+                            "color": "#d4373c",
+                            "background": "#fef2f2",
+                            "borderRadius": "24px",
+                            "gap": "6px",
+                            "border": "1px solid #f5c2c4"
+                          },
+                          "children": [
+                            {
+                              "id": "n48",
+                              "name": "svg",
+                              "component": "SettingsSection",
+                              "componentPath": [
+                                "RenderErrorBoundary",
+                                "MarketList",
+                                "AdminPayments",
+                                "SettingsSection"
+                              ],
+                              "sourceFile": "src/widgets/admin-payments/ui/AdminPayments.tsx:212",
+                              "tag": "svg",
+                              "kind": "image",
+                              "rect": {
+                                "x": 70,
+                                "y": 626,
+                                "w": 16,
+                                "h": 16
+                              },
+                              "styles": {}
+                            }
+                          ]
+                        },
+                        {
+                          "id": "n51",
+                          "name": "button",
+                          "component": "SettingsSection",
+                          "componentPath": [
+                            "RenderErrorBoundary",
+                            "MarketList",
+                            "AdminPayments",
+                            "SettingsSection"
+                          ],
+                          "sourceFile": "src/widgets/admin-payments/ui/AdminPayments.tsx:212",
+                          "tag": "button",
+                          "kind": "button",
+                          "classes": "tgui-b5d680db78c4cc2e tgui-34eb6f8b96874d40 tgui-117e77cd385a9c8d tgui-8a1ca9efa24f4809 tgui-1a16a49d89076ff4 tgui-55e8aa7f5cea2280",
+                          "rect": {
+                            "x": 199,
+                            "y": 614,
+                            "w": 158,
+                            "h": 42
+                          },
+                          "styles": {
+                            "fontFamily": "Inter",
+                            "fontSize": "16px",
+                            "fontWeight": "400",
+                            "lineHeight": "24px",
+                            "color": "#ffffff",
+                            "background": "#ee5128",
+                            "borderRadius": "12px",
+                            "padding": "8px 14px",
+                            "gap": "8px"
+                          },
+                          "children": [
+                            {
+                              "id": "n50",
+                              "name": "Check",
+                              "component": "Check",
+                              "componentPath": [
+                                "MarketList",
+                                "AdminPayments",
+                                "SettingsSection",
+                                "Check"
+                              ],
+                              "sourceFile": "src/widgets/admin-payments/ui/AdminPayments.tsx:276",
+                              "tag": "svg",
+                              "kind": "component",
+                              "rect": {
+                                "x": 228,
+                                "y": 627,
+                                "w": 16,
+                                "h": 16
+                              },
+                              "styles": {}
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

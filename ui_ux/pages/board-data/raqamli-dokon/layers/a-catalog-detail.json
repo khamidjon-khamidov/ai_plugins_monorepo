@@ -1,0 +1,767 @@
+{
+  "version": 1,
+  "screenId": "a-catalog-detail",
+  "width": 390,
+  "height": 844,
+  "capturedAt": "2026-12-24 20:12",
+  "nodeCount": 28,
+  "nodes": [
+    {
+      "id": "n28",
+      "name": "RenderErrorBoundary",
+      "component": "RenderErrorBoundary",
+      "componentPath": [
+        "DataRoutes",
+        "RenderErrorBoundary"
+      ],
+      "sourceFile": "src/app/App.tsx:8",
+      "tag": "div",
+      "kind": "component",
+      "classes": "min-h-screen",
+      "rect": {
+        "x": 0,
+        "y": 0,
+        "w": 390,
+        "h": 844
+      },
+      "styles": {},
+      "children": [
+        {
+          "id": "n24",
+          "name": "CatalogDetail",
+          "component": "CatalogDetail",
+          "componentPath": [
+            "DataRoutes",
+            "RenderErrorBoundary",
+            "CatalogDetail"
+          ],
+          "sourceFile": "src/shared/layouts/base-layout/BaseLayout.tsx:65",
+          "tag": "div",
+          "kind": "component",
+          "classes": "rd-container pb-28",
+          "rect": {
+            "x": 0,
+            "y": 0,
+            "w": 390,
+            "h": 721
+          },
+          "styles": {
+            "padding": "16px 16px 112px 16px"
+          },
+          "children": [
+            {
+              "id": "n3",
+              "name": "ScreenTitle",
+              "component": "ScreenTitle",
+              "componentPath": [
+                "DataRoutes",
+                "RenderErrorBoundary",
+                "CatalogDetail",
+                "ScreenTitle"
+              ],
+              "sourceFile": "src/pages/catalog/catalog-detail/ui/CatalogDetail.tsx:159",
+              "tag": "header",
+              "kind": "component",
+              "classes": "rd-rise flex items-end justify-between gap-3 pb-1",
+              "rect": {
+                "x": 16,
+                "y": 16,
+                "w": 358,
+                "h": 59
+              },
+              "styles": {
+                "padding": "0px 0px 4px 0px",
+                "gap": "12px"
+              },
+              "children": [
+                {
+                  "id": "n1",
+                  "name": "Onlayn kurslar",
+                  "component": "ScreenTitle",
+                  "componentPath": [
+                    "DataRoutes",
+                    "RenderErrorBoundary",
+                    "CatalogDetail",
+                    "ScreenTitle"
+                  ],
+                  "sourceFile": "src/pages/catalog/catalog-detail/ui/CatalogDetail.tsx:159",
+                  "tag": "h1",
+                  "kind": "text",
+                  "text": "Onlayn kurslar",
+                  "classes": "text-[1.625rem] font-semibold leading-tight tracking-[-0.025em] text-text",
+                  "rect": {
+                    "x": 16,
+                    "y": 16,
+                    "w": 165,
+                    "h": 33
+                  },
+                  "styles": {
+                    "fontFamily": "Inter",
+                    "fontSize": "26px",
+                    "fontWeight": "600",
+                    "lineHeight": "33px",
+                    "color": "#132f61"
+                  }
+                },
+                {
+                  "id": "n2",
+                  "name": "3 ta mahsulot",
+                  "component": "ScreenTitle",
+                  "componentPath": [
+                    "DataRoutes",
+                    "RenderErrorBoundary",
+                    "CatalogDetail",
+                    "ScreenTitle"
+                  ],
+                  "sourceFile": "src/pages/catalog/catalog-detail/ui/CatalogDetail.tsx:159",
+                  "tag": "p",
+                  "kind": "text",
+                  "text": "3 ta mahsulot",
+                  "classes": "mt-0.5 text-sm text-text-secondary",
+                  "rect": {
+                    "x": 16,
+                    "y": 51,
+                    "w": 165,
+                    "h": 20
+                  },
+                  "styles": {
+                    "fontFamily": "Inter",
+                    "fontSize": "14px",
+                    "fontWeight": "400",
+                    "lineHeight": "20px",
+                    "color": "#4e5f7e"
+                  }
+                }
+              ]
+            },
+            {
+              "id": "n10",
+              "name": "article",
+              "component": "CatalogDetail",
+              "componentPath": [
+                "DataRoutes",
+                "RenderErrorBoundary",
+                "CatalogDetail"
+              ],
+              "sourceFile": "src/shared/layouts/base-layout/BaseLayout.tsx:65",
+              "tag": "article",
+              "kind": "section",
+              "classes": "rd-card rd-press cursor-pointer overflow-hidden p-2",
+              "rect": {
+                "x": 16,
+                "y": 91,
+                "w": 174,
+                "h": 264
+              },
+              "styles": {
+                "background": "#ffffff",
+                "borderRadius": "20px",
+                "padding": "8px",
+                "border": "1px solid #132f6117"
+              },
+              "children": [
+                {
+                  "id": "n5",
+                  "name": "div",
+                  "component": "CatalogDetail",
+                  "componentPath": [
+                    "DataRoutes",
+                    "RenderErrorBoundary",
+                    "CatalogDetail"
+                  ],
+                  "sourceFile": "src/shared/layouts/base-layout/BaseLayout.tsx:65",
+                  "tag": "div",
+                  "kind": "section",
+                  "classes": "relative aspect-[4/3] overflow-hidden rounded-xl bg-bg-subtle",
+                  "rect": {
+                    "x": 25,
+                    "y": 100,
+                    "w": 156,
+                    "h": 117
+                  },
+                  "styles": {
+                    "background": "#f3ede4",
+                    "borderRadius": "24px"
+                  },
+                  "children": [
+                    {
+                      "id": "n4",
+                      "name": "img",
+                      "component": "CatalogDetail",
+                      "componentPath": [
+                        "DataRoutes",
+                        "RenderErrorBoundary",
+                        "CatalogDetail"
+                      ],
+                      "sourceFile": "src/shared/layouts/base-layout/BaseLayout.tsx:65",
+                      "tag": "img",
+                      "kind": "image",
+                      "classes": "h-full w-full object-cover",
+                      "rect": {
+                        "x": 25,
+                        "y": 100,
+                        "w": 156,
+                        "h": 117
+                      },
+                      "styles": {}
+                    }
+                  ]
+                },
+                {
+                  "id": "n6",
+                  "name": "30 kunlik o'qish odati kursi",
+                  "component": "CatalogDetail",
+                  "componentPath": [
+                    "DataRoutes",
+                    "RenderErrorBoundary",
+                    "CatalogDetail"
+                  ],
+                  "sourceFile": "src/shared/layouts/base-layout/BaseLayout.tsx:65",
+                  "tag": "h3",
+                  "kind": "text",
+                  "text": "30 kunlik o'qish odati kursi",
+                  "classes": "line-clamp-2 min-h-[34px] text-[13px] font-semibold leading-snug text-text",
+                  "rect": {
+                    "x": 29,
+                    "y": 225,
+                    "w": 148,
+                    "h": 36
+                  },
+                  "styles": {
+                    "fontFamily": "Inter",
+                    "fontSize": "13px",
+                    "fontWeight": "600",
+                    "lineHeight": "18px",
+                    "color": "#132f61"
+                  }
+                },
+                {
+                  "id": "n7",
+                  "name": "130 ming so'm",
+                  "component": "CatalogDetail",
+                  "componentPath": [
+                    "DataRoutes",
+                    "RenderErrorBoundary",
+                    "CatalogDetail"
+                  ],
+                  "sourceFile": "src/shared/layouts/base-layout/BaseLayout.tsx:65",
+                  "tag": "span",
+                  "kind": "text",
+                  "text": "130 ming so'm",
+                  "classes": "text-[13px] font-bold text-text",
+                  "rect": {
+                    "x": 29,
+                    "y": 264,
+                    "w": 93,
+                    "h": 39
+                  },
+                  "styles": {
+                    "fontFamily": "Inter",
+                    "fontSize": "13px",
+                    "fontWeight": "700",
+                    "lineHeight": "20px",
+                    "color": "#132f61"
+                  }
+                },
+                {
+                  "id": "n8",
+                  "name": "190 ming",
+                  "component": "CatalogDetail",
+                  "componentPath": [
+                    "DataRoutes",
+                    "RenderErrorBoundary",
+                    "CatalogDetail"
+                  ],
+                  "sourceFile": "src/shared/layouts/base-layout/BaseLayout.tsx:65",
+                  "tag": "span",
+                  "kind": "text",
+                  "text": "190 ming",
+                  "classes": "text-[11px] text-text-tertiary line-through",
+                  "rect": {
+                    "x": 128,
+                    "y": 266,
+                    "w": 49,
+                    "h": 33
+                  },
+                  "styles": {
+                    "fontFamily": "Inter",
+                    "fontSize": "11px",
+                    "fontWeight": "400",
+                    "lineHeight": "17px",
+                    "color": "#64748b"
+                  }
+                },
+                {
+                  "id": "n9",
+                  "name": "Button · Olib tashlash",
+                  "component": "CatalogDetail",
+                  "componentPath": [
+                    "DataRoutes",
+                    "RenderErrorBoundary",
+                    "CatalogDetail"
+                  ],
+                  "sourceFile": "src/shared/layouts/base-layout/BaseLayout.tsx:65",
+                  "tag": "button",
+                  "kind": "button",
+                  "text": "Olib tashlash",
+                  "classes": "mt-2.5 flex h-8 w-full items-center justify-center gap-1 rounded-[10px]",
+                  "rect": {
+                    "x": 29,
+                    "y": 313,
+                    "w": 148,
+                    "h": 32
+                  },
+                  "styles": {
+                    "fontFamily": "Inter",
+                    "fontSize": "12px",
+                    "fontWeight": "600",
+                    "lineHeight": "16px",
+                    "color": "#d4373c",
+                    "background": "#f8f4ee",
+                    "borderRadius": "10px",
+                    "gap": "4px",
+                    "border": "1px solid #132f6117"
+                  }
+                }
+              ]
+            },
+            {
+              "id": "n17",
+              "name": "article",
+              "component": "CatalogDetail",
+              "componentPath": [
+                "DataRoutes",
+                "RenderErrorBoundary",
+                "CatalogDetail"
+              ],
+              "sourceFile": "src/shared/layouts/base-layout/BaseLayout.tsx:65",
+              "tag": "article",
+              "kind": "section",
+              "classes": "rd-card rd-press cursor-pointer overflow-hidden p-2",
+              "rect": {
+                "x": 200,
+                "y": 91,
+                "w": 174,
+                "h": 264
+              },
+              "styles": {
+                "background": "#ffffff",
+                "borderRadius": "20px",
+                "padding": "8px",
+                "border": "1px solid #132f6117"
+              },
+              "children": [
+                {
+                  "id": "n12",
+                  "name": "div",
+                  "component": "CatalogDetail",
+                  "componentPath": [
+                    "DataRoutes",
+                    "RenderErrorBoundary",
+                    "CatalogDetail"
+                  ],
+                  "sourceFile": "src/shared/layouts/base-layout/BaseLayout.tsx:65",
+                  "tag": "div",
+                  "kind": "section",
+                  "classes": "relative aspect-[4/3] overflow-hidden rounded-xl bg-bg-subtle",
+                  "rect": {
+                    "x": 209,
+                    "y": 100,
+                    "w": 156,
+                    "h": 117
+                  },
+                  "styles": {
+                    "background": "#f3ede4",
+                    "borderRadius": "24px"
+                  },
+                  "children": [
+                    {
+                      "id": "n11",
+                      "name": "img",
+                      "component": "CatalogDetail",
+                      "componentPath": [
+                        "DataRoutes",
+                        "RenderErrorBoundary",
+                        "CatalogDetail"
+                      ],
+                      "sourceFile": "src/shared/layouts/base-layout/BaseLayout.tsx:65",
+                      "tag": "img",
+                      "kind": "image",
+                      "classes": "h-full w-full object-cover",
+                      "rect": {
+                        "x": 209,
+                        "y": 100,
+                        "w": 156,
+                        "h": 117
+                      },
+                      "styles": {}
+                    }
+                  ]
+                },
+                {
+                  "id": "n13",
+                  "name": "Farzand bilan sog'lom muloqot kursi",
+                  "component": "CatalogDetail",
+                  "componentPath": [
+                    "DataRoutes",
+                    "RenderErrorBoundary",
+                    "CatalogDetail"
+                  ],
+                  "sourceFile": "src/shared/layouts/base-layout/BaseLayout.tsx:65",
+                  "tag": "h3",
+                  "kind": "text",
+                  "text": "Farzand bilan sog'lom muloqot kursi",
+                  "classes": "line-clamp-2 min-h-[34px] text-[13px] font-semibold leading-snug text-text",
+                  "rect": {
+                    "x": 213,
+                    "y": 225,
+                    "w": 148,
+                    "h": 36
+                  },
+                  "styles": {
+                    "fontFamily": "Inter",
+                    "fontSize": "13px",
+                    "fontWeight": "600",
+                    "lineHeight": "18px",
+                    "color": "#132f61"
+                  }
+                },
+                {
+                  "id": "n14",
+                  "name": "165 ming so'm",
+                  "component": "CatalogDetail",
+                  "componentPath": [
+                    "DataRoutes",
+                    "RenderErrorBoundary",
+                    "CatalogDetail"
+                  ],
+                  "sourceFile": "src/shared/layouts/base-layout/BaseLayout.tsx:65",
+                  "tag": "span",
+                  "kind": "text",
+                  "text": "165 ming so'm",
+                  "classes": "text-[13px] font-bold text-text",
+                  "rect": {
+                    "x": 213,
+                    "y": 264,
+                    "w": 93,
+                    "h": 39
+                  },
+                  "styles": {
+                    "fontFamily": "Inter",
+                    "fontSize": "13px",
+                    "fontWeight": "700",
+                    "lineHeight": "20px",
+                    "color": "#132f61"
+                  }
+                },
+                {
+                  "id": "n15",
+                  "name": "240 ming",
+                  "component": "CatalogDetail",
+                  "componentPath": [
+                    "DataRoutes",
+                    "RenderErrorBoundary",
+                    "CatalogDetail"
+                  ],
+                  "sourceFile": "src/shared/layouts/base-layout/BaseLayout.tsx:65",
+                  "tag": "span",
+                  "kind": "text",
+                  "text": "240 ming",
+                  "classes": "text-[11px] text-text-tertiary line-through",
+                  "rect": {
+                    "x": 312,
+                    "y": 266,
+                    "w": 49,
+                    "h": 33
+                  },
+                  "styles": {
+                    "fontFamily": "Inter",
+                    "fontSize": "11px",
+                    "fontWeight": "400",
+                    "lineHeight": "17px",
+                    "color": "#64748b"
+                  }
+                },
+                {
+                  "id": "n16",
+                  "name": "Button · Olib tashlash",
+                  "component": "CatalogDetail",
+                  "componentPath": [
+                    "DataRoutes",
+                    "RenderErrorBoundary",
+                    "CatalogDetail"
+                  ],
+                  "sourceFile": "src/shared/layouts/base-layout/BaseLayout.tsx:65",
+                  "tag": "button",
+                  "kind": "button",
+                  "text": "Olib tashlash",
+                  "classes": "mt-2.5 flex h-8 w-full items-center justify-center gap-1 rounded-[10px]",
+                  "rect": {
+                    "x": 213,
+                    "y": 313,
+                    "w": 148,
+                    "h": 32
+                  },
+                  "styles": {
+                    "fontFamily": "Inter",
+                    "fontSize": "12px",
+                    "fontWeight": "600",
+                    "lineHeight": "16px",
+                    "color": "#d4373c",
+                    "background": "#f8f4ee",
+                    "borderRadius": "10px",
+                    "gap": "4px",
+                    "border": "1px solid #132f6117"
+                  }
+                }
+              ]
+            },
+            {
+              "id": "n23",
+              "name": "article",
+              "component": "CatalogDetail",
+              "componentPath": [
+                "DataRoutes",
+                "RenderErrorBoundary",
+                "CatalogDetail"
+              ],
+              "sourceFile": "src/shared/layouts/base-layout/BaseLayout.tsx:65",
+              "tag": "article",
+              "kind": "section",
+              "classes": "rd-card rd-press cursor-pointer overflow-hidden p-2",
+              "rect": {
+                "x": 16,
+                "y": 364,
+                "w": 174,
+                "h": 244
+              },
+              "styles": {
+                "background": "#ffffff",
+                "borderRadius": "20px",
+                "padding": "8px",
+                "border": "1px solid #132f6117"
+              },
+              "children": [
+                {
+                  "id": "n19",
+                  "name": "div",
+                  "component": "CatalogDetail",
+                  "componentPath": [
+                    "DataRoutes",
+                    "RenderErrorBoundary",
+                    "CatalogDetail"
+                  ],
+                  "sourceFile": "src/shared/layouts/base-layout/BaseLayout.tsx:65",
+                  "tag": "div",
+                  "kind": "section",
+                  "classes": "relative aspect-[4/3] overflow-hidden rounded-xl bg-bg-subtle",
+                  "rect": {
+                    "x": 25,
+                    "y": 373,
+                    "w": 156,
+                    "h": 117
+                  },
+                  "styles": {
+                    "background": "#f3ede4",
+                    "borderRadius": "24px"
+                  },
+                  "children": [
+                    {
+                      "id": "n18",
+                      "name": "img",
+                      "component": "CatalogDetail",
+                      "componentPath": [
+                        "DataRoutes",
+                        "RenderErrorBoundary",
+                        "CatalogDetail"
+                      ],
+                      "sourceFile": "src/shared/layouts/base-layout/BaseLayout.tsx:65",
+                      "tag": "img",
+                      "kind": "image",
+                      "classes": "h-full w-full object-cover",
+                      "rect": {
+                        "x": 25,
+                        "y": 373,
+                        "w": 156,
+                        "h": 117
+                      },
+                      "styles": {}
+                    }
+                  ]
+                },
+                {
+                  "id": "n20",
+                  "name": "Bepul tanishuv vebinari: Diqqatni jamlash",
+                  "component": "CatalogDetail",
+                  "componentPath": [
+                    "DataRoutes",
+                    "RenderErrorBoundary",
+                    "CatalogDetail"
+                  ],
+                  "sourceFile": "src/shared/layouts/base-layout/BaseLayout.tsx:65",
+                  "tag": "h3",
+                  "kind": "text",
+                  "text": "Bepul tanishuv vebinari: Diqqatni jamlash",
+                  "classes": "line-clamp-2 min-h-[34px] text-[13px] font-semibold leading-snug text-text",
+                  "rect": {
+                    "x": 29,
+                    "y": 498,
+                    "w": 148,
+                    "h": 36
+                  },
+                  "styles": {
+                    "fontFamily": "Inter",
+                    "fontSize": "13px",
+                    "fontWeight": "600",
+                    "lineHeight": "18px",
+                    "color": "#132f61"
+                  }
+                },
+                {
+                  "id": "n21",
+                  "name": "Sovg'a",
+                  "component": "CatalogDetail",
+                  "componentPath": [
+                    "DataRoutes",
+                    "RenderErrorBoundary",
+                    "CatalogDetail"
+                  ],
+                  "sourceFile": "src/shared/layouts/base-layout/BaseLayout.tsx:65",
+                  "tag": "span",
+                  "kind": "text",
+                  "text": "Sovg'a",
+                  "classes": "text-[13px] font-bold text-success",
+                  "rect": {
+                    "x": 29,
+                    "y": 538,
+                    "w": 44,
+                    "h": 20
+                  },
+                  "styles": {
+                    "fontFamily": "Inter",
+                    "fontSize": "13px",
+                    "fontWeight": "700",
+                    "lineHeight": "20px",
+                    "color": "#218653"
+                  }
+                },
+                {
+                  "id": "n22",
+                  "name": "Button · Olib tashlash",
+                  "component": "CatalogDetail",
+                  "componentPath": [
+                    "DataRoutes",
+                    "RenderErrorBoundary",
+                    "CatalogDetail"
+                  ],
+                  "sourceFile": "src/shared/layouts/base-layout/BaseLayout.tsx:65",
+                  "tag": "button",
+                  "kind": "button",
+                  "text": "Olib tashlash",
+                  "classes": "mt-2.5 flex h-8 w-full items-center justify-center gap-1 rounded-[10px]",
+                  "rect": {
+                    "x": 29,
+                    "y": 568,
+                    "w": 148,
+                    "h": 32
+                  },
+                  "styles": {
+                    "fontFamily": "Inter",
+                    "fontSize": "12px",
+                    "fontWeight": "600",
+                    "lineHeight": "16px",
+                    "color": "#d4373c",
+                    "background": "#f8f4ee",
+                    "borderRadius": "10px",
+                    "gap": "4px",
+                    "border": "1px solid #132f6117"
+                  }
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "n27",
+          "name": "CatalogDetail",
+          "component": "CatalogDetail",
+          "componentPath": [
+            "DataRoutes",
+            "RenderErrorBoundary",
+            "CatalogDetail"
+          ],
+          "sourceFile": "src/shared/layouts/base-layout/BaseLayout.tsx:65",
+          "tag": "div",
+          "kind": "component",
+          "classes": "tgui-7a5facec9dc28fae tgui-01790b7e59088ea5 bg-bg border-t border-border",
+          "rect": {
+            "x": 0,
+            "y": 775,
+            "w": 390,
+            "h": 69
+          },
+          "styles": {
+            "background": "#f8f4eee0",
+            "border": "1px solid #132f6117"
+          },
+          "children": [
+            {
+              "id": "n26",
+              "name": "button",
+              "component": "CatalogDetail",
+              "componentPath": [
+                "DataRoutes",
+                "RenderErrorBoundary",
+                "CatalogDetail"
+              ],
+              "sourceFile": "src/shared/layouts/base-layout/BaseLayout.tsx:65",
+              "tag": "button",
+              "kind": "button",
+              "classes": "tgui-b5d680db78c4cc2e tgui-34eb6f8b96874d40 tgui-117e77cd385a9c8d tgui-8a1ca9efa24f4809 tgui-1a16a49d89076ff4 tgui-55e8aa7f5cea2280 tgui-726846958fe7f4a0",
+              "rect": {
+                "x": 16,
+                "y": 788,
+                "w": 358,
+                "h": 42
+              },
+              "styles": {
+                "fontFamily": "Inter",
+                "fontSize": "16px",
+                "fontWeight": "400",
+                "lineHeight": "24px",
+                "color": "#ffffff",
+                "background": "#ee5128",
+                "borderRadius": "12px",
+                "padding": "8px 14px",
+                "gap": "8px"
+              },
+              "children": [
+                {
+                  "id": "n25",
+                  "name": "Plus",
+                  "component": "Plus",
+                  "componentPath": [
+                    "DataRoutes",
+                    "RenderErrorBoundary",
+                    "CatalogDetail",
+                    "Plus"
+                  ],
+                  "sourceFile": "src/pages/catalog/catalog-detail/ui/CatalogDetail.tsx:327",
+                  "tag": "svg",
+                  "kind": "component",
+                  "rect": {
+                    "x": 118,
+                    "y": 801,
+                    "w": 16,
+                    "h": 16
+                  },
+                  "styles": {}
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

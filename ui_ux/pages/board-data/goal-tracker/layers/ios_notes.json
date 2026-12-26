@@ -1,0 +1,990 @@
+{
+  "version": 1,
+  "screenId": "ios_notes",
+  "width": 390,
+  "height": 844,
+  "capturedAt": "2026-12-26 12:48",
+  "nodeCount": 42,
+  "nodes": [
+    {
+      "id": "n1",
+      "name": "ModalBarrier",
+      "component": "ModalBarrier",
+      "componentPath": [
+        "ModalBarrier"
+      ],
+      "tag": "ModalBarrier",
+      "kind": "component",
+      "rect": {
+        "x": 0,
+        "y": 0,
+        "w": 390,
+        "h": 844
+      },
+      "styles": {}
+    },
+    {
+      "id": "n42",
+      "name": "HomeShell",
+      "component": "HomeShell",
+      "componentPath": [
+        "HomeShell"
+      ],
+      "sourceFile": "lib/simple/home_shell.dart",
+      "tag": "HomeShell",
+      "kind": "component",
+      "rect": {
+        "x": 0,
+        "y": 0,
+        "w": 390,
+        "h": 844
+      },
+      "styles": {},
+      "children": [
+        {
+          "id": "n30",
+          "name": "NotesPage",
+          "component": "NotesPage",
+          "componentPath": [
+            "HomeShell",
+            "NotesPage"
+          ],
+          "sourceFile": "lib/simple/notes/notes_page.dart",
+          "tag": "NotesPage",
+          "kind": "component",
+          "rect": {
+            "x": 0,
+            "y": 0,
+            "w": 390,
+            "h": 844
+          },
+          "styles": {},
+          "children": [
+            {
+              "id": "n2",
+              "name": "3 notes",
+              "component": "Text",
+              "componentPath": [
+                "HomeShell",
+                "NotesPage",
+                "Text"
+              ],
+              "sourceFile": "lib/simple/notes/notes_page.dart",
+              "tag": "Text",
+              "kind": "text",
+              "text": "3 notes",
+              "rect": {
+                "x": 24,
+                "y": 40,
+                "w": 48,
+                "h": 19
+              },
+              "styles": {
+                "fontSize": "13px",
+                "fontWeight": "600",
+                "color": "#2b5fd9",
+                "fontFamily": "Inter"
+              }
+            },
+            {
+              "id": "n3",
+              "name": "Notes",
+              "component": "Text",
+              "componentPath": [
+                "HomeShell",
+                "NotesPage",
+                "Text"
+              ],
+              "sourceFile": "lib/simple/notes/notes_page.dart",
+              "tag": "Text",
+              "kind": "text",
+              "text": "Notes",
+              "rect": {
+                "x": 24,
+                "y": 59,
+                "w": 261,
+                "h": 49
+              },
+              "styles": {
+                "fontSize": "34px",
+                "fontWeight": "700",
+                "color": "#1d1d1f",
+                "fontFamily": "Inter"
+              }
+            },
+            {
+              "id": "n9",
+              "name": "HeaderActions",
+              "component": "HeaderActions",
+              "componentPath": [
+                "HomeShell",
+                "NotesPage",
+                "HeaderActions"
+              ],
+              "sourceFile": "lib/simple/widgets.dart",
+              "tag": "HeaderActions",
+              "kind": "component",
+              "rect": {
+                "x": 285,
+                "y": 62,
+                "w": 89,
+                "h": 44
+              },
+              "styles": {
+                "borderRadius": "24px"
+              },
+              "children": [
+                {
+                  "id": "n5",
+                  "name": "RoundIconButton",
+                  "component": "RoundIconButton",
+                  "componentPath": [
+                    "HomeShell",
+                    "NotesPage",
+                    "HeaderActions",
+                    "RoundIconButton"
+                  ],
+                  "sourceFile": "lib/simple/widgets.dart",
+                  "tag": "RoundIconButton",
+                  "kind": "button",
+                  "rect": {
+                    "x": 285,
+                    "y": 62,
+                    "w": 44,
+                    "h": 44
+                  },
+                  "styles": {},
+                  "children": [
+                    {
+                      "id": "n4",
+                      "name": "LineIcon",
+                      "component": "LineIcon",
+                      "componentPath": [
+                        "NotesPage",
+                        "HeaderActions",
+                        "RoundIconButton",
+                        "LineIcon"
+                      ],
+                      "sourceFile": "lib/simple/widgets.dart",
+                      "tag": "LineIcon",
+                      "kind": "component",
+                      "rect": {
+                        "x": 296,
+                        "y": 73,
+                        "w": 22,
+                        "h": 22
+                      },
+                      "styles": {}
+                    }
+                  ]
+                },
+                {
+                  "id": "n8",
+                  "name": "SettingsButton",
+                  "component": "SettingsButton",
+                  "componentPath": [
+                    "HomeShell",
+                    "NotesPage",
+                    "HeaderActions",
+                    "SettingsButton"
+                  ],
+                  "sourceFile": "lib/simple/widgets.dart",
+                  "tag": "SettingsButton",
+                  "kind": "button",
+                  "rect": {
+                    "x": 330,
+                    "y": 62,
+                    "w": 44,
+                    "h": 44
+                  },
+                  "styles": {},
+                  "children": [
+                    {
+                      "id": "n7",
+                      "name": "RoundIconButton",
+                      "component": "RoundIconButton",
+                      "componentPath": [
+                        "NotesPage",
+                        "HeaderActions",
+                        "SettingsButton",
+                        "RoundIconButton"
+                      ],
+                      "sourceFile": "lib/simple/widgets.dart",
+                      "tag": "RoundIconButton",
+                      "kind": "button",
+                      "rect": {
+                        "x": 330,
+                        "y": 62,
+                        "w": 44,
+                        "h": 44
+                      },
+                      "styles": {},
+                      "children": [
+                        {
+                          "id": "n6",
+                          "name": "LineIcon",
+                          "component": "LineIcon",
+                          "componentPath": [
+                            "HeaderActions",
+                            "SettingsButton",
+                            "RoundIconButton",
+                            "LineIcon"
+                          ],
+                          "sourceFile": "lib/simple/widgets.dart",
+                          "tag": "LineIcon",
+                          "kind": "component",
+                          "rect": {
+                            "x": 341,
+                            "y": 73,
+                            "w": 22,
+                            "h": 22
+                          },
+                          "styles": {}
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "n13",
+              "name": "ListTabs",
+              "component": "ListTabs",
+              "componentPath": [
+                "HomeShell",
+                "NotesPage",
+                "ListTabs"
+              ],
+              "sourceFile": "lib/simple/widgets.dart",
+              "tag": "ListTabs",
+              "kind": "component",
+              "rect": {
+                "x": 0,
+                "y": 120,
+                "w": 390,
+                "h": 52
+              },
+              "styles": {},
+              "children": [
+                {
+                  "id": "n10",
+                  "name": "All",
+                  "component": "Text",
+                  "componentPath": [
+                    "HomeShell",
+                    "NotesPage",
+                    "ListTabs",
+                    "Text"
+                  ],
+                  "sourceFile": "lib/simple/widgets.dart",
+                  "tag": "Text",
+                  "kind": "text",
+                  "text": "All",
+                  "rect": {
+                    "x": 31,
+                    "y": 136,
+                    "w": 20,
+                    "h": 21
+                  },
+                  "styles": {
+                    "fontSize": "15px",
+                    "fontWeight": "600",
+                    "color": "#1e47a8",
+                    "fontFamily": "Inter"
+                  }
+                },
+                {
+                  "id": "n11",
+                  "name": "3",
+                  "component": "Text",
+                  "componentPath": [
+                    "HomeShell",
+                    "NotesPage",
+                    "ListTabs",
+                    "Text"
+                  ],
+                  "sourceFile": "lib/simple/widgets.dart",
+                  "tag": "Text",
+                  "kind": "text",
+                  "text": "3",
+                  "rect": {
+                    "x": 64,
+                    "y": 138,
+                    "w": 8,
+                    "h": 17
+                  },
+                  "styles": {
+                    "fontSize": "12px",
+                    "fontWeight": "700",
+                    "color": "#ffffff",
+                    "fontFamily": "Inter"
+                  }
+                },
+                {
+                  "id": "n12",
+                  "name": "LineIcon",
+                  "component": "LineIcon",
+                  "componentPath": [
+                    "HomeShell",
+                    "NotesPage",
+                    "ListTabs",
+                    "LineIcon"
+                  ],
+                  "sourceFile": "lib/simple/widgets.dart",
+                  "tag": "LineIcon",
+                  "kind": "component",
+                  "rect": {
+                    "x": 105,
+                    "y": 139,
+                    "w": 15,
+                    "h": 15
+                  },
+                  "styles": {}
+                }
+              ]
+            },
+            {
+              "id": "n14",
+              "name": "Pinned",
+              "component": "Text",
+              "componentPath": [
+                "HomeShell",
+                "NotesPage",
+                "Text"
+              ],
+              "sourceFile": "lib/simple/notes/notes_page.dart",
+              "tag": "Text",
+              "kind": "text",
+              "text": "Pinned",
+              "rect": {
+                "x": 24,
+                "y": 192,
+                "w": 342,
+                "h": 19
+              },
+              "styles": {
+                "fontSize": "13px",
+                "fontWeight": "600",
+                "color": "#6e6e73",
+                "fontFamily": "Inter"
+              }
+            },
+            {
+              "id": "n22",
+              "name": "NoteCard",
+              "component": "NoteCard",
+              "componentPath": [
+                "HomeShell",
+                "NotesPage",
+                "NoteCard"
+              ],
+              "sourceFile": "lib/simple/notes/note_widgets.dart",
+              "tag": "NoteCard",
+              "kind": "component",
+              "rect": {
+                "x": 16,
+                "y": 219,
+                "w": 174,
+                "h": 121
+              },
+              "styles": {},
+              "children": [
+                {
+                  "id": "n15",
+                  "name": "Race day plan",
+                  "component": "Text",
+                  "componentPath": [
+                    "HomeShell",
+                    "NotesPage",
+                    "NoteCard",
+                    "Text"
+                  ],
+                  "sourceFile": "lib/simple/notes/note_widgets.dart",
+                  "tag": "Text",
+                  "kind": "text",
+                  "text": "Race day plan",
+                  "rect": {
+                    "x": 29,
+                    "y": 231,
+                    "w": 130,
+                    "h": 21
+                  },
+                  "styles": {
+                    "fontSize": "16px",
+                    "fontWeight": "600",
+                    "color": "#1d1d1f",
+                    "fontFamily": "Inter"
+                  }
+                },
+                {
+                  "id": "n16",
+                  "name": "Icon",
+                  "component": "Icon",
+                  "componentPath": [
+                    "HomeShell",
+                    "NotesPage",
+                    "NoteCard",
+                    "Icon"
+                  ],
+                  "sourceFile": "lib/simple/notes/note_widgets.dart",
+                  "tag": "Icon",
+                  "kind": "image",
+                  "rect": {
+                    "x": 163,
+                    "y": 233,
+                    "w": 14,
+                    "h": 14
+                  },
+                  "styles": {}
+                },
+                {
+                  "id": "n17",
+                  "name": "Pick up the bib on Friday. Pasta the night b",
+                  "component": "Text",
+                  "componentPath": [
+                    "HomeShell",
+                    "NotesPage",
+                    "NoteCard",
+                    "Text"
+                  ],
+                  "sourceFile": "lib/simple/notes/note_widgets.dart",
+                  "tag": "Text",
+                  "kind": "text",
+                  "text": "Pick up the bib on Friday. Pasta the night before.",
+                  "rect": {
+                    "x": 29,
+                    "y": 256,
+                    "w": 148,
+                    "h": 40
+                  },
+                  "styles": {
+                    "fontFamily": "Inter"
+                  }
+                },
+                {
+                  "id": "n21",
+                  "name": "NoteLinkChip",
+                  "component": "NoteLinkChip",
+                  "componentPath": [
+                    "HomeShell",
+                    "NotesPage",
+                    "NoteCard",
+                    "NoteLinkChip"
+                  ],
+                  "sourceFile": "lib/simple/notes/note_widgets.dart",
+                  "tag": "NoteLinkChip",
+                  "kind": "component",
+                  "rect": {
+                    "x": 29,
+                    "y": 306,
+                    "w": 148,
+                    "h": 22
+                  },
+                  "styles": {},
+                  "children": [
+                    {
+                      "id": "n19",
+                      "name": "GoalIconView",
+                      "component": "GoalIconView",
+                      "componentPath": [
+                        "NotesPage",
+                        "NoteCard",
+                        "NoteLinkChip",
+                        "GoalIconView"
+                      ],
+                      "sourceFile": "lib/simple/goal_icons.dart",
+                      "tag": "GoalIconView",
+                      "kind": "component",
+                      "rect": {
+                        "x": 37,
+                        "y": 311,
+                        "w": 12,
+                        "h": 12
+                      },
+                      "styles": {},
+                      "children": [
+                        {
+                          "id": "n18",
+                          "name": "SvgPicture",
+                          "component": "SvgPicture",
+                          "componentPath": [
+                            "NoteCard",
+                            "NoteLinkChip",
+                            "GoalIconView",
+                            "SvgPicture"
+                          ],
+                          "sourceFile": "lib/simple/goal_icons.dart",
+                          "tag": "SvgPicture",
+                          "kind": "image",
+                          "rect": {
+                            "x": 37,
+                            "y": 311,
+                            "w": 12,
+                            "h": 12
+                          },
+                          "styles": {}
+                        }
+                      ]
+                    },
+                    {
+                      "id": "n20",
+                      "name": "Run a half marathon",
+                      "component": "Text",
+                      "componentPath": [
+                        "NotesPage",
+                        "NoteCard",
+                        "NoteLinkChip",
+                        "Text"
+                      ],
+                      "sourceFile": "lib/simple/notes/note_widgets.dart",
+                      "tag": "Text",
+                      "kind": "text",
+                      "text": "Run a half marathon",
+                      "rect": {
+                        "x": 54,
+                        "y": 309,
+                        "w": 115,
+                        "h": 17
+                      },
+                      "styles": {
+                        "fontSize": "12px",
+                        "fontWeight": "600",
+                        "color": "#1d1d1f",
+                        "fontFamily": "Inter"
+                      }
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "n23",
+              "name": "Today",
+              "component": "Text",
+              "componentPath": [
+                "HomeShell",
+                "NotesPage",
+                "Text"
+              ],
+              "sourceFile": "lib/simple/notes/notes_page.dart",
+              "tag": "Text",
+              "kind": "text",
+              "text": "Today",
+              "rect": {
+                "x": 24,
+                "y": 366,
+                "w": 342,
+                "h": 19
+              },
+              "styles": {
+                "fontSize": "13px",
+                "fontWeight": "600",
+                "color": "#6e6e73",
+                "fontFamily": "Inter"
+              }
+            },
+            {
+              "id": "n26",
+              "name": "NoteCard",
+              "component": "NoteCard",
+              "componentPath": [
+                "HomeShell",
+                "NotesPage",
+                "NoteCard"
+              ],
+              "sourceFile": "lib/simple/notes/note_widgets.dart",
+              "tag": "NoteCard",
+              "kind": "component",
+              "rect": {
+                "x": 16,
+                "y": 393,
+                "w": 174,
+                "h": 89
+              },
+              "styles": {},
+              "children": [
+                {
+                  "id": "n24",
+                  "name": "Spanish words",
+                  "component": "Text",
+                  "componentPath": [
+                    "HomeShell",
+                    "NotesPage",
+                    "NoteCard",
+                    "Text"
+                  ],
+                  "sourceFile": "lib/simple/notes/note_widgets.dart",
+                  "tag": "Text",
+                  "kind": "text",
+                  "text": "Spanish words",
+                  "rect": {
+                    "x": 29,
+                    "y": 405,
+                    "w": 148,
+                    "h": 21
+                  },
+                  "styles": {
+                    "fontSize": "16px",
+                    "fontWeight": "600",
+                    "color": "#1d1d1f",
+                    "fontFamily": "Inter"
+                  }
+                },
+                {
+                  "id": "n25",
+                  "name": "la carrera: the race el desayuno: breakfast",
+                  "component": "Text",
+                  "componentPath": [
+                    "HomeShell",
+                    "NotesPage",
+                    "NoteCard",
+                    "Text"
+                  ],
+                  "sourceFile": "lib/simple/notes/note_widgets.dart",
+                  "tag": "Text",
+                  "kind": "text",
+                  "text": "la carrera: the race el desayuno: breakfast",
+                  "rect": {
+                    "x": 29,
+                    "y": 430,
+                    "w": 148,
+                    "h": 40
+                  },
+                  "styles": {
+                    "fontFamily": "Inter"
+                  }
+                }
+              ]
+            },
+            {
+              "id": "n29",
+              "name": "NoteCard",
+              "component": "NoteCard",
+              "componentPath": [
+                "HomeShell",
+                "NotesPage",
+                "NoteCard"
+              ],
+              "sourceFile": "lib/simple/notes/note_widgets.dart",
+              "tag": "NoteCard",
+              "kind": "component",
+              "rect": {
+                "x": 200,
+                "y": 393,
+                "w": 174,
+                "h": 89
+              },
+              "styles": {},
+              "children": [
+                {
+                  "id": "n27",
+                  "name": "Gift ideas",
+                  "component": "Text",
+                  "componentPath": [
+                    "HomeShell",
+                    "NotesPage",
+                    "NoteCard",
+                    "Text"
+                  ],
+                  "sourceFile": "lib/simple/notes/note_widgets.dart",
+                  "tag": "Text",
+                  "kind": "text",
+                  "text": "Gift ideas",
+                  "rect": {
+                    "x": 213,
+                    "y": 405,
+                    "w": 148,
+                    "h": 21
+                  },
+                  "styles": {
+                    "fontSize": "16px",
+                    "fontWeight": "600",
+                    "color": "#1d1d1f",
+                    "fontFamily": "Inter"
+                  }
+                },
+                {
+                  "id": "n28",
+                  "name": "Book for Anna Candles",
+                  "component": "Text",
+                  "componentPath": [
+                    "HomeShell",
+                    "NotesPage",
+                    "NoteCard",
+                    "Text"
+                  ],
+                  "sourceFile": "lib/simple/notes/note_widgets.dart",
+                  "tag": "Text",
+                  "kind": "text",
+                  "text": "Book for Anna Candles",
+                  "rect": {
+                    "x": 213,
+                    "y": 430,
+                    "w": 97,
+                    "h": 40
+                  },
+                  "styles": {
+                    "fontFamily": "Inter"
+                  }
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "n33",
+          "name": "AddButton",
+          "component": "AddButton",
+          "componentPath": [
+            "HomeShell",
+            "AddButton"
+          ],
+          "sourceFile": "lib/simple/widgets.dart",
+          "tag": "AddButton",
+          "kind": "button",
+          "rect": {
+            "x": 266,
+            "y": 746,
+            "w": 108,
+            "h": 62
+          },
+          "styles": {},
+          "children": [
+            {
+              "id": "n31",
+              "name": "LineIcon",
+              "component": "LineIcon",
+              "componentPath": [
+                "HomeShell",
+                "AddButton",
+                "LineIcon"
+              ],
+              "sourceFile": "lib/simple/widgets.dart",
+              "tag": "LineIcon",
+              "kind": "component",
+              "rect": {
+                "x": 284,
+                "y": 766,
+                "w": 22,
+                "h": 22
+              },
+              "styles": {}
+            },
+            {
+              "id": "n32",
+              "name": "Note",
+              "component": "Text",
+              "componentPath": [
+                "HomeShell",
+                "AddButton",
+                "Text"
+              ],
+              "sourceFile": "lib/simple/widgets.dart",
+              "tag": "Text",
+              "kind": "text",
+              "text": "Note",
+              "rect": {
+                "x": 314,
+                "y": 765,
+                "w": 38,
+                "h": 24
+              },
+              "styles": {
+                "fontSize": "17px",
+                "fontWeight": "600",
+                "color": "#ffffff",
+                "fontFamily": "Inter"
+              }
+            }
+          ]
+        },
+        {
+          "id": "n41",
+          "name": "DockBar",
+          "component": "DockBar",
+          "componentPath": [
+            "HomeShell",
+            "DockBar"
+          ],
+          "sourceFile": "lib/simple/dock_bar.dart",
+          "tag": "DockBar",
+          "kind": "component",
+          "rect": {
+            "x": 16,
+            "y": 746,
+            "w": 216,
+            "h": 62
+          },
+          "styles": {},
+          "children": [
+            {
+              "id": "n34",
+              "name": "LineIcon",
+              "component": "LineIcon",
+              "componentPath": [
+                "HomeShell",
+                "DockBar",
+                "LineIcon"
+              ],
+              "sourceFile": "lib/simple/widgets.dart",
+              "tag": "LineIcon",
+              "kind": "component",
+              "rect": {
+                "x": 44,
+                "y": 760,
+                "w": 21,
+                "h": 21
+              },
+              "styles": {}
+            },
+            {
+              "id": "n35",
+              "name": "To Do",
+              "component": "Text",
+              "componentPath": [
+                "HomeShell",
+                "DockBar",
+                "Text"
+              ],
+              "sourceFile": "lib/simple/dock_bar.dart",
+              "tag": "Text",
+              "kind": "text",
+              "text": "To Do",
+              "rect": {
+                "x": 40,
+                "y": 784,
+                "w": 27,
+                "h": 10
+              },
+              "styles": {
+                "fontSize": "10px",
+                "fontWeight": "600",
+                "color": "#6e6e73",
+                "fontFamily": "Inter"
+              }
+            },
+            {
+              "id": "n36",
+              "name": "5",
+              "component": "Text",
+              "componentPath": [
+                "HomeShell",
+                "DockBar",
+                "Text"
+              ],
+              "sourceFile": "lib/simple/dock_bar.dart",
+              "tag": "Text",
+              "kind": "text",
+              "text": "5",
+              "rect": {
+                "x": 64,
+                "y": 759,
+                "w": 7,
+                "h": 11
+              },
+              "styles": {
+                "fontSize": "11px",
+                "fontWeight": "700",
+                "color": "#ffffff",
+                "fontFamily": "Inter"
+              }
+            },
+            {
+              "id": "n37",
+              "name": "LineIcon",
+              "component": "LineIcon",
+              "componentPath": [
+                "HomeShell",
+                "DockBar",
+                "LineIcon"
+              ],
+              "sourceFile": "lib/simple/widgets.dart",
+              "tag": "LineIcon",
+              "kind": "component",
+              "rect": {
+                "x": 114,
+                "y": 760,
+                "w": 21,
+                "h": 21
+              },
+              "styles": {}
+            },
+            {
+              "id": "n38",
+              "name": "Goals",
+              "component": "Text",
+              "componentPath": [
+                "HomeShell",
+                "DockBar",
+                "Text"
+              ],
+              "sourceFile": "lib/simple/dock_bar.dart",
+              "tag": "Text",
+              "kind": "text",
+              "text": "Goals",
+              "rect": {
+                "x": 110,
+                "y": 784,
+                "w": 27,
+                "h": 10
+              },
+              "styles": {
+                "fontSize": "10px",
+                "fontWeight": "600",
+                "color": "#6e6e73",
+                "fontFamily": "Inter"
+              }
+            },
+            {
+              "id": "n39",
+              "name": "LineIcon",
+              "component": "LineIcon",
+              "componentPath": [
+                "HomeShell",
+                "DockBar",
+                "LineIcon"
+              ],
+              "sourceFile": "lib/simple/widgets.dart",
+              "tag": "LineIcon",
+              "kind": "component",
+              "rect": {
+                "x": 184,
+                "y": 760,
+                "w": 21,
+                "h": 21
+              },
+              "styles": {}
+            },
+            {
+              "id": "n40",
+              "name": "Notes",
+              "component": "Text",
+              "componentPath": [
+                "HomeShell",
+                "DockBar",
+                "Text"
+              ],
+              "sourceFile": "lib/simple/dock_bar.dart",
+              "tag": "Text",
+              "kind": "text",
+              "text": "Notes",
+              "rect": {
+                "x": 180,
+                "y": 784,
+                "w": 28,
+                "h": 10
+              },
+              "styles": {
+                "fontSize": "10px",
+                "fontWeight": "600",
+                "color": "#2b5fd9",
+                "fontFamily": "Inter"
+              }
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

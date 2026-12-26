@@ -1,0 +1,1763 @@
+{
+  "version": 1,
+  "screenId": "a-orders",
+  "width": 390,
+  "height": 844,
+  "capturedAt": "2026-12-24 20:13",
+  "nodeCount": 62,
+  "nodes": [
+    {
+      "id": "n62",
+      "name": "RenderErrorBoundary",
+      "component": "RenderErrorBoundary",
+      "componentPath": [
+        "DataRoutes",
+        "RenderErrorBoundary"
+      ],
+      "sourceFile": "src/app/App.tsx:8",
+      "tag": "div",
+      "kind": "component",
+      "classes": "min-h-screen",
+      "rect": {
+        "x": 0,
+        "y": 0,
+        "w": 390,
+        "h": 844
+      },
+      "styles": {},
+      "children": [
+        {
+          "id": "n46",
+          "name": "OrdersView",
+          "component": "OrdersView",
+          "componentPath": [
+            "DataRoutes",
+            "RenderErrorBoundary",
+            "MarketDetail",
+            "OrdersView"
+          ],
+          "sourceFile": "src/pages/market/market-detail/ui/MarketDetail.tsx:541",
+          "tag": "div",
+          "kind": "component",
+          "rect": {
+            "x": 0,
+            "y": 0,
+            "w": 390,
+            "h": 579
+          },
+          "styles": {
+            "padding": "16px 0px 0px 0px"
+          },
+          "children": [
+            {
+              "id": "n7",
+              "name": "Header",
+              "component": "OrdersView",
+              "componentPath": [
+                "DataRoutes",
+                "RenderErrorBoundary",
+                "MarketDetail",
+                "OrdersView"
+              ],
+              "sourceFile": "src/pages/market/market-detail/ui/MarketDetail.tsx:541",
+              "tag": "header",
+              "kind": "section",
+              "classes": "flex items-center justify-between gap-2",
+              "rect": {
+                "x": 16,
+                "y": 16,
+                "w": 358,
+                "h": 49
+              },
+              "styles": {
+                "gap": "8px"
+              },
+              "children": [
+                {
+                  "id": "n1",
+                  "name": "Buyurtmalar",
+                  "component": "OrdersView",
+                  "componentPath": [
+                    "DataRoutes",
+                    "RenderErrorBoundary",
+                    "MarketDetail",
+                    "OrdersView"
+                  ],
+                  "sourceFile": "src/pages/market/market-detail/ui/MarketDetail.tsx:541",
+                  "tag": "h1",
+                  "kind": "text",
+                  "text": "Buyurtmalar",
+                  "classes": "text-[22px] font-bold tracking-[-0.025em] text-text",
+                  "rect": {
+                    "x": 16,
+                    "y": 16,
+                    "w": 191,
+                    "h": 33
+                  },
+                  "styles": {
+                    "fontFamily": "Inter",
+                    "fontSize": "22px",
+                    "fontWeight": "700",
+                    "lineHeight": "33px",
+                    "color": "#132f61"
+                  }
+                },
+                {
+                  "id": "n2",
+                  "name": "1 ta chek · 1 ta jo'natma kutmoqda",
+                  "component": "OrdersView",
+                  "componentPath": [
+                    "DataRoutes",
+                    "RenderErrorBoundary",
+                    "MarketDetail",
+                    "OrdersView"
+                  ],
+                  "sourceFile": "src/pages/market/market-detail/ui/MarketDetail.tsx:541",
+                  "tag": "p",
+                  "kind": "text",
+                  "text": "1 ta chek · 1 ta jo'natma kutmoqda",
+                  "classes": "text-xs text-text-tertiary",
+                  "rect": {
+                    "x": 16,
+                    "y": 49,
+                    "w": 191,
+                    "h": 16
+                  },
+                  "styles": {
+                    "fontFamily": "Inter",
+                    "fontSize": "12px",
+                    "fontWeight": "400",
+                    "lineHeight": "16px",
+                    "color": "#64748b"
+                  }
+                },
+                {
+                  "id": "n4",
+                  "name": "Button · Xabarlar",
+                  "component": "OrdersView",
+                  "componentPath": [
+                    "DataRoutes",
+                    "RenderErrorBoundary",
+                    "MarketDetail",
+                    "OrdersView"
+                  ],
+                  "sourceFile": "src/pages/market/market-detail/ui/MarketDetail.tsx:541",
+                  "tag": "button",
+                  "kind": "button",
+                  "text": "Xabarlar",
+                  "classes": "rd-press inline-flex h-9 items-center gap-1.5 rounded-full border border-border",
+                  "rect": {
+                    "x": 237,
+                    "y": 23,
+                    "w": 95,
+                    "h": 36
+                  },
+                  "styles": {
+                    "fontFamily": "Inter",
+                    "fontSize": "12px",
+                    "fontWeight": "600",
+                    "lineHeight": "16px",
+                    "color": "#132f61",
+                    "background": "#ffffff",
+                    "borderRadius": "33554400px",
+                    "padding": "0px 12px",
+                    "gap": "6px",
+                    "border": "1px solid #132f6117"
+                  },
+                  "children": [
+                    {
+                      "id": "n3",
+                      "name": "MessageSquare",
+                      "component": "MessageSquare",
+                      "componentPath": [
+                        "RenderErrorBoundary",
+                        "MarketDetail",
+                        "OrdersView",
+                        "MessageSquare"
+                      ],
+                      "sourceFile": "src/widgets/orders-view/ui/OrdersView.tsx:124",
+                      "tag": "svg",
+                      "kind": "component",
+                      "rect": {
+                        "x": 250,
+                        "y": 34,
+                        "w": 14,
+                        "h": 14
+                      },
+                      "styles": {}
+                    }
+                  ]
+                },
+                {
+                  "id": "n6",
+                  "name": "button",
+                  "component": "OrdersView",
+                  "componentPath": [
+                    "DataRoutes",
+                    "RenderErrorBoundary",
+                    "MarketDetail",
+                    "OrdersView"
+                  ],
+                  "sourceFile": "src/pages/market/market-detail/ui/MarketDetail.tsx:541",
+                  "tag": "button",
+                  "kind": "button",
+                  "classes": "rd-press flex h-9 w-9 items-center justify-center rounded-full border",
+                  "rect": {
+                    "x": 338,
+                    "y": 23,
+                    "w": 36,
+                    "h": 36
+                  },
+                  "styles": {
+                    "fontFamily": "Inter",
+                    "fontSize": "16px",
+                    "fontWeight": "400",
+                    "lineHeight": "24px",
+                    "color": "#132f61",
+                    "background": "#ffffff",
+                    "borderRadius": "33554400px",
+                    "border": "1px solid #132f6117"
+                  },
+                  "children": [
+                    {
+                      "id": "n5",
+                      "name": "RefreshCw",
+                      "component": "RefreshCw",
+                      "componentPath": [
+                        "RenderErrorBoundary",
+                        "MarketDetail",
+                        "OrdersView",
+                        "RefreshCw"
+                      ],
+                      "sourceFile": "src/widgets/orders-view/ui/OrdersView.tsx:134",
+                      "tag": "svg",
+                      "kind": "component",
+                      "rect": {
+                        "x": 349,
+                        "y": 34,
+                        "w": 14,
+                        "h": 14
+                      },
+                      "styles": {}
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "n16",
+              "name": "PillTabs",
+              "component": "PillTabs",
+              "componentPath": [
+                "RenderErrorBoundary",
+                "MarketDetail",
+                "OrdersView",
+                "PillTabs"
+              ],
+              "sourceFile": "src/widgets/orders-view/ui/OrdersView.tsx:142",
+              "tag": "div",
+              "kind": "component",
+              "classes": "-mx-4 flex gap-2 overflow-x-auto px-4 pb-1 pt-0.5 [scrollbar-width:none]",
+              "rect": {
+                "x": 0,
+                "y": 77,
+                "w": 390,
+                "h": 42
+              },
+              "styles": {
+                "padding": "2px 16px 4px 16px",
+                "gap": "8px"
+              },
+              "children": [
+                {
+                  "id": "n9",
+                  "name": "Button · Tasdiqlash",
+                  "component": "PillTabs",
+                  "componentPath": [
+                    "RenderErrorBoundary",
+                    "MarketDetail",
+                    "OrdersView",
+                    "PillTabs"
+                  ],
+                  "sourceFile": "src/widgets/orders-view/ui/OrdersView.tsx:142",
+                  "tag": "button",
+                  "kind": "button",
+                  "text": "Tasdiqlash",
+                  "classes": "rd-press flex h-9 shrink-0 items-center gap-1.5 rounded-full px-4",
+                  "rect": {
+                    "x": 16,
+                    "y": 79,
+                    "w": 131,
+                    "h": 36
+                  },
+                  "styles": {
+                    "fontFamily": "Inter",
+                    "fontSize": "14px",
+                    "fontWeight": "600",
+                    "lineHeight": "20px",
+                    "color": "#ffffff",
+                    "background": "#132f61",
+                    "borderRadius": "33554400px",
+                    "padding": "0px 16px",
+                    "gap": "6px"
+                  },
+                  "children": [
+                    {
+                      "id": "n8",
+                      "name": "1",
+                      "component": "PillTabs",
+                      "componentPath": [
+                        "RenderErrorBoundary",
+                        "MarketDetail",
+                        "OrdersView",
+                        "PillTabs"
+                      ],
+                      "sourceFile": "src/widgets/orders-view/ui/OrdersView.tsx:142",
+                      "tag": "span",
+                      "kind": "text",
+                      "text": "1",
+                      "classes": "rd-number min-w-5 rounded-full px-1.5 text-center text-xs leading-5 bg-accent",
+                      "rect": {
+                        "x": 111,
+                        "y": 87,
+                        "w": 20,
+                        "h": 20
+                      },
+                      "styles": {
+                        "fontFamily": "Inter",
+                        "fontSize": "12px",
+                        "fontWeight": "600",
+                        "lineHeight": "20px",
+                        "color": "#ffffff",
+                        "background": "#ee5128",
+                        "borderRadius": "33554400px",
+                        "padding": "0px 6px"
+                      }
+                    }
+                  ]
+                },
+                {
+                  "id": "n11",
+                  "name": "Button · Jo'natish",
+                  "component": "PillTabs",
+                  "componentPath": [
+                    "RenderErrorBoundary",
+                    "MarketDetail",
+                    "OrdersView",
+                    "PillTabs"
+                  ],
+                  "sourceFile": "src/widgets/orders-view/ui/OrdersView.tsx:142",
+                  "tag": "button",
+                  "kind": "button",
+                  "text": "Jo'natish",
+                  "classes": "rd-press flex h-9 shrink-0 items-center gap-1.5 rounded-full px-4",
+                  "rect": {
+                    "x": 155,
+                    "y": 79,
+                    "w": 122,
+                    "h": 36
+                  },
+                  "styles": {
+                    "fontFamily": "Inter",
+                    "fontSize": "14px",
+                    "fontWeight": "600",
+                    "lineHeight": "20px",
+                    "color": "#4e5f7e",
+                    "background": "#ffffff",
+                    "borderRadius": "33554400px",
+                    "padding": "0px 16px",
+                    "gap": "6px",
+                    "border": "1px solid #132f6117"
+                  },
+                  "children": [
+                    {
+                      "id": "n10",
+                      "name": "1",
+                      "component": "PillTabs",
+                      "componentPath": [
+                        "RenderErrorBoundary",
+                        "MarketDetail",
+                        "OrdersView",
+                        "PillTabs"
+                      ],
+                      "sourceFile": "src/widgets/orders-view/ui/OrdersView.tsx:142",
+                      "tag": "span",
+                      "kind": "text",
+                      "text": "1",
+                      "classes": "rd-number min-w-5 rounded-full px-1.5 text-center text-xs leading-5 bg-accent",
+                      "rect": {
+                        "x": 240,
+                        "y": 87,
+                        "w": 20,
+                        "h": 20
+                      },
+                      "styles": {
+                        "fontFamily": "Inter",
+                        "fontSize": "12px",
+                        "fontWeight": "600",
+                        "lineHeight": "20px",
+                        "color": "#ffffff",
+                        "background": "#ee5128",
+                        "borderRadius": "33554400px",
+                        "padding": "0px 6px"
+                      }
+                    }
+                  ]
+                },
+                {
+                  "id": "n13",
+                  "name": "Button · Rad etilgan",
+                  "component": "PillTabs",
+                  "componentPath": [
+                    "RenderErrorBoundary",
+                    "MarketDetail",
+                    "OrdersView",
+                    "PillTabs"
+                  ],
+                  "sourceFile": "src/widgets/orders-view/ui/OrdersView.tsx:142",
+                  "tag": "button",
+                  "kind": "button",
+                  "text": "Rad etilgan",
+                  "classes": "rd-press flex h-9 shrink-0 items-center gap-1.5 rounded-full px-4",
+                  "rect": {
+                    "x": 285,
+                    "y": 79,
+                    "w": 135,
+                    "h": 36
+                  },
+                  "styles": {
+                    "fontFamily": "Inter",
+                    "fontSize": "14px",
+                    "fontWeight": "600",
+                    "lineHeight": "20px",
+                    "color": "#4e5f7e",
+                    "background": "#ffffff",
+                    "borderRadius": "33554400px",
+                    "padding": "0px 16px",
+                    "gap": "6px",
+                    "border": "1px solid #132f6117"
+                  },
+                  "children": [
+                    {
+                      "id": "n12",
+                      "name": "1",
+                      "component": "PillTabs",
+                      "componentPath": [
+                        "RenderErrorBoundary",
+                        "MarketDetail",
+                        "OrdersView",
+                        "PillTabs"
+                      ],
+                      "sourceFile": "src/widgets/orders-view/ui/OrdersView.tsx:142",
+                      "tag": "span",
+                      "kind": "text",
+                      "text": "1",
+                      "classes": "rd-number min-w-5 rounded-full px-1.5 text-center text-xs leading-5 bg-white/70",
+                      "rect": {
+                        "x": 384,
+                        "y": 87,
+                        "w": 20,
+                        "h": 20
+                      },
+                      "styles": {
+                        "fontFamily": "Inter",
+                        "fontSize": "12px",
+                        "fontWeight": "600",
+                        "lineHeight": "20px",
+                        "color": "#132f61",
+                        "borderRadius": "33554400px",
+                        "padding": "0px 6px"
+                      }
+                    }
+                  ]
+                },
+                {
+                  "id": "n14",
+                  "name": "Button · Yakunlangan",
+                  "component": "PillTabs",
+                  "componentPath": [
+                    "RenderErrorBoundary",
+                    "MarketDetail",
+                    "OrdersView",
+                    "PillTabs"
+                  ],
+                  "sourceFile": "src/widgets/orders-view/ui/OrdersView.tsx:142",
+                  "tag": "button",
+                  "kind": "button",
+                  "text": "Yakunlangan",
+                  "classes": "rd-press flex h-9 shrink-0 items-center gap-1.5 rounded-full px-4",
+                  "rect": {
+                    "x": 429,
+                    "y": 79,
+                    "w": 122,
+                    "h": 36
+                  },
+                  "styles": {
+                    "fontFamily": "Inter",
+                    "fontSize": "14px",
+                    "fontWeight": "600",
+                    "lineHeight": "20px",
+                    "color": "#4e5f7e",
+                    "background": "#ffffff",
+                    "borderRadius": "33554400px",
+                    "padding": "0px 16px",
+                    "gap": "6px",
+                    "border": "1px solid #132f6117"
+                  }
+                },
+                {
+                  "id": "n15",
+                  "name": "Button · Kuzatuv",
+                  "component": "PillTabs",
+                  "componentPath": [
+                    "RenderErrorBoundary",
+                    "MarketDetail",
+                    "OrdersView",
+                    "PillTabs"
+                  ],
+                  "sourceFile": "src/widgets/orders-view/ui/OrdersView.tsx:142",
+                  "tag": "button",
+                  "kind": "button",
+                  "text": "Kuzatuv",
+                  "classes": "rd-press flex h-9 shrink-0 items-center gap-1.5 rounded-full px-4",
+                  "rect": {
+                    "x": 558,
+                    "y": 79,
+                    "w": 90,
+                    "h": 36
+                  },
+                  "styles": {
+                    "fontFamily": "Inter",
+                    "fontSize": "14px",
+                    "fontWeight": "600",
+                    "lineHeight": "20px",
+                    "color": "#4e5f7e",
+                    "background": "#ffffff",
+                    "borderRadius": "33554400px",
+                    "padding": "0px 16px",
+                    "gap": "6px",
+                    "border": "1px solid #132f6117"
+                  }
+                }
+              ]
+            },
+            {
+              "id": "n45",
+              "name": "OrderItem",
+              "component": "OrderItem",
+              "componentPath": [
+                "RenderErrorBoundary",
+                "MarketDetail",
+                "OrdersView",
+                "OrderItem"
+              ],
+              "sourceFile": "src/widgets/orders-view/ui/OrdersView.tsx:197",
+              "tag": "article",
+              "kind": "component",
+              "classes": "rd-card flex w-full cursor-pointer flex-col gap-3 p-3.5 transition-colors",
+              "rect": {
+                "x": 16,
+                "y": 131,
+                "w": 358,
+                "h": 332
+              },
+              "styles": {
+                "background": "#ffffff",
+                "borderRadius": "20px",
+                "padding": "14px",
+                "gap": "12px",
+                "border": "1px solid #132f6117"
+              },
+              "children": [
+                {
+                  "id": "n17",
+                  "name": "#9001",
+                  "component": "OrderItem",
+                  "componentPath": [
+                    "RenderErrorBoundary",
+                    "MarketDetail",
+                    "OrdersView",
+                    "OrderItem"
+                  ],
+                  "sourceFile": "src/widgets/orders-view/ui/OrdersView.tsx:197",
+                  "tag": "span",
+                  "kind": "text",
+                  "text": "#9001",
+                  "classes": "rd-number text-[13px] font-bold text-text",
+                  "rect": {
+                    "x": 31,
+                    "y": 147,
+                    "w": 42,
+                    "h": 20
+                  },
+                  "styles": {
+                    "fontFamily": "Inter",
+                    "fontSize": "13px",
+                    "fontWeight": "700",
+                    "lineHeight": "20px",
+                    "color": "#132f61"
+                  }
+                },
+                {
+                  "id": "n19",
+                  "name": "3 soat oldin",
+                  "component": "OrderItem",
+                  "componentPath": [
+                    "RenderErrorBoundary",
+                    "MarketDetail",
+                    "OrdersView",
+                    "OrderItem"
+                  ],
+                  "sourceFile": "src/widgets/orders-view/ui/OrdersView.tsx:197",
+                  "tag": "span",
+                  "kind": "section",
+                  "text": "3 soat oldin",
+                  "classes": "inline-flex items-center gap-1 rounded-full px-2 py-0.5 text-[11px] font-semibold",
+                  "rect": {
+                    "x": 79,
+                    "y": 146,
+                    "w": 93,
+                    "h": 21
+                  },
+                  "styles": {
+                    "fontFamily": "Inter",
+                    "fontSize": "11px",
+                    "fontWeight": "600",
+                    "lineHeight": "17px",
+                    "color": "#b45309",
+                    "background": "#fef7e6",
+                    "borderRadius": "33554400px",
+                    "padding": "2px 8px",
+                    "gap": "4px"
+                  },
+                  "children": [
+                    {
+                      "id": "n18",
+                      "name": "Clock",
+                      "component": "Clock",
+                      "componentPath": [
+                        "MarketDetail",
+                        "OrdersView",
+                        "OrderItem",
+                        "Clock"
+                      ],
+                      "sourceFile": "src/features/order-item/ui/OrderItem.tsx:113",
+                      "tag": "svg",
+                      "kind": "component",
+                      "rect": {
+                        "x": 87,
+                        "y": 151,
+                        "w": 11,
+                        "h": 11
+                      },
+                      "styles": {}
+                    }
+                  ]
+                },
+                {
+                  "id": "n20",
+                  "name": "EarlyAccessBadge",
+                  "component": "EarlyAccessBadge",
+                  "componentPath": [
+                    "MarketDetail",
+                    "OrdersView",
+                    "OrderItem",
+                    "EarlyAccessBadge"
+                  ],
+                  "sourceFile": "src/features/order-item/ui/OrderItem.tsx:117",
+                  "tag": "span",
+                  "kind": "component",
+                  "text": "Kurs ochilgan",
+                  "classes": "shrink-0 rounded-md bg-accent/10 text-accent text-[10px] font-semibold uppercase tracking-wide",
+                  "rect": {
+                    "x": 178,
+                    "y": 147,
+                    "w": 98,
+                    "h": 19
+                  },
+                  "styles": {
+                    "fontFamily": "Inter",
+                    "fontSize": "10px",
+                    "fontWeight": "600",
+                    "lineHeight": "15px",
+                    "color": "#ee5128",
+                    "borderRadius": "14px",
+                    "padding": "2px 6px"
+                  }
+                },
+                {
+                  "id": "n21",
+                  "name": "ChevronRight",
+                  "component": "ChevronRight",
+                  "componentPath": [
+                    "MarketDetail",
+                    "OrdersView",
+                    "OrderItem",
+                    "ChevronRight"
+                  ],
+                  "sourceFile": "src/features/order-item/ui/OrderItem.tsx:124",
+                  "tag": "svg",
+                  "kind": "component",
+                  "rect": {
+                    "x": 343,
+                    "y": 148,
+                    "w": 16,
+                    "h": 16
+                  },
+                  "styles": {}
+                },
+                {
+                  "id": "n23",
+                  "name": "UserAvatar",
+                  "component": "UserAvatar",
+                  "componentPath": [
+                    "MarketDetail",
+                    "OrdersView",
+                    "OrderItem",
+                    "UserAvatar"
+                  ],
+                  "sourceFile": "src/features/order-item/ui/OrderItem.tsx:135",
+                  "tag": "span",
+                  "kind": "component",
+                  "classes": "relative shrink-0 inline-flex items-center justify-center rounded-full overflow-hidden text-white",
+                  "rect": {
+                    "x": 31,
+                    "y": 179,
+                    "w": 26,
+                    "h": 26
+                  },
+                  "styles": {
+                    "background": "#f3ede4",
+                    "borderRadius": "33554400px"
+                  },
+                  "children": [
+                    {
+                      "id": "n22",
+                      "name": "img",
+                      "component": "UserAvatar",
+                      "componentPath": [
+                        "MarketDetail",
+                        "OrdersView",
+                        "OrderItem",
+                        "UserAvatar"
+                      ],
+                      "sourceFile": "src/features/order-item/ui/OrderItem.tsx:135",
+                      "tag": "img",
+                      "kind": "image",
+                      "classes": "w-full h-full object-cover",
+                      "rect": {
+                        "x": 31,
+                        "y": 179,
+                        "w": 26,
+                        "h": 26
+                      },
+                      "styles": {}
+                    }
+                  ]
+                },
+                {
+                  "id": "n24",
+                  "name": "Dilnoza Rustamova",
+                  "component": "OrderItem",
+                  "componentPath": [
+                    "RenderErrorBoundary",
+                    "MarketDetail",
+                    "OrdersView",
+                    "OrderItem"
+                  ],
+                  "sourceFile": "src/widgets/orders-view/ui/OrdersView.tsx:197",
+                  "tag": "span",
+                  "kind": "text",
+                  "text": "Dilnoza Rustamova",
+                  "classes": "min-w-0 truncate font-semibold text-text",
+                  "rect": {
+                    "x": 65,
+                    "y": 182,
+                    "w": 120,
+                    "h": 20
+                  },
+                  "styles": {
+                    "fontFamily": "Inter",
+                    "fontSize": "13px",
+                    "fontWeight": "600",
+                    "lineHeight": "20px",
+                    "color": "#132f61"
+                  }
+                },
+                {
+                  "id": "n25",
+                  "name": "Button · @dilnoza_r",
+                  "component": "OrderItem",
+                  "componentPath": [
+                    "RenderErrorBoundary",
+                    "MarketDetail",
+                    "OrdersView",
+                    "OrderItem"
+                  ],
+                  "sourceFile": "src/widgets/orders-view/ui/OrdersView.tsx:197",
+                  "tag": "button",
+                  "kind": "button",
+                  "text": "@dilnoza_r",
+                  "classes": "ml-auto max-w-[45%] shrink-0 truncate text-xs font-medium text-accent active:opacity-60",
+                  "rect": {
+                    "x": 295,
+                    "y": 184,
+                    "w": 64,
+                    "h": 16
+                  },
+                  "styles": {
+                    "fontFamily": "Inter",
+                    "fontSize": "12px",
+                    "fontWeight": "500",
+                    "lineHeight": "16px",
+                    "color": "#ee5128"
+                  }
+                },
+                {
+                  "id": "n28",
+                  "name": "button",
+                  "component": "OrderItem",
+                  "componentPath": [
+                    "RenderErrorBoundary",
+                    "MarketDetail",
+                    "OrdersView",
+                    "OrderItem"
+                  ],
+                  "sourceFile": "src/widgets/orders-view/ui/OrdersView.tsx:197",
+                  "tag": "button",
+                  "kind": "button",
+                  "classes": "relative h-24 w-20 shrink-0 overflow-hidden rounded-[12px] border border-border",
+                  "rect": {
+                    "x": 31,
+                    "y": 217,
+                    "w": 80,
+                    "h": 96
+                  },
+                  "styles": {
+                    "fontFamily": "Inter",
+                    "fontSize": "16px",
+                    "fontWeight": "400",
+                    "lineHeight": "24px",
+                    "color": "#132f61",
+                    "background": "#f3ede4",
+                    "borderRadius": "12px",
+                    "border": "1px solid #132f6117"
+                  },
+                  "children": [
+                    {
+                      "id": "n26",
+                      "name": "img",
+                      "component": "OrderItem",
+                      "componentPath": [
+                        "RenderErrorBoundary",
+                        "MarketDetail",
+                        "OrdersView",
+                        "OrderItem"
+                      ],
+                      "sourceFile": "src/widgets/orders-view/ui/OrdersView.tsx:197",
+                      "tag": "img",
+                      "kind": "image",
+                      "classes": "h-full w-full object-cover",
+                      "rect": {
+                        "x": 32,
+                        "y": 218,
+                        "w": 78,
+                        "h": 94
+                      },
+                      "styles": {}
+                    },
+                    {
+                      "id": "n27",
+                      "name": "ZoomIn",
+                      "component": "ZoomIn",
+                      "componentPath": [
+                        "MarketDetail",
+                        "OrdersView",
+                        "OrderItem",
+                        "ZoomIn"
+                      ],
+                      "sourceFile": "src/features/order-item/ui/OrderItem.tsx:219",
+                      "tag": "svg",
+                      "kind": "component",
+                      "rect": {
+                        "x": 91,
+                        "y": 292,
+                        "w": 11,
+                        "h": 11
+                      },
+                      "styles": {}
+                    }
+                  ]
+                },
+                {
+                  "id": "n30",
+                  "name": "Ota-ona to'plami −45 ming",
+                  "component": "OrderItem",
+                  "componentPath": [
+                    "RenderErrorBoundary",
+                    "MarketDetail",
+                    "OrdersView",
+                    "OrderItem"
+                  ],
+                  "sourceFile": "src/widgets/orders-view/ui/OrdersView.tsx:197",
+                  "tag": "div",
+                  "kind": "section",
+                  "text": "Ota-ona to'plami −45 ming",
+                  "classes": "mt-1 inline-flex items-center gap-1 rounded-md bg-[#edf7f1] px-1.5 py-0.5",
+                  "rect": {
+                    "x": 123,
+                    "y": 243,
+                    "w": 169,
+                    "h": 21
+                  },
+                  "styles": {
+                    "fontFamily": "Inter",
+                    "fontSize": "11px",
+                    "fontWeight": "600",
+                    "lineHeight": "17px",
+                    "color": "#218653",
+                    "background": "#edf7f1",
+                    "borderRadius": "14px",
+                    "padding": "2px 6px",
+                    "gap": "4px"
+                  },
+                  "children": [
+                    {
+                      "id": "n29",
+                      "name": "Gift",
+                      "component": "Gift",
+                      "componentPath": [
+                        "MarketDetail",
+                        "OrdersView",
+                        "OrderItem",
+                        "Gift"
+                      ],
+                      "sourceFile": "src/features/order-item/ui/OrderItem.tsx:239",
+                      "tag": "svg",
+                      "kind": "component",
+                      "rect": {
+                        "x": 129,
+                        "y": 248,
+                        "w": 11,
+                        "h": 11
+                      },
+                      "styles": {}
+                    }
+                  ]
+                },
+                {
+                  "id": "n31",
+                  "name": "× 1",
+                  "component": "OrderItem",
+                  "componentPath": [
+                    "RenderErrorBoundary",
+                    "MarketDetail",
+                    "OrdersView",
+                    "OrderItem"
+                  ],
+                  "sourceFile": "src/widgets/orders-view/ui/OrdersView.tsx:197",
+                  "tag": "span",
+                  "kind": "text",
+                  "text": "× 1",
+                  "rect": {
+                    "x": 348,
+                    "y": 271,
+                    "w": 16,
+                    "h": 15
+                  },
+                  "styles": {
+                    "fontFamily": "Inter",
+                    "fontSize": "12px",
+                    "fontWeight": "400",
+                    "lineHeight": "16px",
+                    "color": "#4e5f7e"
+                  }
+                },
+                {
+                  "id": "n34",
+                  "name": "JoinStatus",
+                  "component": "JoinStatus",
+                  "componentPath": [
+                    "MarketDetail",
+                    "OrdersView",
+                    "OrderItem",
+                    "JoinStatus"
+                  ],
+                  "sourceFile": "src/features/order-item/ui/OrderItem.tsx:260",
+                  "tag": "span",
+                  "kind": "component",
+                  "classes": "inline-flex max-w-full items-center gap-1.5 self-start rounded-full font-medium px-2",
+                  "rect": {
+                    "x": 123,
+                    "y": 291,
+                    "w": 118,
+                    "h": 19
+                  },
+                  "styles": {
+                    "borderRadius": "33554400px",
+                    "padding": "2px 8px",
+                    "gap": "6px"
+                  },
+                  "children": [
+                    {
+                      "id": "n32",
+                      "name": "UserCheck",
+                      "component": "UserCheck",
+                      "componentPath": [
+                        "OrdersView",
+                        "OrderItem",
+                        "JoinStatus",
+                        "UserCheck"
+                      ],
+                      "sourceFile": "src/entities/course-access/ui/CourseAccessCard.tsx:226",
+                      "tag": "svg",
+                      "kind": "component",
+                      "rect": {
+                        "x": 131,
+                        "y": 295,
+                        "w": 11,
+                        "h": 11
+                      },
+                      "styles": {}
+                    },
+                    {
+                      "id": "n33",
+                      "name": "Xaridor qo'shildi",
+                      "component": "JoinStatus",
+                      "componentPath": [
+                        "MarketDetail",
+                        "OrdersView",
+                        "OrderItem",
+                        "JoinStatus"
+                      ],
+                      "sourceFile": "src/features/order-item/ui/OrderItem.tsx:260",
+                      "tag": "span",
+                      "kind": "text",
+                      "text": "Xaridor qo'shildi",
+                      "classes": "truncate",
+                      "rect": {
+                        "x": 148,
+                        "y": 293,
+                        "w": 85,
+                        "h": 15
+                      },
+                      "styles": {
+                        "fontFamily": "Inter",
+                        "fontSize": "11px",
+                        "fontWeight": "500",
+                        "lineHeight": "15px",
+                        "color": "#218653"
+                      }
+                    }
+                  ]
+                },
+                {
+                  "id": "n35",
+                  "name": "× 1",
+                  "component": "OrderItem",
+                  "componentPath": [
+                    "RenderErrorBoundary",
+                    "MarketDetail",
+                    "OrdersView",
+                    "OrderItem"
+                  ],
+                  "sourceFile": "src/widgets/orders-view/ui/OrdersView.tsx:197",
+                  "tag": "span",
+                  "kind": "text",
+                  "text": "× 1",
+                  "rect": {
+                    "x": 342,
+                    "y": 313,
+                    "w": 16,
+                    "h": 15
+                  },
+                  "styles": {
+                    "fontFamily": "Inter",
+                    "fontSize": "12px",
+                    "fontWeight": "400",
+                    "lineHeight": "16px",
+                    "color": "#4e5f7e"
+                  }
+                },
+                {
+                  "id": "n37",
+                  "name": "JoinStatus",
+                  "component": "JoinStatus",
+                  "componentPath": [
+                    "MarketDetail",
+                    "OrdersView",
+                    "OrderItem",
+                    "JoinStatus"
+                  ],
+                  "sourceFile": "src/features/order-item/ui/OrderItem.tsx:260",
+                  "tag": "span",
+                  "kind": "component",
+                  "text": "Hali qo'shilmagan",
+                  "classes": "inline-flex max-w-full items-center gap-1.5 self-start rounded-full font-medium px-2",
+                  "rect": {
+                    "x": 123,
+                    "y": 333,
+                    "w": 126,
+                    "h": 19
+                  },
+                  "styles": {
+                    "fontFamily": "Inter",
+                    "fontSize": "11px",
+                    "fontWeight": "500",
+                    "lineHeight": "15px",
+                    "color": "#4e5f7e",
+                    "background": "#f3ede4",
+                    "borderRadius": "33554400px",
+                    "padding": "2px 8px",
+                    "gap": "6px"
+                  },
+                  "children": [
+                    {
+                      "id": "n36",
+                      "name": "UserRound",
+                      "component": "UserRound",
+                      "componentPath": [
+                        "OrdersView",
+                        "OrderItem",
+                        "JoinStatus",
+                        "UserRound"
+                      ],
+                      "sourceFile": "src/entities/course-access/ui/CourseAccessCard.tsx:212",
+                      "tag": "svg",
+                      "kind": "component",
+                      "rect": {
+                        "x": 131,
+                        "y": 337,
+                        "w": 11,
+                        "h": 11
+                      },
+                      "styles": {}
+                    }
+                  ]
+                },
+                {
+                  "id": "n39",
+                  "name": "Payme orqali to'ladim, tekshirib bering",
+                  "component": "OrderItem",
+                  "componentPath": [
+                    "RenderErrorBoundary",
+                    "MarketDetail",
+                    "OrdersView",
+                    "OrderItem"
+                  ],
+                  "sourceFile": "src/widgets/orders-view/ui/OrdersView.tsx:197",
+                  "tag": "div",
+                  "kind": "section",
+                  "text": "Payme orqali to'ladim, tekshirib bering",
+                  "classes": "rounded-[10px] bg-bg px-2.5 py-2 text-xs text-text-secondary",
+                  "rect": {
+                    "x": 31,
+                    "y": 364,
+                    "w": 328,
+                    "h": 32
+                  },
+                  "styles": {
+                    "fontFamily": "Inter",
+                    "fontSize": "12px",
+                    "fontWeight": "400",
+                    "lineHeight": "16px",
+                    "color": "#4e5f7e",
+                    "background": "#f8f4ee",
+                    "borderRadius": "10px",
+                    "padding": "8px 10px"
+                  },
+                  "children": [
+                    {
+                      "id": "n38",
+                      "name": "Izoh:",
+                      "component": "OrderItem",
+                      "componentPath": [
+                        "RenderErrorBoundary",
+                        "MarketDetail",
+                        "OrdersView",
+                        "OrderItem"
+                      ],
+                      "sourceFile": "src/widgets/orders-view/ui/OrdersView.tsx:197",
+                      "tag": "span",
+                      "kind": "text",
+                      "text": "Izoh:",
+                      "classes": "font-semibold text-text",
+                      "rect": {
+                        "x": 41,
+                        "y": 372,
+                        "w": 28,
+                        "h": 15
+                      },
+                      "styles": {
+                        "fontFamily": "Inter",
+                        "fontSize": "12px",
+                        "fontWeight": "600",
+                        "lineHeight": "16px",
+                        "color": "#132f61"
+                      }
+                    }
+                  ]
+                },
+                {
+                  "id": "n41",
+                  "name": "OrderPaymentActionModal",
+                  "component": "OrderPaymentActionModal",
+                  "componentPath": [
+                    "MarketDetail",
+                    "OrdersView",
+                    "OrderItem",
+                    "OrderPaymentActionModal"
+                  ],
+                  "sourceFile": "src/widgets/orders-view/ui/OrdersView.tsx:204",
+                  "tag": "div",
+                  "kind": "component",
+                  "rect": {
+                    "x": 31,
+                    "y": 408,
+                    "w": 160,
+                    "h": 40
+                  },
+                  "styles": {},
+                  "children": [
+                    {
+                      "id": "n40",
+                      "name": "Button · Rad etish",
+                      "component": "OrderPaymentActionModal",
+                      "componentPath": [
+                        "MarketDetail",
+                        "OrdersView",
+                        "OrderItem",
+                        "OrderPaymentActionModal"
+                      ],
+                      "sourceFile": "src/widgets/orders-view/ui/OrdersView.tsx:204",
+                      "tag": "button",
+                      "kind": "button",
+                      "text": "Rad etish",
+                      "classes": "w-full min-h-10 px-2 flex items-center justify-center gap-1.5 rounded-xl",
+                      "rect": {
+                        "x": 31,
+                        "y": 408,
+                        "w": 160,
+                        "h": 40
+                      },
+                      "styles": {
+                        "fontFamily": "Inter",
+                        "fontSize": "13px",
+                        "fontWeight": "600",
+                        "lineHeight": "20px",
+                        "color": "#d4373c",
+                        "background": "#fef2f2",
+                        "borderRadius": "24px",
+                        "padding": "0px 8px",
+                        "gap": "6px",
+                        "border": "1px solid #f5c2c4"
+                      }
+                    }
+                  ]
+                },
+                {
+                  "id": "n44",
+                  "name": "OrderPaymentActionModal",
+                  "component": "OrderPaymentActionModal",
+                  "componentPath": [
+                    "MarketDetail",
+                    "OrdersView",
+                    "OrderItem",
+                    "OrderPaymentActionModal"
+                  ],
+                  "sourceFile": "src/widgets/orders-view/ui/OrdersView.tsx:223",
+                  "tag": "div",
+                  "kind": "component",
+                  "rect": {
+                    "x": 199,
+                    "y": 408,
+                    "w": 160,
+                    "h": 40
+                  },
+                  "styles": {},
+                  "children": [
+                    {
+                      "id": "n43",
+                      "name": "Button · Tasdiqlash",
+                      "component": "OrderPaymentActionModal",
+                      "componentPath": [
+                        "MarketDetail",
+                        "OrdersView",
+                        "OrderItem",
+                        "OrderPaymentActionModal"
+                      ],
+                      "sourceFile": "src/widgets/orders-view/ui/OrdersView.tsx:223",
+                      "tag": "button",
+                      "kind": "button",
+                      "text": "Tasdiqlash",
+                      "classes": "w-full min-h-10 px-2 flex items-center justify-center gap-1.5 rounded-xl",
+                      "rect": {
+                        "x": 199,
+                        "y": 408,
+                        "w": 160,
+                        "h": 40
+                      },
+                      "styles": {
+                        "fontFamily": "Inter",
+                        "fontSize": "13px",
+                        "fontWeight": "600",
+                        "lineHeight": "20px",
+                        "color": "#ffffff",
+                        "borderRadius": "24px",
+                        "padding": "0px 8px",
+                        "gap": "6px"
+                      },
+                      "children": [
+                        {
+                          "id": "n42",
+                          "name": "Check",
+                          "component": "Check",
+                          "componentPath": [
+                            "OrdersView",
+                            "OrderItem",
+                            "OrderPaymentActionModal",
+                            "Check"
+                          ],
+                          "sourceFile": "src/widgets/orders-view/ui/OrdersView.tsx:234",
+                          "tag": "svg",
+                          "kind": "component",
+                          "rect": {
+                            "x": 235,
+                            "y": 421,
+                            "w": 15,
+                            "h": 15
+                          },
+                          "styles": {}
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "n61",
+          "name": "OwnerDock",
+          "component": "OwnerDock",
+          "componentPath": [
+            "DataRoutes",
+            "RenderErrorBoundary",
+            "MarketDetail",
+            "OwnerDock"
+          ],
+          "sourceFile": "src/pages/market/market-detail/ui/MarketDetail.tsx:566",
+          "tag": "nav",
+          "kind": "component",
+          "classes": "rd-dock grid gap-1",
+          "rect": {
+            "x": 12,
+            "y": 774,
+            "w": 366,
+            "h": 62
+          },
+          "styles": {
+            "background": "#ffffffe0",
+            "borderRadius": "22px",
+            "padding": "6px",
+            "gap": "4px",
+            "border": "1px solid #132f6117"
+          },
+          "children": [
+            {
+              "id": "n49",
+              "name": "button",
+              "component": "OwnerDock",
+              "componentPath": [
+                "DataRoutes",
+                "RenderErrorBoundary",
+                "MarketDetail",
+                "OwnerDock"
+              ],
+              "sourceFile": "src/pages/market/market-detail/ui/MarketDetail.tsx:566",
+              "tag": "button",
+              "kind": "button",
+              "classes": "rd-press relative flex h-12 min-w-0 flex-col items-center justify-center",
+              "rect": {
+                "x": 19,
+                "y": 781,
+                "w": 85,
+                "h": 48
+              },
+              "styles": {
+                "fontFamily": "Inter",
+                "fontSize": "11px",
+                "fontWeight": "600",
+                "lineHeight": "16px",
+                "color": "#4e5f7e",
+                "borderRadius": "16px",
+                "gap": "2px"
+              },
+              "children": [
+                {
+                  "id": "n47",
+                  "name": "House",
+                  "component": "House",
+                  "componentPath": [
+                    "RenderErrorBoundary",
+                    "MarketDetail",
+                    "OwnerDock",
+                    "House"
+                  ],
+                  "sourceFile": "src/pages/market/market-detail/ui/MarketDetail.tsx:457",
+                  "tag": "svg",
+                  "kind": "component",
+                  "rect": {
+                    "x": 52,
+                    "y": 789,
+                    "w": 19,
+                    "h": 19
+                  },
+                  "styles": {}
+                },
+                {
+                  "id": "n48",
+                  "name": "Asosiy",
+                  "component": "OwnerDock",
+                  "componentPath": [
+                    "DataRoutes",
+                    "RenderErrorBoundary",
+                    "MarketDetail",
+                    "OwnerDock"
+                  ],
+                  "sourceFile": "src/pages/market/market-detail/ui/MarketDetail.tsx:566",
+                  "tag": "span",
+                  "kind": "text",
+                  "text": "Asosiy",
+                  "classes": "max-w-full truncate px-0.5 leading-none",
+                  "rect": {
+                    "x": 42,
+                    "y": 811,
+                    "w": 38,
+                    "h": 11
+                  },
+                  "styles": {
+                    "fontFamily": "Inter",
+                    "fontSize": "11px",
+                    "fontWeight": "600",
+                    "lineHeight": "11px",
+                    "color": "#4e5f7e",
+                    "padding": "0px 2px"
+                  }
+                }
+              ]
+            },
+            {
+              "id": "n53",
+              "name": "button",
+              "component": "OwnerDock",
+              "componentPath": [
+                "DataRoutes",
+                "RenderErrorBoundary",
+                "MarketDetail",
+                "OwnerDock"
+              ],
+              "sourceFile": "src/pages/market/market-detail/ui/MarketDetail.tsx:566",
+              "tag": "button",
+              "kind": "button",
+              "classes": "rd-press relative flex h-12 min-w-0 flex-col items-center justify-center",
+              "rect": {
+                "x": 108,
+                "y": 781,
+                "w": 85,
+                "h": 48
+              },
+              "styles": {
+                "fontFamily": "Inter",
+                "fontSize": "11px",
+                "fontWeight": "600",
+                "lineHeight": "16px",
+                "color": "#ffffff",
+                "background": "#132f61",
+                "borderRadius": "16px",
+                "gap": "2px"
+              },
+              "children": [
+                {
+                  "id": "n50",
+                  "name": "ShoppingBag",
+                  "component": "ShoppingBag",
+                  "componentPath": [
+                    "RenderErrorBoundary",
+                    "MarketDetail",
+                    "OwnerDock",
+                    "ShoppingBag"
+                  ],
+                  "sourceFile": "src/pages/market/market-detail/ui/MarketDetail.tsx:465",
+                  "tag": "svg",
+                  "kind": "component",
+                  "rect": {
+                    "x": 141,
+                    "y": 789,
+                    "w": 19,
+                    "h": 19
+                  },
+                  "styles": {}
+                },
+                {
+                  "id": "n51",
+                  "name": "2",
+                  "component": "OwnerDock",
+                  "componentPath": [
+                    "DataRoutes",
+                    "RenderErrorBoundary",
+                    "MarketDetail",
+                    "OwnerDock"
+                  ],
+                  "sourceFile": "src/pages/market/market-detail/ui/MarketDetail.tsx:566",
+                  "tag": "span",
+                  "kind": "text",
+                  "text": "2",
+                  "classes": "rd-number absolute -right-2.5 -top-1.5 min-w-[16px] rounded-full bg-accent px-1",
+                  "rect": {
+                    "x": 154,
+                    "y": 783,
+                    "w": 16,
+                    "h": 16
+                  },
+                  "styles": {
+                    "fontFamily": "Inter",
+                    "fontSize": "10px",
+                    "fontWeight": "700",
+                    "lineHeight": "16px",
+                    "color": "#ffffff",
+                    "background": "#ee5128",
+                    "borderRadius": "33554400px",
+                    "padding": "0px 4px"
+                  }
+                },
+                {
+                  "id": "n52",
+                  "name": "Buyurtmalar",
+                  "component": "OwnerDock",
+                  "componentPath": [
+                    "DataRoutes",
+                    "RenderErrorBoundary",
+                    "MarketDetail",
+                    "OwnerDock"
+                  ],
+                  "sourceFile": "src/pages/market/market-detail/ui/MarketDetail.tsx:566",
+                  "tag": "span",
+                  "kind": "text",
+                  "text": "Buyurtmalar",
+                  "classes": "max-w-full truncate px-0.5 leading-none",
+                  "rect": {
+                    "x": 117,
+                    "y": 811,
+                    "w": 66,
+                    "h": 11
+                  },
+                  "styles": {
+                    "fontFamily": "Inter",
+                    "fontSize": "11px",
+                    "fontWeight": "600",
+                    "lineHeight": "11px",
+                    "color": "#ffffff",
+                    "padding": "0px 2px"
+                  }
+                }
+              ]
+            },
+            {
+              "id": "n56",
+              "name": "button",
+              "component": "OwnerDock",
+              "componentPath": [
+                "DataRoutes",
+                "RenderErrorBoundary",
+                "MarketDetail",
+                "OwnerDock"
+              ],
+              "sourceFile": "src/pages/market/market-detail/ui/MarketDetail.tsx:566",
+              "tag": "button",
+              "kind": "button",
+              "classes": "rd-press relative flex h-12 min-w-0 flex-col items-center justify-center",
+              "rect": {
+                "x": 197,
+                "y": 781,
+                "w": 85,
+                "h": 48
+              },
+              "styles": {
+                "fontFamily": "Inter",
+                "fontSize": "11px",
+                "fontWeight": "600",
+                "lineHeight": "16px",
+                "color": "#4e5f7e",
+                "borderRadius": "16px",
+                "gap": "2px"
+              },
+              "children": [
+                {
+                  "id": "n54",
+                  "name": "Package",
+                  "component": "Package",
+                  "componentPath": [
+                    "RenderErrorBoundary",
+                    "MarketDetail",
+                    "OwnerDock",
+                    "Package"
+                  ],
+                  "sourceFile": "src/pages/market/market-detail/ui/MarketDetail.tsx:474",
+                  "tag": "svg",
+                  "kind": "component",
+                  "rect": {
+                    "x": 230,
+                    "y": 789,
+                    "w": 19,
+                    "h": 19
+                  },
+                  "styles": {}
+                },
+                {
+                  "id": "n55",
+                  "name": "Mahsulotlar",
+                  "component": "OwnerDock",
+                  "componentPath": [
+                    "DataRoutes",
+                    "RenderErrorBoundary",
+                    "MarketDetail",
+                    "OwnerDock"
+                  ],
+                  "sourceFile": "src/pages/market/market-detail/ui/MarketDetail.tsx:566",
+                  "tag": "span",
+                  "kind": "text",
+                  "text": "Mahsulotlar",
+                  "classes": "max-w-full truncate px-0.5 leading-none",
+                  "rect": {
+                    "x": 207,
+                    "y": 811,
+                    "w": 64,
+                    "h": 11
+                  },
+                  "styles": {
+                    "fontFamily": "Inter",
+                    "fontSize": "11px",
+                    "fontWeight": "600",
+                    "lineHeight": "11px",
+                    "color": "#4e5f7e",
+                    "padding": "0px 2px"
+                  }
+                }
+              ]
+            },
+            {
+              "id": "n60",
+              "name": "button",
+              "component": "OwnerDock",
+              "componentPath": [
+                "DataRoutes",
+                "RenderErrorBoundary",
+                "MarketDetail",
+                "OwnerDock"
+              ],
+              "sourceFile": "src/pages/market/market-detail/ui/MarketDetail.tsx:566",
+              "tag": "button",
+              "kind": "button",
+              "classes": "rd-press relative flex h-12 min-w-0 flex-col items-center justify-center",
+              "rect": {
+                "x": 286,
+                "y": 781,
+                "w": 85,
+                "h": 48
+              },
+              "styles": {
+                "fontFamily": "Inter",
+                "fontSize": "11px",
+                "fontWeight": "600",
+                "lineHeight": "16px",
+                "color": "#4e5f7e",
+                "borderRadius": "16px",
+                "gap": "2px"
+              },
+              "children": [
+                {
+                  "id": "n57",
+                  "name": "Settings",
+                  "component": "Settings",
+                  "componentPath": [
+                    "RenderErrorBoundary",
+                    "MarketDetail",
+                    "OwnerDock",
+                    "Settings"
+                  ],
+                  "sourceFile": "src/pages/market/market-detail/ui/MarketDetail.tsx:481",
+                  "tag": "svg",
+                  "kind": "component",
+                  "rect": {
+                    "x": 319,
+                    "y": 789,
+                    "w": 19,
+                    "h": 19
+                  },
+                  "styles": {}
+                },
+                {
+                  "id": "n58",
+                  "name": "span",
+                  "component": "OwnerDock",
+                  "componentPath": [
+                    "DataRoutes",
+                    "RenderErrorBoundary",
+                    "MarketDetail",
+                    "OwnerDock"
+                  ],
+                  "sourceFile": "src/pages/market/market-detail/ui/MarketDetail.tsx:566",
+                  "tag": "span",
+                  "kind": "section",
+                  "classes": "absolute -right-1 -top-0.5 h-2 w-2 rounded-full bg-accent ring-2",
+                  "rect": {
+                    "x": 334,
+                    "y": 787,
+                    "w": 8,
+                    "h": 8
+                  },
+                  "styles": {
+                    "background": "#ee5128",
+                    "borderRadius": "33554400px"
+                  }
+                },
+                {
+                  "id": "n59",
+                  "name": "Sozlamalar",
+                  "component": "OwnerDock",
+                  "componentPath": [
+                    "DataRoutes",
+                    "RenderErrorBoundary",
+                    "MarketDetail",
+                    "OwnerDock"
+                  ],
+                  "sourceFile": "src/pages/market/market-detail/ui/MarketDetail.tsx:566",
+                  "tag": "span",
+                  "kind": "text",
+                  "text": "Sozlamalar",
+                  "classes": "max-w-full truncate px-0.5 leading-none",
+                  "rect": {
+                    "x": 298,
+                    "y": 811,
+                    "w": 60,
+                    "h": 11
+                  },
+                  "styles": {
+                    "fontFamily": "Inter",
+                    "fontSize": "11px",
+                    "fontWeight": "600",
+                    "lineHeight": "11px",
+                    "color": "#4e5f7e",
+                    "padding": "0px 2px"
+                  }
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

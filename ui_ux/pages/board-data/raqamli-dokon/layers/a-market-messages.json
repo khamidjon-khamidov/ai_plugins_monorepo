@@ -1,0 +1,911 @@
+{
+  "version": 1,
+  "screenId": "a-market-messages",
+  "width": 390,
+  "height": 844,
+  "capturedAt": "2026-12-24 20:13",
+  "nodeCount": 32,
+  "nodes": [
+    {
+      "id": "n32",
+      "name": "RenderErrorBoundary",
+      "component": "RenderErrorBoundary",
+      "componentPath": [
+        "DataRoutes",
+        "RenderErrorBoundary"
+      ],
+      "sourceFile": "src/app/App.tsx:8",
+      "tag": "div",
+      "kind": "component",
+      "classes": "min-h-screen",
+      "rect": {
+        "x": 0,
+        "y": 0,
+        "w": 390,
+        "h": 844
+      },
+      "styles": {},
+      "children": [
+        {
+          "id": "n28",
+          "name": "MarketMessages",
+          "component": "MarketMessages",
+          "componentPath": [
+            "DataRoutes",
+            "RenderErrorBoundary",
+            "MarketMessages"
+          ],
+          "sourceFile": "src/shared/layouts/base-layout/BaseLayout.tsx:65",
+          "tag": "div",
+          "kind": "component",
+          "classes": "rd-container flex flex-col gap-4",
+          "rect": {
+            "x": 0,
+            "y": 0,
+            "w": 390,
+            "h": 751
+          },
+          "styles": {
+            "padding": "16px 16px 96px 16px",
+            "gap": "16px"
+          },
+          "children": [
+            {
+              "id": "n4",
+              "name": "ScreenTitle",
+              "component": "ScreenTitle",
+              "componentPath": [
+                "DataRoutes",
+                "RenderErrorBoundary",
+                "MarketMessages",
+                "ScreenTitle"
+              ],
+              "sourceFile": "src/pages/market/market-messages/ui/MarketMessages.tsx:120",
+              "tag": "header",
+              "kind": "component",
+              "classes": "rd-rise flex items-end justify-between gap-3 pb-1",
+              "rect": {
+                "x": 16,
+                "y": 16,
+                "w": 358,
+                "h": 59
+              },
+              "styles": {
+                "padding": "0px 0px 4px 0px",
+                "gap": "12px"
+              },
+              "children": [
+                {
+                  "id": "n1",
+                  "name": "Tayyor xabarlar",
+                  "component": "ScreenTitle",
+                  "componentPath": [
+                    "DataRoutes",
+                    "RenderErrorBoundary",
+                    "MarketMessages",
+                    "ScreenTitle"
+                  ],
+                  "sourceFile": "src/pages/market/market-messages/ui/MarketMessages.tsx:120",
+                  "tag": "h1",
+                  "kind": "text",
+                  "text": "Tayyor xabarlar",
+                  "classes": "text-[1.625rem] font-semibold leading-tight tracking-[-0.025em] text-text",
+                  "rect": {
+                    "x": 16,
+                    "y": 16,
+                    "w": 295,
+                    "h": 33
+                  },
+                  "styles": {
+                    "fontFamily": "Inter",
+                    "fontSize": "26px",
+                    "fontWeight": "600",
+                    "lineHeight": "33px",
+                    "color": "#132f61"
+                  }
+                },
+                {
+                  "id": "n2",
+                  "name": "To'lovni tasdiqlaganda bir bosishda tanlaysi",
+                  "component": "ScreenTitle",
+                  "componentPath": [
+                    "DataRoutes",
+                    "RenderErrorBoundary",
+                    "MarketMessages",
+                    "ScreenTitle"
+                  ],
+                  "sourceFile": "src/pages/market/market-messages/ui/MarketMessages.tsx:120",
+                  "tag": "p",
+                  "kind": "text",
+                  "text": "To'lovni tasdiqlaganda bir bosishda tanlaysi",
+                  "classes": "mt-0.5 text-sm text-text-secondary",
+                  "rect": {
+                    "x": 16,
+                    "y": 51,
+                    "w": 295,
+                    "h": 20
+                  },
+                  "styles": {
+                    "fontFamily": "Inter",
+                    "fontSize": "14px",
+                    "fontWeight": "400",
+                    "lineHeight": "20px",
+                    "color": "#4e5f7e"
+                  }
+                },
+                {
+                  "id": "n3",
+                  "name": "3 / 3",
+                  "component": "ScreenTitle",
+                  "componentPath": [
+                    "DataRoutes",
+                    "RenderErrorBoundary",
+                    "MarketMessages",
+                    "ScreenTitle"
+                  ],
+                  "sourceFile": "src/pages/market/market-messages/ui/MarketMessages.tsx:120",
+                  "tag": "span",
+                  "kind": "text",
+                  "text": "3 / 3",
+                  "classes": "rounded-full bg-owner-soft px-2.5 py-1 text-xs font-semibold tabular-nums text-owner",
+                  "rect": {
+                    "x": 327,
+                    "y": 47,
+                    "w": 47,
+                    "h": 24
+                  },
+                  "styles": {
+                    "fontFamily": "Inter",
+                    "fontSize": "12px",
+                    "fontWeight": "600",
+                    "lineHeight": "16px",
+                    "color": "#132f61",
+                    "borderRadius": "33554400px",
+                    "padding": "4px 10px"
+                  }
+                }
+              ]
+            },
+            {
+              "id": "n11",
+              "name": "button",
+              "component": "MarketMessages",
+              "componentPath": [
+                "DataRoutes",
+                "RenderErrorBoundary",
+                "MarketMessages"
+              ],
+              "sourceFile": "src/shared/layouts/base-layout/BaseLayout.tsx:65",
+              "tag": "button",
+              "kind": "button",
+              "classes": "rd-card rd-reveal flex w-full touch-manipulation items-center gap-3 p-3.5",
+              "rect": {
+                "x": 16,
+                "y": 91,
+                "w": 358,
+                "h": 83
+              },
+              "styles": {
+                "fontFamily": "Inter",
+                "fontSize": "16px",
+                "fontWeight": "400",
+                "lineHeight": "24px",
+                "color": "#132f61",
+                "background": "#ffffff",
+                "borderRadius": "20px",
+                "padding": "14px",
+                "gap": "12px",
+                "border": "1px solid #132f6117"
+              },
+              "children": [
+                {
+                  "id": "n6",
+                  "name": "span",
+                  "component": "MarketMessages",
+                  "componentPath": [
+                    "DataRoutes",
+                    "RenderErrorBoundary",
+                    "MarketMessages"
+                  ],
+                  "sourceFile": "src/shared/layouts/base-layout/BaseLayout.tsx:65",
+                  "tag": "span",
+                  "kind": "section",
+                  "classes": "flex size-9 shrink-0 items-center justify-center rounded-xl transition-colors bg-bg-subtle",
+                  "rect": {
+                    "x": 31,
+                    "y": 114,
+                    "w": 36,
+                    "h": 36
+                  },
+                  "styles": {
+                    "background": "#f3ede4",
+                    "borderRadius": "24px"
+                  },
+                  "children": [
+                    {
+                      "id": "n5",
+                      "name": "Zap",
+                      "component": "Zap",
+                      "componentPath": [
+                        "DataRoutes",
+                        "RenderErrorBoundary",
+                        "MarketMessages",
+                        "Zap"
+                      ],
+                      "sourceFile": "src/pages/market/market-messages/ui/MarketMessages.tsx:143",
+                      "tag": "svg",
+                      "kind": "component",
+                      "rect": {
+                        "x": 41,
+                        "y": 123,
+                        "w": 17,
+                        "h": 17
+                      },
+                      "styles": {}
+                    }
+                  ]
+                },
+                {
+                  "id": "n7",
+                  "name": "1-xabarni avtomatik qo'yish",
+                  "component": "MarketMessages",
+                  "componentPath": [
+                    "DataRoutes",
+                    "RenderErrorBoundary",
+                    "MarketMessages"
+                  ],
+                  "sourceFile": "src/shared/layouts/base-layout/BaseLayout.tsx:65",
+                  "tag": "span",
+                  "kind": "text",
+                  "text": "1-xabarni avtomatik qo'yish",
+                  "classes": "block text-[14px] font-semibold leading-tight text-text",
+                  "rect": {
+                    "x": 79,
+                    "y": 106,
+                    "w": 224,
+                    "h": 18
+                  },
+                  "styles": {
+                    "fontFamily": "Inter",
+                    "fontSize": "14px",
+                    "fontWeight": "600",
+                    "lineHeight": "18px",
+                    "color": "#132f61"
+                  }
+                },
+                {
+                  "id": "n8",
+                  "name": "Tasdiqlash oynasi ochilganda 1-xabar tayyor ",
+                  "component": "MarketMessages",
+                  "componentPath": [
+                    "DataRoutes",
+                    "RenderErrorBoundary",
+                    "MarketMessages"
+                  ],
+                  "sourceFile": "src/shared/layouts/base-layout/BaseLayout.tsx:65",
+                  "tag": "span",
+                  "kind": "text",
+                  "text": "Tasdiqlash oynasi ochilganda 1-xabar tayyor ",
+                  "classes": "mt-0.5 block text-xs leading-snug text-text-secondary",
+                  "rect": {
+                    "x": 79,
+                    "y": 125,
+                    "w": 224,
+                    "h": 33
+                  },
+                  "styles": {
+                    "fontFamily": "Inter",
+                    "fontSize": "12px",
+                    "fontWeight": "400",
+                    "lineHeight": "17px",
+                    "color": "#4e5f7e"
+                  }
+                },
+                {
+                  "id": "n10",
+                  "name": "span",
+                  "component": "MarketMessages",
+                  "componentPath": [
+                    "DataRoutes",
+                    "RenderErrorBoundary",
+                    "MarketMessages"
+                  ],
+                  "sourceFile": "src/shared/layouts/base-layout/BaseLayout.tsx:65",
+                  "tag": "span",
+                  "kind": "section",
+                  "classes": "relative inline-flex h-6 w-11 shrink-0 items-center rounded-full transition-colors",
+                  "rect": {
+                    "x": 315,
+                    "y": 120,
+                    "w": 44,
+                    "h": 24
+                  },
+                  "styles": {
+                    "background": "#132f6117",
+                    "borderRadius": "33554400px"
+                  },
+                  "children": [
+                    {
+                      "id": "n9",
+                      "name": "span",
+                      "component": "MarketMessages",
+                      "componentPath": [
+                        "DataRoutes",
+                        "RenderErrorBoundary",
+                        "MarketMessages"
+                      ],
+                      "sourceFile": "src/shared/layouts/base-layout/BaseLayout.tsx:65",
+                      "tag": "span",
+                      "kind": "section",
+                      "classes": "inline-block size-5 transform rounded-full bg-white shadow-xs transition-transform duration-200",
+                      "rect": {
+                        "x": 317,
+                        "y": 122,
+                        "w": 20,
+                        "h": 20
+                      },
+                      "styles": {
+                        "background": "#ffffff",
+                        "borderRadius": "33554400px"
+                      }
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "n27",
+              "name": "SettingsSection",
+              "component": "SettingsSection",
+              "componentPath": [
+                "DataRoutes",
+                "RenderErrorBoundary",
+                "MarketMessages",
+                "SettingsSection"
+              ],
+              "sourceFile": "src/pages/market/market-messages/ui/MarketMessages.tsx:171",
+              "tag": "section",
+              "kind": "component",
+              "classes": "rd-reveal flex flex-col gap-2",
+              "rect": {
+                "x": 16,
+                "y": 189,
+                "w": 358,
+                "h": 466
+              },
+              "styles": {
+                "gap": "8px"
+              },
+              "children": [
+                {
+                  "id": "n12",
+                  "name": "Xabarlar",
+                  "component": "SettingsSection",
+                  "componentPath": [
+                    "DataRoutes",
+                    "RenderErrorBoundary",
+                    "MarketMessages",
+                    "SettingsSection"
+                  ],
+                  "sourceFile": "src/pages/market/market-messages/ui/MarketMessages.tsx:171",
+                  "tag": "span",
+                  "kind": "text",
+                  "text": "Xabarlar",
+                  "classes": "tgui-c3e2e598bd70eee6 tgui-080a44e6ac3f4d27 tgui-809f1f8a3f64154d tgui-c602097b30e4ede9 tgui-2916d621b0ea5857 text-text-secondary px-1 block",
+                  "rect": {
+                    "x": 16,
+                    "y": 189,
+                    "w": 358,
+                    "h": 16
+                  },
+                  "styles": {
+                    "fontFamily": "system-ui",
+                    "fontSize": "13px",
+                    "fontWeight": "600",
+                    "lineHeight": "16px",
+                    "color": "#4e5f7e",
+                    "padding": "0px 4px"
+                  }
+                },
+                {
+                  "id": "n25",
+                  "name": "div",
+                  "component": "SettingsSection",
+                  "componentPath": [
+                    "DataRoutes",
+                    "RenderErrorBoundary",
+                    "MarketMessages",
+                    "SettingsSection"
+                  ],
+                  "sourceFile": "src/pages/market/market-messages/ui/MarketMessages.tsx:171",
+                  "tag": "div",
+                  "kind": "section",
+                  "classes": "flex flex-col gap-4 rounded-2xl border border-border bg-surface p-4",
+                  "rect": {
+                    "x": 16,
+                    "y": 213,
+                    "w": 358,
+                    "h": 402
+                  },
+                  "styles": {
+                    "background": "#ffffff",
+                    "borderRadius": "16px",
+                    "padding": "16px",
+                    "gap": "16px",
+                    "border": "1px solid #132f6117"
+                  },
+                  "children": [
+                    {
+                      "id": "n16",
+                      "name": "SettingsField",
+                      "component": "SettingsField",
+                      "componentPath": [
+                        "RenderErrorBoundary",
+                        "MarketMessages",
+                        "SettingsSection",
+                        "SettingsField"
+                      ],
+                      "sourceFile": "src/pages/market/market-messages/ui/MarketMessages.tsx:177",
+                      "tag": "div",
+                      "kind": "component",
+                      "classes": "flex flex-col gap-1.5",
+                      "rect": {
+                        "x": 33,
+                        "y": 230,
+                        "w": 324,
+                        "h": 112
+                      },
+                      "styles": {
+                        "gap": "6px"
+                      },
+                      "children": [
+                        {
+                          "id": "n13",
+                          "name": "1-xabar",
+                          "component": "SettingsField",
+                          "componentPath": [
+                            "RenderErrorBoundary",
+                            "MarketMessages",
+                            "SettingsSection",
+                            "SettingsField"
+                          ],
+                          "sourceFile": "src/pages/market/market-messages/ui/MarketMessages.tsx:177",
+                          "tag": "span",
+                          "kind": "text",
+                          "text": "1-xabar",
+                          "classes": "text-sm font-medium text-text",
+                          "rect": {
+                            "x": 33,
+                            "y": 230,
+                            "w": 50,
+                            "h": 20
+                          },
+                          "styles": {
+                            "fontFamily": "Inter",
+                            "fontSize": "14px",
+                            "fontWeight": "500",
+                            "lineHeight": "20px",
+                            "color": "#132f61"
+                          }
+                        },
+                        {
+                          "id": "n15",
+                          "name": "label",
+                          "component": "SettingsField",
+                          "componentPath": [
+                            "RenderErrorBoundary",
+                            "MarketMessages",
+                            "SettingsSection",
+                            "SettingsField"
+                          ],
+                          "sourceFile": "src/pages/market/market-messages/ui/MarketMessages.tsx:177",
+                          "tag": "label",
+                          "kind": "section",
+                          "classes": "tgui-0f5050defacbf813 tgui-2453b62de8016bfa rounded-xl border border-border transition-colors duration-150 focus-within:border-accent",
+                          "rect": {
+                            "x": 33,
+                            "y": 256,
+                            "w": 324,
+                            "h": 86
+                          },
+                          "styles": {
+                            "background": "#f8f4ee",
+                            "borderRadius": "12px",
+                            "border": "1px solid #132f6117"
+                          },
+                          "children": [
+                            {
+                              "id": "n14",
+                              "name": "Xaridingiz uchun rahmat! Kurs kanaliga kiris",
+                              "component": "SettingsField",
+                              "componentPath": [
+                                "RenderErrorBoundary",
+                                "MarketMessages",
+                                "SettingsSection",
+                                "SettingsField"
+                              ],
+                              "sourceFile": "src/pages/market/market-messages/ui/MarketMessages.tsx:177",
+                              "tag": "textarea",
+                              "kind": "input",
+                              "text": "Xaridingiz uchun rahmat! Kurs kanaliga kiris",
+                              "classes": "tgui-c3e2e598bd70eee6 tgui-080a44e6ac3f4d27 tgui-5b8bdfbd2af10f59 tgui-65c206f0fd891b6b tgui-d40ec83150e66029",
+                              "rect": {
+                                "x": 34,
+                                "y": 257,
+                                "w": 322,
+                                "h": 84
+                              },
+                              "styles": {
+                                "fontFamily": "system-ui",
+                                "fontSize": "17px",
+                                "fontWeight": "400",
+                                "lineHeight": "22px",
+                                "color": "#132f61",
+                                "background": "#f8f4ee",
+                                "borderRadius": "12px",
+                                "padding": "16px"
+                              }
+                            }
+                          ]
+                        }
+                      ]
+                    },
+                    {
+                      "id": "n20",
+                      "name": "SettingsField",
+                      "component": "SettingsField",
+                      "componentPath": [
+                        "RenderErrorBoundary",
+                        "MarketMessages",
+                        "SettingsSection",
+                        "SettingsField"
+                      ],
+                      "sourceFile": "src/pages/market/market-messages/ui/MarketMessages.tsx:177",
+                      "tag": "div",
+                      "kind": "component",
+                      "classes": "flex flex-col gap-1.5",
+                      "rect": {
+                        "x": 33,
+                        "y": 358,
+                        "w": 324,
+                        "h": 112
+                      },
+                      "styles": {
+                        "gap": "6px"
+                      },
+                      "children": [
+                        {
+                          "id": "n17",
+                          "name": "2-xabar",
+                          "component": "SettingsField",
+                          "componentPath": [
+                            "RenderErrorBoundary",
+                            "MarketMessages",
+                            "SettingsSection",
+                            "SettingsField"
+                          ],
+                          "sourceFile": "src/pages/market/market-messages/ui/MarketMessages.tsx:177",
+                          "tag": "span",
+                          "kind": "text",
+                          "text": "2-xabar",
+                          "classes": "text-sm font-medium text-text",
+                          "rect": {
+                            "x": 33,
+                            "y": 358,
+                            "w": 53,
+                            "h": 20
+                          },
+                          "styles": {
+                            "fontFamily": "Inter",
+                            "fontSize": "14px",
+                            "fontWeight": "500",
+                            "lineHeight": "20px",
+                            "color": "#132f61"
+                          }
+                        },
+                        {
+                          "id": "n19",
+                          "name": "label",
+                          "component": "SettingsField",
+                          "componentPath": [
+                            "RenderErrorBoundary",
+                            "MarketMessages",
+                            "SettingsSection",
+                            "SettingsField"
+                          ],
+                          "sourceFile": "src/pages/market/market-messages/ui/MarketMessages.tsx:177",
+                          "tag": "label",
+                          "kind": "section",
+                          "classes": "tgui-0f5050defacbf813 tgui-2453b62de8016bfa rounded-xl border border-border transition-colors duration-150 focus-within:border-accent",
+                          "rect": {
+                            "x": 33,
+                            "y": 384,
+                            "w": 324,
+                            "h": 86
+                          },
+                          "styles": {
+                            "background": "#f8f4ee",
+                            "borderRadius": "12px",
+                            "border": "1px solid #132f6117"
+                          },
+                          "children": [
+                            {
+                              "id": "n18",
+                              "name": "To'lovingiz tasdiqlandi! Buyurtmangiz ertaga",
+                              "component": "SettingsField",
+                              "componentPath": [
+                                "RenderErrorBoundary",
+                                "MarketMessages",
+                                "SettingsSection",
+                                "SettingsField"
+                              ],
+                              "sourceFile": "src/pages/market/market-messages/ui/MarketMessages.tsx:177",
+                              "tag": "textarea",
+                              "kind": "input",
+                              "text": "To'lovingiz tasdiqlandi! Buyurtmangiz ertaga",
+                              "classes": "tgui-c3e2e598bd70eee6 tgui-080a44e6ac3f4d27 tgui-5b8bdfbd2af10f59 tgui-65c206f0fd891b6b tgui-d40ec83150e66029",
+                              "rect": {
+                                "x": 34,
+                                "y": 385,
+                                "w": 322,
+                                "h": 84
+                              },
+                              "styles": {
+                                "fontFamily": "system-ui",
+                                "fontSize": "17px",
+                                "fontWeight": "400",
+                                "lineHeight": "22px",
+                                "color": "#132f61",
+                                "background": "#f8f4ee",
+                                "borderRadius": "12px",
+                                "padding": "16px"
+                              }
+                            }
+                          ]
+                        }
+                      ]
+                    },
+                    {
+                      "id": "n24",
+                      "name": "SettingsField",
+                      "component": "SettingsField",
+                      "componentPath": [
+                        "RenderErrorBoundary",
+                        "MarketMessages",
+                        "SettingsSection",
+                        "SettingsField"
+                      ],
+                      "sourceFile": "src/pages/market/market-messages/ui/MarketMessages.tsx:177",
+                      "tag": "div",
+                      "kind": "component",
+                      "classes": "flex flex-col gap-1.5",
+                      "rect": {
+                        "x": 33,
+                        "y": 486,
+                        "w": 324,
+                        "h": 112
+                      },
+                      "styles": {
+                        "gap": "6px"
+                      },
+                      "children": [
+                        {
+                          "id": "n21",
+                          "name": "3-xabar",
+                          "component": "SettingsField",
+                          "componentPath": [
+                            "RenderErrorBoundary",
+                            "MarketMessages",
+                            "SettingsSection",
+                            "SettingsField"
+                          ],
+                          "sourceFile": "src/pages/market/market-messages/ui/MarketMessages.tsx:177",
+                          "tag": "span",
+                          "kind": "text",
+                          "text": "3-xabar",
+                          "classes": "text-sm font-medium text-text",
+                          "rect": {
+                            "x": 33,
+                            "y": 486,
+                            "w": 53,
+                            "h": 20
+                          },
+                          "styles": {
+                            "fontFamily": "Inter",
+                            "fontSize": "14px",
+                            "fontWeight": "500",
+                            "lineHeight": "20px",
+                            "color": "#132f61"
+                          }
+                        },
+                        {
+                          "id": "n23",
+                          "name": "label",
+                          "component": "SettingsField",
+                          "componentPath": [
+                            "RenderErrorBoundary",
+                            "MarketMessages",
+                            "SettingsSection",
+                            "SettingsField"
+                          ],
+                          "sourceFile": "src/pages/market/market-messages/ui/MarketMessages.tsx:177",
+                          "tag": "label",
+                          "kind": "section",
+                          "classes": "tgui-0f5050defacbf813 tgui-2453b62de8016bfa rounded-xl border border-border transition-colors duration-150 focus-within:border-accent",
+                          "rect": {
+                            "x": 33,
+                            "y": 512,
+                            "w": 324,
+                            "h": 86
+                          },
+                          "styles": {
+                            "background": "#f8f4ee",
+                            "borderRadius": "12px",
+                            "border": "1px solid #132f6117"
+                          },
+                          "children": [
+                            {
+                              "id": "n22",
+                              "name": "Rahmat! PDF qo'llanmalarni bot chatidan yukl",
+                              "component": "SettingsField",
+                              "componentPath": [
+                                "RenderErrorBoundary",
+                                "MarketMessages",
+                                "SettingsSection",
+                                "SettingsField"
+                              ],
+                              "sourceFile": "src/pages/market/market-messages/ui/MarketMessages.tsx:177",
+                              "tag": "textarea",
+                              "kind": "input",
+                              "text": "Rahmat! PDF qo'llanmalarni bot chatidan yukl",
+                              "classes": "tgui-c3e2e598bd70eee6 tgui-080a44e6ac3f4d27 tgui-5b8bdfbd2af10f59 tgui-65c206f0fd891b6b tgui-d40ec83150e66029",
+                              "rect": {
+                                "x": 34,
+                                "y": 513,
+                                "w": 322,
+                                "h": 84
+                              },
+                              "styles": {
+                                "fontFamily": "system-ui",
+                                "fontSize": "17px",
+                                "fontWeight": "400",
+                                "lineHeight": "22px",
+                                "color": "#132f61",
+                                "background": "#f8f4ee",
+                                "borderRadius": "12px",
+                                "padding": "16px"
+                              }
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "id": "n26",
+                  "name": "Tanlangan xabar to'lov tasdiqlangani haqidag",
+                  "component": "SettingsSection",
+                  "componentPath": [
+                    "DataRoutes",
+                    "RenderErrorBoundary",
+                    "MarketMessages",
+                    "SettingsSection"
+                  ],
+                  "sourceFile": "src/pages/market/market-messages/ui/MarketMessages.tsx:171",
+                  "tag": "span",
+                  "kind": "text",
+                  "text": "Tanlangan xabar to'lov tasdiqlangani haqidag",
+                  "classes": "tgui-c3e2e598bd70eee6 tgui-080a44e6ac3f4d27 tgui-5b8bdfbd2af10f59 tgui-2916d621b0ea5857 text-text-secondary px-1 block",
+                  "rect": {
+                    "x": 16,
+                    "y": 623,
+                    "w": 358,
+                    "h": 32
+                  },
+                  "styles": {
+                    "fontFamily": "system-ui",
+                    "fontSize": "13px",
+                    "fontWeight": "400",
+                    "lineHeight": "16px",
+                    "color": "#4e5f7e",
+                    "padding": "0px 4px"
+                  }
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "n31",
+          "name": "MarketMessages",
+          "component": "MarketMessages",
+          "componentPath": [
+            "DataRoutes",
+            "RenderErrorBoundary",
+            "MarketMessages"
+          ],
+          "sourceFile": "src/shared/layouts/base-layout/BaseLayout.tsx:65",
+          "tag": "div",
+          "kind": "component",
+          "classes": "tgui-7a5facec9dc28fae tgui-01790b7e59088ea5 border-t border-border bg-bg transition-transform duration-200 ease-out",
+          "rect": {
+            "x": 0,
+            "y": 844,
+            "w": 390,
+            "h": 67
+          },
+          "styles": {
+            "background": "#f8f4eee0",
+            "border": "1px solid #132f6117"
+          },
+          "children": [
+            {
+              "id": "n29",
+              "name": "Button · Bekor qilish",
+              "component": "MarketMessages",
+              "componentPath": [
+                "DataRoutes",
+                "RenderErrorBoundary",
+                "MarketMessages"
+              ],
+              "sourceFile": "src/shared/layouts/base-layout/BaseLayout.tsx:65",
+              "tag": "button",
+              "kind": "button",
+              "text": "Bekor qilish",
+              "classes": "tgui-b5d680db78c4cc2e tgui-34eb6f8b96874d40 tgui-117e77cd385a9c8d tgui-48956537c34690db tgui-1a16a49d89076ff4 tgui-55e8aa7f5cea2280 shrink-0 transition-transform",
+              "rect": {
+                "x": 16,
+                "y": 857,
+                "w": 111,
+                "h": 42
+              },
+              "styles": {
+                "fontFamily": "Inter",
+                "fontSize": "16px",
+                "fontWeight": "400",
+                "lineHeight": "24px",
+                "color": "#ee5128",
+                "borderRadius": "12px",
+                "padding": "8px 14px",
+                "gap": "8px"
+              }
+            },
+            {
+              "id": "n30",
+              "name": "Button · Saqlash",
+              "component": "MarketMessages",
+              "componentPath": [
+                "DataRoutes",
+                "RenderErrorBoundary",
+                "MarketMessages"
+              ],
+              "sourceFile": "src/shared/layouts/base-layout/BaseLayout.tsx:65",
+              "tag": "button",
+              "kind": "button",
+              "text": "Saqlash",
+              "classes": "tgui-b5d680db78c4cc2e tgui-34eb6f8b96874d40 tgui-117e77cd385a9c8d tgui-8a1ca9efa24f4809 tgui-1a16a49d89076ff4 tgui-55e8aa7f5cea2280 tgui-726846958fe7f4a0 transition-transform",
+              "rect": {
+                "x": 139,
+                "y": 857,
+                "w": 235,
+                "h": 42
+              },
+              "styles": {
+                "fontFamily": "Inter",
+                "fontSize": "16px",
+                "fontWeight": "400",
+                "lineHeight": "24px",
+                "color": "#ffffff",
+                "background": "#ee5128",
+                "borderRadius": "12px",
+                "padding": "8px 14px",
+                "gap": "8px"
+              }
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

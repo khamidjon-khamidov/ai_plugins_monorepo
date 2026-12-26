@@ -1,0 +1,2067 @@
+{
+  "version": 1,
+  "screenId": "goal_map_dark",
+  "width": 390,
+  "height": 844,
+  "capturedAt": "2026-12-26 12:48",
+  "nodeCount": 90,
+  "nodes": [
+    {
+      "id": "n37",
+      "name": "HomeShell",
+      "component": "HomeShell",
+      "componentPath": [
+        "HomeShell"
+      ],
+      "sourceFile": "lib/simple/home_shell.dart",
+      "tag": "HomeShell",
+      "kind": "component",
+      "rect": {
+        "x": 0,
+        "y": 0,
+        "w": 390,
+        "h": 844
+      },
+      "styles": {},
+      "children": [
+        {
+          "id": "n30",
+          "name": "GoalsPage",
+          "component": "GoalsPage",
+          "componentPath": [
+            "HomeShell",
+            "GoalsPage"
+          ],
+          "sourceFile": "lib/simple/goals_page.dart",
+          "tag": "GoalsPage",
+          "kind": "component",
+          "rect": {
+            "x": 0,
+            "y": 0,
+            "w": 390,
+            "h": 844
+          },
+          "styles": {},
+          "children": [
+            {
+              "id": "n1",
+              "name": "Goals",
+              "component": "Text",
+              "componentPath": [
+                "HomeShell",
+                "GoalsPage",
+                "Text"
+              ],
+              "sourceFile": "lib/simple/goals_page.dart",
+              "tag": "Text",
+              "kind": "text",
+              "text": "Goals",
+              "rect": {
+                "x": 0,
+                "y": 59,
+                "w": 306,
+                "h": 49
+              },
+              "styles": {
+                "fontSize": "34px",
+                "fontWeight": "600",
+                "color": "#f2f2f4",
+                "fontFamily": "Inter"
+              }
+            },
+            {
+              "id": "n5",
+              "name": "HeaderActions",
+              "component": "HeaderActions",
+              "componentPath": [
+                "HomeShell",
+                "GoalsPage",
+                "HeaderActions"
+              ],
+              "sourceFile": "lib/simple/widgets.dart",
+              "tag": "HeaderActions",
+              "kind": "component",
+              "rect": {
+                "x": 233,
+                "y": 62,
+                "w": 44,
+                "h": 44
+              },
+              "styles": {},
+              "children": [
+                {
+                  "id": "n4",
+                  "name": "SettingsButton",
+                  "component": "SettingsButton",
+                  "componentPath": [
+                    "HomeShell",
+                    "GoalsPage",
+                    "HeaderActions",
+                    "SettingsButton"
+                  ],
+                  "sourceFile": "lib/simple/widgets.dart",
+                  "tag": "SettingsButton",
+                  "kind": "button",
+                  "rect": {
+                    "x": 233,
+                    "y": 62,
+                    "w": 44,
+                    "h": 44
+                  },
+                  "styles": {},
+                  "children": [
+                    {
+                      "id": "n3",
+                      "name": "RoundIconButton",
+                      "component": "RoundIconButton",
+                      "componentPath": [
+                        "GoalsPage",
+                        "HeaderActions",
+                        "SettingsButton",
+                        "RoundIconButton"
+                      ],
+                      "sourceFile": "lib/simple/widgets.dart",
+                      "tag": "RoundIconButton",
+                      "kind": "button",
+                      "rect": {
+                        "x": 233,
+                        "y": 62,
+                        "w": 44,
+                        "h": 44
+                      },
+                      "styles": {},
+                      "children": [
+                        {
+                          "id": "n2",
+                          "name": "LineIcon",
+                          "component": "LineIcon",
+                          "componentPath": [
+                            "HeaderActions",
+                            "SettingsButton",
+                            "RoundIconButton",
+                            "LineIcon"
+                          ],
+                          "sourceFile": "lib/simple/widgets.dart",
+                          "tag": "LineIcon",
+                          "kind": "component",
+                          "rect": {
+                            "x": 244,
+                            "y": 73,
+                            "w": 22,
+                            "h": 22
+                          },
+                          "styles": {}
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "n7",
+              "name": "ListTabs",
+              "component": "ListTabs",
+              "componentPath": [
+                "HomeShell",
+                "GoalsPage",
+                "ListTabs"
+              ],
+              "sourceFile": "lib/simple/widgets.dart",
+              "tag": "ListTabs",
+              "kind": "component",
+              "rect": {
+                "x": 0,
+                "y": 120,
+                "w": 390,
+                "h": 52
+              },
+              "styles": {},
+              "children": [
+                {
+                  "id": "n6",
+                  "name": "LineIcon",
+                  "component": "LineIcon",
+                  "componentPath": [
+                    "HomeShell",
+                    "GoalsPage",
+                    "ListTabs",
+                    "LineIcon"
+                  ],
+                  "sourceFile": "lib/simple/widgets.dart",
+                  "tag": "LineIcon",
+                  "kind": "component",
+                  "rect": {
+                    "x": 8,
+                    "y": 139,
+                    "w": 15,
+                    "h": 15
+                  },
+                  "styles": {}
+                }
+              ]
+            },
+            {
+              "id": "n20",
+              "name": "GoalCard",
+              "component": "GoalCard",
+              "componentPath": [
+                "HomeShell",
+                "GoalsPage",
+                "GoalCard"
+              ],
+              "sourceFile": "lib/simple/goals_page.dart",
+              "tag": "GoalCard",
+              "kind": "component",
+              "rect": {
+                "x": 0,
+                "y": 188,
+                "w": 358,
+                "h": 205
+              },
+              "styles": {
+                "background": "#1e1e21",
+                "borderRadius": "16px"
+              },
+              "children": [
+                {
+                  "id": "n19",
+                  "name": "CardRow",
+                  "component": "CardRow",
+                  "componentPath": [
+                    "HomeShell",
+                    "GoalsPage",
+                    "GoalCard",
+                    "CardRow"
+                  ],
+                  "sourceFile": "lib/simple/todo_page.dart",
+                  "tag": "CardRow",
+                  "kind": "component",
+                  "rect": {
+                    "x": 0,
+                    "y": 188,
+                    "w": 358,
+                    "h": 205
+                  },
+                  "styles": {
+                    "background": "#1e1e21",
+                    "borderRadius": "16px"
+                  },
+                  "children": [
+                    {
+                      "id": "n8",
+                      "name": "Run a half marathon",
+                      "component": "Text",
+                      "componentPath": [
+                        "GoalsPage",
+                        "GoalCard",
+                        "CardRow",
+                        "Text"
+                      ],
+                      "sourceFile": "lib/simple/todo_page.dart",
+                      "tag": "Text",
+                      "kind": "text",
+                      "text": "Run a half marathon",
+                      "rect": {
+                        "x": 7,
+                        "y": 200,
+                        "w": 179,
+                        "h": 26
+                      },
+                      "styles": {
+                        "fontSize": "18px",
+                        "fontWeight": "700",
+                        "color": "#f2f2f4",
+                        "fontFamily": "Inter"
+                      }
+                    },
+                    {
+                      "id": "n9",
+                      "name": "by 26 Mar 2027",
+                      "component": "Text",
+                      "componentPath": [
+                        "GoalsPage",
+                        "GoalCard",
+                        "CardRow",
+                        "Text"
+                      ],
+                      "sourceFile": "lib/simple/todo_page.dart",
+                      "tag": "Text",
+                      "kind": "text",
+                      "text": "by 26 Mar 2027",
+                      "rect": {
+                        "x": 0,
+                        "y": 228,
+                        "w": 101,
+                        "h": 19
+                      },
+                      "styles": {
+                        "fontSize": "13px",
+                        "color": "#a1a1a8",
+                        "fontFamily": "Inter"
+                      }
+                    },
+                    {
+                      "id": "n10",
+                      "name": "LineIcon",
+                      "component": "LineIcon",
+                      "componentPath": [
+                        "GoalsPage",
+                        "GoalCard",
+                        "CardRow",
+                        "LineIcon"
+                      ],
+                      "sourceFile": "lib/simple/widgets.dart",
+                      "tag": "LineIcon",
+                      "kind": "component",
+                      "rect": {
+                        "x": 235,
+                        "y": 214,
+                        "w": 20,
+                        "h": 20
+                      },
+                      "styles": {}
+                    },
+                    {
+                      "id": "n11",
+                      "name": "Tick",
+                      "component": "Tick",
+                      "componentPath": [
+                        "GoalsPage",
+                        "GoalCard",
+                        "CardRow",
+                        "Tick"
+                      ],
+                      "sourceFile": "lib/simple/widgets.dart",
+                      "tag": "Tick",
+                      "kind": "button",
+                      "rect": {
+                        "x": 0,
+                        "y": 255,
+                        "w": 44,
+                        "h": 44
+                      },
+                      "styles": {}
+                    },
+                    {
+                      "id": "n12",
+                      "name": "Buy running shoes",
+                      "component": "Text",
+                      "componentPath": [
+                        "GoalsPage",
+                        "GoalCard",
+                        "CardRow",
+                        "Text"
+                      ],
+                      "sourceFile": "lib/simple/todo_page.dart",
+                      "tag": "Text",
+                      "kind": "text",
+                      "text": "Buy running shoes",
+                      "rect": {
+                        "x": 12,
+                        "y": 267,
+                        "w": 251,
+                        "h": 21
+                      },
+                      "styles": {
+                        "fontSize": "15px",
+                        "fontWeight": "400",
+                        "color": "#f2f2f4",
+                        "fontFamily": "Inter"
+                      }
+                    },
+                    {
+                      "id": "n13",
+                      "name": "Tick",
+                      "component": "Tick",
+                      "componentPath": [
+                        "GoalsPage",
+                        "GoalCard",
+                        "CardRow",
+                        "Tick"
+                      ],
+                      "sourceFile": "lib/simple/widgets.dart",
+                      "tag": "Tick",
+                      "kind": "button",
+                      "rect": {
+                        "x": 0,
+                        "y": 299,
+                        "w": 44,
+                        "h": 44
+                      },
+                      "styles": {}
+                    },
+                    {
+                      "id": "n14",
+                      "name": "Run 5 km",
+                      "component": "Text",
+                      "componentPath": [
+                        "GoalsPage",
+                        "GoalCard",
+                        "CardRow",
+                        "Text"
+                      ],
+                      "sourceFile": "lib/simple/todo_page.dart",
+                      "tag": "Text",
+                      "kind": "text",
+                      "text": "Run 5 km",
+                      "rect": {
+                        "x": 12,
+                        "y": 311,
+                        "w": 173,
+                        "h": 21
+                      },
+                      "styles": {
+                        "fontSize": "15px",
+                        "fontWeight": "400",
+                        "color": "#f2f2f4",
+                        "fontFamily": "Inter"
+                      }
+                    },
+                    {
+                      "id": "n15",
+                      "name": "LineIcon",
+                      "component": "LineIcon",
+                      "componentPath": [
+                        "GoalsPage",
+                        "GoalCard",
+                        "CardRow",
+                        "LineIcon"
+                      ],
+                      "sourceFile": "lib/simple/widgets.dart",
+                      "tag": "LineIcon",
+                      "kind": "component",
+                      "rect": {
+                        "x": 190,
+                        "y": 315,
+                        "w": 12,
+                        "h": 12
+                      },
+                      "styles": {}
+                    },
+                    {
+                      "id": "n16",
+                      "name": "Mon, Wed, Fri",
+                      "component": "Text",
+                      "componentPath": [
+                        "GoalsPage",
+                        "GoalCard",
+                        "CardRow",
+                        "Text"
+                      ],
+                      "sourceFile": "lib/simple/todo_page.dart",
+                      "tag": "Text",
+                      "kind": "text",
+                      "text": "Mon, Wed, Fri",
+                      "rect": {
+                        "x": 205,
+                        "y": 304,
+                        "w": 58,
+                        "h": 34
+                      },
+                      "styles": {
+                        "fontSize": "12px",
+                        "color": "#a1a1a8",
+                        "fontFamily": "Inter"
+                      }
+                    },
+                    {
+                      "id": "n17",
+                      "name": "Tick",
+                      "component": "Tick",
+                      "componentPath": [
+                        "GoalsPage",
+                        "GoalCard",
+                        "CardRow",
+                        "Tick"
+                      ],
+                      "sourceFile": "lib/simple/widgets.dart",
+                      "tag": "Tick",
+                      "kind": "button",
+                      "rect": {
+                        "x": 0,
+                        "y": 343,
+                        "w": 44,
+                        "h": 44
+                      },
+                      "styles": {}
+                    },
+                    {
+                      "id": "n18",
+                      "name": "Sign up for the race",
+                      "component": "Text",
+                      "componentPath": [
+                        "GoalsPage",
+                        "GoalCard",
+                        "CardRow",
+                        "Text"
+                      ],
+                      "sourceFile": "lib/simple/todo_page.dart",
+                      "tag": "Text",
+                      "kind": "text",
+                      "text": "Sign up for the race",
+                      "rect": {
+                        "x": 12,
+                        "y": 355,
+                        "w": 251,
+                        "h": 21
+                      },
+                      "styles": {
+                        "fontSize": "15px",
+                        "fontWeight": "400",
+                        "color": "#f2f2f4",
+                        "fontFamily": "Inter"
+                      }
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "n28",
+              "name": "GoalCard",
+              "component": "GoalCard",
+              "componentPath": [
+                "HomeShell",
+                "GoalsPage",
+                "GoalCard"
+              ],
+              "sourceFile": "lib/simple/goals_page.dart",
+              "tag": "GoalCard",
+              "kind": "component",
+              "rect": {
+                "x": 0,
+                "y": 393,
+                "w": 358,
+                "h": 99
+              },
+              "styles": {
+                "background": "#1e1e21"
+              },
+              "children": [
+                {
+                  "id": "n27",
+                  "name": "CardRow",
+                  "component": "CardRow",
+                  "componentPath": [
+                    "HomeShell",
+                    "GoalsPage",
+                    "GoalCard",
+                    "CardRow"
+                  ],
+                  "sourceFile": "lib/simple/todo_page.dart",
+                  "tag": "CardRow",
+                  "kind": "component",
+                  "rect": {
+                    "x": 0,
+                    "y": 393,
+                    "w": 358,
+                    "h": 99
+                  },
+                  "styles": {
+                    "background": "#1e1e21"
+                  },
+                  "children": [
+                    {
+                      "id": "n21",
+                      "name": "Learn Spanish",
+                      "component": "Text",
+                      "componentPath": [
+                        "GoalsPage",
+                        "GoalCard",
+                        "CardRow",
+                        "Text"
+                      ],
+                      "sourceFile": "lib/simple/todo_page.dart",
+                      "tag": "Text",
+                      "kind": "text",
+                      "text": "Learn Spanish",
+                      "rect": {
+                        "x": 7,
+                        "y": 407,
+                        "w": 128,
+                        "h": 26
+                      },
+                      "styles": {
+                        "fontSize": "18px",
+                        "fontWeight": "700",
+                        "color": "#f2f2f4",
+                        "fontFamily": "Inter"
+                      }
+                    },
+                    {
+                      "id": "n22",
+                      "name": "LineIcon",
+                      "component": "LineIcon",
+                      "componentPath": [
+                        "GoalsPage",
+                        "GoalCard",
+                        "CardRow",
+                        "LineIcon"
+                      ],
+                      "sourceFile": "lib/simple/widgets.dart",
+                      "tag": "LineIcon",
+                      "kind": "component",
+                      "rect": {
+                        "x": 235,
+                        "y": 410,
+                        "w": 20,
+                        "h": 20
+                      },
+                      "styles": {}
+                    },
+                    {
+                      "id": "n23",
+                      "name": "Tick",
+                      "component": "Tick",
+                      "componentPath": [
+                        "GoalsPage",
+                        "GoalCard",
+                        "CardRow",
+                        "Tick"
+                      ],
+                      "sourceFile": "lib/simple/widgets.dart",
+                      "tag": "Tick",
+                      "kind": "button",
+                      "rect": {
+                        "x": 0,
+                        "y": 442,
+                        "w": 44,
+                        "h": 44
+                      },
+                      "styles": {}
+                    },
+                    {
+                      "id": "n24",
+                      "name": "Practise 15 minutes",
+                      "component": "Text",
+                      "componentPath": [
+                        "GoalsPage",
+                        "GoalCard",
+                        "CardRow",
+                        "Text"
+                      ],
+                      "sourceFile": "lib/simple/todo_page.dart",
+                      "tag": "Text",
+                      "kind": "text",
+                      "text": "Practise 15 minutes",
+                      "rect": {
+                        "x": 12,
+                        "y": 454,
+                        "w": 173,
+                        "h": 21
+                      },
+                      "styles": {
+                        "fontSize": "15px",
+                        "fontWeight": "400",
+                        "color": "#f2f2f4",
+                        "fontFamily": "Inter"
+                      }
+                    },
+                    {
+                      "id": "n25",
+                      "name": "LineIcon",
+                      "component": "LineIcon",
+                      "componentPath": [
+                        "GoalsPage",
+                        "GoalCard",
+                        "CardRow",
+                        "LineIcon"
+                      ],
+                      "sourceFile": "lib/simple/widgets.dart",
+                      "tag": "LineIcon",
+                      "kind": "component",
+                      "rect": {
+                        "x": 190,
+                        "y": 458,
+                        "w": 12,
+                        "h": 12
+                      },
+                      "styles": {}
+                    },
+                    {
+                      "id": "n26",
+                      "name": "every day",
+                      "component": "Text",
+                      "componentPath": [
+                        "GoalsPage",
+                        "GoalCard",
+                        "CardRow",
+                        "Text"
+                      ],
+                      "sourceFile": "lib/simple/todo_page.dart",
+                      "tag": "Text",
+                      "kind": "text",
+                      "text": "every day",
+                      "rect": {
+                        "x": 205,
+                        "y": 447,
+                        "w": 58,
+                        "h": 34
+                      },
+                      "styles": {
+                        "fontSize": "12px",
+                        "color": "#a1a1a8",
+                        "fontFamily": "Inter"
+                      }
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "n29",
+              "name": "LineIcon",
+              "component": "LineIcon",
+              "componentPath": [
+                "HomeShell",
+                "GoalsPage",
+                "LineIcon"
+              ],
+              "sourceFile": "lib/simple/widgets.dart",
+              "tag": "LineIcon",
+              "kind": "component",
+              "rect": {
+                "x": 0,
+                "y": 518,
+                "w": 18,
+                "h": 18
+              },
+              "styles": {}
+            }
+          ]
+        },
+        {
+          "id": "n33",
+          "name": "AddButton",
+          "component": "AddButton",
+          "componentPath": [
+            "HomeShell",
+            "AddButton"
+          ],
+          "sourceFile": "lib/simple/widgets.dart",
+          "tag": "AddButton",
+          "kind": "button",
+          "rect": {
+            "x": 169,
+            "y": 752,
+            "w": 107,
+            "h": 56
+          },
+          "styles": {},
+          "children": [
+            {
+              "id": "n31",
+              "name": "LineIcon",
+              "component": "LineIcon",
+              "componentPath": [
+                "HomeShell",
+                "AddButton",
+                "LineIcon"
+              ],
+              "sourceFile": "lib/simple/widgets.dart",
+              "tag": "LineIcon",
+              "kind": "component",
+              "rect": {
+                "x": 187,
+                "y": 769,
+                "w": 22,
+                "h": 22
+              },
+              "styles": {}
+            },
+            {
+              "id": "n32",
+              "name": "Goal",
+              "component": "Text",
+              "componentPath": [
+                "HomeShell",
+                "AddButton",
+                "Text"
+              ],
+              "sourceFile": "lib/simple/widgets.dart",
+              "tag": "Text",
+              "kind": "text",
+              "text": "Goal",
+              "rect": {
+                "x": 217,
+                "y": 768,
+                "w": 37,
+                "h": 24
+              },
+              "styles": {
+                "fontSize": "17px",
+                "fontWeight": "600",
+                "color": "#0e1630",
+                "fontFamily": "Inter"
+              }
+            }
+          ]
+        },
+        {
+          "id": "n36",
+          "name": "DockBar",
+          "component": "DockBar",
+          "componentPath": [
+            "HomeShell",
+            "DockBar"
+          ],
+          "sourceFile": "lib/simple/dock_bar.dart",
+          "tag": "DockBar",
+          "kind": "component",
+          "rect": {
+            "x": 0,
+            "y": 752,
+            "w": 160,
+            "h": 56
+          },
+          "styles": {},
+          "children": [
+            {
+              "id": "n34",
+              "name": "LineIcon",
+              "component": "LineIcon",
+              "componentPath": [
+                "HomeShell",
+                "DockBar",
+                "LineIcon"
+              ],
+              "sourceFile": "lib/simple/widgets.dart",
+              "tag": "LineIcon",
+              "kind": "component",
+              "rect": {
+                "x": 0,
+                "y": 769,
+                "w": 24,
+                "h": 24
+              },
+              "styles": {}
+            },
+            {
+              "id": "n35",
+              "name": "LineIcon",
+              "component": "LineIcon",
+              "componentPath": [
+                "HomeShell",
+                "DockBar",
+                "LineIcon"
+              ],
+              "sourceFile": "lib/simple/widgets.dart",
+              "tag": "LineIcon",
+              "kind": "component",
+              "rect": {
+                "x": 40,
+                "y": 769,
+                "w": 24,
+                "h": 24
+              },
+              "styles": {}
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "n38",
+      "name": "ModalBarrier",
+      "component": "ModalBarrier",
+      "componentPath": [
+        "ModalBarrier"
+      ],
+      "tag": "ModalBarrier",
+      "kind": "component",
+      "rect": {
+        "x": 0,
+        "y": 0,
+        "w": 390,
+        "h": 844
+      },
+      "styles": {}
+    },
+    {
+      "id": "n90",
+      "name": "GoalMapPage",
+      "component": "GoalMapPage",
+      "componentPath": [
+        "GoalMapPage"
+      ],
+      "sourceFile": "lib/simple/goal_map_page.dart",
+      "tag": "GoalMapPage",
+      "kind": "component",
+      "rect": {
+        "x": 0,
+        "y": 0,
+        "w": 390,
+        "h": 844
+      },
+      "styles": {},
+      "children": [
+        {
+          "id": "n41",
+          "name": "BackLink",
+          "component": "BackLink",
+          "componentPath": [
+            "GoalMapPage",
+            "BackLink"
+          ],
+          "sourceFile": "lib/simple/widgets.dart",
+          "tag": "BackLink",
+          "kind": "component",
+          "rect": {
+            "x": 12,
+            "y": 38,
+            "w": 83,
+            "h": 44
+          },
+          "styles": {},
+          "children": [
+            {
+              "id": "n39",
+              "name": "LineIcon",
+              "component": "LineIcon",
+              "componentPath": [
+                "GoalMapPage",
+                "BackLink",
+                "LineIcon"
+              ],
+              "sourceFile": "lib/simple/widgets.dart",
+              "tag": "LineIcon",
+              "kind": "component",
+              "rect": {
+                "x": 16,
+                "y": 49,
+                "w": 22,
+                "h": 22
+              },
+              "styles": {}
+            },
+            {
+              "id": "n40",
+              "name": "Goals",
+              "component": "Text",
+              "componentPath": [
+                "GoalMapPage",
+                "BackLink",
+                "Text"
+              ],
+              "sourceFile": "lib/simple/widgets.dart",
+              "tag": "Text",
+              "kind": "text",
+              "text": "Goals",
+              "rect": {
+                "x": 40,
+                "y": 49,
+                "w": 45,
+                "h": 23
+              },
+              "styles": {
+                "fontSize": "16px",
+                "fontWeight": "600",
+                "color": "#9db8ff",
+                "fontFamily": "Inter"
+              }
+            }
+          ]
+        },
+        {
+          "id": "n44",
+          "name": "TextButton",
+          "component": "TextButton",
+          "componentPath": [
+            "GoalMapPage",
+            "TextButton"
+          ],
+          "sourceFile": "lib/simple/goal_map_page.dart",
+          "tag": "TextButton",
+          "kind": "button",
+          "rect": {
+            "x": 285,
+            "y": 36,
+            "w": 93,
+            "h": 48
+          },
+          "styles": {},
+          "children": [
+            {
+              "id": "n42",
+              "name": "Icon",
+              "component": "Icon",
+              "componentPath": [
+                "GoalMapPage",
+                "TextButton",
+                "Icon"
+              ],
+              "sourceFile": "lib/simple/goal_map_page.dart",
+              "tag": "Icon",
+              "kind": "image",
+              "rect": {
+                "x": 296,
+                "y": 51,
+                "w": 18,
+                "h": 18
+              },
+              "styles": {}
+            },
+            {
+              "id": "n43",
+              "name": "Share",
+              "component": "Text",
+              "componentPath": [
+                "GoalMapPage",
+                "TextButton",
+                "Text"
+              ],
+              "sourceFile": "lib/simple/goal_map_page.dart",
+              "tag": "Text",
+              "kind": "text",
+              "text": "Share",
+              "rect": {
+                "x": 322,
+                "y": 50,
+                "w": 42,
+                "h": 21
+              },
+              "styles": {
+                "fontSize": "15px",
+                "fontWeight": "500",
+                "fontFamily": "Inter"
+              }
+            }
+          ]
+        },
+        {
+          "id": "n47",
+          "name": "GoalIconTile",
+          "component": "GoalIconTile",
+          "componentPath": [
+            "GoalMapPage",
+            "GoalIconTile"
+          ],
+          "sourceFile": "lib/simple/goal_icons.dart",
+          "tag": "GoalIconTile",
+          "kind": "component",
+          "rect": {
+            "x": 24,
+            "y": 98,
+            "w": 30,
+            "h": 30
+          },
+          "styles": {},
+          "children": [
+            {
+              "id": "n46",
+              "name": "GoalIconView",
+              "component": "GoalIconView",
+              "componentPath": [
+                "GoalMapPage",
+                "GoalIconTile",
+                "GoalIconView"
+              ],
+              "sourceFile": "lib/simple/goal_icons.dart",
+              "tag": "GoalIconView",
+              "kind": "component",
+              "rect": {
+                "x": 32,
+                "y": 106,
+                "w": 15,
+                "h": 15
+              },
+              "styles": {},
+              "children": [
+                {
+                  "id": "n45",
+                  "name": "SvgPicture",
+                  "component": "SvgPicture",
+                  "componentPath": [
+                    "GoalMapPage",
+                    "GoalIconTile",
+                    "GoalIconView",
+                    "SvgPicture"
+                  ],
+                  "sourceFile": "lib/simple/goal_icons.dart",
+                  "tag": "SvgPicture",
+                  "kind": "image",
+                  "rect": {
+                    "x": 32,
+                    "y": 106,
+                    "w": 15,
+                    "h": 15
+                  },
+                  "styles": {}
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "n48",
+          "name": "Run a half marathon",
+          "component": "Text",
+          "componentPath": [
+            "GoalMapPage",
+            "Text"
+          ],
+          "sourceFile": "lib/simple/goal_map_page.dart",
+          "tag": "Text",
+          "kind": "text",
+          "text": "Run a half marathon",
+          "rect": {
+            "x": 65,
+            "y": 98,
+            "w": 246,
+            "h": 30
+          },
+          "styles": {
+            "fontSize": "26px",
+            "fontWeight": "700",
+            "color": "#f2f2f4",
+            "fontFamily": "Inter"
+          }
+        },
+        {
+          "id": "n49",
+          "name": "by 26 Mar 2027",
+          "component": "Text",
+          "componentPath": [
+            "GoalMapPage",
+            "Text"
+          ],
+          "sourceFile": "lib/simple/goal_map_page.dart",
+          "tag": "Text",
+          "kind": "text",
+          "text": "by 26 Mar 2027",
+          "rect": {
+            "x": 24,
+            "y": 133,
+            "w": 116,
+            "h": 21
+          },
+          "styles": {
+            "fontSize": "15px",
+            "color": "#a1a1a8",
+            "fontFamily": "Inter"
+          }
+        },
+        {
+          "id": "n71",
+          "name": "ZoomableTree",
+          "component": "ZoomableTree",
+          "componentPath": [
+            "GoalMapPage",
+            "ZoomableTree"
+          ],
+          "sourceFile": "lib/simple/goal_map_page.dart",
+          "tag": "ZoomableTree",
+          "kind": "component",
+          "rect": {
+            "x": 0,
+            "y": 166,
+            "w": 390,
+            "h": 384
+          },
+          "styles": {},
+          "children": [
+            {
+              "id": "n68",
+              "name": "MapSubtree",
+              "component": "MapSubtree",
+              "componentPath": [
+                "GoalMapPage",
+                "ZoomableTree",
+                "MapSubtree"
+              ],
+              "sourceFile": "lib/simple/goal_map_page.dart",
+              "tag": "MapSubtree",
+              "kind": "component",
+              "rect": {
+                "x": 17,
+                "y": 183,
+                "w": 356,
+                "h": 185
+              },
+              "styles": {},
+              "children": [
+                {
+                  "id": "n50",
+                  "name": "Tick",
+                  "component": "Tick",
+                  "componentPath": [
+                    "GoalMapPage",
+                    "ZoomableTree",
+                    "MapSubtree",
+                    "Tick"
+                  ],
+                  "sourceFile": "lib/simple/widgets.dart",
+                  "tag": "Tick",
+                  "kind": "button",
+                  "rect": {
+                    "x": 142,
+                    "y": 186,
+                    "w": 29,
+                    "h": 29
+                  },
+                  "styles": {}
+                },
+                {
+                  "id": "n52",
+                  "name": "GoalIconView",
+                  "component": "GoalIconView",
+                  "componentPath": [
+                    "GoalMapPage",
+                    "ZoomableTree",
+                    "MapSubtree",
+                    "GoalIconView"
+                  ],
+                  "sourceFile": "lib/simple/goal_icons.dart",
+                  "tag": "GoalIconView",
+                  "kind": "component",
+                  "rect": {
+                    "x": 172,
+                    "y": 194,
+                    "w": 12,
+                    "h": 12
+                  },
+                  "styles": {},
+                  "children": [
+                    {
+                      "id": "n51",
+                      "name": "SvgPicture",
+                      "component": "SvgPicture",
+                      "componentPath": [
+                        "ZoomableTree",
+                        "MapSubtree",
+                        "GoalIconView",
+                        "SvgPicture"
+                      ],
+                      "sourceFile": "lib/simple/goal_icons.dart",
+                      "tag": "SvgPicture",
+                      "kind": "image",
+                      "rect": {
+                        "x": 172,
+                        "y": 194,
+                        "w": 12,
+                        "h": 12
+                      },
+                      "styles": {}
+                    }
+                  ]
+                },
+                {
+                  "id": "n53",
+                  "name": "Run a half marathon",
+                  "component": "Text",
+                  "componentPath": [
+                    "GoalMapPage",
+                    "ZoomableTree",
+                    "MapSubtree",
+                    "Text"
+                  ],
+                  "sourceFile": "lib/simple/goal_map_page.dart",
+                  "tag": "Text",
+                  "kind": "text",
+                  "text": "Run a half marathon",
+                  "rect": {
+                    "x": 190,
+                    "y": 192,
+                    "w": 52,
+                    "h": 41
+                  },
+                  "styles": {
+                    "fontSize": "13px",
+                    "fontWeight": "600",
+                    "color": "#0e1630",
+                    "fontFamily": "Inter"
+                  }
+                },
+                {
+                  "id": "n55",
+                  "name": "NoteBadge",
+                  "component": "NoteBadge",
+                  "componentPath": [
+                    "GoalMapPage",
+                    "ZoomableTree",
+                    "MapSubtree",
+                    "NoteBadge"
+                  ],
+                  "sourceFile": "lib/simple/notes/note_widgets.dart",
+                  "tag": "NoteBadge",
+                  "kind": "component",
+                  "rect": {
+                    "x": 170,
+                    "y": 236,
+                    "w": 17,
+                    "h": 14
+                  },
+                  "styles": {},
+                  "children": [
+                    {
+                      "id": "n54",
+                      "name": "LineIcon",
+                      "component": "LineIcon",
+                      "componentPath": [
+                        "ZoomableTree",
+                        "MapSubtree",
+                        "NoteBadge",
+                        "LineIcon"
+                      ],
+                      "sourceFile": "lib/simple/widgets.dart",
+                      "tag": "LineIcon",
+                      "kind": "component",
+                      "rect": {
+                        "x": 170,
+                        "y": 237,
+                        "w": 10,
+                        "h": 10
+                      },
+                      "styles": {}
+                    }
+                  ]
+                },
+                {
+                  "id": "n57",
+                  "name": "MapAddBud",
+                  "component": "MapAddBud",
+                  "componentPath": [
+                    "GoalMapPage",
+                    "ZoomableTree",
+                    "MapSubtree",
+                    "MapAddBud"
+                  ],
+                  "sourceFile": "lib/simple/goal_map_page.dart",
+                  "tag": "MapAddBud",
+                  "kind": "component",
+                  "rect": {
+                    "x": 176,
+                    "y": 258,
+                    "w": 37,
+                    "h": 29
+                  },
+                  "styles": {},
+                  "children": [
+                    {
+                      "id": "n56",
+                      "name": "LineIcon",
+                      "component": "LineIcon",
+                      "componentPath": [
+                        "ZoomableTree",
+                        "MapSubtree",
+                        "MapAddBud",
+                        "LineIcon"
+                      ],
+                      "sourceFile": "lib/simple/widgets.dart",
+                      "tag": "LineIcon",
+                      "kind": "component",
+                      "rect": {
+                        "x": 189,
+                        "y": 269,
+                        "w": 12,
+                        "h": 12
+                      },
+                      "styles": {}
+                    }
+                  ]
+                },
+                {
+                  "id": "n60",
+                  "name": "MapSubtree",
+                  "component": "MapSubtree",
+                  "componentPath": [
+                    "GoalMapPage",
+                    "ZoomableTree",
+                    "MapSubtree"
+                  ],
+                  "sourceFile": "lib/simple/goal_map_page.dart",
+                  "tag": "MapSubtree",
+                  "kind": "component",
+                  "rect": {
+                    "x": 20,
+                    "y": 311,
+                    "w": 112,
+                    "h": 48
+                  },
+                  "styles": {},
+                  "children": [
+                    {
+                      "id": "n58",
+                      "name": "Tick",
+                      "component": "Tick",
+                      "componentPath": [
+                        "GoalMapPage",
+                        "ZoomableTree",
+                        "MapSubtree",
+                        "Tick"
+                      ],
+                      "sourceFile": "lib/simple/widgets.dart",
+                      "tag": "Tick",
+                      "kind": "button",
+                      "rect": {
+                        "x": 23,
+                        "y": 314,
+                        "w": 29,
+                        "h": 29
+                      },
+                      "styles": {}
+                    },
+                    {
+                      "id": "n59",
+                      "name": "Buy running shoes",
+                      "component": "Text",
+                      "componentPath": [
+                        "GoalMapPage",
+                        "ZoomableTree",
+                        "MapSubtree",
+                        "Text"
+                      ],
+                      "sourceFile": "lib/simple/goal_map_page.dart",
+                      "tag": "Text",
+                      "kind": "text",
+                      "text": "Buy running shoes",
+                      "rect": {
+                        "x": 52,
+                        "y": 320,
+                        "w": 71,
+                        "h": 27
+                      },
+                      "styles": {
+                        "fontSize": "13px",
+                        "fontWeight": "600",
+                        "color": "#f2f2f4",
+                        "fontFamily": "Inter"
+                      }
+                    }
+                  ]
+                },
+                {
+                  "id": "n64",
+                  "name": "MapSubtree",
+                  "component": "MapSubtree",
+                  "componentPath": [
+                    "GoalMapPage",
+                    "ZoomableTree",
+                    "MapSubtree"
+                  ],
+                  "sourceFile": "lib/simple/goal_map_page.dart",
+                  "tag": "MapSubtree",
+                  "kind": "component",
+                  "rect": {
+                    "x": 139,
+                    "y": 311,
+                    "w": 112,
+                    "h": 57
+                  },
+                  "styles": {},
+                  "children": [
+                    {
+                      "id": "n61",
+                      "name": "Tick",
+                      "component": "Tick",
+                      "componentPath": [
+                        "GoalMapPage",
+                        "ZoomableTree",
+                        "MapSubtree",
+                        "Tick"
+                      ],
+                      "sourceFile": "lib/simple/widgets.dart",
+                      "tag": "Tick",
+                      "kind": "button",
+                      "rect": {
+                        "x": 142,
+                        "y": 314,
+                        "w": 29,
+                        "h": 29
+                      },
+                      "styles": {}
+                    },
+                    {
+                      "id": "n62",
+                      "name": "Run 5 km",
+                      "component": "Text",
+                      "componentPath": [
+                        "GoalMapPage",
+                        "ZoomableTree",
+                        "MapSubtree",
+                        "Text"
+                      ],
+                      "sourceFile": "lib/simple/goal_map_page.dart",
+                      "tag": "Text",
+                      "kind": "text",
+                      "text": "Run 5 km",
+                      "rect": {
+                        "x": 170,
+                        "y": 320,
+                        "w": 71,
+                        "h": 14
+                      },
+                      "styles": {
+                        "fontSize": "13px",
+                        "fontWeight": "600",
+                        "color": "#f2f2f4",
+                        "fontFamily": "Inter"
+                      }
+                    },
+                    {
+                      "id": "n63",
+                      "name": "Mon, Wed, Fri",
+                      "component": "Text",
+                      "componentPath": [
+                        "GoalMapPage",
+                        "ZoomableTree",
+                        "MapSubtree",
+                        "Text"
+                      ],
+                      "sourceFile": "lib/simple/goal_map_page.dart",
+                      "tag": "Text",
+                      "kind": "text",
+                      "text": "Mon, Wed, Fri",
+                      "rect": {
+                        "x": 170,
+                        "y": 345,
+                        "w": 64,
+                        "h": 14
+                      },
+                      "styles": {
+                        "fontSize": "11px",
+                        "color": "#a1a1a8",
+                        "fontFamily": "Inter"
+                      }
+                    }
+                  ]
+                },
+                {
+                  "id": "n67",
+                  "name": "MapSubtree",
+                  "component": "MapSubtree",
+                  "componentPath": [
+                    "GoalMapPage",
+                    "ZoomableTree",
+                    "MapSubtree"
+                  ],
+                  "sourceFile": "lib/simple/goal_map_page.dart",
+                  "tag": "MapSubtree",
+                  "kind": "component",
+                  "rect": {
+                    "x": 258,
+                    "y": 311,
+                    "w": 112,
+                    "h": 48
+                  },
+                  "styles": {},
+                  "children": [
+                    {
+                      "id": "n65",
+                      "name": "Tick",
+                      "component": "Tick",
+                      "componentPath": [
+                        "GoalMapPage",
+                        "ZoomableTree",
+                        "MapSubtree",
+                        "Tick"
+                      ],
+                      "sourceFile": "lib/simple/widgets.dart",
+                      "tag": "Tick",
+                      "kind": "button",
+                      "rect": {
+                        "x": 260,
+                        "y": 314,
+                        "w": 29,
+                        "h": 29
+                      },
+                      "styles": {}
+                    },
+                    {
+                      "id": "n66",
+                      "name": "Sign up for the race",
+                      "component": "Text",
+                      "componentPath": [
+                        "GoalMapPage",
+                        "ZoomableTree",
+                        "MapSubtree",
+                        "Text"
+                      ],
+                      "sourceFile": "lib/simple/goal_map_page.dart",
+                      "tag": "Text",
+                      "kind": "text",
+                      "text": "Sign up for the race",
+                      "rect": {
+                        "x": 289,
+                        "y": 320,
+                        "w": 71,
+                        "h": 27
+                      },
+                      "styles": {
+                        "fontSize": "13px",
+                        "fontWeight": "600",
+                        "color": "#f2f2f4",
+                        "fontFamily": "Inter"
+                      }
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "n70",
+              "name": "RoundIconButton",
+              "component": "RoundIconButton",
+              "componentPath": [
+                "GoalMapPage",
+                "ZoomableTree",
+                "RoundIconButton"
+              ],
+              "sourceFile": "lib/simple/goal_map_page.dart",
+              "tag": "RoundIconButton",
+              "kind": "button",
+              "rect": {
+                "x": 334,
+                "y": 498,
+                "w": 44,
+                "h": 44
+              },
+              "styles": {},
+              "children": [
+                {
+                  "id": "n69",
+                  "name": "LineIcon",
+                  "component": "LineIcon",
+                  "componentPath": [
+                    "GoalMapPage",
+                    "ZoomableTree",
+                    "RoundIconButton",
+                    "LineIcon"
+                  ],
+                  "sourceFile": "lib/simple/widgets.dart",
+                  "tag": "LineIcon",
+                  "kind": "component",
+                  "rect": {
+                    "x": 345,
+                    "y": 509,
+                    "w": 22,
+                    "h": 22
+                  },
+                  "styles": {}
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "n72",
+          "name": "Pinch to zoom · drag to move",
+          "component": "Text",
+          "componentPath": [
+            "GoalMapPage",
+            "Text"
+          ],
+          "sourceFile": "lib/simple/goal_map_page.dart",
+          "tag": "Text",
+          "kind": "text",
+          "text": "Pinch to zoom · drag to move",
+          "rect": {
+            "x": 0,
+            "y": 550,
+            "w": 390,
+            "h": 19
+          },
+          "styles": {
+            "fontSize": "13px",
+            "color": "#a1a1a8",
+            "fontFamily": "Inter"
+          }
+        },
+        {
+          "id": "n85",
+          "name": "GoalNotesStrip",
+          "component": "GoalNotesStrip",
+          "componentPath": [
+            "GoalMapPage",
+            "GoalNotesStrip"
+          ],
+          "sourceFile": "lib/simple/notes/note_widgets.dart",
+          "tag": "GoalNotesStrip",
+          "kind": "component",
+          "rect": {
+            "x": 0,
+            "y": 579,
+            "w": 390,
+            "h": 158
+          },
+          "styles": {},
+          "children": [
+            {
+              "id": "n73",
+              "name": "Notes · 1",
+              "component": "Text",
+              "componentPath": [
+                "GoalMapPage",
+                "GoalNotesStrip",
+                "Text"
+              ],
+              "sourceFile": "lib/simple/notes/note_widgets.dart",
+              "tag": "Text",
+              "kind": "text",
+              "text": "Notes · 1",
+              "rect": {
+                "x": 24,
+                "y": 585,
+                "w": 56,
+                "h": 19
+              },
+              "styles": {
+                "fontSize": "13px",
+                "fontWeight": "600",
+                "color": "#a1a1a8",
+                "fontFamily": "Inter"
+              }
+            },
+            {
+              "id": "n77",
+              "name": "GoalLabel",
+              "component": "GoalLabel",
+              "componentPath": [
+                "GoalMapPage",
+                "GoalNotesStrip",
+                "GoalLabel"
+              ],
+              "sourceFile": "lib/simple/goal_icons.dart",
+              "tag": "GoalLabel",
+              "kind": "component",
+              "rect": {
+                "x": 88,
+                "y": 583,
+                "w": 131,
+                "h": 22
+              },
+              "styles": {},
+              "children": [
+                {
+                  "id": "n75",
+                  "name": "GoalIconView",
+                  "component": "GoalIconView",
+                  "componentPath": [
+                    "GoalMapPage",
+                    "GoalNotesStrip",
+                    "GoalLabel",
+                    "GoalIconView"
+                  ],
+                  "sourceFile": "lib/simple/goal_icons.dart",
+                  "tag": "GoalIconView",
+                  "kind": "component",
+                  "rect": {
+                    "x": 96,
+                    "y": 588,
+                    "w": 12,
+                    "h": 12
+                  },
+                  "styles": {},
+                  "children": [
+                    {
+                      "id": "n74",
+                      "name": "SvgPicture",
+                      "component": "SvgPicture",
+                      "componentPath": [
+                        "GoalNotesStrip",
+                        "GoalLabel",
+                        "GoalIconView",
+                        "SvgPicture"
+                      ],
+                      "sourceFile": "lib/simple/goal_icons.dart",
+                      "tag": "SvgPicture",
+                      "kind": "image",
+                      "rect": {
+                        "x": 96,
+                        "y": 588,
+                        "w": 12,
+                        "h": 12
+                      },
+                      "styles": {}
+                    }
+                  ]
+                },
+                {
+                  "id": "n76",
+                  "name": "Run a half marathon",
+                  "component": "Text",
+                  "componentPath": [
+                    "GoalMapPage",
+                    "GoalNotesStrip",
+                    "GoalLabel",
+                    "Text"
+                  ],
+                  "sourceFile": "lib/simple/goal_icons.dart",
+                  "tag": "Text",
+                  "kind": "text",
+                  "text": "Run a half marathon",
+                  "rect": {
+                    "x": 113,
+                    "y": 586,
+                    "w": 98,
+                    "h": 17
+                  },
+                  "styles": {
+                    "fontSize": "12px",
+                    "fontWeight": "600",
+                    "color": "#f2f2f4",
+                    "fontFamily": "Inter"
+                  }
+                }
+              ]
+            },
+            {
+              "id": "n78",
+              "name": "LineIcon",
+              "component": "LineIcon",
+              "componentPath": [
+                "GoalMapPage",
+                "GoalNotesStrip",
+                "LineIcon"
+              ],
+              "sourceFile": "lib/simple/widgets.dart",
+              "tag": "LineIcon",
+              "kind": "component",
+              "rect": {
+                "x": 350,
+                "y": 586,
+                "w": 16,
+                "h": 16
+              },
+              "styles": {}
+            },
+            {
+              "id": "n79",
+              "name": "LineIcon",
+              "component": "LineIcon",
+              "componentPath": [
+                "GoalMapPage",
+                "GoalNotesStrip",
+                "LineIcon"
+              ],
+              "sourceFile": "lib/simple/widgets.dart",
+              "tag": "LineIcon",
+              "kind": "component",
+              "rect": {
+                "x": 58,
+                "y": 646,
+                "w": 24,
+                "h": 24
+              },
+              "styles": {}
+            },
+            {
+              "id": "n80",
+              "name": "Add a note",
+              "component": "Text",
+              "componentPath": [
+                "GoalMapPage",
+                "GoalNotesStrip",
+                "Text"
+              ],
+              "sourceFile": "lib/simple/notes/note_widgets.dart",
+              "tag": "Text",
+              "kind": "text",
+              "text": "Add a note",
+              "rect": {
+                "x": 35,
+                "y": 676,
+                "w": 70,
+                "h": 19
+              },
+              "styles": {
+                "fontSize": "13px",
+                "fontWeight": "600",
+                "color": "#9db8ff",
+                "fontFamily": "Inter"
+              }
+            },
+            {
+              "id": "n84",
+              "name": "NoteCard",
+              "component": "NoteCard",
+              "componentPath": [
+                "GoalMapPage",
+                "GoalNotesStrip",
+                "NoteCard"
+              ],
+              "sourceFile": "lib/simple/notes/note_widgets.dart",
+              "tag": "NoteCard",
+              "kind": "component",
+              "rect": {
+                "x": 134,
+                "y": 613,
+                "w": 180,
+                "h": 114
+              },
+              "styles": {},
+              "children": [
+                {
+                  "id": "n81",
+                  "name": "Race day plan",
+                  "component": "Text",
+                  "componentPath": [
+                    "GoalMapPage",
+                    "GoalNotesStrip",
+                    "NoteCard",
+                    "Text"
+                  ],
+                  "sourceFile": "lib/simple/notes/note_widgets.dart",
+                  "tag": "Text",
+                  "kind": "text",
+                  "text": "Race day plan",
+                  "rect": {
+                    "x": 147,
+                    "y": 625,
+                    "w": 136,
+                    "h": 21
+                  },
+                  "styles": {
+                    "fontSize": "16px",
+                    "fontWeight": "600",
+                    "color": "#f2f2f4",
+                    "fontFamily": "Inter"
+                  }
+                },
+                {
+                  "id": "n82",
+                  "name": "Icon",
+                  "component": "Icon",
+                  "componentPath": [
+                    "GoalMapPage",
+                    "GoalNotesStrip",
+                    "NoteCard",
+                    "Icon"
+                  ],
+                  "sourceFile": "lib/simple/notes/note_widgets.dart",
+                  "tag": "Icon",
+                  "kind": "image",
+                  "rect": {
+                    "x": 287,
+                    "y": 627,
+                    "w": 14,
+                    "h": 14
+                  },
+                  "styles": {}
+                },
+                {
+                  "id": "n83",
+                  "name": "Pick up the bib on Friday. Pasta the night b",
+                  "component": "Text",
+                  "componentPath": [
+                    "GoalMapPage",
+                    "GoalNotesStrip",
+                    "NoteCard",
+                    "Text"
+                  ],
+                  "sourceFile": "lib/simple/notes/note_widgets.dart",
+                  "tag": "Text",
+                  "kind": "text",
+                  "text": "Pick up the bib on Friday. Pasta the night before.",
+                  "rect": {
+                    "x": 147,
+                    "y": 650,
+                    "w": 154,
+                    "h": 40
+                  },
+                  "styles": {
+                    "fontFamily": "Inter"
+                  }
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "n87",
+          "name": "OutlinedButton",
+          "component": "OutlinedButton",
+          "componentPath": [
+            "GoalMapPage",
+            "OutlinedButton"
+          ],
+          "sourceFile": "lib/simple/goal_map_page.dart",
+          "tag": "OutlinedButton",
+          "kind": "button",
+          "rect": {
+            "x": 16,
+            "y": 752,
+            "w": 139,
+            "h": 56
+          },
+          "styles": {},
+          "children": [
+            {
+              "id": "n86",
+              "name": "Edit",
+              "component": "Text",
+              "componentPath": [
+                "GoalMapPage",
+                "OutlinedButton",
+                "Text"
+              ],
+              "sourceFile": "lib/simple/goal_map_page.dart",
+              "tag": "Text",
+              "kind": "text",
+              "text": "Edit",
+              "rect": {
+                "x": 71,
+                "y": 769,
+                "w": 30,
+                "h": 23
+              },
+              "styles": {
+                "fontSize": "16px",
+                "fontWeight": "600",
+                "fontFamily": "Inter"
+              }
+            }
+          ]
+        },
+        {
+          "id": "n89",
+          "name": "BigButton",
+          "component": "BigButton",
+          "componentPath": [
+            "GoalMapPage",
+            "BigButton"
+          ],
+          "sourceFile": "lib/simple/widgets.dart",
+          "tag": "BigButton",
+          "kind": "button",
+          "rect": {
+            "x": 165,
+            "y": 752,
+            "w": 209,
+            "h": 56
+          },
+          "styles": {},
+          "children": [
+            {
+              "id": "n88",
+              "name": "Mark goal done",
+              "component": "Text",
+              "componentPath": [
+                "GoalMapPage",
+                "BigButton",
+                "Text"
+              ],
+              "sourceFile": "lib/simple/widgets.dart",
+              "tag": "Text",
+              "kind": "text",
+              "text": "Mark goal done",
+              "rect": {
+                "x": 204,
+                "y": 768,
+                "w": 131,
+                "h": 24
+              },
+              "styles": {
+                "fontSize": "17px",
+                "fontWeight": "600",
+                "color": "#ffffff",
+                "fontFamily": "Inter"
+              }
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

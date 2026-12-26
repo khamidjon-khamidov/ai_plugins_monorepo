@@ -1,0 +1,823 @@
+{
+  "version": 1,
+  "screenId": "c-product-gift",
+  "width": 390,
+  "height": 844,
+  "capturedAt": "2026-12-24 19:12",
+  "nodeCount": 33,
+  "nodes": [
+    {
+      "id": "n9",
+      "name": "MarketBackdrop",
+      "component": "MarketBackdrop",
+      "componentPath": [
+        "MarketBackdrop"
+      ],
+      "sourceFile": "src/app/providers/index.tsx:33",
+      "tag": "div",
+      "kind": "component",
+      "classes": "rd-backdrop",
+      "rect": {
+        "x": 0,
+        "y": 0,
+        "w": 390,
+        "h": 844
+      },
+      "styles": {},
+      "children": [
+        {
+          "id": "n1",
+          "name": "BackdropPiece",
+          "component": "BackdropPiece",
+          "componentPath": [
+            "MarketBackdrop",
+            "BackdropPiece"
+          ],
+          "sourceFile": "src/shared/ui/market-backdrop/index.tsx:228",
+          "tag": "svg",
+          "kind": "component",
+          "rect": {
+            "x": 285,
+            "y": 59,
+            "w": 133,
+            "h": 133
+          },
+          "styles": {}
+        },
+        {
+          "id": "n2",
+          "name": "BackdropPiece",
+          "component": "BackdropPiece",
+          "componentPath": [
+            "MarketBackdrop",
+            "BackdropPiece"
+          ],
+          "sourceFile": "src/shared/ui/market-backdrop/index.tsx:228",
+          "tag": "svg",
+          "kind": "component",
+          "rect": {
+            "x": -35,
+            "y": 211,
+            "w": 125,
+            "h": 125
+          },
+          "styles": {}
+        },
+        {
+          "id": "n3",
+          "name": "BackdropPiece",
+          "component": "BackdropPiece",
+          "componentPath": [
+            "MarketBackdrop",
+            "BackdropPiece"
+          ],
+          "sourceFile": "src/shared/ui/market-backdrop/index.tsx:228",
+          "tag": "svg",
+          "kind": "component",
+          "rect": {
+            "x": 269,
+            "y": 312,
+            "w": 43,
+            "h": 43
+          },
+          "styles": {}
+        },
+        {
+          "id": "n4",
+          "name": "BackdropPiece",
+          "component": "BackdropPiece",
+          "componentPath": [
+            "MarketBackdrop",
+            "BackdropPiece"
+          ],
+          "sourceFile": "src/shared/ui/market-backdrop/index.tsx:228",
+          "tag": "svg",
+          "kind": "component",
+          "rect": {
+            "x": 133,
+            "y": 380,
+            "w": 59,
+            "h": 59
+          },
+          "styles": {}
+        },
+        {
+          "id": "n5",
+          "name": "BackdropPiece",
+          "component": "BackdropPiece",
+          "componentPath": [
+            "MarketBackdrop",
+            "BackdropPiece"
+          ],
+          "sourceFile": "src/shared/ui/market-backdrop/index.tsx:228",
+          "tag": "svg",
+          "kind": "component",
+          "rect": {
+            "x": 293,
+            "y": 456,
+            "w": 133,
+            "h": 133
+          },
+          "styles": {}
+        },
+        {
+          "id": "n6",
+          "name": "BackdropPiece",
+          "component": "BackdropPiece",
+          "componentPath": [
+            "MarketBackdrop",
+            "BackdropPiece"
+          ],
+          "sourceFile": "src/shared/ui/market-backdrop/index.tsx:228",
+          "tag": "svg",
+          "kind": "component",
+          "rect": {
+            "x": 74,
+            "y": 565,
+            "w": 47,
+            "h": 47
+          },
+          "styles": {}
+        },
+        {
+          "id": "n7",
+          "name": "BackdropPiece",
+          "component": "BackdropPiece",
+          "componentPath": [
+            "MarketBackdrop",
+            "BackdropPiece"
+          ],
+          "sourceFile": "src/shared/ui/market-backdrop/index.tsx:228",
+          "tag": "svg",
+          "kind": "component",
+          "rect": {
+            "x": -31,
+            "y": 633,
+            "w": 109,
+            "h": 109
+          },
+          "styles": {}
+        },
+        {
+          "id": "n8",
+          "name": "BackdropPiece",
+          "component": "BackdropPiece",
+          "componentPath": [
+            "MarketBackdrop",
+            "BackdropPiece"
+          ],
+          "sourceFile": "src/shared/ui/market-backdrop/index.tsx:228",
+          "tag": "svg",
+          "kind": "component",
+          "rect": {
+            "x": 269,
+            "y": 734,
+            "w": 66,
+            "h": 66
+          },
+          "styles": {}
+        }
+      ]
+    },
+    {
+      "id": "n33",
+      "name": "RenderErrorBoundary",
+      "component": "RenderErrorBoundary",
+      "componentPath": [
+        "RouterProvider2",
+        "DataRoutes2",
+        "RenderErrorBoundary"
+      ],
+      "sourceFile": "src/app/App.tsx:30",
+      "tag": "div",
+      "kind": "component",
+      "rect": {
+        "x": 0,
+        "y": 0,
+        "w": 390,
+        "h": 795
+      },
+      "styles": {},
+      "children": [
+        {
+          "id": "n32",
+          "name": "MarketProduct",
+          "component": "MarketProduct",
+          "componentPath": [
+            "RouterProvider2",
+            "DataRoutes2",
+            "RenderErrorBoundary",
+            "MarketProduct"
+          ],
+          "sourceFile": "src/app/routes/routes.tsx:113",
+          "tag": "div",
+          "kind": "component",
+          "classes": "market-product",
+          "rect": {
+            "x": 0,
+            "y": 0,
+            "w": 390,
+            "h": 795
+          },
+          "styles": {},
+          "children": [
+            {
+              "id": "n13",
+              "name": "Swiper",
+              "component": "Swiper",
+              "componentPath": [
+                "DataRoutes2",
+                "RenderErrorBoundary",
+                "MarketProduct",
+                "Swiper"
+              ],
+              "sourceFile": "src/pages/market-product/ui/MarketProduct.tsx:302",
+              "tag": "div",
+              "kind": "component",
+              "classes": "swiper swiper-initialized swiper-horizontal swiper-backface-hidden market-product__swiper",
+              "rect": {
+                "x": 0,
+                "y": 0,
+                "w": 390,
+                "h": 416
+              },
+              "styles": {},
+              "children": [
+                {
+                  "id": "n12",
+                  "name": "SwiperSlide",
+                  "component": "SwiperSlide",
+                  "componentPath": [
+                    "RenderErrorBoundary",
+                    "MarketProduct",
+                    "Swiper",
+                    "SwiperSlide"
+                  ],
+                  "sourceFile": "src/pages/market-product/ui/MarketProduct.tsx:311",
+                  "tag": "div",
+                  "kind": "component",
+                  "classes": "swiper-slide swiper-slide-active market-product__slide",
+                  "rect": {
+                    "x": 0,
+                    "y": 0,
+                    "w": 390,
+                    "h": 416
+                  },
+                  "styles": {},
+                  "children": [
+                    {
+                      "id": "n11",
+                      "name": "SmartImage",
+                      "component": "SmartImage",
+                      "componentPath": [
+                        "MarketProduct",
+                        "Swiper",
+                        "SwiperSlide",
+                        "SmartImage"
+                      ],
+                      "sourceFile": "src/pages/market-product/ui/MarketProduct.tsx:315",
+                      "tag": "div",
+                      "kind": "component",
+                      "classes": "rd-image market-product__image",
+                      "rect": {
+                        "x": 0,
+                        "y": 0,
+                        "w": 390,
+                        "h": 416
+                      },
+                      "styles": {},
+                      "children": [
+                        {
+                          "id": "n10",
+                          "name": "img",
+                          "component": "SmartImage",
+                          "componentPath": [
+                            "MarketProduct",
+                            "Swiper",
+                            "SwiperSlide",
+                            "SmartImage"
+                          ],
+                          "sourceFile": "src/pages/market-product/ui/MarketProduct.tsx:315",
+                          "tag": "img",
+                          "kind": "image",
+                          "rect": {
+                            "x": 0,
+                            "y": 0,
+                            "w": 390,
+                            "h": 416
+                          },
+                          "styles": {}
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "n15",
+              "name": "IconButton",
+              "component": "IconButton",
+              "componentPath": [
+                "RenderErrorBoundary",
+                "MarketProduct",
+                "ShareButton",
+                "IconButton"
+              ],
+              "sourceFile": "src/entities/share-button/ui/ShareButton.tsx:35",
+              "tag": "button",
+              "kind": "button",
+              "classes": "icon-button share-button rd-glass-button rd-press",
+              "rect": {
+                "x": 334,
+                "y": 16,
+                "w": 40,
+                "h": 40
+              },
+              "styles": {
+                "fontFamily": "Inter",
+                "fontSize": "16px",
+                "fontWeight": "400",
+                "lineHeight": "16px",
+                "color": "#132f61",
+                "borderRadius": "50px"
+              },
+              "children": [
+                {
+                  "id": "n14",
+                  "name": "Line",
+                  "component": "Line",
+                  "componentPath": [
+                    "ShareButton",
+                    "IconButton",
+                    "ShareIcon",
+                    "Line"
+                  ],
+                  "sourceFile": "src/shared/ui/icons/index.tsx:93",
+                  "tag": "svg",
+                  "kind": "component",
+                  "rect": {
+                    "x": 344,
+                    "y": 26,
+                    "w": 20,
+                    "h": 20
+                  },
+                  "styles": {}
+                }
+              ]
+            },
+            {
+              "id": "n20",
+              "name": "div",
+              "component": "MarketProduct",
+              "componentPath": [
+                "RouterProvider2",
+                "DataRoutes2",
+                "RenderErrorBoundary",
+                "MarketProduct"
+              ],
+              "sourceFile": "src/app/routes/routes.tsx:113",
+              "tag": "div",
+              "kind": "section",
+              "classes": "market-product__card market-product__summary rd-card rd-rise",
+              "rect": {
+                "x": 12,
+                "y": 392,
+                "w": 366,
+                "h": 137
+              },
+              "styles": {
+                "background": "#ffffff66",
+                "borderRadius": "24px",
+                "padding": "16px",
+                "border": "1px solid #ffffffd9"
+              },
+              "children": [
+                {
+                  "id": "n16",
+                  "name": "30 kunlik o'qish cheklisti (PDF)",
+                  "component": "MarketProduct",
+                  "componentPath": [
+                    "RouterProvider2",
+                    "DataRoutes2",
+                    "RenderErrorBoundary",
+                    "MarketProduct"
+                  ],
+                  "sourceFile": "src/app/routes/routes.tsx:113",
+                  "tag": "p",
+                  "kind": "text",
+                  "text": "30 kunlik o'qish cheklisti (PDF)",
+                  "classes": "market-product__title",
+                  "rect": {
+                    "x": 29,
+                    "y": 409,
+                    "w": 332,
+                    "h": 25
+                  },
+                  "styles": {
+                    "fontFamily": "Inter",
+                    "fontSize": "21px",
+                    "fontWeight": "600",
+                    "lineHeight": "25px",
+                    "color": "#132f61"
+                  }
+                },
+                {
+                  "id": "n18",
+                  "name": "ProductTypeInfo",
+                  "component": "ProductTypeInfo",
+                  "componentPath": [
+                    "DataRoutes2",
+                    "RenderErrorBoundary",
+                    "MarketProduct",
+                    "ProductTypeInfo"
+                  ],
+                  "sourceFile": "src/pages/market-product/ui/MarketProduct.tsx:339",
+                  "tag": "div",
+                  "kind": "component",
+                  "classes": "product-type-info",
+                  "rect": {
+                    "x": 29,
+                    "y": 442,
+                    "w": 150,
+                    "h": 30
+                  },
+                  "styles": {},
+                  "children": [
+                    {
+                      "id": "n17",
+                      "name": "Primitive.button.Slot",
+                      "component": "Primitive.button.Slot",
+                      "componentPath": [
+                        "DialogProvider",
+                        "DialogTrigger",
+                        "Primitive.button",
+                        "Primitive.button.Slot"
+                      ],
+                      "sourceFile": "src/entities/product-type-info/ui/ProductTypeInfo.tsx:34",
+                      "tag": "button",
+                      "kind": "button",
+                      "text": "Elektron Mahsulot",
+                      "classes": "product-type-info__trigger",
+                      "rect": {
+                        "x": 29,
+                        "y": 442,
+                        "w": 150,
+                        "h": 30
+                      },
+                      "styles": {
+                        "fontFamily": "Inter",
+                        "fontSize": "13px",
+                        "fontWeight": "500",
+                        "lineHeight": "16px",
+                        "color": "#132f61",
+                        "background": "#efefef",
+                        "borderRadius": "999px",
+                        "padding": "7px 10px",
+                        "gap": "4px"
+                      }
+                    }
+                  ]
+                },
+                {
+                  "id": "n19",
+                  "name": "Sovg'a",
+                  "component": "MarketProduct",
+                  "componentPath": [
+                    "RouterProvider2",
+                    "DataRoutes2",
+                    "RenderErrorBoundary",
+                    "MarketProduct"
+                  ],
+                  "sourceFile": "src/app/routes/routes.tsx:113",
+                  "tag": "span",
+                  "kind": "text",
+                  "text": "Sovg'a",
+                  "classes": "market-product__current-price",
+                  "rect": {
+                    "x": 29,
+                    "y": 482,
+                    "w": 82,
+                    "h": 30
+                  },
+                  "styles": {
+                    "fontFamily": "Inter",
+                    "fontSize": "27px",
+                    "fontWeight": "600",
+                    "lineHeight": "30px",
+                    "color": "#132f61"
+                  }
+                }
+              ]
+            },
+            {
+              "id": "n26",
+              "name": "div",
+              "component": "MarketProduct",
+              "componentPath": [
+                "RouterProvider2",
+                "DataRoutes2",
+                "RenderErrorBoundary",
+                "MarketProduct"
+              ],
+              "sourceFile": "src/app/routes/routes.tsx:113",
+              "tag": "div",
+              "kind": "section",
+              "classes": "market-product__card rd-card rd-rise",
+              "rect": {
+                "x": 12,
+                "y": 539,
+                "w": 366,
+                "h": 148
+              },
+              "styles": {
+                "background": "#ffffff66",
+                "borderRadius": "24px",
+                "padding": "16px",
+                "border": "1px solid #ffffffd9"
+              },
+              "children": [
+                {
+                  "id": "n22",
+                  "name": "Markdown",
+                  "component": "Markdown",
+                  "componentPath": [
+                    "DataRoutes2",
+                    "RenderErrorBoundary",
+                    "MarketProduct",
+                    "Markdown"
+                  ],
+                  "sourceFile": "src/pages/market-product/ui/MarketProduct.tsx:454",
+                  "tag": "div",
+                  "kind": "component",
+                  "classes": "rd-md market-product__description_text",
+                  "rect": {
+                    "x": 29,
+                    "y": 556,
+                    "w": 332,
+                    "h": 65
+                  },
+                  "styles": {},
+                  "children": [
+                    {
+                      "id": "n21",
+                      "name": "Chop etib devorga osish uchun rangli . Har b",
+                      "component": "Markdown",
+                      "componentPath": [
+                        "DataRoutes2",
+                        "RenderErrorBoundary",
+                        "MarketProduct",
+                        "Markdown"
+                      ],
+                      "sourceFile": "src/pages/market-product/ui/MarketProduct.tsx:454",
+                      "tag": "p",
+                      "kind": "text",
+                      "text": "Chop etib devorga osish uchun rangli . Har b",
+                      "rect": {
+                        "x": 29,
+                        "y": 556,
+                        "w": 332,
+                        "h": 65
+                      },
+                      "styles": {
+                        "fontFamily": "Inter",
+                        "fontSize": "15px",
+                        "fontWeight": "400",
+                        "lineHeight": "22px",
+                        "color": "#132f61b8"
+                      }
+                    }
+                  ]
+                },
+                {
+                  "id": "n25",
+                  "name": "button",
+                  "component": "MarketProduct",
+                  "componentPath": [
+                    "RouterProvider2",
+                    "DataRoutes2",
+                    "RenderErrorBoundary",
+                    "MarketProduct"
+                  ],
+                  "sourceFile": "src/app/routes/routes.tsx:113",
+                  "tag": "button",
+                  "kind": "button",
+                  "classes": "market-product__contact rd-glass-button rd-press",
+                  "rect": {
+                    "x": 29,
+                    "y": 635,
+                    "w": 194,
+                    "h": 35
+                  },
+                  "styles": {
+                    "fontFamily": "Inter",
+                    "fontSize": "13px",
+                    "fontWeight": "600",
+                    "lineHeight": "16px",
+                    "color": "#132f61",
+                    "borderRadius": "999px",
+                    "padding": "9px 14px 9px 12px",
+                    "gap": "6px"
+                  },
+                  "children": [
+                    {
+                      "id": "n23",
+                      "name": "Line",
+                      "component": "Line",
+                      "componentPath": [
+                        "RenderErrorBoundary",
+                        "MarketProduct",
+                        "ChatIcon",
+                        "Line"
+                      ],
+                      "sourceFile": "src/shared/ui/icons/index.tsx:147",
+                      "tag": "svg",
+                      "kind": "component",
+                      "rect": {
+                        "x": 41,
+                        "y": 644,
+                        "w": 17,
+                        "h": 17
+                      },
+                      "styles": {}
+                    },
+                    {
+                      "id": "n24",
+                      "name": "Muallif bilan bog'lanish",
+                      "component": "MarketProduct",
+                      "componentPath": [
+                        "RouterProvider2",
+                        "DataRoutes2",
+                        "RenderErrorBoundary",
+                        "MarketProduct"
+                      ],
+                      "sourceFile": "src/app/routes/routes.tsx:113",
+                      "tag": "span",
+                      "kind": "text",
+                      "text": "Muallif bilan bog'lanish",
+                      "rect": {
+                        "x": 64,
+                        "y": 645,
+                        "w": 145,
+                        "h": 16
+                      },
+                      "styles": {
+                        "fontFamily": "Inter",
+                        "fontSize": "13px",
+                        "fontWeight": "600",
+                        "lineHeight": "16px",
+                        "color": "#132f61"
+                      }
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "n31",
+              "name": "div",
+              "component": "MarketProduct",
+              "componentPath": [
+                "RouterProvider2",
+                "DataRoutes2",
+                "RenderErrorBoundary",
+                "MarketProduct"
+              ],
+              "sourceFile": "src/app/routes/routes.tsx:113",
+              "tag": "div",
+              "kind": "section",
+              "classes": "market-product__dock rd-dock",
+              "rect": {
+                "x": 10,
+                "y": 772,
+                "w": 370,
+                "h": 64
+              },
+              "styles": {
+                "background": "#ffffff6b",
+                "borderRadius": "26px",
+                "padding": "8px",
+                "gap": "8px"
+              },
+              "children": [
+                {
+                  "id": "n27",
+                  "name": "RollingNumber",
+                  "component": "RollingNumber",
+                  "componentPath": [
+                    "DataRoutes2",
+                    "RenderErrorBoundary",
+                    "MarketProduct",
+                    "RollingNumber"
+                  ],
+                  "sourceFile": "src/pages/market-product/ui/MarketProduct.tsx:536",
+                  "tag": "span",
+                  "kind": "component",
+                  "text": "0",
+                  "classes": "rd-number",
+                  "rect": {
+                    "x": 26,
+                    "y": 786,
+                    "w": 10,
+                    "h": 20
+                  },
+                  "styles": {
+                    "fontFamily": "Inter",
+                    "fontSize": "16px",
+                    "fontWeight": "600",
+                    "lineHeight": "19px",
+                    "color": "#132f61"
+                  }
+                },
+                {
+                  "id": "n28",
+                  "name": "UZS",
+                  "component": "MarketProduct",
+                  "componentPath": [
+                    "RouterProvider2",
+                    "DataRoutes2",
+                    "RenderErrorBoundary",
+                    "MarketProduct"
+                  ],
+                  "sourceFile": "src/app/routes/routes.tsx:113",
+                  "tag": "span",
+                  "kind": "text",
+                  "text": "UZS",
+                  "classes": "market-product__dock-price-currency",
+                  "rect": {
+                    "x": 26,
+                    "y": 808,
+                    "w": 80,
+                    "h": 13
+                  },
+                  "styles": {
+                    "fontFamily": "Inter",
+                    "fontSize": "11px",
+                    "fontWeight": "500",
+                    "lineHeight": "13px",
+                    "color": "#132f61b8"
+                  }
+                },
+                {
+                  "id": "n30",
+                  "name": "Button · Savatga qo'shish",
+                  "component": "MarketProduct",
+                  "componentPath": [
+                    "RouterProvider2",
+                    "DataRoutes2",
+                    "RenderErrorBoundary",
+                    "MarketProduct"
+                  ],
+                  "sourceFile": "src/app/routes/routes.tsx:113",
+                  "tag": "button",
+                  "kind": "button",
+                  "text": "Savatga qo'shish",
+                  "classes": "market-product__dock-cta rd-cta rd-sheen rd-press",
+                  "rect": {
+                    "x": 114,
+                    "y": 780,
+                    "w": 258,
+                    "h": 48
+                  },
+                  "styles": {
+                    "fontFamily": "Inter",
+                    "fontSize": "15px",
+                    "fontWeight": "600",
+                    "lineHeight": "15px",
+                    "color": "#ffffff",
+                    "borderRadius": "18px",
+                    "padding": "0px 16px",
+                    "gap": "6px"
+                  },
+                  "children": [
+                    {
+                      "id": "n29",
+                      "name": "Line",
+                      "component": "Line",
+                      "componentPath": [
+                        "RenderErrorBoundary",
+                        "MarketProduct",
+                        "BagIcon",
+                        "Line"
+                      ],
+                      "sourceFile": "src/shared/ui/icons/index.tsx:43",
+                      "tag": "svg",
+                      "kind": "component",
+                      "rect": {
+                        "x": 171,
+                        "y": 795,
+                        "w": 18,
+                        "h": 18
+                      },
+                      "styles": {}
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

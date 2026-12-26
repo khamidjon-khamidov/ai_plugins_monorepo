@@ -1,0 +1,3525 @@
+{
+  "version": 1,
+  "screenId": "a-combo-edit",
+  "width": 390,
+  "height": 2031,
+  "capturedAt": "2026-12-24 20:12",
+  "nodeCount": 125,
+  "nodes": [
+    {
+      "id": "n125",
+      "name": "RenderErrorBoundary",
+      "component": "RenderErrorBoundary",
+      "componentPath": [
+        "DataRoutes",
+        "RenderErrorBoundary"
+      ],
+      "sourceFile": "src/app/App.tsx:8",
+      "tag": "div",
+      "kind": "component",
+      "classes": "min-h-screen",
+      "rect": {
+        "x": 0,
+        "y": 0,
+        "w": 390,
+        "h": 2031
+      },
+      "styles": {},
+      "children": [
+        {
+          "id": "n121",
+          "name": "ComboEdit",
+          "component": "ComboEdit",
+          "componentPath": [
+            "DataRoutes",
+            "RenderErrorBoundary",
+            "ComboEdit"
+          ],
+          "sourceFile": "src/shared/layouts/base-layout/BaseLayout.tsx:65",
+          "tag": "div",
+          "kind": "component",
+          "classes": "rd-container flex flex-col gap-5",
+          "rect": {
+            "x": 0,
+            "y": 0,
+            "w": 390,
+            "h": 2031
+          },
+          "styles": {
+            "padding": "16px 16px 96px 16px",
+            "gap": "20px"
+          },
+          "children": [
+            {
+              "id": "n3",
+              "name": "Header",
+              "component": "ComboEdit",
+              "componentPath": [
+                "DataRoutes",
+                "RenderErrorBoundary",
+                "ComboEdit"
+              ],
+              "sourceFile": "src/shared/layouts/base-layout/BaseLayout.tsx:65",
+              "tag": "header",
+              "kind": "section",
+              "classes": "rd-reveal flex flex-col gap-0.5 text-center",
+              "rect": {
+                "x": 16,
+                "y": 16,
+                "w": 358,
+                "h": 46
+              },
+              "styles": {
+                "gap": "2px"
+              },
+              "children": [
+                {
+                  "id": "n1",
+                  "name": "Zr",
+                  "component": "Zr",
+                  "componentPath": [
+                    "DataRoutes",
+                    "RenderErrorBoundary",
+                    "ComboEdit",
+                    "Zr"
+                  ],
+                  "sourceFile": "src/pages/combo/combo-edit/ui/ComboEdit.tsx:295",
+                  "tag": "h3",
+                  "kind": "component",
+                  "text": "Kombo",
+                  "classes": "tgui-c3e2e598bd70eee6 tgui-080a44e6ac3f4d27 tgui-809f1f8a3f64154d tgui-72c2a480384c4fb1",
+                  "rect": {
+                    "x": 16,
+                    "y": 16,
+                    "w": 358,
+                    "h": 28
+                  },
+                  "styles": {
+                    "fontFamily": "system-ui",
+                    "fontSize": "24px",
+                    "fontWeight": "600",
+                    "lineHeight": "28px",
+                    "color": "#132f61"
+                  }
+                },
+                {
+                  "id": "n2",
+                  "name": "Bir nechta mahsulot — birga arzonroq",
+                  "component": "ComboEdit",
+                  "componentPath": [
+                    "DataRoutes",
+                    "RenderErrorBoundary",
+                    "ComboEdit"
+                  ],
+                  "sourceFile": "src/shared/layouts/base-layout/BaseLayout.tsx:65",
+                  "tag": "span",
+                  "kind": "text",
+                  "text": "Bir nechta mahsulot — birga arzonroq",
+                  "classes": "tgui-c3e2e598bd70eee6 tgui-080a44e6ac3f4d27 tgui-5b8bdfbd2af10f59 tgui-2916d621b0ea5857 block text-text-secondary",
+                  "rect": {
+                    "x": 16,
+                    "y": 46,
+                    "w": 358,
+                    "h": 16
+                  },
+                  "styles": {
+                    "fontFamily": "system-ui",
+                    "fontSize": "13px",
+                    "fontWeight": "400",
+                    "lineHeight": "16px",
+                    "color": "#4e5f7e"
+                  }
+                }
+              ]
+            },
+            {
+              "id": "n10",
+              "name": "SettingsSection",
+              "component": "SettingsSection",
+              "componentPath": [
+                "DataRoutes",
+                "RenderErrorBoundary",
+                "ComboEdit",
+                "SettingsSection"
+              ],
+              "sourceFile": "src/pages/combo/combo-edit/ui/ComboEdit.tsx:345",
+              "tag": "section",
+              "kind": "component",
+              "classes": "rd-reveal flex flex-col gap-2",
+              "rect": {
+                "x": 16,
+                "y": 82,
+                "w": 358,
+                "h": 132
+              },
+              "styles": {
+                "gap": "8px"
+              },
+              "children": [
+                {
+                  "id": "n4",
+                  "name": "Nomi",
+                  "component": "SettingsSection",
+                  "componentPath": [
+                    "DataRoutes",
+                    "RenderErrorBoundary",
+                    "ComboEdit",
+                    "SettingsSection"
+                  ],
+                  "sourceFile": "src/pages/combo/combo-edit/ui/ComboEdit.tsx:345",
+                  "tag": "span",
+                  "kind": "text",
+                  "text": "Nomi",
+                  "classes": "tgui-c3e2e598bd70eee6 tgui-080a44e6ac3f4d27 tgui-809f1f8a3f64154d tgui-c602097b30e4ede9 tgui-2916d621b0ea5857 text-text-secondary px-1 block",
+                  "rect": {
+                    "x": 16,
+                    "y": 82,
+                    "w": 358,
+                    "h": 16
+                  },
+                  "styles": {
+                    "fontFamily": "system-ui",
+                    "fontSize": "13px",
+                    "fontWeight": "600",
+                    "lineHeight": "16px",
+                    "color": "#4e5f7e",
+                    "padding": "0px 4px"
+                  }
+                },
+                {
+                  "id": "n9",
+                  "name": "div",
+                  "component": "SettingsSection",
+                  "componentPath": [
+                    "DataRoutes",
+                    "RenderErrorBoundary",
+                    "ComboEdit",
+                    "SettingsSection"
+                  ],
+                  "sourceFile": "src/pages/combo/combo-edit/ui/ComboEdit.tsx:345",
+                  "tag": "div",
+                  "kind": "section",
+                  "classes": "flex flex-col gap-4 rounded-2xl border border-border bg-surface p-4",
+                  "rect": {
+                    "x": 16,
+                    "y": 106,
+                    "w": 358,
+                    "h": 108
+                  },
+                  "styles": {
+                    "background": "#ffffff",
+                    "borderRadius": "16px",
+                    "padding": "16px",
+                    "gap": "16px",
+                    "border": "1px solid #132f6117"
+                  },
+                  "children": [
+                    {
+                      "id": "n8",
+                      "name": "SettingsField",
+                      "component": "SettingsField",
+                      "componentPath": [
+                        "RenderErrorBoundary",
+                        "ComboEdit",
+                        "SettingsSection",
+                        "SettingsField"
+                      ],
+                      "sourceFile": "src/pages/combo/combo-edit/ui/ComboEdit.tsx:349",
+                      "tag": "div",
+                      "kind": "component",
+                      "classes": "flex flex-col gap-1.5",
+                      "rect": {
+                        "x": 33,
+                        "y": 123,
+                        "w": 324,
+                        "h": 74
+                      },
+                      "styles": {
+                        "gap": "6px"
+                      },
+                      "children": [
+                        {
+                          "id": "n5",
+                          "name": "Kombo nomi",
+                          "component": "SettingsField",
+                          "componentPath": [
+                            "RenderErrorBoundary",
+                            "ComboEdit",
+                            "SettingsSection",
+                            "SettingsField"
+                          ],
+                          "sourceFile": "src/pages/combo/combo-edit/ui/ComboEdit.tsx:349",
+                          "tag": "span",
+                          "kind": "text",
+                          "text": "Kombo nomi",
+                          "classes": "text-sm font-medium text-text",
+                          "rect": {
+                            "x": 33,
+                            "y": 123,
+                            "w": 84,
+                            "h": 20
+                          },
+                          "styles": {
+                            "fontFamily": "Inter",
+                            "fontSize": "14px",
+                            "fontWeight": "500",
+                            "lineHeight": "20px",
+                            "color": "#132f61"
+                          }
+                        },
+                        {
+                          "id": "n7",
+                          "name": "label",
+                          "component": "SettingsField",
+                          "componentPath": [
+                            "RenderErrorBoundary",
+                            "ComboEdit",
+                            "SettingsSection",
+                            "SettingsField"
+                          ],
+                          "sourceFile": "src/pages/combo/combo-edit/ui/ComboEdit.tsx:349",
+                          "tag": "label",
+                          "kind": "section",
+                          "classes": "tgui-0f5050defacbf813 tgui-d9de1f32aee12a15 tgui-9b2ad13855aef059 rounded-xl border transition-colors duration-150 border-border",
+                          "rect": {
+                            "x": 33,
+                            "y": 149,
+                            "w": 324,
+                            "h": 48
+                          },
+                          "styles": {
+                            "background": "#f8f4ee",
+                            "borderRadius": "12px",
+                            "padding": "12px 16px",
+                            "gap": "12px",
+                            "border": "1px solid #132f6117"
+                          },
+                          "children": [
+                            {
+                              "id": "n6",
+                              "name": "input",
+                              "component": "SettingsField",
+                              "componentPath": [
+                                "RenderErrorBoundary",
+                                "ComboEdit",
+                                "SettingsSection",
+                                "SettingsField"
+                              ],
+                              "sourceFile": "src/pages/combo/combo-edit/ui/ComboEdit.tsx:349",
+                              "tag": "input",
+                              "kind": "input",
+                              "classes": "tgui-c3e2e598bd70eee6 tgui-080a44e6ac3f4d27 tgui-5b8bdfbd2af10f59 tgui-65c206f0fd891b6b tgui-c4863cd4c893a047",
+                              "rect": {
+                                "x": 50,
+                                "y": 162,
+                                "w": 290,
+                                "h": 22
+                              },
+                              "styles": {}
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "n82",
+              "name": "SettingsSection",
+              "component": "SettingsSection",
+              "componentPath": [
+                "DataRoutes",
+                "RenderErrorBoundary",
+                "ComboEdit",
+                "SettingsSection"
+              ],
+              "sourceFile": "src/pages/combo/combo-edit/ui/ComboEdit.tsx:365",
+              "tag": "section",
+              "kind": "component",
+              "classes": "rd-reveal flex flex-col gap-2",
+              "rect": {
+                "x": 16,
+                "y": 234,
+                "w": 358,
+                "h": 848
+              },
+              "styles": {
+                "gap": "8px"
+              },
+              "children": [
+                {
+                  "id": "n11",
+                  "name": "Mahsulotlar · 2 ta",
+                  "component": "SettingsSection",
+                  "componentPath": [
+                    "DataRoutes",
+                    "RenderErrorBoundary",
+                    "ComboEdit",
+                    "SettingsSection"
+                  ],
+                  "sourceFile": "src/pages/combo/combo-edit/ui/ComboEdit.tsx:365",
+                  "tag": "span",
+                  "kind": "text",
+                  "text": "Mahsulotlar · 2 ta",
+                  "classes": "tgui-c3e2e598bd70eee6 tgui-080a44e6ac3f4d27 tgui-809f1f8a3f64154d tgui-c602097b30e4ede9 tgui-2916d621b0ea5857 text-text-secondary px-1 block",
+                  "rect": {
+                    "x": 16,
+                    "y": 234,
+                    "w": 358,
+                    "h": 16
+                  },
+                  "styles": {
+                    "fontFamily": "system-ui",
+                    "fontSize": "13px",
+                    "fontWeight": "600",
+                    "lineHeight": "16px",
+                    "color": "#4e5f7e",
+                    "padding": "0px 4px"
+                  }
+                },
+                {
+                  "id": "n80",
+                  "name": "div",
+                  "component": "SettingsSection",
+                  "componentPath": [
+                    "DataRoutes",
+                    "RenderErrorBoundary",
+                    "ComboEdit",
+                    "SettingsSection"
+                  ],
+                  "sourceFile": "src/pages/combo/combo-edit/ui/ComboEdit.tsx:365",
+                  "tag": "div",
+                  "kind": "section",
+                  "classes": "flex flex-col gap-4 rounded-2xl border border-border bg-surface p-4",
+                  "rect": {
+                    "x": 16,
+                    "y": 258,
+                    "w": 358,
+                    "h": 768
+                  },
+                  "styles": {
+                    "background": "#ffffff",
+                    "borderRadius": "16px",
+                    "padding": "16px",
+                    "gap": "16px",
+                    "border": "1px solid #132f6117"
+                  },
+                  "children": [
+                    {
+                      "id": "n12",
+                      "name": "Search",
+                      "component": "Search",
+                      "componentPath": [
+                        "RenderErrorBoundary",
+                        "ComboEdit",
+                        "SettingsSection",
+                        "Search"
+                      ],
+                      "sourceFile": "src/pages/combo/combo-edit/ui/ComboEdit.tsx:373",
+                      "tag": "svg",
+                      "kind": "component",
+                      "rect": {
+                        "x": 46,
+                        "y": 289,
+                        "w": 16,
+                        "h": 16
+                      },
+                      "styles": {}
+                    },
+                    {
+                      "id": "n13",
+                      "name": "input",
+                      "component": "SettingsSection",
+                      "componentPath": [
+                        "DataRoutes",
+                        "RenderErrorBoundary",
+                        "ComboEdit",
+                        "SettingsSection"
+                      ],
+                      "sourceFile": "src/pages/combo/combo-edit/ui/ComboEdit.tsx:365",
+                      "tag": "input",
+                      "kind": "input",
+                      "classes": "min-w-0 flex-1 bg-transparent text-base outline-none placeholder:text-text-secondary",
+                      "rect": {
+                        "x": 70,
+                        "y": 285,
+                        "w": 274,
+                        "h": 24
+                      },
+                      "styles": {}
+                    },
+                    {
+                      "id": "n22",
+                      "name": "ProductRow",
+                      "component": "ProductRow",
+                      "componentPath": [
+                        "RenderErrorBoundary",
+                        "ComboEdit",
+                        "SettingsSection",
+                        "ProductRow"
+                      ],
+                      "sourceFile": "src/pages/combo/combo-edit/ui/ComboEdit.tsx:391",
+                      "tag": "li",
+                      "kind": "component",
+                      "classes": "flex items-center gap-3 rounded-xl border p-2 select-none touch-manipulation",
+                      "rect": {
+                        "x": 29,
+                        "y": 335,
+                        "w": 332,
+                        "h": 62
+                      },
+                      "styles": {
+                        "background": "#ee51281f",
+                        "borderRadius": "24px",
+                        "padding": "8px",
+                        "gap": "12px",
+                        "border": "1px solid #ee5128"
+                      },
+                      "children": [
+                        {
+                          "id": "n14",
+                          "name": "img",
+                          "component": "ProductRow",
+                          "componentPath": [
+                            "RenderErrorBoundary",
+                            "ComboEdit",
+                            "SettingsSection",
+                            "ProductRow"
+                          ],
+                          "sourceFile": "src/pages/combo/combo-edit/ui/ComboEdit.tsx:391",
+                          "tag": "img",
+                          "kind": "image",
+                          "classes": "size-11 shrink-0 rounded-lg object-cover",
+                          "rect": {
+                            "x": 38,
+                            "y": 344,
+                            "w": 44,
+                            "h": 44
+                          },
+                          "styles": {
+                            "borderRadius": "20px"
+                          }
+                        },
+                        {
+                          "id": "n15",
+                          "name": "30 kunlik o'qish odati kursi",
+                          "component": "ProductRow",
+                          "componentPath": [
+                            "RenderErrorBoundary",
+                            "ComboEdit",
+                            "SettingsSection",
+                            "ProductRow"
+                          ],
+                          "sourceFile": "src/pages/combo/combo-edit/ui/ComboEdit.tsx:391",
+                          "tag": "p",
+                          "kind": "text",
+                          "text": "30 kunlik o'qish odati kursi",
+                          "classes": "truncate text-sm font-medium text-text",
+                          "rect": {
+                            "x": 94,
+                            "y": 348,
+                            "w": 142,
+                            "h": 20
+                          },
+                          "styles": {
+                            "fontFamily": "Inter",
+                            "fontSize": "14px",
+                            "fontWeight": "500",
+                            "lineHeight": "20px",
+                            "color": "#132f61"
+                          }
+                        },
+                        {
+                          "id": "n16",
+                          "name": "130 ming so'm",
+                          "component": "ProductRow",
+                          "componentPath": [
+                            "RenderErrorBoundary",
+                            "ComboEdit",
+                            "SettingsSection",
+                            "ProductRow"
+                          ],
+                          "sourceFile": "src/pages/combo/combo-edit/ui/ComboEdit.tsx:391",
+                          "tag": "p",
+                          "kind": "text",
+                          "text": "130 ming so'm",
+                          "classes": "text-xs tabular-nums text-text-secondary",
+                          "rect": {
+                            "x": 94,
+                            "y": 368,
+                            "w": 142,
+                            "h": 16
+                          },
+                          "styles": {
+                            "fontFamily": "Inter",
+                            "fontSize": "12px",
+                            "fontWeight": "400",
+                            "lineHeight": "16px",
+                            "color": "#4e5f7e"
+                          }
+                        },
+                        {
+                          "id": "n18",
+                          "name": "StepButton",
+                          "component": "StepButton",
+                          "componentPath": [
+                            "ComboEdit",
+                            "SettingsSection",
+                            "ProductRow",
+                            "StepButton"
+                          ],
+                          "sourceFile": "src/pages/combo/combo-edit/ui/ComboEdit.tsx:630",
+                          "tag": "button",
+                          "kind": "button",
+                          "classes": "flex size-9 items-center justify-center rounded-full border border-border bg-surface",
+                          "rect": {
+                            "x": 248,
+                            "y": 348,
+                            "w": 36,
+                            "h": 36
+                          },
+                          "styles": {
+                            "fontFamily": "Inter",
+                            "fontSize": "16px",
+                            "fontWeight": "400",
+                            "lineHeight": "24px",
+                            "color": "#132f61",
+                            "background": "#ffffff",
+                            "borderRadius": "33554400px",
+                            "border": "1px solid #132f6117"
+                          },
+                          "children": [
+                            {
+                              "id": "n17",
+                              "name": "Minus",
+                              "component": "Minus",
+                              "componentPath": [
+                                "SettingsSection",
+                                "ProductRow",
+                                "StepButton",
+                                "Minus"
+                              ],
+                              "sourceFile": "src/pages/combo/combo-edit/ui/ComboEdit.tsx:634",
+                              "tag": "svg",
+                              "kind": "component",
+                              "rect": {
+                                "x": 258,
+                                "y": 358,
+                                "w": 16,
+                                "h": 16
+                              },
+                              "styles": {}
+                            }
+                          ]
+                        },
+                        {
+                          "id": "n19",
+                          "name": "1",
+                          "component": "ProductRow",
+                          "componentPath": [
+                            "RenderErrorBoundary",
+                            "ComboEdit",
+                            "SettingsSection",
+                            "ProductRow"
+                          ],
+                          "sourceFile": "src/pages/combo/combo-edit/ui/ComboEdit.tsx:391",
+                          "tag": "span",
+                          "kind": "text",
+                          "text": "1",
+                          "classes": "w-6 text-center text-sm font-semibold tabular-nums",
+                          "rect": {
+                            "x": 288,
+                            "y": 356,
+                            "w": 24,
+                            "h": 20
+                          },
+                          "styles": {
+                            "fontFamily": "Inter",
+                            "fontSize": "14px",
+                            "fontWeight": "600",
+                            "lineHeight": "20px",
+                            "color": "#132f61"
+                          }
+                        },
+                        {
+                          "id": "n21",
+                          "name": "StepButton",
+                          "component": "StepButton",
+                          "componentPath": [
+                            "ComboEdit",
+                            "SettingsSection",
+                            "ProductRow",
+                            "StepButton"
+                          ],
+                          "sourceFile": "src/pages/combo/combo-edit/ui/ComboEdit.tsx:637",
+                          "tag": "button",
+                          "kind": "button",
+                          "classes": "flex size-9 items-center justify-center rounded-full border border-border bg-surface",
+                          "rect": {
+                            "x": 316,
+                            "y": 348,
+                            "w": 36,
+                            "h": 36
+                          },
+                          "styles": {
+                            "fontFamily": "Inter",
+                            "fontSize": "16px",
+                            "fontWeight": "400",
+                            "lineHeight": "24px",
+                            "color": "#132f61",
+                            "background": "#ffffff",
+                            "borderRadius": "33554400px",
+                            "border": "1px solid #132f6117"
+                          },
+                          "children": [
+                            {
+                              "id": "n20",
+                              "name": "Plus",
+                              "component": "Plus",
+                              "componentPath": [
+                                "SettingsSection",
+                                "ProductRow",
+                                "StepButton",
+                                "Plus"
+                              ],
+                              "sourceFile": "src/pages/combo/combo-edit/ui/ComboEdit.tsx:642",
+                              "tag": "svg",
+                              "kind": "component",
+                              "rect": {
+                                "x": 326,
+                                "y": 358,
+                                "w": 16,
+                                "h": 16
+                              },
+                              "styles": {}
+                            }
+                          ]
+                        }
+                      ]
+                    },
+                    {
+                      "id": "n31",
+                      "name": "ProductRow",
+                      "component": "ProductRow",
+                      "componentPath": [
+                        "RenderErrorBoundary",
+                        "ComboEdit",
+                        "SettingsSection",
+                        "ProductRow"
+                      ],
+                      "sourceFile": "src/pages/combo/combo-edit/ui/ComboEdit.tsx:391",
+                      "tag": "li",
+                      "kind": "component",
+                      "classes": "flex items-center gap-3 rounded-xl border p-2 select-none touch-manipulation",
+                      "rect": {
+                        "x": 29,
+                        "y": 403,
+                        "w": 332,
+                        "h": 62
+                      },
+                      "styles": {
+                        "background": "#ee51281f",
+                        "borderRadius": "24px",
+                        "padding": "8px",
+                        "gap": "12px",
+                        "border": "1px solid #ee5128"
+                      },
+                      "children": [
+                        {
+                          "id": "n23",
+                          "name": "img",
+                          "component": "ProductRow",
+                          "componentPath": [
+                            "RenderErrorBoundary",
+                            "ComboEdit",
+                            "SettingsSection",
+                            "ProductRow"
+                          ],
+                          "sourceFile": "src/pages/combo/combo-edit/ui/ComboEdit.tsx:391",
+                          "tag": "img",
+                          "kind": "image",
+                          "classes": "size-11 shrink-0 rounded-lg object-cover",
+                          "rect": {
+                            "x": 38,
+                            "y": 412,
+                            "w": 44,
+                            "h": 44
+                          },
+                          "styles": {
+                            "borderRadius": "20px"
+                          }
+                        },
+                        {
+                          "id": "n24",
+                          "name": "Farzand bilan sog'lom muloqot kursi",
+                          "component": "ProductRow",
+                          "componentPath": [
+                            "RenderErrorBoundary",
+                            "ComboEdit",
+                            "SettingsSection",
+                            "ProductRow"
+                          ],
+                          "sourceFile": "src/pages/combo/combo-edit/ui/ComboEdit.tsx:391",
+                          "tag": "p",
+                          "kind": "text",
+                          "text": "Farzand bilan sog'lom muloqot kursi",
+                          "classes": "truncate text-sm font-medium text-text",
+                          "rect": {
+                            "x": 94,
+                            "y": 416,
+                            "w": 142,
+                            "h": 20
+                          },
+                          "styles": {
+                            "fontFamily": "Inter",
+                            "fontSize": "14px",
+                            "fontWeight": "500",
+                            "lineHeight": "20px",
+                            "color": "#132f61"
+                          }
+                        },
+                        {
+                          "id": "n25",
+                          "name": "165 ming so'm",
+                          "component": "ProductRow",
+                          "componentPath": [
+                            "RenderErrorBoundary",
+                            "ComboEdit",
+                            "SettingsSection",
+                            "ProductRow"
+                          ],
+                          "sourceFile": "src/pages/combo/combo-edit/ui/ComboEdit.tsx:391",
+                          "tag": "p",
+                          "kind": "text",
+                          "text": "165 ming so'm",
+                          "classes": "text-xs tabular-nums text-text-secondary",
+                          "rect": {
+                            "x": 94,
+                            "y": 436,
+                            "w": 142,
+                            "h": 16
+                          },
+                          "styles": {
+                            "fontFamily": "Inter",
+                            "fontSize": "12px",
+                            "fontWeight": "400",
+                            "lineHeight": "16px",
+                            "color": "#4e5f7e"
+                          }
+                        },
+                        {
+                          "id": "n27",
+                          "name": "StepButton",
+                          "component": "StepButton",
+                          "componentPath": [
+                            "ComboEdit",
+                            "SettingsSection",
+                            "ProductRow",
+                            "StepButton"
+                          ],
+                          "sourceFile": "src/pages/combo/combo-edit/ui/ComboEdit.tsx:630",
+                          "tag": "button",
+                          "kind": "button",
+                          "classes": "flex size-9 items-center justify-center rounded-full border border-border bg-surface",
+                          "rect": {
+                            "x": 248,
+                            "y": 416,
+                            "w": 36,
+                            "h": 36
+                          },
+                          "styles": {
+                            "fontFamily": "Inter",
+                            "fontSize": "16px",
+                            "fontWeight": "400",
+                            "lineHeight": "24px",
+                            "color": "#132f61",
+                            "background": "#ffffff",
+                            "borderRadius": "33554400px",
+                            "border": "1px solid #132f6117"
+                          },
+                          "children": [
+                            {
+                              "id": "n26",
+                              "name": "Minus",
+                              "component": "Minus",
+                              "componentPath": [
+                                "SettingsSection",
+                                "ProductRow",
+                                "StepButton",
+                                "Minus"
+                              ],
+                              "sourceFile": "src/pages/combo/combo-edit/ui/ComboEdit.tsx:634",
+                              "tag": "svg",
+                              "kind": "component",
+                              "rect": {
+                                "x": 258,
+                                "y": 426,
+                                "w": 16,
+                                "h": 16
+                              },
+                              "styles": {}
+                            }
+                          ]
+                        },
+                        {
+                          "id": "n28",
+                          "name": "1",
+                          "component": "ProductRow",
+                          "componentPath": [
+                            "RenderErrorBoundary",
+                            "ComboEdit",
+                            "SettingsSection",
+                            "ProductRow"
+                          ],
+                          "sourceFile": "src/pages/combo/combo-edit/ui/ComboEdit.tsx:391",
+                          "tag": "span",
+                          "kind": "text",
+                          "text": "1",
+                          "classes": "w-6 text-center text-sm font-semibold tabular-nums",
+                          "rect": {
+                            "x": 288,
+                            "y": 424,
+                            "w": 24,
+                            "h": 20
+                          },
+                          "styles": {
+                            "fontFamily": "Inter",
+                            "fontSize": "14px",
+                            "fontWeight": "600",
+                            "lineHeight": "20px",
+                            "color": "#132f61"
+                          }
+                        },
+                        {
+                          "id": "n30",
+                          "name": "StepButton",
+                          "component": "StepButton",
+                          "componentPath": [
+                            "ComboEdit",
+                            "SettingsSection",
+                            "ProductRow",
+                            "StepButton"
+                          ],
+                          "sourceFile": "src/pages/combo/combo-edit/ui/ComboEdit.tsx:637",
+                          "tag": "button",
+                          "kind": "button",
+                          "classes": "flex size-9 items-center justify-center rounded-full border border-border bg-surface",
+                          "rect": {
+                            "x": 316,
+                            "y": 416,
+                            "w": 36,
+                            "h": 36
+                          },
+                          "styles": {
+                            "fontFamily": "Inter",
+                            "fontSize": "16px",
+                            "fontWeight": "400",
+                            "lineHeight": "24px",
+                            "color": "#132f61",
+                            "background": "#ffffff",
+                            "borderRadius": "33554400px",
+                            "border": "1px solid #132f6117"
+                          },
+                          "children": [
+                            {
+                              "id": "n29",
+                              "name": "Plus",
+                              "component": "Plus",
+                              "componentPath": [
+                                "SettingsSection",
+                                "ProductRow",
+                                "StepButton",
+                                "Plus"
+                              ],
+                              "sourceFile": "src/pages/combo/combo-edit/ui/ComboEdit.tsx:642",
+                              "tag": "svg",
+                              "kind": "component",
+                              "rect": {
+                                "x": 326,
+                                "y": 426,
+                                "w": 16,
+                                "h": 16
+                              },
+                              "styles": {}
+                            }
+                          ]
+                        }
+                      ]
+                    },
+                    {
+                      "id": "n37",
+                      "name": "ProductRow",
+                      "component": "ProductRow",
+                      "componentPath": [
+                        "RenderErrorBoundary",
+                        "ComboEdit",
+                        "SettingsSection",
+                        "ProductRow"
+                      ],
+                      "sourceFile": "src/pages/combo/combo-edit/ui/ComboEdit.tsx:391",
+                      "tag": "li",
+                      "kind": "component",
+                      "classes": "flex items-center gap-3 rounded-xl border p-2 select-none touch-manipulation",
+                      "rect": {
+                        "x": 29,
+                        "y": 471,
+                        "w": 332,
+                        "h": 62
+                      },
+                      "styles": {
+                        "borderRadius": "24px",
+                        "padding": "8px",
+                        "gap": "12px"
+                      },
+                      "children": [
+                        {
+                          "id": "n32",
+                          "name": "img",
+                          "component": "ProductRow",
+                          "componentPath": [
+                            "RenderErrorBoundary",
+                            "ComboEdit",
+                            "SettingsSection",
+                            "ProductRow"
+                          ],
+                          "sourceFile": "src/pages/combo/combo-edit/ui/ComboEdit.tsx:391",
+                          "tag": "img",
+                          "kind": "image",
+                          "classes": "size-11 shrink-0 rounded-lg object-cover",
+                          "rect": {
+                            "x": 38,
+                            "y": 480,
+                            "w": 44,
+                            "h": 44
+                          },
+                          "styles": {
+                            "borderRadius": "20px"
+                          }
+                        },
+                        {
+                          "id": "n33",
+                          "name": "Boshlang'ich ingliz tili mashq daftari",
+                          "component": "ProductRow",
+                          "componentPath": [
+                            "RenderErrorBoundary",
+                            "ComboEdit",
+                            "SettingsSection",
+                            "ProductRow"
+                          ],
+                          "sourceFile": "src/pages/combo/combo-edit/ui/ComboEdit.tsx:391",
+                          "tag": "p",
+                          "kind": "text",
+                          "text": "Boshlang'ich ingliz tili mashq daftari",
+                          "classes": "truncate text-sm font-medium text-text",
+                          "rect": {
+                            "x": 94,
+                            "y": 484,
+                            "w": 210,
+                            "h": 20
+                          },
+                          "styles": {
+                            "fontFamily": "Inter",
+                            "fontSize": "14px",
+                            "fontWeight": "500",
+                            "lineHeight": "20px",
+                            "color": "#132f61"
+                          }
+                        },
+                        {
+                          "id": "n34",
+                          "name": "65 ming so'm",
+                          "component": "ProductRow",
+                          "componentPath": [
+                            "RenderErrorBoundary",
+                            "ComboEdit",
+                            "SettingsSection",
+                            "ProductRow"
+                          ],
+                          "sourceFile": "src/pages/combo/combo-edit/ui/ComboEdit.tsx:391",
+                          "tag": "p",
+                          "kind": "text",
+                          "text": "65 ming so'm",
+                          "classes": "text-xs tabular-nums text-text-secondary",
+                          "rect": {
+                            "x": 94,
+                            "y": 504,
+                            "w": 210,
+                            "h": 16
+                          },
+                          "styles": {
+                            "fontFamily": "Inter",
+                            "fontSize": "12px",
+                            "fontWeight": "400",
+                            "lineHeight": "16px",
+                            "color": "#4e5f7e"
+                          }
+                        },
+                        {
+                          "id": "n36",
+                          "name": "StepButton",
+                          "component": "StepButton",
+                          "componentPath": [
+                            "ComboEdit",
+                            "SettingsSection",
+                            "ProductRow",
+                            "StepButton"
+                          ],
+                          "sourceFile": "src/pages/combo/combo-edit/ui/ComboEdit.tsx:646",
+                          "tag": "button",
+                          "kind": "button",
+                          "classes": "flex size-9 items-center justify-center rounded-full border border-border bg-surface",
+                          "rect": {
+                            "x": 316,
+                            "y": 484,
+                            "w": 36,
+                            "h": 36
+                          },
+                          "styles": {
+                            "fontFamily": "Inter",
+                            "fontSize": "16px",
+                            "fontWeight": "400",
+                            "lineHeight": "24px",
+                            "color": "#132f61",
+                            "background": "#ffffff",
+                            "borderRadius": "33554400px",
+                            "border": "1px solid #132f6117"
+                          },
+                          "children": [
+                            {
+                              "id": "n35",
+                              "name": "Plus",
+                              "component": "Plus",
+                              "componentPath": [
+                                "SettingsSection",
+                                "ProductRow",
+                                "StepButton",
+                                "Plus"
+                              ],
+                              "sourceFile": "src/pages/combo/combo-edit/ui/ComboEdit.tsx:650",
+                              "tag": "svg",
+                              "kind": "component",
+                              "rect": {
+                                "x": 326,
+                                "y": 494,
+                                "w": 16,
+                                "h": 16
+                              },
+                              "styles": {}
+                            }
+                          ]
+                        }
+                      ]
+                    },
+                    {
+                      "id": "n43",
+                      "name": "ProductRow",
+                      "component": "ProductRow",
+                      "componentPath": [
+                        "RenderErrorBoundary",
+                        "ComboEdit",
+                        "SettingsSection",
+                        "ProductRow"
+                      ],
+                      "sourceFile": "src/pages/combo/combo-edit/ui/ComboEdit.tsx:391",
+                      "tag": "li",
+                      "kind": "component",
+                      "classes": "flex items-center gap-3 rounded-xl border p-2 select-none touch-manipulation",
+                      "rect": {
+                        "x": 29,
+                        "y": 539,
+                        "w": 332,
+                        "h": 62
+                      },
+                      "styles": {
+                        "borderRadius": "24px",
+                        "padding": "8px",
+                        "gap": "12px"
+                      },
+                      "children": [
+                        {
+                          "id": "n38",
+                          "name": "img",
+                          "component": "ProductRow",
+                          "componentPath": [
+                            "RenderErrorBoundary",
+                            "ComboEdit",
+                            "SettingsSection",
+                            "ProductRow"
+                          ],
+                          "sourceFile": "src/pages/combo/combo-edit/ui/ComboEdit.tsx:391",
+                          "tag": "img",
+                          "kind": "image",
+                          "classes": "size-11 shrink-0 rounded-lg object-cover",
+                          "rect": {
+                            "x": 38,
+                            "y": 548,
+                            "w": 44,
+                            "h": 44
+                          },
+                          "styles": {
+                            "borderRadius": "20px"
+                          }
+                        },
+                        {
+                          "id": "n39",
+                          "name": "Montessori uy mashg'ulotlari (0-6 yosh)",
+                          "component": "ProductRow",
+                          "componentPath": [
+                            "RenderErrorBoundary",
+                            "ComboEdit",
+                            "SettingsSection",
+                            "ProductRow"
+                          ],
+                          "sourceFile": "src/pages/combo/combo-edit/ui/ComboEdit.tsx:391",
+                          "tag": "p",
+                          "kind": "text",
+                          "text": "Montessori uy mashg'ulotlari (0-6 yosh)",
+                          "classes": "truncate text-sm font-medium text-text",
+                          "rect": {
+                            "x": 94,
+                            "y": 552,
+                            "w": 210,
+                            "h": 20
+                          },
+                          "styles": {
+                            "fontFamily": "Inter",
+                            "fontSize": "14px",
+                            "fontWeight": "500",
+                            "lineHeight": "20px",
+                            "color": "#132f61"
+                          }
+                        },
+                        {
+                          "id": "n40",
+                          "name": "88 ming so'm",
+                          "component": "ProductRow",
+                          "componentPath": [
+                            "RenderErrorBoundary",
+                            "ComboEdit",
+                            "SettingsSection",
+                            "ProductRow"
+                          ],
+                          "sourceFile": "src/pages/combo/combo-edit/ui/ComboEdit.tsx:391",
+                          "tag": "p",
+                          "kind": "text",
+                          "text": "88 ming so'm",
+                          "classes": "text-xs tabular-nums text-text-secondary",
+                          "rect": {
+                            "x": 94,
+                            "y": 572,
+                            "w": 210,
+                            "h": 16
+                          },
+                          "styles": {
+                            "fontFamily": "Inter",
+                            "fontSize": "12px",
+                            "fontWeight": "400",
+                            "lineHeight": "16px",
+                            "color": "#4e5f7e"
+                          }
+                        },
+                        {
+                          "id": "n42",
+                          "name": "StepButton",
+                          "component": "StepButton",
+                          "componentPath": [
+                            "ComboEdit",
+                            "SettingsSection",
+                            "ProductRow",
+                            "StepButton"
+                          ],
+                          "sourceFile": "src/pages/combo/combo-edit/ui/ComboEdit.tsx:646",
+                          "tag": "button",
+                          "kind": "button",
+                          "classes": "flex size-9 items-center justify-center rounded-full border border-border bg-surface",
+                          "rect": {
+                            "x": 316,
+                            "y": 552,
+                            "w": 36,
+                            "h": 36
+                          },
+                          "styles": {
+                            "fontFamily": "Inter",
+                            "fontSize": "16px",
+                            "fontWeight": "400",
+                            "lineHeight": "24px",
+                            "color": "#132f61",
+                            "background": "#ffffff",
+                            "borderRadius": "33554400px",
+                            "border": "1px solid #132f6117"
+                          },
+                          "children": [
+                            {
+                              "id": "n41",
+                              "name": "Plus",
+                              "component": "Plus",
+                              "componentPath": [
+                                "SettingsSection",
+                                "ProductRow",
+                                "StepButton",
+                                "Plus"
+                              ],
+                              "sourceFile": "src/pages/combo/combo-edit/ui/ComboEdit.tsx:650",
+                              "tag": "svg",
+                              "kind": "component",
+                              "rect": {
+                                "x": 326,
+                                "y": 562,
+                                "w": 16,
+                                "h": 16
+                              },
+                              "styles": {}
+                            }
+                          ]
+                        }
+                      ]
+                    },
+                    {
+                      "id": "n49",
+                      "name": "ProductRow",
+                      "component": "ProductRow",
+                      "componentPath": [
+                        "RenderErrorBoundary",
+                        "ComboEdit",
+                        "SettingsSection",
+                        "ProductRow"
+                      ],
+                      "sourceFile": "src/pages/combo/combo-edit/ui/ComboEdit.tsx:391",
+                      "tag": "li",
+                      "kind": "component",
+                      "classes": "flex items-center gap-3 rounded-xl border p-2 select-none touch-manipulation",
+                      "rect": {
+                        "x": 29,
+                        "y": 607,
+                        "w": 332,
+                        "h": 62
+                      },
+                      "styles": {
+                        "borderRadius": "24px",
+                        "padding": "8px",
+                        "gap": "12px"
+                      },
+                      "children": [
+                        {
+                          "id": "n44",
+                          "name": "img",
+                          "component": "ProductRow",
+                          "componentPath": [
+                            "RenderErrorBoundary",
+                            "ComboEdit",
+                            "SettingsSection",
+                            "ProductRow"
+                          ],
+                          "sourceFile": "src/pages/combo/combo-edit/ui/ComboEdit.tsx:391",
+                          "tag": "img",
+                          "kind": "image",
+                          "classes": "size-11 shrink-0 rounded-lg object-cover",
+                          "rect": {
+                            "x": 38,
+                            "y": 616,
+                            "w": 44,
+                            "h": 44
+                          },
+                          "styles": {
+                            "borderRadius": "20px"
+                          }
+                        },
+                        {
+                          "id": "n45",
+                          "name": "Mantiqiy fikrlash o'yin kartalari (50 ta)",
+                          "component": "ProductRow",
+                          "componentPath": [
+                            "RenderErrorBoundary",
+                            "ComboEdit",
+                            "SettingsSection",
+                            "ProductRow"
+                          ],
+                          "sourceFile": "src/pages/combo/combo-edit/ui/ComboEdit.tsx:391",
+                          "tag": "p",
+                          "kind": "text",
+                          "text": "Mantiqiy fikrlash o'yin kartalari (50 ta)",
+                          "classes": "truncate text-sm font-medium text-text",
+                          "rect": {
+                            "x": 94,
+                            "y": 620,
+                            "w": 210,
+                            "h": 20
+                          },
+                          "styles": {
+                            "fontFamily": "Inter",
+                            "fontSize": "14px",
+                            "fontWeight": "500",
+                            "lineHeight": "20px",
+                            "color": "#132f61"
+                          }
+                        },
+                        {
+                          "id": "n46",
+                          "name": "115 ming so'm",
+                          "component": "ProductRow",
+                          "componentPath": [
+                            "RenderErrorBoundary",
+                            "ComboEdit",
+                            "SettingsSection",
+                            "ProductRow"
+                          ],
+                          "sourceFile": "src/pages/combo/combo-edit/ui/ComboEdit.tsx:391",
+                          "tag": "p",
+                          "kind": "text",
+                          "text": "115 ming so'm",
+                          "classes": "text-xs tabular-nums text-text-secondary",
+                          "rect": {
+                            "x": 94,
+                            "y": 640,
+                            "w": 210,
+                            "h": 16
+                          },
+                          "styles": {
+                            "fontFamily": "Inter",
+                            "fontSize": "12px",
+                            "fontWeight": "400",
+                            "lineHeight": "16px",
+                            "color": "#4e5f7e"
+                          }
+                        },
+                        {
+                          "id": "n48",
+                          "name": "StepButton",
+                          "component": "StepButton",
+                          "componentPath": [
+                            "ComboEdit",
+                            "SettingsSection",
+                            "ProductRow",
+                            "StepButton"
+                          ],
+                          "sourceFile": "src/pages/combo/combo-edit/ui/ComboEdit.tsx:646",
+                          "tag": "button",
+                          "kind": "button",
+                          "classes": "flex size-9 items-center justify-center rounded-full border border-border bg-surface",
+                          "rect": {
+                            "x": 316,
+                            "y": 620,
+                            "w": 36,
+                            "h": 36
+                          },
+                          "styles": {
+                            "fontFamily": "Inter",
+                            "fontSize": "16px",
+                            "fontWeight": "400",
+                            "lineHeight": "24px",
+                            "color": "#132f61",
+                            "background": "#ffffff",
+                            "borderRadius": "33554400px",
+                            "border": "1px solid #132f6117"
+                          },
+                          "children": [
+                            {
+                              "id": "n47",
+                              "name": "Plus",
+                              "component": "Plus",
+                              "componentPath": [
+                                "SettingsSection",
+                                "ProductRow",
+                                "StepButton",
+                                "Plus"
+                              ],
+                              "sourceFile": "src/pages/combo/combo-edit/ui/ComboEdit.tsx:650",
+                              "tag": "svg",
+                              "kind": "component",
+                              "rect": {
+                                "x": 326,
+                                "y": 630,
+                                "w": 16,
+                                "h": 16
+                              },
+                              "styles": {}
+                            }
+                          ]
+                        }
+                      ]
+                    },
+                    {
+                      "id": "n55",
+                      "name": "ProductRow",
+                      "component": "ProductRow",
+                      "componentPath": [
+                        "RenderErrorBoundary",
+                        "ComboEdit",
+                        "SettingsSection",
+                        "ProductRow"
+                      ],
+                      "sourceFile": "src/pages/combo/combo-edit/ui/ComboEdit.tsx:391",
+                      "tag": "li",
+                      "kind": "component",
+                      "classes": "flex items-center gap-3 rounded-xl border p-2 select-none touch-manipulation",
+                      "rect": {
+                        "x": 29,
+                        "y": 675,
+                        "w": 332,
+                        "h": 62
+                      },
+                      "styles": {
+                        "borderRadius": "24px",
+                        "padding": "8px",
+                        "gap": "12px"
+                      },
+                      "children": [
+                        {
+                          "id": "n50",
+                          "name": "img",
+                          "component": "ProductRow",
+                          "componentPath": [
+                            "RenderErrorBoundary",
+                            "ComboEdit",
+                            "SettingsSection",
+                            "ProductRow"
+                          ],
+                          "sourceFile": "src/pages/combo/combo-edit/ui/ComboEdit.tsx:391",
+                          "tag": "img",
+                          "kind": "image",
+                          "classes": "size-11 shrink-0 rounded-lg object-cover",
+                          "rect": {
+                            "x": 38,
+                            "y": 684,
+                            "w": 44,
+                            "h": 44
+                          },
+                          "styles": {
+                            "borderRadius": "20px"
+                          }
+                        },
+                        {
+                          "id": "n51",
+                          "name": "Oila kutubxonasi kitoblar ro'yxati",
+                          "component": "ProductRow",
+                          "componentPath": [
+                            "RenderErrorBoundary",
+                            "ComboEdit",
+                            "SettingsSection",
+                            "ProductRow"
+                          ],
+                          "sourceFile": "src/pages/combo/combo-edit/ui/ComboEdit.tsx:391",
+                          "tag": "p",
+                          "kind": "text",
+                          "text": "Oila kutubxonasi kitoblar ro'yxati",
+                          "classes": "truncate text-sm font-medium text-text",
+                          "rect": {
+                            "x": 94,
+                            "y": 688,
+                            "w": 210,
+                            "h": 20
+                          },
+                          "styles": {
+                            "fontFamily": "Inter",
+                            "fontSize": "14px",
+                            "fontWeight": "500",
+                            "lineHeight": "20px",
+                            "color": "#132f61"
+                          }
+                        },
+                        {
+                          "id": "n52",
+                          "name": "45 ming so'm",
+                          "component": "ProductRow",
+                          "componentPath": [
+                            "RenderErrorBoundary",
+                            "ComboEdit",
+                            "SettingsSection",
+                            "ProductRow"
+                          ],
+                          "sourceFile": "src/pages/combo/combo-edit/ui/ComboEdit.tsx:391",
+                          "tag": "p",
+                          "kind": "text",
+                          "text": "45 ming so'm",
+                          "classes": "text-xs tabular-nums text-text-secondary",
+                          "rect": {
+                            "x": 94,
+                            "y": 708,
+                            "w": 210,
+                            "h": 16
+                          },
+                          "styles": {
+                            "fontFamily": "Inter",
+                            "fontSize": "12px",
+                            "fontWeight": "400",
+                            "lineHeight": "16px",
+                            "color": "#4e5f7e"
+                          }
+                        },
+                        {
+                          "id": "n54",
+                          "name": "StepButton",
+                          "component": "StepButton",
+                          "componentPath": [
+                            "ComboEdit",
+                            "SettingsSection",
+                            "ProductRow",
+                            "StepButton"
+                          ],
+                          "sourceFile": "src/pages/combo/combo-edit/ui/ComboEdit.tsx:646",
+                          "tag": "button",
+                          "kind": "button",
+                          "classes": "flex size-9 items-center justify-center rounded-full border border-border bg-surface",
+                          "rect": {
+                            "x": 316,
+                            "y": 688,
+                            "w": 36,
+                            "h": 36
+                          },
+                          "styles": {
+                            "fontFamily": "Inter",
+                            "fontSize": "16px",
+                            "fontWeight": "400",
+                            "lineHeight": "24px",
+                            "color": "#132f61",
+                            "background": "#ffffff",
+                            "borderRadius": "33554400px",
+                            "border": "1px solid #132f6117"
+                          },
+                          "children": [
+                            {
+                              "id": "n53",
+                              "name": "Plus",
+                              "component": "Plus",
+                              "componentPath": [
+                                "SettingsSection",
+                                "ProductRow",
+                                "StepButton",
+                                "Plus"
+                              ],
+                              "sourceFile": "src/pages/combo/combo-edit/ui/ComboEdit.tsx:650",
+                              "tag": "svg",
+                              "kind": "component",
+                              "rect": {
+                                "x": 326,
+                                "y": 698,
+                                "w": 16,
+                                "h": 16
+                              },
+                              "styles": {}
+                            }
+                          ]
+                        }
+                      ]
+                    },
+                    {
+                      "id": "n61",
+                      "name": "ProductRow",
+                      "component": "ProductRow",
+                      "componentPath": [
+                        "RenderErrorBoundary",
+                        "ComboEdit",
+                        "SettingsSection",
+                        "ProductRow"
+                      ],
+                      "sourceFile": "src/pages/combo/combo-edit/ui/ComboEdit.tsx:391",
+                      "tag": "li",
+                      "kind": "component",
+                      "classes": "flex items-center gap-3 rounded-xl border p-2 select-none touch-manipulation",
+                      "rect": {
+                        "x": 29,
+                        "y": 743,
+                        "w": 332,
+                        "h": 62
+                      },
+                      "styles": {
+                        "borderRadius": "24px",
+                        "padding": "8px",
+                        "gap": "12px"
+                      },
+                      "children": [
+                        {
+                          "id": "n56",
+                          "name": "img",
+                          "component": "ProductRow",
+                          "componentPath": [
+                            "RenderErrorBoundary",
+                            "ComboEdit",
+                            "SettingsSection",
+                            "ProductRow"
+                          ],
+                          "sourceFile": "src/pages/combo/combo-edit/ui/ComboEdit.tsx:391",
+                          "tag": "img",
+                          "kind": "image",
+                          "classes": "size-11 shrink-0 rounded-lg object-cover",
+                          "rect": {
+                            "x": 38,
+                            "y": 752,
+                            "w": 44,
+                            "h": 44
+                          },
+                          "styles": {
+                            "borderRadius": "20px"
+                          }
+                        },
+                        {
+                          "id": "n57",
+                          "name": "30 kunlik o'qish cheklisti (PDF)",
+                          "component": "ProductRow",
+                          "componentPath": [
+                            "RenderErrorBoundary",
+                            "ComboEdit",
+                            "SettingsSection",
+                            "ProductRow"
+                          ],
+                          "sourceFile": "src/pages/combo/combo-edit/ui/ComboEdit.tsx:391",
+                          "tag": "p",
+                          "kind": "text",
+                          "text": "30 kunlik o'qish cheklisti (PDF)",
+                          "classes": "truncate text-sm font-medium text-text",
+                          "rect": {
+                            "x": 94,
+                            "y": 756,
+                            "w": 210,
+                            "h": 20
+                          },
+                          "styles": {
+                            "fontFamily": "Inter",
+                            "fontSize": "14px",
+                            "fontWeight": "500",
+                            "lineHeight": "20px",
+                            "color": "#132f61"
+                          }
+                        },
+                        {
+                          "id": "n58",
+                          "name": "0 so'm",
+                          "component": "ProductRow",
+                          "componentPath": [
+                            "RenderErrorBoundary",
+                            "ComboEdit",
+                            "SettingsSection",
+                            "ProductRow"
+                          ],
+                          "sourceFile": "src/pages/combo/combo-edit/ui/ComboEdit.tsx:391",
+                          "tag": "p",
+                          "kind": "text",
+                          "text": "0 so'm",
+                          "classes": "text-xs tabular-nums text-text-secondary",
+                          "rect": {
+                            "x": 94,
+                            "y": 776,
+                            "w": 210,
+                            "h": 16
+                          },
+                          "styles": {
+                            "fontFamily": "Inter",
+                            "fontSize": "12px",
+                            "fontWeight": "400",
+                            "lineHeight": "16px",
+                            "color": "#4e5f7e"
+                          }
+                        },
+                        {
+                          "id": "n60",
+                          "name": "StepButton",
+                          "component": "StepButton",
+                          "componentPath": [
+                            "ComboEdit",
+                            "SettingsSection",
+                            "ProductRow",
+                            "StepButton"
+                          ],
+                          "sourceFile": "src/pages/combo/combo-edit/ui/ComboEdit.tsx:646",
+                          "tag": "button",
+                          "kind": "button",
+                          "classes": "flex size-9 items-center justify-center rounded-full border border-border bg-surface",
+                          "rect": {
+                            "x": 316,
+                            "y": 756,
+                            "w": 36,
+                            "h": 36
+                          },
+                          "styles": {
+                            "fontFamily": "Inter",
+                            "fontSize": "16px",
+                            "fontWeight": "400",
+                            "lineHeight": "24px",
+                            "color": "#132f61",
+                            "background": "#ffffff",
+                            "borderRadius": "33554400px",
+                            "border": "1px solid #132f6117"
+                          },
+                          "children": [
+                            {
+                              "id": "n59",
+                              "name": "Plus",
+                              "component": "Plus",
+                              "componentPath": [
+                                "SettingsSection",
+                                "ProductRow",
+                                "StepButton",
+                                "Plus"
+                              ],
+                              "sourceFile": "src/pages/combo/combo-edit/ui/ComboEdit.tsx:650",
+                              "tag": "svg",
+                              "kind": "component",
+                              "rect": {
+                                "x": 326,
+                                "y": 766,
+                                "w": 16,
+                                "h": 16
+                              },
+                              "styles": {}
+                            }
+                          ]
+                        }
+                      ]
+                    },
+                    {
+                      "id": "n67",
+                      "name": "ProductRow",
+                      "component": "ProductRow",
+                      "componentPath": [
+                        "RenderErrorBoundary",
+                        "ComboEdit",
+                        "SettingsSection",
+                        "ProductRow"
+                      ],
+                      "sourceFile": "src/pages/combo/combo-edit/ui/ComboEdit.tsx:391",
+                      "tag": "li",
+                      "kind": "component",
+                      "classes": "flex items-center gap-3 rounded-xl border p-2 select-none touch-manipulation",
+                      "rect": {
+                        "x": 29,
+                        "y": 811,
+                        "w": 332,
+                        "h": 62
+                      },
+                      "styles": {
+                        "borderRadius": "24px",
+                        "padding": "8px",
+                        "gap": "12px"
+                      },
+                      "children": [
+                        {
+                          "id": "n62",
+                          "name": "img",
+                          "component": "ProductRow",
+                          "componentPath": [
+                            "RenderErrorBoundary",
+                            "ComboEdit",
+                            "SettingsSection",
+                            "ProductRow"
+                          ],
+                          "sourceFile": "src/pages/combo/combo-edit/ui/ComboEdit.tsx:391",
+                          "tag": "img",
+                          "kind": "image",
+                          "classes": "size-11 shrink-0 rounded-lg object-cover",
+                          "rect": {
+                            "x": 38,
+                            "y": 820,
+                            "w": 44,
+                            "h": 44
+                          },
+                          "styles": {
+                            "borderRadius": "20px"
+                          }
+                        },
+                        {
+                          "id": "n63",
+                          "name": "Uy sharoitida 20 ta mantiqiy o'yin",
+                          "component": "ProductRow",
+                          "componentPath": [
+                            "RenderErrorBoundary",
+                            "ComboEdit",
+                            "SettingsSection",
+                            "ProductRow"
+                          ],
+                          "sourceFile": "src/pages/combo/combo-edit/ui/ComboEdit.tsx:391",
+                          "tag": "p",
+                          "kind": "text",
+                          "text": "Uy sharoitida 20 ta mantiqiy o'yin",
+                          "classes": "truncate text-sm font-medium text-text",
+                          "rect": {
+                            "x": 94,
+                            "y": 824,
+                            "w": 210,
+                            "h": 20
+                          },
+                          "styles": {
+                            "fontFamily": "Inter",
+                            "fontSize": "14px",
+                            "fontWeight": "500",
+                            "lineHeight": "20px",
+                            "color": "#132f61"
+                          }
+                        },
+                        {
+                          "id": "n64",
+                          "name": "0 so'm",
+                          "component": "ProductRow",
+                          "componentPath": [
+                            "RenderErrorBoundary",
+                            "ComboEdit",
+                            "SettingsSection",
+                            "ProductRow"
+                          ],
+                          "sourceFile": "src/pages/combo/combo-edit/ui/ComboEdit.tsx:391",
+                          "tag": "p",
+                          "kind": "text",
+                          "text": "0 so'm",
+                          "classes": "text-xs tabular-nums text-text-secondary",
+                          "rect": {
+                            "x": 94,
+                            "y": 844,
+                            "w": 210,
+                            "h": 16
+                          },
+                          "styles": {
+                            "fontFamily": "Inter",
+                            "fontSize": "12px",
+                            "fontWeight": "400",
+                            "lineHeight": "16px",
+                            "color": "#4e5f7e"
+                          }
+                        },
+                        {
+                          "id": "n66",
+                          "name": "StepButton",
+                          "component": "StepButton",
+                          "componentPath": [
+                            "ComboEdit",
+                            "SettingsSection",
+                            "ProductRow",
+                            "StepButton"
+                          ],
+                          "sourceFile": "src/pages/combo/combo-edit/ui/ComboEdit.tsx:646",
+                          "tag": "button",
+                          "kind": "button",
+                          "classes": "flex size-9 items-center justify-center rounded-full border border-border bg-surface",
+                          "rect": {
+                            "x": 316,
+                            "y": 824,
+                            "w": 36,
+                            "h": 36
+                          },
+                          "styles": {
+                            "fontFamily": "Inter",
+                            "fontSize": "16px",
+                            "fontWeight": "400",
+                            "lineHeight": "24px",
+                            "color": "#132f61",
+                            "background": "#ffffff",
+                            "borderRadius": "33554400px",
+                            "border": "1px solid #132f6117"
+                          },
+                          "children": [
+                            {
+                              "id": "n65",
+                              "name": "Plus",
+                              "component": "Plus",
+                              "componentPath": [
+                                "SettingsSection",
+                                "ProductRow",
+                                "StepButton",
+                                "Plus"
+                              ],
+                              "sourceFile": "src/pages/combo/combo-edit/ui/ComboEdit.tsx:650",
+                              "tag": "svg",
+                              "kind": "component",
+                              "rect": {
+                                "x": 326,
+                                "y": 834,
+                                "w": 16,
+                                "h": 16
+                              },
+                              "styles": {}
+                            }
+                          ]
+                        }
+                      ]
+                    },
+                    {
+                      "id": "n73",
+                      "name": "ProductRow",
+                      "component": "ProductRow",
+                      "componentPath": [
+                        "RenderErrorBoundary",
+                        "ComboEdit",
+                        "SettingsSection",
+                        "ProductRow"
+                      ],
+                      "sourceFile": "src/pages/combo/combo-edit/ui/ComboEdit.tsx:391",
+                      "tag": "li",
+                      "kind": "component",
+                      "classes": "flex items-center gap-3 rounded-xl border p-2 select-none touch-manipulation",
+                      "rect": {
+                        "x": 29,
+                        "y": 879,
+                        "w": 332,
+                        "h": 62
+                      },
+                      "styles": {
+                        "borderRadius": "24px",
+                        "padding": "8px",
+                        "gap": "12px"
+                      },
+                      "children": [
+                        {
+                          "id": "n68",
+                          "name": "img",
+                          "component": "ProductRow",
+                          "componentPath": [
+                            "RenderErrorBoundary",
+                            "ComboEdit",
+                            "SettingsSection",
+                            "ProductRow"
+                          ],
+                          "sourceFile": "src/pages/combo/combo-edit/ui/ComboEdit.tsx:391",
+                          "tag": "img",
+                          "kind": "image",
+                          "classes": "size-11 shrink-0 rounded-lg object-cover",
+                          "rect": {
+                            "x": 38,
+                            "y": 888,
+                            "w": 44,
+                            "h": 44
+                          },
+                          "styles": {
+                            "borderRadius": "20px"
+                          }
+                        },
+                        {
+                          "id": "n69",
+                          "name": "Bepul tanishuv vebinari: Diqqatni jamlash",
+                          "component": "ProductRow",
+                          "componentPath": [
+                            "RenderErrorBoundary",
+                            "ComboEdit",
+                            "SettingsSection",
+                            "ProductRow"
+                          ],
+                          "sourceFile": "src/pages/combo/combo-edit/ui/ComboEdit.tsx:391",
+                          "tag": "p",
+                          "kind": "text",
+                          "text": "Bepul tanishuv vebinari: Diqqatni jamlash",
+                          "classes": "truncate text-sm font-medium text-text",
+                          "rect": {
+                            "x": 94,
+                            "y": 892,
+                            "w": 210,
+                            "h": 20
+                          },
+                          "styles": {
+                            "fontFamily": "Inter",
+                            "fontSize": "14px",
+                            "fontWeight": "500",
+                            "lineHeight": "20px",
+                            "color": "#132f61"
+                          }
+                        },
+                        {
+                          "id": "n70",
+                          "name": "0 so'm",
+                          "component": "ProductRow",
+                          "componentPath": [
+                            "RenderErrorBoundary",
+                            "ComboEdit",
+                            "SettingsSection",
+                            "ProductRow"
+                          ],
+                          "sourceFile": "src/pages/combo/combo-edit/ui/ComboEdit.tsx:391",
+                          "tag": "p",
+                          "kind": "text",
+                          "text": "0 so'm",
+                          "classes": "text-xs tabular-nums text-text-secondary",
+                          "rect": {
+                            "x": 94,
+                            "y": 912,
+                            "w": 210,
+                            "h": 16
+                          },
+                          "styles": {
+                            "fontFamily": "Inter",
+                            "fontSize": "12px",
+                            "fontWeight": "400",
+                            "lineHeight": "16px",
+                            "color": "#4e5f7e"
+                          }
+                        },
+                        {
+                          "id": "n72",
+                          "name": "StepButton",
+                          "component": "StepButton",
+                          "componentPath": [
+                            "ComboEdit",
+                            "SettingsSection",
+                            "ProductRow",
+                            "StepButton"
+                          ],
+                          "sourceFile": "src/pages/combo/combo-edit/ui/ComboEdit.tsx:646",
+                          "tag": "button",
+                          "kind": "button",
+                          "classes": "flex size-9 items-center justify-center rounded-full border border-border bg-surface",
+                          "rect": {
+                            "x": 316,
+                            "y": 892,
+                            "w": 36,
+                            "h": 36
+                          },
+                          "styles": {
+                            "fontFamily": "Inter",
+                            "fontSize": "16px",
+                            "fontWeight": "400",
+                            "lineHeight": "24px",
+                            "color": "#132f61",
+                            "background": "#ffffff",
+                            "borderRadius": "33554400px",
+                            "border": "1px solid #132f6117"
+                          },
+                          "children": [
+                            {
+                              "id": "n71",
+                              "name": "Plus",
+                              "component": "Plus",
+                              "componentPath": [
+                                "SettingsSection",
+                                "ProductRow",
+                                "StepButton",
+                                "Plus"
+                              ],
+                              "sourceFile": "src/pages/combo/combo-edit/ui/ComboEdit.tsx:650",
+                              "tag": "svg",
+                              "kind": "component",
+                              "rect": {
+                                "x": 326,
+                                "y": 902,
+                                "w": 16,
+                                "h": 16
+                              },
+                              "styles": {}
+                            }
+                          ]
+                        }
+                      ]
+                    },
+                    {
+                      "id": "n79",
+                      "name": "ProductRow",
+                      "component": "ProductRow",
+                      "componentPath": [
+                        "RenderErrorBoundary",
+                        "ComboEdit",
+                        "SettingsSection",
+                        "ProductRow"
+                      ],
+                      "sourceFile": "src/pages/combo/combo-edit/ui/ComboEdit.tsx:391",
+                      "tag": "li",
+                      "kind": "component",
+                      "classes": "flex items-center gap-3 rounded-xl border p-2 select-none touch-manipulation",
+                      "rect": {
+                        "x": 29,
+                        "y": 947,
+                        "w": 332,
+                        "h": 62
+                      },
+                      "styles": {
+                        "borderRadius": "24px",
+                        "padding": "8px",
+                        "gap": "12px"
+                      },
+                      "children": [
+                        {
+                          "id": "n74",
+                          "name": "img",
+                          "component": "ProductRow",
+                          "componentPath": [
+                            "RenderErrorBoundary",
+                            "ComboEdit",
+                            "SettingsSection",
+                            "ProductRow"
+                          ],
+                          "sourceFile": "src/pages/combo/combo-edit/ui/ComboEdit.tsx:391",
+                          "tag": "img",
+                          "kind": "image",
+                          "classes": "size-11 shrink-0 rounded-lg object-cover",
+                          "rect": {
+                            "x": 38,
+                            "y": 956,
+                            "w": 44,
+                            "h": 44
+                          },
+                          "styles": {
+                            "borderRadius": "20px"
+                          }
+                        },
+                        {
+                          "id": "n75",
+                          "name": "Uxlashdan oldingi 10 ta audio ertak",
+                          "component": "ProductRow",
+                          "componentPath": [
+                            "RenderErrorBoundary",
+                            "ComboEdit",
+                            "SettingsSection",
+                            "ProductRow"
+                          ],
+                          "sourceFile": "src/pages/combo/combo-edit/ui/ComboEdit.tsx:391",
+                          "tag": "p",
+                          "kind": "text",
+                          "text": "Uxlashdan oldingi 10 ta audio ertak",
+                          "classes": "truncate text-sm font-medium text-text",
+                          "rect": {
+                            "x": 94,
+                            "y": 960,
+                            "w": 210,
+                            "h": 20
+                          },
+                          "styles": {
+                            "fontFamily": "Inter",
+                            "fontSize": "14px",
+                            "fontWeight": "500",
+                            "lineHeight": "20px",
+                            "color": "#132f61"
+                          }
+                        },
+                        {
+                          "id": "n76",
+                          "name": "0 so'm",
+                          "component": "ProductRow",
+                          "componentPath": [
+                            "RenderErrorBoundary",
+                            "ComboEdit",
+                            "SettingsSection",
+                            "ProductRow"
+                          ],
+                          "sourceFile": "src/pages/combo/combo-edit/ui/ComboEdit.tsx:391",
+                          "tag": "p",
+                          "kind": "text",
+                          "text": "0 so'm",
+                          "classes": "text-xs tabular-nums text-text-secondary",
+                          "rect": {
+                            "x": 94,
+                            "y": 980,
+                            "w": 210,
+                            "h": 16
+                          },
+                          "styles": {
+                            "fontFamily": "Inter",
+                            "fontSize": "12px",
+                            "fontWeight": "400",
+                            "lineHeight": "16px",
+                            "color": "#4e5f7e"
+                          }
+                        },
+                        {
+                          "id": "n78",
+                          "name": "StepButton",
+                          "component": "StepButton",
+                          "componentPath": [
+                            "ComboEdit",
+                            "SettingsSection",
+                            "ProductRow",
+                            "StepButton"
+                          ],
+                          "sourceFile": "src/pages/combo/combo-edit/ui/ComboEdit.tsx:646",
+                          "tag": "button",
+                          "kind": "button",
+                          "classes": "flex size-9 items-center justify-center rounded-full border border-border bg-surface",
+                          "rect": {
+                            "x": 316,
+                            "y": 960,
+                            "w": 36,
+                            "h": 36
+                          },
+                          "styles": {
+                            "fontFamily": "Inter",
+                            "fontSize": "16px",
+                            "fontWeight": "400",
+                            "lineHeight": "24px",
+                            "color": "#132f61",
+                            "background": "#ffffff",
+                            "borderRadius": "33554400px",
+                            "border": "1px solid #132f6117"
+                          },
+                          "children": [
+                            {
+                              "id": "n77",
+                              "name": "Plus",
+                              "component": "Plus",
+                              "componentPath": [
+                                "SettingsSection",
+                                "ProductRow",
+                                "StepButton",
+                                "Plus"
+                              ],
+                              "sourceFile": "src/pages/combo/combo-edit/ui/ComboEdit.tsx:650",
+                              "tag": "svg",
+                              "kind": "component",
+                              "rect": {
+                                "x": 326,
+                                "y": 970,
+                                "w": 16,
+                                "h": 16
+                              },
+                              "styles": {}
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "id": "n81",
+                  "name": "Xaridor shu mahsulotlarning hammasini savatg",
+                  "component": "SettingsSection",
+                  "componentPath": [
+                    "DataRoutes",
+                    "RenderErrorBoundary",
+                    "ComboEdit",
+                    "SettingsSection"
+                  ],
+                  "sourceFile": "src/pages/combo/combo-edit/ui/ComboEdit.tsx:365",
+                  "tag": "span",
+                  "kind": "text",
+                  "text": "Xaridor shu mahsulotlarning hammasini savatg",
+                  "classes": "tgui-c3e2e598bd70eee6 tgui-080a44e6ac3f4d27 tgui-5b8bdfbd2af10f59 tgui-2916d621b0ea5857 text-text-secondary px-1 block",
+                  "rect": {
+                    "x": 16,
+                    "y": 1034,
+                    "w": 358,
+                    "h": 48
+                  },
+                  "styles": {
+                    "fontFamily": "system-ui",
+                    "fontSize": "13px",
+                    "fontWeight": "400",
+                    "lineHeight": "16px",
+                    "color": "#4e5f7e",
+                    "padding": "0px 4px"
+                  }
+                }
+              ]
+            },
+            {
+              "id": "n95",
+              "name": "SettingsSection",
+              "component": "SettingsSection",
+              "componentPath": [
+                "DataRoutes",
+                "RenderErrorBoundary",
+                "ComboEdit",
+                "SettingsSection"
+              ],
+              "sourceFile": "src/pages/combo/combo-edit/ui/ComboEdit.tsx:406",
+              "tag": "section",
+              "kind": "component",
+              "classes": "rd-reveal flex flex-col gap-2",
+              "rect": {
+                "x": 16,
+                "y": 1102,
+                "w": 358,
+                "h": 329
+              },
+              "styles": {
+                "gap": "8px"
+              },
+              "children": [
+                {
+                  "id": "n83",
+                  "name": "Narx",
+                  "component": "SettingsSection",
+                  "componentPath": [
+                    "DataRoutes",
+                    "RenderErrorBoundary",
+                    "ComboEdit",
+                    "SettingsSection"
+                  ],
+                  "sourceFile": "src/pages/combo/combo-edit/ui/ComboEdit.tsx:406",
+                  "tag": "span",
+                  "kind": "text",
+                  "text": "Narx",
+                  "classes": "tgui-c3e2e598bd70eee6 tgui-080a44e6ac3f4d27 tgui-809f1f8a3f64154d tgui-c602097b30e4ede9 tgui-2916d621b0ea5857 text-text-secondary px-1 block",
+                  "rect": {
+                    "x": 16,
+                    "y": 1102,
+                    "w": 358,
+                    "h": 16
+                  },
+                  "styles": {
+                    "fontFamily": "system-ui",
+                    "fontSize": "13px",
+                    "fontWeight": "600",
+                    "lineHeight": "16px",
+                    "color": "#4e5f7e",
+                    "padding": "0px 4px"
+                  }
+                },
+                {
+                  "id": "n94",
+                  "name": "div",
+                  "component": "SettingsSection",
+                  "componentPath": [
+                    "DataRoutes",
+                    "RenderErrorBoundary",
+                    "ComboEdit",
+                    "SettingsSection"
+                  ],
+                  "sourceFile": "src/pages/combo/combo-edit/ui/ComboEdit.tsx:406",
+                  "tag": "div",
+                  "kind": "section",
+                  "classes": "flex flex-col gap-4 rounded-2xl border border-border bg-surface p-4",
+                  "rect": {
+                    "x": 16,
+                    "y": 1126,
+                    "w": 358,
+                    "h": 305
+                  },
+                  "styles": {
+                    "background": "#ffffff",
+                    "borderRadius": "16px",
+                    "padding": "16px",
+                    "gap": "16px",
+                    "border": "1px solid #132f6117"
+                  },
+                  "children": [
+                    {
+                      "id": "n88",
+                      "name": "SettingsField",
+                      "component": "SettingsField",
+                      "componentPath": [
+                        "RenderErrorBoundary",
+                        "ComboEdit",
+                        "SettingsSection",
+                        "SettingsField"
+                      ],
+                      "sourceFile": "src/pages/combo/combo-edit/ui/ComboEdit.tsx:410",
+                      "tag": "div",
+                      "kind": "component",
+                      "classes": "flex flex-col gap-1.5",
+                      "rect": {
+                        "x": 33,
+                        "y": 1143,
+                        "w": 324,
+                        "h": 100
+                      },
+                      "styles": {
+                        "gap": "6px"
+                      },
+                      "children": [
+                        {
+                          "id": "n84",
+                          "name": "Kombo narxi (so'm)",
+                          "component": "SettingsField",
+                          "componentPath": [
+                            "RenderErrorBoundary",
+                            "ComboEdit",
+                            "SettingsSection",
+                            "SettingsField"
+                          ],
+                          "sourceFile": "src/pages/combo/combo-edit/ui/ComboEdit.tsx:410",
+                          "tag": "span",
+                          "kind": "text",
+                          "text": "Kombo narxi (so'm)",
+                          "classes": "text-sm font-medium text-text",
+                          "rect": {
+                            "x": 33,
+                            "y": 1143,
+                            "w": 131,
+                            "h": 20
+                          },
+                          "styles": {
+                            "fontFamily": "Inter",
+                            "fontSize": "14px",
+                            "fontWeight": "500",
+                            "lineHeight": "20px",
+                            "color": "#132f61"
+                          }
+                        },
+                        {
+                          "id": "n86",
+                          "name": "label",
+                          "component": "SettingsField",
+                          "componentPath": [
+                            "RenderErrorBoundary",
+                            "ComboEdit",
+                            "SettingsSection",
+                            "SettingsField"
+                          ],
+                          "sourceFile": "src/pages/combo/combo-edit/ui/ComboEdit.tsx:410",
+                          "tag": "label",
+                          "kind": "section",
+                          "classes": "tgui-0f5050defacbf813 tgui-d9de1f32aee12a15 tgui-9b2ad13855aef059 rounded-xl border transition-colors duration-150 border-border",
+                          "rect": {
+                            "x": 33,
+                            "y": 1169,
+                            "w": 324,
+                            "h": 48
+                          },
+                          "styles": {
+                            "background": "#f8f4ee",
+                            "borderRadius": "12px",
+                            "padding": "12px 16px",
+                            "gap": "12px",
+                            "border": "1px solid #132f6117"
+                          },
+                          "children": [
+                            {
+                              "id": "n85",
+                              "name": "input",
+                              "component": "SettingsField",
+                              "componentPath": [
+                                "RenderErrorBoundary",
+                                "ComboEdit",
+                                "SettingsSection",
+                                "SettingsField"
+                              ],
+                              "sourceFile": "src/pages/combo/combo-edit/ui/ComboEdit.tsx:410",
+                              "tag": "input",
+                              "kind": "input",
+                              "classes": "tgui-c3e2e598bd70eee6 tgui-080a44e6ac3f4d27 tgui-5b8bdfbd2af10f59 tgui-65c206f0fd891b6b tgui-c4863cd4c893a047",
+                              "rect": {
+                                "x": 50,
+                                "y": 1182,
+                                "w": 290,
+                                "h": 22
+                              },
+                              "styles": {}
+                            }
+                          ]
+                        },
+                        {
+                          "id": "n87",
+                          "name": "PriceInputHint",
+                          "component": "PriceInputHint",
+                          "componentPath": [
+                            "ComboEdit",
+                            "SettingsSection",
+                            "SettingsField",
+                            "PriceInputHint"
+                          ],
+                          "sourceFile": "src/pages/combo/combo-edit/ui/ComboEdit.tsx:426",
+                          "tag": "p",
+                          "kind": "component",
+                          "text": "250 ming so'm",
+                          "classes": "text-xs text-[var(--color-text-secondary)] ml-2 mt-1 tabular-nums",
+                          "rect": {
+                            "x": 41,
+                            "y": 1227,
+                            "w": 316,
+                            "h": 16
+                          },
+                          "styles": {
+                            "fontFamily": "Inter",
+                            "fontSize": "12px",
+                            "fontWeight": "400",
+                            "lineHeight": "16px",
+                            "color": "#4e5f7e"
+                          }
+                        }
+                      ]
+                    },
+                    {
+                      "id": "n89",
+                      "name": "ChoiceChip",
+                      "component": "ChoiceChip",
+                      "componentPath": [
+                        "RenderErrorBoundary",
+                        "ComboEdit",
+                        "SettingsSection",
+                        "ChoiceChip"
+                      ],
+                      "sourceFile": "src/pages/combo/combo-edit/ui/ComboEdit.tsx:435",
+                      "tag": "button",
+                      "kind": "button",
+                      "text": "−10%",
+                      "classes": "inline-flex min-h-9 items-center gap-1 rounded-full border px-3 text-sm",
+                      "rect": {
+                        "x": 33,
+                        "y": 1259,
+                        "w": 64,
+                        "h": 36
+                      },
+                      "styles": {
+                        "fontFamily": "Inter",
+                        "fontSize": "14px",
+                        "fontWeight": "400",
+                        "lineHeight": "20px",
+                        "color": "#132f61",
+                        "background": "#ffffff",
+                        "borderRadius": "33554400px",
+                        "padding": "0px 12px",
+                        "gap": "4px",
+                        "border": "1px solid #132f6117"
+                      }
+                    },
+                    {
+                      "id": "n90",
+                      "name": "ChoiceChip",
+                      "component": "ChoiceChip",
+                      "componentPath": [
+                        "RenderErrorBoundary",
+                        "ComboEdit",
+                        "SettingsSection",
+                        "ChoiceChip"
+                      ],
+                      "sourceFile": "src/pages/combo/combo-edit/ui/ComboEdit.tsx:435",
+                      "tag": "button",
+                      "kind": "button",
+                      "text": "−15%",
+                      "classes": "inline-flex min-h-9 items-center gap-1 rounded-full border px-3 text-sm",
+                      "rect": {
+                        "x": 103,
+                        "y": 1259,
+                        "w": 64,
+                        "h": 36
+                      },
+                      "styles": {
+                        "fontFamily": "Inter",
+                        "fontSize": "14px",
+                        "fontWeight": "600",
+                        "lineHeight": "20px",
+                        "color": "#ee5128",
+                        "background": "#ee51281f",
+                        "borderRadius": "33554400px",
+                        "padding": "0px 12px",
+                        "gap": "4px",
+                        "border": "1px solid #ee5128"
+                      }
+                    },
+                    {
+                      "id": "n91",
+                      "name": "ChoiceChip",
+                      "component": "ChoiceChip",
+                      "componentPath": [
+                        "RenderErrorBoundary",
+                        "ComboEdit",
+                        "SettingsSection",
+                        "ChoiceChip"
+                      ],
+                      "sourceFile": "src/pages/combo/combo-edit/ui/ComboEdit.tsx:435",
+                      "tag": "button",
+                      "kind": "button",
+                      "text": "−20%",
+                      "classes": "inline-flex min-h-9 items-center gap-1 rounded-full border px-3 text-sm",
+                      "rect": {
+                        "x": 173,
+                        "y": 1259,
+                        "w": 66,
+                        "h": 36
+                      },
+                      "styles": {
+                        "fontFamily": "Inter",
+                        "fontSize": "14px",
+                        "fontWeight": "400",
+                        "lineHeight": "20px",
+                        "color": "#132f61",
+                        "background": "#ffffff",
+                        "borderRadius": "33554400px",
+                        "padding": "0px 12px",
+                        "gap": "4px",
+                        "border": "1px solid #132f6117"
+                      }
+                    },
+                    {
+                      "id": "n92",
+                      "name": "ChoiceChip",
+                      "component": "ChoiceChip",
+                      "componentPath": [
+                        "RenderErrorBoundary",
+                        "ComboEdit",
+                        "SettingsSection",
+                        "ChoiceChip"
+                      ],
+                      "sourceFile": "src/pages/combo/combo-edit/ui/ComboEdit.tsx:435",
+                      "tag": "button",
+                      "kind": "button",
+                      "text": "−25%",
+                      "classes": "inline-flex min-h-9 items-center gap-1 rounded-full border px-3 text-sm",
+                      "rect": {
+                        "x": 244,
+                        "y": 1259,
+                        "w": 65,
+                        "h": 36
+                      },
+                      "styles": {
+                        "fontFamily": "Inter",
+                        "fontSize": "14px",
+                        "fontWeight": "400",
+                        "lineHeight": "20px",
+                        "color": "#132f61",
+                        "background": "#ffffff",
+                        "borderRadius": "33554400px",
+                        "padding": "0px 12px",
+                        "gap": "4px",
+                        "border": "1px solid #132f6117"
+                      }
+                    },
+                    {
+                      "id": "n93",
+                      "name": "Alohida olsa 295 ming so'm Kombo bilan 250 m",
+                      "component": "SettingsSection",
+                      "componentPath": [
+                        "DataRoutes",
+                        "RenderErrorBoundary",
+                        "ComboEdit",
+                        "SettingsSection"
+                      ],
+                      "sourceFile": "src/pages/combo/combo-edit/ui/ComboEdit.tsx:406",
+                      "tag": "dl",
+                      "kind": "section",
+                      "text": "Alohida olsa 295 ming so'm Kombo bilan 250 m",
+                      "classes": "flex flex-col gap-1.5 rounded-xl bg-bg-subtle px-3.5 py-3 text-sm",
+                      "rect": {
+                        "x": 33,
+                        "y": 1311,
+                        "w": 324,
+                        "h": 103
+                      },
+                      "styles": {
+                        "background": "#f3ede4",
+                        "borderRadius": "24px",
+                        "padding": "12px 14px",
+                        "gap": "6px"
+                      }
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "n110",
+              "name": "SettingsSection",
+              "component": "SettingsSection",
+              "componentPath": [
+                "DataRoutes",
+                "RenderErrorBoundary",
+                "ComboEdit",
+                "SettingsSection"
+              ],
+              "sourceFile": "src/pages/combo/combo-edit/ui/ComboEdit.tsx:473",
+              "tag": "section",
+              "kind": "component",
+              "classes": "rd-reveal flex flex-col gap-2",
+              "rect": {
+                "x": 16,
+                "y": 1451,
+                "w": 358,
+                "h": 284
+              },
+              "styles": {
+                "gap": "8px"
+              },
+              "children": [
+                {
+                  "id": "n96",
+                  "name": "Taklif muddati",
+                  "component": "SettingsSection",
+                  "componentPath": [
+                    "DataRoutes",
+                    "RenderErrorBoundary",
+                    "ComboEdit",
+                    "SettingsSection"
+                  ],
+                  "sourceFile": "src/pages/combo/combo-edit/ui/ComboEdit.tsx:473",
+                  "tag": "span",
+                  "kind": "text",
+                  "text": "Taklif muddati",
+                  "classes": "tgui-c3e2e598bd70eee6 tgui-080a44e6ac3f4d27 tgui-809f1f8a3f64154d tgui-c602097b30e4ede9 tgui-2916d621b0ea5857 text-text-secondary px-1 block",
+                  "rect": {
+                    "x": 16,
+                    "y": 1451,
+                    "w": 358,
+                    "h": 16
+                  },
+                  "styles": {
+                    "fontFamily": "system-ui",
+                    "fontSize": "13px",
+                    "fontWeight": "600",
+                    "lineHeight": "16px",
+                    "color": "#4e5f7e",
+                    "padding": "0px 4px"
+                  }
+                },
+                {
+                  "id": "n108",
+                  "name": "div",
+                  "component": "SettingsSection",
+                  "componentPath": [
+                    "DataRoutes",
+                    "RenderErrorBoundary",
+                    "ComboEdit",
+                    "SettingsSection"
+                  ],
+                  "sourceFile": "src/pages/combo/combo-edit/ui/ComboEdit.tsx:473",
+                  "tag": "div",
+                  "kind": "section",
+                  "classes": "flex flex-col gap-4 rounded-2xl border border-border bg-surface p-4",
+                  "rect": {
+                    "x": 16,
+                    "y": 1475,
+                    "w": 358,
+                    "h": 220
+                  },
+                  "styles": {
+                    "background": "#ffffff",
+                    "borderRadius": "16px",
+                    "padding": "16px",
+                    "gap": "16px",
+                    "border": "1px solid #132f6117"
+                  },
+                  "children": [
+                    {
+                      "id": "n107",
+                      "name": "DiscountDeadlineField",
+                      "component": "DiscountDeadlineField",
+                      "componentPath": [
+                        "RenderErrorBoundary",
+                        "ComboEdit",
+                        "SettingsSection",
+                        "DiscountDeadlineField"
+                      ],
+                      "sourceFile": "src/pages/combo/combo-edit/ui/ComboEdit.tsx:478",
+                      "tag": "div",
+                      "kind": "component",
+                      "classes": "flex flex-col gap-2",
+                      "rect": {
+                        "x": 33,
+                        "y": 1492,
+                        "w": 324,
+                        "h": 186
+                      },
+                      "styles": {
+                        "gap": "8px"
+                      },
+                      "children": [
+                        {
+                          "id": "n97",
+                          "name": "ChoiceChip",
+                          "component": "ChoiceChip",
+                          "componentPath": [
+                            "ComboEdit",
+                            "SettingsSection",
+                            "DiscountDeadlineField",
+                            "ChoiceChip"
+                          ],
+                          "sourceFile": "src/shared/ui/discount-deadline/index.tsx:51",
+                          "tag": "button",
+                          "kind": "button",
+                          "text": "Muddatsiz",
+                          "classes": "inline-flex min-h-9 items-center gap-1 rounded-full border px-3 text-sm",
+                          "rect": {
+                            "x": 33,
+                            "y": 1492,
+                            "w": 95,
+                            "h": 36
+                          },
+                          "styles": {
+                            "fontFamily": "Inter",
+                            "fontSize": "14px",
+                            "fontWeight": "400",
+                            "lineHeight": "20px",
+                            "color": "#132f61",
+                            "background": "#ffffff",
+                            "borderRadius": "33554400px",
+                            "padding": "0px 12px",
+                            "gap": "4px",
+                            "border": "1px solid #132f6117"
+                          }
+                        },
+                        {
+                          "id": "n98",
+                          "name": "ChoiceChip",
+                          "component": "ChoiceChip",
+                          "componentPath": [
+                            "ComboEdit",
+                            "SettingsSection",
+                            "DiscountDeadlineField",
+                            "ChoiceChip"
+                          ],
+                          "sourceFile": "src/shared/ui/discount-deadline/index.tsx:61",
+                          "tag": "button",
+                          "kind": "button",
+                          "text": "Bugun",
+                          "classes": "inline-flex min-h-9 items-center gap-1 rounded-full border px-3 text-sm",
+                          "rect": {
+                            "x": 134,
+                            "y": 1492,
+                            "w": 69,
+                            "h": 36
+                          },
+                          "styles": {
+                            "fontFamily": "Inter",
+                            "fontSize": "14px",
+                            "fontWeight": "400",
+                            "lineHeight": "20px",
+                            "color": "#132f61",
+                            "background": "#ffffff",
+                            "borderRadius": "33554400px",
+                            "padding": "0px 12px",
+                            "gap": "4px",
+                            "border": "1px solid #132f6117"
+                          }
+                        },
+                        {
+                          "id": "n99",
+                          "name": "ChoiceChip",
+                          "component": "ChoiceChip",
+                          "componentPath": [
+                            "ComboEdit",
+                            "SettingsSection",
+                            "DiscountDeadlineField",
+                            "ChoiceChip"
+                          ],
+                          "sourceFile": "src/shared/ui/discount-deadline/index.tsx:61",
+                          "tag": "button",
+                          "kind": "button",
+                          "text": "3 kun",
+                          "classes": "inline-flex min-h-9 items-center gap-1 rounded-full border px-3 text-sm",
+                          "rect": {
+                            "x": 208,
+                            "y": 1492,
+                            "w": 63,
+                            "h": 36
+                          },
+                          "styles": {
+                            "fontFamily": "Inter",
+                            "fontSize": "14px",
+                            "fontWeight": "400",
+                            "lineHeight": "20px",
+                            "color": "#132f61",
+                            "background": "#ffffff",
+                            "borderRadius": "33554400px",
+                            "padding": "0px 12px",
+                            "gap": "4px",
+                            "border": "1px solid #132f6117"
+                          }
+                        },
+                        {
+                          "id": "n100",
+                          "name": "ChoiceChip",
+                          "component": "ChoiceChip",
+                          "componentPath": [
+                            "ComboEdit",
+                            "SettingsSection",
+                            "DiscountDeadlineField",
+                            "ChoiceChip"
+                          ],
+                          "sourceFile": "src/shared/ui/discount-deadline/index.tsx:61",
+                          "tag": "button",
+                          "kind": "button",
+                          "text": "1 hafta",
+                          "classes": "inline-flex min-h-9 items-center gap-1 rounded-full border px-3 text-sm",
+                          "rect": {
+                            "x": 277,
+                            "y": 1492,
+                            "w": 69,
+                            "h": 36
+                          },
+                          "styles": {
+                            "fontFamily": "Inter",
+                            "fontSize": "14px",
+                            "fontWeight": "400",
+                            "lineHeight": "20px",
+                            "color": "#132f61",
+                            "background": "#ffffff",
+                            "borderRadius": "33554400px",
+                            "padding": "0px 12px",
+                            "gap": "4px",
+                            "border": "1px solid #132f6117"
+                          }
+                        },
+                        {
+                          "id": "n101",
+                          "name": "ChoiceChip",
+                          "component": "ChoiceChip",
+                          "componentPath": [
+                            "ComboEdit",
+                            "SettingsSection",
+                            "DiscountDeadlineField",
+                            "ChoiceChip"
+                          ],
+                          "sourceFile": "src/shared/ui/discount-deadline/index.tsx:61",
+                          "tag": "button",
+                          "kind": "button",
+                          "text": "1 oy",
+                          "classes": "inline-flex min-h-9 items-center gap-1 rounded-full border px-3 text-sm",
+                          "rect": {
+                            "x": 33,
+                            "y": 1534,
+                            "w": 52,
+                            "h": 36
+                          },
+                          "styles": {
+                            "fontFamily": "Inter",
+                            "fontSize": "14px",
+                            "fontWeight": "400",
+                            "lineHeight": "20px",
+                            "color": "#132f61",
+                            "background": "#ffffff",
+                            "borderRadius": "33554400px",
+                            "padding": "0px 12px",
+                            "gap": "4px",
+                            "border": "1px solid #132f6117"
+                          }
+                        },
+                        {
+                          "id": "n103",
+                          "name": "ChoiceChip",
+                          "component": "ChoiceChip",
+                          "componentPath": [
+                            "ComboEdit",
+                            "SettingsSection",
+                            "DiscountDeadlineField",
+                            "ChoiceChip"
+                          ],
+                          "sourceFile": "src/shared/ui/discount-deadline/index.tsx:72",
+                          "tag": "button",
+                          "kind": "button",
+                          "text": "Sana tanlash",
+                          "classes": "inline-flex min-h-9 items-center gap-1 rounded-full border px-3 text-sm",
+                          "rect": {
+                            "x": 91,
+                            "y": 1534,
+                            "w": 131,
+                            "h": 36
+                          },
+                          "styles": {
+                            "fontFamily": "Inter",
+                            "fontSize": "14px",
+                            "fontWeight": "600",
+                            "lineHeight": "20px",
+                            "color": "#ee5128",
+                            "background": "#ee51281f",
+                            "borderRadius": "33554400px",
+                            "padding": "0px 12px",
+                            "gap": "4px",
+                            "border": "1px solid #ee5128"
+                          },
+                          "children": [
+                            {
+                              "id": "n102",
+                              "name": "CalendarClock",
+                              "component": "CalendarClock",
+                              "componentPath": [
+                                "SettingsSection",
+                                "DiscountDeadlineField",
+                                "ChoiceChip",
+                                "CalendarClock"
+                              ],
+                              "sourceFile": "src/shared/ui/discount-deadline/index.tsx:76",
+                              "tag": "svg",
+                              "kind": "component",
+                              "rect": {
+                                "x": 104,
+                                "y": 1545,
+                                "w": 14,
+                                "h": 14
+                              },
+                              "styles": {}
+                            }
+                          ]
+                        },
+                        {
+                          "id": "n104",
+                          "name": "input",
+                          "component": "DiscountDeadlineField",
+                          "componentPath": [
+                            "RenderErrorBoundary",
+                            "ComboEdit",
+                            "SettingsSection",
+                            "DiscountDeadlineField"
+                          ],
+                          "sourceFile": "src/pages/combo/combo-edit/ui/ComboEdit.tsx:478",
+                          "tag": "input",
+                          "kind": "input",
+                          "classes": "w-full min-h-11 rounded-xl border border-border bg-surface px-3 text-base",
+                          "rect": {
+                            "x": 33,
+                            "y": 1578,
+                            "w": 324,
+                            "h": 44
+                          },
+                          "styles": {
+                            "background": "#ffffff",
+                            "borderRadius": "24px",
+                            "padding": "0px 12px",
+                            "border": "1px solid #132f6117"
+                          }
+                        },
+                        {
+                          "id": "n106",
+                          "name": "Xaridorlar ko'radi: 27 Dekabr, 16:12 da tuga",
+                          "component": "DiscountDeadlineField",
+                          "componentPath": [
+                            "RenderErrorBoundary",
+                            "ComboEdit",
+                            "SettingsSection",
+                            "DiscountDeadlineField"
+                          ],
+                          "sourceFile": "src/pages/combo/combo-edit/ui/ComboEdit.tsx:478",
+                          "tag": "p",
+                          "kind": "container",
+                          "text": "Xaridorlar ko'radi: 27 Dekabr, 16:12 da tuga",
+                          "classes": "text-xs text-text-secondary px-1",
+                          "rect": {
+                            "x": 33,
+                            "y": 1630,
+                            "w": 324,
+                            "h": 48
+                          },
+                          "styles": {
+                            "fontFamily": "Inter",
+                            "fontSize": "12px",
+                            "fontWeight": "400",
+                            "lineHeight": "16px",
+                            "color": "#4e5f7e",
+                            "padding": "0px 4px"
+                          },
+                          "children": [
+                            {
+                              "id": "n105",
+                              "name": "2 kun qoldi",
+                              "component": "DiscountDeadlineField",
+                              "componentPath": [
+                                "RenderErrorBoundary",
+                                "ComboEdit",
+                                "SettingsSection",
+                                "DiscountDeadlineField"
+                              ],
+                              "sourceFile": "src/pages/combo/combo-edit/ui/ComboEdit.tsx:478",
+                              "tag": "span",
+                              "kind": "text",
+                              "text": "2 kun qoldi",
+                              "classes": "font-semibold text-text",
+                              "rect": {
+                                "x": 141,
+                                "y": 1630,
+                                "w": 64,
+                                "h": 15
+                              },
+                              "styles": {
+                                "fontFamily": "Inter",
+                                "fontSize": "12px",
+                                "fontWeight": "600",
+                                "lineHeight": "16px",
+                                "color": "#132f61"
+                              }
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "id": "n109",
+                  "name": "Muddat tugagach kombo narxi qo'llanmaydi, ma",
+                  "component": "SettingsSection",
+                  "componentPath": [
+                    "DataRoutes",
+                    "RenderErrorBoundary",
+                    "ComboEdit",
+                    "SettingsSection"
+                  ],
+                  "sourceFile": "src/pages/combo/combo-edit/ui/ComboEdit.tsx:473",
+                  "tag": "span",
+                  "kind": "text",
+                  "text": "Muddat tugagach kombo narxi qo'llanmaydi, ma",
+                  "classes": "tgui-c3e2e598bd70eee6 tgui-080a44e6ac3f4d27 tgui-5b8bdfbd2af10f59 tgui-2916d621b0ea5857 text-text-secondary px-1 block",
+                  "rect": {
+                    "x": 16,
+                    "y": 1703,
+                    "w": 358,
+                    "h": 32
+                  },
+                  "styles": {
+                    "fontFamily": "system-ui",
+                    "fontSize": "13px",
+                    "fontWeight": "400",
+                    "lineHeight": "16px",
+                    "color": "#4e5f7e",
+                    "padding": "0px 4px"
+                  }
+                }
+              ]
+            },
+            {
+              "id": "n120",
+              "name": "SettingsSection",
+              "component": "SettingsSection",
+              "componentPath": [
+                "DataRoutes",
+                "RenderErrorBoundary",
+                "ComboEdit",
+                "SettingsSection"
+              ],
+              "sourceFile": "src/pages/combo/combo-edit/ui/ComboEdit.tsx:485",
+              "tag": "section",
+              "kind": "component",
+              "classes": "rd-reveal flex flex-col gap-2",
+              "rect": {
+                "x": 16,
+                "y": 1755,
+                "w": 358,
+                "h": 180
+              },
+              "styles": {
+                "gap": "8px"
+              },
+              "children": [
+                {
+                  "id": "n111",
+                  "name": "Boshqarish",
+                  "component": "SettingsSection",
+                  "componentPath": [
+                    "DataRoutes",
+                    "RenderErrorBoundary",
+                    "ComboEdit",
+                    "SettingsSection"
+                  ],
+                  "sourceFile": "src/pages/combo/combo-edit/ui/ComboEdit.tsx:485",
+                  "tag": "span",
+                  "kind": "text",
+                  "text": "Boshqarish",
+                  "classes": "tgui-c3e2e598bd70eee6 tgui-080a44e6ac3f4d27 tgui-809f1f8a3f64154d tgui-c602097b30e4ede9 tgui-2916d621b0ea5857 text-text-secondary px-1 block",
+                  "rect": {
+                    "x": 16,
+                    "y": 1755,
+                    "w": 358,
+                    "h": 16
+                  },
+                  "styles": {
+                    "fontFamily": "system-ui",
+                    "fontSize": "13px",
+                    "fontWeight": "600",
+                    "lineHeight": "16px",
+                    "color": "#4e5f7e",
+                    "padding": "0px 4px"
+                  }
+                },
+                {
+                  "id": "n119",
+                  "name": "div",
+                  "component": "SettingsSection",
+                  "componentPath": [
+                    "DataRoutes",
+                    "RenderErrorBoundary",
+                    "ComboEdit",
+                    "SettingsSection"
+                  ],
+                  "sourceFile": "src/pages/combo/combo-edit/ui/ComboEdit.tsx:485",
+                  "tag": "div",
+                  "kind": "section",
+                  "classes": "flex flex-col gap-4 rounded-2xl border border-border bg-surface p-4",
+                  "rect": {
+                    "x": 16,
+                    "y": 1779,
+                    "w": 358,
+                    "h": 156
+                  },
+                  "styles": {
+                    "background": "#ffffff",
+                    "borderRadius": "16px",
+                    "padding": "16px",
+                    "gap": "16px",
+                    "border": "1px solid #132f6117"
+                  },
+                  "children": [
+                    {
+                      "id": "n112",
+                      "name": "Holati",
+                      "component": "SettingsSection",
+                      "componentPath": [
+                        "DataRoutes",
+                        "RenderErrorBoundary",
+                        "ComboEdit",
+                        "SettingsSection"
+                      ],
+                      "sourceFile": "src/pages/combo/combo-edit/ui/ComboEdit.tsx:485",
+                      "tag": "span",
+                      "kind": "text",
+                      "text": "Holati",
+                      "classes": "text-sm font-medium text-text",
+                      "rect": {
+                        "x": 33,
+                        "y": 1796,
+                        "w": 324,
+                        "h": 20
+                      },
+                      "styles": {
+                        "fontFamily": "Inter",
+                        "fontSize": "14px",
+                        "fontWeight": "500",
+                        "lineHeight": "20px",
+                        "color": "#132f61"
+                      }
+                    },
+                    {
+                      "id": "n113",
+                      "name": "ChoiceChip",
+                      "component": "ChoiceChip",
+                      "componentPath": [
+                        "RenderErrorBoundary",
+                        "ComboEdit",
+                        "SettingsSection",
+                        "ChoiceChip"
+                      ],
+                      "sourceFile": "src/pages/combo/combo-edit/ui/ComboEdit.tsx:492",
+                      "tag": "button",
+                      "kind": "button",
+                      "text": "Yoqilgan",
+                      "classes": "inline-flex min-h-9 items-center gap-1 rounded-full border px-3 text-sm",
+                      "rect": {
+                        "x": 33,
+                        "y": 1824,
+                        "w": 85,
+                        "h": 36
+                      },
+                      "styles": {
+                        "fontFamily": "Inter",
+                        "fontSize": "14px",
+                        "fontWeight": "600",
+                        "lineHeight": "20px",
+                        "color": "#ee5128",
+                        "background": "#ee51281f",
+                        "borderRadius": "33554400px",
+                        "padding": "0px 12px",
+                        "gap": "4px",
+                        "border": "1px solid #ee5128"
+                      }
+                    },
+                    {
+                      "id": "n114",
+                      "name": "ChoiceChip",
+                      "component": "ChoiceChip",
+                      "componentPath": [
+                        "RenderErrorBoundary",
+                        "ComboEdit",
+                        "SettingsSection",
+                        "ChoiceChip"
+                      ],
+                      "sourceFile": "src/pages/combo/combo-edit/ui/ComboEdit.tsx:498",
+                      "tag": "button",
+                      "kind": "button",
+                      "text": "O'chirilgan",
+                      "classes": "inline-flex min-h-9 items-center gap-1 rounded-full border px-3 text-sm",
+                      "rect": {
+                        "x": 124,
+                        "y": 1824,
+                        "w": 97,
+                        "h": 36
+                      },
+                      "styles": {
+                        "fontFamily": "Inter",
+                        "fontSize": "14px",
+                        "fontWeight": "400",
+                        "lineHeight": "20px",
+                        "color": "#132f61",
+                        "background": "#ffffff",
+                        "borderRadius": "33554400px",
+                        "padding": "0px 12px",
+                        "gap": "4px",
+                        "border": "1px solid #132f6117"
+                      }
+                    },
+                    {
+                      "id": "n116",
+                      "name": "button",
+                      "component": "SettingsSection",
+                      "componentPath": [
+                        "DataRoutes",
+                        "RenderErrorBoundary",
+                        "ComboEdit",
+                        "SettingsSection"
+                      ],
+                      "sourceFile": "src/pages/combo/combo-edit/ui/ComboEdit.tsx:485",
+                      "tag": "button",
+                      "kind": "button",
+                      "classes": "tgui-b5d680db78c4cc2e tgui-34eb6f8b96874d40 tgui-117e77cd385a9c8d tgui-91bda9a36246a33c tgui-1a16a49d89076ff4 tgui-55e8aa7f5cea2280 tgui-726846958fe7f4a0 transition-transform",
+                      "rect": {
+                        "x": 33,
+                        "y": 1876,
+                        "w": 197,
+                        "h": 42
+                      },
+                      "styles": {
+                        "fontFamily": "Inter",
+                        "fontSize": "16px",
+                        "fontWeight": "400",
+                        "lineHeight": "24px",
+                        "color": "#ee5128",
+                        "borderRadius": "12px",
+                        "padding": "8px 14px",
+                        "gap": "8px"
+                      },
+                      "children": [
+                        {
+                          "id": "n115",
+                          "name": "Share2",
+                          "component": "Share2",
+                          "componentPath": [
+                            "RenderErrorBoundary",
+                            "ComboEdit",
+                            "SettingsSection",
+                            "Share2"
+                          ],
+                          "sourceFile": "src/pages/combo/combo-edit/ui/ComboEdit.tsx:514",
+                          "tag": "svg",
+                          "kind": "component",
+                          "rect": {
+                            "x": 88,
+                            "y": 1888,
+                            "w": 18,
+                            "h": 18
+                          },
+                          "styles": {}
+                        }
+                      ]
+                    },
+                    {
+                      "id": "n118",
+                      "name": "button",
+                      "component": "SettingsSection",
+                      "componentPath": [
+                        "DataRoutes",
+                        "RenderErrorBoundary",
+                        "ComboEdit",
+                        "SettingsSection"
+                      ],
+                      "sourceFile": "src/pages/combo/combo-edit/ui/ComboEdit.tsx:485",
+                      "tag": "button",
+                      "kind": "button",
+                      "classes": "tgui-b5d680db78c4cc2e tgui-34eb6f8b96874d40 tgui-117e77cd385a9c8d tgui-48956537c34690db tgui-1a16a49d89076ff4 tgui-55e8aa7f5cea2280 shrink-0 !text-danger",
+                      "rect": {
+                        "x": 238,
+                        "y": 1876,
+                        "w": 119,
+                        "h": 42
+                      },
+                      "styles": {
+                        "fontFamily": "Inter",
+                        "fontSize": "16px",
+                        "fontWeight": "400",
+                        "lineHeight": "24px",
+                        "color": "#d4373c",
+                        "borderRadius": "12px",
+                        "padding": "8px 14px",
+                        "gap": "8px"
+                      },
+                      "children": [
+                        {
+                          "id": "n117",
+                          "name": "Trash2",
+                          "component": "Trash2",
+                          "componentPath": [
+                            "RenderErrorBoundary",
+                            "ComboEdit",
+                            "SettingsSection",
+                            "Trash2"
+                          ],
+                          "sourceFile": "src/pages/combo/combo-edit/ui/ComboEdit.tsx:524",
+                          "tag": "svg",
+                          "kind": "component",
+                          "rect": {
+                            "x": 252,
+                            "y": 1888,
+                            "w": 18,
+                            "h": 18
+                          },
+                          "styles": {}
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "n124",
+          "name": "ComboEdit",
+          "component": "ComboEdit",
+          "componentPath": [
+            "DataRoutes",
+            "RenderErrorBoundary",
+            "ComboEdit"
+          ],
+          "sourceFile": "src/shared/layouts/base-layout/BaseLayout.tsx:65",
+          "tag": "div",
+          "kind": "component",
+          "classes": "tgui-7a5facec9dc28fae tgui-01790b7e59088ea5 border-t border-border bg-bg transition-transform duration-200 ease-out",
+          "rect": {
+            "x": 0,
+            "y": 2031,
+            "w": 390,
+            "h": 67
+          },
+          "styles": {
+            "background": "#f8f4eee0",
+            "border": "1px solid #132f6117"
+          },
+          "children": [
+            {
+              "id": "n122",
+              "name": "Button · Bekor qilish",
+              "component": "ComboEdit",
+              "componentPath": [
+                "DataRoutes",
+                "RenderErrorBoundary",
+                "ComboEdit"
+              ],
+              "sourceFile": "src/shared/layouts/base-layout/BaseLayout.tsx:65",
+              "tag": "button",
+              "kind": "button",
+              "text": "Bekor qilish",
+              "classes": "tgui-b5d680db78c4cc2e tgui-34eb6f8b96874d40 tgui-117e77cd385a9c8d tgui-48956537c34690db tgui-1a16a49d89076ff4 tgui-55e8aa7f5cea2280 shrink-0 transition-transform",
+              "rect": {
+                "x": 16,
+                "y": 2044,
+                "w": 111,
+                "h": 42
+              },
+              "styles": {
+                "fontFamily": "Inter",
+                "fontSize": "16px",
+                "fontWeight": "400",
+                "lineHeight": "24px",
+                "color": "#ee5128",
+                "borderRadius": "12px",
+                "padding": "8px 14px",
+                "gap": "8px"
+              }
+            },
+            {
+              "id": "n123",
+              "name": "Button · Saqlash",
+              "component": "ComboEdit",
+              "componentPath": [
+                "DataRoutes",
+                "RenderErrorBoundary",
+                "ComboEdit"
+              ],
+              "sourceFile": "src/shared/layouts/base-layout/BaseLayout.tsx:65",
+              "tag": "button",
+              "kind": "button",
+              "text": "Saqlash",
+              "classes": "tgui-b5d680db78c4cc2e tgui-34eb6f8b96874d40 tgui-117e77cd385a9c8d tgui-8a1ca9efa24f4809 tgui-1a16a49d89076ff4 tgui-55e8aa7f5cea2280 tgui-726846958fe7f4a0 transition-transform",
+              "rect": {
+                "x": 139,
+                "y": 2044,
+                "w": 235,
+                "h": 42
+              },
+              "styles": {
+                "fontFamily": "Inter",
+                "fontSize": "16px",
+                "fontWeight": "400",
+                "lineHeight": "24px",
+                "color": "#ffffff",
+                "background": "#ee5128",
+                "borderRadius": "12px",
+                "padding": "8px 14px",
+                "gap": "8px"
+              }
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

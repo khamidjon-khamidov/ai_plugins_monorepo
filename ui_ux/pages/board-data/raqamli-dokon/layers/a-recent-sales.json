@@ -1,0 +1,2065 @@
+{
+  "version": 1,
+  "screenId": "a-recent-sales",
+  "width": 390,
+  "height": 844,
+  "capturedAt": "2026-12-24 20:13",
+  "nodeCount": 74,
+  "nodes": [
+    {
+      "id": "n74",
+      "name": "RenderErrorBoundary",
+      "component": "RenderErrorBoundary",
+      "componentPath": [
+        "DataRoutes",
+        "RenderErrorBoundary"
+      ],
+      "sourceFile": "src/app/App.tsx:8",
+      "tag": "div",
+      "kind": "component",
+      "classes": "min-h-screen",
+      "rect": {
+        "x": 0,
+        "y": 0,
+        "w": 390,
+        "h": 844
+      },
+      "styles": {},
+      "children": [
+        {
+          "id": "n73",
+          "name": "RecentSales",
+          "component": "RecentSales",
+          "componentPath": [
+            "DataRoutes",
+            "RenderErrorBoundary",
+            "RecentSales"
+          ],
+          "sourceFile": "src/shared/layouts/base-layout/BaseLayout.tsx:65",
+          "tag": "div",
+          "kind": "component",
+          "rect": {
+            "x": 0,
+            "y": 0,
+            "w": 390,
+            "h": 753
+          },
+          "styles": {
+            "padding": "16px 0px 0px 0px"
+          },
+          "children": [
+            {
+              "id": "n3",
+              "name": "ScreenTitle",
+              "component": "ScreenTitle",
+              "componentPath": [
+                "DataRoutes",
+                "RenderErrorBoundary",
+                "RecentSales",
+                "ScreenTitle"
+              ],
+              "sourceFile": "src/pages/stats/recent-sales/ui/RecentSales.tsx:59",
+              "tag": "header",
+              "kind": "component",
+              "classes": "rd-rise flex items-end justify-between gap-3 pb-1",
+              "rect": {
+                "x": 16,
+                "y": 16,
+                "w": 358,
+                "h": 59
+              },
+              "styles": {
+                "padding": "0px 0px 4px 0px",
+                "gap": "12px"
+              },
+              "children": [
+                {
+                  "id": "n1",
+                  "name": "So'nggi sotuvlar",
+                  "component": "ScreenTitle",
+                  "componentPath": [
+                    "DataRoutes",
+                    "RenderErrorBoundary",
+                    "RecentSales",
+                    "ScreenTitle"
+                  ],
+                  "sourceFile": "src/pages/stats/recent-sales/ui/RecentSales.tsx:59",
+                  "tag": "h1",
+                  "kind": "text",
+                  "text": "So'nggi sotuvlar",
+                  "classes": "text-[1.625rem] font-semibold leading-tight tracking-[-0.025em] text-text",
+                  "rect": {
+                    "x": 16,
+                    "y": 16,
+                    "w": 185,
+                    "h": 33
+                  },
+                  "styles": {
+                    "fontFamily": "Inter",
+                    "fontSize": "26px",
+                    "fontWeight": "600",
+                    "lineHeight": "33px",
+                    "color": "#132f61"
+                  }
+                },
+                {
+                  "id": "n2",
+                  "name": "Oxirgi 6 ta sotuv",
+                  "component": "ScreenTitle",
+                  "componentPath": [
+                    "DataRoutes",
+                    "RenderErrorBoundary",
+                    "RecentSales",
+                    "ScreenTitle"
+                  ],
+                  "sourceFile": "src/pages/stats/recent-sales/ui/RecentSales.tsx:59",
+                  "tag": "p",
+                  "kind": "text",
+                  "text": "Oxirgi 6 ta sotuv",
+                  "classes": "mt-0.5 text-sm text-text-secondary",
+                  "rect": {
+                    "x": 16,
+                    "y": 51,
+                    "w": 185,
+                    "h": 20
+                  },
+                  "styles": {
+                    "fontFamily": "Inter",
+                    "fontSize": "14px",
+                    "fontWeight": "400",
+                    "lineHeight": "20px",
+                    "color": "#4e5f7e"
+                  }
+                }
+              ]
+            },
+            {
+              "id": "n28",
+              "name": "section",
+              "component": "RecentSales",
+              "componentPath": [
+                "DataRoutes",
+                "RenderErrorBoundary",
+                "RecentSales"
+              ],
+              "sourceFile": "src/shared/layouts/base-layout/BaseLayout.tsx:65",
+              "tag": "section",
+              "kind": "section",
+              "classes": "flex flex-col gap-2",
+              "rect": {
+                "x": 16,
+                "y": 91,
+                "w": 358,
+                "h": 212
+              },
+              "styles": {
+                "gap": "8px"
+              },
+              "children": [
+                {
+                  "id": "n4",
+                  "name": "Bugun",
+                  "component": "RecentSales",
+                  "componentPath": [
+                    "DataRoutes",
+                    "RenderErrorBoundary",
+                    "RecentSales"
+                  ],
+                  "sourceFile": "src/shared/layouts/base-layout/BaseLayout.tsx:65",
+                  "tag": "span",
+                  "kind": "text",
+                  "text": "Bugun",
+                  "classes": "text-sm font-semibold text-text",
+                  "rect": {
+                    "x": 20,
+                    "y": 91,
+                    "w": 44,
+                    "h": 20
+                  },
+                  "styles": {
+                    "fontFamily": "Inter",
+                    "fontSize": "14px",
+                    "fontWeight": "600",
+                    "lineHeight": "20px",
+                    "color": "#132f61"
+                  }
+                },
+                {
+                  "id": "n5",
+                  "name": "3 ta · 403 ming so'm",
+                  "component": "RecentSales",
+                  "componentPath": [
+                    "DataRoutes",
+                    "RenderErrorBoundary",
+                    "RecentSales"
+                  ],
+                  "sourceFile": "src/shared/layouts/base-layout/BaseLayout.tsx:65",
+                  "tag": "span",
+                  "kind": "text",
+                  "text": "3 ta · 403 ming so'm",
+                  "rect": {
+                    "x": 253,
+                    "y": 94,
+                    "w": 117,
+                    "h": 16
+                  },
+                  "styles": {
+                    "fontFamily": "Inter",
+                    "fontSize": "12px",
+                    "fontWeight": "400",
+                    "lineHeight": "16px",
+                    "color": "#4e5f7e"
+                  }
+                },
+                {
+                  "id": "n27",
+                  "name": "div",
+                  "component": "RecentSales",
+                  "componentPath": [
+                    "DataRoutes",
+                    "RenderErrorBoundary",
+                    "RecentSales"
+                  ],
+                  "sourceFile": "src/shared/layouts/base-layout/BaseLayout.tsx:65",
+                  "tag": "div",
+                  "kind": "section",
+                  "classes": "rounded-2xl bg-bg-subtle overflow-hidden divide-y divide-border/70",
+                  "rect": {
+                    "x": 16,
+                    "y": 119,
+                    "w": 358,
+                    "h": 184
+                  },
+                  "styles": {
+                    "background": "#f3ede4",
+                    "borderRadius": "16px"
+                  },
+                  "children": [
+                    {
+                      "id": "n12",
+                      "name": "LinkWithRef",
+                      "component": "LinkWithRef",
+                      "componentPath": [
+                        "RenderErrorBoundary",
+                        "RecentSales",
+                        "RecentSaleRow",
+                        "LinkWithRef"
+                      ],
+                      "sourceFile": "src/entities/recent-sale-row/ui/RecentSaleRow.tsx:15",
+                      "tag": "a",
+                      "kind": "button",
+                      "classes": "flex items-center gap-3 pl-3 pr-2 py-2.5 active:bg-border/40 transition-colors",
+                      "rect": {
+                        "x": 16,
+                        "y": 119,
+                        "w": 358,
+                        "h": 62
+                      },
+                      "styles": {
+                        "fontFamily": "Inter",
+                        "fontSize": "16px",
+                        "fontWeight": "400",
+                        "lineHeight": "24px",
+                        "color": "#132f61",
+                        "padding": "10px 8px 10px 12px",
+                        "gap": "12px"
+                      },
+                      "children": [
+                        {
+                          "id": "n6",
+                          "name": "1x 30 kunlik o'qish odati kursi, 1x Sog'lom ",
+                          "component": "LinkWithRef",
+                          "componentPath": [
+                            "RenderErrorBoundary",
+                            "RecentSales",
+                            "RecentSaleRow",
+                            "LinkWithRef"
+                          ],
+                          "sourceFile": "src/entities/recent-sale-row/ui/RecentSaleRow.tsx:15",
+                          "tag": "span",
+                          "kind": "text",
+                          "text": "1x 30 kunlik o'qish odati kursi, 1x Sog'lom ",
+                          "classes": "text-[15px] text-text font-medium truncate",
+                          "rect": {
+                            "x": 28,
+                            "y": 131,
+                            "w": 202,
+                            "h": 23
+                          },
+                          "styles": {
+                            "fontFamily": "Inter",
+                            "fontSize": "15px",
+                            "fontWeight": "500",
+                            "lineHeight": "23px",
+                            "color": "#132f61"
+                          }
+                        },
+                        {
+                          "id": "n7",
+                          "name": "250 ming",
+                          "component": "LinkWithRef",
+                          "componentPath": [
+                            "RenderErrorBoundary",
+                            "RecentSales",
+                            "RecentSaleRow",
+                            "LinkWithRef"
+                          ],
+                          "sourceFile": "src/entities/recent-sale-row/ui/RecentSaleRow.tsx:15",
+                          "tag": "span",
+                          "kind": "text",
+                          "text": "250 ming",
+                          "classes": "text-[15px] text-text font-semibold tabular-nums",
+                          "rect": {
+                            "x": 238,
+                            "y": 132,
+                            "w": 69,
+                            "h": 19
+                          },
+                          "styles": {
+                            "fontFamily": "Inter",
+                            "fontSize": "15px",
+                            "fontWeight": "600",
+                            "lineHeight": "23px",
+                            "color": "#132f61"
+                          }
+                        },
+                        {
+                          "id": "n8",
+                          "name": "so'm",
+                          "component": "LinkWithRef",
+                          "componentPath": [
+                            "RenderErrorBoundary",
+                            "RecentSales",
+                            "RecentSaleRow",
+                            "LinkWithRef"
+                          ],
+                          "sourceFile": "src/entities/recent-sale-row/ui/RecentSaleRow.tsx:15",
+                          "tag": "span",
+                          "kind": "text",
+                          "text": "so'm",
+                          "classes": "text-xs text-text-secondary",
+                          "rect": {
+                            "x": 307,
+                            "y": 135,
+                            "w": 31,
+                            "h": 15
+                          },
+                          "styles": {
+                            "fontFamily": "Inter",
+                            "fontSize": "12px",
+                            "fontWeight": "400",
+                            "lineHeight": "16px",
+                            "color": "#4e5f7e"
+                          }
+                        },
+                        {
+                          "id": "n9",
+                          "name": "#9012",
+                          "component": "LinkWithRef",
+                          "componentPath": [
+                            "RenderErrorBoundary",
+                            "RecentSales",
+                            "RecentSaleRow",
+                            "LinkWithRef"
+                          ],
+                          "sourceFile": "src/entities/recent-sale-row/ui/RecentSaleRow.tsx:15",
+                          "tag": "span",
+                          "kind": "text",
+                          "text": "#9012",
+                          "classes": "flex items-center gap-1.5 truncate",
+                          "rect": {
+                            "x": 28,
+                            "y": 153,
+                            "w": 39,
+                            "h": 16
+                          },
+                          "styles": {
+                            "fontFamily": "Inter",
+                            "fontSize": "12px",
+                            "fontWeight": "400",
+                            "lineHeight": "16px",
+                            "color": "#4e5f7e",
+                            "gap": "6px"
+                          }
+                        },
+                        {
+                          "id": "n10",
+                          "name": "14:12",
+                          "component": "LinkWithRef",
+                          "componentPath": [
+                            "RenderErrorBoundary",
+                            "RecentSales",
+                            "RecentSaleRow",
+                            "LinkWithRef"
+                          ],
+                          "sourceFile": "src/entities/recent-sale-row/ui/RecentSaleRow.tsx:15",
+                          "tag": "span",
+                          "kind": "text",
+                          "text": "14:12",
+                          "classes": "shrink-0",
+                          "rect": {
+                            "x": 304,
+                            "y": 153,
+                            "w": 34,
+                            "h": 16
+                          },
+                          "styles": {
+                            "fontFamily": "Inter",
+                            "fontSize": "12px",
+                            "fontWeight": "400",
+                            "lineHeight": "16px",
+                            "color": "#4e5f7e"
+                          }
+                        },
+                        {
+                          "id": "n11",
+                          "name": "ChevronRight",
+                          "component": "ChevronRight",
+                          "componentPath": [
+                            "RecentSales",
+                            "RecentSaleRow",
+                            "LinkWithRef",
+                            "ChevronRight"
+                          ],
+                          "sourceFile": "src/entities/recent-sale-row/ui/RecentSaleRow.tsx:40",
+                          "tag": "svg",
+                          "kind": "component",
+                          "rect": {
+                            "x": 350,
+                            "y": 141,
+                            "w": 16,
+                            "h": 16
+                          },
+                          "styles": {}
+                        }
+                      ]
+                    },
+                    {
+                      "id": "n19",
+                      "name": "LinkWithRef",
+                      "component": "LinkWithRef",
+                      "componentPath": [
+                        "RenderErrorBoundary",
+                        "RecentSales",
+                        "RecentSaleRow",
+                        "LinkWithRef"
+                      ],
+                      "sourceFile": "src/entities/recent-sale-row/ui/RecentSaleRow.tsx:15",
+                      "tag": "a",
+                      "kind": "button",
+                      "classes": "flex items-center gap-3 pl-3 pr-2 py-2.5 active:bg-border/40 transition-colors",
+                      "rect": {
+                        "x": 16,
+                        "y": 180,
+                        "w": 358,
+                        "h": 62
+                      },
+                      "styles": {
+                        "fontFamily": "Inter",
+                        "fontSize": "16px",
+                        "fontWeight": "400",
+                        "lineHeight": "24px",
+                        "color": "#132f61",
+                        "padding": "10px 8px 10px 12px",
+                        "gap": "12px"
+                      },
+                      "children": [
+                        {
+                          "id": "n13",
+                          "name": "1x Boshlang'ich ingliz tili mashq daftari",
+                          "component": "LinkWithRef",
+                          "componentPath": [
+                            "RenderErrorBoundary",
+                            "RecentSales",
+                            "RecentSaleRow",
+                            "LinkWithRef"
+                          ],
+                          "sourceFile": "src/entities/recent-sale-row/ui/RecentSaleRow.tsx:15",
+                          "tag": "span",
+                          "kind": "text",
+                          "text": "1x Boshlang'ich ingliz tili mashq daftari",
+                          "classes": "text-[15px] text-text font-medium truncate",
+                          "rect": {
+                            "x": 28,
+                            "y": 192,
+                            "w": 212,
+                            "h": 23
+                          },
+                          "styles": {
+                            "fontFamily": "Inter",
+                            "fontSize": "15px",
+                            "fontWeight": "500",
+                            "lineHeight": "23px",
+                            "color": "#132f61"
+                          }
+                        },
+                        {
+                          "id": "n14",
+                          "name": "65 ming",
+                          "component": "LinkWithRef",
+                          "componentPath": [
+                            "RenderErrorBoundary",
+                            "RecentSales",
+                            "RecentSaleRow",
+                            "LinkWithRef"
+                          ],
+                          "sourceFile": "src/entities/recent-sale-row/ui/RecentSaleRow.tsx:15",
+                          "tag": "span",
+                          "kind": "text",
+                          "text": "65 ming",
+                          "classes": "text-[15px] text-text font-semibold tabular-nums",
+                          "rect": {
+                            "x": 248,
+                            "y": 193,
+                            "w": 59,
+                            "h": 19
+                          },
+                          "styles": {
+                            "fontFamily": "Inter",
+                            "fontSize": "15px",
+                            "fontWeight": "600",
+                            "lineHeight": "23px",
+                            "color": "#132f61"
+                          }
+                        },
+                        {
+                          "id": "n15",
+                          "name": "so'm",
+                          "component": "LinkWithRef",
+                          "componentPath": [
+                            "RenderErrorBoundary",
+                            "RecentSales",
+                            "RecentSaleRow",
+                            "LinkWithRef"
+                          ],
+                          "sourceFile": "src/entities/recent-sale-row/ui/RecentSaleRow.tsx:15",
+                          "tag": "span",
+                          "kind": "text",
+                          "text": "so'm",
+                          "classes": "text-xs text-text-secondary",
+                          "rect": {
+                            "x": 307,
+                            "y": 196,
+                            "w": 31,
+                            "h": 15
+                          },
+                          "styles": {
+                            "fontFamily": "Inter",
+                            "fontSize": "12px",
+                            "fontWeight": "400",
+                            "lineHeight": "16px",
+                            "color": "#4e5f7e"
+                          }
+                        },
+                        {
+                          "id": "n16",
+                          "name": "#9011",
+                          "component": "LinkWithRef",
+                          "componentPath": [
+                            "RenderErrorBoundary",
+                            "RecentSales",
+                            "RecentSaleRow",
+                            "LinkWithRef"
+                          ],
+                          "sourceFile": "src/entities/recent-sale-row/ui/RecentSaleRow.tsx:15",
+                          "tag": "span",
+                          "kind": "text",
+                          "text": "#9011",
+                          "classes": "flex items-center gap-1.5 truncate",
+                          "rect": {
+                            "x": 28,
+                            "y": 215,
+                            "w": 39,
+                            "h": 16
+                          },
+                          "styles": {
+                            "fontFamily": "Inter",
+                            "fontSize": "12px",
+                            "fontWeight": "400",
+                            "lineHeight": "16px",
+                            "color": "#4e5f7e",
+                            "gap": "6px"
+                          }
+                        },
+                        {
+                          "id": "n17",
+                          "name": "11:12",
+                          "component": "LinkWithRef",
+                          "componentPath": [
+                            "RenderErrorBoundary",
+                            "RecentSales",
+                            "RecentSaleRow",
+                            "LinkWithRef"
+                          ],
+                          "sourceFile": "src/entities/recent-sale-row/ui/RecentSaleRow.tsx:15",
+                          "tag": "span",
+                          "kind": "text",
+                          "text": "11:12",
+                          "classes": "shrink-0",
+                          "rect": {
+                            "x": 304,
+                            "y": 215,
+                            "w": 34,
+                            "h": 16
+                          },
+                          "styles": {
+                            "fontFamily": "Inter",
+                            "fontSize": "12px",
+                            "fontWeight": "400",
+                            "lineHeight": "16px",
+                            "color": "#4e5f7e"
+                          }
+                        },
+                        {
+                          "id": "n18",
+                          "name": "ChevronRight",
+                          "component": "ChevronRight",
+                          "componentPath": [
+                            "RecentSales",
+                            "RecentSaleRow",
+                            "LinkWithRef",
+                            "ChevronRight"
+                          ],
+                          "sourceFile": "src/entities/recent-sale-row/ui/RecentSaleRow.tsx:40",
+                          "tag": "svg",
+                          "kind": "component",
+                          "rect": {
+                            "x": 350,
+                            "y": 202,
+                            "w": 16,
+                            "h": 16
+                          },
+                          "styles": {}
+                        }
+                      ]
+                    },
+                    {
+                      "id": "n26",
+                      "name": "LinkWithRef",
+                      "component": "LinkWithRef",
+                      "componentPath": [
+                        "RenderErrorBoundary",
+                        "RecentSales",
+                        "RecentSaleRow",
+                        "LinkWithRef"
+                      ],
+                      "sourceFile": "src/entities/recent-sale-row/ui/RecentSaleRow.tsx:15",
+                      "tag": "a",
+                      "kind": "button",
+                      "classes": "flex items-center gap-3 pl-3 pr-2 py-2.5 active:bg-border/40 transition-colors",
+                      "rect": {
+                        "x": 16,
+                        "y": 242,
+                        "w": 358,
+                        "h": 61
+                      },
+                      "styles": {
+                        "fontFamily": "Inter",
+                        "fontSize": "16px",
+                        "fontWeight": "400",
+                        "lineHeight": "24px",
+                        "color": "#132f61",
+                        "padding": "10px 8px 10px 12px",
+                        "gap": "12px"
+                      },
+                      "children": [
+                        {
+                          "id": "n20",
+                          "name": "1x Montessori uy mashg'ulotlari (0-6 yosh)",
+                          "component": "LinkWithRef",
+                          "componentPath": [
+                            "RenderErrorBoundary",
+                            "RecentSales",
+                            "RecentSaleRow",
+                            "LinkWithRef"
+                          ],
+                          "sourceFile": "src/entities/recent-sale-row/ui/RecentSaleRow.tsx:15",
+                          "tag": "span",
+                          "kind": "text",
+                          "text": "1x Montessori uy mashg'ulotlari (0-6 yosh)",
+                          "classes": "text-[15px] text-text font-medium truncate",
+                          "rect": {
+                            "x": 28,
+                            "y": 254,
+                            "w": 212,
+                            "h": 23
+                          },
+                          "styles": {
+                            "fontFamily": "Inter",
+                            "fontSize": "15px",
+                            "fontWeight": "500",
+                            "lineHeight": "23px",
+                            "color": "#132f61"
+                          }
+                        },
+                        {
+                          "id": "n21",
+                          "name": "88 ming",
+                          "component": "LinkWithRef",
+                          "componentPath": [
+                            "RenderErrorBoundary",
+                            "RecentSales",
+                            "RecentSaleRow",
+                            "LinkWithRef"
+                          ],
+                          "sourceFile": "src/entities/recent-sale-row/ui/RecentSaleRow.tsx:15",
+                          "tag": "span",
+                          "kind": "text",
+                          "text": "88 ming",
+                          "classes": "text-[15px] text-text font-semibold tabular-nums",
+                          "rect": {
+                            "x": 248,
+                            "y": 255,
+                            "w": 59,
+                            "h": 19
+                          },
+                          "styles": {
+                            "fontFamily": "Inter",
+                            "fontSize": "15px",
+                            "fontWeight": "600",
+                            "lineHeight": "23px",
+                            "color": "#132f61"
+                          }
+                        },
+                        {
+                          "id": "n22",
+                          "name": "so'm",
+                          "component": "LinkWithRef",
+                          "componentPath": [
+                            "RenderErrorBoundary",
+                            "RecentSales",
+                            "RecentSaleRow",
+                            "LinkWithRef"
+                          ],
+                          "sourceFile": "src/entities/recent-sale-row/ui/RecentSaleRow.tsx:15",
+                          "tag": "span",
+                          "kind": "text",
+                          "text": "so'm",
+                          "classes": "text-xs text-text-secondary",
+                          "rect": {
+                            "x": 307,
+                            "y": 258,
+                            "w": 31,
+                            "h": 15
+                          },
+                          "styles": {
+                            "fontFamily": "Inter",
+                            "fontSize": "12px",
+                            "fontWeight": "400",
+                            "lineHeight": "16px",
+                            "color": "#4e5f7e"
+                          }
+                        },
+                        {
+                          "id": "n23",
+                          "name": "#9010",
+                          "component": "LinkWithRef",
+                          "componentPath": [
+                            "RenderErrorBoundary",
+                            "RecentSales",
+                            "RecentSaleRow",
+                            "LinkWithRef"
+                          ],
+                          "sourceFile": "src/entities/recent-sale-row/ui/RecentSaleRow.tsx:15",
+                          "tag": "span",
+                          "kind": "text",
+                          "text": "#9010",
+                          "classes": "flex items-center gap-1.5 truncate",
+                          "rect": {
+                            "x": 28,
+                            "y": 276,
+                            "w": 39,
+                            "h": 16
+                          },
+                          "styles": {
+                            "fontFamily": "Inter",
+                            "fontSize": "12px",
+                            "fontWeight": "400",
+                            "lineHeight": "16px",
+                            "color": "#4e5f7e",
+                            "gap": "6px"
+                          }
+                        },
+                        {
+                          "id": "n24",
+                          "name": "07:12",
+                          "component": "LinkWithRef",
+                          "componentPath": [
+                            "RenderErrorBoundary",
+                            "RecentSales",
+                            "RecentSaleRow",
+                            "LinkWithRef"
+                          ],
+                          "sourceFile": "src/entities/recent-sale-row/ui/RecentSaleRow.tsx:15",
+                          "tag": "span",
+                          "kind": "text",
+                          "text": "07:12",
+                          "classes": "shrink-0",
+                          "rect": {
+                            "x": 304,
+                            "y": 276,
+                            "w": 34,
+                            "h": 16
+                          },
+                          "styles": {
+                            "fontFamily": "Inter",
+                            "fontSize": "12px",
+                            "fontWeight": "400",
+                            "lineHeight": "16px",
+                            "color": "#4e5f7e"
+                          }
+                        },
+                        {
+                          "id": "n25",
+                          "name": "ChevronRight",
+                          "component": "ChevronRight",
+                          "componentPath": [
+                            "RecentSales",
+                            "RecentSaleRow",
+                            "LinkWithRef",
+                            "ChevronRight"
+                          ],
+                          "sourceFile": "src/entities/recent-sale-row/ui/RecentSaleRow.tsx:40",
+                          "tag": "svg",
+                          "kind": "component",
+                          "rect": {
+                            "x": 350,
+                            "y": 264,
+                            "w": 16,
+                            "h": 16
+                          },
+                          "styles": {}
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "n39",
+              "name": "section",
+              "component": "RecentSales",
+              "componentPath": [
+                "DataRoutes",
+                "RenderErrorBoundary",
+                "RecentSales"
+              ],
+              "sourceFile": "src/shared/layouts/base-layout/BaseLayout.tsx:65",
+              "tag": "section",
+              "kind": "section",
+              "classes": "flex flex-col gap-2",
+              "rect": {
+                "x": 16,
+                "y": 318,
+                "w": 358,
+                "h": 89
+              },
+              "styles": {
+                "gap": "8px"
+              },
+              "children": [
+                {
+                  "id": "n29",
+                  "name": "Kecha",
+                  "component": "RecentSales",
+                  "componentPath": [
+                    "DataRoutes",
+                    "RenderErrorBoundary",
+                    "RecentSales"
+                  ],
+                  "sourceFile": "src/shared/layouts/base-layout/BaseLayout.tsx:65",
+                  "tag": "span",
+                  "kind": "text",
+                  "text": "Kecha",
+                  "classes": "text-sm font-semibold text-text",
+                  "rect": {
+                    "x": 20,
+                    "y": 318,
+                    "w": 42,
+                    "h": 20
+                  },
+                  "styles": {
+                    "fontFamily": "Inter",
+                    "fontSize": "14px",
+                    "fontWeight": "600",
+                    "lineHeight": "20px",
+                    "color": "#132f61"
+                  }
+                },
+                {
+                  "id": "n30",
+                  "name": "1 ta · 130 ming so'm",
+                  "component": "RecentSales",
+                  "componentPath": [
+                    "DataRoutes",
+                    "RenderErrorBoundary",
+                    "RecentSales"
+                  ],
+                  "sourceFile": "src/shared/layouts/base-layout/BaseLayout.tsx:65",
+                  "tag": "span",
+                  "kind": "text",
+                  "text": "1 ta · 130 ming so'm",
+                  "rect": {
+                    "x": 253,
+                    "y": 321,
+                    "w": 117,
+                    "h": 16
+                  },
+                  "styles": {
+                    "fontFamily": "Inter",
+                    "fontSize": "12px",
+                    "fontWeight": "400",
+                    "lineHeight": "16px",
+                    "color": "#4e5f7e"
+                  }
+                },
+                {
+                  "id": "n38",
+                  "name": "div",
+                  "component": "RecentSales",
+                  "componentPath": [
+                    "DataRoutes",
+                    "RenderErrorBoundary",
+                    "RecentSales"
+                  ],
+                  "sourceFile": "src/shared/layouts/base-layout/BaseLayout.tsx:65",
+                  "tag": "div",
+                  "kind": "section",
+                  "classes": "rounded-2xl bg-bg-subtle overflow-hidden divide-y divide-border/70",
+                  "rect": {
+                    "x": 16,
+                    "y": 346,
+                    "w": 358,
+                    "h": 61
+                  },
+                  "styles": {
+                    "background": "#f3ede4",
+                    "borderRadius": "16px"
+                  },
+                  "children": [
+                    {
+                      "id": "n37",
+                      "name": "LinkWithRef",
+                      "component": "LinkWithRef",
+                      "componentPath": [
+                        "RenderErrorBoundary",
+                        "RecentSales",
+                        "RecentSaleRow",
+                        "LinkWithRef"
+                      ],
+                      "sourceFile": "src/entities/recent-sale-row/ui/RecentSaleRow.tsx:15",
+                      "tag": "a",
+                      "kind": "button",
+                      "classes": "flex items-center gap-3 pl-3 pr-2 py-2.5 active:bg-border/40 transition-colors",
+                      "rect": {
+                        "x": 16,
+                        "y": 346,
+                        "w": 358,
+                        "h": 61
+                      },
+                      "styles": {
+                        "fontFamily": "Inter",
+                        "fontSize": "16px",
+                        "fontWeight": "400",
+                        "lineHeight": "24px",
+                        "color": "#132f61",
+                        "padding": "10px 8px 10px 12px",
+                        "gap": "12px"
+                      },
+                      "children": [
+                        {
+                          "id": "n31",
+                          "name": "1x 30 kunlik o'qish odati kursi",
+                          "component": "LinkWithRef",
+                          "componentPath": [
+                            "RenderErrorBoundary",
+                            "RecentSales",
+                            "RecentSaleRow",
+                            "LinkWithRef"
+                          ],
+                          "sourceFile": "src/entities/recent-sale-row/ui/RecentSaleRow.tsx:15",
+                          "tag": "span",
+                          "kind": "text",
+                          "text": "1x 30 kunlik o'qish odati kursi",
+                          "classes": "text-[15px] text-text font-medium truncate",
+                          "rect": {
+                            "x": 28,
+                            "y": 358,
+                            "w": 202,
+                            "h": 23
+                          },
+                          "styles": {
+                            "fontFamily": "Inter",
+                            "fontSize": "15px",
+                            "fontWeight": "500",
+                            "lineHeight": "23px",
+                            "color": "#132f61"
+                          }
+                        },
+                        {
+                          "id": "n32",
+                          "name": "130 ming",
+                          "component": "LinkWithRef",
+                          "componentPath": [
+                            "RenderErrorBoundary",
+                            "RecentSales",
+                            "RecentSaleRow",
+                            "LinkWithRef"
+                          ],
+                          "sourceFile": "src/entities/recent-sale-row/ui/RecentSaleRow.tsx:15",
+                          "tag": "span",
+                          "kind": "text",
+                          "text": "130 ming",
+                          "classes": "text-[15px] text-text font-semibold tabular-nums",
+                          "rect": {
+                            "x": 238,
+                            "y": 359,
+                            "w": 69,
+                            "h": 19
+                          },
+                          "styles": {
+                            "fontFamily": "Inter",
+                            "fontSize": "15px",
+                            "fontWeight": "600",
+                            "lineHeight": "23px",
+                            "color": "#132f61"
+                          }
+                        },
+                        {
+                          "id": "n33",
+                          "name": "so'm",
+                          "component": "LinkWithRef",
+                          "componentPath": [
+                            "RenderErrorBoundary",
+                            "RecentSales",
+                            "RecentSaleRow",
+                            "LinkWithRef"
+                          ],
+                          "sourceFile": "src/entities/recent-sale-row/ui/RecentSaleRow.tsx:15",
+                          "tag": "span",
+                          "kind": "text",
+                          "text": "so'm",
+                          "classes": "text-xs text-text-secondary",
+                          "rect": {
+                            "x": 307,
+                            "y": 362,
+                            "w": 31,
+                            "h": 15
+                          },
+                          "styles": {
+                            "fontFamily": "Inter",
+                            "fontSize": "12px",
+                            "fontWeight": "400",
+                            "lineHeight": "16px",
+                            "color": "#4e5f7e"
+                          }
+                        },
+                        {
+                          "id": "n34",
+                          "name": "#9009",
+                          "component": "LinkWithRef",
+                          "componentPath": [
+                            "RenderErrorBoundary",
+                            "RecentSales",
+                            "RecentSaleRow",
+                            "LinkWithRef"
+                          ],
+                          "sourceFile": "src/entities/recent-sale-row/ui/RecentSaleRow.tsx:15",
+                          "tag": "span",
+                          "kind": "text",
+                          "text": "#9009",
+                          "classes": "flex items-center gap-1.5 truncate",
+                          "rect": {
+                            "x": 28,
+                            "y": 381,
+                            "w": 39,
+                            "h": 16
+                          },
+                          "styles": {
+                            "fontFamily": "Inter",
+                            "fontSize": "12px",
+                            "fontWeight": "400",
+                            "lineHeight": "16px",
+                            "color": "#4e5f7e",
+                            "gap": "6px"
+                          }
+                        },
+                        {
+                          "id": "n35",
+                          "name": "16:12",
+                          "component": "LinkWithRef",
+                          "componentPath": [
+                            "RenderErrorBoundary",
+                            "RecentSales",
+                            "RecentSaleRow",
+                            "LinkWithRef"
+                          ],
+                          "sourceFile": "src/entities/recent-sale-row/ui/RecentSaleRow.tsx:15",
+                          "tag": "span",
+                          "kind": "text",
+                          "text": "16:12",
+                          "classes": "shrink-0",
+                          "rect": {
+                            "x": 304,
+                            "y": 381,
+                            "w": 34,
+                            "h": 16
+                          },
+                          "styles": {
+                            "fontFamily": "Inter",
+                            "fontSize": "12px",
+                            "fontWeight": "400",
+                            "lineHeight": "16px",
+                            "color": "#4e5f7e"
+                          }
+                        },
+                        {
+                          "id": "n36",
+                          "name": "ChevronRight",
+                          "component": "ChevronRight",
+                          "componentPath": [
+                            "RecentSales",
+                            "RecentSaleRow",
+                            "LinkWithRef",
+                            "ChevronRight"
+                          ],
+                          "sourceFile": "src/entities/recent-sale-row/ui/RecentSaleRow.tsx:40",
+                          "tag": "svg",
+                          "kind": "component",
+                          "rect": {
+                            "x": 350,
+                            "y": 368,
+                            "w": 16,
+                            "h": 16
+                          },
+                          "styles": {}
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "n50",
+              "name": "section",
+              "component": "RecentSales",
+              "componentPath": [
+                "DataRoutes",
+                "RenderErrorBoundary",
+                "RecentSales"
+              ],
+              "sourceFile": "src/shared/layouts/base-layout/BaseLayout.tsx:65",
+              "tag": "section",
+              "kind": "section",
+              "classes": "flex flex-col gap-2",
+              "rect": {
+                "x": 16,
+                "y": 423,
+                "w": 358,
+                "h": 89
+              },
+              "styles": {
+                "gap": "8px"
+              },
+              "children": [
+                {
+                  "id": "n40",
+                  "name": "22 Dekabr",
+                  "component": "RecentSales",
+                  "componentPath": [
+                    "DataRoutes",
+                    "RenderErrorBoundary",
+                    "RecentSales"
+                  ],
+                  "sourceFile": "src/shared/layouts/base-layout/BaseLayout.tsx:65",
+                  "tag": "span",
+                  "kind": "text",
+                  "text": "22 Dekabr",
+                  "classes": "text-sm font-semibold text-text",
+                  "rect": {
+                    "x": 20,
+                    "y": 423,
+                    "w": 71,
+                    "h": 20
+                  },
+                  "styles": {
+                    "fontFamily": "Inter",
+                    "fontSize": "14px",
+                    "fontWeight": "600",
+                    "lineHeight": "20px",
+                    "color": "#132f61"
+                  }
+                },
+                {
+                  "id": "n41",
+                  "name": "1 ta · 230 ming so'm",
+                  "component": "RecentSales",
+                  "componentPath": [
+                    "DataRoutes",
+                    "RenderErrorBoundary",
+                    "RecentSales"
+                  ],
+                  "sourceFile": "src/shared/layouts/base-layout/BaseLayout.tsx:65",
+                  "tag": "span",
+                  "kind": "text",
+                  "text": "1 ta · 230 ming so'm",
+                  "rect": {
+                    "x": 253,
+                    "y": 426,
+                    "w": 117,
+                    "h": 16
+                  },
+                  "styles": {
+                    "fontFamily": "Inter",
+                    "fontSize": "12px",
+                    "fontWeight": "400",
+                    "lineHeight": "16px",
+                    "color": "#4e5f7e"
+                  }
+                },
+                {
+                  "id": "n49",
+                  "name": "div",
+                  "component": "RecentSales",
+                  "componentPath": [
+                    "DataRoutes",
+                    "RenderErrorBoundary",
+                    "RecentSales"
+                  ],
+                  "sourceFile": "src/shared/layouts/base-layout/BaseLayout.tsx:65",
+                  "tag": "div",
+                  "kind": "section",
+                  "classes": "rounded-2xl bg-bg-subtle overflow-hidden divide-y divide-border/70",
+                  "rect": {
+                    "x": 16,
+                    "y": 451,
+                    "w": 358,
+                    "h": 61
+                  },
+                  "styles": {
+                    "background": "#f3ede4",
+                    "borderRadius": "16px"
+                  },
+                  "children": [
+                    {
+                      "id": "n48",
+                      "name": "LinkWithRef",
+                      "component": "LinkWithRef",
+                      "componentPath": [
+                        "RenderErrorBoundary",
+                        "RecentSales",
+                        "RecentSaleRow",
+                        "LinkWithRef"
+                      ],
+                      "sourceFile": "src/entities/recent-sale-row/ui/RecentSaleRow.tsx:15",
+                      "tag": "a",
+                      "kind": "button",
+                      "classes": "flex items-center gap-3 pl-3 pr-2 py-2.5 active:bg-border/40 transition-colors",
+                      "rect": {
+                        "x": 16,
+                        "y": 451,
+                        "w": 358,
+                        "h": 61
+                      },
+                      "styles": {
+                        "fontFamily": "Inter",
+                        "fontSize": "16px",
+                        "fontWeight": "400",
+                        "lineHeight": "24px",
+                        "color": "#132f61",
+                        "padding": "10px 8px 10px 12px",
+                        "gap": "12px"
+                      },
+                      "children": [
+                        {
+                          "id": "n42",
+                          "name": "2x Mantiqiy fikrlash o'yin kartalari (50 ta)",
+                          "component": "LinkWithRef",
+                          "componentPath": [
+                            "RenderErrorBoundary",
+                            "RecentSales",
+                            "RecentSaleRow",
+                            "LinkWithRef"
+                          ],
+                          "sourceFile": "src/entities/recent-sale-row/ui/RecentSaleRow.tsx:15",
+                          "tag": "span",
+                          "kind": "text",
+                          "text": "2x Mantiqiy fikrlash o'yin kartalari (50 ta)",
+                          "classes": "text-[15px] text-text font-medium truncate",
+                          "rect": {
+                            "x": 28,
+                            "y": 463,
+                            "w": 202,
+                            "h": 23
+                          },
+                          "styles": {
+                            "fontFamily": "Inter",
+                            "fontSize": "15px",
+                            "fontWeight": "500",
+                            "lineHeight": "23px",
+                            "color": "#132f61"
+                          }
+                        },
+                        {
+                          "id": "n43",
+                          "name": "230 ming",
+                          "component": "LinkWithRef",
+                          "componentPath": [
+                            "RenderErrorBoundary",
+                            "RecentSales",
+                            "RecentSaleRow",
+                            "LinkWithRef"
+                          ],
+                          "sourceFile": "src/entities/recent-sale-row/ui/RecentSaleRow.tsx:15",
+                          "tag": "span",
+                          "kind": "text",
+                          "text": "230 ming",
+                          "classes": "text-[15px] text-text font-semibold tabular-nums",
+                          "rect": {
+                            "x": 238,
+                            "y": 464,
+                            "w": 69,
+                            "h": 19
+                          },
+                          "styles": {
+                            "fontFamily": "Inter",
+                            "fontSize": "15px",
+                            "fontWeight": "600",
+                            "lineHeight": "23px",
+                            "color": "#132f61"
+                          }
+                        },
+                        {
+                          "id": "n44",
+                          "name": "so'm",
+                          "component": "LinkWithRef",
+                          "componentPath": [
+                            "RenderErrorBoundary",
+                            "RecentSales",
+                            "RecentSaleRow",
+                            "LinkWithRef"
+                          ],
+                          "sourceFile": "src/entities/recent-sale-row/ui/RecentSaleRow.tsx:15",
+                          "tag": "span",
+                          "kind": "text",
+                          "text": "so'm",
+                          "classes": "text-xs text-text-secondary",
+                          "rect": {
+                            "x": 307,
+                            "y": 467,
+                            "w": 31,
+                            "h": 15
+                          },
+                          "styles": {
+                            "fontFamily": "Inter",
+                            "fontSize": "12px",
+                            "fontWeight": "400",
+                            "lineHeight": "16px",
+                            "color": "#4e5f7e"
+                          }
+                        },
+                        {
+                          "id": "n45",
+                          "name": "#9008",
+                          "component": "LinkWithRef",
+                          "componentPath": [
+                            "RenderErrorBoundary",
+                            "RecentSales",
+                            "RecentSaleRow",
+                            "LinkWithRef"
+                          ],
+                          "sourceFile": "src/entities/recent-sale-row/ui/RecentSaleRow.tsx:15",
+                          "tag": "span",
+                          "kind": "text",
+                          "text": "#9008",
+                          "classes": "flex items-center gap-1.5 truncate",
+                          "rect": {
+                            "x": 28,
+                            "y": 485,
+                            "w": 39,
+                            "h": 16
+                          },
+                          "styles": {
+                            "fontFamily": "Inter",
+                            "fontSize": "12px",
+                            "fontWeight": "400",
+                            "lineHeight": "16px",
+                            "color": "#4e5f7e",
+                            "gap": "6px"
+                          }
+                        },
+                        {
+                          "id": "n46",
+                          "name": "16:12",
+                          "component": "LinkWithRef",
+                          "componentPath": [
+                            "RenderErrorBoundary",
+                            "RecentSales",
+                            "RecentSaleRow",
+                            "LinkWithRef"
+                          ],
+                          "sourceFile": "src/entities/recent-sale-row/ui/RecentSaleRow.tsx:15",
+                          "tag": "span",
+                          "kind": "text",
+                          "text": "16:12",
+                          "classes": "shrink-0",
+                          "rect": {
+                            "x": 304,
+                            "y": 485,
+                            "w": 34,
+                            "h": 16
+                          },
+                          "styles": {
+                            "fontFamily": "Inter",
+                            "fontSize": "12px",
+                            "fontWeight": "400",
+                            "lineHeight": "16px",
+                            "color": "#4e5f7e"
+                          }
+                        },
+                        {
+                          "id": "n47",
+                          "name": "ChevronRight",
+                          "component": "ChevronRight",
+                          "componentPath": [
+                            "RecentSales",
+                            "RecentSaleRow",
+                            "LinkWithRef",
+                            "ChevronRight"
+                          ],
+                          "sourceFile": "src/entities/recent-sale-row/ui/RecentSaleRow.tsx:40",
+                          "tag": "svg",
+                          "kind": "component",
+                          "rect": {
+                            "x": 350,
+                            "y": 473,
+                            "w": 16,
+                            "h": 16
+                          },
+                          "styles": {}
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "n61",
+              "name": "section",
+              "component": "RecentSales",
+              "componentPath": [
+                "DataRoutes",
+                "RenderErrorBoundary",
+                "RecentSales"
+              ],
+              "sourceFile": "src/shared/layouts/base-layout/BaseLayout.tsx:65",
+              "tag": "section",
+              "kind": "section",
+              "classes": "flex flex-col gap-2",
+              "rect": {
+                "x": 16,
+                "y": 527,
+                "w": 358,
+                "h": 89
+              },
+              "styles": {
+                "gap": "8px"
+              },
+              "children": [
+                {
+                  "id": "n51",
+                  "name": "21 Dekabr",
+                  "component": "RecentSales",
+                  "componentPath": [
+                    "DataRoutes",
+                    "RenderErrorBoundary",
+                    "RecentSales"
+                  ],
+                  "sourceFile": "src/shared/layouts/base-layout/BaseLayout.tsx:65",
+                  "tag": "span",
+                  "kind": "text",
+                  "text": "21 Dekabr",
+                  "classes": "text-sm font-semibold text-text",
+                  "rect": {
+                    "x": 20,
+                    "y": 527,
+                    "w": 71,
+                    "h": 20
+                  },
+                  "styles": {
+                    "fontFamily": "Inter",
+                    "fontSize": "14px",
+                    "fontWeight": "600",
+                    "lineHeight": "20px",
+                    "color": "#132f61"
+                  }
+                },
+                {
+                  "id": "n52",
+                  "name": "1 ta · 340 ming so'm",
+                  "component": "RecentSales",
+                  "componentPath": [
+                    "DataRoutes",
+                    "RenderErrorBoundary",
+                    "RecentSales"
+                  ],
+                  "sourceFile": "src/shared/layouts/base-layout/BaseLayout.tsx:65",
+                  "tag": "span",
+                  "kind": "text",
+                  "text": "1 ta · 340 ming so'm",
+                  "rect": {
+                    "x": 253,
+                    "y": 530,
+                    "w": 117,
+                    "h": 16
+                  },
+                  "styles": {
+                    "fontFamily": "Inter",
+                    "fontSize": "12px",
+                    "fontWeight": "400",
+                    "lineHeight": "16px",
+                    "color": "#4e5f7e"
+                  }
+                },
+                {
+                  "id": "n60",
+                  "name": "div",
+                  "component": "RecentSales",
+                  "componentPath": [
+                    "DataRoutes",
+                    "RenderErrorBoundary",
+                    "RecentSales"
+                  ],
+                  "sourceFile": "src/shared/layouts/base-layout/BaseLayout.tsx:65",
+                  "tag": "div",
+                  "kind": "section",
+                  "classes": "rounded-2xl bg-bg-subtle overflow-hidden divide-y divide-border/70",
+                  "rect": {
+                    "x": 16,
+                    "y": 555,
+                    "w": 358,
+                    "h": 61
+                  },
+                  "styles": {
+                    "background": "#f3ede4",
+                    "borderRadius": "16px"
+                  },
+                  "children": [
+                    {
+                      "id": "n59",
+                      "name": "LinkWithRef",
+                      "component": "LinkWithRef",
+                      "componentPath": [
+                        "RenderErrorBoundary",
+                        "RecentSales",
+                        "RecentSaleRow",
+                        "LinkWithRef"
+                      ],
+                      "sourceFile": "src/entities/recent-sale-row/ui/RecentSaleRow.tsx:15",
+                      "tag": "a",
+                      "kind": "button",
+                      "classes": "flex items-center gap-3 pl-3 pr-2 py-2.5 active:bg-border/40 transition-colors",
+                      "rect": {
+                        "x": 16,
+                        "y": 555,
+                        "w": 358,
+                        "h": 61
+                      },
+                      "styles": {
+                        "fontFamily": "Inter",
+                        "fontSize": "16px",
+                        "fontWeight": "400",
+                        "lineHeight": "24px",
+                        "color": "#132f61",
+                        "padding": "10px 8px 10px 12px",
+                        "gap": "12px"
+                      },
+                      "children": [
+                        {
+                          "id": "n53",
+                          "name": "1x Kitobxon bola to'plami",
+                          "component": "LinkWithRef",
+                          "componentPath": [
+                            "RenderErrorBoundary",
+                            "RecentSales",
+                            "RecentSaleRow",
+                            "LinkWithRef"
+                          ],
+                          "sourceFile": "src/entities/recent-sale-row/ui/RecentSaleRow.tsx:15",
+                          "tag": "span",
+                          "kind": "text",
+                          "text": "1x Kitobxon bola to'plami",
+                          "classes": "text-[15px] text-text font-medium truncate",
+                          "rect": {
+                            "x": 28,
+                            "y": 567,
+                            "w": 177,
+                            "h": 23
+                          },
+                          "styles": {
+                            "fontFamily": "Inter",
+                            "fontSize": "15px",
+                            "fontWeight": "500",
+                            "lineHeight": "23px",
+                            "color": "#132f61"
+                          }
+                        },
+                        {
+                          "id": "n54",
+                          "name": "340 ming",
+                          "component": "LinkWithRef",
+                          "componentPath": [
+                            "RenderErrorBoundary",
+                            "RecentSales",
+                            "RecentSaleRow",
+                            "LinkWithRef"
+                          ],
+                          "sourceFile": "src/entities/recent-sale-row/ui/RecentSaleRow.tsx:15",
+                          "tag": "span",
+                          "kind": "text",
+                          "text": "340 ming",
+                          "classes": "text-[15px] text-text font-semibold tabular-nums",
+                          "rect": {
+                            "x": 238,
+                            "y": 568,
+                            "w": 69,
+                            "h": 19
+                          },
+                          "styles": {
+                            "fontFamily": "Inter",
+                            "fontSize": "15px",
+                            "fontWeight": "600",
+                            "lineHeight": "23px",
+                            "color": "#132f61"
+                          }
+                        },
+                        {
+                          "id": "n55",
+                          "name": "so'm",
+                          "component": "LinkWithRef",
+                          "componentPath": [
+                            "RenderErrorBoundary",
+                            "RecentSales",
+                            "RecentSaleRow",
+                            "LinkWithRef"
+                          ],
+                          "sourceFile": "src/entities/recent-sale-row/ui/RecentSaleRow.tsx:15",
+                          "tag": "span",
+                          "kind": "text",
+                          "text": "so'm",
+                          "classes": "text-xs text-text-secondary",
+                          "rect": {
+                            "x": 307,
+                            "y": 571,
+                            "w": 31,
+                            "h": 15
+                          },
+                          "styles": {
+                            "fontFamily": "Inter",
+                            "fontSize": "12px",
+                            "fontWeight": "400",
+                            "lineHeight": "16px",
+                            "color": "#4e5f7e"
+                          }
+                        },
+                        {
+                          "id": "n56",
+                          "name": "#9007",
+                          "component": "LinkWithRef",
+                          "componentPath": [
+                            "RenderErrorBoundary",
+                            "RecentSales",
+                            "RecentSaleRow",
+                            "LinkWithRef"
+                          ],
+                          "sourceFile": "src/entities/recent-sale-row/ui/RecentSaleRow.tsx:15",
+                          "tag": "span",
+                          "kind": "text",
+                          "text": "#9007",
+                          "classes": "flex items-center gap-1.5 truncate",
+                          "rect": {
+                            "x": 28,
+                            "y": 590,
+                            "w": 39,
+                            "h": 16
+                          },
+                          "styles": {
+                            "fontFamily": "Inter",
+                            "fontSize": "12px",
+                            "fontWeight": "400",
+                            "lineHeight": "16px",
+                            "color": "#4e5f7e",
+                            "gap": "6px"
+                          }
+                        },
+                        {
+                          "id": "n57",
+                          "name": "16:12",
+                          "component": "LinkWithRef",
+                          "componentPath": [
+                            "RenderErrorBoundary",
+                            "RecentSales",
+                            "RecentSaleRow",
+                            "LinkWithRef"
+                          ],
+                          "sourceFile": "src/entities/recent-sale-row/ui/RecentSaleRow.tsx:15",
+                          "tag": "span",
+                          "kind": "text",
+                          "text": "16:12",
+                          "classes": "shrink-0",
+                          "rect": {
+                            "x": 304,
+                            "y": 590,
+                            "w": 34,
+                            "h": 16
+                          },
+                          "styles": {
+                            "fontFamily": "Inter",
+                            "fontSize": "12px",
+                            "fontWeight": "400",
+                            "lineHeight": "16px",
+                            "color": "#4e5f7e"
+                          }
+                        },
+                        {
+                          "id": "n58",
+                          "name": "ChevronRight",
+                          "component": "ChevronRight",
+                          "componentPath": [
+                            "RecentSales",
+                            "RecentSaleRow",
+                            "LinkWithRef",
+                            "ChevronRight"
+                          ],
+                          "sourceFile": "src/entities/recent-sale-row/ui/RecentSaleRow.tsx:40",
+                          "tag": "svg",
+                          "kind": "component",
+                          "rect": {
+                            "x": 350,
+                            "y": 577,
+                            "w": 16,
+                            "h": 16
+                          },
+                          "styles": {}
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "n72",
+              "name": "section",
+              "component": "RecentSales",
+              "componentPath": [
+                "DataRoutes",
+                "RenderErrorBoundary",
+                "RecentSales"
+              ],
+              "sourceFile": "src/shared/layouts/base-layout/BaseLayout.tsx:65",
+              "tag": "section",
+              "kind": "section",
+              "classes": "flex flex-col gap-2",
+              "rect": {
+                "x": 16,
+                "y": 632,
+                "w": 358,
+                "h": 90
+              },
+              "styles": {
+                "gap": "8px"
+              },
+              "children": [
+                {
+                  "id": "n62",
+                  "name": "20 Dekabr",
+                  "component": "RecentSales",
+                  "componentPath": [
+                    "DataRoutes",
+                    "RenderErrorBoundary",
+                    "RecentSales"
+                  ],
+                  "sourceFile": "src/shared/layouts/base-layout/BaseLayout.tsx:65",
+                  "tag": "span",
+                  "kind": "text",
+                  "text": "20 Dekabr",
+                  "classes": "text-sm font-semibold text-text",
+                  "rect": {
+                    "x": 20,
+                    "y": 632,
+                    "w": 71,
+                    "h": 20
+                  },
+                  "styles": {
+                    "fontFamily": "Inter",
+                    "fontSize": "14px",
+                    "fontWeight": "600",
+                    "lineHeight": "20px",
+                    "color": "#132f61"
+                  }
+                },
+                {
+                  "id": "n63",
+                  "name": "0 ta · 0 so'm · 1 sinov",
+                  "component": "RecentSales",
+                  "componentPath": [
+                    "DataRoutes",
+                    "RenderErrorBoundary",
+                    "RecentSales"
+                  ],
+                  "sourceFile": "src/shared/layouts/base-layout/BaseLayout.tsx:65",
+                  "tag": "span",
+                  "kind": "text",
+                  "text": "0 ta · 0 so'm · 1 sinov",
+                  "rect": {
+                    "x": 249,
+                    "y": 635,
+                    "w": 121,
+                    "h": 16
+                  },
+                  "styles": {
+                    "fontFamily": "Inter",
+                    "fontSize": "12px",
+                    "fontWeight": "400",
+                    "lineHeight": "16px",
+                    "color": "#4e5f7e"
+                  }
+                },
+                {
+                  "id": "n71",
+                  "name": "div",
+                  "component": "RecentSales",
+                  "componentPath": [
+                    "DataRoutes",
+                    "RenderErrorBoundary",
+                    "RecentSales"
+                  ],
+                  "sourceFile": "src/shared/layouts/base-layout/BaseLayout.tsx:65",
+                  "tag": "div",
+                  "kind": "section",
+                  "classes": "rounded-2xl bg-bg-subtle overflow-hidden divide-y divide-border/70",
+                  "rect": {
+                    "x": 16,
+                    "y": 660,
+                    "w": 358,
+                    "h": 62
+                  },
+                  "styles": {
+                    "background": "#f3ede4",
+                    "borderRadius": "16px"
+                  },
+                  "children": [
+                    {
+                      "id": "n70",
+                      "name": "LinkWithRef",
+                      "component": "LinkWithRef",
+                      "componentPath": [
+                        "RenderErrorBoundary",
+                        "RecentSales",
+                        "RecentSaleRow",
+                        "LinkWithRef"
+                      ],
+                      "sourceFile": "src/entities/recent-sale-row/ui/RecentSaleRow.tsx:15",
+                      "tag": "a",
+                      "kind": "button",
+                      "classes": "flex items-center gap-3 pl-3 pr-2 py-2.5 active:bg-border/40 transition-colors",
+                      "rect": {
+                        "x": 16,
+                        "y": 660,
+                        "w": 358,
+                        "h": 62
+                      },
+                      "styles": {
+                        "fontFamily": "Inter",
+                        "fontSize": "16px",
+                        "fontWeight": "400",
+                        "lineHeight": "24px",
+                        "color": "#132f61",
+                        "padding": "10px 8px 10px 12px",
+                        "gap": "12px"
+                      },
+                      "children": [
+                        {
+                          "id": "n64",
+                          "name": "1x Oila kutubxonasi kitoblar ro'yxati",
+                          "component": "LinkWithRef",
+                          "componentPath": [
+                            "RenderErrorBoundary",
+                            "RecentSales",
+                            "RecentSaleRow",
+                            "LinkWithRef"
+                          ],
+                          "sourceFile": "src/entities/recent-sale-row/ui/RecentSaleRow.tsx:15",
+                          "tag": "span",
+                          "kind": "text",
+                          "text": "1x Oila kutubxonasi kitoblar ro'yxati",
+                          "classes": "text-[15px] text-text font-medium truncate",
+                          "rect": {
+                            "x": 28,
+                            "y": 672,
+                            "w": 212,
+                            "h": 23
+                          },
+                          "styles": {
+                            "fontFamily": "Inter",
+                            "fontSize": "15px",
+                            "fontWeight": "500",
+                            "lineHeight": "23px",
+                            "color": "#132f61"
+                          }
+                        },
+                        {
+                          "id": "n65",
+                          "name": "45 ming",
+                          "component": "LinkWithRef",
+                          "componentPath": [
+                            "RenderErrorBoundary",
+                            "RecentSales",
+                            "RecentSaleRow",
+                            "LinkWithRef"
+                          ],
+                          "sourceFile": "src/entities/recent-sale-row/ui/RecentSaleRow.tsx:15",
+                          "tag": "span",
+                          "kind": "text",
+                          "text": "45 ming",
+                          "classes": "text-[15px] text-text font-semibold tabular-nums",
+                          "rect": {
+                            "x": 248,
+                            "y": 673,
+                            "w": 59,
+                            "h": 19
+                          },
+                          "styles": {
+                            "fontFamily": "Inter",
+                            "fontSize": "15px",
+                            "fontWeight": "600",
+                            "lineHeight": "23px",
+                            "color": "#132f61"
+                          }
+                        },
+                        {
+                          "id": "n66",
+                          "name": "so'm",
+                          "component": "LinkWithRef",
+                          "componentPath": [
+                            "RenderErrorBoundary",
+                            "RecentSales",
+                            "RecentSaleRow",
+                            "LinkWithRef"
+                          ],
+                          "sourceFile": "src/entities/recent-sale-row/ui/RecentSaleRow.tsx:15",
+                          "tag": "span",
+                          "kind": "text",
+                          "text": "so'm",
+                          "classes": "text-xs text-text-secondary",
+                          "rect": {
+                            "x": 307,
+                            "y": 676,
+                            "w": 31,
+                            "h": 15
+                          },
+                          "styles": {
+                            "fontFamily": "Inter",
+                            "fontSize": "12px",
+                            "fontWeight": "400",
+                            "lineHeight": "16px",
+                            "color": "#4e5f7e"
+                          }
+                        },
+                        {
+                          "id": "n67",
+                          "name": "TestOrderBadge",
+                          "component": "TestOrderBadge",
+                          "componentPath": [
+                            "RecentSales",
+                            "RecentSaleRow",
+                            "LinkWithRef",
+                            "TestOrderBadge"
+                          ],
+                          "sourceFile": "src/entities/recent-sale-row/ui/RecentSaleRow.tsx:32",
+                          "tag": "span",
+                          "kind": "component",
+                          "text": "Sinov",
+                          "classes": "shrink-0 rounded-md bg-border/60 text-text-secondary text-[10px] font-semibold uppercase tracking-wide",
+                          "rect": {
+                            "x": 73,
+                            "y": 694,
+                            "w": 45,
+                            "h": 17
+                          },
+                          "styles": {
+                            "fontFamily": "Inter",
+                            "fontSize": "10px",
+                            "fontWeight": "600",
+                            "lineHeight": "13px",
+                            "color": "#4e5f7e",
+                            "borderRadius": "14px",
+                            "padding": "2px 6px"
+                          }
+                        },
+                        {
+                          "id": "n68",
+                          "name": "16:12",
+                          "component": "LinkWithRef",
+                          "componentPath": [
+                            "RenderErrorBoundary",
+                            "RecentSales",
+                            "RecentSaleRow",
+                            "LinkWithRef"
+                          ],
+                          "sourceFile": "src/entities/recent-sale-row/ui/RecentSaleRow.tsx:15",
+                          "tag": "span",
+                          "kind": "text",
+                          "text": "16:12",
+                          "classes": "shrink-0",
+                          "rect": {
+                            "x": 304,
+                            "y": 694,
+                            "w": 34,
+                            "h": 17
+                          },
+                          "styles": {
+                            "fontFamily": "Inter",
+                            "fontSize": "12px",
+                            "fontWeight": "400",
+                            "lineHeight": "16px",
+                            "color": "#4e5f7e"
+                          }
+                        },
+                        {
+                          "id": "n69",
+                          "name": "ChevronRight",
+                          "component": "ChevronRight",
+                          "componentPath": [
+                            "RecentSales",
+                            "RecentSaleRow",
+                            "LinkWithRef",
+                            "ChevronRight"
+                          ],
+                          "sourceFile": "src/entities/recent-sale-row/ui/RecentSaleRow.tsx:40",
+                          "tag": "svg",
+                          "kind": "component",
+                          "rect": {
+                            "x": 350,
+                            "y": 682,
+                            "w": 16,
+                            "h": 16
+                          },
+                          "styles": {}
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,1932 @@
+{
+  "version": 1,
+  "screenId": "ac-a-month-editor",
+  "width": 390,
+  "height": 860,
+  "capturedAt": "2026-12-19 04:39",
+  "nodeCount": 69,
+  "nodes": [
+    {
+      "id": "n69",
+      "name": "AdminShell",
+      "component": "AdminShell",
+      "componentPath": [
+        "DataRoutes2",
+        "RenderErrorBoundary",
+        "AdminMonthEditorConcept",
+        "AdminShell"
+      ],
+      "sourceFile": "src/pages/AdminConcepts.tsx:193",
+      "tag": "div",
+      "kind": "component",
+      "classes": "min-h-screen bg-bg text-text",
+      "rect": {
+        "x": 0,
+        "y": 16,
+        "w": 390,
+        "h": 860
+      },
+      "styles": {
+        "background": "#f0f6ff"
+      },
+      "children": [
+        {
+          "id": "n52",
+          "name": "main",
+          "component": "AdminShell",
+          "componentPath": [
+            "DataRoutes2",
+            "RenderErrorBoundary",
+            "AdminMonthEditorConcept",
+            "AdminShell"
+          ],
+          "sourceFile": "src/pages/AdminConcepts.tsx:193",
+          "tag": "main",
+          "kind": "section",
+          "classes": "kk-page",
+          "rect": {
+            "x": 0,
+            "y": 16,
+            "w": 390,
+            "h": 839
+          },
+          "styles": {
+            "padding": "0px 16px 96px 16px"
+          },
+          "children": [
+            {
+              "id": "n5",
+              "name": "PageHeader",
+              "component": "PageHeader",
+              "componentPath": [
+                "RenderErrorBoundary",
+                "AdminMonthEditorConcept",
+                "AdminShell",
+                "PageHeader"
+              ],
+              "sourceFile": "src/pages/AdminConcepts.tsx:194",
+              "tag": "header",
+              "kind": "component",
+              "classes": "relative mt-4 text-center",
+              "rect": {
+                "x": 16,
+                "y": 16,
+                "w": 358,
+                "h": 44
+              },
+              "styles": {},
+              "children": [
+                {
+                  "id": "n1",
+                  "name": "6-oy · Qushlar",
+                  "component": "PageHeader",
+                  "componentPath": [
+                    "RenderErrorBoundary",
+                    "AdminMonthEditorConcept",
+                    "AdminShell",
+                    "PageHeader"
+                  ],
+                  "sourceFile": "src/pages/AdminConcepts.tsx:194",
+                  "tag": "h1",
+                  "kind": "text",
+                  "text": "6-oy · Qushlar",
+                  "classes": "text-xl font-extrabold",
+                  "rect": {
+                    "x": 16,
+                    "y": 16,
+                    "w": 358,
+                    "h": 28
+                  },
+                  "styles": {
+                    "fontFamily": "Inter",
+                    "fontSize": "20px",
+                    "fontWeight": "800",
+                    "lineHeight": "28px",
+                    "color": "#303744"
+                  }
+                },
+                {
+                  "id": "n2",
+                  "name": "1-yil dasturi",
+                  "component": "PageHeader",
+                  "componentPath": [
+                    "RenderErrorBoundary",
+                    "AdminMonthEditorConcept",
+                    "AdminShell",
+                    "PageHeader"
+                  ],
+                  "sourceFile": "src/pages/AdminConcepts.tsx:194",
+                  "tag": "p",
+                  "kind": "text",
+                  "text": "1-yil dasturi",
+                  "classes": "text-xs text-text-secondary",
+                  "rect": {
+                    "x": 16,
+                    "y": 44,
+                    "w": 358,
+                    "h": 16
+                  },
+                  "styles": {
+                    "fontFamily": "Inter",
+                    "fontSize": "12px",
+                    "fontWeight": "400",
+                    "lineHeight": "16px",
+                    "color": "#687386"
+                  }
+                },
+                {
+                  "id": "n4",
+                  "name": "Button · Material",
+                  "component": "PageHeader",
+                  "componentPath": [
+                    "RenderErrorBoundary",
+                    "AdminMonthEditorConcept",
+                    "AdminShell",
+                    "PageHeader"
+                  ],
+                  "sourceFile": "src/pages/AdminConcepts.tsx:194",
+                  "tag": "button",
+                  "kind": "button",
+                  "text": "Material",
+                  "classes": "inline-flex items-center gap-1 rounded-[var(--radius-md)] bg-accent px-2.5 py-1.5 text-xs",
+                  "rect": {
+                    "x": 288,
+                    "y": 24,
+                    "w": 86,
+                    "h": 28
+                  },
+                  "styles": {
+                    "fontFamily": "Inter",
+                    "fontSize": "12px",
+                    "fontWeight": "700",
+                    "lineHeight": "16px",
+                    "color": "#ffffff",
+                    "background": "#3478d4",
+                    "borderRadius": "14px",
+                    "padding": "6px 10px",
+                    "gap": "4px"
+                  },
+                  "children": [
+                    {
+                      "id": "n3",
+                      "name": "Plus",
+                      "component": "Plus",
+                      "componentPath": [
+                        "AdminMonthEditorConcept",
+                        "AdminShell",
+                        "PageHeader",
+                        "Plus"
+                      ],
+                      "sourceFile": "src/pages/AdminConcepts.tsx:202",
+                      "tag": "svg",
+                      "kind": "component",
+                      "rect": {
+                        "x": 298,
+                        "y": 31,
+                        "w": 14,
+                        "h": 14
+                      },
+                      "styles": {}
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "n9",
+              "name": "section",
+              "component": "AdminShell",
+              "componentPath": [
+                "DataRoutes2",
+                "RenderErrorBoundary",
+                "AdminMonthEditorConcept",
+                "AdminShell"
+              ],
+              "sourceFile": "src/pages/AdminConcepts.tsx:193",
+              "tag": "section",
+              "kind": "section",
+              "classes": "kk-card mt-3 p-1",
+              "rect": {
+                "x": 16,
+                "y": 72,
+                "w": 358,
+                "h": 42
+              },
+              "styles": {
+                "background": "#ffffff",
+                "borderRadius": "18px",
+                "padding": "4px",
+                "border": "1px solid #dce5f0"
+              },
+              "children": [
+                {
+                  "id": "n6",
+                  "name": "Button · Qadamlar (10)",
+                  "component": "AdminShell",
+                  "componentPath": [
+                    "DataRoutes2",
+                    "RenderErrorBoundary",
+                    "AdminMonthEditorConcept",
+                    "AdminShell"
+                  ],
+                  "sourceFile": "src/pages/AdminConcepts.tsx:193",
+                  "tag": "button",
+                  "kind": "button",
+                  "text": "Qadamlar (10)",
+                  "classes": "rounded-[var(--radius-sm)] py-2 text-text-secondary",
+                  "rect": {
+                    "x": 21,
+                    "y": 77,
+                    "w": 113,
+                    "h": 32
+                  },
+                  "styles": {
+                    "fontFamily": "Inter",
+                    "fontSize": "12px",
+                    "fontWeight": "700",
+                    "lineHeight": "16px",
+                    "color": "#687386",
+                    "borderRadius": "10px",
+                    "padding": "8px 0px"
+                  }
+                },
+                {
+                  "id": "n7",
+                  "name": "Button · Materiallar (11)",
+                  "component": "AdminShell",
+                  "componentPath": [
+                    "DataRoutes2",
+                    "RenderErrorBoundary",
+                    "AdminMonthEditorConcept",
+                    "AdminShell"
+                  ],
+                  "sourceFile": "src/pages/AdminConcepts.tsx:193",
+                  "tag": "button",
+                  "kind": "button",
+                  "text": "Materiallar (11)",
+                  "classes": "rounded-[var(--radius-sm)] bg-accent py-2 text-on-accent",
+                  "rect": {
+                    "x": 138,
+                    "y": 77,
+                    "w": 113,
+                    "h": 32
+                  },
+                  "styles": {
+                    "fontFamily": "Inter",
+                    "fontSize": "12px",
+                    "fontWeight": "700",
+                    "lineHeight": "16px",
+                    "color": "#ffffff",
+                    "background": "#3478d4",
+                    "borderRadius": "10px",
+                    "padding": "8px 0px"
+                  }
+                },
+                {
+                  "id": "n8",
+                  "name": "Button · Sozlamalar",
+                  "component": "AdminShell",
+                  "componentPath": [
+                    "DataRoutes2",
+                    "RenderErrorBoundary",
+                    "AdminMonthEditorConcept",
+                    "AdminShell"
+                  ],
+                  "sourceFile": "src/pages/AdminConcepts.tsx:193",
+                  "tag": "button",
+                  "kind": "button",
+                  "text": "Sozlamalar",
+                  "classes": "rounded-[var(--radius-sm)] py-2 text-text-secondary",
+                  "rect": {
+                    "x": 256,
+                    "y": 77,
+                    "w": 113,
+                    "h": 32
+                  },
+                  "styles": {
+                    "fontFamily": "Inter",
+                    "fontSize": "12px",
+                    "fontWeight": "700",
+                    "lineHeight": "16px",
+                    "color": "#687386",
+                    "borderRadius": "10px",
+                    "padding": "8px 0px"
+                  }
+                }
+              ]
+            },
+            {
+              "id": "n23",
+              "name": "section",
+              "component": "AdminShell",
+              "componentPath": [
+                "DataRoutes2",
+                "RenderErrorBoundary",
+                "AdminMonthEditorConcept",
+                "AdminShell"
+              ],
+              "sourceFile": "src/pages/AdminConcepts.tsx:193",
+              "tag": "section",
+              "kind": "section",
+              "classes": "kk-card mt-3 p-3.5",
+              "rect": {
+                "x": 16,
+                "y": 126,
+                "w": 358,
+                "h": 195
+              },
+              "styles": {
+                "background": "#ffffff",
+                "borderRadius": "18px",
+                "padding": "14px",
+                "border": "1px solid #dce5f0"
+              },
+              "children": [
+                {
+                  "id": "n11",
+                  "name": "span",
+                  "component": "AdminShell",
+                  "componentPath": [
+                    "DataRoutes2",
+                    "RenderErrorBoundary",
+                    "AdminMonthEditorConcept",
+                    "AdminShell"
+                  ],
+                  "sourceFile": "src/pages/AdminConcepts.tsx:193",
+                  "tag": "span",
+                  "kind": "section",
+                  "classes": "flex h-9 w-9 shrink-0 items-center justify-center rounded-lg bg-warning-soft",
+                  "rect": {
+                    "x": 31,
+                    "y": 141,
+                    "w": 36,
+                    "h": 36
+                  },
+                  "styles": {
+                    "background": "#fdf0dd",
+                    "borderRadius": "18px"
+                  },
+                  "children": [
+                    {
+                      "id": "n10",
+                      "name": "CalendarClock",
+                      "component": "CalendarClock",
+                      "componentPath": [
+                        "RenderErrorBoundary",
+                        "AdminMonthEditorConcept",
+                        "AdminShell",
+                        "CalendarClock"
+                      ],
+                      "sourceFile": "src/pages/AdminConcepts.tsx:234",
+                      "tag": "svg",
+                      "kind": "component",
+                      "rect": {
+                        "x": 40,
+                        "y": 150,
+                        "w": 18,
+                        "h": 18
+                      },
+                      "styles": {}
+                    }
+                  ]
+                },
+                {
+                  "id": "n12",
+                  "name": "Oldindan tayyorgarlik qoidasi",
+                  "component": "AdminShell",
+                  "componentPath": [
+                    "DataRoutes2",
+                    "RenderErrorBoundary",
+                    "AdminMonthEditorConcept",
+                    "AdminShell"
+                  ],
+                  "sourceFile": "src/pages/AdminConcepts.tsx:193",
+                  "tag": "h2",
+                  "kind": "text",
+                  "text": "Oldindan tayyorgarlik qoidasi",
+                  "classes": "text-sm font-extrabold text-text",
+                  "rect": {
+                    "x": 77,
+                    "y": 141,
+                    "w": 282,
+                    "h": 20
+                  },
+                  "styles": {
+                    "fontFamily": "Inter",
+                    "fontSize": "14px",
+                    "fontWeight": "800",
+                    "lineHeight": "20px",
+                    "color": "#303744"
+                  }
+                },
+                {
+                  "id": "n13",
+                  "name": "A’zo avvalgi oyning oxiriga qancha qolganda ",
+                  "component": "AdminShell",
+                  "componentPath": [
+                    "DataRoutes2",
+                    "RenderErrorBoundary",
+                    "AdminMonthEditorConcept",
+                    "AdminShell"
+                  ],
+                  "sourceFile": "src/pages/AdminConcepts.tsx:193",
+                  "tag": "p",
+                  "kind": "text",
+                  "text": "A’zo avvalgi oyning oxiriga qancha qolganda ",
+                  "classes": "mt-0.5 text-xs text-text-secondary",
+                  "rect": {
+                    "x": 77,
+                    "y": 163,
+                    "w": 282,
+                    "h": 32
+                  },
+                  "styles": {
+                    "fontFamily": "Inter",
+                    "fontSize": "12px",
+                    "fontWeight": "400",
+                    "lineHeight": "16px",
+                    "color": "#687386"
+                  }
+                },
+                {
+                  "id": "n14",
+                  "name": "Button · 7 kun oldin",
+                  "component": "AdminShell",
+                  "componentPath": [
+                    "DataRoutes2",
+                    "RenderErrorBoundary",
+                    "AdminMonthEditorConcept",
+                    "AdminShell"
+                  ],
+                  "sourceFile": "src/pages/AdminConcepts.tsx:193",
+                  "tag": "button",
+                  "kind": "button",
+                  "text": "7 kun oldin",
+                  "classes": "rounded-[var(--radius-sm)] border py-2 text-xs font-bold border-border bg-surface text-text-secondary",
+                  "rect": {
+                    "x": 31,
+                    "y": 207,
+                    "w": 105,
+                    "h": 34
+                  },
+                  "styles": {
+                    "fontFamily": "Inter",
+                    "fontSize": "12px",
+                    "fontWeight": "700",
+                    "lineHeight": "16px",
+                    "color": "#687386",
+                    "background": "#ffffff",
+                    "borderRadius": "10px",
+                    "padding": "8px 0px",
+                    "border": "1px solid #dce5f0"
+                  }
+                },
+                {
+                  "id": "n15",
+                  "name": "Button · 10 kun oldin",
+                  "component": "AdminShell",
+                  "componentPath": [
+                    "DataRoutes2",
+                    "RenderErrorBoundary",
+                    "AdminMonthEditorConcept",
+                    "AdminShell"
+                  ],
+                  "sourceFile": "src/pages/AdminConcepts.tsx:193",
+                  "tag": "button",
+                  "kind": "button",
+                  "text": "10 kun oldin",
+                  "classes": "rounded-[var(--radius-sm)] border py-2 text-xs font-bold border-accent bg-accent-soft text-accent",
+                  "rect": {
+                    "x": 142,
+                    "y": 207,
+                    "w": 105,
+                    "h": 34
+                  },
+                  "styles": {
+                    "fontFamily": "Inter",
+                    "fontSize": "12px",
+                    "fontWeight": "700",
+                    "lineHeight": "16px",
+                    "color": "#3478d4",
+                    "background": "#e4eefc",
+                    "borderRadius": "10px",
+                    "padding": "8px 0px",
+                    "border": "1px solid #3478d4"
+                  }
+                },
+                {
+                  "id": "n16",
+                  "name": "Button · 14 kun oldin",
+                  "component": "AdminShell",
+                  "componentPath": [
+                    "DataRoutes2",
+                    "RenderErrorBoundary",
+                    "AdminMonthEditorConcept",
+                    "AdminShell"
+                  ],
+                  "sourceFile": "src/pages/AdminConcepts.tsx:193",
+                  "tag": "button",
+                  "kind": "button",
+                  "text": "14 kun oldin",
+                  "classes": "rounded-[var(--radius-sm)] border py-2 text-xs font-bold border-border bg-surface text-text-secondary",
+                  "rect": {
+                    "x": 254,
+                    "y": 207,
+                    "w": 105,
+                    "h": 34
+                  },
+                  "styles": {
+                    "fontFamily": "Inter",
+                    "fontSize": "12px",
+                    "fontWeight": "700",
+                    "lineHeight": "16px",
+                    "color": "#687386",
+                    "background": "#ffffff",
+                    "borderRadius": "10px",
+                    "padding": "8px 0px",
+                    "border": "1px solid #dce5f0"
+                  }
+                },
+                {
+                  "id": "n22",
+                  "name": "div",
+                  "component": "AdminShell",
+                  "componentPath": [
+                    "DataRoutes2",
+                    "RenderErrorBoundary",
+                    "AdminMonthEditorConcept",
+                    "AdminShell"
+                  ],
+                  "sourceFile": "src/pages/AdminConcepts.tsx:193",
+                  "tag": "div",
+                  "kind": "section",
+                  "classes": "mt-3 flex items-center justify-between rounded-[var(--radius-md)] bg-bg-subtle px-3 py-2.5",
+                  "rect": {
+                    "x": 31,
+                    "y": 253,
+                    "w": 328,
+                    "h": 53
+                  },
+                  "styles": {
+                    "background": "#e7f0fd",
+                    "borderRadius": "14px",
+                    "padding": "10px 12px"
+                  },
+                  "children": [
+                    {
+                      "id": "n17",
+                      "name": "Bell",
+                      "component": "Bell",
+                      "componentPath": [
+                        "RenderErrorBoundary",
+                        "AdminMonthEditorConcept",
+                        "AdminShell",
+                        "Bell"
+                      ],
+                      "sourceFile": "src/pages/AdminConcepts.tsx:267",
+                      "tag": "svg",
+                      "kind": "component",
+                      "rect": {
+                        "x": 43,
+                        "y": 272,
+                        "w": 15,
+                        "h": 15
+                      },
+                      "styles": {}
+                    },
+                    {
+                      "id": "n18",
+                      "name": "Bot orqali avtomatik eslatma",
+                      "component": "AdminShell",
+                      "componentPath": [
+                        "DataRoutes2",
+                        "RenderErrorBoundary",
+                        "AdminMonthEditorConcept",
+                        "AdminShell"
+                      ],
+                      "sourceFile": "src/pages/AdminConcepts.tsx:193",
+                      "tag": "p",
+                      "kind": "text",
+                      "text": "Bot orqali avtomatik eslatma",
+                      "classes": "text-xs font-bold text-text",
+                      "rect": {
+                        "x": 66,
+                        "y": 263,
+                        "w": 187,
+                        "h": 16
+                      },
+                      "styles": {
+                        "fontFamily": "Inter",
+                        "fontSize": "12px",
+                        "fontWeight": "700",
+                        "lineHeight": "16px",
+                        "color": "#303744"
+                      }
+                    },
+                    {
+                      "id": "n19",
+                      "name": "10 kun va 3 kun qolganda yuboriladi",
+                      "component": "AdminShell",
+                      "componentPath": [
+                        "DataRoutes2",
+                        "RenderErrorBoundary",
+                        "AdminMonthEditorConcept",
+                        "AdminShell"
+                      ],
+                      "sourceFile": "src/pages/AdminConcepts.tsx:193",
+                      "tag": "p",
+                      "kind": "text",
+                      "text": "10 kun va 3 kun qolganda yuboriladi",
+                      "classes": "text-[11px] text-text-secondary",
+                      "rect": {
+                        "x": 66,
+                        "y": 279,
+                        "w": 187,
+                        "h": 17
+                      },
+                      "styles": {
+                        "fontFamily": "Inter",
+                        "fontSize": "11px",
+                        "fontWeight": "400",
+                        "lineHeight": "17px",
+                        "color": "#687386"
+                      }
+                    },
+                    {
+                      "id": "n21",
+                      "name": "span",
+                      "component": "AdminShell",
+                      "componentPath": [
+                        "DataRoutes2",
+                        "RenderErrorBoundary",
+                        "AdminMonthEditorConcept",
+                        "AdminShell"
+                      ],
+                      "sourceFile": "src/pages/AdminConcepts.tsx:193",
+                      "tag": "span",
+                      "kind": "section",
+                      "classes": "flex h-6 w-11 items-center justify-end rounded-full bg-accent p-0.5",
+                      "rect": {
+                        "x": 303,
+                        "y": 267,
+                        "w": 44,
+                        "h": 24
+                      },
+                      "styles": {
+                        "background": "#3478d4",
+                        "borderRadius": "33554400px",
+                        "padding": "2px"
+                      },
+                      "children": [
+                        {
+                          "id": "n20",
+                          "name": "span",
+                          "component": "AdminShell",
+                          "componentPath": [
+                            "DataRoutes2",
+                            "RenderErrorBoundary",
+                            "AdminMonthEditorConcept",
+                            "AdminShell"
+                          ],
+                          "sourceFile": "src/pages/AdminConcepts.tsx:193",
+                          "tag": "span",
+                          "kind": "section",
+                          "classes": "h-5 w-5 rounded-full bg-white shadow",
+                          "rect": {
+                            "x": 325,
+                            "y": 269,
+                            "w": 20,
+                            "h": 20
+                          },
+                          "styles": {
+                            "background": "#ffffff",
+                            "borderRadius": "33554400px"
+                          }
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "n35",
+              "name": "section",
+              "component": "AdminShell",
+              "componentPath": [
+                "DataRoutes2",
+                "RenderErrorBoundary",
+                "AdminMonthEditorConcept",
+                "AdminShell"
+              ],
+              "sourceFile": "src/pages/AdminConcepts.tsx:193",
+              "tag": "section",
+              "kind": "section",
+              "classes": "kk-card mt-3 p-3.5",
+              "rect": {
+                "x": 16,
+                "y": 333,
+                "w": 358,
+                "h": 167
+              },
+              "styles": {
+                "background": "#ffffff",
+                "borderRadius": "18px",
+                "padding": "14px",
+                "border": "1px solid #dce5f0"
+              },
+              "children": [
+                {
+                  "id": "n26",
+                  "name": "SectionHeader",
+                  "component": "SectionHeader",
+                  "componentPath": [
+                    "RenderErrorBoundary",
+                    "AdminMonthEditorConcept",
+                    "AdminShell",
+                    "SectionHeader"
+                  ],
+                  "sourceFile": "src/pages/AdminConcepts.tsx:283",
+                  "tag": "div",
+                  "kind": "component",
+                  "classes": "mb-2 flex items-center justify-between gap-2",
+                  "rect": {
+                    "x": 31,
+                    "y": 348,
+                    "w": 328,
+                    "h": 20
+                  },
+                  "styles": {
+                    "gap": "8px"
+                  },
+                  "children": [
+                    {
+                      "id": "n24",
+                      "name": "Chop etiladigan PDF (2)",
+                      "component": "SectionHeader",
+                      "componentPath": [
+                        "RenderErrorBoundary",
+                        "AdminMonthEditorConcept",
+                        "AdminShell",
+                        "SectionHeader"
+                      ],
+                      "sourceFile": "src/pages/AdminConcepts.tsx:283",
+                      "tag": "h2",
+                      "kind": "text",
+                      "text": "Chop etiladigan PDF (2)",
+                      "classes": "text-sm font-extrabold",
+                      "rect": {
+                        "x": 31,
+                        "y": 348,
+                        "w": 162,
+                        "h": 20
+                      },
+                      "styles": {
+                        "fontFamily": "Inter",
+                        "fontSize": "14px",
+                        "fontWeight": "800",
+                        "lineHeight": "20px",
+                        "color": "#303744"
+                      }
+                    },
+                    {
+                      "id": "n25",
+                      "name": "+ PDF yuklash",
+                      "component": "SectionHeader",
+                      "componentPath": [
+                        "RenderErrorBoundary",
+                        "AdminMonthEditorConcept",
+                        "AdminShell",
+                        "SectionHeader"
+                      ],
+                      "sourceFile": "src/pages/AdminConcepts.tsx:283",
+                      "tag": "span",
+                      "kind": "text",
+                      "text": "+ PDF yuklash",
+                      "classes": "text-xs font-semibold text-accent",
+                      "rect": {
+                        "x": 276,
+                        "y": 350,
+                        "w": 83,
+                        "h": 16
+                      },
+                      "styles": {
+                        "fontFamily": "Inter",
+                        "fontSize": "12px",
+                        "fontWeight": "600",
+                        "lineHeight": "16px",
+                        "color": "#3478d4"
+                      }
+                    }
+                  ]
+                },
+                {
+                  "id": "n27",
+                  "name": "FileText",
+                  "component": "FileText",
+                  "componentPath": [
+                    "RenderErrorBoundary",
+                    "AdminMonthEditorConcept",
+                    "AdminShell",
+                    "FileText"
+                  ],
+                  "sourceFile": "src/pages/AdminConcepts.tsx:297",
+                  "tag": "svg",
+                  "kind": "component",
+                  "rect": {
+                    "x": 44,
+                    "y": 393,
+                    "w": 16,
+                    "h": 16
+                  },
+                  "styles": {}
+                },
+                {
+                  "id": "n28",
+                  "name": "Qushlar kartochkalari.pdf",
+                  "component": "AdminShell",
+                  "componentPath": [
+                    "DataRoutes2",
+                    "RenderErrorBoundary",
+                    "AdminMonthEditorConcept",
+                    "AdminShell"
+                  ],
+                  "sourceFile": "src/pages/AdminConcepts.tsx:193",
+                  "tag": "p",
+                  "kind": "text",
+                  "text": "Qushlar kartochkalari.pdf",
+                  "classes": "text-xs font-bold text-text",
+                  "rect": {
+                    "x": 68,
+                    "y": 385,
+                    "w": 150,
+                    "h": 16
+                  },
+                  "styles": {
+                    "fontFamily": "Inter",
+                    "fontSize": "12px",
+                    "fontWeight": "700",
+                    "lineHeight": "16px",
+                    "color": "#303744"
+                  }
+                },
+                {
+                  "id": "n29",
+                  "name": "16 bet · 4.2 MB · 1,5–6 yosh",
+                  "component": "AdminShell",
+                  "componentPath": [
+                    "DataRoutes2",
+                    "RenderErrorBoundary",
+                    "AdminMonthEditorConcept",
+                    "AdminShell"
+                  ],
+                  "sourceFile": "src/pages/AdminConcepts.tsx:193",
+                  "tag": "p",
+                  "kind": "text",
+                  "text": "16 bet · 4.2 MB · 1,5–6 yosh",
+                  "classes": "text-[11px] text-text-secondary",
+                  "rect": {
+                    "x": 68,
+                    "y": 401,
+                    "w": 150,
+                    "h": 17
+                  },
+                  "styles": {
+                    "fontFamily": "Inter",
+                    "fontSize": "11px",
+                    "fontWeight": "400",
+                    "lineHeight": "17px",
+                    "color": "#687386"
+                  }
+                },
+                {
+                  "id": "n30",
+                  "name": "ChevronRight",
+                  "component": "ChevronRight",
+                  "componentPath": [
+                    "RenderErrorBoundary",
+                    "AdminMonthEditorConcept",
+                    "AdminShell",
+                    "ChevronRight"
+                  ],
+                  "sourceFile": "src/pages/AdminConcepts.tsx:306",
+                  "tag": "svg",
+                  "kind": "component",
+                  "rect": {
+                    "x": 331,
+                    "y": 393,
+                    "w": 15,
+                    "h": 15
+                  },
+                  "styles": {}
+                },
+                {
+                  "id": "n31",
+                  "name": "FileText",
+                  "component": "FileText",
+                  "componentPath": [
+                    "RenderErrorBoundary",
+                    "AdminMonthEditorConcept",
+                    "AdminShell",
+                    "FileText"
+                  ],
+                  "sourceFile": "src/pages/AdminConcepts.tsx:297",
+                  "tag": "svg",
+                  "kind": "component",
+                  "rect": {
+                    "x": 44,
+                    "y": 451,
+                    "w": 16,
+                    "h": 16
+                  },
+                  "styles": {}
+                },
+                {
+                  "id": "n32",
+                  "name": "Qush_uyasi_kitobcha.pdf",
+                  "component": "AdminShell",
+                  "componentPath": [
+                    "DataRoutes2",
+                    "RenderErrorBoundary",
+                    "AdminMonthEditorConcept",
+                    "AdminShell"
+                  ],
+                  "sourceFile": "src/pages/AdminConcepts.tsx:193",
+                  "tag": "p",
+                  "kind": "text",
+                  "text": "Qush_uyasi_kitobcha.pdf",
+                  "classes": "text-xs font-bold text-text",
+                  "rect": {
+                    "x": 68,
+                    "y": 443,
+                    "w": 173,
+                    "h": 16
+                  },
+                  "styles": {
+                    "fontFamily": "Inter",
+                    "fontSize": "12px",
+                    "fontWeight": "700",
+                    "lineHeight": "16px",
+                    "color": "#303744"
+                  }
+                },
+                {
+                  "id": "n33",
+                  "name": "8 bet · 2.1 MB · Printersiz izoh bor",
+                  "component": "AdminShell",
+                  "componentPath": [
+                    "DataRoutes2",
+                    "RenderErrorBoundary",
+                    "AdminMonthEditorConcept",
+                    "AdminShell"
+                  ],
+                  "sourceFile": "src/pages/AdminConcepts.tsx:193",
+                  "tag": "p",
+                  "kind": "text",
+                  "text": "8 bet · 2.1 MB · Printersiz izoh bor",
+                  "classes": "text-[11px] text-text-secondary",
+                  "rect": {
+                    "x": 68,
+                    "y": 459,
+                    "w": 173,
+                    "h": 17
+                  },
+                  "styles": {
+                    "fontFamily": "Inter",
+                    "fontSize": "11px",
+                    "fontWeight": "400",
+                    "lineHeight": "17px",
+                    "color": "#687386"
+                  }
+                },
+                {
+                  "id": "n34",
+                  "name": "ChevronRight",
+                  "component": "ChevronRight",
+                  "componentPath": [
+                    "RenderErrorBoundary",
+                    "AdminMonthEditorConcept",
+                    "AdminShell",
+                    "ChevronRight"
+                  ],
+                  "sourceFile": "src/pages/AdminConcepts.tsx:306",
+                  "tag": "svg",
+                  "kind": "component",
+                  "rect": {
+                    "x": 331,
+                    "y": 452,
+                    "w": 15,
+                    "h": 15
+                  },
+                  "styles": {}
+                }
+              ]
+            },
+            {
+              "id": "n51",
+              "name": "section",
+              "component": "AdminShell",
+              "componentPath": [
+                "DataRoutes2",
+                "RenderErrorBoundary",
+                "AdminMonthEditorConcept",
+                "AdminShell"
+              ],
+              "sourceFile": "src/pages/AdminConcepts.tsx:193",
+              "tag": "section",
+              "kind": "section",
+              "classes": "kk-card mt-3 p-3.5",
+              "rect": {
+                "x": 16,
+                "y": 512,
+                "w": 358,
+                "h": 248
+              },
+              "styles": {
+                "background": "#ffffff",
+                "borderRadius": "18px",
+                "padding": "14px",
+                "border": "1px solid #dce5f0"
+              },
+              "children": [
+                {
+                  "id": "n38",
+                  "name": "SectionHeader",
+                  "component": "SectionHeader",
+                  "componentPath": [
+                    "RenderErrorBoundary",
+                    "AdminMonthEditorConcept",
+                    "AdminShell",
+                    "SectionHeader"
+                  ],
+                  "sourceFile": "src/pages/AdminConcepts.tsx:316",
+                  "tag": "div",
+                  "kind": "component",
+                  "classes": "mb-2 flex items-center justify-between gap-2",
+                  "rect": {
+                    "x": 31,
+                    "y": 527,
+                    "w": 328,
+                    "h": 20
+                  },
+                  "styles": {
+                    "gap": "8px"
+                  },
+                  "children": [
+                    {
+                      "id": "n36",
+                      "name": "Do‘kondan olinadiganlar (4)",
+                      "component": "SectionHeader",
+                      "componentPath": [
+                        "RenderErrorBoundary",
+                        "AdminMonthEditorConcept",
+                        "AdminShell",
+                        "SectionHeader"
+                      ],
+                      "sourceFile": "src/pages/AdminConcepts.tsx:316",
+                      "tag": "h2",
+                      "kind": "text",
+                      "text": "Do‘kondan olinadiganlar (4)",
+                      "classes": "text-sm font-extrabold",
+                      "rect": {
+                        "x": 31,
+                        "y": 527,
+                        "w": 191,
+                        "h": 20
+                      },
+                      "styles": {
+                        "fontFamily": "Inter",
+                        "fontSize": "14px",
+                        "fontWeight": "800",
+                        "lineHeight": "20px",
+                        "color": "#303744"
+                      }
+                    },
+                    {
+                      "id": "n37",
+                      "name": "ShoppingBag",
+                      "component": "ShoppingBag",
+                      "componentPath": [
+                        "AdminMonthEditorConcept",
+                        "AdminShell",
+                        "SectionHeader",
+                        "ShoppingBag"
+                      ],
+                      "sourceFile": "src/pages/AdminConcepts.tsx:320",
+                      "tag": "svg",
+                      "kind": "component",
+                      "rect": {
+                        "x": 260,
+                        "y": 531,
+                        "w": 12,
+                        "h": 12
+                      },
+                      "styles": {}
+                    }
+                  ]
+                },
+                {
+                  "id": "n39",
+                  "name": "Rangli patlar to‘plami",
+                  "component": "AdminShell",
+                  "componentPath": [
+                    "DataRoutes2",
+                    "RenderErrorBoundary",
+                    "AdminMonthEditorConcept",
+                    "AdminShell"
+                  ],
+                  "sourceFile": "src/pages/AdminConcepts.tsx:193",
+                  "tag": "p",
+                  "kind": "text",
+                  "text": "Rangli patlar to‘plami",
+                  "classes": "font-bold text-text",
+                  "rect": {
+                    "x": 31,
+                    "y": 563,
+                    "w": 137,
+                    "h": 16
+                  },
+                  "styles": {
+                    "fontFamily": "Inter",
+                    "fontSize": "12px",
+                    "fontWeight": "700",
+                    "lineHeight": "16px",
+                    "color": "#303744"
+                  }
+                },
+                {
+                  "id": "n40",
+                  "name": "4 va 6-qadamda ishlatiladi",
+                  "component": "AdminShell",
+                  "componentPath": [
+                    "DataRoutes2",
+                    "RenderErrorBoundary",
+                    "AdminMonthEditorConcept",
+                    "AdminShell"
+                  ],
+                  "sourceFile": "src/pages/AdminConcepts.tsx:193",
+                  "tag": "p",
+                  "kind": "text",
+                  "text": "4 va 6-qadamda ishlatiladi",
+                  "classes": "text-[11px] text-text-secondary",
+                  "rect": {
+                    "x": 31,
+                    "y": 579,
+                    "w": 137,
+                    "h": 15
+                  },
+                  "styles": {
+                    "fontFamily": "Inter",
+                    "fontSize": "11px",
+                    "fontWeight": "400",
+                    "lineHeight": "15px",
+                    "color": "#687386"
+                  }
+                },
+                {
+                  "id": "n41",
+                  "name": "Do‘kondan",
+                  "component": "AdminShell",
+                  "componentPath": [
+                    "DataRoutes2",
+                    "RenderErrorBoundary",
+                    "AdminMonthEditorConcept",
+                    "AdminShell"
+                  ],
+                  "sourceFile": "src/pages/AdminConcepts.tsx:193",
+                  "tag": "span",
+                  "kind": "text",
+                  "text": "Do‘kondan",
+                  "classes": "rounded-full bg-warning-soft px-2 py-0.5 text-[10px] font-bold text-warning",
+                  "rect": {
+                    "x": 291,
+                    "y": 569,
+                    "w": 68,
+                    "h": 17
+                  },
+                  "styles": {
+                    "fontFamily": "Inter",
+                    "fontSize": "10px",
+                    "fontWeight": "700",
+                    "lineHeight": "13px",
+                    "color": "#d97706",
+                    "background": "#fdf0dd",
+                    "borderRadius": "33554400px",
+                    "padding": "2px 8px"
+                  }
+                },
+                {
+                  "id": "n42",
+                  "name": "Yumshoq plastilin (6–12 rang)",
+                  "component": "AdminShell",
+                  "componentPath": [
+                    "DataRoutes2",
+                    "RenderErrorBoundary",
+                    "AdminMonthEditorConcept",
+                    "AdminShell"
+                  ],
+                  "sourceFile": "src/pages/AdminConcepts.tsx:193",
+                  "tag": "p",
+                  "kind": "text",
+                  "text": "Yumshoq plastilin (6–12 rang)",
+                  "classes": "font-bold text-text",
+                  "rect": {
+                    "x": 31,
+                    "y": 610,
+                    "w": 173,
+                    "h": 16
+                  },
+                  "styles": {
+                    "fontFamily": "Inter",
+                    "fontSize": "12px",
+                    "fontWeight": "700",
+                    "lineHeight": "16px",
+                    "color": "#303744"
+                  }
+                },
+                {
+                  "id": "n43",
+                  "name": "2 va 7-qadamda",
+                  "component": "AdminShell",
+                  "componentPath": [
+                    "DataRoutes2",
+                    "RenderErrorBoundary",
+                    "AdminMonthEditorConcept",
+                    "AdminShell"
+                  ],
+                  "sourceFile": "src/pages/AdminConcepts.tsx:193",
+                  "tag": "p",
+                  "kind": "text",
+                  "text": "2 va 7-qadamda",
+                  "classes": "text-[11px] text-text-secondary",
+                  "rect": {
+                    "x": 31,
+                    "y": 626,
+                    "w": 173,
+                    "h": 15
+                  },
+                  "styles": {
+                    "fontFamily": "Inter",
+                    "fontSize": "11px",
+                    "fontWeight": "400",
+                    "lineHeight": "15px",
+                    "color": "#687386"
+                  }
+                },
+                {
+                  "id": "n44",
+                  "name": "Do‘kondan",
+                  "component": "AdminShell",
+                  "componentPath": [
+                    "DataRoutes2",
+                    "RenderErrorBoundary",
+                    "AdminMonthEditorConcept",
+                    "AdminShell"
+                  ],
+                  "sourceFile": "src/pages/AdminConcepts.tsx:193",
+                  "tag": "span",
+                  "kind": "text",
+                  "text": "Do‘kondan",
+                  "classes": "rounded-full bg-warning-soft px-2 py-0.5 text-[10px] font-bold text-warning",
+                  "rect": {
+                    "x": 291,
+                    "y": 617,
+                    "w": 68,
+                    "h": 17
+                  },
+                  "styles": {
+                    "fontFamily": "Inter",
+                    "fontSize": "10px",
+                    "fontWeight": "700",
+                    "lineHeight": "13px",
+                    "color": "#d97706",
+                    "background": "#fdf0dd",
+                    "borderRadius": "33554400px",
+                    "padding": "2px 8px"
+                  }
+                },
+                {
+                  "id": "n45",
+                  "name": "Guash bo‘yoq va cho‘tka",
+                  "component": "AdminShell",
+                  "componentPath": [
+                    "DataRoutes2",
+                    "RenderErrorBoundary",
+                    "AdminMonthEditorConcept",
+                    "AdminShell"
+                  ],
+                  "sourceFile": "src/pages/AdminConcepts.tsx:193",
+                  "tag": "p",
+                  "kind": "text",
+                  "text": "Guash bo‘yoq va cho‘tka",
+                  "classes": "font-bold text-text",
+                  "rect": {
+                    "x": 31,
+                    "y": 658,
+                    "w": 143,
+                    "h": 16
+                  },
+                  "styles": {
+                    "fontFamily": "Inter",
+                    "fontSize": "12px",
+                    "fontWeight": "700",
+                    "lineHeight": "16px",
+                    "color": "#303744"
+                  }
+                },
+                {
+                  "id": "n46",
+                  "name": "8-qadamda",
+                  "component": "AdminShell",
+                  "componentPath": [
+                    "DataRoutes2",
+                    "RenderErrorBoundary",
+                    "AdminMonthEditorConcept",
+                    "AdminShell"
+                  ],
+                  "sourceFile": "src/pages/AdminConcepts.tsx:193",
+                  "tag": "p",
+                  "kind": "text",
+                  "text": "8-qadamda",
+                  "classes": "text-[11px] text-text-secondary",
+                  "rect": {
+                    "x": 31,
+                    "y": 674,
+                    "w": 143,
+                    "h": 15
+                  },
+                  "styles": {
+                    "fontFamily": "Inter",
+                    "fontSize": "11px",
+                    "fontWeight": "400",
+                    "lineHeight": "15px",
+                    "color": "#687386"
+                  }
+                },
+                {
+                  "id": "n47",
+                  "name": "Do‘kondan",
+                  "component": "AdminShell",
+                  "componentPath": [
+                    "DataRoutes2",
+                    "RenderErrorBoundary",
+                    "AdminMonthEditorConcept",
+                    "AdminShell"
+                  ],
+                  "sourceFile": "src/pages/AdminConcepts.tsx:193",
+                  "tag": "span",
+                  "kind": "text",
+                  "text": "Do‘kondan",
+                  "classes": "rounded-full bg-warning-soft px-2 py-0.5 text-[10px] font-bold text-warning",
+                  "rect": {
+                    "x": 291,
+                    "y": 664,
+                    "w": 68,
+                    "h": 17
+                  },
+                  "styles": {
+                    "fontFamily": "Inter",
+                    "fontSize": "10px",
+                    "fontWeight": "700",
+                    "lineHeight": "13px",
+                    "color": "#d97706",
+                    "background": "#fdf0dd",
+                    "borderRadius": "33554400px",
+                    "padding": "2px 8px"
+                  }
+                },
+                {
+                  "id": "n48",
+                  "name": "Yog‘och muzqaymoq cho‘plari",
+                  "component": "AdminShell",
+                  "componentPath": [
+                    "DataRoutes2",
+                    "RenderErrorBoundary",
+                    "AdminMonthEditorConcept",
+                    "AdminShell"
+                  ],
+                  "sourceFile": "src/pages/AdminConcepts.tsx:193",
+                  "tag": "p",
+                  "kind": "text",
+                  "text": "Yog‘och muzqaymoq cho‘plari",
+                  "classes": "font-bold text-text",
+                  "rect": {
+                    "x": 31,
+                    "y": 705,
+                    "w": 177,
+                    "h": 16
+                  },
+                  "styles": {
+                    "fontFamily": "Inter",
+                    "fontSize": "12px",
+                    "fontWeight": "700",
+                    "lineHeight": "16px",
+                    "color": "#303744"
+                  }
+                },
+                {
+                  "id": "n49",
+                  "name": "10-qadam · Oilaviy loyiha",
+                  "component": "AdminShell",
+                  "componentPath": [
+                    "DataRoutes2",
+                    "RenderErrorBoundary",
+                    "AdminMonthEditorConcept",
+                    "AdminShell"
+                  ],
+                  "sourceFile": "src/pages/AdminConcepts.tsx:193",
+                  "tag": "p",
+                  "kind": "text",
+                  "text": "10-qadam · Oilaviy loyiha",
+                  "classes": "text-[11px] text-text-secondary",
+                  "rect": {
+                    "x": 31,
+                    "y": 721,
+                    "w": 177,
+                    "h": 15
+                  },
+                  "styles": {
+                    "fontFamily": "Inter",
+                    "fontSize": "11px",
+                    "fontWeight": "400",
+                    "lineHeight": "15px",
+                    "color": "#687386"
+                  }
+                },
+                {
+                  "id": "n50",
+                  "name": "Do‘kondan",
+                  "component": "AdminShell",
+                  "componentPath": [
+                    "DataRoutes2",
+                    "RenderErrorBoundary",
+                    "AdminMonthEditorConcept",
+                    "AdminShell"
+                  ],
+                  "sourceFile": "src/pages/AdminConcepts.tsx:193",
+                  "tag": "span",
+                  "kind": "text",
+                  "text": "Do‘kondan",
+                  "classes": "rounded-full bg-warning-soft px-2 py-0.5 text-[10px] font-bold text-warning",
+                  "rect": {
+                    "x": 291,
+                    "y": 712,
+                    "w": 68,
+                    "h": 17
+                  },
+                  "styles": {
+                    "fontFamily": "Inter",
+                    "fontSize": "10px",
+                    "fontWeight": "700",
+                    "lineHeight": "13px",
+                    "color": "#d97706",
+                    "background": "#fdf0dd",
+                    "borderRadius": "33554400px",
+                    "padding": "2px 8px"
+                  }
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "n68",
+          "name": "div",
+          "component": "AdminShell",
+          "componentPath": [
+            "DataRoutes2",
+            "RenderErrorBoundary",
+            "AdminMonthEditorConcept",
+            "AdminShell"
+          ],
+          "sourceFile": "src/pages/AdminConcepts.tsx:193",
+          "tag": "div",
+          "kind": "section",
+          "classes": "tgui-7a5facec9dc28fae tgui-01790b7e59088ea5 tgui-53cb2ebed0c3b08f kk-tabbar fixed bottom-0 left-0 right-0",
+          "rect": {
+            "x": 0,
+            "y": 792,
+            "w": 390,
+            "h": 68
+          },
+          "styles": {
+            "background": "#e7f0fd",
+            "padding": "0px 4px"
+          },
+          "children": [
+            {
+              "id": "n55",
+              "name": "button",
+              "component": "AdminShell",
+              "componentPath": [
+                "DataRoutes2",
+                "RenderErrorBoundary",
+                "AdminMonthEditorConcept",
+                "AdminShell"
+              ],
+              "sourceFile": "src/pages/AdminConcepts.tsx:193",
+              "tag": "button",
+              "kind": "button",
+              "classes": "tgui-b5d680db78c4cc2e tgui-7c5d6c1f6bbe3eaf tgui-64cd0db020a9bacf",
+              "rect": {
+                "x": 4,
+                "y": 792,
+                "w": 76,
+                "h": 68
+              },
+              "styles": {
+                "fontFamily": "Inter",
+                "fontSize": "16px",
+                "fontWeight": "400",
+                "lineHeight": "24px",
+                "color": "#a2acb0",
+                "padding": "12px 2px 16px 2px",
+                "gap": "4px"
+              },
+              "children": [
+                {
+                  "id": "n53",
+                  "name": "LayoutDashboard",
+                  "component": "LayoutDashboard",
+                  "componentPath": [
+                    "RenderErrorBoundary",
+                    "AdminMonthEditorConcept",
+                    "AdminShell",
+                    "LayoutDashboard"
+                  ],
+                  "sourceFile": "src/pages/AdminConcepts.tsx:53",
+                  "tag": "svg",
+                  "kind": "component",
+                  "rect": {
+                    "x": 32,
+                    "y": 806,
+                    "w": 20,
+                    "h": 20
+                  },
+                  "styles": {}
+                },
+                {
+                  "id": "n54",
+                  "name": "Panel",
+                  "component": "AdminShell",
+                  "componentPath": [
+                    "DataRoutes2",
+                    "RenderErrorBoundary",
+                    "AdminMonthEditorConcept",
+                    "AdminShell"
+                  ],
+                  "sourceFile": "src/pages/AdminConcepts.tsx:193",
+                  "tag": "span",
+                  "kind": "text",
+                  "text": "Panel",
+                  "classes": "tgui-c3e2e598bd70eee6 tgui-080a44e6ac3f4d27 tgui-809f1f8a3f64154d tgui-2916d621b0ea5857 tgui-aeab497081949a15",
+                  "rect": {
+                    "x": 28,
+                    "y": 832,
+                    "w": 28,
+                    "h": 12
+                  },
+                  "styles": {
+                    "fontFamily": "system-ui",
+                    "fontSize": "10px",
+                    "fontWeight": "600",
+                    "lineHeight": "12px",
+                    "color": "#a2acb0"
+                  }
+                }
+              ]
+            },
+            {
+              "id": "n58",
+              "name": "button",
+              "component": "AdminShell",
+              "componentPath": [
+                "DataRoutes2",
+                "RenderErrorBoundary",
+                "AdminMonthEditorConcept",
+                "AdminShell"
+              ],
+              "sourceFile": "src/pages/AdminConcepts.tsx:193",
+              "tag": "button",
+              "kind": "button",
+              "classes": "tgui-b5d680db78c4cc2e tgui-7c5d6c1f6bbe3eaf tgui-64cd0db020a9bacf",
+              "rect": {
+                "x": 80,
+                "y": 792,
+                "w": 76,
+                "h": 68
+              },
+              "styles": {
+                "fontFamily": "Inter",
+                "fontSize": "16px",
+                "fontWeight": "400",
+                "lineHeight": "24px",
+                "color": "#a2acb0",
+                "padding": "12px 2px 16px 2px",
+                "gap": "4px"
+              },
+              "children": [
+                {
+                  "id": "n56",
+                  "name": "ChartColumn",
+                  "component": "ChartColumn",
+                  "componentPath": [
+                    "RenderErrorBoundary",
+                    "AdminMonthEditorConcept",
+                    "AdminShell",
+                    "ChartColumn"
+                  ],
+                  "sourceFile": "src/pages/AdminConcepts.tsx:53",
+                  "tag": "svg",
+                  "kind": "component",
+                  "rect": {
+                    "x": 109,
+                    "y": 806,
+                    "w": 20,
+                    "h": 20
+                  },
+                  "styles": {}
+                },
+                {
+                  "id": "n57",
+                  "name": "Statistika",
+                  "component": "AdminShell",
+                  "componentPath": [
+                    "DataRoutes2",
+                    "RenderErrorBoundary",
+                    "AdminMonthEditorConcept",
+                    "AdminShell"
+                  ],
+                  "sourceFile": "src/pages/AdminConcepts.tsx:193",
+                  "tag": "span",
+                  "kind": "text",
+                  "text": "Statistika",
+                  "classes": "tgui-c3e2e598bd70eee6 tgui-080a44e6ac3f4d27 tgui-809f1f8a3f64154d tgui-2916d621b0ea5857 tgui-aeab497081949a15",
+                  "rect": {
+                    "x": 95,
+                    "y": 832,
+                    "w": 48,
+                    "h": 12
+                  },
+                  "styles": {
+                    "fontFamily": "system-ui",
+                    "fontSize": "10px",
+                    "fontWeight": "600",
+                    "lineHeight": "12px",
+                    "color": "#a2acb0"
+                  }
+                }
+              ]
+            },
+            {
+              "id": "n61",
+              "name": "button",
+              "component": "AdminShell",
+              "componentPath": [
+                "DataRoutes2",
+                "RenderErrorBoundary",
+                "AdminMonthEditorConcept",
+                "AdminShell"
+              ],
+              "sourceFile": "src/pages/AdminConcepts.tsx:193",
+              "tag": "button",
+              "kind": "button",
+              "classes": "tgui-b5d680db78c4cc2e tgui-7c5d6c1f6bbe3eaf tgui-64cd0db020a9bacf",
+              "rect": {
+                "x": 157,
+                "y": 792,
+                "w": 76,
+                "h": 68
+              },
+              "styles": {
+                "fontFamily": "Inter",
+                "fontSize": "16px",
+                "fontWeight": "400",
+                "lineHeight": "24px",
+                "color": "#a2acb0",
+                "padding": "12px 2px 16px 2px",
+                "gap": "4px"
+              },
+              "children": [
+                {
+                  "id": "n59",
+                  "name": "Users",
+                  "component": "Users",
+                  "componentPath": [
+                    "RenderErrorBoundary",
+                    "AdminMonthEditorConcept",
+                    "AdminShell",
+                    "Users"
+                  ],
+                  "sourceFile": "src/pages/AdminConcepts.tsx:53",
+                  "tag": "svg",
+                  "kind": "component",
+                  "rect": {
+                    "x": 185,
+                    "y": 806,
+                    "w": 20,
+                    "h": 20
+                  },
+                  "styles": {}
+                },
+                {
+                  "id": "n60",
+                  "name": "A'zolar",
+                  "component": "AdminShell",
+                  "componentPath": [
+                    "DataRoutes2",
+                    "RenderErrorBoundary",
+                    "AdminMonthEditorConcept",
+                    "AdminShell"
+                  ],
+                  "sourceFile": "src/pages/AdminConcepts.tsx:193",
+                  "tag": "span",
+                  "kind": "text",
+                  "text": "A'zolar",
+                  "classes": "tgui-c3e2e598bd70eee6 tgui-080a44e6ac3f4d27 tgui-809f1f8a3f64154d tgui-2916d621b0ea5857 tgui-aeab497081949a15",
+                  "rect": {
+                    "x": 178,
+                    "y": 832,
+                    "w": 35,
+                    "h": 12
+                  },
+                  "styles": {
+                    "fontFamily": "system-ui",
+                    "fontSize": "10px",
+                    "fontWeight": "600",
+                    "lineHeight": "12px",
+                    "color": "#a2acb0"
+                  }
+                }
+              ]
+            },
+            {
+              "id": "n64",
+              "name": "button",
+              "component": "AdminShell",
+              "componentPath": [
+                "DataRoutes2",
+                "RenderErrorBoundary",
+                "AdminMonthEditorConcept",
+                "AdminShell"
+              ],
+              "sourceFile": "src/pages/AdminConcepts.tsx:193",
+              "tag": "button",
+              "kind": "button",
+              "classes": "tgui-b5d680db78c4cc2e tgui-7c5d6c1f6bbe3eaf tgui-64cd0db020a9bacf tgui-e6658d0b8927f95e",
+              "rect": {
+                "x": 233,
+                "y": 792,
+                "w": 76,
+                "h": 68
+              },
+              "styles": {
+                "fontFamily": "Inter",
+                "fontSize": "16px",
+                "fontWeight": "400",
+                "lineHeight": "24px",
+                "color": "#3478d4",
+                "padding": "12px 2px 16px 2px",
+                "gap": "4px"
+              },
+              "children": [
+                {
+                  "id": "n62",
+                  "name": "Trophy",
+                  "component": "Trophy",
+                  "componentPath": [
+                    "RenderErrorBoundary",
+                    "AdminMonthEditorConcept",
+                    "AdminShell",
+                    "Trophy"
+                  ],
+                  "sourceFile": "src/pages/AdminConcepts.tsx:53",
+                  "tag": "svg",
+                  "kind": "component",
+                  "rect": {
+                    "x": 261,
+                    "y": 806,
+                    "w": 20,
+                    "h": 20
+                  },
+                  "styles": {}
+                },
+                {
+                  "id": "n63",
+                  "name": "Challenge",
+                  "component": "AdminShell",
+                  "componentPath": [
+                    "DataRoutes2",
+                    "RenderErrorBoundary",
+                    "AdminMonthEditorConcept",
+                    "AdminShell"
+                  ],
+                  "sourceFile": "src/pages/AdminConcepts.tsx:193",
+                  "tag": "span",
+                  "kind": "text",
+                  "text": "Challenge",
+                  "classes": "tgui-c3e2e598bd70eee6 tgui-080a44e6ac3f4d27 tgui-809f1f8a3f64154d tgui-2916d621b0ea5857 tgui-aeab497081949a15",
+                  "rect": {
+                    "x": 246,
+                    "y": 832,
+                    "w": 50,
+                    "h": 12
+                  },
+                  "styles": {
+                    "fontFamily": "system-ui",
+                    "fontSize": "10px",
+                    "fontWeight": "600",
+                    "lineHeight": "12px",
+                    "color": "#3478d4"
+                  }
+                }
+              ]
+            },
+            {
+              "id": "n67",
+              "name": "button",
+              "component": "AdminShell",
+              "componentPath": [
+                "DataRoutes2",
+                "RenderErrorBoundary",
+                "AdminMonthEditorConcept",
+                "AdminShell"
+              ],
+              "sourceFile": "src/pages/AdminConcepts.tsx:193",
+              "tag": "button",
+              "kind": "button",
+              "classes": "tgui-b5d680db78c4cc2e tgui-7c5d6c1f6bbe3eaf tgui-64cd0db020a9bacf",
+              "rect": {
+                "x": 310,
+                "y": 792,
+                "w": 76,
+                "h": 68
+              },
+              "styles": {
+                "fontFamily": "Inter",
+                "fontSize": "16px",
+                "fontWeight": "400",
+                "lineHeight": "24px",
+                "color": "#a2acb0",
+                "padding": "12px 2px 16px 2px",
+                "gap": "4px"
+              },
+              "children": [
+                {
+                  "id": "n65",
+                  "name": "Settings",
+                  "component": "Settings",
+                  "componentPath": [
+                    "RenderErrorBoundary",
+                    "AdminMonthEditorConcept",
+                    "AdminShell",
+                    "Settings"
+                  ],
+                  "sourceFile": "src/pages/AdminConcepts.tsx:53",
+                  "tag": "svg",
+                  "kind": "component",
+                  "rect": {
+                    "x": 338,
+                    "y": 806,
+                    "w": 20,
+                    "h": 20
+                  },
+                  "styles": {}
+                },
+                {
+                  "id": "n66",
+                  "name": "Sozlamalar",
+                  "component": "AdminShell",
+                  "componentPath": [
+                    "DataRoutes2",
+                    "RenderErrorBoundary",
+                    "AdminMonthEditorConcept",
+                    "AdminShell"
+                  ],
+                  "sourceFile": "src/pages/AdminConcepts.tsx:193",
+                  "tag": "span",
+                  "kind": "text",
+                  "text": "Sozlamalar",
+                  "classes": "tgui-c3e2e598bd70eee6 tgui-080a44e6ac3f4d27 tgui-809f1f8a3f64154d tgui-2916d621b0ea5857 tgui-aeab497081949a15",
+                  "rect": {
+                    "x": 320,
+                    "y": 832,
+                    "w": 56,
+                    "h": 12
+                  },
+                  "styles": {
+                    "fontFamily": "system-ui",
+                    "fontSize": "10px",
+                    "fontWeight": "600",
+                    "lineHeight": "12px",
+                    "color": "#a2acb0"
+                  }
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

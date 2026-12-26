@@ -1,0 +1,952 @@
+{
+  "version": 1,
+  "screenId": "settings",
+  "width": 390,
+  "height": 844,
+  "capturedAt": "2026-12-26 12:48",
+  "nodeCount": 43,
+  "nodes": [
+    {
+      "id": "n1",
+      "name": "ModalBarrier",
+      "component": "ModalBarrier",
+      "componentPath": [
+        "ModalBarrier"
+      ],
+      "tag": "ModalBarrier",
+      "kind": "component",
+      "rect": {
+        "x": 0,
+        "y": 0,
+        "w": 390,
+        "h": 844
+      },
+      "styles": {}
+    },
+    {
+      "id": "n43",
+      "name": "SettingsPage",
+      "component": "SettingsPage",
+      "componentPath": [
+        "SettingsPage"
+      ],
+      "sourceFile": "lib/simple/settings_page.dart",
+      "tag": "SettingsPage",
+      "kind": "component",
+      "rect": {
+        "x": 0,
+        "y": 0,
+        "w": 390,
+        "h": 844
+      },
+      "styles": {},
+      "children": [
+        {
+          "id": "n4",
+          "name": "BackLink",
+          "component": "BackLink",
+          "componentPath": [
+            "SettingsPage",
+            "BackLink"
+          ],
+          "sourceFile": "lib/simple/widgets.dart",
+          "tag": "BackLink",
+          "kind": "component",
+          "rect": {
+            "x": 12,
+            "y": 36,
+            "w": 84,
+            "h": 44
+          },
+          "styles": {},
+          "children": [
+            {
+              "id": "n2",
+              "name": "LineIcon",
+              "component": "LineIcon",
+              "componentPath": [
+                "SettingsPage",
+                "BackLink",
+                "LineIcon"
+              ],
+              "sourceFile": "lib/simple/widgets.dart",
+              "tag": "LineIcon",
+              "kind": "component",
+              "rect": {
+                "x": 16,
+                "y": 47,
+                "w": 22,
+                "h": 22
+              },
+              "styles": {}
+            },
+            {
+              "id": "n3",
+              "name": "To Do",
+              "component": "Text",
+              "componentPath": [
+                "SettingsPage",
+                "BackLink",
+                "Text"
+              ],
+              "sourceFile": "lib/simple/widgets.dart",
+              "tag": "Text",
+              "kind": "text",
+              "text": "To Do",
+              "rect": {
+                "x": 40,
+                "y": 47,
+                "w": 46,
+                "h": 23
+              },
+              "styles": {
+                "fontSize": "16px",
+                "fontWeight": "600",
+                "color": "#1e47a8",
+                "fontFamily": "Inter"
+              }
+            }
+          ]
+        },
+        {
+          "id": "n5",
+          "name": "Settings",
+          "component": "Text",
+          "componentPath": [
+            "SettingsPage",
+            "Text"
+          ],
+          "sourceFile": "lib/simple/settings_page.dart",
+          "tag": "Text",
+          "kind": "text",
+          "text": "Settings",
+          "rect": {
+            "x": 24,
+            "y": 92,
+            "w": 132,
+            "h": 49
+          },
+          "styles": {
+            "fontSize": "34px",
+            "fontWeight": "600",
+            "color": "#1d1d1f",
+            "fontFamily": "Inter"
+          }
+        },
+        {
+          "id": "n6",
+          "name": "SvgPicture",
+          "component": "SvgPicture",
+          "componentPath": [
+            "SettingsPage",
+            "SvgPicture"
+          ],
+          "sourceFile": "lib/simple/settings_page.dart",
+          "tag": "SvgPicture",
+          "kind": "image",
+          "rect": {
+            "x": 44,
+            "y": 201,
+            "w": 24,
+            "h": 24
+          },
+          "styles": {}
+        },
+        {
+          "id": "n7",
+          "name": "Get Premium",
+          "component": "Text",
+          "componentPath": [
+            "SettingsPage",
+            "Text"
+          ],
+          "sourceFile": "lib/simple/settings_page.dart",
+          "tag": "Text",
+          "kind": "text",
+          "text": "Get Premium",
+          "rect": {
+            "x": 92,
+            "y": 179,
+            "w": 109,
+            "h": 24
+          },
+          "styles": {
+            "fontSize": "17px",
+            "fontWeight": "600",
+            "color": "#ffffff",
+            "fontFamily": "Inter"
+          }
+        },
+        {
+          "id": "n8",
+          "name": "Unlimited main goals · you use 2 of 5",
+          "component": "Text",
+          "componentPath": [
+            "SettingsPage",
+            "Text"
+          ],
+          "sourceFile": "lib/simple/settings_page.dart",
+          "tag": "Text",
+          "kind": "text",
+          "text": "Unlimited main goals · you use 2 of 5",
+          "rect": {
+            "x": 92,
+            "y": 207,
+            "w": 246,
+            "h": 40
+          },
+          "styles": {
+            "fontSize": "14px",
+            "color": "#ffffff",
+            "fontFamily": "Inter"
+          }
+        },
+        {
+          "id": "n9",
+          "name": "LineIcon",
+          "component": "LineIcon",
+          "componentPath": [
+            "SettingsPage",
+            "LineIcon"
+          ],
+          "sourceFile": "lib/simple/widgets.dart",
+          "tag": "LineIcon",
+          "kind": "component",
+          "rect": {
+            "x": 338,
+            "y": 204,
+            "w": 18,
+            "h": 18
+          },
+          "styles": {}
+        },
+        {
+          "id": "n10",
+          "name": "REMINDERS",
+          "component": "Text",
+          "componentPath": [
+            "SettingsPage",
+            "Text"
+          ],
+          "sourceFile": "lib/simple/settings_page.dart",
+          "tag": "Text",
+          "kind": "text",
+          "text": "REMINDERS",
+          "rect": {
+            "x": 24,
+            "y": 287,
+            "w": 81,
+            "h": 19
+          },
+          "styles": {
+            "fontSize": "13px",
+            "fontWeight": "600",
+            "color": "#6e6e73",
+            "fontFamily": "Inter"
+          }
+        },
+        {
+          "id": "n11",
+          "name": "SvgPicture",
+          "component": "SvgPicture",
+          "componentPath": [
+            "SettingsPage",
+            "SvgPicture"
+          ],
+          "sourceFile": "lib/simple/settings_page.dart",
+          "tag": "SvgPicture",
+          "kind": "image",
+          "rect": {
+            "x": 39,
+            "y": 333,
+            "w": 18,
+            "h": 18
+          },
+          "styles": {}
+        },
+        {
+          "id": "n12",
+          "name": "All reminders",
+          "component": "Text",
+          "componentPath": [
+            "SettingsPage",
+            "Text"
+          ],
+          "sourceFile": "lib/simple/settings_page.dart",
+          "tag": "Text",
+          "kind": "text",
+          "text": "All reminders",
+          "rect": {
+            "x": 76,
+            "y": 331,
+            "w": 242,
+            "h": 23
+          },
+          "styles": {
+            "fontSize": "16px",
+            "color": "#1d1d1f",
+            "fontFamily": "Inter"
+          }
+        },
+        {
+          "id": "n13",
+          "name": "3",
+          "component": "Text",
+          "componentPath": [
+            "SettingsPage",
+            "Text"
+          ],
+          "sourceFile": "lib/simple/settings_page.dart",
+          "tag": "Text",
+          "kind": "text",
+          "text": "3",
+          "rect": {
+            "x": 326,
+            "y": 332,
+            "w": 10,
+            "h": 21
+          },
+          "styles": {
+            "fontSize": "15px",
+            "color": "#6e6e73",
+            "fontFamily": "Inter"
+          }
+        },
+        {
+          "id": "n14",
+          "name": "LineIcon",
+          "component": "LineIcon",
+          "componentPath": [
+            "SettingsPage",
+            "LineIcon"
+          ],
+          "sourceFile": "lib/simple/widgets.dart",
+          "tag": "LineIcon",
+          "kind": "component",
+          "rect": {
+            "x": 342,
+            "y": 334,
+            "w": 16,
+            "h": 16
+          },
+          "styles": {}
+        },
+        {
+          "id": "n15",
+          "name": "SvgPicture",
+          "component": "SvgPicture",
+          "componentPath": [
+            "SettingsPage",
+            "SvgPicture"
+          ],
+          "sourceFile": "lib/simple/settings_page.dart",
+          "tag": "SvgPicture",
+          "kind": "image",
+          "rect": {
+            "x": 39,
+            "y": 390,
+            "w": 18,
+            "h": 18
+          },
+          "styles": {}
+        },
+        {
+          "id": "n16",
+          "name": "Reminder settings",
+          "component": "Text",
+          "componentPath": [
+            "SettingsPage",
+            "Text"
+          ],
+          "sourceFile": "lib/simple/settings_page.dart",
+          "tag": "Text",
+          "kind": "text",
+          "text": "Reminder settings",
+          "rect": {
+            "x": 76,
+            "y": 388,
+            "w": 212,
+            "h": 23
+          },
+          "styles": {
+            "fontSize": "16px",
+            "color": "#1d1d1f",
+            "fontFamily": "Inter"
+          }
+        },
+        {
+          "id": "n17",
+          "name": "Allow",
+          "component": "Text",
+          "componentPath": [
+            "SettingsPage",
+            "Text"
+          ],
+          "sourceFile": "lib/simple/settings_page.dart",
+          "tag": "Text",
+          "kind": "text",
+          "text": "Allow",
+          "rect": {
+            "x": 296,
+            "y": 389,
+            "w": 40,
+            "h": 21
+          },
+          "styles": {
+            "fontSize": "15px",
+            "color": "#6e6e73",
+            "fontFamily": "Inter"
+          }
+        },
+        {
+          "id": "n18",
+          "name": "LineIcon",
+          "component": "LineIcon",
+          "componentPath": [
+            "SettingsPage",
+            "LineIcon"
+          ],
+          "sourceFile": "lib/simple/widgets.dart",
+          "tag": "LineIcon",
+          "kind": "component",
+          "rect": {
+            "x": 342,
+            "y": 391,
+            "w": 16,
+            "h": 16
+          },
+          "styles": {}
+        },
+        {
+          "id": "n19",
+          "name": "SvgPicture",
+          "component": "SvgPicture",
+          "componentPath": [
+            "SettingsPage",
+            "SvgPicture"
+          ],
+          "sourceFile": "lib/simple/settings_page.dart",
+          "tag": "SvgPicture",
+          "kind": "image",
+          "rect": {
+            "x": 39,
+            "y": 447,
+            "w": 18,
+            "h": 18
+          },
+          "styles": {}
+        },
+        {
+          "id": "n20",
+          "name": "Exact alarm time",
+          "component": "Text",
+          "componentPath": [
+            "SettingsPage",
+            "Text"
+          ],
+          "sourceFile": "lib/simple/settings_page.dart",
+          "tag": "Text",
+          "kind": "text",
+          "text": "Exact alarm time",
+          "rect": {
+            "x": 76,
+            "y": 445,
+            "w": 212,
+            "h": 23
+          },
+          "styles": {
+            "fontSize": "16px",
+            "color": "#1d1d1f",
+            "fontFamily": "Inter"
+          }
+        },
+        {
+          "id": "n21",
+          "name": "Allow",
+          "component": "Text",
+          "componentPath": [
+            "SettingsPage",
+            "Text"
+          ],
+          "sourceFile": "lib/simple/settings_page.dart",
+          "tag": "Text",
+          "kind": "text",
+          "text": "Allow",
+          "rect": {
+            "x": 296,
+            "y": 446,
+            "w": 40,
+            "h": 21
+          },
+          "styles": {
+            "fontSize": "15px",
+            "color": "#6e6e73",
+            "fontFamily": "Inter"
+          }
+        },
+        {
+          "id": "n22",
+          "name": "LineIcon",
+          "component": "LineIcon",
+          "componentPath": [
+            "SettingsPage",
+            "LineIcon"
+          ],
+          "sourceFile": "lib/simple/widgets.dart",
+          "tag": "LineIcon",
+          "kind": "component",
+          "rect": {
+            "x": 342,
+            "y": 448,
+            "w": 16,
+            "h": 16
+          },
+          "styles": {}
+        },
+        {
+          "id": "n26",
+          "name": "SwitchRow",
+          "component": "SwitchRow",
+          "componentPath": [
+            "SettingsPage",
+            "SwitchRow"
+          ],
+          "sourceFile": "lib/simple/widgets.dart",
+          "tag": "SwitchRow",
+          "kind": "component",
+          "rect": {
+            "x": 32,
+            "y": 489,
+            "w": 326,
+            "h": 56
+          },
+          "styles": {},
+          "children": [
+            {
+              "id": "n23",
+              "name": "SvgPicture",
+              "component": "SvgPicture",
+              "componentPath": [
+                "SettingsPage",
+                "SwitchRow",
+                "SvgPicture"
+              ],
+              "sourceFile": "lib/simple/widgets.dart",
+              "tag": "SvgPicture",
+              "kind": "image",
+              "rect": {
+                "x": 39,
+                "y": 508,
+                "w": 18,
+                "h": 18
+              },
+              "styles": {}
+            },
+            {
+              "id": "n24",
+              "name": "Nudge me when I’m away",
+              "component": "Text",
+              "componentPath": [
+                "SettingsPage",
+                "SwitchRow",
+                "Text"
+              ],
+              "sourceFile": "lib/simple/widgets.dart",
+              "tag": "Text",
+              "kind": "text",
+              "text": "Nudge me when I’m away",
+              "rect": {
+                "x": 76,
+                "y": 506,
+                "w": 201,
+                "h": 23
+              },
+              "styles": {
+                "fontSize": "16px",
+                "color": "#1d1d1f",
+                "fontFamily": "Inter"
+              }
+            },
+            {
+              "id": "n25",
+              "name": "Switch",
+              "component": "Switch",
+              "componentPath": [
+                "SettingsPage",
+                "SwitchRow",
+                "Switch"
+              ],
+              "sourceFile": "lib/simple/widgets.dart",
+              "tag": "Switch",
+              "kind": "button",
+              "rect": {
+                "x": 298,
+                "y": 493,
+                "w": 60,
+                "h": 48
+              },
+              "styles": {}
+            }
+          ]
+        },
+        {
+          "id": "n27",
+          "name": "LOOK",
+          "component": "Text",
+          "componentPath": [
+            "SettingsPage",
+            "Text"
+          ],
+          "sourceFile": "lib/simple/settings_page.dart",
+          "tag": "Text",
+          "kind": "text",
+          "text": "LOOK",
+          "rect": {
+            "x": 24,
+            "y": 571,
+            "w": 39,
+            "h": 19
+          },
+          "styles": {
+            "fontSize": "13px",
+            "fontWeight": "600",
+            "color": "#6e6e73",
+            "fontFamily": "Inter"
+          }
+        },
+        {
+          "id": "n32",
+          "name": "SwitchRow",
+          "component": "SwitchRow",
+          "componentPath": [
+            "SettingsPage",
+            "SwitchRow"
+          ],
+          "sourceFile": "lib/simple/widgets.dart",
+          "tag": "SwitchRow",
+          "kind": "component",
+          "rect": {
+            "x": 32,
+            "y": 602,
+            "w": 326,
+            "h": 56
+          },
+          "styles": {},
+          "children": [
+            {
+              "id": "n28",
+              "name": "SvgPicture",
+              "component": "SvgPicture",
+              "componentPath": [
+                "SettingsPage",
+                "SwitchRow",
+                "SvgPicture"
+              ],
+              "sourceFile": "lib/simple/widgets.dart",
+              "tag": "SvgPicture",
+              "kind": "image",
+              "rect": {
+                "x": 39,
+                "y": 621,
+                "w": 18,
+                "h": 18
+              },
+              "styles": {}
+            },
+            {
+              "id": "n29",
+              "name": "Dark mode",
+              "component": "Text",
+              "componentPath": [
+                "SettingsPage",
+                "SwitchRow",
+                "Text"
+              ],
+              "sourceFile": "lib/simple/widgets.dart",
+              "tag": "Text",
+              "kind": "text",
+              "text": "Dark mode",
+              "rect": {
+                "x": 76,
+                "y": 608,
+                "w": 85,
+                "h": 23
+              },
+              "styles": {
+                "fontSize": "16px",
+                "color": "#1d1d1f",
+                "fontFamily": "Inter"
+              }
+            },
+            {
+              "id": "n30",
+              "name": "Easier on the eyes at night",
+              "component": "Text",
+              "componentPath": [
+                "SettingsPage",
+                "SwitchRow",
+                "Text"
+              ],
+              "sourceFile": "lib/simple/widgets.dart",
+              "tag": "Text",
+              "kind": "text",
+              "text": "Easier on the eyes at night",
+              "rect": {
+                "x": 76,
+                "y": 633,
+                "w": 169,
+                "h": 19
+              },
+              "styles": {
+                "fontSize": "13px",
+                "color": "#6e6e73",
+                "fontFamily": "Inter"
+              }
+            },
+            {
+              "id": "n31",
+              "name": "Switch",
+              "component": "Switch",
+              "componentPath": [
+                "SettingsPage",
+                "SwitchRow",
+                "Switch"
+              ],
+              "sourceFile": "lib/simple/widgets.dart",
+              "tag": "Switch",
+              "kind": "button",
+              "rect": {
+                "x": 298,
+                "y": 606,
+                "w": 60,
+                "h": 48
+              },
+              "styles": {}
+            }
+          ]
+        },
+        {
+          "id": "n33",
+          "name": "SvgPicture",
+          "component": "SvgPicture",
+          "componentPath": [
+            "SettingsPage",
+            "SvgPicture"
+          ],
+          "sourceFile": "lib/simple/settings_page.dart",
+          "tag": "SvgPicture",
+          "kind": "image",
+          "rect": {
+            "x": 39,
+            "y": 682,
+            "w": 18,
+            "h": 18
+          },
+          "styles": {}
+        },
+        {
+          "id": "n34",
+          "name": "Language",
+          "component": "Text",
+          "componentPath": [
+            "SettingsPage",
+            "Text"
+          ],
+          "sourceFile": "lib/simple/settings_page.dart",
+          "tag": "Text",
+          "kind": "text",
+          "text": "Language",
+          "rect": {
+            "x": 76,
+            "y": 680,
+            "w": 199,
+            "h": 23
+          },
+          "styles": {
+            "fontSize": "16px",
+            "color": "#1d1d1f",
+            "fontFamily": "Inter"
+          }
+        },
+        {
+          "id": "n35",
+          "name": "English",
+          "component": "Text",
+          "componentPath": [
+            "SettingsPage",
+            "Text"
+          ],
+          "sourceFile": "lib/simple/settings_page.dart",
+          "tag": "Text",
+          "kind": "text",
+          "text": "English",
+          "rect": {
+            "x": 283,
+            "y": 681,
+            "w": 53,
+            "h": 21
+          },
+          "styles": {
+            "fontSize": "15px",
+            "color": "#6e6e73",
+            "fontFamily": "Inter"
+          }
+        },
+        {
+          "id": "n36",
+          "name": "LineIcon",
+          "component": "LineIcon",
+          "componentPath": [
+            "SettingsPage",
+            "LineIcon"
+          ],
+          "sourceFile": "lib/simple/widgets.dart",
+          "tag": "LineIcon",
+          "kind": "component",
+          "rect": {
+            "x": 342,
+            "y": 683,
+            "w": 16,
+            "h": 16
+          },
+          "styles": {}
+        },
+        {
+          "id": "n37",
+          "name": "YOUR DATA",
+          "component": "Text",
+          "componentPath": [
+            "SettingsPage",
+            "Text"
+          ],
+          "sourceFile": "lib/simple/settings_page.dart",
+          "tag": "Text",
+          "kind": "text",
+          "text": "YOUR DATA",
+          "rect": {
+            "x": 24,
+            "y": 741,
+            "w": 80,
+            "h": 19
+          },
+          "styles": {
+            "fontSize": "13px",
+            "fontWeight": "600",
+            "color": "#6e6e73",
+            "fontFamily": "Inter"
+          }
+        },
+        {
+          "id": "n38",
+          "name": "SvgPicture",
+          "component": "SvgPicture",
+          "componentPath": [
+            "SettingsPage",
+            "SvgPicture"
+          ],
+          "sourceFile": "lib/simple/settings_page.dart",
+          "tag": "SvgPicture",
+          "kind": "image",
+          "rect": {
+            "x": 39,
+            "y": 787,
+            "w": 18,
+            "h": 18
+          },
+          "styles": {}
+        },
+        {
+          "id": "n39",
+          "name": "Done goals",
+          "component": "Text",
+          "componentPath": [
+            "SettingsPage",
+            "Text"
+          ],
+          "sourceFile": "lib/simple/settings_page.dart",
+          "tag": "Text",
+          "kind": "text",
+          "text": "Done goals",
+          "rect": {
+            "x": 76,
+            "y": 785,
+            "w": 246,
+            "h": 23
+          },
+          "styles": {
+            "fontSize": "16px",
+            "color": "#1d1d1f",
+            "fontFamily": "Inter"
+          }
+        },
+        {
+          "id": "n40",
+          "name": "1",
+          "component": "Text",
+          "componentPath": [
+            "SettingsPage",
+            "Text"
+          ],
+          "sourceFile": "lib/simple/settings_page.dart",
+          "tag": "Text",
+          "kind": "text",
+          "text": "1",
+          "rect": {
+            "x": 330,
+            "y": 786,
+            "w": 6,
+            "h": 21
+          },
+          "styles": {
+            "fontSize": "15px",
+            "color": "#6e6e73",
+            "fontFamily": "Inter"
+          }
+        },
+        {
+          "id": "n41",
+          "name": "LineIcon",
+          "component": "LineIcon",
+          "componentPath": [
+            "SettingsPage",
+            "LineIcon"
+          ],
+          "sourceFile": "lib/simple/widgets.dart",
+          "tag": "LineIcon",
+          "kind": "component",
+          "rect": {
+            "x": 342,
+            "y": 788,
+            "w": 16,
+            "h": 16
+          },
+          "styles": {}
+        },
+        {
+          "id": "n42",
+          "name": "Save a backup",
+          "component": "Text",
+          "componentPath": [
+            "SettingsPage",
+            "Text"
+          ],
+          "sourceFile": "lib/simple/settings_page.dart",
+          "tag": "Text",
+          "kind": "text",
+          "text": "Save a backup",
+          "rect": {
+            "x": 76,
+            "y": 842,
+            "w": 260,
+            "h": 23
+          },
+          "styles": {
+            "fontSize": "16px",
+            "color": "#1d1d1f",
+            "fontFamily": "Inter"
+          }
+        }
+      ]
+    }
+  ]
+}

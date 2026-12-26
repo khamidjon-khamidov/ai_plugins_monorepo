@@ -1,0 +1,2127 @@
+{
+  "version": 1,
+  "screenId": "a-market-bot",
+  "width": 390,
+  "height": 1455,
+  "capturedAt": "2026-12-24 20:13",
+  "nodeCount": 77,
+  "nodes": [
+    {
+      "id": "n77",
+      "name": "RenderErrorBoundary",
+      "component": "RenderErrorBoundary",
+      "componentPath": [
+        "DataRoutes",
+        "RenderErrorBoundary"
+      ],
+      "sourceFile": "src/app/App.tsx:8",
+      "tag": "div",
+      "kind": "component",
+      "classes": "min-h-screen",
+      "rect": {
+        "x": 0,
+        "y": 0,
+        "w": 390,
+        "h": 1455
+      },
+      "styles": {},
+      "children": [
+        {
+          "id": "n73",
+          "name": "MarketBot",
+          "component": "MarketBot",
+          "componentPath": [
+            "DataRoutes",
+            "RenderErrorBoundary",
+            "MarketBot"
+          ],
+          "sourceFile": "src/shared/layouts/base-layout/BaseLayout.tsx:65",
+          "tag": "div",
+          "kind": "component",
+          "classes": "rd-container flex flex-col gap-4",
+          "rect": {
+            "x": 0,
+            "y": 0,
+            "w": 390,
+            "h": 1455
+          },
+          "styles": {
+            "padding": "16px 16px 96px 16px",
+            "gap": "16px"
+          },
+          "children": [
+            {
+              "id": "n3",
+              "name": "ScreenTitle",
+              "component": "ScreenTitle",
+              "componentPath": [
+                "DataRoutes",
+                "RenderErrorBoundary",
+                "MarketBot",
+                "ScreenTitle"
+              ],
+              "sourceFile": "src/pages/market/market-bot/ui/MarketBot.tsx:220",
+              "tag": "header",
+              "kind": "component",
+              "classes": "rd-rise flex items-end justify-between gap-3 pb-1",
+              "rect": {
+                "x": 16,
+                "y": 16,
+                "w": 358,
+                "h": 79
+              },
+              "styles": {
+                "padding": "0px 0px 4px 0px",
+                "gap": "12px"
+              },
+              "children": [
+                {
+                  "id": "n1",
+                  "name": "Kanal tugmasi",
+                  "component": "ScreenTitle",
+                  "componentPath": [
+                    "DataRoutes",
+                    "RenderErrorBoundary",
+                    "MarketBot",
+                    "ScreenTitle"
+                  ],
+                  "sourceFile": "src/pages/market/market-bot/ui/MarketBot.tsx:220",
+                  "tag": "h1",
+                  "kind": "text",
+                  "text": "Kanal tugmasi",
+                  "classes": "text-[1.625rem] font-semibold leading-tight tracking-[-0.025em] text-text",
+                  "rect": {
+                    "x": 16,
+                    "y": 16,
+                    "w": 358,
+                    "h": 33
+                  },
+                  "styles": {
+                    "fontFamily": "Inter",
+                    "fontSize": "26px",
+                    "fontWeight": "600",
+                    "lineHeight": "33px",
+                    "color": "#132f61"
+                  }
+                },
+                {
+                  "id": "n2",
+                  "name": "Do'koningiz kanalingiz tepasida doim bir bos",
+                  "component": "ScreenTitle",
+                  "componentPath": [
+                    "DataRoutes",
+                    "RenderErrorBoundary",
+                    "MarketBot",
+                    "ScreenTitle"
+                  ],
+                  "sourceFile": "src/pages/market/market-bot/ui/MarketBot.tsx:220",
+                  "tag": "p",
+                  "kind": "text",
+                  "text": "Do'koningiz kanalingiz tepasida doim bir bos",
+                  "classes": "mt-0.5 text-sm text-text-secondary",
+                  "rect": {
+                    "x": 16,
+                    "y": 51,
+                    "w": 358,
+                    "h": 40
+                  },
+                  "styles": {
+                    "fontFamily": "Inter",
+                    "fontSize": "14px",
+                    "fontWeight": "400",
+                    "lineHeight": "20px",
+                    "color": "#4e5f7e"
+                  }
+                }
+              ]
+            },
+            {
+              "id": "n15",
+              "name": "ChannelStatusCard",
+              "component": "ChannelStatusCard",
+              "componentPath": [
+                "DataRoutes",
+                "RenderErrorBoundary",
+                "MarketBot",
+                "ChannelStatusCard"
+              ],
+              "sourceFile": "src/pages/market/market-bot/ui/MarketBot.tsx:225",
+              "tag": "div",
+              "kind": "component",
+              "classes": "rd-rise flex flex-col gap-3 rounded-2xl border p-3.5 border-warning/35",
+              "rect": {
+                "x": 16,
+                "y": 111,
+                "w": 358,
+                "h": 210
+              },
+              "styles": {
+                "borderRadius": "16px",
+                "padding": "14px",
+                "gap": "12px"
+              },
+              "children": [
+                {
+                  "id": "n5",
+                  "name": "span",
+                  "component": "ChannelStatusCard",
+                  "componentPath": [
+                    "DataRoutes",
+                    "RenderErrorBoundary",
+                    "MarketBot",
+                    "ChannelStatusCard"
+                  ],
+                  "sourceFile": "src/pages/market/market-bot/ui/MarketBot.tsx:225",
+                  "tag": "span",
+                  "kind": "section",
+                  "classes": "flex size-10 flex-none items-center justify-center rounded-full text-white bg-warning",
+                  "rect": {
+                    "x": 31,
+                    "y": 126,
+                    "w": 40,
+                    "h": 40
+                  },
+                  "styles": {
+                    "background": "#c27409",
+                    "borderRadius": "33554400px"
+                  },
+                  "children": [
+                    {
+                      "id": "n4",
+                      "name": "TriangleAlert",
+                      "component": "TriangleAlert",
+                      "componentPath": [
+                        "RenderErrorBoundary",
+                        "MarketBot",
+                        "ChannelStatusCard",
+                        "TriangleAlert"
+                      ],
+                      "sourceFile": "src/pages/market/market-bot/ui/ChannelStatusCard.tsx:112",
+                      "tag": "svg",
+                      "kind": "component",
+                      "rect": {
+                        "x": 42,
+                        "y": 137,
+                        "w": 18,
+                        "h": 18
+                      },
+                      "styles": {}
+                    }
+                  ]
+                },
+                {
+                  "id": "n6",
+                  "name": "1 ta kanalda tugma ishlamayapti",
+                  "component": "ChannelStatusCard",
+                  "componentPath": [
+                    "DataRoutes",
+                    "RenderErrorBoundary",
+                    "MarketBot",
+                    "ChannelStatusCard"
+                  ],
+                  "sourceFile": "src/pages/market/market-bot/ui/MarketBot.tsx:225",
+                  "tag": "span",
+                  "kind": "text",
+                  "text": "1 ta kanalda tugma ishlamayapti",
+                  "classes": "text-[15px] font-semibold text-text",
+                  "rect": {
+                    "x": 83,
+                    "y": 126,
+                    "w": 276,
+                    "h": 23
+                  },
+                  "styles": {
+                    "fontFamily": "Inter",
+                    "fontSize": "15px",
+                    "fontWeight": "600",
+                    "lineHeight": "23px",
+                    "color": "#132f61"
+                  }
+                },
+                {
+                  "id": "n8",
+                  "name": "— Bot admin, lekin «Xabarlarni tahrirlash» h",
+                  "component": "ChannelStatusCard",
+                  "componentPath": [
+                    "DataRoutes",
+                    "RenderErrorBoundary",
+                    "MarketBot",
+                    "ChannelStatusCard"
+                  ],
+                  "sourceFile": "src/pages/market/market-bot/ui/MarketBot.tsx:225",
+                  "tag": "p",
+                  "kind": "container",
+                  "text": "— Bot admin, lekin «Xabarlarni tahrirlash» h",
+                  "classes": "text-[0.8125rem] leading-[1.45] text-text-secondary",
+                  "rect": {
+                    "x": 83,
+                    "y": 150,
+                    "w": 276,
+                    "h": 57
+                  },
+                  "styles": {
+                    "fontFamily": "Inter",
+                    "fontSize": "13px",
+                    "fontWeight": "400",
+                    "lineHeight": "19px",
+                    "color": "#4e5f7e"
+                  },
+                  "children": [
+                    {
+                      "id": "n7",
+                      "name": "Ziyo Onalar Hamjamiyati",
+                      "component": "ChannelStatusCard",
+                      "componentPath": [
+                        "DataRoutes",
+                        "RenderErrorBoundary",
+                        "MarketBot",
+                        "ChannelStatusCard"
+                      ],
+                      "sourceFile": "src/pages/market/market-bot/ui/MarketBot.tsx:225",
+                      "tag": "span",
+                      "kind": "text",
+                      "text": "Ziyo Onalar Hamjamiyati",
+                      "classes": "font-medium text-text",
+                      "rect": {
+                        "x": 83,
+                        "y": 151,
+                        "w": 151,
+                        "h": 16
+                      },
+                      "styles": {
+                        "fontFamily": "Inter",
+                        "fontSize": "13px",
+                        "fontWeight": "500",
+                        "lineHeight": "19px",
+                        "color": "#132f61"
+                      }
+                    }
+                  ]
+                },
+                {
+                  "id": "n9",
+                  "name": "ConnectButton",
+                  "component": "ConnectButton",
+                  "componentPath": [
+                    "RenderErrorBoundary",
+                    "MarketBot",
+                    "ChannelStatusCard",
+                    "ConnectButton"
+                  ],
+                  "sourceFile": "src/pages/market/market-bot/ui/ChannelStatusCard.tsx:122",
+                  "tag": "button",
+                  "kind": "button",
+                  "text": "Huquq berish",
+                  "classes": "rd-glass-button rd-press flex h-12 w-full touch-manipulation items-center justify-center",
+                  "rect": {
+                    "x": 31,
+                    "y": 219,
+                    "w": 199,
+                    "h": 48
+                  },
+                  "styles": {
+                    "fontFamily": "Inter",
+                    "fontSize": "14px",
+                    "fontWeight": "600",
+                    "lineHeight": "20px",
+                    "color": "#132f61",
+                    "background": "#ffffff",
+                    "borderRadius": "24px",
+                    "gap": "8px",
+                    "border": "1px solid #132f6117"
+                  }
+                },
+                {
+                  "id": "n11",
+                  "name": "Button · Tekshirish",
+                  "component": "ChannelStatusCard",
+                  "componentPath": [
+                    "DataRoutes",
+                    "RenderErrorBoundary",
+                    "MarketBot",
+                    "ChannelStatusCard"
+                  ],
+                  "sourceFile": "src/pages/market/market-bot/ui/MarketBot.tsx:225",
+                  "tag": "button",
+                  "kind": "button",
+                  "text": "Tekshirish",
+                  "classes": "flex h-12 shrink-0 touch-manipulation items-center justify-center gap-1.5 rounded-xl",
+                  "rect": {
+                    "x": 238,
+                    "y": 219,
+                    "w": 121,
+                    "h": 48
+                  },
+                  "styles": {
+                    "fontFamily": "Inter",
+                    "fontSize": "14px",
+                    "fontWeight": "600",
+                    "lineHeight": "20px",
+                    "color": "#132f61",
+                    "background": "#ffffff",
+                    "borderRadius": "24px",
+                    "padding": "0px 14px",
+                    "gap": "6px",
+                    "border": "1px solid #132f6117"
+                  },
+                  "children": [
+                    {
+                      "id": "n10",
+                      "name": "RefreshCw",
+                      "component": "RefreshCw",
+                      "componentPath": [
+                        "RenderErrorBoundary",
+                        "MarketBot",
+                        "ChannelStatusCard",
+                        "RefreshCw"
+                      ],
+                      "sourceFile": "src/pages/market/market-bot/ui/ChannelStatusCard.tsx:134",
+                      "tag": "svg",
+                      "kind": "component",
+                      "rect": {
+                        "x": 253,
+                        "y": 235,
+                        "w": 15,
+                        "h": 15
+                      },
+                      "styles": {}
+                    }
+                  ]
+                },
+                {
+                  "id": "n14",
+                  "name": "ManualAdminGuide",
+                  "component": "ManualAdminGuide",
+                  "componentPath": [
+                    "RenderErrorBoundary",
+                    "MarketBot",
+                    "ChannelStatusCard",
+                    "ManualAdminGuide"
+                  ],
+                  "sourceFile": "src/pages/market/market-bot/ui/ChannelStatusCard.tsx:141",
+                  "tag": "div",
+                  "kind": "component",
+                  "classes": "flex flex-col gap-1.5 border-t border-border/60 pt-2.5",
+                  "rect": {
+                    "x": 31,
+                    "y": 279,
+                    "w": 328,
+                    "h": 27
+                  },
+                  "styles": {
+                    "padding": "10px 0px 0px 0px",
+                    "gap": "6px"
+                  },
+                  "children": [
+                    {
+                      "id": "n13",
+                      "name": "Button · Kanal chiqmadimi? Qo'lda ulash",
+                      "component": "ManualAdminGuide",
+                      "componentPath": [
+                        "RenderErrorBoundary",
+                        "MarketBot",
+                        "ChannelStatusCard",
+                        "ManualAdminGuide"
+                      ],
+                      "sourceFile": "src/pages/market/market-bot/ui/ChannelStatusCard.tsx:141",
+                      "tag": "button",
+                      "kind": "button",
+                      "text": "Kanal chiqmadimi? Qo'lda ulash",
+                      "classes": "flex w-fit touch-manipulation items-center gap-1 text-xs font-medium text-text-secondary",
+                      "rect": {
+                        "x": 31,
+                        "y": 290,
+                        "w": 200,
+                        "h": 16
+                      },
+                      "styles": {
+                        "fontFamily": "Inter",
+                        "fontSize": "12px",
+                        "fontWeight": "500",
+                        "lineHeight": "16px",
+                        "color": "#4e5f7e",
+                        "gap": "4px"
+                      },
+                      "children": [
+                        {
+                          "id": "n12",
+                          "name": "ChevronDown",
+                          "component": "ChevronDown",
+                          "componentPath": [
+                            "MarketBot",
+                            "ChannelStatusCard",
+                            "ManualAdminGuide",
+                            "ChevronDown"
+                          ],
+                          "sourceFile": "src/pages/market/market-bot/ui/ChannelStatusCard.tsx:178",
+                          "tag": "svg",
+                          "kind": "component",
+                          "rect": {
+                            "x": 217,
+                            "y": 291,
+                            "w": 14,
+                            "h": 14
+                          },
+                          "styles": {}
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "n33",
+              "name": "section",
+              "component": "MarketBot",
+              "componentPath": [
+                "DataRoutes",
+                "RenderErrorBoundary",
+                "MarketBot"
+              ],
+              "sourceFile": "src/shared/layouts/base-layout/BaseLayout.tsx:65",
+              "tag": "section",
+              "kind": "section",
+              "classes": "rd-reveal flex flex-col gap-3 rounded-[18px] p-4 border-[1.5px] border-accent/40",
+              "rect": {
+                "x": 16,
+                "y": 337,
+                "w": 358,
+                "h": 341
+              },
+              "styles": {
+                "borderRadius": "18px",
+                "padding": "16px",
+                "gap": "12px"
+              },
+              "children": [
+                {
+                  "id": "n16",
+                  "name": "Pencil",
+                  "component": "Pencil",
+                  "componentPath": [
+                    "DataRoutes",
+                    "RenderErrorBoundary",
+                    "MarketBot",
+                    "Pencil"
+                  ],
+                  "sourceFile": "src/pages/market/market-bot/ui/MarketBot.tsx:239",
+                  "tag": "svg",
+                  "kind": "component",
+                  "rect": {
+                    "x": 33,
+                    "y": 357,
+                    "w": 15,
+                    "h": 15
+                  },
+                  "styles": {}
+                },
+                {
+                  "id": "n17",
+                  "name": "Jonli ko'rinish",
+                  "component": "MarketBot",
+                  "componentPath": [
+                    "DataRoutes",
+                    "RenderErrorBoundary",
+                    "MarketBot"
+                  ],
+                  "sourceFile": "src/shared/layouts/base-layout/BaseLayout.tsx:65",
+                  "tag": "span",
+                  "kind": "text",
+                  "text": "Jonli ko'rinish",
+                  "classes": "rounded-full bg-accent-soft px-2 py-0.5 text-[11px] font-semibold text-accent-dark",
+                  "rect": {
+                    "x": 267,
+                    "y": 355,
+                    "w": 90,
+                    "h": 21
+                  },
+                  "styles": {
+                    "fontFamily": "Inter",
+                    "fontSize": "11px",
+                    "fontWeight": "600",
+                    "lineHeight": "17px",
+                    "color": "#c93c15",
+                    "background": "#ee51281f",
+                    "borderRadius": "33554400px",
+                    "padding": "2px 8px"
+                  }
+                },
+                {
+                  "id": "n27",
+                  "name": "div",
+                  "component": "MarketBot",
+                  "componentPath": [
+                    "DataRoutes",
+                    "RenderErrorBoundary",
+                    "MarketBot"
+                  ],
+                  "sourceFile": "src/shared/layouts/base-layout/BaseLayout.tsx:65",
+                  "tag": "div",
+                  "kind": "section",
+                  "classes": "overflow-hidden rounded-2xl border border-border bg-bg-subtle shadow-xs",
+                  "rect": {
+                    "x": 33,
+                    "y": 388,
+                    "w": 324,
+                    "h": 165
+                  },
+                  "styles": {
+                    "background": "#f3ede4",
+                    "borderRadius": "16px",
+                    "border": "1px solid #132f6117"
+                  },
+                  "children": [
+                    {
+                      "id": "n23",
+                      "name": "div",
+                      "component": "MarketBot",
+                      "componentPath": [
+                        "DataRoutes",
+                        "RenderErrorBoundary",
+                        "MarketBot"
+                      ],
+                      "sourceFile": "src/shared/layouts/base-layout/BaseLayout.tsx:65",
+                      "tag": "div",
+                      "kind": "section",
+                      "classes": "flex items-center gap-2.5 border-b border-border bg-surface px-3 py-2.5",
+                      "rect": {
+                        "x": 34,
+                        "y": 389,
+                        "w": 322,
+                        "h": 53
+                      },
+                      "styles": {
+                        "background": "#ffffff",
+                        "padding": "10px 12px",
+                        "gap": "10px"
+                      },
+                      "children": [
+                        {
+                          "id": "n18",
+                          "name": "Pin qilingan xabar",
+                          "component": "MarketBot",
+                          "componentPath": [
+                            "DataRoutes",
+                            "RenderErrorBoundary",
+                            "MarketBot"
+                          ],
+                          "sourceFile": "src/shared/layouts/base-layout/BaseLayout.tsx:65",
+                          "tag": "p",
+                          "kind": "text",
+                          "text": "Pin qilingan xabar",
+                          "classes": "text-xs font-semibold text-accent",
+                          "rect": {
+                            "x": 58,
+                            "y": 399,
+                            "w": 118,
+                            "h": 16
+                          },
+                          "styles": {
+                            "fontFamily": "Inter",
+                            "fontSize": "12px",
+                            "fontWeight": "600",
+                            "lineHeight": "16px",
+                            "color": "#ee5128"
+                          }
+                        },
+                        {
+                          "id": "n19",
+                          "name": "Yangi mahsulotlar keldi! Batafsil do'konda…",
+                          "component": "MarketBot",
+                          "componentPath": [
+                            "DataRoutes",
+                            "RenderErrorBoundary",
+                            "MarketBot"
+                          ],
+                          "sourceFile": "src/shared/layouts/base-layout/BaseLayout.tsx:65",
+                          "tag": "p",
+                          "kind": "text",
+                          "text": "Yangi mahsulotlar keldi! Batafsil do'konda…",
+                          "classes": "truncate text-xs text-text-secondary",
+                          "rect": {
+                            "x": 58,
+                            "y": 415,
+                            "w": 118,
+                            "h": 16
+                          },
+                          "styles": {
+                            "fontFamily": "Inter",
+                            "fontSize": "12px",
+                            "fontWeight": "400",
+                            "lineHeight": "16px",
+                            "color": "#4e5f7e"
+                          }
+                        },
+                        {
+                          "id": "n20",
+                          "name": "Ziyo Akademiyasi · Do'kon",
+                          "component": "MarketBot",
+                          "componentPath": [
+                            "DataRoutes",
+                            "RenderErrorBoundary",
+                            "MarketBot"
+                          ],
+                          "sourceFile": "src/shared/layouts/base-layout/BaseLayout.tsx:65",
+                          "tag": "span",
+                          "kind": "text",
+                          "text": "Ziyo Akademiyasi · Do'kon",
+                          "classes": "truncate",
+                          "rect": {
+                            "x": 196,
+                            "y": 407,
+                            "w": 98,
+                            "h": 16
+                          },
+                          "styles": {
+                            "fontFamily": "Inter",
+                            "fontSize": "12px",
+                            "fontWeight": "600",
+                            "lineHeight": "16px",
+                            "color": "#ee5128"
+                          }
+                        },
+                        {
+                          "id": "n21",
+                          "name": "ArrowUpRight",
+                          "component": "ArrowUpRight",
+                          "componentPath": [
+                            "DataRoutes",
+                            "RenderErrorBoundary",
+                            "MarketBot",
+                            "ArrowUpRight"
+                          ],
+                          "sourceFile": "src/pages/market/market-bot/ui/MarketBot.tsx:170",
+                          "tag": "svg",
+                          "kind": "component",
+                          "rect": {
+                            "x": 298,
+                            "y": 409,
+                            "w": 12,
+                            "h": 12
+                          },
+                          "styles": {}
+                        },
+                        {
+                          "id": "n22",
+                          "name": "Pin",
+                          "component": "Pin",
+                          "componentPath": [
+                            "DataRoutes",
+                            "RenderErrorBoundary",
+                            "MarketBot",
+                            "Pin"
+                          ],
+                          "sourceFile": "src/pages/market/market-bot/ui/MarketBot.tsx:175",
+                          "tag": "svg",
+                          "kind": "component",
+                          "rect": {
+                            "x": 330,
+                            "y": 408,
+                            "w": 14,
+                            "h": 14
+                          },
+                          "styles": {}
+                        }
+                      ]
+                    },
+                    {
+                      "id": "n24",
+                      "name": "Yangi mahsulotlar keldi! Batafsil do'konda…",
+                      "component": "MarketBot",
+                      "componentPath": [
+                        "DataRoutes",
+                        "RenderErrorBoundary",
+                        "MarketBot"
+                      ],
+                      "sourceFile": "src/shared/layouts/base-layout/BaseLayout.tsx:65",
+                      "tag": "div",
+                      "kind": "section",
+                      "text": "Yangi mahsulotlar keldi! Batafsil do'konda…",
+                      "classes": "w-[82%] rounded-xl rounded-bl-sm bg-surface px-3 py-2 text-xs leading-[1.4]",
+                      "rect": {
+                        "x": 46,
+                        "y": 454,
+                        "w": 244,
+                        "h": 50
+                      },
+                      "styles": {
+                        "fontFamily": "Inter",
+                        "fontSize": "12px",
+                        "fontWeight": "400",
+                        "lineHeight": "17px",
+                        "color": "#132f61",
+                        "background": "#ffffff",
+                        "borderRadius": "24px",
+                        "padding": "8px 12px"
+                      }
+                    },
+                    {
+                      "id": "n25",
+                      "name": "Ziyo Akademiyasi · Do'kon",
+                      "component": "MarketBot",
+                      "componentPath": [
+                        "DataRoutes",
+                        "RenderErrorBoundary",
+                        "MarketBot"
+                      ],
+                      "sourceFile": "src/shared/layouts/base-layout/BaseLayout.tsx:65",
+                      "tag": "span",
+                      "kind": "text",
+                      "text": "Ziyo Akademiyasi · Do'kon",
+                      "classes": "truncate",
+                      "rect": {
+                        "x": 83,
+                        "y": 516,
+                        "w": 153,
+                        "h": 16
+                      },
+                      "styles": {
+                        "fontFamily": "Inter",
+                        "fontSize": "12px",
+                        "fontWeight": "600",
+                        "lineHeight": "16px",
+                        "color": "#ee5128"
+                      }
+                    },
+                    {
+                      "id": "n26",
+                      "name": "ArrowUpRight",
+                      "component": "ArrowUpRight",
+                      "componentPath": [
+                        "DataRoutes",
+                        "RenderErrorBoundary",
+                        "MarketBot",
+                        "ArrowUpRight"
+                      ],
+                      "sourceFile": "src/pages/market/market-bot/ui/MarketBot.tsx:186",
+                      "tag": "svg",
+                      "kind": "component",
+                      "rect": {
+                        "x": 241,
+                        "y": 518,
+                        "w": 12,
+                        "h": 12
+                      },
+                      "styles": {}
+                    }
+                  ]
+                },
+                {
+                  "id": "n32",
+                  "name": "SettingsField",
+                  "component": "SettingsField",
+                  "componentPath": [
+                    "DataRoutes",
+                    "RenderErrorBoundary",
+                    "MarketBot",
+                    "SettingsField"
+                  ],
+                  "sourceFile": "src/pages/market/market-bot/ui/MarketBot.tsx:196",
+                  "tag": "div",
+                  "kind": "component",
+                  "classes": "flex flex-col gap-1.5",
+                  "rect": {
+                    "x": 33,
+                    "y": 565,
+                    "w": 324,
+                    "h": 96
+                  },
+                  "styles": {
+                    "gap": "6px"
+                  },
+                  "children": [
+                    {
+                      "id": "n28",
+                      "name": "Tugmada yoziladigan matn",
+                      "component": "SettingsField",
+                      "componentPath": [
+                        "DataRoutes",
+                        "RenderErrorBoundary",
+                        "MarketBot",
+                        "SettingsField"
+                      ],
+                      "sourceFile": "src/pages/market/market-bot/ui/MarketBot.tsx:196",
+                      "tag": "span",
+                      "kind": "text",
+                      "text": "Tugmada yoziladigan matn",
+                      "classes": "text-sm font-medium text-text",
+                      "rect": {
+                        "x": 33,
+                        "y": 565,
+                        "w": 179,
+                        "h": 20
+                      },
+                      "styles": {
+                        "fontFamily": "Inter",
+                        "fontSize": "14px",
+                        "fontWeight": "500",
+                        "lineHeight": "20px",
+                        "color": "#132f61"
+                      }
+                    },
+                    {
+                      "id": "n30",
+                      "name": "label",
+                      "component": "SettingsField",
+                      "componentPath": [
+                        "DataRoutes",
+                        "RenderErrorBoundary",
+                        "MarketBot",
+                        "SettingsField"
+                      ],
+                      "sourceFile": "src/pages/market/market-bot/ui/MarketBot.tsx:196",
+                      "tag": "label",
+                      "kind": "section",
+                      "classes": "tgui-0f5050defacbf813 tgui-d9de1f32aee12a15 tgui-9b2ad13855aef059 rounded-xl border border-border transition-colors duration-150",
+                      "rect": {
+                        "x": 33,
+                        "y": 591,
+                        "w": 324,
+                        "h": 48
+                      },
+                      "styles": {
+                        "background": "#f8f4ee",
+                        "borderRadius": "12px",
+                        "padding": "12px 16px",
+                        "gap": "12px",
+                        "border": "1px solid #132f6117"
+                      },
+                      "children": [
+                        {
+                          "id": "n29",
+                          "name": "input",
+                          "component": "SettingsField",
+                          "componentPath": [
+                            "DataRoutes",
+                            "RenderErrorBoundary",
+                            "MarketBot",
+                            "SettingsField"
+                          ],
+                          "sourceFile": "src/pages/market/market-bot/ui/MarketBot.tsx:196",
+                          "tag": "input",
+                          "kind": "input",
+                          "classes": "tgui-c3e2e598bd70eee6 tgui-080a44e6ac3f4d27 tgui-5b8bdfbd2af10f59 tgui-65c206f0fd891b6b tgui-c4863cd4c893a047",
+                          "rect": {
+                            "x": 50,
+                            "y": 604,
+                            "w": 290,
+                            "h": 22
+                          },
+                          "styles": {}
+                        }
+                      ]
+                    },
+                    {
+                      "id": "n31",
+                      "name": "Bo'sh qoldirsangiz, do'kon nomi yoziladi",
+                      "component": "SettingsField",
+                      "componentPath": [
+                        "DataRoutes",
+                        "RenderErrorBoundary",
+                        "MarketBot",
+                        "SettingsField"
+                      ],
+                      "sourceFile": "src/pages/market/market-bot/ui/MarketBot.tsx:196",
+                      "tag": "span",
+                      "kind": "text",
+                      "text": "Bo'sh qoldirsangiz, do'kon nomi yoziladi",
+                      "classes": "tgui-c3e2e598bd70eee6 tgui-080a44e6ac3f4d27 tgui-5b8bdfbd2af10f59 tgui-2916d621b0ea5857 block text-text-secondary",
+                      "rect": {
+                        "x": 33,
+                        "y": 645,
+                        "w": 324,
+                        "h": 16
+                      },
+                      "styles": {
+                        "fontFamily": "system-ui",
+                        "fontSize": "13px",
+                        "fontWeight": "400",
+                        "lineHeight": "16px",
+                        "color": "#4e5f7e"
+                      }
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "n61",
+              "name": "SettingsSection",
+              "component": "SettingsSection",
+              "componentPath": [
+                "RenderErrorBoundary",
+                "MarketBot",
+                "MarketChannels",
+                "SettingsSection"
+              ],
+              "sourceFile": "src/pages/market/market-bot/ui/MarketChannels.tsx:124",
+              "tag": "section",
+              "kind": "component",
+              "classes": "rd-reveal flex flex-col gap-2",
+              "rect": {
+                "x": 16,
+                "y": 694,
+                "w": 358,
+                "h": 494
+              },
+              "styles": {
+                "gap": "8px"
+              },
+              "children": [
+                {
+                  "id": "n34",
+                  "name": "Kanallaringiz",
+                  "component": "SettingsSection",
+                  "componentPath": [
+                    "RenderErrorBoundary",
+                    "MarketBot",
+                    "MarketChannels",
+                    "SettingsSection"
+                  ],
+                  "sourceFile": "src/pages/market/market-bot/ui/MarketChannels.tsx:124",
+                  "tag": "span",
+                  "kind": "text",
+                  "text": "Kanallaringiz",
+                  "classes": "tgui-c3e2e598bd70eee6 tgui-080a44e6ac3f4d27 tgui-809f1f8a3f64154d tgui-c602097b30e4ede9 tgui-2916d621b0ea5857 text-text-secondary px-1 block",
+                  "rect": {
+                    "x": 16,
+                    "y": 694,
+                    "w": 358,
+                    "h": 16
+                  },
+                  "styles": {
+                    "fontFamily": "system-ui",
+                    "fontSize": "13px",
+                    "fontWeight": "600",
+                    "lineHeight": "16px",
+                    "color": "#4e5f7e",
+                    "padding": "0px 4px"
+                  }
+                },
+                {
+                  "id": "n60",
+                  "name": "div",
+                  "component": "SettingsSection",
+                  "componentPath": [
+                    "RenderErrorBoundary",
+                    "MarketBot",
+                    "MarketChannels",
+                    "SettingsSection"
+                  ],
+                  "sourceFile": "src/pages/market/market-bot/ui/MarketChannels.tsx:124",
+                  "tag": "div",
+                  "kind": "section",
+                  "classes": "flex flex-col gap-4 rounded-2xl border border-border bg-surface p-4",
+                  "rect": {
+                    "x": 16,
+                    "y": 718,
+                    "w": 358,
+                    "h": 470
+                  },
+                  "styles": {
+                    "background": "#ffffff",
+                    "borderRadius": "16px",
+                    "padding": "16px",
+                    "gap": "16px",
+                    "border": "1px solid #132f6117"
+                  },
+                  "children": [
+                    {
+                      "id": "n42",
+                      "name": "li",
+                      "component": "SettingsSection",
+                      "componentPath": [
+                        "RenderErrorBoundary",
+                        "MarketBot",
+                        "MarketChannels",
+                        "SettingsSection"
+                      ],
+                      "sourceFile": "src/pages/market/market-bot/ui/MarketChannels.tsx:124",
+                      "tag": "li",
+                      "kind": "section",
+                      "classes": "rd-reveal flex flex-col gap-2 rounded-xl border p-3 transition-colors",
+                      "rect": {
+                        "x": 33,
+                        "y": 735,
+                        "w": 324,
+                        "h": 111
+                      },
+                      "styles": {
+                        "background": "#f3ede4",
+                        "borderRadius": "24px",
+                        "padding": "12px",
+                        "gap": "8px",
+                        "border": "1px solid #132f6117"
+                      },
+                      "children": [
+                        {
+                          "id": "n35",
+                          "name": "Ziyo Akademiyasi · Rasmiy kanal",
+                          "component": "SettingsSection",
+                          "componentPath": [
+                            "RenderErrorBoundary",
+                            "MarketBot",
+                            "MarketChannels",
+                            "SettingsSection"
+                          ],
+                          "sourceFile": "src/pages/market/market-bot/ui/MarketChannels.tsx:124",
+                          "tag": "span",
+                          "kind": "text",
+                          "text": "Ziyo Akademiyasi · Rasmiy kanal",
+                          "classes": "truncate text-sm font-medium text-text",
+                          "rect": {
+                            "x": 46,
+                            "y": 748,
+                            "w": 218,
+                            "h": 20
+                          },
+                          "styles": {
+                            "fontFamily": "Inter",
+                            "fontSize": "14px",
+                            "fontWeight": "500",
+                            "lineHeight": "20px",
+                            "color": "#132f61"
+                          }
+                        },
+                        {
+                          "id": "n36",
+                          "name": "-1001982341234 · Kanal",
+                          "component": "SettingsSection",
+                          "componentPath": [
+                            "RenderErrorBoundary",
+                            "MarketBot",
+                            "MarketChannels",
+                            "SettingsSection"
+                          ],
+                          "sourceFile": "src/pages/market/market-bot/ui/MarketChannels.tsx:124",
+                          "tag": "span",
+                          "kind": "text",
+                          "text": "-1001982341234 · Kanal",
+                          "classes": "truncate text-xs text-text-secondary tabular-nums",
+                          "rect": {
+                            "x": 46,
+                            "y": 768,
+                            "w": 218,
+                            "h": 16
+                          },
+                          "styles": {
+                            "fontFamily": "Inter",
+                            "fontSize": "12px",
+                            "fontWeight": "400",
+                            "lineHeight": "16px",
+                            "color": "#4e5f7e"
+                          }
+                        },
+                        {
+                          "id": "n38",
+                          "name": "button",
+                          "component": "SettingsSection",
+                          "componentPath": [
+                            "RenderErrorBoundary",
+                            "MarketBot",
+                            "MarketChannels",
+                            "SettingsSection"
+                          ],
+                          "sourceFile": "src/pages/market/market-bot/ui/MarketChannels.tsx:124",
+                          "tag": "button",
+                          "kind": "button",
+                          "classes": "flex size-8 touch-manipulation items-center justify-center rounded-lg text-text-secondary transition-transform",
+                          "rect": {
+                            "x": 276,
+                            "y": 748,
+                            "w": 32,
+                            "h": 32
+                          },
+                          "styles": {
+                            "fontFamily": "Inter",
+                            "fontSize": "16px",
+                            "fontWeight": "400",
+                            "lineHeight": "24px",
+                            "color": "#4e5f7e",
+                            "borderRadius": "20px"
+                          },
+                          "children": [
+                            {
+                              "id": "n37",
+                              "name": "RefreshCw",
+                              "component": "RefreshCw",
+                              "componentPath": [
+                                "MarketBot",
+                                "MarketChannels",
+                                "SettingsSection",
+                                "RefreshCw"
+                              ],
+                              "sourceFile": "src/pages/market/market-bot/ui/MarketChannels.tsx:185",
+                              "tag": "svg",
+                              "kind": "component",
+                              "rect": {
+                                "x": 285,
+                                "y": 756,
+                                "w": 15,
+                                "h": 15
+                              },
+                              "styles": {}
+                            }
+                          ]
+                        },
+                        {
+                          "id": "n39",
+                          "name": "button",
+                          "component": "SettingsSection",
+                          "componentPath": [
+                            "RenderErrorBoundary",
+                            "MarketBot",
+                            "MarketChannels",
+                            "SettingsSection"
+                          ],
+                          "sourceFile": "src/pages/market/market-bot/ui/MarketChannels.tsx:124",
+                          "tag": "button",
+                          "kind": "button",
+                          "classes": "flex h-8 touch-manipulation items-center justify-center rounded-lg text-danger transition-transform",
+                          "rect": {
+                            "x": 312,
+                            "y": 748,
+                            "w": 32,
+                            "h": 32
+                          },
+                          "styles": {
+                            "fontFamily": "Inter",
+                            "fontSize": "16px",
+                            "fontWeight": "400",
+                            "lineHeight": "24px",
+                            "color": "#d4373c",
+                            "borderRadius": "20px"
+                          }
+                        },
+                        {
+                          "id": "n40",
+                          "name": "Ishlayapti",
+                          "component": "SettingsSection",
+                          "componentPath": [
+                            "RenderErrorBoundary",
+                            "MarketBot",
+                            "MarketChannels",
+                            "SettingsSection"
+                          ],
+                          "sourceFile": "src/pages/market/market-bot/ui/MarketChannels.tsx:124",
+                          "tag": "span",
+                          "kind": "text",
+                          "text": "Ishlayapti",
+                          "classes": "w-fit rounded-full px-2 py-0.5 text-xs font-medium transition-colors duration-150",
+                          "rect": {
+                            "x": 46,
+                            "y": 792,
+                            "w": 71,
+                            "h": 20
+                          },
+                          "styles": {
+                            "fontFamily": "Inter",
+                            "fontSize": "12px",
+                            "fontWeight": "500",
+                            "lineHeight": "16px",
+                            "color": "#218653",
+                            "borderRadius": "33554400px",
+                            "padding": "2px 8px"
+                          }
+                        },
+                        {
+                          "id": "n41",
+                          "name": "Kanalda postni pin qiling — tugma o'zi qo'sh",
+                          "component": "SettingsSection",
+                          "componentPath": [
+                            "RenderErrorBoundary",
+                            "MarketBot",
+                            "MarketChannels",
+                            "SettingsSection"
+                          ],
+                          "sourceFile": "src/pages/market/market-bot/ui/MarketChannels.tsx:124",
+                          "tag": "span",
+                          "kind": "text",
+                          "text": "Kanalda postni pin qiling — tugma o'zi qo'sh",
+                          "classes": "text-xs leading-[1.4] text-text-secondary",
+                          "rect": {
+                            "x": 46,
+                            "y": 816,
+                            "w": 298,
+                            "h": 17
+                          },
+                          "styles": {
+                            "fontFamily": "Inter",
+                            "fontSize": "12px",
+                            "fontWeight": "400",
+                            "lineHeight": "17px",
+                            "color": "#4e5f7e"
+                          }
+                        }
+                      ]
+                    },
+                    {
+                      "id": "n43",
+                      "name": "Ziyo Onalar Hamjamiyati",
+                      "component": "SettingsSection",
+                      "componentPath": [
+                        "RenderErrorBoundary",
+                        "MarketBot",
+                        "MarketChannels",
+                        "SettingsSection"
+                      ],
+                      "sourceFile": "src/pages/market/market-bot/ui/MarketChannels.tsx:124",
+                      "tag": "span",
+                      "kind": "text",
+                      "text": "Ziyo Onalar Hamjamiyati",
+                      "classes": "truncate text-sm font-medium text-text",
+                      "rect": {
+                        "x": 46,
+                        "y": 866,
+                        "w": 163,
+                        "h": 20
+                      },
+                      "styles": {
+                        "fontFamily": "Inter",
+                        "fontSize": "14px",
+                        "fontWeight": "500",
+                        "lineHeight": "20px",
+                        "color": "#132f61"
+                      }
+                    },
+                    {
+                      "id": "n44",
+                      "name": "-1001982341235 · Guruh",
+                      "component": "SettingsSection",
+                      "componentPath": [
+                        "RenderErrorBoundary",
+                        "MarketBot",
+                        "MarketChannels",
+                        "SettingsSection"
+                      ],
+                      "sourceFile": "src/pages/market/market-bot/ui/MarketChannels.tsx:124",
+                      "tag": "span",
+                      "kind": "text",
+                      "text": "-1001982341235 · Guruh",
+                      "classes": "truncate text-xs text-text-secondary tabular-nums",
+                      "rect": {
+                        "x": 46,
+                        "y": 886,
+                        "w": 163,
+                        "h": 16
+                      },
+                      "styles": {
+                        "fontFamily": "Inter",
+                        "fontSize": "12px",
+                        "fontWeight": "400",
+                        "lineHeight": "16px",
+                        "color": "#4e5f7e"
+                      }
+                    },
+                    {
+                      "id": "n46",
+                      "name": "button",
+                      "component": "SettingsSection",
+                      "componentPath": [
+                        "RenderErrorBoundary",
+                        "MarketBot",
+                        "MarketChannels",
+                        "SettingsSection"
+                      ],
+                      "sourceFile": "src/pages/market/market-bot/ui/MarketChannels.tsx:124",
+                      "tag": "button",
+                      "kind": "button",
+                      "classes": "flex size-8 touch-manipulation items-center justify-center rounded-lg text-text-secondary transition-transform",
+                      "rect": {
+                        "x": 276,
+                        "y": 866,
+                        "w": 32,
+                        "h": 32
+                      },
+                      "styles": {
+                        "fontFamily": "Inter",
+                        "fontSize": "16px",
+                        "fontWeight": "400",
+                        "lineHeight": "24px",
+                        "color": "#4e5f7e",
+                        "borderRadius": "20px"
+                      },
+                      "children": [
+                        {
+                          "id": "n45",
+                          "name": "RefreshCw",
+                          "component": "RefreshCw",
+                          "componentPath": [
+                            "MarketBot",
+                            "MarketChannels",
+                            "SettingsSection",
+                            "RefreshCw"
+                          ],
+                          "sourceFile": "src/pages/market/market-bot/ui/MarketChannels.tsx:185",
+                          "tag": "svg",
+                          "kind": "component",
+                          "rect": {
+                            "x": 285,
+                            "y": 875,
+                            "w": 15,
+                            "h": 15
+                          },
+                          "styles": {}
+                        }
+                      ]
+                    },
+                    {
+                      "id": "n47",
+                      "name": "button",
+                      "component": "SettingsSection",
+                      "componentPath": [
+                        "RenderErrorBoundary",
+                        "MarketBot",
+                        "MarketChannels",
+                        "SettingsSection"
+                      ],
+                      "sourceFile": "src/pages/market/market-bot/ui/MarketChannels.tsx:124",
+                      "tag": "button",
+                      "kind": "button",
+                      "classes": "flex h-8 touch-manipulation items-center justify-center rounded-lg text-danger transition-transform",
+                      "rect": {
+                        "x": 312,
+                        "y": 866,
+                        "w": 32,
+                        "h": 32
+                      },
+                      "styles": {
+                        "fontFamily": "Inter",
+                        "fontSize": "16px",
+                        "fontWeight": "400",
+                        "lineHeight": "24px",
+                        "color": "#d4373c",
+                        "borderRadius": "20px"
+                      }
+                    },
+                    {
+                      "id": "n48",
+                      "name": "Tahrirlash huquqi yo'q",
+                      "component": "SettingsSection",
+                      "componentPath": [
+                        "RenderErrorBoundary",
+                        "MarketBot",
+                        "MarketChannels",
+                        "SettingsSection"
+                      ],
+                      "sourceFile": "src/pages/market/market-bot/ui/MarketChannels.tsx:124",
+                      "tag": "span",
+                      "kind": "text",
+                      "text": "Tahrirlash huquqi yo'q",
+                      "classes": "w-fit rounded-full px-2 py-0.5 text-xs font-medium transition-colors duration-150",
+                      "rect": {
+                        "x": 46,
+                        "y": 910,
+                        "w": 144,
+                        "h": 20
+                      },
+                      "styles": {
+                        "fontFamily": "Inter",
+                        "fontSize": "12px",
+                        "fontWeight": "500",
+                        "lineHeight": "16px",
+                        "color": "#d4373c",
+                        "borderRadius": "33554400px",
+                        "padding": "2px 8px"
+                      }
+                    },
+                    {
+                      "id": "n49",
+                      "name": "Bot admin, lekin «Xabarlarni tahrirlash» huq",
+                      "component": "SettingsSection",
+                      "componentPath": [
+                        "RenderErrorBoundary",
+                        "MarketBot",
+                        "MarketChannels",
+                        "SettingsSection"
+                      ],
+                      "sourceFile": "src/pages/market/market-bot/ui/MarketChannels.tsx:124",
+                      "tag": "span",
+                      "kind": "text",
+                      "text": "Bot admin, lekin «Xabarlarni tahrirlash» huq",
+                      "classes": "text-xs leading-[1.4] text-text-secondary",
+                      "rect": {
+                        "x": 46,
+                        "y": 934,
+                        "w": 298,
+                        "h": 34
+                      },
+                      "styles": {
+                        "fontFamily": "Inter",
+                        "fontSize": "12px",
+                        "fontWeight": "400",
+                        "lineHeight": "17px",
+                        "color": "#4e5f7e"
+                      }
+                    },
+                    {
+                      "id": "n50",
+                      "name": "Button · Huquq berish",
+                      "component": "SettingsSection",
+                      "componentPath": [
+                        "RenderErrorBoundary",
+                        "MarketBot",
+                        "MarketChannels",
+                        "SettingsSection"
+                      ],
+                      "sourceFile": "src/pages/market/market-bot/ui/MarketChannels.tsx:124",
+                      "tag": "button",
+                      "kind": "button",
+                      "text": "Huquq berish",
+                      "classes": "rd-glass-button rd-press flex h-10 flex-1 touch-manipulation items-center justify-center",
+                      "rect": {
+                        "x": 46,
+                        "y": 976,
+                        "w": 184,
+                        "h": 40
+                      },
+                      "styles": {
+                        "fontFamily": "Inter",
+                        "fontSize": "14px",
+                        "fontWeight": "600",
+                        "lineHeight": "20px",
+                        "color": "#132f61",
+                        "background": "#ffffff",
+                        "borderRadius": "24px",
+                        "border": "1px solid #132f6117"
+                      }
+                    },
+                    {
+                      "id": "n52",
+                      "name": "Button · Tekshirish",
+                      "component": "SettingsSection",
+                      "componentPath": [
+                        "RenderErrorBoundary",
+                        "MarketBot",
+                        "MarketChannels",
+                        "SettingsSection"
+                      ],
+                      "sourceFile": "src/pages/market/market-bot/ui/MarketChannels.tsx:124",
+                      "tag": "button",
+                      "kind": "button",
+                      "text": "Tekshirish",
+                      "classes": "flex h-10 shrink-0 touch-manipulation items-center justify-center gap-1.5 rounded-xl",
+                      "rect": {
+                        "x": 238,
+                        "y": 976,
+                        "w": 106,
+                        "h": 40
+                      },
+                      "styles": {
+                        "fontFamily": "Inter",
+                        "fontSize": "12px",
+                        "fontWeight": "600",
+                        "lineHeight": "16px",
+                        "color": "#132f61",
+                        "background": "#ffffff",
+                        "borderRadius": "24px",
+                        "padding": "0px 12px",
+                        "gap": "6px",
+                        "border": "1px solid #132f6117"
+                      },
+                      "children": [
+                        {
+                          "id": "n51",
+                          "name": "RefreshCw",
+                          "component": "RefreshCw",
+                          "componentPath": [
+                            "MarketBot",
+                            "MarketChannels",
+                            "SettingsSection",
+                            "RefreshCw"
+                          ],
+                          "sourceFile": "src/pages/market/market-bot/ui/MarketChannels.tsx:234",
+                          "tag": "svg",
+                          "kind": "component",
+                          "rect": {
+                            "x": 251,
+                            "y": 989,
+                            "w": 14,
+                            "h": 14
+                          },
+                          "styles": {}
+                        }
+                      ]
+                    },
+                    {
+                      "id": "n53",
+                      "name": "Bot qo'shilgan, lekin ro'yxatda yo'q",
+                      "component": "SettingsSection",
+                      "componentPath": [
+                        "RenderErrorBoundary",
+                        "MarketBot",
+                        "MarketChannels",
+                        "SettingsSection"
+                      ],
+                      "sourceFile": "src/pages/market/market-bot/ui/MarketChannels.tsx:124",
+                      "tag": "span",
+                      "kind": "text",
+                      "text": "Bot qo'shilgan, lekin ro'yxatda yo'q",
+                      "classes": "px-0.5 text-xs font-medium text-text-secondary",
+                      "rect": {
+                        "x": 33,
+                        "y": 1045,
+                        "w": 324,
+                        "h": 16
+                      },
+                      "styles": {
+                        "fontFamily": "Inter",
+                        "fontSize": "12px",
+                        "fontWeight": "500",
+                        "lineHeight": "16px",
+                        "color": "#4e5f7e",
+                        "padding": "0px 2px"
+                      }
+                    },
+                    {
+                      "id": "n54",
+                      "name": "Ziyo Yangiliklar",
+                      "component": "SettingsSection",
+                      "componentPath": [
+                        "RenderErrorBoundary",
+                        "MarketBot",
+                        "MarketChannels",
+                        "SettingsSection"
+                      ],
+                      "sourceFile": "src/pages/market/market-bot/ui/MarketChannels.tsx:124",
+                      "tag": "span",
+                      "kind": "text",
+                      "text": "Ziyo Yangiliklar",
+                      "classes": "truncate text-sm font-medium text-text",
+                      "rect": {
+                        "x": 46,
+                        "y": 1082,
+                        "w": 179,
+                        "h": 20
+                      },
+                      "styles": {
+                        "fontFamily": "Inter",
+                        "fontSize": "14px",
+                        "fontWeight": "500",
+                        "lineHeight": "20px",
+                        "color": "#132f61"
+                      }
+                    },
+                    {
+                      "id": "n55",
+                      "name": "@ziyo_yangiliklar",
+                      "component": "SettingsSection",
+                      "componentPath": [
+                        "RenderErrorBoundary",
+                        "MarketBot",
+                        "MarketChannels",
+                        "SettingsSection"
+                      ],
+                      "sourceFile": "src/pages/market/market-bot/ui/MarketChannels.tsx:124",
+                      "tag": "span",
+                      "kind": "text",
+                      "text": "@ziyo_yangiliklar",
+                      "classes": "truncate text-xs text-text-secondary tabular-nums",
+                      "rect": {
+                        "x": 46,
+                        "y": 1102,
+                        "w": 179,
+                        "h": 16
+                      },
+                      "styles": {
+                        "fontFamily": "Inter",
+                        "fontSize": "12px",
+                        "fontWeight": "400",
+                        "lineHeight": "16px",
+                        "color": "#4e5f7e"
+                      }
+                    },
+                    {
+                      "id": "n57",
+                      "name": "button",
+                      "component": "SettingsSection",
+                      "componentPath": [
+                        "RenderErrorBoundary",
+                        "MarketBot",
+                        "MarketChannels",
+                        "SettingsSection"
+                      ],
+                      "sourceFile": "src/pages/market/market-bot/ui/MarketChannels.tsx:124",
+                      "tag": "button",
+                      "kind": "button",
+                      "classes": "tgui-b5d680db78c4cc2e tgui-34eb6f8b96874d40 tgui-117e77cd385a9c8d tgui-91bda9a36246a33c tgui-13f23a224303ddaa tgui-55e8aa7f5cea2280 shrink-0 transition-transform",
+                      "rect": {
+                        "x": 237,
+                        "y": 1082,
+                        "w": 107,
+                        "h": 36
+                      },
+                      "styles": {
+                        "fontFamily": "Inter",
+                        "fontSize": "16px",
+                        "fontWeight": "400",
+                        "lineHeight": "24px",
+                        "color": "#ee5128",
+                        "borderRadius": "20px",
+                        "padding": "8px 12px",
+                        "gap": "6px"
+                      },
+                      "children": [
+                        {
+                          "id": "n56",
+                          "name": "Plus",
+                          "component": "Plus",
+                          "componentPath": [
+                            "MarketBot",
+                            "MarketChannels",
+                            "SettingsSection",
+                            "Plus"
+                          ],
+                          "sourceFile": "src/pages/market/market-bot/ui/MarketChannels.tsx:273",
+                          "tag": "svg",
+                          "kind": "component",
+                          "rect": {
+                            "x": 249,
+                            "y": 1093,
+                            "w": 14,
+                            "h": 14
+                          },
+                          "styles": {}
+                        }
+                      ]
+                    },
+                    {
+                      "id": "n59",
+                      "name": "Button · ID yoki @username bilan qo'shish",
+                      "component": "SettingsSection",
+                      "componentPath": [
+                        "RenderErrorBoundary",
+                        "MarketBot",
+                        "MarketChannels",
+                        "SettingsSection"
+                      ],
+                      "sourceFile": "src/pages/market/market-bot/ui/MarketChannels.tsx:124",
+                      "tag": "button",
+                      "kind": "button",
+                      "text": "ID yoki @username bilan qo'shish",
+                      "classes": "flex w-fit touch-manipulation items-center gap-1 px-0.5 text-xs font-medium",
+                      "rect": {
+                        "x": 33,
+                        "y": 1147,
+                        "w": 216,
+                        "h": 16
+                      },
+                      "styles": {
+                        "fontFamily": "Inter",
+                        "fontSize": "12px",
+                        "fontWeight": "500",
+                        "lineHeight": "16px",
+                        "color": "#4e5f7e",
+                        "padding": "0px 2px",
+                        "gap": "4px"
+                      },
+                      "children": [
+                        {
+                          "id": "n58",
+                          "name": "ChevronDown",
+                          "component": "ChevronDown",
+                          "componentPath": [
+                            "MarketBot",
+                            "MarketChannels",
+                            "SettingsSection",
+                            "ChevronDown"
+                          ],
+                          "sourceFile": "src/pages/market/market-bot/ui/MarketChannels.tsx:292",
+                          "tag": "svg",
+                          "kind": "component",
+                          "rect": {
+                            "x": 233,
+                            "y": 1148,
+                            "w": 14,
+                            "h": 14
+                          },
+                          "styles": {}
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "n65",
+              "name": "section",
+              "component": "MarketBot",
+              "componentPath": [
+                "DataRoutes",
+                "RenderErrorBoundary",
+                "MarketBot"
+              ],
+              "sourceFile": "src/shared/layouts/base-layout/BaseLayout.tsx:65",
+              "tag": "section",
+              "kind": "section",
+              "classes": "rd-card rd-reveal overflow-hidden",
+              "rect": {
+                "x": 16,
+                "y": 1204,
+                "w": 358,
+                "h": 50
+              },
+              "styles": {
+                "background": "#ffffff",
+                "borderRadius": "20px",
+                "border": "1px solid #132f6117"
+              },
+              "children": [
+                {
+                  "id": "n64",
+                  "name": "button",
+                  "component": "MarketBot",
+                  "componentPath": [
+                    "DataRoutes",
+                    "RenderErrorBoundary",
+                    "MarketBot"
+                  ],
+                  "sourceFile": "src/shared/layouts/base-layout/BaseLayout.tsx:65",
+                  "tag": "button",
+                  "kind": "button",
+                  "classes": "flex w-full touch-manipulation items-center justify-between gap-3 px-4 py-3.5",
+                  "rect": {
+                    "x": 17,
+                    "y": 1205,
+                    "w": 356,
+                    "h": 48
+                  },
+                  "styles": {
+                    "fontFamily": "Inter",
+                    "fontSize": "16px",
+                    "fontWeight": "400",
+                    "lineHeight": "24px",
+                    "color": "#132f61",
+                    "padding": "14px 16px",
+                    "gap": "12px"
+                  },
+                  "children": [
+                    {
+                      "id": "n62",
+                      "name": "Qanday ulanadi?",
+                      "component": "MarketBot",
+                      "componentPath": [
+                        "DataRoutes",
+                        "RenderErrorBoundary",
+                        "MarketBot"
+                      ],
+                      "sourceFile": "src/shared/layouts/base-layout/BaseLayout.tsx:65",
+                      "tag": "span",
+                      "kind": "text",
+                      "text": "Qanday ulanadi?",
+                      "classes": "text-[13px] font-semibold text-owner",
+                      "rect": {
+                        "x": 33,
+                        "y": 1219,
+                        "w": 105,
+                        "h": 20
+                      },
+                      "styles": {
+                        "fontFamily": "Inter",
+                        "fontSize": "13px",
+                        "fontWeight": "600",
+                        "lineHeight": "20px",
+                        "color": "#132f61"
+                      }
+                    },
+                    {
+                      "id": "n63",
+                      "name": "ChevronDown",
+                      "component": "ChevronDown",
+                      "componentPath": [
+                        "DataRoutes",
+                        "RenderErrorBoundary",
+                        "MarketBot",
+                        "ChevronDown"
+                      ],
+                      "sourceFile": "src/pages/market/market-bot/ui/MarketBot.tsx:270",
+                      "tag": "svg",
+                      "kind": "component",
+                      "rect": {
+                        "x": 341,
+                        "y": 1221,
+                        "w": 16,
+                        "h": 16
+                      },
+                      "styles": {}
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "n69",
+              "name": "section",
+              "component": "MarketBot",
+              "componentPath": [
+                "DataRoutes",
+                "RenderErrorBoundary",
+                "MarketBot"
+              ],
+              "sourceFile": "src/shared/layouts/base-layout/BaseLayout.tsx:65",
+              "tag": "section",
+              "kind": "section",
+              "classes": "rd-card rd-reveal overflow-hidden",
+              "rect": {
+                "x": 16,
+                "y": 1270,
+                "w": 358,
+                "h": 50
+              },
+              "styles": {
+                "background": "#ffffff",
+                "borderRadius": "20px",
+                "border": "1px solid #132f6117"
+              },
+              "children": [
+                {
+                  "id": "n68",
+                  "name": "button",
+                  "component": "MarketBot",
+                  "componentPath": [
+                    "DataRoutes",
+                    "RenderErrorBoundary",
+                    "MarketBot"
+                  ],
+                  "sourceFile": "src/shared/layouts/base-layout/BaseLayout.tsx:65",
+                  "tag": "button",
+                  "kind": "button",
+                  "classes": "flex w-full touch-manipulation items-center justify-between gap-3 px-4 py-3.5",
+                  "rect": {
+                    "x": 17,
+                    "y": 1271,
+                    "w": 356,
+                    "h": 48
+                  },
+                  "styles": {
+                    "fontFamily": "Inter",
+                    "fontSize": "16px",
+                    "fontWeight": "400",
+                    "lineHeight": "24px",
+                    "color": "#132f61",
+                    "padding": "14px 16px",
+                    "gap": "12px"
+                  },
+                  "children": [
+                    {
+                      "id": "n66",
+                      "name": "CircleQuestionMark",
+                      "component": "CircleQuestionMark",
+                      "componentPath": [
+                        "DataRoutes",
+                        "RenderErrorBoundary",
+                        "MarketBot",
+                        "CircleQuestionMark"
+                      ],
+                      "sourceFile": "src/pages/market/market-bot/ui/MarketBot.tsx:332",
+                      "tag": "svg",
+                      "kind": "component",
+                      "rect": {
+                        "x": 33,
+                        "y": 1287,
+                        "w": 15,
+                        "h": 15
+                      },
+                      "styles": {}
+                    },
+                    {
+                      "id": "n67",
+                      "name": "ChevronDown",
+                      "component": "ChevronDown",
+                      "componentPath": [
+                        "DataRoutes",
+                        "RenderErrorBoundary",
+                        "MarketBot",
+                        "ChevronDown"
+                      ],
+                      "sourceFile": "src/pages/market/market-bot/ui/MarketBot.tsx:338",
+                      "tag": "svg",
+                      "kind": "component",
+                      "rect": {
+                        "x": 341,
+                        "y": 1286,
+                        "w": 16,
+                        "h": 16
+                      },
+                      "styles": {}
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "n70",
+              "name": "Muammo hal bo'lmadimi?",
+              "component": "MarketBot",
+              "componentPath": [
+                "DataRoutes",
+                "RenderErrorBoundary",
+                "MarketBot"
+              ],
+              "sourceFile": "src/shared/layouts/base-layout/BaseLayout.tsx:65",
+              "tag": "span",
+              "kind": "text",
+              "text": "Muammo hal bo'lmadimi?",
+              "rect": {
+                "x": 19,
+                "y": 1339,
+                "w": 144,
+                "h": 16
+              },
+              "styles": {
+                "fontFamily": "Inter",
+                "fontSize": "12px",
+                "fontWeight": "400",
+                "lineHeight": "16px",
+                "color": "#4e5f7e"
+              }
+            },
+            {
+              "id": "n72",
+              "name": "Button · @RaqamliDokonAloqa ga yozing",
+              "component": "MarketBot",
+              "componentPath": [
+                "DataRoutes",
+                "RenderErrorBoundary",
+                "MarketBot"
+              ],
+              "sourceFile": "src/shared/layouts/base-layout/BaseLayout.tsx:65",
+              "tag": "button",
+              "kind": "button",
+              "text": "@RaqamliDokonAloqa ga yozing",
+              "classes": "inline-flex touch-manipulation items-center gap-0.5 font-semibold text-accent active:opacity-70",
+              "rect": {
+                "x": 169,
+                "y": 1339,
+                "w": 202,
+                "h": 16
+              },
+              "styles": {
+                "fontFamily": "Inter",
+                "fontSize": "12px",
+                "fontWeight": "600",
+                "lineHeight": "16px",
+                "color": "#ee5128",
+                "gap": "2px"
+              },
+              "children": [
+                {
+                  "id": "n71",
+                  "name": "ArrowUpRight",
+                  "component": "ArrowUpRight",
+                  "componentPath": [
+                    "DataRoutes",
+                    "RenderErrorBoundary",
+                    "MarketBot",
+                    "ArrowUpRight"
+                  ],
+                  "sourceFile": "src/pages/market/market-bot/ui/MarketBot.tsx:404",
+                  "tag": "svg",
+                  "kind": "component",
+                  "rect": {
+                    "x": 359,
+                    "y": 1341,
+                    "w": 12,
+                    "h": 12
+                  },
+                  "styles": {}
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "n76",
+          "name": "MarketBot",
+          "component": "MarketBot",
+          "componentPath": [
+            "DataRoutes",
+            "RenderErrorBoundary",
+            "MarketBot"
+          ],
+          "sourceFile": "src/shared/layouts/base-layout/BaseLayout.tsx:65",
+          "tag": "div",
+          "kind": "component",
+          "classes": "tgui-7a5facec9dc28fae tgui-01790b7e59088ea5 border-t border-border bg-bg transition-transform duration-200 ease-out",
+          "rect": {
+            "x": 0,
+            "y": 1455,
+            "w": 390,
+            "h": 67
+          },
+          "styles": {
+            "background": "#f8f4eee0",
+            "border": "1px solid #132f6117"
+          },
+          "children": [
+            {
+              "id": "n74",
+              "name": "Button · Bekor qilish",
+              "component": "MarketBot",
+              "componentPath": [
+                "DataRoutes",
+                "RenderErrorBoundary",
+                "MarketBot"
+              ],
+              "sourceFile": "src/shared/layouts/base-layout/BaseLayout.tsx:65",
+              "tag": "button",
+              "kind": "button",
+              "text": "Bekor qilish",
+              "classes": "tgui-b5d680db78c4cc2e tgui-34eb6f8b96874d40 tgui-117e77cd385a9c8d tgui-48956537c34690db tgui-1a16a49d89076ff4 tgui-55e8aa7f5cea2280 shrink-0 transition-transform",
+              "rect": {
+                "x": 16,
+                "y": 1468,
+                "w": 111,
+                "h": 42
+              },
+              "styles": {
+                "fontFamily": "Inter",
+                "fontSize": "16px",
+                "fontWeight": "400",
+                "lineHeight": "24px",
+                "color": "#ee5128",
+                "borderRadius": "12px",
+                "padding": "8px 14px",
+                "gap": "8px"
+              }
+            },
+            {
+              "id": "n75",
+              "name": "Button · Saqlash",
+              "component": "MarketBot",
+              "componentPath": [
+                "DataRoutes",
+                "RenderErrorBoundary",
+                "MarketBot"
+              ],
+              "sourceFile": "src/shared/layouts/base-layout/BaseLayout.tsx:65",
+              "tag": "button",
+              "kind": "button",
+              "text": "Saqlash",
+              "classes": "tgui-b5d680db78c4cc2e tgui-34eb6f8b96874d40 tgui-117e77cd385a9c8d tgui-8a1ca9efa24f4809 tgui-1a16a49d89076ff4 tgui-55e8aa7f5cea2280 tgui-726846958fe7f4a0 transition-transform",
+              "rect": {
+                "x": 139,
+                "y": 1468,
+                "w": 235,
+                "h": 42
+              },
+              "styles": {
+                "fontFamily": "Inter",
+                "fontSize": "16px",
+                "fontWeight": "400",
+                "lineHeight": "24px",
+                "color": "#ffffff",
+                "background": "#ee5128",
+                "borderRadius": "12px",
+                "padding": "8px 14px",
+                "gap": "8px"
+              }
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

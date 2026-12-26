@@ -364,21 +364,53 @@ interface ShadowDomFrameProps {
   ) => Promise<ScreenFrameDocument | null>;
 }
 
+const FRAME_FETCH_CONCURRENCY = 4;
+let activeFrameFetches = 0;
+const pendingFrameQueue: Array<() => void> = [];
+
+function runWithFrameConcurrency<T>(task: () => Promise<T>): Promise<T> {
+  return new Promise<T>((resolve, reject) => {
+    const start = () => {
+      activeFrameFetches++;
+      task()
+        .then(resolve, reject)
+        .finally(() => {
+          activeFrameFetches--;
+          const next = pendingFrameQueue.shift();
+          if (next) next();
+        });
+    };
+    if (activeFrameFetches < FRAME_FETCH_CONCURRENCY) {
+      start();
+    } else {
+      pendingFrameQueue.push(start);
+    }
+  });
+}
+
 function ShadowDomFrame({ projectId, screen, version, staticMode, loadFrame }: ShadowDomFrameProps) {
   const hostRef = useRef<HTMLDivElement | null>(null);
   const [frameDoc, setFrameDoc] = useState<ScreenFrameDocument | null>(null);
+  const [loadFailed, setLoadFailed] = useState(false);
+  const [retryTick, setRetryTick] = useState(0);
   const cacheBust = screen.capturedAt || '1';
 
   useEffect(() => {
     let cancelled = false;
+    setLoadFailed(false);
     (async () => {
       const doc = await loadFrame(projectId, screen.id, version, cacheBust, screen.featureSectionId);
-      if (!cancelled) setFrameDoc(doc);
+      if (cancelled) return;
+      if (doc) {
+        setFrameDoc(doc);
+      } else {
+        setLoadFailed(true);
+      }
     })();
     return () => {
       cancelled = true;
     };
-  }, [projectId, screen.id, screen.featureSectionId, version, cacheBust, staticMode, loadFrame]);
+  }, [projectId, screen.id, screen.featureSectionId, version, cacheBust, staticMode, loadFrame, retryTick]);
 
   useEffect(() => {
     const host = hostRef.current;
@@ -438,7 +470,25 @@ function ShadowDomFrame({ projectId, screen, version, staticMode, loadFrame }: S
     <div ref={hostRef} className="fg-shadow-host" style={{ width: ARTBOARD_DISPLAY_W, height: h }}>
       {!frameDoc && (
         <div className="fg-artboard-placeholder" style={{ height: h }}>
-          Loading components…
+          {loadFailed ? (
+            <button
+              type="button"
+              onClick={() => setRetryTick((n) => n + 1)}
+              style={{
+                padding: '6px 12px',
+                borderRadius: 8,
+                border: '1px solid currentColor',
+                background: 'transparent',
+                color: 'inherit',
+                cursor: 'pointer',
+                fontSize: 12,
+              }}
+            >
+              Retry loading component
+            </button>
+          ) : (
+            'Loading components…'
+          )}
         </div>
       )}
     </div>
@@ -614,7 +664,7 @@ export function DesignBoardApp() {
   const [implementTarget, setImplementTarget] = useState<BoardFeatureSection | null>(null);
   const [implementExtraPrompt, setImplementExtraPrompt] = useState('');
   const [implementing, setImplementing] = useState(false);
-  const [showNfHighlights, setShowNfHighlights] = useState(true);
+  const [showNfHighlights, setShowNfHighlights] = useState(false);
   const implementDialogRef = useRef<HTMLDialogElement | null>(null);
   const [toast, setToast] = useState<string | null>(null);
 
@@ -798,12 +848,30 @@ export function DesignBoardApp() {
             `${rootUrl}/${folder}/${encodeURIComponent(screenId)}.json?v=${encodeURIComponent(cacheBust)}`
           );
           if (res.ok) doc = (await res.json()) as ScreenFrameDocument;
-        } else if (mcpAppRef.current) {
-          const res = await mcpAppRef.current.callServerTool({
-            name: 'app_get_screen_frame',
-            arguments: { projectId, screenId, version, ...(sectionId ? { sectionId } : {}) },
-          });
-          doc = ((res?.structuredContent as any)?.frame as ScreenFrameDocument | null) || null;
+        } else {
+          // Queue MCP frame fetches with bounded concurrency & retry so opening 40+ screens
+          // never saturates the MCP bridge and leaves tail (iOS) screens stuck loading.
+          for (let attempt = 0; attempt < 3 && !doc; attempt++) {
+            const app = mcpAppRef.current;
+            if (!app) {
+              await new Promise((r) => setTimeout(r, 250 * (attempt + 1)));
+              continue;
+            }
+            try {
+              doc = await runWithFrameConcurrency(async () => {
+                const res = await app.callServerTool({
+                  name: 'app_get_screen_frame',
+                  arguments: { projectId, screenId, version, ...(sectionId ? { sectionId } : {}) },
+                });
+                return ((res?.structuredContent as any)?.frame as ScreenFrameDocument | null) || null;
+              });
+            } catch {
+              doc = null;
+            }
+            if (!doc && attempt < 2) {
+              await new Promise((r) => setTimeout(r, 300 * (attempt + 1)));
+            }
+          }
         }
         if (!doc) return null;
 
@@ -1466,6 +1534,9 @@ export function DesignBoardApp() {
         if (staticMode) saveStaticComments(activeProjectId, next);
         return next;
       });
+      if (nextResolved && activePinId === rec.id) {
+        setActivePinId(null);
+      }
       if (!staticMode && mcpAppRef.current) {
         try {
           await mcpAppRef.current.callServerTool({
@@ -1476,7 +1547,7 @@ export function DesignBoardApp() {
       }
       showToast(nextResolved ? `To-do #${rec.pinNumber} marked done` : `To-do #${rec.pinNumber} reopened`);
     },
-    [staticMode, activeProjectId, showToast]
+    [staticMode, activeProjectId, activePinId, showToast]
   );
 
   const handleDeleteComment = useCallback(
@@ -2215,10 +2286,12 @@ export function DesignBoardApp() {
                   const nfHighlights = (() => {
                     if (!isNfScreen || !showNfHighlights) return [] as BoardCommentRecord[];
                     const direct = comments.filter(
-                      (c) => c.screenId === s.id && c.featureSectionId === s.featureSectionId
+                      (c) => !c.resolved && c.screenId === s.id && c.featureSectionId === s.featureSectionId
                     );
                     if (direct.length > 0) return direct;
-                    return comments.filter((c) => c.screenId === s.id && !c.resolved);
+                    return comments.filter(
+                      (c) => !c.resolved && !c.featureSectionId && c.screenId === s.id
+                    );
                   })();
 
                   return (

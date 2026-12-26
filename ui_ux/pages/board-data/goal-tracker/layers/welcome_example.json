@@ -1,0 +1,1243 @@
+{
+  "version": 1,
+  "screenId": "welcome_example",
+  "width": 390,
+  "height": 844,
+  "capturedAt": "2026-12-26 12:48",
+  "nodeCount": 54,
+  "nodes": [
+    {
+      "id": "n1",
+      "name": "ModalBarrier",
+      "component": "ModalBarrier",
+      "componentPath": [
+        "ModalBarrier"
+      ],
+      "tag": "ModalBarrier",
+      "kind": "component",
+      "rect": {
+        "x": 0,
+        "y": 0,
+        "w": 390,
+        "h": 844
+      },
+      "styles": {}
+    },
+    {
+      "id": "n54",
+      "name": "TemplatePreviewPage",
+      "component": "TemplatePreviewPage",
+      "componentPath": [
+        "TemplatePreviewPage"
+      ],
+      "sourceFile": "lib/simple/templates_page.dart",
+      "tag": "TemplatePreviewPage",
+      "kind": "component",
+      "rect": {
+        "x": 0,
+        "y": 0,
+        "w": 390,
+        "h": 844
+      },
+      "styles": {},
+      "children": [
+        {
+          "id": "n4",
+          "name": "BackLink",
+          "component": "BackLink",
+          "componentPath": [
+            "TemplatePreviewPage",
+            "BackLink"
+          ],
+          "sourceFile": "lib/simple/widgets.dart",
+          "tag": "BackLink",
+          "kind": "component",
+          "rect": {
+            "x": 16,
+            "y": 36,
+            "w": 77,
+            "h": 44
+          },
+          "styles": {},
+          "children": [
+            {
+              "id": "n2",
+              "name": "LineIcon",
+              "component": "LineIcon",
+              "componentPath": [
+                "TemplatePreviewPage",
+                "BackLink",
+                "LineIcon"
+              ],
+              "sourceFile": "lib/simple/widgets.dart",
+              "tag": "LineIcon",
+              "kind": "component",
+              "rect": {
+                "x": 20,
+                "y": 47,
+                "w": 22,
+                "h": 22
+              },
+              "styles": {}
+            },
+            {
+              "id": "n3",
+              "name": "Back",
+              "component": "Text",
+              "componentPath": [
+                "TemplatePreviewPage",
+                "BackLink",
+                "Text"
+              ],
+              "sourceFile": "lib/simple/widgets.dart",
+              "tag": "Text",
+              "kind": "text",
+              "text": "Back",
+              "rect": {
+                "x": 44,
+                "y": 47,
+                "w": 39,
+                "h": 23
+              },
+              "styles": {
+                "fontSize": "16px",
+                "fontWeight": "600",
+                "color": "#1e47a8",
+                "fontFamily": "Inter"
+              }
+            }
+          ]
+        },
+        {
+          "id": "n5",
+          "name": "EXAMPLE",
+          "component": "Text",
+          "componentPath": [
+            "TemplatePreviewPage",
+            "Text"
+          ],
+          "sourceFile": "lib/simple/templates_page.dart",
+          "tag": "Text",
+          "kind": "text",
+          "text": "EXAMPLE",
+          "rect": {
+            "x": 304,
+            "y": 50,
+            "w": 60,
+            "h": 17
+          },
+          "styles": {
+            "fontSize": "12px",
+            "fontWeight": "600",
+            "color": "#1e47a8",
+            "fontFamily": "Inter"
+          }
+        },
+        {
+          "id": "n8",
+          "name": "GoalIconTile",
+          "component": "GoalIconTile",
+          "componentPath": [
+            "TemplatePreviewPage",
+            "GoalIconTile"
+          ],
+          "sourceFile": "lib/simple/goal_icons.dart",
+          "tag": "GoalIconTile",
+          "kind": "component",
+          "rect": {
+            "x": 20,
+            "y": 92,
+            "w": 34,
+            "h": 34
+          },
+          "styles": {},
+          "children": [
+            {
+              "id": "n7",
+              "name": "GoalIconView",
+              "component": "GoalIconView",
+              "componentPath": [
+                "TemplatePreviewPage",
+                "GoalIconTile",
+                "GoalIconView"
+              ],
+              "sourceFile": "lib/simple/goal_icons.dart",
+              "tag": "GoalIconView",
+              "kind": "component",
+              "rect": {
+                "x": 29,
+                "y": 101,
+                "w": 17,
+                "h": 17
+              },
+              "styles": {},
+              "children": [
+                {
+                  "id": "n6",
+                  "name": "SvgPicture",
+                  "component": "SvgPicture",
+                  "componentPath": [
+                    "TemplatePreviewPage",
+                    "GoalIconTile",
+                    "GoalIconView",
+                    "SvgPicture"
+                  ],
+                  "sourceFile": "lib/simple/goal_icons.dart",
+                  "tag": "SvgPicture",
+                  "kind": "image",
+                  "rect": {
+                    "x": 29,
+                    "y": 101,
+                    "w": 17,
+                    "h": 17
+                  },
+                  "styles": {}
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "n9",
+          "name": "Run a half marathon",
+          "component": "Text",
+          "componentPath": [
+            "TemplatePreviewPage",
+            "Text"
+          ],
+          "sourceFile": "lib/simple/templates_page.dart",
+          "tag": "Text",
+          "kind": "text",
+          "text": "Run a half marathon",
+          "rect": {
+            "x": 64,
+            "y": 92,
+            "w": 306,
+            "h": 34
+          },
+          "styles": {
+            "fontSize": "24px",
+            "fontWeight": "600",
+            "color": "#1d1d1f",
+            "fontFamily": "Inter"
+          }
+        },
+        {
+          "id": "n10",
+          "name": "Steps inside: 11",
+          "component": "Text",
+          "componentPath": [
+            "TemplatePreviewPage",
+            "Text"
+          ],
+          "sourceFile": "lib/simple/templates_page.dart",
+          "tag": "Text",
+          "kind": "text",
+          "text": "Steps inside: 11",
+          "rect": {
+            "x": 20,
+            "y": 132,
+            "w": 350,
+            "h": 20
+          },
+          "styles": {
+            "fontSize": "14px",
+            "color": "#6e6e73",
+            "fontFamily": "Inter"
+          }
+        },
+        {
+          "id": "n47",
+          "name": "ZoomableTree",
+          "component": "ZoomableTree",
+          "componentPath": [
+            "TemplatePreviewPage",
+            "ZoomableTree"
+          ],
+          "sourceFile": "lib/simple/goal_map_page.dart",
+          "tag": "ZoomableTree",
+          "kind": "component",
+          "rect": {
+            "x": 16,
+            "y": 164,
+            "w": 358,
+            "h": 484
+          },
+          "styles": {},
+          "children": [
+            {
+              "id": "n44",
+              "name": "MapSubtree",
+              "component": "MapSubtree",
+              "componentPath": [
+                "TemplatePreviewPage",
+                "ZoomableTree",
+                "MapSubtree"
+              ],
+              "sourceFile": "lib/simple/goal_map_page.dart",
+              "tag": "MapSubtree",
+              "kind": "component",
+              "rect": {
+                "x": 16,
+                "y": 164,
+                "w": 358,
+                "h": 86
+              },
+              "styles": {},
+              "children": [
+                {
+                  "id": "n11",
+                  "name": "Tick",
+                  "component": "Tick",
+                  "componentPath": [
+                    "TemplatePreviewPage",
+                    "ZoomableTree",
+                    "MapSubtree",
+                    "Tick"
+                  ],
+                  "sourceFile": "lib/simple/widgets.dart",
+                  "tag": "Tick",
+                  "kind": "button",
+                  "rect": {
+                    "x": 175,
+                    "y": 165,
+                    "w": 11,
+                    "h": 11
+                  },
+                  "styles": {}
+                },
+                {
+                  "id": "n12",
+                  "name": "Run a half marathon",
+                  "component": "Text",
+                  "componentPath": [
+                    "TemplatePreviewPage",
+                    "ZoomableTree",
+                    "MapSubtree",
+                    "Text"
+                  ],
+                  "sourceFile": "lib/simple/goal_map_page.dart",
+                  "tag": "Text",
+                  "kind": "text",
+                  "text": "Run a half marathon",
+                  "rect": {
+                    "x": 193,
+                    "y": 167,
+                    "w": 19,
+                    "h": 15
+                  },
+                  "styles": {
+                    "fontSize": "13px",
+                    "fontWeight": "600",
+                    "color": "#ffffff",
+                    "fontFamily": "Inter"
+                  }
+                },
+                {
+                  "id": "n21",
+                  "name": "MapSubtree",
+                  "component": "MapSubtree",
+                  "componentPath": [
+                    "TemplatePreviewPage",
+                    "ZoomableTree",
+                    "MapSubtree"
+                  ],
+                  "sourceFile": "lib/simple/goal_map_page.dart",
+                  "tag": "MapSubtree",
+                  "kind": "component",
+                  "rect": {
+                    "x": 17,
+                    "y": 198,
+                    "w": 88,
+                    "h": 52
+                  },
+                  "styles": {},
+                  "children": [
+                    {
+                      "id": "n13",
+                      "name": "Tick",
+                      "component": "Tick",
+                      "componentPath": [
+                        "TemplatePreviewPage",
+                        "ZoomableTree",
+                        "MapSubtree",
+                        "Tick"
+                      ],
+                      "sourceFile": "lib/simple/widgets.dart",
+                      "tag": "Tick",
+                      "kind": "button",
+                      "rect": {
+                        "x": 41,
+                        "y": 199,
+                        "w": 11,
+                        "h": 11
+                      },
+                      "styles": {}
+                    },
+                    {
+                      "id": "n14",
+                      "name": "Get the gear",
+                      "component": "Text",
+                      "componentPath": [
+                        "TemplatePreviewPage",
+                        "ZoomableTree",
+                        "MapSubtree",
+                        "Text"
+                      ],
+                      "sourceFile": "lib/simple/goal_map_page.dart",
+                      "tag": "Text",
+                      "kind": "text",
+                      "text": "Get the gear",
+                      "rect": {
+                        "x": 59,
+                        "y": 202,
+                        "w": 19,
+                        "h": 10
+                      },
+                      "styles": {
+                        "fontSize": "13px",
+                        "fontWeight": "600",
+                        "color": "#1d1d1f",
+                        "fontFamily": "Inter"
+                      }
+                    },
+                    {
+                      "id": "n17",
+                      "name": "MapSubtree",
+                      "component": "MapSubtree",
+                      "componentPath": [
+                        "TemplatePreviewPage",
+                        "ZoomableTree",
+                        "MapSubtree"
+                      ],
+                      "sourceFile": "lib/simple/goal_map_page.dart",
+                      "tag": "MapSubtree",
+                      "kind": "component",
+                      "rect": {
+                        "x": 19,
+                        "y": 227,
+                        "w": 41,
+                        "h": 18
+                      },
+                      "styles": {},
+                      "children": [
+                        {
+                          "id": "n15",
+                          "name": "Tick",
+                          "component": "Tick",
+                          "componentPath": [
+                            "TemplatePreviewPage",
+                            "ZoomableTree",
+                            "MapSubtree",
+                            "Tick"
+                          ],
+                          "sourceFile": "lib/simple/widgets.dart",
+                          "tag": "Tick",
+                          "kind": "button",
+                          "rect": {
+                            "x": 19,
+                            "y": 228,
+                            "w": 11,
+                            "h": 11
+                          },
+                          "styles": {}
+                        },
+                        {
+                          "id": "n16",
+                          "name": "Buy running shoes",
+                          "component": "Text",
+                          "componentPath": [
+                            "TemplatePreviewPage",
+                            "ZoomableTree",
+                            "MapSubtree",
+                            "Text"
+                          ],
+                          "sourceFile": "lib/simple/goal_map_page.dart",
+                          "tag": "Text",
+                          "kind": "text",
+                          "text": "Buy running shoes",
+                          "rect": {
+                            "x": 30,
+                            "y": 231,
+                            "w": 26,
+                            "h": 10
+                          },
+                          "styles": {
+                            "fontSize": "13px",
+                            "fontWeight": "600",
+                            "color": "#1d1d1f",
+                            "fontFamily": "Inter"
+                          }
+                        }
+                      ]
+                    },
+                    {
+                      "id": "n20",
+                      "name": "MapSubtree",
+                      "component": "MapSubtree",
+                      "componentPath": [
+                        "TemplatePreviewPage",
+                        "ZoomableTree",
+                        "MapSubtree"
+                      ],
+                      "sourceFile": "lib/simple/goal_map_page.dart",
+                      "tag": "MapSubtree",
+                      "kind": "component",
+                      "rect": {
+                        "x": 62,
+                        "y": 227,
+                        "w": 41,
+                        "h": 23
+                      },
+                      "styles": {},
+                      "children": [
+                        {
+                          "id": "n18",
+                          "name": "Tick",
+                          "component": "Tick",
+                          "componentPath": [
+                            "TemplatePreviewPage",
+                            "ZoomableTree",
+                            "MapSubtree",
+                            "Tick"
+                          ],
+                          "sourceFile": "lib/simple/widgets.dart",
+                          "tag": "Tick",
+                          "kind": "button",
+                          "rect": {
+                            "x": 63,
+                            "y": 228,
+                            "w": 11,
+                            "h": 11
+                          },
+                          "styles": {}
+                        },
+                        {
+                          "id": "n19",
+                          "name": "Get a running watch",
+                          "component": "Text",
+                          "componentPath": [
+                            "TemplatePreviewPage",
+                            "ZoomableTree",
+                            "MapSubtree",
+                            "Text"
+                          ],
+                          "sourceFile": "lib/simple/goal_map_page.dart",
+                          "tag": "Text",
+                          "kind": "text",
+                          "text": "Get a running watch",
+                          "rect": {
+                            "x": 74,
+                            "y": 231,
+                            "w": 26,
+                            "h": 15
+                          },
+                          "styles": {
+                            "fontSize": "13px",
+                            "fontWeight": "600",
+                            "color": "#1d1d1f",
+                            "fontFamily": "Inter"
+                          }
+                        }
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "id": "n32",
+                  "name": "MapSubtree",
+                  "component": "MapSubtree",
+                  "componentPath": [
+                    "TemplatePreviewPage",
+                    "ZoomableTree",
+                    "MapSubtree"
+                  ],
+                  "sourceFile": "lib/simple/goal_map_page.dart",
+                  "tag": "MapSubtree",
+                  "kind": "component",
+                  "rect": {
+                    "x": 107,
+                    "y": 198,
+                    "w": 131,
+                    "h": 52
+                  },
+                  "styles": {},
+                  "children": [
+                    {
+                      "id": "n22",
+                      "name": "Tick",
+                      "component": "Tick",
+                      "componentPath": [
+                        "TemplatePreviewPage",
+                        "ZoomableTree",
+                        "MapSubtree",
+                        "Tick"
+                      ],
+                      "sourceFile": "lib/simple/widgets.dart",
+                      "tag": "Tick",
+                      "kind": "button",
+                      "rect": {
+                        "x": 153,
+                        "y": 199,
+                        "w": 11,
+                        "h": 11
+                      },
+                      "styles": {}
+                    },
+                    {
+                      "id": "n23",
+                      "name": "Build up running",
+                      "component": "Text",
+                      "componentPath": [
+                        "TemplatePreviewPage",
+                        "ZoomableTree",
+                        "MapSubtree",
+                        "Text"
+                      ],
+                      "sourceFile": "lib/simple/goal_map_page.dart",
+                      "tag": "Text",
+                      "kind": "text",
+                      "text": "Build up running",
+                      "rect": {
+                        "x": 171,
+                        "y": 202,
+                        "w": 19,
+                        "h": 10
+                      },
+                      "styles": {
+                        "fontSize": "13px",
+                        "fontWeight": "600",
+                        "color": "#1d1d1f",
+                        "fontFamily": "Inter"
+                      }
+                    },
+                    {
+                      "id": "n26",
+                      "name": "MapSubtree",
+                      "component": "MapSubtree",
+                      "componentPath": [
+                        "TemplatePreviewPage",
+                        "ZoomableTree",
+                        "MapSubtree"
+                      ],
+                      "sourceFile": "lib/simple/goal_map_page.dart",
+                      "tag": "MapSubtree",
+                      "kind": "component",
+                      "rect": {
+                        "x": 109,
+                        "y": 227,
+                        "w": 41,
+                        "h": 23
+                      },
+                      "styles": {},
+                      "children": [
+                        {
+                          "id": "n24",
+                          "name": "Tick",
+                          "component": "Tick",
+                          "componentPath": [
+                            "TemplatePreviewPage",
+                            "ZoomableTree",
+                            "MapSubtree",
+                            "Tick"
+                          ],
+                          "sourceFile": "lib/simple/widgets.dart",
+                          "tag": "Tick",
+                          "kind": "button",
+                          "rect": {
+                            "x": 110,
+                            "y": 228,
+                            "w": 11,
+                            "h": 11
+                          },
+                          "styles": {}
+                        },
+                        {
+                          "id": "n25",
+                          "name": "Run 3 times a week",
+                          "component": "Text",
+                          "componentPath": [
+                            "TemplatePreviewPage",
+                            "ZoomableTree",
+                            "MapSubtree",
+                            "Text"
+                          ],
+                          "sourceFile": "lib/simple/goal_map_page.dart",
+                          "tag": "Text",
+                          "kind": "text",
+                          "text": "Run 3 times a week",
+                          "rect": {
+                            "x": 120,
+                            "y": 231,
+                            "w": 26,
+                            "h": 10
+                          },
+                          "styles": {
+                            "fontSize": "13px",
+                            "fontWeight": "600",
+                            "color": "#1d1d1f",
+                            "fontFamily": "Inter"
+                          }
+                        }
+                      ]
+                    },
+                    {
+                      "id": "n28",
+                      "name": "MapSubtree",
+                      "component": "MapSubtree",
+                      "componentPath": [
+                        "TemplatePreviewPage",
+                        "ZoomableTree",
+                        "MapSubtree"
+                      ],
+                      "sourceFile": "lib/simple/goal_map_page.dart",
+                      "tag": "MapSubtree",
+                      "kind": "component",
+                      "rect": {
+                        "x": 152,
+                        "y": 227,
+                        "w": 41,
+                        "h": 21
+                      },
+                      "styles": {},
+                      "children": [
+                        {
+                          "id": "n27",
+                          "name": "Tick",
+                          "component": "Tick",
+                          "componentPath": [
+                            "TemplatePreviewPage",
+                            "ZoomableTree",
+                            "MapSubtree",
+                            "Tick"
+                          ],
+                          "sourceFile": "lib/simple/widgets.dart",
+                          "tag": "Tick",
+                          "kind": "button",
+                          "rect": {
+                            "x": 153,
+                            "y": 228,
+                            "w": 11,
+                            "h": 11
+                          },
+                          "styles": {}
+                        }
+                      ]
+                    },
+                    {
+                      "id": "n31",
+                      "name": "MapSubtree",
+                      "component": "MapSubtree",
+                      "componentPath": [
+                        "TemplatePreviewPage",
+                        "ZoomableTree",
+                        "MapSubtree"
+                      ],
+                      "sourceFile": "lib/simple/goal_map_page.dart",
+                      "tag": "MapSubtree",
+                      "kind": "component",
+                      "rect": {
+                        "x": 196,
+                        "y": 227,
+                        "w": 41,
+                        "h": 23
+                      },
+                      "styles": {},
+                      "children": [
+                        {
+                          "id": "n29",
+                          "name": "Tick",
+                          "component": "Tick",
+                          "componentPath": [
+                            "TemplatePreviewPage",
+                            "ZoomableTree",
+                            "MapSubtree",
+                            "Tick"
+                          ],
+                          "sourceFile": "lib/simple/widgets.dart",
+                          "tag": "Tick",
+                          "kind": "button",
+                          "rect": {
+                            "x": 197,
+                            "y": 228,
+                            "w": 11,
+                            "h": 11
+                          },
+                          "styles": {}
+                        },
+                        {
+                          "id": "n30",
+                          "name": "Run 10 km without stopping",
+                          "component": "Text",
+                          "componentPath": [
+                            "TemplatePreviewPage",
+                            "ZoomableTree",
+                            "MapSubtree",
+                            "Text"
+                          ],
+                          "sourceFile": "lib/simple/goal_map_page.dart",
+                          "tag": "Text",
+                          "kind": "text",
+                          "text": "Run 10 km without stopping",
+                          "rect": {
+                            "x": 208,
+                            "y": 231,
+                            "w": 26,
+                            "h": 15
+                          },
+                          "styles": {
+                            "fontSize": "13px",
+                            "fontWeight": "600",
+                            "color": "#1d1d1f",
+                            "fontFamily": "Inter"
+                          }
+                        }
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "id": "n43",
+                  "name": "MapSubtree",
+                  "component": "MapSubtree",
+                  "componentPath": [
+                    "TemplatePreviewPage",
+                    "ZoomableTree",
+                    "MapSubtree"
+                  ],
+                  "sourceFile": "lib/simple/goal_map_page.dart",
+                  "tag": "MapSubtree",
+                  "kind": "component",
+                  "rect": {
+                    "x": 241,
+                    "y": 198,
+                    "w": 131,
+                    "h": 50
+                  },
+                  "styles": {},
+                  "children": [
+                    {
+                      "id": "n33",
+                      "name": "Tick",
+                      "component": "Tick",
+                      "componentPath": [
+                        "TemplatePreviewPage",
+                        "ZoomableTree",
+                        "MapSubtree",
+                        "Tick"
+                      ],
+                      "sourceFile": "lib/simple/widgets.dart",
+                      "tag": "Tick",
+                      "kind": "button",
+                      "rect": {
+                        "x": 287,
+                        "y": 199,
+                        "w": 11,
+                        "h": 11
+                      },
+                      "styles": {}
+                    },
+                    {
+                      "id": "n36",
+                      "name": "MapSubtree",
+                      "component": "MapSubtree",
+                      "componentPath": [
+                        "TemplatePreviewPage",
+                        "ZoomableTree",
+                        "MapSubtree"
+                      ],
+                      "sourceFile": "lib/simple/goal_map_page.dart",
+                      "tag": "MapSubtree",
+                      "kind": "component",
+                      "rect": {
+                        "x": 243,
+                        "y": 225,
+                        "w": 41,
+                        "h": 18
+                      },
+                      "styles": {},
+                      "children": [
+                        {
+                          "id": "n34",
+                          "name": "Tick",
+                          "component": "Tick",
+                          "componentPath": [
+                            "TemplatePreviewPage",
+                            "ZoomableTree",
+                            "MapSubtree",
+                            "Tick"
+                          ],
+                          "sourceFile": "lib/simple/widgets.dart",
+                          "tag": "Tick",
+                          "kind": "button",
+                          "rect": {
+                            "x": 244,
+                            "y": 226,
+                            "w": 11,
+                            "h": 11
+                          },
+                          "styles": {}
+                        },
+                        {
+                          "id": "n35",
+                          "name": "Sign up for the race",
+                          "component": "Text",
+                          "componentPath": [
+                            "TemplatePreviewPage",
+                            "ZoomableTree",
+                            "MapSubtree",
+                            "Text"
+                          ],
+                          "sourceFile": "lib/simple/goal_map_page.dart",
+                          "tag": "Text",
+                          "kind": "text",
+                          "text": "Sign up for the race",
+                          "rect": {
+                            "x": 254,
+                            "y": 229,
+                            "w": 26,
+                            "h": 10
+                          },
+                          "styles": {
+                            "fontSize": "13px",
+                            "fontWeight": "600",
+                            "color": "#1d1d1f",
+                            "fontFamily": "Inter"
+                          }
+                        }
+                      ]
+                    },
+                    {
+                      "id": "n39",
+                      "name": "MapSubtree",
+                      "component": "MapSubtree",
+                      "componentPath": [
+                        "TemplatePreviewPage",
+                        "ZoomableTree",
+                        "MapSubtree"
+                      ],
+                      "sourceFile": "lib/simple/goal_map_page.dart",
+                      "tag": "MapSubtree",
+                      "kind": "component",
+                      "rect": {
+                        "x": 286,
+                        "y": 225,
+                        "w": 41,
+                        "h": 23
+                      },
+                      "styles": {},
+                      "children": [
+                        {
+                          "id": "n37",
+                          "name": "Tick",
+                          "component": "Tick",
+                          "componentPath": [
+                            "TemplatePreviewPage",
+                            "ZoomableTree",
+                            "MapSubtree",
+                            "Tick"
+                          ],
+                          "sourceFile": "lib/simple/widgets.dart",
+                          "tag": "Tick",
+                          "kind": "button",
+                          "rect": {
+                            "x": 287,
+                            "y": 226,
+                            "w": 11,
+                            "h": 11
+                          },
+                          "styles": {}
+                        },
+                        {
+                          "id": "n38",
+                          "name": "Book a hotel near the start",
+                          "component": "Text",
+                          "componentPath": [
+                            "TemplatePreviewPage",
+                            "ZoomableTree",
+                            "MapSubtree",
+                            "Text"
+                          ],
+                          "sourceFile": "lib/simple/goal_map_page.dart",
+                          "tag": "Text",
+                          "kind": "text",
+                          "text": "Book a hotel near the start",
+                          "rect": {
+                            "x": 298,
+                            "y": 229,
+                            "w": 26,
+                            "h": 15
+                          },
+                          "styles": {
+                            "fontSize": "13px",
+                            "fontWeight": "600",
+                            "color": "#1d1d1f",
+                            "fontFamily": "Inter"
+                          }
+                        }
+                      ]
+                    },
+                    {
+                      "id": "n42",
+                      "name": "MapSubtree",
+                      "component": "MapSubtree",
+                      "componentPath": [
+                        "TemplatePreviewPage",
+                        "ZoomableTree",
+                        "MapSubtree"
+                      ],
+                      "sourceFile": "lib/simple/goal_map_page.dart",
+                      "tag": "MapSubtree",
+                      "kind": "component",
+                      "rect": {
+                        "x": 330,
+                        "y": 225,
+                        "w": 41,
+                        "h": 18
+                      },
+                      "styles": {},
+                      "children": [
+                        {
+                          "id": "n40",
+                          "name": "Tick",
+                          "component": "Tick",
+                          "componentPath": [
+                            "TemplatePreviewPage",
+                            "ZoomableTree",
+                            "MapSubtree",
+                            "Tick"
+                          ],
+                          "sourceFile": "lib/simple/widgets.dart",
+                          "tag": "Tick",
+                          "kind": "button",
+                          "rect": {
+                            "x": 331,
+                            "y": 226,
+                            "w": 11,
+                            "h": 11
+                          },
+                          "styles": {}
+                        },
+                        {
+                          "id": "n41",
+                          "name": "Pack the race bag",
+                          "component": "Text",
+                          "componentPath": [
+                            "TemplatePreviewPage",
+                            "ZoomableTree",
+                            "MapSubtree",
+                            "Text"
+                          ],
+                          "sourceFile": "lib/simple/goal_map_page.dart",
+                          "tag": "Text",
+                          "kind": "text",
+                          "text": "Pack the race bag",
+                          "rect": {
+                            "x": 342,
+                            "y": 229,
+                            "w": 26,
+                            "h": 10
+                          },
+                          "styles": {
+                            "fontSize": "13px",
+                            "fontWeight": "600",
+                            "color": "#1d1d1f",
+                            "fontFamily": "Inter"
+                          }
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "n46",
+              "name": "RoundIconButton",
+              "component": "RoundIconButton",
+              "componentPath": [
+                "TemplatePreviewPage",
+                "ZoomableTree",
+                "RoundIconButton"
+              ],
+              "sourceFile": "lib/simple/goal_map_page.dart",
+              "tag": "RoundIconButton",
+              "kind": "button",
+              "rect": {
+                "x": 318,
+                "y": 596,
+                "w": 44,
+                "h": 44
+              },
+              "styles": {},
+              "children": [
+                {
+                  "id": "n45",
+                  "name": "LineIcon",
+                  "component": "LineIcon",
+                  "componentPath": [
+                    "TemplatePreviewPage",
+                    "ZoomableTree",
+                    "RoundIconButton",
+                    "LineIcon"
+                  ],
+                  "sourceFile": "lib/simple/widgets.dart",
+                  "tag": "LineIcon",
+                  "kind": "component",
+                  "rect": {
+                    "x": 329,
+                    "y": 607,
+                    "w": 22,
+                    "h": 22
+                  },
+                  "styles": {}
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "n48",
+          "name": "Pinch to zoom · drag to move",
+          "component": "Text",
+          "componentPath": [
+            "TemplatePreviewPage",
+            "Text"
+          ],
+          "sourceFile": "lib/simple/templates_page.dart",
+          "tag": "Text",
+          "kind": "text",
+          "text": "Pinch to zoom · drag to move",
+          "rect": {
+            "x": 16,
+            "y": 656,
+            "w": 358,
+            "h": 19
+          },
+          "styles": {
+            "fontSize": "13px",
+            "color": "#6e6e73",
+            "fontFamily": "Inter"
+          }
+        },
+        {
+          "id": "n50",
+          "name": "BigButton",
+          "component": "BigButton",
+          "componentPath": [
+            "TemplatePreviewPage",
+            "BigButton"
+          ],
+          "sourceFile": "lib/simple/widgets.dart",
+          "tag": "BigButton",
+          "kind": "button",
+          "rect": {
+            "x": 16,
+            "y": 683,
+            "w": 358,
+            "h": 56
+          },
+          "styles": {},
+          "children": [
+            {
+              "id": "n49",
+              "name": "Make it my goal",
+              "component": "Text",
+              "componentPath": [
+                "TemplatePreviewPage",
+                "BigButton",
+                "Text"
+              ],
+              "sourceFile": "lib/simple/widgets.dart",
+              "tag": "Text",
+              "kind": "text",
+              "text": "Make it my goal",
+              "rect": {
+                "x": 129,
+                "y": 699,
+                "w": 132,
+                "h": 24
+              },
+              "styles": {
+                "fontSize": "17px",
+                "fontWeight": "600",
+                "color": "#ffffff",
+                "fontFamily": "Inter"
+              }
+            }
+          ]
+        },
+        {
+          "id": "n52",
+          "name": "TextButton",
+          "component": "TextButton",
+          "componentPath": [
+            "TemplatePreviewPage",
+            "TextButton"
+          ],
+          "sourceFile": "lib/simple/templates_page.dart",
+          "tag": "TextButton",
+          "kind": "button",
+          "rect": {
+            "x": 140,
+            "y": 739,
+            "w": 109,
+            "h": 48
+          },
+          "styles": {},
+          "children": [
+            {
+              "id": "n51",
+              "name": "Start empty",
+              "component": "Text",
+              "componentPath": [
+                "TemplatePreviewPage",
+                "TextButton",
+                "Text"
+              ],
+              "sourceFile": "lib/simple/templates_page.dart",
+              "tag": "Text",
+              "kind": "text",
+              "text": "Start empty",
+              "rect": {
+                "x": 152,
+                "y": 753,
+                "w": 86,
+                "h": 21
+              },
+              "styles": {
+                "fontSize": "15px",
+                "fontWeight": "600",
+                "fontFamily": "Inter"
+              }
+            }
+          ]
+        },
+        {
+          "id": "n53",
+          "name": "You can change or delete everything later.",
+          "component": "Text",
+          "componentPath": [
+            "TemplatePreviewPage",
+            "Text"
+          ],
+          "sourceFile": "lib/simple/templates_page.dart",
+          "tag": "Text",
+          "kind": "text",
+          "text": "You can change or delete everything later.",
+          "rect": {
+            "x": 16,
+            "y": 789,
+            "w": 358,
+            "h": 19
+          },
+          "styles": {
+            "fontSize": "13px",
+            "color": "#6e6e73",
+            "fontFamily": "Inter"
+          }
+        }
+      ]
+    }
+  ]
+}

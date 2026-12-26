@@ -1,0 +1,809 @@
+{
+  "version": 1,
+  "screenId": "a-market-create",
+  "width": 390,
+  "height": 844,
+  "capturedAt": "2026-12-24 20:12",
+  "nodeCount": 29,
+  "nodes": [
+    {
+      "id": "n29",
+      "name": "RenderErrorBoundary",
+      "component": "RenderErrorBoundary",
+      "componentPath": [
+        "DataRoutes",
+        "RenderErrorBoundary"
+      ],
+      "sourceFile": "src/app/App.tsx:8",
+      "tag": "div",
+      "kind": "component",
+      "classes": "min-h-screen",
+      "rect": {
+        "x": 0,
+        "y": 0,
+        "w": 390,
+        "h": 844
+      },
+      "styles": {},
+      "children": [
+        {
+          "id": "n26",
+          "name": "MarketCreate",
+          "component": "MarketCreate",
+          "componentPath": [
+            "DataRoutes",
+            "RenderErrorBoundary",
+            "MarketCreate"
+          ],
+          "sourceFile": "src/shared/layouts/base-layout/BaseLayout.tsx:65",
+          "tag": "div",
+          "kind": "component",
+          "classes": "rd-container flex flex-col gap-5",
+          "rect": {
+            "x": 0,
+            "y": 0,
+            "w": 390,
+            "h": 582
+          },
+          "styles": {
+            "padding": "16px 16px 96px 16px",
+            "gap": "20px"
+          },
+          "children": [
+            {
+              "id": "n3",
+              "name": "Header",
+              "component": "MarketCreate",
+              "componentPath": [
+                "DataRoutes",
+                "RenderErrorBoundary",
+                "MarketCreate"
+              ],
+              "sourceFile": "src/shared/layouts/base-layout/BaseLayout.tsx:65",
+              "tag": "header",
+              "kind": "section",
+              "classes": "rd-reveal flex flex-col gap-0.5 text-center",
+              "rect": {
+                "x": 16,
+                "y": 16,
+                "w": 358,
+                "h": 46
+              },
+              "styles": {
+                "gap": "2px"
+              },
+              "children": [
+                {
+                  "id": "n1",
+                  "name": "Zr",
+                  "component": "Zr",
+                  "componentPath": [
+                    "DataRoutes",
+                    "RenderErrorBoundary",
+                    "MarketCreate",
+                    "Zr"
+                  ],
+                  "sourceFile": "src/pages/market/market-create/ui/MarketCreate.tsx:145",
+                  "tag": "h3",
+                  "kind": "component",
+                  "text": "Yangi do'kon",
+                  "classes": "tgui-c3e2e598bd70eee6 tgui-080a44e6ac3f4d27 tgui-809f1f8a3f64154d tgui-72c2a480384c4fb1",
+                  "rect": {
+                    "x": 16,
+                    "y": 16,
+                    "w": 358,
+                    "h": 28
+                  },
+                  "styles": {
+                    "fontFamily": "system-ui",
+                    "fontSize": "24px",
+                    "fontWeight": "600",
+                    "lineHeight": "28px",
+                    "color": "#132f61"
+                  }
+                },
+                {
+                  "id": "n2",
+                  "name": "Ikki qadam: do'kon ma'lumotlari va ochish to",
+                  "component": "MarketCreate",
+                  "componentPath": [
+                    "DataRoutes",
+                    "RenderErrorBoundary",
+                    "MarketCreate"
+                  ],
+                  "sourceFile": "src/shared/layouts/base-layout/BaseLayout.tsx:65",
+                  "tag": "span",
+                  "kind": "text",
+                  "text": "Ikki qadam: do'kon ma'lumotlari va ochish to",
+                  "classes": "tgui-c3e2e598bd70eee6 tgui-080a44e6ac3f4d27 tgui-5b8bdfbd2af10f59 tgui-2916d621b0ea5857 block text-text-secondary",
+                  "rect": {
+                    "x": 16,
+                    "y": 46,
+                    "w": 358,
+                    "h": 16
+                  },
+                  "styles": {
+                    "fontFamily": "system-ui",
+                    "fontSize": "13px",
+                    "fontWeight": "400",
+                    "lineHeight": "16px",
+                    "color": "#4e5f7e"
+                  }
+                }
+              ]
+            },
+            {
+              "id": "n8",
+              "name": "Steps",
+              "component": "Steps",
+              "componentPath": [
+                "DataRoutes",
+                "RenderErrorBoundary",
+                "MarketCreate",
+                "Steps"
+              ],
+              "sourceFile": "src/pages/market/market-create/ui/MarketCreate.tsx:167",
+              "tag": "ol",
+              "kind": "component",
+              "classes": "rd-reveal flex items-center gap-2",
+              "rect": {
+                "x": 16,
+                "y": 82,
+                "w": 358,
+                "h": 28
+              },
+              "styles": {
+                "gap": "8px"
+              },
+              "children": [
+                {
+                  "id": "n4",
+                  "name": "1",
+                  "component": "Steps",
+                  "componentPath": [
+                    "DataRoutes",
+                    "RenderErrorBoundary",
+                    "MarketCreate",
+                    "Steps"
+                  ],
+                  "sourceFile": "src/pages/market/market-create/ui/MarketCreate.tsx:167",
+                  "tag": "span",
+                  "kind": "text",
+                  "text": "1",
+                  "classes": "flex h-7 w-7 shrink-0 items-center justify-center rounded-full text-xs",
+                  "rect": {
+                    "x": 16,
+                    "y": 82,
+                    "w": 28,
+                    "h": 28
+                  },
+                  "styles": {
+                    "fontFamily": "Inter",
+                    "fontSize": "12px",
+                    "fontWeight": "600",
+                    "lineHeight": "16px",
+                    "color": "#ffffff",
+                    "background": "#ee5128",
+                    "borderRadius": "33554400px"
+                  }
+                },
+                {
+                  "id": "n5",
+                  "name": "Do'kon",
+                  "component": "Steps",
+                  "componentPath": [
+                    "DataRoutes",
+                    "RenderErrorBoundary",
+                    "MarketCreate",
+                    "Steps"
+                  ],
+                  "sourceFile": "src/pages/market/market-create/ui/MarketCreate.tsx:167",
+                  "tag": "span",
+                  "kind": "text",
+                  "text": "Do'kon",
+                  "classes": "truncate text-sm font-semibold text-text",
+                  "rect": {
+                    "x": 52,
+                    "y": 86,
+                    "w": 48,
+                    "h": 20
+                  },
+                  "styles": {
+                    "fontFamily": "Inter",
+                    "fontSize": "14px",
+                    "fontWeight": "600",
+                    "lineHeight": "20px",
+                    "color": "#132f61"
+                  }
+                },
+                {
+                  "id": "n6",
+                  "name": "2",
+                  "component": "Steps",
+                  "componentPath": [
+                    "DataRoutes",
+                    "RenderErrorBoundary",
+                    "MarketCreate",
+                    "Steps"
+                  ],
+                  "sourceFile": "src/pages/market/market-create/ui/MarketCreate.tsx:167",
+                  "tag": "span",
+                  "kind": "text",
+                  "text": "2",
+                  "classes": "flex h-7 w-7 shrink-0 items-center justify-center rounded-full text-xs",
+                  "rect": {
+                    "x": 199,
+                    "y": 82,
+                    "w": 28,
+                    "h": 28
+                  },
+                  "styles": {
+                    "fontFamily": "Inter",
+                    "fontSize": "12px",
+                    "fontWeight": "600",
+                    "lineHeight": "16px",
+                    "color": "#4e5f7e",
+                    "background": "#f3ede4",
+                    "borderRadius": "33554400px"
+                  }
+                },
+                {
+                  "id": "n7",
+                  "name": "Ochish to'lovi",
+                  "component": "Steps",
+                  "componentPath": [
+                    "DataRoutes",
+                    "RenderErrorBoundary",
+                    "MarketCreate",
+                    "Steps"
+                  ],
+                  "sourceFile": "src/pages/market/market-create/ui/MarketCreate.tsx:167",
+                  "tag": "span",
+                  "kind": "text",
+                  "text": "Ochish to'lovi",
+                  "classes": "truncate text-sm text-text-secondary",
+                  "rect": {
+                    "x": 235,
+                    "y": 86,
+                    "w": 90,
+                    "h": 20
+                  },
+                  "styles": {
+                    "fontFamily": "Inter",
+                    "fontSize": "14px",
+                    "fontWeight": "400",
+                    "lineHeight": "20px",
+                    "color": "#4e5f7e"
+                  }
+                }
+              ]
+            },
+            {
+              "id": "n25",
+              "name": "SettingsSection",
+              "component": "SettingsSection",
+              "componentPath": [
+                "DataRoutes",
+                "RenderErrorBoundary",
+                "MarketCreate",
+                "SettingsSection"
+              ],
+              "sourceFile": "src/pages/market/market-create/ui/MarketCreate.tsx:170",
+              "tag": "section",
+              "kind": "component",
+              "classes": "rd-reveal flex flex-col gap-2",
+              "rect": {
+                "x": 16,
+                "y": 130,
+                "w": 358,
+                "h": 356
+              },
+              "styles": {
+                "gap": "8px"
+              },
+              "children": [
+                {
+                  "id": "n9",
+                  "name": "Do'kon",
+                  "component": "SettingsSection",
+                  "componentPath": [
+                    "DataRoutes",
+                    "RenderErrorBoundary",
+                    "MarketCreate",
+                    "SettingsSection"
+                  ],
+                  "sourceFile": "src/pages/market/market-create/ui/MarketCreate.tsx:170",
+                  "tag": "span",
+                  "kind": "text",
+                  "text": "Do'kon",
+                  "classes": "tgui-c3e2e598bd70eee6 tgui-080a44e6ac3f4d27 tgui-809f1f8a3f64154d tgui-c602097b30e4ede9 tgui-2916d621b0ea5857 text-text-secondary px-1 block",
+                  "rect": {
+                    "x": 16,
+                    "y": 130,
+                    "w": 358,
+                    "h": 16
+                  },
+                  "styles": {
+                    "fontFamily": "system-ui",
+                    "fontSize": "13px",
+                    "fontWeight": "600",
+                    "lineHeight": "16px",
+                    "color": "#4e5f7e",
+                    "padding": "0px 4px"
+                  }
+                },
+                {
+                  "id": "n24",
+                  "name": "div",
+                  "component": "SettingsSection",
+                  "componentPath": [
+                    "DataRoutes",
+                    "RenderErrorBoundary",
+                    "MarketCreate",
+                    "SettingsSection"
+                  ],
+                  "sourceFile": "src/pages/market/market-create/ui/MarketCreate.tsx:170",
+                  "tag": "div",
+                  "kind": "section",
+                  "classes": "flex flex-col gap-4 rounded-2xl border border-border bg-surface p-4",
+                  "rect": {
+                    "x": 16,
+                    "y": 154,
+                    "w": 358,
+                    "h": 332
+                  },
+                  "styles": {
+                    "background": "#ffffff",
+                    "borderRadius": "16px",
+                    "padding": "16px",
+                    "gap": "16px",
+                    "border": "1px solid #132f6117"
+                  },
+                  "children": [
+                    {
+                      "id": "n13",
+                      "name": "SettingsField",
+                      "component": "SettingsField",
+                      "componentPath": [
+                        "RenderErrorBoundary",
+                        "MarketCreate",
+                        "SettingsSection",
+                        "SettingsField"
+                      ],
+                      "sourceFile": "src/pages/market/market-create/ui/MarketCreate.tsx:175",
+                      "tag": "div",
+                      "kind": "component",
+                      "classes": "flex flex-col gap-1.5",
+                      "rect": {
+                        "x": 33,
+                        "y": 171,
+                        "w": 324,
+                        "h": 74
+                      },
+                      "styles": {
+                        "gap": "6px"
+                      },
+                      "children": [
+                        {
+                          "id": "n10",
+                          "name": "Nomi",
+                          "component": "SettingsField",
+                          "componentPath": [
+                            "RenderErrorBoundary",
+                            "MarketCreate",
+                            "SettingsSection",
+                            "SettingsField"
+                          ],
+                          "sourceFile": "src/pages/market/market-create/ui/MarketCreate.tsx:175",
+                          "tag": "span",
+                          "kind": "text",
+                          "text": "Nomi",
+                          "classes": "text-sm font-medium text-text",
+                          "rect": {
+                            "x": 33,
+                            "y": 171,
+                            "w": 35,
+                            "h": 20
+                          },
+                          "styles": {
+                            "fontFamily": "Inter",
+                            "fontSize": "14px",
+                            "fontWeight": "500",
+                            "lineHeight": "20px",
+                            "color": "#132f61"
+                          }
+                        },
+                        {
+                          "id": "n12",
+                          "name": "label",
+                          "component": "SettingsField",
+                          "componentPath": [
+                            "RenderErrorBoundary",
+                            "MarketCreate",
+                            "SettingsSection",
+                            "SettingsField"
+                          ],
+                          "sourceFile": "src/pages/market/market-create/ui/MarketCreate.tsx:175",
+                          "tag": "label",
+                          "kind": "section",
+                          "classes": "tgui-0f5050defacbf813 tgui-d9de1f32aee12a15 tgui-9b2ad13855aef059 rounded-xl border transition-colors duration-150 border-border",
+                          "rect": {
+                            "x": 33,
+                            "y": 197,
+                            "w": 324,
+                            "h": 48
+                          },
+                          "styles": {
+                            "background": "#f8f4ee",
+                            "borderRadius": "12px",
+                            "padding": "12px 16px",
+                            "gap": "12px",
+                            "border": "1px solid #132f6117"
+                          },
+                          "children": [
+                            {
+                              "id": "n11",
+                              "name": "input",
+                              "component": "SettingsField",
+                              "componentPath": [
+                                "RenderErrorBoundary",
+                                "MarketCreate",
+                                "SettingsSection",
+                                "SettingsField"
+                              ],
+                              "sourceFile": "src/pages/market/market-create/ui/MarketCreate.tsx:175",
+                              "tag": "input",
+                              "kind": "input",
+                              "classes": "tgui-c3e2e598bd70eee6 tgui-080a44e6ac3f4d27 tgui-5b8bdfbd2af10f59 tgui-65c206f0fd891b6b tgui-c4863cd4c893a047",
+                              "rect": {
+                                "x": 50,
+                                "y": 210,
+                                "w": 290,
+                                "h": 22
+                              },
+                              "styles": {}
+                            }
+                          ]
+                        }
+                      ]
+                    },
+                    {
+                      "id": "n18",
+                      "name": "SettingsField",
+                      "component": "SettingsField",
+                      "componentPath": [
+                        "RenderErrorBoundary",
+                        "MarketCreate",
+                        "SettingsSection",
+                        "SettingsField"
+                      ],
+                      "sourceFile": "src/pages/market/market-create/ui/MarketCreate.tsx:187",
+                      "tag": "div",
+                      "kind": "component",
+                      "classes": "flex flex-col gap-1.5",
+                      "rect": {
+                        "x": 33,
+                        "y": 261,
+                        "w": 324,
+                        "h": 96
+                      },
+                      "styles": {
+                        "gap": "6px"
+                      },
+                      "children": [
+                        {
+                          "id": "n14",
+                          "name": "Aloqa uchun Telegram",
+                          "component": "SettingsField",
+                          "componentPath": [
+                            "RenderErrorBoundary",
+                            "MarketCreate",
+                            "SettingsSection",
+                            "SettingsField"
+                          ],
+                          "sourceFile": "src/pages/market/market-create/ui/MarketCreate.tsx:187",
+                          "tag": "span",
+                          "kind": "text",
+                          "text": "Aloqa uchun Telegram",
+                          "classes": "text-sm font-medium text-text",
+                          "rect": {
+                            "x": 33,
+                            "y": 261,
+                            "w": 150,
+                            "h": 20
+                          },
+                          "styles": {
+                            "fontFamily": "Inter",
+                            "fontSize": "14px",
+                            "fontWeight": "500",
+                            "lineHeight": "20px",
+                            "color": "#132f61"
+                          }
+                        },
+                        {
+                          "id": "n16",
+                          "name": "label",
+                          "component": "SettingsField",
+                          "componentPath": [
+                            "RenderErrorBoundary",
+                            "MarketCreate",
+                            "SettingsSection",
+                            "SettingsField"
+                          ],
+                          "sourceFile": "src/pages/market/market-create/ui/MarketCreate.tsx:187",
+                          "tag": "label",
+                          "kind": "section",
+                          "classes": "tgui-0f5050defacbf813 tgui-d9de1f32aee12a15 tgui-9b2ad13855aef059 rounded-xl border transition-colors duration-150 border-border",
+                          "rect": {
+                            "x": 33,
+                            "y": 287,
+                            "w": 324,
+                            "h": 48
+                          },
+                          "styles": {
+                            "background": "#f8f4ee",
+                            "borderRadius": "12px",
+                            "padding": "12px 16px",
+                            "gap": "12px",
+                            "border": "1px solid #132f6117"
+                          },
+                          "children": [
+                            {
+                              "id": "n15",
+                              "name": "input",
+                              "component": "SettingsField",
+                              "componentPath": [
+                                "RenderErrorBoundary",
+                                "MarketCreate",
+                                "SettingsSection",
+                                "SettingsField"
+                              ],
+                              "sourceFile": "src/pages/market/market-create/ui/MarketCreate.tsx:187",
+                              "tag": "input",
+                              "kind": "input",
+                              "classes": "tgui-c3e2e598bd70eee6 tgui-080a44e6ac3f4d27 tgui-5b8bdfbd2af10f59 tgui-65c206f0fd891b6b tgui-c4863cd4c893a047",
+                              "rect": {
+                                "x": 50,
+                                "y": 300,
+                                "w": 290,
+                                "h": 22
+                              },
+                              "styles": {}
+                            }
+                          ]
+                        },
+                        {
+                          "id": "n17",
+                          "name": "Xaridorlar sizga shu orqali yozadi",
+                          "component": "SettingsField",
+                          "componentPath": [
+                            "RenderErrorBoundary",
+                            "MarketCreate",
+                            "SettingsSection",
+                            "SettingsField"
+                          ],
+                          "sourceFile": "src/pages/market/market-create/ui/MarketCreate.tsx:187",
+                          "tag": "span",
+                          "kind": "text",
+                          "text": "Xaridorlar sizga shu orqali yozadi",
+                          "classes": "tgui-c3e2e598bd70eee6 tgui-080a44e6ac3f4d27 tgui-5b8bdfbd2af10f59 tgui-2916d621b0ea5857 block text-text-secondary",
+                          "rect": {
+                            "x": 33,
+                            "y": 341,
+                            "w": 324,
+                            "h": 16
+                          },
+                          "styles": {
+                            "fontFamily": "system-ui",
+                            "fontSize": "13px",
+                            "fontWeight": "400",
+                            "lineHeight": "16px",
+                            "color": "#4e5f7e"
+                          }
+                        }
+                      ]
+                    },
+                    {
+                      "id": "n23",
+                      "name": "SettingsField",
+                      "component": "SettingsField",
+                      "componentPath": [
+                        "RenderErrorBoundary",
+                        "MarketCreate",
+                        "SettingsSection",
+                        "SettingsField"
+                      ],
+                      "sourceFile": "src/pages/market/market-create/ui/MarketCreate.tsx:199",
+                      "tag": "div",
+                      "kind": "component",
+                      "classes": "flex flex-col gap-1.5",
+                      "rect": {
+                        "x": 33,
+                        "y": 373,
+                        "w": 324,
+                        "h": 96
+                      },
+                      "styles": {
+                        "gap": "6px"
+                      },
+                      "children": [
+                        {
+                          "id": "n19",
+                          "name": "Telegram kanal (ixtiyoriy)",
+                          "component": "SettingsField",
+                          "componentPath": [
+                            "RenderErrorBoundary",
+                            "MarketCreate",
+                            "SettingsSection",
+                            "SettingsField"
+                          ],
+                          "sourceFile": "src/pages/market/market-create/ui/MarketCreate.tsx:199",
+                          "tag": "span",
+                          "kind": "text",
+                          "text": "Telegram kanal (ixtiyoriy)",
+                          "classes": "text-sm font-medium text-text",
+                          "rect": {
+                            "x": 33,
+                            "y": 373,
+                            "w": 169,
+                            "h": 20
+                          },
+                          "styles": {
+                            "fontFamily": "Inter",
+                            "fontSize": "14px",
+                            "fontWeight": "500",
+                            "lineHeight": "20px",
+                            "color": "#132f61"
+                          }
+                        },
+                        {
+                          "id": "n21",
+                          "name": "label",
+                          "component": "SettingsField",
+                          "componentPath": [
+                            "RenderErrorBoundary",
+                            "MarketCreate",
+                            "SettingsSection",
+                            "SettingsField"
+                          ],
+                          "sourceFile": "src/pages/market/market-create/ui/MarketCreate.tsx:199",
+                          "tag": "label",
+                          "kind": "section",
+                          "classes": "tgui-0f5050defacbf813 tgui-d9de1f32aee12a15 tgui-9b2ad13855aef059 rounded-xl border transition-colors duration-150 border-border",
+                          "rect": {
+                            "x": 33,
+                            "y": 399,
+                            "w": 324,
+                            "h": 48
+                          },
+                          "styles": {
+                            "background": "#f8f4ee",
+                            "borderRadius": "12px",
+                            "padding": "12px 16px",
+                            "gap": "12px",
+                            "border": "1px solid #132f6117"
+                          },
+                          "children": [
+                            {
+                              "id": "n20",
+                              "name": "input",
+                              "component": "SettingsField",
+                              "componentPath": [
+                                "RenderErrorBoundary",
+                                "MarketCreate",
+                                "SettingsSection",
+                                "SettingsField"
+                              ],
+                              "sourceFile": "src/pages/market/market-create/ui/MarketCreate.tsx:199",
+                              "tag": "input",
+                              "kind": "input",
+                              "classes": "tgui-c3e2e598bd70eee6 tgui-080a44e6ac3f4d27 tgui-5b8bdfbd2af10f59 tgui-65c206f0fd891b6b tgui-c4863cd4c893a047",
+                              "rect": {
+                                "x": 50,
+                                "y": 412,
+                                "w": 290,
+                                "h": 22
+                              },
+                              "styles": {}
+                            }
+                          ]
+                        },
+                        {
+                          "id": "n22",
+                          "name": "Mahsulotlaringizni shu yerda ulashasiz",
+                          "component": "SettingsField",
+                          "componentPath": [
+                            "RenderErrorBoundary",
+                            "MarketCreate",
+                            "SettingsSection",
+                            "SettingsField"
+                          ],
+                          "sourceFile": "src/pages/market/market-create/ui/MarketCreate.tsx:199",
+                          "tag": "span",
+                          "kind": "text",
+                          "text": "Mahsulotlaringizni shu yerda ulashasiz",
+                          "classes": "tgui-c3e2e598bd70eee6 tgui-080a44e6ac3f4d27 tgui-5b8bdfbd2af10f59 tgui-2916d621b0ea5857 block text-text-secondary",
+                          "rect": {
+                            "x": 33,
+                            "y": 453,
+                            "w": 324,
+                            "h": 16
+                          },
+                          "styles": {
+                            "fontFamily": "system-ui",
+                            "fontSize": "13px",
+                            "fontWeight": "400",
+                            "lineHeight": "16px",
+                            "color": "#4e5f7e"
+                          }
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "n28",
+          "name": "MarketCreate",
+          "component": "MarketCreate",
+          "componentPath": [
+            "DataRoutes",
+            "RenderErrorBoundary",
+            "MarketCreate"
+          ],
+          "sourceFile": "src/shared/layouts/base-layout/BaseLayout.tsx:65",
+          "tag": "div",
+          "kind": "component",
+          "classes": "tgui-7a5facec9dc28fae tgui-01790b7e59088ea5 border-t border-border bg-bg",
+          "rect": {
+            "x": 0,
+            "y": 777,
+            "w": 390,
+            "h": 67
+          },
+          "styles": {
+            "background": "#f8f4eee0",
+            "border": "1px solid #132f6117"
+          },
+          "children": [
+            {
+              "id": "n27",
+              "name": "Button · Davom etish — ochish to'lovi",
+              "component": "MarketCreate",
+              "componentPath": [
+                "DataRoutes",
+                "RenderErrorBoundary",
+                "MarketCreate"
+              ],
+              "sourceFile": "src/shared/layouts/base-layout/BaseLayout.tsx:65",
+              "tag": "button",
+              "kind": "button",
+              "text": "Davom etish — ochish to'lovi",
+              "classes": "tgui-b5d680db78c4cc2e tgui-34eb6f8b96874d40 tgui-117e77cd385a9c8d tgui-8a1ca9efa24f4809 tgui-1a16a49d89076ff4 tgui-55e8aa7f5cea2280 tgui-726846958fe7f4a0",
+              "rect": {
+                "x": 16,
+                "y": 790,
+                "w": 358,
+                "h": 42
+              },
+              "styles": {
+                "fontFamily": "Inter",
+                "fontSize": "16px",
+                "fontWeight": "400",
+                "lineHeight": "24px",
+                "color": "#ffffff",
+                "background": "#ee5128",
+                "borderRadius": "12px",
+                "padding": "8px 14px",
+                "gap": "8px"
+              }
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

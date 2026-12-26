@@ -1,0 +1,1958 @@
+{
+  "version": 1,
+  "screenId": "c-checkout",
+  "width": 390,
+  "height": 1417,
+  "capturedAt": "2026-12-24 19:12",
+  "nodeCount": 74,
+  "nodes": [
+    {
+      "id": "n9",
+      "name": "MarketBackdrop",
+      "component": "MarketBackdrop",
+      "componentPath": [
+        "MarketBackdrop"
+      ],
+      "sourceFile": "src/app/providers/index.tsx:33",
+      "tag": "div",
+      "kind": "component",
+      "classes": "rd-backdrop",
+      "rect": {
+        "x": 0,
+        "y": 0,
+        "w": 390,
+        "h": 1417
+      },
+      "styles": {},
+      "children": [
+        {
+          "id": "n1",
+          "name": "BackdropPiece",
+          "component": "BackdropPiece",
+          "componentPath": [
+            "MarketBackdrop",
+            "BackdropPiece"
+          ],
+          "sourceFile": "src/shared/ui/market-backdrop/index.tsx:228",
+          "tag": "svg",
+          "kind": "component",
+          "rect": {
+            "x": 285,
+            "y": 99,
+            "w": 133,
+            "h": 133
+          },
+          "styles": {}
+        },
+        {
+          "id": "n2",
+          "name": "BackdropPiece",
+          "component": "BackdropPiece",
+          "componentPath": [
+            "MarketBackdrop",
+            "BackdropPiece"
+          ],
+          "sourceFile": "src/shared/ui/market-backdrop/index.tsx:228",
+          "tag": "svg",
+          "kind": "component",
+          "rect": {
+            "x": -35,
+            "y": 354,
+            "w": 125,
+            "h": 125
+          },
+          "styles": {}
+        },
+        {
+          "id": "n3",
+          "name": "BackdropPiece",
+          "component": "BackdropPiece",
+          "componentPath": [
+            "MarketBackdrop",
+            "BackdropPiece"
+          ],
+          "sourceFile": "src/shared/ui/market-backdrop/index.tsx:228",
+          "tag": "svg",
+          "kind": "component",
+          "rect": {
+            "x": 269,
+            "y": 524,
+            "w": 43,
+            "h": 43
+          },
+          "styles": {}
+        },
+        {
+          "id": "n4",
+          "name": "BackdropPiece",
+          "component": "BackdropPiece",
+          "componentPath": [
+            "MarketBackdrop",
+            "BackdropPiece"
+          ],
+          "sourceFile": "src/shared/ui/market-backdrop/index.tsx:228",
+          "tag": "svg",
+          "kind": "component",
+          "rect": {
+            "x": 133,
+            "y": 638,
+            "w": 59,
+            "h": 59
+          },
+          "styles": {}
+        },
+        {
+          "id": "n5",
+          "name": "BackdropPiece",
+          "component": "BackdropPiece",
+          "componentPath": [
+            "MarketBackdrop",
+            "BackdropPiece"
+          ],
+          "sourceFile": "src/shared/ui/market-backdrop/index.tsx:228",
+          "tag": "svg",
+          "kind": "component",
+          "rect": {
+            "x": 293,
+            "y": 765,
+            "w": 133,
+            "h": 133
+          },
+          "styles": {}
+        },
+        {
+          "id": "n6",
+          "name": "BackdropPiece",
+          "component": "BackdropPiece",
+          "componentPath": [
+            "MarketBackdrop",
+            "BackdropPiece"
+          ],
+          "sourceFile": "src/shared/ui/market-backdrop/index.tsx:228",
+          "tag": "svg",
+          "kind": "component",
+          "rect": {
+            "x": 74,
+            "y": 949,
+            "w": 47,
+            "h": 47
+          },
+          "styles": {}
+        },
+        {
+          "id": "n7",
+          "name": "BackdropPiece",
+          "component": "BackdropPiece",
+          "componentPath": [
+            "MarketBackdrop",
+            "BackdropPiece"
+          ],
+          "sourceFile": "src/shared/ui/market-backdrop/index.tsx:228",
+          "tag": "svg",
+          "kind": "component",
+          "rect": {
+            "x": -31,
+            "y": 1063,
+            "w": 109,
+            "h": 109
+          },
+          "styles": {}
+        },
+        {
+          "id": "n8",
+          "name": "BackdropPiece",
+          "component": "BackdropPiece",
+          "componentPath": [
+            "MarketBackdrop",
+            "BackdropPiece"
+          ],
+          "sourceFile": "src/shared/ui/market-backdrop/index.tsx:228",
+          "tag": "svg",
+          "kind": "component",
+          "rect": {
+            "x": 269,
+            "y": 1233,
+            "w": 66,
+            "h": 66
+          },
+          "styles": {}
+        }
+      ]
+    },
+    {
+      "id": "n74",
+      "name": "RenderErrorBoundary",
+      "component": "RenderErrorBoundary",
+      "componentPath": [
+        "RouterProvider2",
+        "DataRoutes2",
+        "RenderErrorBoundary"
+      ],
+      "sourceFile": "src/app/App.tsx:30",
+      "tag": "div",
+      "kind": "component",
+      "rect": {
+        "x": 0,
+        "y": 0,
+        "w": 390,
+        "h": 1433
+      },
+      "styles": {},
+      "children": [
+        {
+          "id": "n73",
+          "name": "Checkout",
+          "component": "Checkout",
+          "componentPath": [
+            "RouterProvider2",
+            "DataRoutes2",
+            "RenderErrorBoundary",
+            "Checkout"
+          ],
+          "sourceFile": "src/app/routes/routes.tsx:87",
+          "tag": "div",
+          "kind": "component",
+          "classes": "checkout",
+          "rect": {
+            "x": 0,
+            "y": 0,
+            "w": 390,
+            "h": 1433
+          },
+          "styles": {
+            "padding": "16px 0px 0px 0px"
+          },
+          "children": [
+            {
+              "id": "n12",
+              "name": "Header",
+              "component": "Checkout",
+              "componentPath": [
+                "RouterProvider2",
+                "DataRoutes2",
+                "RenderErrorBoundary",
+                "Checkout"
+              ],
+              "sourceFile": "src/app/routes/routes.tsx:87",
+              "tag": "header",
+              "kind": "section",
+              "classes": "checkout__header rd-rise",
+              "rect": {
+                "x": 16,
+                "y": 16,
+                "w": 358,
+                "h": 51
+              },
+              "styles": {},
+              "children": [
+                {
+                  "id": "n10",
+                  "name": "To'lov",
+                  "component": "Checkout",
+                  "componentPath": [
+                    "RouterProvider2",
+                    "DataRoutes2",
+                    "RenderErrorBoundary",
+                    "Checkout"
+                  ],
+                  "sourceFile": "src/app/routes/routes.tsx:87",
+                  "tag": "h1",
+                  "kind": "text",
+                  "text": "To'lov",
+                  "classes": "checkout__title",
+                  "rect": {
+                    "x": 16,
+                    "y": 16,
+                    "w": 358,
+                    "h": 30
+                  },
+                  "styles": {
+                    "fontFamily": "Inter",
+                    "fontSize": "27px",
+                    "fontWeight": "600",
+                    "lineHeight": "30px",
+                    "color": "#132f61"
+                  }
+                },
+                {
+                  "id": "n11",
+                  "name": "Buyurtma #8801 · Ziyo Akademiyasi",
+                  "component": "Checkout",
+                  "componentPath": [
+                    "RouterProvider2",
+                    "DataRoutes2",
+                    "RenderErrorBoundary",
+                    "Checkout"
+                  ],
+                  "sourceFile": "src/app/routes/routes.tsx:87",
+                  "tag": "p",
+                  "kind": "text",
+                  "text": "Buyurtma #8801 · Ziyo Akademiyasi",
+                  "classes": "checkout__subtitle",
+                  "rect": {
+                    "x": 16,
+                    "y": 50,
+                    "w": 358,
+                    "h": 17
+                  },
+                  "styles": {
+                    "fontFamily": "Inter",
+                    "fontSize": "13px",
+                    "fontWeight": "500",
+                    "lineHeight": "17px",
+                    "color": "#132f61b8"
+                  }
+                }
+              ]
+            },
+            {
+              "id": "n28",
+              "name": "section",
+              "component": "Checkout",
+              "componentPath": [
+                "RouterProvider2",
+                "DataRoutes2",
+                "RenderErrorBoundary",
+                "Checkout"
+              ],
+              "sourceFile": "src/app/routes/routes.tsx:87",
+              "tag": "section",
+              "kind": "section",
+              "classes": "checkout-amount rd-card rd-rise",
+              "rect": {
+                "x": 12,
+                "y": 81,
+                "w": 366,
+                "h": 129
+              },
+              "styles": {
+                "background": "#ffffff66",
+                "borderRadius": "24px",
+                "padding": "16px",
+                "gap": "6px",
+                "border": "1px solid #ffffffd9"
+              },
+              "children": [
+                {
+                  "id": "n13",
+                  "name": "To'lanadigan summa",
+                  "component": "Checkout",
+                  "componentPath": [
+                    "RouterProvider2",
+                    "DataRoutes2",
+                    "RenderErrorBoundary",
+                    "Checkout"
+                  ],
+                  "sourceFile": "src/app/routes/routes.tsx:87",
+                  "tag": "span",
+                  "kind": "text",
+                  "text": "To'lanadigan summa",
+                  "classes": "checkout-amount__label",
+                  "rect": {
+                    "x": 29,
+                    "y": 98,
+                    "w": 332,
+                    "h": 13
+                  },
+                  "styles": {
+                    "fontFamily": "Inter",
+                    "fontSize": "13px",
+                    "fontWeight": "500",
+                    "lineHeight": "13px",
+                    "color": "#132f61b8"
+                  }
+                },
+                {
+                  "id": "n14",
+                  "name": "UZS",
+                  "component": "Checkout",
+                  "componentPath": [
+                    "RouterProvider2",
+                    "DataRoutes2",
+                    "RenderErrorBoundary",
+                    "Checkout"
+                  ],
+                  "sourceFile": "src/app/routes/routes.tsx:87",
+                  "tag": "span",
+                  "kind": "text",
+                  "text": "UZS",
+                  "classes": "checkout-amount__currency",
+                  "rect": {
+                    "x": 175,
+                    "y": 132,
+                    "w": 36,
+                    "h": 21
+                  },
+                  "styles": {
+                    "fontFamily": "Inter",
+                    "fontSize": "18px",
+                    "fontWeight": "600",
+                    "lineHeight": "18px",
+                    "color": "#132f61b8"
+                  }
+                },
+                {
+                  "id": "n17",
+                  "name": "CopyButton",
+                  "component": "CopyButton",
+                  "componentPath": [
+                    "DataRoutes2",
+                    "RenderErrorBoundary",
+                    "Checkout",
+                    "CopyButton"
+                  ],
+                  "sourceFile": "src/pages/checkout/ui/Checkout.tsx:401",
+                  "tag": "button",
+                  "kind": "button",
+                  "classes": "rd-pay-copy rd-glass-button rd-press",
+                  "rect": {
+                    "x": 245,
+                    "y": 117,
+                    "w": 116,
+                    "h": 40
+                  },
+                  "styles": {
+                    "fontFamily": "Inter",
+                    "fontSize": "13px",
+                    "fontWeight": "600",
+                    "lineHeight": "13px",
+                    "color": "#132f61",
+                    "borderRadius": "999px",
+                    "padding": "0px 14px",
+                    "gap": "6px"
+                  },
+                  "children": [
+                    {
+                      "id": "n15",
+                      "name": "Line",
+                      "component": "Line",
+                      "componentPath": [
+                        "Checkout",
+                        "CopyButton",
+                        "CopyIcon",
+                        "Line"
+                      ],
+                      "sourceFile": "src/shared/ui/icons/index.tsx:106",
+                      "tag": "svg",
+                      "kind": "component",
+                      "rect": {
+                        "x": 259,
+                        "y": 129,
+                        "w": 16,
+                        "h": 16
+                      },
+                      "styles": {}
+                    },
+                    {
+                      "id": "n16",
+                      "name": "Nusxalash",
+                      "component": "CopyButton",
+                      "componentPath": [
+                        "DataRoutes2",
+                        "RenderErrorBoundary",
+                        "Checkout",
+                        "CopyButton"
+                      ],
+                      "sourceFile": "src/pages/checkout/ui/Checkout.tsx:401",
+                      "tag": "span",
+                      "kind": "text",
+                      "text": "Nusxalash",
+                      "rect": {
+                        "x": 281,
+                        "y": 130,
+                        "w": 66,
+                        "h": 13
+                      },
+                      "styles": {
+                        "fontFamily": "Inter",
+                        "fontSize": "13px",
+                        "fontWeight": "600",
+                        "lineHeight": "13px",
+                        "color": "#132f61"
+                      }
+                    }
+                  ]
+                },
+                {
+                  "id": "n20",
+                  "name": "span",
+                  "component": "Checkout",
+                  "componentPath": [
+                    "RouterProvider2",
+                    "DataRoutes2",
+                    "RenderErrorBoundary",
+                    "Checkout"
+                  ],
+                  "sourceFile": "src/app/routes/routes.tsx:87",
+                  "tag": "span",
+                  "kind": "section",
+                  "classes": "checkout-amount__thumb",
+                  "rect": {
+                    "x": 29,
+                    "y": 167,
+                    "w": 26,
+                    "h": 26
+                  },
+                  "styles": {
+                    "background": "#f6ece1",
+                    "borderRadius": "8px"
+                  },
+                  "children": [
+                    {
+                      "id": "n19",
+                      "name": "SmartImage",
+                      "component": "SmartImage",
+                      "componentPath": [
+                        "DataRoutes2",
+                        "RenderErrorBoundary",
+                        "Checkout",
+                        "SmartImage"
+                      ],
+                      "sourceFile": "src/pages/checkout/ui/Checkout.tsx:414",
+                      "tag": "div",
+                      "kind": "component",
+                      "classes": "rd-image",
+                      "rect": {
+                        "x": 29,
+                        "y": 167,
+                        "w": 26,
+                        "h": 26
+                      },
+                      "styles": {},
+                      "children": [
+                        {
+                          "id": "n18",
+                          "name": "img",
+                          "component": "SmartImage",
+                          "componentPath": [
+                            "DataRoutes2",
+                            "RenderErrorBoundary",
+                            "Checkout",
+                            "SmartImage"
+                          ],
+                          "sourceFile": "src/pages/checkout/ui/Checkout.tsx:414",
+                          "tag": "img",
+                          "kind": "image",
+                          "rect": {
+                            "x": 29,
+                            "y": 167,
+                            "w": 26,
+                            "h": 26
+                          },
+                          "styles": {}
+                        }
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "id": "n23",
+                  "name": "span",
+                  "component": "Checkout",
+                  "componentPath": [
+                    "RouterProvider2",
+                    "DataRoutes2",
+                    "RenderErrorBoundary",
+                    "Checkout"
+                  ],
+                  "sourceFile": "src/app/routes/routes.tsx:87",
+                  "tag": "span",
+                  "kind": "section",
+                  "classes": "checkout-amount__thumb",
+                  "rect": {
+                    "x": 48,
+                    "y": 167,
+                    "w": 26,
+                    "h": 26
+                  },
+                  "styles": {
+                    "background": "#f6ece1",
+                    "borderRadius": "8px"
+                  },
+                  "children": [
+                    {
+                      "id": "n22",
+                      "name": "SmartImage",
+                      "component": "SmartImage",
+                      "componentPath": [
+                        "DataRoutes2",
+                        "RenderErrorBoundary",
+                        "Checkout",
+                        "SmartImage"
+                      ],
+                      "sourceFile": "src/pages/checkout/ui/Checkout.tsx:414",
+                      "tag": "div",
+                      "kind": "component",
+                      "classes": "rd-image",
+                      "rect": {
+                        "x": 48,
+                        "y": 167,
+                        "w": 26,
+                        "h": 26
+                      },
+                      "styles": {},
+                      "children": [
+                        {
+                          "id": "n21",
+                          "name": "img",
+                          "component": "SmartImage",
+                          "componentPath": [
+                            "DataRoutes2",
+                            "RenderErrorBoundary",
+                            "Checkout",
+                            "SmartImage"
+                          ],
+                          "sourceFile": "src/pages/checkout/ui/Checkout.tsx:414",
+                          "tag": "img",
+                          "kind": "image",
+                          "rect": {
+                            "x": 48,
+                            "y": 167,
+                            "w": 26,
+                            "h": 26
+                          },
+                          "styles": {}
+                        }
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "id": "n26",
+                  "name": "span",
+                  "component": "Checkout",
+                  "componentPath": [
+                    "RouterProvider2",
+                    "DataRoutes2",
+                    "RenderErrorBoundary",
+                    "Checkout"
+                  ],
+                  "sourceFile": "src/app/routes/routes.tsx:87",
+                  "tag": "span",
+                  "kind": "section",
+                  "classes": "checkout-amount__thumb",
+                  "rect": {
+                    "x": 67,
+                    "y": 167,
+                    "w": 26,
+                    "h": 26
+                  },
+                  "styles": {
+                    "background": "#f6ece1",
+                    "borderRadius": "8px"
+                  },
+                  "children": [
+                    {
+                      "id": "n25",
+                      "name": "SmartImage",
+                      "component": "SmartImage",
+                      "componentPath": [
+                        "DataRoutes2",
+                        "RenderErrorBoundary",
+                        "Checkout",
+                        "SmartImage"
+                      ],
+                      "sourceFile": "src/pages/checkout/ui/Checkout.tsx:414",
+                      "tag": "div",
+                      "kind": "component",
+                      "classes": "rd-image",
+                      "rect": {
+                        "x": 67,
+                        "y": 167,
+                        "w": 26,
+                        "h": 26
+                      },
+                      "styles": {},
+                      "children": [
+                        {
+                          "id": "n24",
+                          "name": "img",
+                          "component": "SmartImage",
+                          "componentPath": [
+                            "DataRoutes2",
+                            "RenderErrorBoundary",
+                            "Checkout",
+                            "SmartImage"
+                          ],
+                          "sourceFile": "src/pages/checkout/ui/Checkout.tsx:414",
+                          "tag": "img",
+                          "kind": "image",
+                          "rect": {
+                            "x": 67,
+                            "y": 167,
+                            "w": 26,
+                            "h": 26
+                          },
+                          "styles": {}
+                        }
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "id": "n27",
+                  "name": "3 ta mahsulot",
+                  "component": "Checkout",
+                  "componentPath": [
+                    "RouterProvider2",
+                    "DataRoutes2",
+                    "RenderErrorBoundary",
+                    "Checkout"
+                  ],
+                  "sourceFile": "src/app/routes/routes.tsx:87",
+                  "tag": "span",
+                  "kind": "text",
+                  "text": "3 ta mahsulot",
+                  "rect": {
+                    "x": 101,
+                    "y": 173,
+                    "w": 84,
+                    "h": 13
+                  },
+                  "styles": {
+                    "fontFamily": "Inter",
+                    "fontSize": "13px",
+                    "fontWeight": "500",
+                    "lineHeight": "13px",
+                    "color": "#132f61b8"
+                  }
+                }
+              ]
+            },
+            {
+              "id": "n39",
+              "name": "li",
+              "component": "Checkout",
+              "componentPath": [
+                "RouterProvider2",
+                "DataRoutes2",
+                "RenderErrorBoundary",
+                "Checkout"
+              ],
+              "sourceFile": "src/app/routes/routes.tsx:87",
+              "tag": "li",
+              "kind": "section",
+              "classes": "checkout-step rd-card rd-rise",
+              "rect": {
+                "x": 12,
+                "y": 220,
+                "w": 366,
+                "h": 319
+              },
+              "styles": {
+                "background": "#ffffff66",
+                "borderRadius": "24px",
+                "padding": "16px",
+                "gap": "14px",
+                "border": "1px solid #ffffffd9"
+              },
+              "children": [
+                {
+                  "id": "n30",
+                  "name": "StepMark",
+                  "component": "StepMark",
+                  "componentPath": [
+                    "DataRoutes2",
+                    "RenderErrorBoundary",
+                    "Checkout",
+                    "StepMark"
+                  ],
+                  "sourceFile": "src/pages/checkout/ui/Checkout.tsx:441",
+                  "tag": "span",
+                  "kind": "component",
+                  "classes": "checkout-step__mark",
+                  "rect": {
+                    "x": 29,
+                    "y": 237,
+                    "w": 28,
+                    "h": 28
+                  },
+                  "styles": {
+                    "borderRadius": "50px"
+                  },
+                  "children": [
+                    {
+                      "id": "n29",
+                      "name": "1",
+                      "component": "StepMark",
+                      "componentPath": [
+                        "DataRoutes2",
+                        "RenderErrorBoundary",
+                        "Checkout",
+                        "StepMark"
+                      ],
+                      "sourceFile": "src/pages/checkout/ui/Checkout.tsx:441",
+                      "tag": "span",
+                      "kind": "text",
+                      "text": "1",
+                      "rect": {
+                        "x": 39,
+                        "y": 244,
+                        "w": 8,
+                        "h": 13
+                      },
+                      "styles": {
+                        "fontFamily": "Inter",
+                        "fontSize": "13px",
+                        "fontWeight": "700",
+                        "lineHeight": "13px",
+                        "color": "#ffffff"
+                      }
+                    }
+                  ]
+                },
+                {
+                  "id": "n31",
+                  "name": "Kartaga o'tkazing",
+                  "component": "Checkout",
+                  "componentPath": [
+                    "RouterProvider2",
+                    "DataRoutes2",
+                    "RenderErrorBoundary",
+                    "Checkout"
+                  ],
+                  "sourceFile": "src/app/routes/routes.tsx:87",
+                  "tag": "h2",
+                  "kind": "text",
+                  "text": "Kartaga o'tkazing",
+                  "classes": "checkout-step__title",
+                  "rect": {
+                    "x": 69,
+                    "y": 237,
+                    "w": 292,
+                    "h": 20
+                  },
+                  "styles": {
+                    "fontFamily": "Inter",
+                    "fontSize": "16px",
+                    "fontWeight": "600",
+                    "lineHeight": "20px",
+                    "color": "#132f61"
+                  }
+                },
+                {
+                  "id": "n32",
+                  "name": "Bank ilovangizda aynan 315 000 UZS o'tkazing",
+                  "component": "Checkout",
+                  "componentPath": [
+                    "RouterProvider2",
+                    "DataRoutes2",
+                    "RenderErrorBoundary",
+                    "Checkout"
+                  ],
+                  "sourceFile": "src/app/routes/routes.tsx:87",
+                  "tag": "p",
+                  "kind": "text",
+                  "text": "Bank ilovangizda aynan 315 000 UZS o'tkazing",
+                  "classes": "checkout-step__text",
+                  "rect": {
+                    "x": 69,
+                    "y": 260,
+                    "w": 292,
+                    "h": 55
+                  },
+                  "styles": {
+                    "fontFamily": "Inter",
+                    "fontSize": "13px",
+                    "fontWeight": "500",
+                    "lineHeight": "18px",
+                    "color": "#132f61b8"
+                  }
+                },
+                {
+                  "id": "n38",
+                  "name": "PayCard",
+                  "component": "PayCard",
+                  "componentPath": [
+                    "DataRoutes2",
+                    "RenderErrorBoundary",
+                    "Checkout",
+                    "PayCard"
+                  ],
+                  "sourceFile": "src/pages/checkout/ui/Checkout.tsx:453",
+                  "tag": "div",
+                  "kind": "component",
+                  "classes": "rd-pay-card rd-press-lg",
+                  "rect": {
+                    "x": 29,
+                    "y": 329,
+                    "w": 332,
+                    "h": 193
+                  },
+                  "styles": {
+                    "background": "#132f61",
+                    "borderRadius": "20px",
+                    "padding": "16px 18px 17px 18px"
+                  },
+                  "children": [
+                    {
+                      "id": "n34",
+                      "name": "Nusxalash",
+                      "component": "PayCard",
+                      "componentPath": [
+                        "DataRoutes2",
+                        "RenderErrorBoundary",
+                        "Checkout",
+                        "PayCard"
+                      ],
+                      "sourceFile": "src/pages/checkout/ui/Checkout.tsx:453",
+                      "tag": "span",
+                      "kind": "section",
+                      "text": "Nusxalash",
+                      "classes": "rd-pay-card__badge",
+                      "rect": {
+                        "x": 234,
+                        "y": 345,
+                        "w": 109,
+                        "h": 32
+                      },
+                      "styles": {
+                        "fontFamily": "Inter",
+                        "fontSize": "13px",
+                        "fontWeight": "600",
+                        "lineHeight": "13px",
+                        "color": "#ffffff",
+                        "background": "#ffffff29",
+                        "borderRadius": "999px",
+                        "padding": "0px 12px",
+                        "gap": "5px"
+                      },
+                      "children": [
+                        {
+                          "id": "n33",
+                          "name": "Line",
+                          "component": "Line",
+                          "componentPath": [
+                            "Checkout",
+                            "PayCard",
+                            "CopyIcon",
+                            "Line"
+                          ],
+                          "sourceFile": "src/shared/ui/icons/index.tsx:106",
+                          "tag": "svg",
+                          "kind": "component",
+                          "rect": {
+                            "x": 246,
+                            "y": 354,
+                            "w": 14,
+                            "h": 14
+                          },
+                          "styles": {}
+                        }
+                      ]
+                    },
+                    {
+                      "id": "n35",
+                      "name": "9860 1201 4589 4821",
+                      "component": "PayCard",
+                      "componentPath": [
+                        "DataRoutes2",
+                        "RenderErrorBoundary",
+                        "Checkout",
+                        "PayCard"
+                      ],
+                      "sourceFile": "src/pages/checkout/ui/Checkout.tsx:453",
+                      "tag": "span",
+                      "kind": "text",
+                      "text": "9860 1201 4589 4821",
+                      "classes": "rd-pay-card__number",
+                      "rect": {
+                        "x": 47,
+                        "y": 415,
+                        "w": 296,
+                        "h": 23
+                      },
+                      "styles": {
+                        "fontFamily": "Inter",
+                        "fontSize": "23px",
+                        "fontWeight": "600",
+                        "lineHeight": "23px",
+                        "color": "#ffffff"
+                      }
+                    },
+                    {
+                      "id": "n36",
+                      "name": "Karta egasi",
+                      "component": "PayCard",
+                      "componentPath": [
+                        "DataRoutes2",
+                        "RenderErrorBoundary",
+                        "Checkout",
+                        "PayCard"
+                      ],
+                      "sourceFile": "src/pages/checkout/ui/Checkout.tsx:453",
+                      "tag": "span",
+                      "kind": "text",
+                      "text": "Karta egasi",
+                      "classes": "rd-pay-card__caption",
+                      "rect": {
+                        "x": 47,
+                        "y": 476,
+                        "w": 296,
+                        "h": 11
+                      },
+                      "styles": {
+                        "fontFamily": "Inter",
+                        "fontSize": "11px",
+                        "fontWeight": "500",
+                        "lineHeight": "11px",
+                        "color": "#ffffff99"
+                      }
+                    },
+                    {
+                      "id": "n37",
+                      "name": "MALIKA KARIMOVA",
+                      "component": "PayCard",
+                      "componentPath": [
+                        "DataRoutes2",
+                        "RenderErrorBoundary",
+                        "Checkout",
+                        "PayCard"
+                      ],
+                      "sourceFile": "src/pages/checkout/ui/Checkout.tsx:453",
+                      "tag": "span",
+                      "kind": "text",
+                      "text": "MALIKA KARIMOVA",
+                      "classes": "rd-pay-card__holder",
+                      "rect": {
+                        "x": 47,
+                        "y": 490,
+                        "w": 296,
+                        "h": 15
+                      },
+                      "styles": {
+                        "fontFamily": "Inter",
+                        "fontSize": "15px",
+                        "fontWeight": "600",
+                        "lineHeight": "15px",
+                        "color": "#ffffff"
+                      }
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "n50",
+              "name": "li",
+              "component": "Checkout",
+              "componentPath": [
+                "RouterProvider2",
+                "DataRoutes2",
+                "RenderErrorBoundary",
+                "Checkout"
+              ],
+              "sourceFile": "src/app/routes/routes.tsx:87",
+              "tag": "li",
+              "kind": "section",
+              "classes": "checkout-step rd-card rd-rise",
+              "rect": {
+                "x": 12,
+                "y": 549,
+                "w": 366,
+                "h": 275
+              },
+              "styles": {
+                "background": "#ffffff66",
+                "borderRadius": "24px",
+                "padding": "16px",
+                "gap": "14px",
+                "border": "1px solid #ffffffd9"
+              },
+              "children": [
+                {
+                  "id": "n41",
+                  "name": "StepMark",
+                  "component": "StepMark",
+                  "componentPath": [
+                    "DataRoutes2",
+                    "RenderErrorBoundary",
+                    "Checkout",
+                    "StepMark"
+                  ],
+                  "sourceFile": "src/pages/checkout/ui/Checkout.tsx:470",
+                  "tag": "span",
+                  "kind": "component",
+                  "classes": "checkout-step__mark",
+                  "rect": {
+                    "x": 29,
+                    "y": 566,
+                    "w": 28,
+                    "h": 28
+                  },
+                  "styles": {
+                    "borderRadius": "50px"
+                  },
+                  "children": [
+                    {
+                      "id": "n40",
+                      "name": "2",
+                      "component": "StepMark",
+                      "componentPath": [
+                        "DataRoutes2",
+                        "RenderErrorBoundary",
+                        "Checkout",
+                        "StepMark"
+                      ],
+                      "sourceFile": "src/pages/checkout/ui/Checkout.tsx:470",
+                      "tag": "span",
+                      "kind": "text",
+                      "text": "2",
+                      "rect": {
+                        "x": 39,
+                        "y": 573,
+                        "w": 8,
+                        "h": 13
+                      },
+                      "styles": {
+                        "fontFamily": "Inter",
+                        "fontSize": "13px",
+                        "fontWeight": "700",
+                        "lineHeight": "13px",
+                        "color": "#ffffff"
+                      }
+                    }
+                  ]
+                },
+                {
+                  "id": "n42",
+                  "name": "Chekni yuklang",
+                  "component": "Checkout",
+                  "componentPath": [
+                    "RouterProvider2",
+                    "DataRoutes2",
+                    "RenderErrorBoundary",
+                    "Checkout"
+                  ],
+                  "sourceFile": "src/app/routes/routes.tsx:87",
+                  "tag": "h2",
+                  "kind": "text",
+                  "text": "Chekni yuklang",
+                  "classes": "checkout-step__title",
+                  "rect": {
+                    "x": 69,
+                    "y": 566,
+                    "w": 292,
+                    "h": 20
+                  },
+                  "styles": {
+                    "fontFamily": "Inter",
+                    "fontSize": "16px",
+                    "fontWeight": "600",
+                    "lineHeight": "20px",
+                    "color": "#132f61"
+                  }
+                },
+                {
+                  "id": "n43",
+                  "name": "To'lovdan so'ng chekning skrinshoti yoki ras",
+                  "component": "Checkout",
+                  "componentPath": [
+                    "RouterProvider2",
+                    "DataRoutes2",
+                    "RenderErrorBoundary",
+                    "Checkout"
+                  ],
+                  "sourceFile": "src/app/routes/routes.tsx:87",
+                  "tag": "p",
+                  "kind": "text",
+                  "text": "To'lovdan so'ng chekning skrinshoti yoki ras",
+                  "classes": "checkout-step__text",
+                  "rect": {
+                    "x": 69,
+                    "y": 589,
+                    "w": 292,
+                    "h": 36
+                  },
+                  "styles": {
+                    "fontFamily": "Inter",
+                    "fontSize": "13px",
+                    "fontWeight": "500",
+                    "lineHeight": "18px",
+                    "color": "#132f61b8"
+                  }
+                },
+                {
+                  "id": "n49",
+                  "name": "ReceiptPicker",
+                  "component": "ReceiptPicker",
+                  "componentPath": [
+                    "DataRoutes2",
+                    "RenderErrorBoundary",
+                    "Checkout",
+                    "ReceiptPicker"
+                  ],
+                  "sourceFile": "src/pages/checkout/ui/Checkout.tsx:479",
+                  "tag": "div",
+                  "kind": "component",
+                  "classes": "rd-pay-receipt",
+                  "rect": {
+                    "x": 29,
+                    "y": 640,
+                    "w": 332,
+                    "h": 167
+                  },
+                  "styles": {
+                    "gap": "8px"
+                  },
+                  "children": [
+                    {
+                      "id": "n48",
+                      "name": "button",
+                      "component": "ReceiptPicker",
+                      "componentPath": [
+                        "DataRoutes2",
+                        "RenderErrorBoundary",
+                        "Checkout",
+                        "ReceiptPicker"
+                      ],
+                      "sourceFile": "src/pages/checkout/ui/Checkout.tsx:479",
+                      "tag": "button",
+                      "kind": "button",
+                      "classes": "rd-pay-receipt__drop rd-press-lg",
+                      "rect": {
+                        "x": 29,
+                        "y": 640,
+                        "w": 332,
+                        "h": 167
+                      },
+                      "styles": {
+                        "fontFamily": "Inter",
+                        "fontSize": "16px",
+                        "fontWeight": "400",
+                        "lineHeight": "16px",
+                        "color": "#132f61",
+                        "background": "#ffffff80",
+                        "borderRadius": "20px",
+                        "padding": "16px",
+                        "gap": "6px",
+                        "border": "1px solid #132f6142"
+                      },
+                      "children": [
+                        {
+                          "id": "n45",
+                          "name": "span",
+                          "component": "ReceiptPicker",
+                          "componentPath": [
+                            "DataRoutes2",
+                            "RenderErrorBoundary",
+                            "Checkout",
+                            "ReceiptPicker"
+                          ],
+                          "sourceFile": "src/pages/checkout/ui/Checkout.tsx:479",
+                          "tag": "span",
+                          "kind": "section",
+                          "classes": "rd-pay-receipt__drop-icon",
+                          "rect": {
+                            "x": 171,
+                            "y": 657,
+                            "w": 48,
+                            "h": 48
+                          },
+                          "styles": {
+                            "background": "#ffe6da",
+                            "borderRadius": "50px"
+                          },
+                          "children": [
+                            {
+                              "id": "n44",
+                              "name": "Line",
+                              "component": "Line",
+                              "componentPath": [
+                                "Checkout",
+                                "ReceiptPicker",
+                                "ImageIcon",
+                                "Line"
+                              ],
+                              "sourceFile": "src/shared/ui/icons/index.tsx:118",
+                              "tag": "svg",
+                              "kind": "component",
+                              "rect": {
+                                "x": 183,
+                                "y": 669,
+                                "w": 24,
+                                "h": 24
+                              },
+                              "styles": {}
+                            }
+                          ]
+                        },
+                        {
+                          "id": "n46",
+                          "name": "Chek rasmini tanlang",
+                          "component": "ReceiptPicker",
+                          "componentPath": [
+                            "DataRoutes2",
+                            "RenderErrorBoundary",
+                            "Checkout",
+                            "ReceiptPicker"
+                          ],
+                          "sourceFile": "src/pages/checkout/ui/Checkout.tsx:479",
+                          "tag": "span",
+                          "kind": "text",
+                          "text": "Chek rasmini tanlang",
+                          "classes": "rd-pay-receipt__drop-title",
+                          "rect": {
+                            "x": 119,
+                            "y": 715,
+                            "w": 152,
+                            "h": 18
+                          },
+                          "styles": {
+                            "fontFamily": "Inter",
+                            "fontSize": "15px",
+                            "fontWeight": "600",
+                            "lineHeight": "18px",
+                            "color": "#132f61"
+                          }
+                        },
+                        {
+                          "id": "n47",
+                          "name": "Bank ilovasidagi skrinshot yoki chek fotosur",
+                          "component": "ReceiptPicker",
+                          "componentPath": [
+                            "DataRoutes2",
+                            "RenderErrorBoundary",
+                            "Checkout",
+                            "ReceiptPicker"
+                          ],
+                          "sourceFile": "src/pages/checkout/ui/Checkout.tsx:479",
+                          "tag": "span",
+                          "kind": "text",
+                          "text": "Bank ilovasidagi skrinshot yoki chek fotosur",
+                          "classes": "rd-pay-receipt__drop-hint",
+                          "rect": {
+                            "x": 59,
+                            "y": 739,
+                            "w": 272,
+                            "h": 51
+                          },
+                          "styles": {
+                            "fontFamily": "Inter",
+                            "fontSize": "13px",
+                            "fontWeight": "500",
+                            "lineHeight": "17px",
+                            "color": "#132f61b8"
+                          }
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "n55",
+              "name": "li",
+              "component": "Checkout",
+              "componentPath": [
+                "RouterProvider2",
+                "DataRoutes2",
+                "RenderErrorBoundary",
+                "Checkout"
+              ],
+              "sourceFile": "src/app/routes/routes.tsx:87",
+              "tag": "li",
+              "kind": "section",
+              "classes": "checkout-step checkout-step--note rd-card rd-rise",
+              "rect": {
+                "x": 12,
+                "y": 833,
+                "w": 366,
+                "h": 62
+              },
+              "styles": {
+                "background": "#ffffff66",
+                "borderRadius": "24px",
+                "padding": "6px",
+                "gap": "14px",
+                "border": "1px solid #ffffffd9"
+              },
+              "children": [
+                {
+                  "id": "n54",
+                  "name": "button",
+                  "component": "Checkout",
+                  "componentPath": [
+                    "RouterProvider2",
+                    "DataRoutes2",
+                    "RenderErrorBoundary",
+                    "Checkout"
+                  ],
+                  "sourceFile": "src/app/routes/routes.tsx:87",
+                  "tag": "button",
+                  "kind": "button",
+                  "classes": "checkout-step__add rd-press",
+                  "rect": {
+                    "x": 19,
+                    "y": 840,
+                    "w": 352,
+                    "h": 48
+                  },
+                  "styles": {
+                    "fontFamily": "Inter",
+                    "fontSize": "16px",
+                    "fontWeight": "400",
+                    "lineHeight": "16px",
+                    "color": "#132f61",
+                    "borderRadius": "18px",
+                    "padding": "6px 10px",
+                    "gap": "12px"
+                  },
+                  "children": [
+                    {
+                      "id": "n52",
+                      "name": "span",
+                      "component": "Checkout",
+                      "componentPath": [
+                        "RouterProvider2",
+                        "DataRoutes2",
+                        "RenderErrorBoundary",
+                        "Checkout"
+                      ],
+                      "sourceFile": "src/app/routes/routes.tsx:87",
+                      "tag": "span",
+                      "kind": "section",
+                      "classes": "checkout-step__add-icon",
+                      "rect": {
+                        "x": 29,
+                        "y": 850,
+                        "w": 28,
+                        "h": 28
+                      },
+                      "styles": {
+                        "background": "#132f6112",
+                        "borderRadius": "50px"
+                      },
+                      "children": [
+                        {
+                          "id": "n51",
+                          "name": "Line",
+                          "component": "Line",
+                          "componentPath": [
+                            "RenderErrorBoundary",
+                            "Checkout",
+                            "PlusIcon",
+                            "Line"
+                          ],
+                          "sourceFile": "src/shared/ui/icons/index.tsx:73",
+                          "tag": "svg",
+                          "kind": "component",
+                          "rect": {
+                            "x": 35,
+                            "y": 856,
+                            "w": 16,
+                            "h": 16
+                          },
+                          "styles": {}
+                        }
+                      ]
+                    },
+                    {
+                      "id": "n53",
+                      "name": "ixtiyoriy",
+                      "component": "Checkout",
+                      "componentPath": [
+                        "RouterProvider2",
+                        "DataRoutes2",
+                        "RenderErrorBoundary",
+                        "Checkout"
+                      ],
+                      "sourceFile": "src/app/routes/routes.tsx:87",
+                      "tag": "span",
+                      "kind": "text",
+                      "text": "ixtiyoriy",
+                      "classes": "checkout-step__optional",
+                      "rect": {
+                        "x": 69,
+                        "y": 867,
+                        "w": 96,
+                        "h": 16
+                      },
+                      "styles": {
+                        "fontFamily": "Inter",
+                        "fontSize": "13px",
+                        "fontWeight": "500",
+                        "lineHeight": "16px",
+                        "color": "#132f617a"
+                      }
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "n62",
+              "name": "section",
+              "component": "Checkout",
+              "componentPath": [
+                "RouterProvider2",
+                "DataRoutes2",
+                "RenderErrorBoundary",
+                "Checkout"
+              ],
+              "sourceFile": "src/app/routes/routes.tsx:87",
+              "tag": "section",
+              "kind": "section",
+              "classes": "checkout-delivery rd-card rd-rise",
+              "rect": {
+                "x": 12,
+                "y": 905,
+                "w": 366,
+                "h": 180
+              },
+              "styles": {
+                "background": "#ffffff66",
+                "borderRadius": "24px",
+                "padding": "16px",
+                "gap": "12px",
+                "border": "1px solid #ffffffd9"
+              },
+              "children": [
+                {
+                  "id": "n57",
+                  "name": "span",
+                  "component": "Checkout",
+                  "componentPath": [
+                    "RouterProvider2",
+                    "DataRoutes2",
+                    "RenderErrorBoundary",
+                    "Checkout"
+                  ],
+                  "sourceFile": "src/app/routes/routes.tsx:87",
+                  "tag": "span",
+                  "kind": "section",
+                  "classes": "checkout-delivery__icon",
+                  "rect": {
+                    "x": 29,
+                    "y": 922,
+                    "w": 36,
+                    "h": 36
+                  },
+                  "styles": {
+                    "background": "#132f6112",
+                    "borderRadius": "12px"
+                  },
+                  "children": [
+                    {
+                      "id": "n56",
+                      "name": "Line",
+                      "component": "Line",
+                      "componentPath": [
+                        "RenderErrorBoundary",
+                        "Checkout",
+                        "TruckIcon",
+                        "Line"
+                      ],
+                      "sourceFile": "src/shared/ui/icons/index.tsx:244",
+                      "tag": "svg",
+                      "kind": "component",
+                      "rect": {
+                        "x": 37,
+                        "y": 930,
+                        "w": 20,
+                        "h": 20
+                      },
+                      "styles": {}
+                    }
+                  ]
+                },
+                {
+                  "id": "n58",
+                  "name": "Yetkazib berish manzili",
+                  "component": "Checkout",
+                  "componentPath": [
+                    "RouterProvider2",
+                    "DataRoutes2",
+                    "RenderErrorBoundary",
+                    "Checkout"
+                  ],
+                  "sourceFile": "src/app/routes/routes.tsx:87",
+                  "tag": "span",
+                  "kind": "text",
+                  "text": "Yetkazib berish manzili",
+                  "classes": "checkout-delivery__title",
+                  "rect": {
+                    "x": 77,
+                    "y": 922,
+                    "w": 174,
+                    "h": 13
+                  },
+                  "styles": {
+                    "fontFamily": "Inter",
+                    "fontSize": "13px",
+                    "fontWeight": "500",
+                    "lineHeight": "13px",
+                    "color": "#132f61b8"
+                  }
+                },
+                {
+                  "id": "n59",
+                  "name": "Dilnoza Rustamova · +998 901234567",
+                  "component": "Checkout",
+                  "componentPath": [
+                    "RouterProvider2",
+                    "DataRoutes2",
+                    "RenderErrorBoundary",
+                    "Checkout"
+                  ],
+                  "sourceFile": "src/app/routes/routes.tsx:87",
+                  "tag": "span",
+                  "kind": "text",
+                  "text": "Dilnoza Rustamova · +998 901234567",
+                  "classes": "checkout-delivery__name",
+                  "rect": {
+                    "x": 77,
+                    "y": 938,
+                    "w": 174,
+                    "h": 39
+                  },
+                  "styles": {
+                    "fontFamily": "Inter",
+                    "fontSize": "15px",
+                    "fontWeight": "600",
+                    "lineHeight": "20px",
+                    "color": "#132f61"
+                  }
+                },
+                {
+                  "id": "n60",
+                  "name": "Toshkent shahri, Yunusobod tumani, Bodamzor ",
+                  "component": "Checkout",
+                  "componentPath": [
+                    "RouterProvider2",
+                    "DataRoutes2",
+                    "RenderErrorBoundary",
+                    "Checkout"
+                  ],
+                  "sourceFile": "src/app/routes/routes.tsx:87",
+                  "tag": "span",
+                  "kind": "text",
+                  "text": "Toshkent shahri, Yunusobod tumani, Bodamzor ",
+                  "classes": "checkout-delivery__line",
+                  "rect": {
+                    "x": 77,
+                    "y": 980,
+                    "w": 174,
+                    "h": 88
+                  },
+                  "styles": {
+                    "fontFamily": "Inter",
+                    "fontSize": "13px",
+                    "fontWeight": "500",
+                    "lineHeight": "18px",
+                    "color": "#132f61b8"
+                  }
+                },
+                {
+                  "id": "n61",
+                  "name": "Button · O'zgartirish",
+                  "component": "Checkout",
+                  "componentPath": [
+                    "RouterProvider2",
+                    "DataRoutes2",
+                    "RenderErrorBoundary",
+                    "Checkout"
+                  ],
+                  "sourceFile": "src/app/routes/routes.tsx:87",
+                  "tag": "button",
+                  "kind": "button",
+                  "text": "O'zgartirish",
+                  "classes": "checkout-delivery__change rd-glass-button rd-press",
+                  "rect": {
+                    "x": 263,
+                    "y": 977,
+                    "w": 98,
+                    "h": 36
+                  },
+                  "styles": {
+                    "fontFamily": "Inter",
+                    "fontSize": "13px",
+                    "fontWeight": "600",
+                    "lineHeight": "13px",
+                    "color": "#132f61",
+                    "borderRadius": "999px",
+                    "padding": "0px 12px"
+                  }
+                }
+              ]
+            },
+            {
+              "id": "n63",
+              "name": "Line",
+              "component": "Line",
+              "componentPath": [
+                "RenderErrorBoundary",
+                "Checkout",
+                "InfoIcon",
+                "Line"
+              ],
+              "sourceFile": "src/shared/ui/icons/index.tsx:207",
+              "tag": "svg",
+              "kind": "component",
+              "rect": {
+                "x": 18,
+                "y": 1100,
+                "w": 16,
+                "h": 16
+              },
+              "styles": {}
+            },
+            {
+              "id": "n64",
+              "name": "Do'kon chekni tekshirib, buyurtmani tasdiqla",
+              "component": "Checkout",
+              "componentPath": [
+                "RouterProvider2",
+                "DataRoutes2",
+                "RenderErrorBoundary",
+                "Checkout"
+              ],
+              "sourceFile": "src/app/routes/routes.tsx:87",
+              "tag": "p",
+              "kind": "text",
+              "text": "Do'kon chekni tekshirib, buyurtmani tasdiqla",
+              "rect": {
+                "x": 42,
+                "y": 1099,
+                "w": 330,
+                "h": 94
+              },
+              "styles": {
+                "fontFamily": "Inter",
+                "fontSize": "13px",
+                "fontWeight": "500",
+                "lineHeight": "19px",
+                "color": "#132f61b8"
+              }
+            },
+            {
+              "id": "n66",
+              "name": "Button · Savol bormi? Sotuvchiga yozing",
+              "component": "Checkout",
+              "componentPath": [
+                "RouterProvider2",
+                "DataRoutes2",
+                "RenderErrorBoundary",
+                "Checkout"
+              ],
+              "sourceFile": "src/app/routes/routes.tsx:87",
+              "tag": "button",
+              "kind": "button",
+              "text": "Savol bormi? Sotuvchiga yozing",
+              "classes": "checkout-contact rd-press",
+              "rect": {
+                "x": 70,
+                "y": 1207,
+                "w": 251,
+                "h": 44
+              },
+              "styles": {
+                "fontFamily": "Inter",
+                "fontSize": "13px",
+                "fontWeight": "600",
+                "lineHeight": "13px",
+                "color": "#132f61",
+                "padding": "0px 14px",
+                "gap": "6px"
+              },
+              "children": [
+                {
+                  "id": "n65",
+                  "name": "Line",
+                  "component": "Line",
+                  "componentPath": [
+                    "RenderErrorBoundary",
+                    "Checkout",
+                    "ChatIcon",
+                    "Line"
+                  ],
+                  "sourceFile": "src/shared/ui/icons/index.tsx:147",
+                  "tag": "svg",
+                  "kind": "component",
+                  "rect": {
+                    "x": 84,
+                    "y": 1221,
+                    "w": 16,
+                    "h": 16
+                  },
+                  "styles": {}
+                }
+              ]
+            },
+            {
+              "id": "n67",
+              "name": "Button · Bot orqali sotib olish",
+              "component": "Checkout",
+              "componentPath": [
+                "RouterProvider2",
+                "DataRoutes2",
+                "RenderErrorBoundary",
+                "Checkout"
+              ],
+              "sourceFile": "src/app/routes/routes.tsx:87",
+              "tag": "button",
+              "kind": "button",
+              "text": "Bot orqali sotib olish",
+              "classes": "checkout-bot-quiet",
+              "rect": {
+                "x": 123,
+                "y": 1261,
+                "w": 144,
+                "h": 44
+              },
+              "styles": {
+                "fontFamily": "Inter",
+                "fontSize": "12px",
+                "fontWeight": "500",
+                "lineHeight": "12px",
+                "color": "#132f617a",
+                "padding": "0px 14px"
+              }
+            },
+            {
+              "id": "n72",
+              "name": "div",
+              "component": "Checkout",
+              "componentPath": [
+                "RouterProvider2",
+                "DataRoutes2",
+                "RenderErrorBoundary",
+                "Checkout"
+              ],
+              "sourceFile": "src/app/routes/routes.tsx:87",
+              "tag": "div",
+              "kind": "section",
+              "classes": "checkout-dock rd-dock",
+              "rect": {
+                "x": 10,
+                "y": 1345,
+                "w": 370,
+                "h": 64
+              },
+              "styles": {
+                "background": "#ffffff6b",
+                "borderRadius": "26px",
+                "padding": "8px",
+                "gap": "12px"
+              },
+              "children": [
+                {
+                  "id": "n68",
+                  "name": "To'lov",
+                  "component": "Checkout",
+                  "componentPath": [
+                    "RouterProvider2",
+                    "DataRoutes2",
+                    "RenderErrorBoundary",
+                    "Checkout"
+                  ],
+                  "sourceFile": "src/app/routes/routes.tsx:87",
+                  "tag": "span",
+                  "kind": "text",
+                  "text": "To'lov",
+                  "classes": "checkout-dock__label",
+                  "rect": {
+                    "x": 26,
+                    "y": 1361,
+                    "w": 159,
+                    "h": 11
+                  },
+                  "styles": {
+                    "fontFamily": "Inter",
+                    "fontSize": "11px",
+                    "fontWeight": "600",
+                    "lineHeight": "11px",
+                    "color": "#132f61b8"
+                  }
+                },
+                {
+                  "id": "n69",
+                  "name": "UZS",
+                  "component": "Checkout",
+                  "componentPath": [
+                    "RouterProvider2",
+                    "DataRoutes2",
+                    "RenderErrorBoundary",
+                    "Checkout"
+                  ],
+                  "sourceFile": "src/app/routes/routes.tsx:87",
+                  "tag": "span",
+                  "kind": "text",
+                  "text": "UZS",
+                  "classes": "checkout-dock__currency",
+                  "rect": {
+                    "x": 98,
+                    "y": 1376,
+                    "w": 27,
+                    "h": 16
+                  },
+                  "styles": {
+                    "fontFamily": "Inter",
+                    "fontSize": "13px",
+                    "fontWeight": "600",
+                    "lineHeight": "15px",
+                    "color": "#132f61b8"
+                  }
+                },
+                {
+                  "id": "n71",
+                  "name": "button",
+                  "component": "Checkout",
+                  "componentPath": [
+                    "RouterProvider2",
+                    "DataRoutes2",
+                    "RenderErrorBoundary",
+                    "Checkout"
+                  ],
+                  "sourceFile": "src/app/routes/routes.tsx:87",
+                  "tag": "button",
+                  "kind": "button",
+                  "classes": "checkout-dock__cta rd-cta rd-press",
+                  "rect": {
+                    "x": 197,
+                    "y": 1353,
+                    "w": 175,
+                    "h": 48
+                  },
+                  "styles": {
+                    "fontFamily": "Inter",
+                    "fontSize": "15px",
+                    "fontWeight": "600",
+                    "lineHeight": "15px",
+                    "color": "#ffffff",
+                    "borderRadius": "18px",
+                    "padding": "0px 18px"
+                  },
+                  "children": [
+                    {
+                      "id": "n70",
+                      "name": "Line",
+                      "component": "Line",
+                      "componentPath": [
+                        "RenderErrorBoundary",
+                        "Checkout",
+                        "ChevronIcon",
+                        "Line"
+                      ],
+                      "sourceFile": "src/shared/ui/icons/index.tsx:83",
+                      "tag": "svg",
+                      "kind": "component",
+                      "rect": {
+                        "x": 338,
+                        "y": 1369,
+                        "w": 16,
+                        "h": 16
+                      },
+                      "styles": {}
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

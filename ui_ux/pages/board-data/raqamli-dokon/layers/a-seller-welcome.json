@@ -1,0 +1,885 @@
+{
+  "version": 1,
+  "screenId": "a-seller-welcome",
+  "width": 390,
+  "height": 844,
+  "capturedAt": "2026-12-24 20:12",
+  "nodeCount": 32,
+  "nodes": [
+    {
+      "id": "n32",
+      "name": "RenderErrorBoundary",
+      "component": "RenderErrorBoundary",
+      "componentPath": [
+        "DataRoutes",
+        "RenderErrorBoundary"
+      ],
+      "sourceFile": "src/app/App.tsx:8",
+      "tag": "div",
+      "kind": "component",
+      "classes": "min-h-screen",
+      "rect": {
+        "x": 0,
+        "y": 0,
+        "w": 390,
+        "h": 844
+      },
+      "styles": {},
+      "children": [
+        {
+          "id": "n31",
+          "name": "MarketList",
+          "component": "MarketList",
+          "componentPath": [
+            "DataRoutes",
+            "RenderErrorBoundary",
+            "MarketList"
+          ],
+          "sourceFile": "src/shared/layouts/base-layout/BaseLayout.tsx:65",
+          "tag": "div",
+          "kind": "component",
+          "classes": "w-full rd-container",
+          "rect": {
+            "x": 0,
+            "y": 0,
+            "w": 390,
+            "h": 834
+          },
+          "styles": {
+            "padding": "16px"
+          },
+          "children": [
+            {
+              "id": "n30",
+              "name": "SellerWelcome",
+              "component": "SellerWelcome",
+              "componentPath": [
+                "DataRoutes",
+                "RenderErrorBoundary",
+                "MarketList",
+                "SellerWelcome"
+              ],
+              "sourceFile": "src/pages/market/market-list/ui/MarketList.tsx:296",
+              "tag": "div",
+              "kind": "component",
+              "classes": "flex flex-col gap-4",
+              "rect": {
+                "x": 16,
+                "y": 16,
+                "w": 358,
+                "h": 802
+              },
+              "styles": {
+                "padding": "0px 0px 88px 0px",
+                "gap": "16px"
+              },
+              "children": [
+                {
+                  "id": "n7",
+                  "name": "section",
+                  "component": "SellerWelcome",
+                  "componentPath": [
+                    "DataRoutes",
+                    "RenderErrorBoundary",
+                    "MarketList",
+                    "SellerWelcome"
+                  ],
+                  "sourceFile": "src/pages/market/market-list/ui/MarketList.tsx:296",
+                  "tag": "section",
+                  "kind": "section",
+                  "classes": "rd-reveal flex flex-col gap-3 rounded-2xl border border-border bg-surface",
+                  "rect": {
+                    "x": 16,
+                    "y": 16,
+                    "w": 358,
+                    "h": 254
+                  },
+                  "styles": {
+                    "background": "#ffffff",
+                    "borderRadius": "16px",
+                    "padding": "20px",
+                    "gap": "12px",
+                    "border": "1px solid #132f6117"
+                  },
+                  "children": [
+                    {
+                      "id": "n2",
+                      "name": "span",
+                      "component": "SellerWelcome",
+                      "componentPath": [
+                        "DataRoutes",
+                        "RenderErrorBoundary",
+                        "MarketList",
+                        "SellerWelcome"
+                      ],
+                      "sourceFile": "src/pages/market/market-list/ui/MarketList.tsx:296",
+                      "tag": "span",
+                      "kind": "section",
+                      "classes": "flex h-12 w-12 items-center justify-center rounded-2xl bg-accent-soft text-accent",
+                      "rect": {
+                        "x": 37,
+                        "y": 37,
+                        "w": 48,
+                        "h": 48
+                      },
+                      "styles": {
+                        "background": "#ee51281f",
+                        "borderRadius": "16px"
+                      },
+                      "children": [
+                        {
+                          "id": "n1",
+                          "name": "Store",
+                          "component": "Store",
+                          "componentPath": [
+                            "RenderErrorBoundary",
+                            "MarketList",
+                            "SellerWelcome",
+                            "Store"
+                          ],
+                          "sourceFile": "src/widgets/seller-welcome/ui/SellerWelcome.tsx:54",
+                          "tag": "svg",
+                          "kind": "component",
+                          "rect": {
+                            "x": 49,
+                            "y": 49,
+                            "w": 24,
+                            "h": 24
+                          },
+                          "styles": {}
+                        }
+                      ]
+                    },
+                    {
+                      "id": "n3",
+                      "name": "Telegramda o'z do'koningizni oching",
+                      "component": "SellerWelcome",
+                      "componentPath": [
+                        "DataRoutes",
+                        "RenderErrorBoundary",
+                        "MarketList",
+                        "SellerWelcome"
+                      ],
+                      "sourceFile": "src/pages/market/market-list/ui/MarketList.tsx:296",
+                      "tag": "h2",
+                      "kind": "text",
+                      "text": "Telegramda o'z do'koningizni oching",
+                      "classes": "text-[17px] font-semibold text-text",
+                      "rect": {
+                        "x": 37,
+                        "y": 97,
+                        "w": 316,
+                        "h": 26
+                      },
+                      "styles": {
+                        "fontFamily": "Inter",
+                        "fontSize": "17px",
+                        "fontWeight": "600",
+                        "lineHeight": "26px",
+                        "color": "#132f61"
+                      }
+                    },
+                    {
+                      "id": "n4",
+                      "name": "Mahsulotlar, buyurtmalar va to'lovlar — bitt",
+                      "component": "SellerWelcome",
+                      "componentPath": [
+                        "DataRoutes",
+                        "RenderErrorBoundary",
+                        "MarketList",
+                        "SellerWelcome"
+                      ],
+                      "sourceFile": "src/pages/market/market-list/ui/MarketList.tsx:296",
+                      "tag": "p",
+                      "kind": "text",
+                      "text": "Mahsulotlar, buyurtmalar va to'lovlar — bitt",
+                      "classes": "mt-1 text-sm text-text-secondary",
+                      "rect": {
+                        "x": 37,
+                        "y": 127,
+                        "w": 316,
+                        "h": 40
+                      },
+                      "styles": {
+                        "fontFamily": "Inter",
+                        "fontSize": "14px",
+                        "fontWeight": "400",
+                        "lineHeight": "20px",
+                        "color": "#4e5f7e"
+                      }
+                    },
+                    {
+                      "id": "n5",
+                      "name": "Ochish: 300 ming so'm",
+                      "component": "SellerWelcome",
+                      "componentPath": [
+                        "DataRoutes",
+                        "RenderErrorBoundary",
+                        "MarketList",
+                        "SellerWelcome"
+                      ],
+                      "sourceFile": "src/pages/market/market-list/ui/MarketList.tsx:296",
+                      "tag": "span",
+                      "kind": "text",
+                      "text": "Ochish: 300 ming so'm",
+                      "classes": "rounded-full bg-bg-subtle px-3 py-1 text-xs font-semibold tabular-nums text-text",
+                      "rect": {
+                        "x": 37,
+                        "y": 179,
+                        "w": 158,
+                        "h": 24
+                      },
+                      "styles": {
+                        "fontFamily": "Inter",
+                        "fontSize": "12px",
+                        "fontWeight": "600",
+                        "lineHeight": "16px",
+                        "color": "#132f61",
+                        "background": "#f3ede4",
+                        "borderRadius": "33554400px",
+                        "padding": "4px 12px"
+                      }
+                    },
+                    {
+                      "id": "n6",
+                      "name": "Oyiga 150 ming so'm — savdo 5 mln so'mdan os",
+                      "component": "SellerWelcome",
+                      "componentPath": [
+                        "DataRoutes",
+                        "RenderErrorBoundary",
+                        "MarketList",
+                        "SellerWelcome"
+                      ],
+                      "sourceFile": "src/pages/market/market-list/ui/MarketList.tsx:296",
+                      "tag": "span",
+                      "kind": "text",
+                      "text": "Oyiga 150 ming so'm — savdo 5 mln so'mdan os",
+                      "classes": "rounded-full bg-bg-subtle px-3 py-1 text-xs font-semibold tabular-nums text-text",
+                      "rect": {
+                        "x": 37,
+                        "y": 209,
+                        "w": 316,
+                        "h": 40
+                      },
+                      "styles": {
+                        "fontFamily": "Inter",
+                        "fontSize": "12px",
+                        "fontWeight": "600",
+                        "lineHeight": "16px",
+                        "color": "#132f61",
+                        "background": "#f3ede4",
+                        "borderRadius": "33554400px",
+                        "padding": "4px 12px"
+                      }
+                    }
+                  ]
+                },
+                {
+                  "id": "n21",
+                  "name": "section",
+                  "component": "SellerWelcome",
+                  "componentPath": [
+                    "DataRoutes",
+                    "RenderErrorBoundary",
+                    "MarketList",
+                    "SellerWelcome"
+                  ],
+                  "sourceFile": "src/pages/market/market-list/ui/MarketList.tsx:296",
+                  "tag": "section",
+                  "kind": "section",
+                  "classes": "rd-reveal flex flex-col gap-3 rounded-2xl border border-border bg-surface",
+                  "rect": {
+                    "x": 16,
+                    "y": 286,
+                    "w": 358,
+                    "h": 268
+                  },
+                  "styles": {
+                    "background": "#ffffff",
+                    "borderRadius": "16px",
+                    "padding": "20px",
+                    "gap": "12px",
+                    "border": "1px solid #132f6117"
+                  },
+                  "children": [
+                    {
+                      "id": "n8",
+                      "name": "Qanday ishlaydi",
+                      "component": "SellerWelcome",
+                      "componentPath": [
+                        "DataRoutes",
+                        "RenderErrorBoundary",
+                        "MarketList",
+                        "SellerWelcome"
+                      ],
+                      "sourceFile": "src/pages/market/market-list/ui/MarketList.tsx:296",
+                      "tag": "p",
+                      "kind": "text",
+                      "text": "Qanday ishlaydi",
+                      "classes": "text-xs font-semibold uppercase tracking-wide text-text-secondary",
+                      "rect": {
+                        "x": 37,
+                        "y": 307,
+                        "w": 316,
+                        "h": 16
+                      },
+                      "styles": {
+                        "fontFamily": "Inter",
+                        "fontSize": "12px",
+                        "fontWeight": "600",
+                        "lineHeight": "16px",
+                        "color": "#4e5f7e"
+                      }
+                    },
+                    {
+                      "id": "n10",
+                      "name": "span",
+                      "component": "SellerWelcome",
+                      "componentPath": [
+                        "DataRoutes",
+                        "RenderErrorBoundary",
+                        "MarketList",
+                        "SellerWelcome"
+                      ],
+                      "sourceFile": "src/pages/market/market-list/ui/MarketList.tsx:296",
+                      "tag": "span",
+                      "kind": "section",
+                      "classes": "flex h-9 w-9 shrink-0 items-center justify-center rounded-full bg-accent-soft",
+                      "rect": {
+                        "x": 37,
+                        "y": 335,
+                        "w": 36,
+                        "h": 36
+                      },
+                      "styles": {
+                        "background": "#ee51281f",
+                        "borderRadius": "33554400px"
+                      },
+                      "children": [
+                        {
+                          "id": "n9",
+                          "name": "Store",
+                          "component": "Store",
+                          "componentPath": [
+                            "RenderErrorBoundary",
+                            "MarketList",
+                            "SellerWelcome",
+                            "Store"
+                          ],
+                          "sourceFile": "src/widgets/seller-welcome/ui/SellerWelcome.tsx:16",
+                          "tag": "svg",
+                          "kind": "component",
+                          "rect": {
+                            "x": 46,
+                            "y": 344,
+                            "w": 18,
+                            "h": 18
+                          },
+                          "styles": {}
+                        }
+                      ]
+                    },
+                    {
+                      "id": "n11",
+                      "name": "1.",
+                      "component": "SellerWelcome",
+                      "componentPath": [
+                        "DataRoutes",
+                        "RenderErrorBoundary",
+                        "MarketList",
+                        "SellerWelcome"
+                      ],
+                      "sourceFile": "src/pages/market/market-list/ui/MarketList.tsx:296",
+                      "tag": "span",
+                      "kind": "text",
+                      "text": "1.",
+                      "classes": "mr-1.5 text-text-secondary tabular-nums",
+                      "rect": {
+                        "x": 85,
+                        "y": 338,
+                        "w": 14,
+                        "h": 19
+                      },
+                      "styles": {
+                        "fontFamily": "Inter",
+                        "fontSize": "15px",
+                        "fontWeight": "600",
+                        "lineHeight": "23px",
+                        "color": "#4e5f7e"
+                      }
+                    },
+                    {
+                      "id": "n12",
+                      "name": "Nomi, aloqa va ochish to'lovi — bir necha da",
+                      "component": "SellerWelcome",
+                      "componentPath": [
+                        "DataRoutes",
+                        "RenderErrorBoundary",
+                        "MarketList",
+                        "SellerWelcome"
+                      ],
+                      "sourceFile": "src/pages/market/market-list/ui/MarketList.tsx:296",
+                      "tag": "span",
+                      "kind": "text",
+                      "text": "Nomi, aloqa va ochish to'lovi — bir necha da",
+                      "classes": "block text-sm text-text-secondary",
+                      "rect": {
+                        "x": 85,
+                        "y": 359,
+                        "w": 268,
+                        "h": 40
+                      },
+                      "styles": {
+                        "fontFamily": "Inter",
+                        "fontSize": "14px",
+                        "fontWeight": "400",
+                        "lineHeight": "20px",
+                        "color": "#4e5f7e"
+                      }
+                    },
+                    {
+                      "id": "n14",
+                      "name": "span",
+                      "component": "SellerWelcome",
+                      "componentPath": [
+                        "DataRoutes",
+                        "RenderErrorBoundary",
+                        "MarketList",
+                        "SellerWelcome"
+                      ],
+                      "sourceFile": "src/pages/market/market-list/ui/MarketList.tsx:296",
+                      "tag": "span",
+                      "kind": "section",
+                      "classes": "flex h-9 w-9 shrink-0 items-center justify-center rounded-full bg-accent-soft",
+                      "rect": {
+                        "x": 37,
+                        "y": 411,
+                        "w": 36,
+                        "h": 36
+                      },
+                      "styles": {
+                        "background": "#ee51281f",
+                        "borderRadius": "33554400px"
+                      },
+                      "children": [
+                        {
+                          "id": "n13",
+                          "name": "PackagePlus",
+                          "component": "PackagePlus",
+                          "componentPath": [
+                            "RenderErrorBoundary",
+                            "MarketList",
+                            "SellerWelcome",
+                            "PackagePlus"
+                          ],
+                          "sourceFile": "src/widgets/seller-welcome/ui/SellerWelcome.tsx:21",
+                          "tag": "svg",
+                          "kind": "component",
+                          "rect": {
+                            "x": 46,
+                            "y": 420,
+                            "w": 18,
+                            "h": 18
+                          },
+                          "styles": {}
+                        }
+                      ]
+                    },
+                    {
+                      "id": "n15",
+                      "name": "2.",
+                      "component": "SellerWelcome",
+                      "componentPath": [
+                        "DataRoutes",
+                        "RenderErrorBoundary",
+                        "MarketList",
+                        "SellerWelcome"
+                      ],
+                      "sourceFile": "src/pages/market/market-list/ui/MarketList.tsx:296",
+                      "tag": "span",
+                      "kind": "text",
+                      "text": "2.",
+                      "classes": "mr-1.5 text-text-secondary tabular-nums",
+                      "rect": {
+                        "x": 85,
+                        "y": 414,
+                        "w": 14,
+                        "h": 19
+                      },
+                      "styles": {
+                        "fontFamily": "Inter",
+                        "fontSize": "15px",
+                        "fontWeight": "600",
+                        "lineHeight": "23px",
+                        "color": "#4e5f7e"
+                      }
+                    },
+                    {
+                      "id": "n16",
+                      "name": "Onlayn kurs, elektron mahsulot yoki narsa-bu",
+                      "component": "SellerWelcome",
+                      "componentPath": [
+                        "DataRoutes",
+                        "RenderErrorBoundary",
+                        "MarketList",
+                        "SellerWelcome"
+                      ],
+                      "sourceFile": "src/pages/market/market-list/ui/MarketList.tsx:296",
+                      "tag": "span",
+                      "kind": "text",
+                      "text": "Onlayn kurs, elektron mahsulot yoki narsa-bu",
+                      "classes": "block text-sm text-text-secondary",
+                      "rect": {
+                        "x": 85,
+                        "y": 436,
+                        "w": 268,
+                        "h": 40
+                      },
+                      "styles": {
+                        "fontFamily": "Inter",
+                        "fontSize": "14px",
+                        "fontWeight": "400",
+                        "lineHeight": "20px",
+                        "color": "#4e5f7e"
+                      }
+                    },
+                    {
+                      "id": "n18",
+                      "name": "span",
+                      "component": "SellerWelcome",
+                      "componentPath": [
+                        "DataRoutes",
+                        "RenderErrorBoundary",
+                        "MarketList",
+                        "SellerWelcome"
+                      ],
+                      "sourceFile": "src/pages/market/market-list/ui/MarketList.tsx:296",
+                      "tag": "span",
+                      "kind": "section",
+                      "classes": "flex h-9 w-9 shrink-0 items-center justify-center rounded-full bg-accent-soft",
+                      "rect": {
+                        "x": 37,
+                        "y": 488,
+                        "w": 36,
+                        "h": 36
+                      },
+                      "styles": {
+                        "background": "#ee51281f",
+                        "borderRadius": "33554400px"
+                      },
+                      "children": [
+                        {
+                          "id": "n17",
+                          "name": "Megaphone",
+                          "component": "Megaphone",
+                          "componentPath": [
+                            "RenderErrorBoundary",
+                            "MarketList",
+                            "SellerWelcome",
+                            "Megaphone"
+                          ],
+                          "sourceFile": "src/widgets/seller-welcome/ui/SellerWelcome.tsx:26",
+                          "tag": "svg",
+                          "kind": "component",
+                          "rect": {
+                            "x": 46,
+                            "y": 497,
+                            "w": 18,
+                            "h": 18
+                          },
+                          "styles": {}
+                        }
+                      ]
+                    },
+                    {
+                      "id": "n19",
+                      "name": "3.",
+                      "component": "SellerWelcome",
+                      "componentPath": [
+                        "DataRoutes",
+                        "RenderErrorBoundary",
+                        "MarketList",
+                        "SellerWelcome"
+                      ],
+                      "sourceFile": "src/pages/market/market-list/ui/MarketList.tsx:296",
+                      "tag": "span",
+                      "kind": "text",
+                      "text": "3.",
+                      "classes": "mr-1.5 text-text-secondary tabular-nums",
+                      "rect": {
+                        "x": 85,
+                        "y": 491,
+                        "w": 14,
+                        "h": 19
+                      },
+                      "styles": {
+                        "fontFamily": "Inter",
+                        "fontSize": "15px",
+                        "fontWeight": "600",
+                        "lineHeight": "23px",
+                        "color": "#4e5f7e"
+                      }
+                    },
+                    {
+                      "id": "n20",
+                      "name": "Xaridor bir bosishda sotib oladi",
+                      "component": "SellerWelcome",
+                      "componentPath": [
+                        "DataRoutes",
+                        "RenderErrorBoundary",
+                        "MarketList",
+                        "SellerWelcome"
+                      ],
+                      "sourceFile": "src/pages/market/market-list/ui/MarketList.tsx:296",
+                      "tag": "span",
+                      "kind": "text",
+                      "text": "Xaridor bir bosishda sotib oladi",
+                      "classes": "block text-sm text-text-secondary",
+                      "rect": {
+                        "x": 85,
+                        "y": 512,
+                        "w": 204,
+                        "h": 20
+                      },
+                      "styles": {
+                        "fontFamily": "Inter",
+                        "fontSize": "14px",
+                        "fontWeight": "400",
+                        "lineHeight": "20px",
+                        "color": "#4e5f7e"
+                      }
+                    }
+                  ]
+                },
+                {
+                  "id": "n26",
+                  "name": "section",
+                  "component": "SellerWelcome",
+                  "componentPath": [
+                    "DataRoutes",
+                    "RenderErrorBoundary",
+                    "MarketList",
+                    "SellerWelcome"
+                  ],
+                  "sourceFile": "src/pages/market/market-list/ui/MarketList.tsx:296",
+                  "tag": "section",
+                  "kind": "section",
+                  "classes": "rd-reveal flex flex-col gap-3 rounded-2xl border border-border bg-surface",
+                  "rect": {
+                    "x": 16,
+                    "y": 569,
+                    "w": 358,
+                    "h": 161
+                  },
+                  "styles": {
+                    "background": "#ffffff",
+                    "borderRadius": "16px",
+                    "padding": "20px",
+                    "gap": "12px",
+                    "border": "1px solid #132f6117"
+                  },
+                  "children": [
+                    {
+                      "id": "n22",
+                      "name": "Savollaringiz bormi?",
+                      "component": "SellerWelcome",
+                      "componentPath": [
+                        "DataRoutes",
+                        "RenderErrorBoundary",
+                        "MarketList",
+                        "SellerWelcome"
+                      ],
+                      "sourceFile": "src/pages/market/market-list/ui/MarketList.tsx:296",
+                      "tag": "h2",
+                      "kind": "text",
+                      "text": "Savollaringiz bormi?",
+                      "classes": "text-[15px] font-semibold text-text",
+                      "rect": {
+                        "x": 37,
+                        "y": 590,
+                        "w": 316,
+                        "h": 23
+                      },
+                      "styles": {
+                        "fontFamily": "Inter",
+                        "fontSize": "15px",
+                        "fontWeight": "600",
+                        "lineHeight": "23px",
+                        "color": "#132f61"
+                      }
+                    },
+                    {
+                      "id": "n23",
+                      "name": "Do'kon ochishdan oldin bizga yozing — hammas",
+                      "component": "SellerWelcome",
+                      "componentPath": [
+                        "DataRoutes",
+                        "RenderErrorBoundary",
+                        "MarketList",
+                        "SellerWelcome"
+                      ],
+                      "sourceFile": "src/pages/market/market-list/ui/MarketList.tsx:296",
+                      "tag": "p",
+                      "kind": "text",
+                      "text": "Do'kon ochishdan oldin bizga yozing — hammas",
+                      "classes": "mt-0.5 text-sm text-text-secondary",
+                      "rect": {
+                        "x": 37,
+                        "y": 615,
+                        "w": 316,
+                        "h": 40
+                      },
+                      "styles": {
+                        "fontFamily": "Inter",
+                        "fontSize": "14px",
+                        "fontWeight": "400",
+                        "lineHeight": "20px",
+                        "color": "#4e5f7e"
+                      }
+                    },
+                    {
+                      "id": "n25",
+                      "name": "button",
+                      "component": "SellerWelcome",
+                      "componentPath": [
+                        "DataRoutes",
+                        "RenderErrorBoundary",
+                        "MarketList",
+                        "SellerWelcome"
+                      ],
+                      "sourceFile": "src/pages/market/market-list/ui/MarketList.tsx:296",
+                      "tag": "button",
+                      "kind": "button",
+                      "classes": "tgui-b5d680db78c4cc2e tgui-34eb6f8b96874d40 tgui-117e77cd385a9c8d tgui-91bda9a36246a33c tgui-1a16a49d89076ff4 tgui-55e8aa7f5cea2280 tgui-726846958fe7f4a0 transition-transform",
+                      "rect": {
+                        "x": 37,
+                        "y": 667,
+                        "w": 316,
+                        "h": 42
+                      },
+                      "styles": {
+                        "fontFamily": "Inter",
+                        "fontSize": "16px",
+                        "fontWeight": "400",
+                        "lineHeight": "24px",
+                        "color": "#ee5128",
+                        "borderRadius": "12px",
+                        "padding": "8px 14px",
+                        "gap": "8px"
+                      },
+                      "children": [
+                        {
+                          "id": "n24",
+                          "name": "MessageCircle",
+                          "component": "MessageCircle",
+                          "componentPath": [
+                            "RenderErrorBoundary",
+                            "MarketList",
+                            "SellerWelcome",
+                            "MessageCircle"
+                          ],
+                          "sourceFile": "src/widgets/seller-welcome/ui/SellerWelcome.tsx:133",
+                          "tag": "svg",
+                          "kind": "component",
+                          "rect": {
+                            "x": 83,
+                            "y": 679,
+                            "w": 18,
+                            "h": 18
+                          },
+                          "styles": {}
+                        }
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "id": "n29",
+                  "name": "div",
+                  "component": "SellerWelcome",
+                  "componentPath": [
+                    "DataRoutes",
+                    "RenderErrorBoundary",
+                    "MarketList",
+                    "SellerWelcome"
+                  ],
+                  "sourceFile": "src/pages/market/market-list/ui/MarketList.tsx:296",
+                  "tag": "div",
+                  "kind": "section",
+                  "classes": "tgui-7a5facec9dc28fae tgui-01790b7e59088ea5 border-t border-border bg-bg",
+                  "rect": {
+                    "x": 0,
+                    "y": 777,
+                    "w": 390,
+                    "h": 67
+                  },
+                  "styles": {
+                    "background": "#f8f4eee0",
+                    "border": "1px solid #132f6117"
+                  },
+                  "children": [
+                    {
+                      "id": "n28",
+                      "name": "button",
+                      "component": "SellerWelcome",
+                      "componentPath": [
+                        "DataRoutes",
+                        "RenderErrorBoundary",
+                        "MarketList",
+                        "SellerWelcome"
+                      ],
+                      "sourceFile": "src/pages/market/market-list/ui/MarketList.tsx:296",
+                      "tag": "button",
+                      "kind": "button",
+                      "classes": "tgui-b5d680db78c4cc2e tgui-34eb6f8b96874d40 tgui-117e77cd385a9c8d tgui-8a1ca9efa24f4809 tgui-1a16a49d89076ff4 tgui-55e8aa7f5cea2280 tgui-726846958fe7f4a0",
+                      "rect": {
+                        "x": 16,
+                        "y": 790,
+                        "w": 358,
+                        "h": 42
+                      },
+                      "styles": {
+                        "fontFamily": "Inter",
+                        "fontSize": "16px",
+                        "fontWeight": "400",
+                        "lineHeight": "24px",
+                        "color": "#ffffff",
+                        "background": "#ee5128",
+                        "borderRadius": "12px",
+                        "padding": "8px 14px",
+                        "gap": "8px"
+                      },
+                      "children": [
+                        {
+                          "id": "n27",
+                          "name": "Plus",
+                          "component": "Plus",
+                          "componentPath": [
+                            "RenderErrorBoundary",
+                            "MarketList",
+                            "SellerWelcome",
+                            "Plus"
+                          ],
+                          "sourceFile": "src/widgets/seller-welcome/ui/SellerWelcome.tsx:153",
+                          "tag": "svg",
+                          "kind": "component",
+                          "rect": {
+                            "x": 130,
+                            "y": 801,
+                            "w": 20,
+                            "h": 20
+                          },
+                          "styles": {}
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

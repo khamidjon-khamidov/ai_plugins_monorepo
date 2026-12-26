@@ -1,0 +1,998 @@
+{
+  "version": 1,
+  "screenId": "c-markets-home",
+  "width": 390,
+  "height": 876,
+  "capturedAt": "2026-12-24 19:11",
+  "nodeCount": 39,
+  "nodes": [
+    {
+      "id": "n9",
+      "name": "MarketBackdrop",
+      "component": "MarketBackdrop",
+      "componentPath": [
+        "MarketBackdrop"
+      ],
+      "sourceFile": "src/app/providers/index.tsx:33",
+      "tag": "div",
+      "kind": "component",
+      "classes": "rd-backdrop",
+      "rect": {
+        "x": 0,
+        "y": 0,
+        "w": 390,
+        "h": 876
+      },
+      "styles": {},
+      "children": [
+        {
+          "id": "n1",
+          "name": "BackdropPiece",
+          "component": "BackdropPiece",
+          "componentPath": [
+            "MarketBackdrop",
+            "BackdropPiece"
+          ],
+          "sourceFile": "src/shared/ui/market-backdrop/index.tsx:228",
+          "tag": "svg",
+          "kind": "component",
+          "rect": {
+            "x": 285,
+            "y": 61,
+            "w": 133,
+            "h": 133
+          },
+          "styles": {}
+        },
+        {
+          "id": "n2",
+          "name": "BackdropPiece",
+          "component": "BackdropPiece",
+          "componentPath": [
+            "MarketBackdrop",
+            "BackdropPiece"
+          ],
+          "sourceFile": "src/shared/ui/market-backdrop/index.tsx:228",
+          "tag": "svg",
+          "kind": "component",
+          "rect": {
+            "x": -35,
+            "y": 219,
+            "w": 125,
+            "h": 125
+          },
+          "styles": {}
+        },
+        {
+          "id": "n3",
+          "name": "BackdropPiece",
+          "component": "BackdropPiece",
+          "componentPath": [
+            "MarketBackdrop",
+            "BackdropPiece"
+          ],
+          "sourceFile": "src/shared/ui/market-backdrop/index.tsx:228",
+          "tag": "svg",
+          "kind": "component",
+          "rect": {
+            "x": 269,
+            "y": 324,
+            "w": 43,
+            "h": 43
+          },
+          "styles": {}
+        },
+        {
+          "id": "n4",
+          "name": "BackdropPiece",
+          "component": "BackdropPiece",
+          "componentPath": [
+            "MarketBackdrop",
+            "BackdropPiece"
+          ],
+          "sourceFile": "src/shared/ui/market-backdrop/index.tsx:228",
+          "tag": "svg",
+          "kind": "component",
+          "rect": {
+            "x": 133,
+            "y": 394,
+            "w": 59,
+            "h": 59
+          },
+          "styles": {}
+        },
+        {
+          "id": "n5",
+          "name": "BackdropPiece",
+          "component": "BackdropPiece",
+          "componentPath": [
+            "MarketBackdrop",
+            "BackdropPiece"
+          ],
+          "sourceFile": "src/shared/ui/market-backdrop/index.tsx:228",
+          "tag": "svg",
+          "kind": "component",
+          "rect": {
+            "x": 293,
+            "y": 473,
+            "w": 133,
+            "h": 133
+          },
+          "styles": {}
+        },
+        {
+          "id": "n6",
+          "name": "BackdropPiece",
+          "component": "BackdropPiece",
+          "componentPath": [
+            "MarketBackdrop",
+            "BackdropPiece"
+          ],
+          "sourceFile": "src/shared/ui/market-backdrop/index.tsx:228",
+          "tag": "svg",
+          "kind": "component",
+          "rect": {
+            "x": 74,
+            "y": 587,
+            "w": 47,
+            "h": 47
+          },
+          "styles": {}
+        },
+        {
+          "id": "n7",
+          "name": "BackdropPiece",
+          "component": "BackdropPiece",
+          "componentPath": [
+            "MarketBackdrop",
+            "BackdropPiece"
+          ],
+          "sourceFile": "src/shared/ui/market-backdrop/index.tsx:228",
+          "tag": "svg",
+          "kind": "component",
+          "rect": {
+            "x": -31,
+            "y": 657,
+            "w": 109,
+            "h": 109
+          },
+          "styles": {}
+        },
+        {
+          "id": "n8",
+          "name": "BackdropPiece",
+          "component": "BackdropPiece",
+          "componentPath": [
+            "MarketBackdrop",
+            "BackdropPiece"
+          ],
+          "sourceFile": "src/shared/ui/market-backdrop/index.tsx:228",
+          "tag": "svg",
+          "kind": "component",
+          "rect": {
+            "x": 269,
+            "y": 762,
+            "w": 66,
+            "h": 66
+          },
+          "styles": {}
+        }
+      ]
+    },
+    {
+      "id": "n39",
+      "name": "RenderErrorBoundary",
+      "component": "RenderErrorBoundary",
+      "componentPath": [
+        "RouterProvider2",
+        "DataRoutes2",
+        "RenderErrorBoundary"
+      ],
+      "sourceFile": "src/app/App.tsx:30",
+      "tag": "div",
+      "kind": "component",
+      "rect": {
+        "x": 0,
+        "y": 0,
+        "w": 390,
+        "h": 908
+      },
+      "styles": {},
+      "children": [
+        {
+          "id": "n38",
+          "name": "MarketsHome",
+          "component": "MarketsHome",
+          "componentPath": [
+            "RouterProvider2",
+            "DataRoutes2",
+            "RenderErrorBoundary",
+            "MarketsHome"
+          ],
+          "sourceFile": "src/app/routes/routes.tsx:79",
+          "tag": "div",
+          "kind": "component",
+          "classes": "markets-home",
+          "rect": {
+            "x": 0,
+            "y": 0,
+            "w": 390,
+            "h": 908
+          },
+          "styles": {
+            "padding": "16px"
+          },
+          "children": [
+            {
+              "id": "n11",
+              "name": "Do'konlar",
+              "component": "MarketsHome",
+              "componentPath": [
+                "RouterProvider2",
+                "DataRoutes2",
+                "RenderErrorBoundary",
+                "MarketsHome"
+              ],
+              "sourceFile": "src/app/routes/routes.tsx:79",
+              "tag": "h1",
+              "kind": "container",
+              "text": "Do'konlar",
+              "classes": "markets-home__heading rd-rise",
+              "rect": {
+                "x": 16,
+                "y": 16,
+                "w": 358,
+                "h": 34
+              },
+              "styles": {
+                "fontFamily": "Inter",
+                "fontSize": "27px",
+                "fontWeight": "600",
+                "lineHeight": "30px",
+                "color": "#132f61",
+                "gap": "8px"
+              },
+              "children": [
+                {
+                  "id": "n10",
+                  "name": "BrandBag",
+                  "component": "BrandBag",
+                  "componentPath": [
+                    "DataRoutes2",
+                    "RenderErrorBoundary",
+                    "MarketsHome",
+                    "BrandBag"
+                  ],
+                  "sourceFile": "src/pages/markets-home/ui/MarketsHome.tsx:237",
+                  "tag": "svg",
+                  "kind": "component",
+                  "rect": {
+                    "x": 16,
+                    "y": 16,
+                    "w": 34,
+                    "h": 34
+                  },
+                  "styles": {}
+                }
+              ]
+            },
+            {
+              "id": "n12",
+              "name": "Barcha do'konlar ko'rsatilgan, test uchun oc",
+              "component": "MarketsHome",
+              "componentPath": [
+                "RouterProvider2",
+                "DataRoutes2",
+                "RenderErrorBoundary",
+                "MarketsHome"
+              ],
+              "sourceFile": "src/app/routes/routes.tsx:79",
+              "tag": "p",
+              "kind": "text",
+              "text": "Barcha do'konlar ko'rsatilgan, test uchun oc",
+              "classes": "markets-home__full_list_hint",
+              "rect": {
+                "x": 16,
+                "y": 58,
+                "w": 358,
+                "h": 14
+              },
+              "styles": {
+                "fontFamily": "Inter",
+                "fontSize": "11px",
+                "fontWeight": "600",
+                "lineHeight": "14px",
+                "color": "#132f61b8"
+              }
+            },
+            {
+              "id": "n28",
+              "name": "section",
+              "component": "MarketsHome",
+              "componentPath": [
+                "RouterProvider2",
+                "DataRoutes2",
+                "RenderErrorBoundary",
+                "MarketsHome"
+              ],
+              "sourceFile": "src/app/routes/routes.tsx:79",
+              "tag": "section",
+              "kind": "section",
+              "classes": "markets-home__section",
+              "rect": {
+                "x": 16,
+                "y": 88,
+                "w": 358,
+                "h": 230
+              },
+              "styles": {},
+              "children": [
+                {
+                  "id": "n13",
+                  "name": "Siz kirgan do'konlar",
+                  "component": "MarketsHome",
+                  "componentPath": [
+                    "RouterProvider2",
+                    "DataRoutes2",
+                    "RenderErrorBoundary",
+                    "MarketsHome"
+                  ],
+                  "sourceFile": "src/app/routes/routes.tsx:79",
+                  "tag": "h2",
+                  "kind": "text",
+                  "text": "Siz kirgan do'konlar",
+                  "classes": "markets-home__section_title",
+                  "rect": {
+                    "x": 16,
+                    "y": 88,
+                    "w": 358,
+                    "h": 16
+                  },
+                  "styles": {
+                    "fontFamily": "Inter",
+                    "fontSize": "16px",
+                    "fontWeight": "600",
+                    "lineHeight": "16px",
+                    "color": "#132f61"
+                  }
+                },
+                {
+                  "id": "n20",
+                  "name": "button",
+                  "component": "MarketsHome",
+                  "componentPath": [
+                    "RouterProvider2",
+                    "DataRoutes2",
+                    "RenderErrorBoundary",
+                    "MarketsHome"
+                  ],
+                  "sourceFile": "src/app/routes/routes.tsx:79",
+                  "tag": "button",
+                  "kind": "button",
+                  "classes": "markets-home__card rd-card rd-press-lg",
+                  "rect": {
+                    "x": 16,
+                    "y": 117,
+                    "w": 358,
+                    "h": 96
+                  },
+                  "styles": {
+                    "fontFamily": "Inter",
+                    "fontSize": "16px",
+                    "fontWeight": "400",
+                    "lineHeight": "16px",
+                    "color": "#132f61",
+                    "background": "#ffffff66",
+                    "borderRadius": "24px",
+                    "padding": "9px",
+                    "gap": "12px",
+                    "border": "1px solid #ffffffd9"
+                  },
+                  "children": [
+                    {
+                      "id": "n15",
+                      "name": "SmartImage",
+                      "component": "SmartImage",
+                      "componentPath": [
+                        "DataRoutes2",
+                        "RenderErrorBoundary",
+                        "MarketsHome",
+                        "SmartImage"
+                      ],
+                      "sourceFile": "src/pages/markets-home/ui/MarketsHome.tsx:184",
+                      "tag": "div",
+                      "kind": "component",
+                      "classes": "rd-image markets-home__card_image",
+                      "rect": {
+                        "x": 26,
+                        "y": 133,
+                        "w": 64,
+                        "h": 64
+                      },
+                      "styles": {
+                        "borderRadius": "16px"
+                      },
+                      "children": [
+                        {
+                          "id": "n14",
+                          "name": "img",
+                          "component": "SmartImage",
+                          "componentPath": [
+                            "DataRoutes2",
+                            "RenderErrorBoundary",
+                            "MarketsHome",
+                            "SmartImage"
+                          ],
+                          "sourceFile": "src/pages/markets-home/ui/MarketsHome.tsx:184",
+                          "tag": "img",
+                          "kind": "image",
+                          "rect": {
+                            "x": 26,
+                            "y": 133,
+                            "w": 64,
+                            "h": 64
+                          },
+                          "styles": {}
+                        }
+                      ]
+                    },
+                    {
+                      "id": "n16",
+                      "name": "Ziyo Akademiyasi",
+                      "component": "MarketsHome",
+                      "componentPath": [
+                        "RouterProvider2",
+                        "DataRoutes2",
+                        "RenderErrorBoundary",
+                        "MarketsHome"
+                      ],
+                      "sourceFile": "src/app/routes/routes.tsx:79",
+                      "tag": "p",
+                      "kind": "text",
+                      "text": "Ziyo Akademiyasi",
+                      "classes": "markets-home__card_title",
+                      "rect": {
+                        "x": 102,
+                        "y": 127,
+                        "w": 232,
+                        "h": 15
+                      },
+                      "styles": {
+                        "fontFamily": "Inter",
+                        "fontSize": "15px",
+                        "fontWeight": "600",
+                        "lineHeight": "15px",
+                        "color": "#132f61"
+                      }
+                    },
+                    {
+                      "id": "n17",
+                      "name": "Bolalar tarbiyasi, o'qish odatlari va ota-on",
+                      "component": "MarketsHome",
+                      "componentPath": [
+                        "RouterProvider2",
+                        "DataRoutes2",
+                        "RenderErrorBoundary",
+                        "MarketsHome"
+                      ],
+                      "sourceFile": "src/app/routes/routes.tsx:79",
+                      "tag": "p",
+                      "kind": "text",
+                      "text": "Bolalar tarbiyasi, o'qish odatlari va ota-on",
+                      "classes": "markets-home__card_desc",
+                      "rect": {
+                        "x": 102,
+                        "y": 145,
+                        "w": 232,
+                        "h": 34
+                      },
+                      "styles": {
+                        "fontFamily": "Inter",
+                        "fontSize": "13px",
+                        "fontWeight": "400",
+                        "lineHeight": "17px",
+                        "color": "#132f61b8"
+                      }
+                    },
+                    {
+                      "id": "n18",
+                      "name": "Hammaga ko'rinadi",
+                      "component": "MarketsHome",
+                      "componentPath": [
+                        "RouterProvider2",
+                        "DataRoutes2",
+                        "RenderErrorBoundary",
+                        "MarketsHome"
+                      ],
+                      "sourceFile": "src/app/routes/routes.tsx:79",
+                      "tag": "span",
+                      "kind": "text",
+                      "text": "Hammaga ko'rinadi",
+                      "classes": "markets-home__card_tag markets-home__card_tag--public",
+                      "rect": {
+                        "x": 102,
+                        "y": 185,
+                        "w": 105,
+                        "h": 18
+                      },
+                      "styles": {
+                        "fontFamily": "Inter",
+                        "fontSize": "10px",
+                        "fontWeight": "600",
+                        "lineHeight": "14px",
+                        "color": "#15803d",
+                        "background": "#e9f7ee",
+                        "borderRadius": "999px",
+                        "padding": "2px 6px"
+                      }
+                    },
+                    {
+                      "id": "n19",
+                      "name": "Line",
+                      "component": "Line",
+                      "componentPath": [
+                        "RenderErrorBoundary",
+                        "MarketsHome",
+                        "ChevronIcon",
+                        "Line"
+                      ],
+                      "sourceFile": "src/shared/ui/icons/index.tsx:83",
+                      "tag": "svg",
+                      "kind": "component",
+                      "rect": {
+                        "x": 346,
+                        "y": 156,
+                        "w": 18,
+                        "h": 18
+                      },
+                      "styles": {}
+                    }
+                  ]
+                },
+                {
+                  "id": "n27",
+                  "name": "button",
+                  "component": "MarketsHome",
+                  "componentPath": [
+                    "RouterProvider2",
+                    "DataRoutes2",
+                    "RenderErrorBoundary",
+                    "MarketsHome"
+                  ],
+                  "sourceFile": "src/app/routes/routes.tsx:79",
+                  "tag": "button",
+                  "kind": "button",
+                  "classes": "markets-home__card rd-card rd-press-lg",
+                  "rect": {
+                    "x": 16,
+                    "y": 223,
+                    "w": 358,
+                    "h": 96
+                  },
+                  "styles": {
+                    "fontFamily": "Inter",
+                    "fontSize": "16px",
+                    "fontWeight": "400",
+                    "lineHeight": "16px",
+                    "color": "#132f61",
+                    "background": "#ffffff66",
+                    "borderRadius": "24px",
+                    "padding": "9px",
+                    "gap": "12px",
+                    "border": "1px solid #ffffffd9"
+                  },
+                  "children": [
+                    {
+                      "id": "n22",
+                      "name": "SmartImage",
+                      "component": "SmartImage",
+                      "componentPath": [
+                        "DataRoutes2",
+                        "RenderErrorBoundary",
+                        "MarketsHome",
+                        "SmartImage"
+                      ],
+                      "sourceFile": "src/pages/markets-home/ui/MarketsHome.tsx:184",
+                      "tag": "div",
+                      "kind": "component",
+                      "classes": "rd-image markets-home__card_image",
+                      "rect": {
+                        "x": 26,
+                        "y": 239,
+                        "w": 64,
+                        "h": 64
+                      },
+                      "styles": {
+                        "borderRadius": "16px"
+                      },
+                      "children": [
+                        {
+                          "id": "n21",
+                          "name": "img",
+                          "component": "SmartImage",
+                          "componentPath": [
+                            "DataRoutes2",
+                            "RenderErrorBoundary",
+                            "MarketsHome",
+                            "SmartImage"
+                          ],
+                          "sourceFile": "src/pages/markets-home/ui/MarketsHome.tsx:184",
+                          "tag": "img",
+                          "kind": "image",
+                          "rect": {
+                            "x": 26,
+                            "y": 239,
+                            "w": 64,
+                            "h": 64
+                          },
+                          "styles": {}
+                        }
+                      ]
+                    },
+                    {
+                      "id": "n23",
+                      "name": "Huzur Kitoblari",
+                      "component": "MarketsHome",
+                      "componentPath": [
+                        "RouterProvider2",
+                        "DataRoutes2",
+                        "RenderErrorBoundary",
+                        "MarketsHome"
+                      ],
+                      "sourceFile": "src/app/routes/routes.tsx:79",
+                      "tag": "p",
+                      "kind": "text",
+                      "text": "Huzur Kitoblari",
+                      "classes": "markets-home__card_title",
+                      "rect": {
+                        "x": 102,
+                        "y": 233,
+                        "w": 232,
+                        "h": 15
+                      },
+                      "styles": {
+                        "fontFamily": "Inter",
+                        "fontSize": "15px",
+                        "fontWeight": "600",
+                        "lineHeight": "15px",
+                        "color": "#132f61"
+                      }
+                    },
+                    {
+                      "id": "n24",
+                      "name": "Oila, ruhiyat va shaxsiy rivojlanish uchun s",
+                      "component": "MarketsHome",
+                      "componentPath": [
+                        "RouterProvider2",
+                        "DataRoutes2",
+                        "RenderErrorBoundary",
+                        "MarketsHome"
+                      ],
+                      "sourceFile": "src/app/routes/routes.tsx:79",
+                      "tag": "p",
+                      "kind": "text",
+                      "text": "Oila, ruhiyat va shaxsiy rivojlanish uchun s",
+                      "classes": "markets-home__card_desc",
+                      "rect": {
+                        "x": 102,
+                        "y": 251,
+                        "w": 232,
+                        "h": 34
+                      },
+                      "styles": {
+                        "fontFamily": "Inter",
+                        "fontSize": "13px",
+                        "fontWeight": "400",
+                        "lineHeight": "17px",
+                        "color": "#132f61b8"
+                      }
+                    },
+                    {
+                      "id": "n25",
+                      "name": "Hammaga ko'rinadi",
+                      "component": "MarketsHome",
+                      "componentPath": [
+                        "RouterProvider2",
+                        "DataRoutes2",
+                        "RenderErrorBoundary",
+                        "MarketsHome"
+                      ],
+                      "sourceFile": "src/app/routes/routes.tsx:79",
+                      "tag": "span",
+                      "kind": "text",
+                      "text": "Hammaga ko'rinadi",
+                      "classes": "markets-home__card_tag markets-home__card_tag--public",
+                      "rect": {
+                        "x": 102,
+                        "y": 291,
+                        "w": 105,
+                        "h": 18
+                      },
+                      "styles": {
+                        "fontFamily": "Inter",
+                        "fontSize": "10px",
+                        "fontWeight": "600",
+                        "lineHeight": "14px",
+                        "color": "#15803d",
+                        "background": "#e9f7ee",
+                        "borderRadius": "999px",
+                        "padding": "2px 6px"
+                      }
+                    },
+                    {
+                      "id": "n26",
+                      "name": "Line",
+                      "component": "Line",
+                      "componentPath": [
+                        "RenderErrorBoundary",
+                        "MarketsHome",
+                        "ChevronIcon",
+                        "Line"
+                      ],
+                      "sourceFile": "src/shared/ui/icons/index.tsx:83",
+                      "tag": "svg",
+                      "kind": "component",
+                      "rect": {
+                        "x": 346,
+                        "y": 262,
+                        "w": 18,
+                        "h": 18
+                      },
+                      "styles": {}
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "n37",
+              "name": "section",
+              "component": "MarketsHome",
+              "componentPath": [
+                "RouterProvider2",
+                "DataRoutes2",
+                "RenderErrorBoundary",
+                "MarketsHome"
+              ],
+              "sourceFile": "src/app/routes/routes.tsx:79",
+              "tag": "section",
+              "kind": "section",
+              "classes": "markets-home__section",
+              "rect": {
+                "x": 16,
+                "y": 343,
+                "w": 358,
+                "h": 124
+              },
+              "styles": {},
+              "children": [
+                {
+                  "id": "n29",
+                  "name": "Barcha do'konlar",
+                  "component": "MarketsHome",
+                  "componentPath": [
+                    "RouterProvider2",
+                    "DataRoutes2",
+                    "RenderErrorBoundary",
+                    "MarketsHome"
+                  ],
+                  "sourceFile": "src/app/routes/routes.tsx:79",
+                  "tag": "h2",
+                  "kind": "text",
+                  "text": "Barcha do'konlar",
+                  "classes": "markets-home__section_title",
+                  "rect": {
+                    "x": 16,
+                    "y": 343,
+                    "w": 358,
+                    "h": 16
+                  },
+                  "styles": {
+                    "fontFamily": "Inter",
+                    "fontSize": "16px",
+                    "fontWeight": "600",
+                    "lineHeight": "16px",
+                    "color": "#132f61"
+                  }
+                },
+                {
+                  "id": "n36",
+                  "name": "button",
+                  "component": "MarketsHome",
+                  "componentPath": [
+                    "RouterProvider2",
+                    "DataRoutes2",
+                    "RenderErrorBoundary",
+                    "MarketsHome"
+                  ],
+                  "sourceFile": "src/app/routes/routes.tsx:79",
+                  "tag": "button",
+                  "kind": "button",
+                  "classes": "markets-home__card rd-card rd-press-lg",
+                  "rect": {
+                    "x": 16,
+                    "y": 371,
+                    "w": 358,
+                    "h": 96
+                  },
+                  "styles": {
+                    "fontFamily": "Inter",
+                    "fontSize": "16px",
+                    "fontWeight": "400",
+                    "lineHeight": "16px",
+                    "color": "#132f61",
+                    "background": "#ffffff66",
+                    "borderRadius": "24px",
+                    "padding": "9px",
+                    "gap": "12px",
+                    "border": "1px solid #ffffffd9"
+                  },
+                  "children": [
+                    {
+                      "id": "n31",
+                      "name": "SmartImage",
+                      "component": "SmartImage",
+                      "componentPath": [
+                        "DataRoutes2",
+                        "RenderErrorBoundary",
+                        "MarketsHome",
+                        "SmartImage"
+                      ],
+                      "sourceFile": "src/pages/markets-home/ui/MarketsHome.tsx:184",
+                      "tag": "div",
+                      "kind": "component",
+                      "classes": "rd-image markets-home__card_image",
+                      "rect": {
+                        "x": 26,
+                        "y": 387,
+                        "w": 64,
+                        "h": 64
+                      },
+                      "styles": {
+                        "borderRadius": "16px"
+                      },
+                      "children": [
+                        {
+                          "id": "n30",
+                          "name": "img",
+                          "component": "SmartImage",
+                          "componentPath": [
+                            "DataRoutes2",
+                            "RenderErrorBoundary",
+                            "MarketsHome",
+                            "SmartImage"
+                          ],
+                          "sourceFile": "src/pages/markets-home/ui/MarketsHome.tsx:184",
+                          "tag": "img",
+                          "kind": "image",
+                          "rect": {
+                            "x": 26,
+                            "y": 387,
+                            "w": 64,
+                            "h": 64
+                          },
+                          "styles": {}
+                        }
+                      ]
+                    },
+                    {
+                      "id": "n32",
+                      "name": "Bolalar Dunyosi",
+                      "component": "MarketsHome",
+                      "componentPath": [
+                        "RouterProvider2",
+                        "DataRoutes2",
+                        "RenderErrorBoundary",
+                        "MarketsHome"
+                      ],
+                      "sourceFile": "src/app/routes/routes.tsx:79",
+                      "tag": "p",
+                      "kind": "text",
+                      "text": "Bolalar Dunyosi",
+                      "classes": "markets-home__card_title",
+                      "rect": {
+                        "x": 102,
+                        "y": 381,
+                        "w": 232,
+                        "h": 15
+                      },
+                      "styles": {
+                        "fontFamily": "Inter",
+                        "fontSize": "15px",
+                        "fontWeight": "600",
+                        "lineHeight": "15px",
+                        "color": "#132f61"
+                      }
+                    },
+                    {
+                      "id": "n33",
+                      "name": "0-10 yoshli bolalar uchun Montessori o'yinch",
+                      "component": "MarketsHome",
+                      "componentPath": [
+                        "RouterProvider2",
+                        "DataRoutes2",
+                        "RenderErrorBoundary",
+                        "MarketsHome"
+                      ],
+                      "sourceFile": "src/app/routes/routes.tsx:79",
+                      "tag": "p",
+                      "kind": "text",
+                      "text": "0-10 yoshli bolalar uchun Montessori o'yinch",
+                      "classes": "markets-home__card_desc",
+                      "rect": {
+                        "x": 102,
+                        "y": 399,
+                        "w": 232,
+                        "h": 34
+                      },
+                      "styles": {
+                        "fontFamily": "Inter",
+                        "fontSize": "13px",
+                        "fontWeight": "400",
+                        "lineHeight": "17px",
+                        "color": "#132f61b8"
+                      }
+                    },
+                    {
+                      "id": "n34",
+                      "name": "Hammaga ko'rinadi",
+                      "component": "MarketsHome",
+                      "componentPath": [
+                        "RouterProvider2",
+                        "DataRoutes2",
+                        "RenderErrorBoundary",
+                        "MarketsHome"
+                      ],
+                      "sourceFile": "src/app/routes/routes.tsx:79",
+                      "tag": "span",
+                      "kind": "text",
+                      "text": "Hammaga ko'rinadi",
+                      "classes": "markets-home__card_tag markets-home__card_tag--public",
+                      "rect": {
+                        "x": 102,
+                        "y": 439,
+                        "w": 105,
+                        "h": 18
+                      },
+                      "styles": {
+                        "fontFamily": "Inter",
+                        "fontSize": "10px",
+                        "fontWeight": "600",
+                        "lineHeight": "14px",
+                        "color": "#15803d",
+                        "background": "#e9f7ee",
+                        "borderRadius": "999px",
+                        "padding": "2px 6px"
+                      }
+                    },
+                    {
+                      "id": "n35",
+                      "name": "Line",
+                      "component": "Line",
+                      "componentPath": [
+                        "RenderErrorBoundary",
+                        "MarketsHome",
+                        "ChevronIcon",
+                        "Line"
+                      ],
+                      "sourceFile": "src/shared/ui/icons/index.tsx:83",
+                      "tag": "svg",
+                      "kind": "component",
+                      "rect": {
+                        "x": 346,
+                        "y": 410,
+                        "w": 18,
+                        "h": 18
+                      },
+                      "styles": {}
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

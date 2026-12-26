@@ -1,0 +1,1373 @@
+{
+  "version": 1,
+  "screenId": "a-settings-profile",
+  "width": 390,
+  "height": 1013,
+  "capturedAt": "2026-12-24 20:13",
+  "nodeCount": 51,
+  "nodes": [
+    {
+      "id": "n51",
+      "name": "RenderErrorBoundary",
+      "component": "RenderErrorBoundary",
+      "componentPath": [
+        "DataRoutes",
+        "RenderErrorBoundary"
+      ],
+      "sourceFile": "src/app/App.tsx:8",
+      "tag": "div",
+      "kind": "component",
+      "classes": "min-h-screen",
+      "rect": {
+        "x": 0,
+        "y": 0,
+        "w": 390,
+        "h": 1013
+      },
+      "styles": {},
+      "children": [
+        {
+          "id": "n47",
+          "name": "MarketProfile",
+          "component": "MarketProfile",
+          "componentPath": [
+            "DataRoutes",
+            "RenderErrorBoundary",
+            "MarketProfile"
+          ],
+          "sourceFile": "src/shared/layouts/base-layout/BaseLayout.tsx:65",
+          "tag": "div",
+          "kind": "component",
+          "classes": "rd-container-x flex flex-col gap-3.5",
+          "rect": {
+            "x": 0,
+            "y": 0,
+            "w": 390,
+            "h": 1013
+          },
+          "styles": {
+            "padding": "16px 16px 96px 16px",
+            "gap": "14px"
+          },
+          "children": [
+            {
+              "id": "n3",
+              "name": "ScreenTitle",
+              "component": "ScreenTitle",
+              "componentPath": [
+                "DataRoutes",
+                "RenderErrorBoundary",
+                "MarketProfile",
+                "ScreenTitle"
+              ],
+              "sourceFile": "src/pages/market/market-settings/ui/MarketProfile.tsx:152",
+              "tag": "header",
+              "kind": "component",
+              "classes": "rd-rise flex items-end justify-between gap-3 pb-1",
+              "rect": {
+                "x": 16,
+                "y": 16,
+                "w": 358,
+                "h": 59
+              },
+              "styles": {
+                "padding": "0px 0px 4px 0px",
+                "gap": "12px"
+              },
+              "children": [
+                {
+                  "id": "n1",
+                  "name": "Do'kon profili",
+                  "component": "ScreenTitle",
+                  "componentPath": [
+                    "DataRoutes",
+                    "RenderErrorBoundary",
+                    "MarketProfile",
+                    "ScreenTitle"
+                  ],
+                  "sourceFile": "src/pages/market/market-settings/ui/MarketProfile.tsx:152",
+                  "tag": "h1",
+                  "kind": "text",
+                  "text": "Do'kon profili",
+                  "classes": "text-[1.625rem] font-semibold leading-tight tracking-[-0.025em] text-text",
+                  "rect": {
+                    "x": 16,
+                    "y": 16,
+                    "w": 233,
+                    "h": 33
+                  },
+                  "styles": {
+                    "fontFamily": "Inter",
+                    "fontSize": "26px",
+                    "fontWeight": "600",
+                    "lineHeight": "33px",
+                    "color": "#132f61"
+                  }
+                },
+                {
+                  "id": "n2",
+                  "name": "Xaridorlar do'kon sahifasida ko'radi",
+                  "component": "ScreenTitle",
+                  "componentPath": [
+                    "DataRoutes",
+                    "RenderErrorBoundary",
+                    "MarketProfile",
+                    "ScreenTitle"
+                  ],
+                  "sourceFile": "src/pages/market/market-settings/ui/MarketProfile.tsx:152",
+                  "tag": "p",
+                  "kind": "text",
+                  "text": "Xaridorlar do'kon sahifasida ko'radi",
+                  "classes": "mt-0.5 text-sm text-text-secondary",
+                  "rect": {
+                    "x": 16,
+                    "y": 51,
+                    "w": 233,
+                    "h": 20
+                  },
+                  "styles": {
+                    "fontFamily": "Inter",
+                    "fontSize": "14px",
+                    "fontWeight": "400",
+                    "lineHeight": "20px",
+                    "color": "#4e5f7e"
+                  }
+                }
+              ]
+            },
+            {
+              "id": "n7",
+              "name": "section",
+              "component": "MarketProfile",
+              "componentPath": [
+                "DataRoutes",
+                "RenderErrorBoundary",
+                "MarketProfile"
+              ],
+              "sourceFile": "src/shared/layouts/base-layout/BaseLayout.tsx:65",
+              "tag": "section",
+              "kind": "section",
+              "classes": "rd-card overflow-hidden p-3",
+              "rect": {
+                "x": 16,
+                "y": 89,
+                "w": 358,
+                "h": 195
+              },
+              "styles": {
+                "background": "#ffffff",
+                "borderRadius": "20px",
+                "padding": "12px",
+                "border": "1px solid #132f6117"
+              },
+              "children": [
+                {
+                  "id": "n5",
+                  "name": "Button · Muqovani almashtirish",
+                  "component": "MarketProfile",
+                  "componentPath": [
+                    "DataRoutes",
+                    "RenderErrorBoundary",
+                    "MarketProfile"
+                  ],
+                  "sourceFile": "src/shared/layouts/base-layout/BaseLayout.tsx:65",
+                  "tag": "button",
+                  "kind": "button",
+                  "text": "Muqovani almashtirish",
+                  "classes": "rd-press absolute bottom-2.5 right-2.5 inline-flex h-8 items-center gap-1.5",
+                  "rect": {
+                    "x": 175,
+                    "y": 203,
+                    "w": 175,
+                    "h": 32
+                  },
+                  "styles": {
+                    "fontFamily": "Inter",
+                    "fontSize": "12px",
+                    "fontWeight": "600",
+                    "lineHeight": "16px",
+                    "color": "#ffffff",
+                    "borderRadius": "33554400px",
+                    "padding": "0px 12px",
+                    "gap": "6px"
+                  },
+                  "children": [
+                    {
+                      "id": "n4",
+                      "name": "Camera",
+                      "component": "Camera",
+                      "componentPath": [
+                        "DataRoutes",
+                        "RenderErrorBoundary",
+                        "MarketProfile",
+                        "Camera"
+                      ],
+                      "sourceFile": "src/pages/market/market-settings/ui/MarketProfile.tsx:171",
+                      "tag": "svg",
+                      "kind": "component",
+                      "rect": {
+                        "x": 187,
+                        "y": 212,
+                        "w": 14,
+                        "h": 14
+                      },
+                      "styles": {}
+                    }
+                  ]
+                },
+                {
+                  "id": "n6",
+                  "name": "Tavsiya: 16:9 gorizontal rasm · 2 MB gacha",
+                  "component": "MarketProfile",
+                  "componentPath": [
+                    "DataRoutes",
+                    "RenderErrorBoundary",
+                    "MarketProfile"
+                  ],
+                  "sourceFile": "src/shared/layouts/base-layout/BaseLayout.tsx:65",
+                  "tag": "p",
+                  "kind": "text",
+                  "text": "Tavsiya: 16:9 gorizontal rasm · 2 MB gacha",
+                  "classes": "mt-2 px-0.5 text-[11.5px] text-text-tertiary",
+                  "rect": {
+                    "x": 29,
+                    "y": 254,
+                    "w": 332,
+                    "h": 17
+                  },
+                  "styles": {
+                    "fontFamily": "Inter",
+                    "fontSize": "12px",
+                    "fontWeight": "400",
+                    "lineHeight": "17px",
+                    "color": "#64748b",
+                    "padding": "0px 2px"
+                  }
+                }
+              ]
+            },
+            {
+              "id": "n35",
+              "name": "SettingsSection",
+              "component": "SettingsSection",
+              "componentPath": [
+                "DataRoutes",
+                "RenderErrorBoundary",
+                "MarketProfile",
+                "SettingsSection"
+              ],
+              "sourceFile": "src/pages/market/market-settings/ui/MarketProfile.tsx:187",
+              "tag": "section",
+              "kind": "component",
+              "classes": "rd-reveal flex flex-col gap-2",
+              "rect": {
+                "x": 16,
+                "y": 298,
+                "w": 358,
+                "h": 384
+              },
+              "styles": {
+                "gap": "8px"
+              },
+              "children": [
+                {
+                  "id": "n8",
+                  "name": "Asosiy",
+                  "component": "SettingsSection",
+                  "componentPath": [
+                    "DataRoutes",
+                    "RenderErrorBoundary",
+                    "MarketProfile",
+                    "SettingsSection"
+                  ],
+                  "sourceFile": "src/pages/market/market-settings/ui/MarketProfile.tsx:187",
+                  "tag": "span",
+                  "kind": "text",
+                  "text": "Asosiy",
+                  "classes": "tgui-c3e2e598bd70eee6 tgui-080a44e6ac3f4d27 tgui-809f1f8a3f64154d tgui-c602097b30e4ede9 tgui-2916d621b0ea5857 text-text-secondary px-1 block",
+                  "rect": {
+                    "x": 16,
+                    "y": 298,
+                    "w": 358,
+                    "h": 16
+                  },
+                  "styles": {
+                    "fontFamily": "system-ui",
+                    "fontSize": "13px",
+                    "fontWeight": "600",
+                    "lineHeight": "16px",
+                    "color": "#4e5f7e",
+                    "padding": "0px 4px"
+                  }
+                },
+                {
+                  "id": "n34",
+                  "name": "div",
+                  "component": "SettingsSection",
+                  "componentPath": [
+                    "DataRoutes",
+                    "RenderErrorBoundary",
+                    "MarketProfile",
+                    "SettingsSection"
+                  ],
+                  "sourceFile": "src/pages/market/market-settings/ui/MarketProfile.tsx:187",
+                  "tag": "div",
+                  "kind": "section",
+                  "classes": "flex flex-col gap-4 rounded-2xl border border-border bg-surface p-4",
+                  "rect": {
+                    "x": 16,
+                    "y": 322,
+                    "w": 358,
+                    "h": 360
+                  },
+                  "styles": {
+                    "background": "#ffffff",
+                    "borderRadius": "16px",
+                    "padding": "16px",
+                    "gap": "16px",
+                    "border": "1px solid #132f6117"
+                  },
+                  "children": [
+                    {
+                      "id": "n12",
+                      "name": "SettingsField",
+                      "component": "SettingsField",
+                      "componentPath": [
+                        "RenderErrorBoundary",
+                        "MarketProfile",
+                        "SettingsSection",
+                        "SettingsField"
+                      ],
+                      "sourceFile": "src/pages/market/market-settings/ui/MarketProfile.tsx:191",
+                      "tag": "div",
+                      "kind": "component",
+                      "classes": "flex flex-col gap-1.5",
+                      "rect": {
+                        "x": 33,
+                        "y": 339,
+                        "w": 324,
+                        "h": 74
+                      },
+                      "styles": {
+                        "gap": "6px"
+                      },
+                      "children": [
+                        {
+                          "id": "n9",
+                          "name": "Do'kon nomi",
+                          "component": "SettingsField",
+                          "componentPath": [
+                            "RenderErrorBoundary",
+                            "MarketProfile",
+                            "SettingsSection",
+                            "SettingsField"
+                          ],
+                          "sourceFile": "src/pages/market/market-settings/ui/MarketProfile.tsx:191",
+                          "tag": "span",
+                          "kind": "text",
+                          "text": "Do'kon nomi",
+                          "classes": "text-sm font-medium text-text",
+                          "rect": {
+                            "x": 33,
+                            "y": 339,
+                            "w": 84,
+                            "h": 20
+                          },
+                          "styles": {
+                            "fontFamily": "Inter",
+                            "fontSize": "14px",
+                            "fontWeight": "500",
+                            "lineHeight": "20px",
+                            "color": "#132f61"
+                          }
+                        },
+                        {
+                          "id": "n11",
+                          "name": "label",
+                          "component": "SettingsField",
+                          "componentPath": [
+                            "RenderErrorBoundary",
+                            "MarketProfile",
+                            "SettingsSection",
+                            "SettingsField"
+                          ],
+                          "sourceFile": "src/pages/market/market-settings/ui/MarketProfile.tsx:191",
+                          "tag": "label",
+                          "kind": "section",
+                          "classes": "tgui-0f5050defacbf813 tgui-d9de1f32aee12a15 tgui-9b2ad13855aef059 rounded-xl border transition-colors duration-150 border-border",
+                          "rect": {
+                            "x": 33,
+                            "y": 365,
+                            "w": 324,
+                            "h": 48
+                          },
+                          "styles": {
+                            "background": "#f8f4ee",
+                            "borderRadius": "12px",
+                            "padding": "12px 16px",
+                            "gap": "12px",
+                            "border": "1px solid #132f6117"
+                          },
+                          "children": [
+                            {
+                              "id": "n10",
+                              "name": "input",
+                              "component": "SettingsField",
+                              "componentPath": [
+                                "RenderErrorBoundary",
+                                "MarketProfile",
+                                "SettingsSection",
+                                "SettingsField"
+                              ],
+                              "sourceFile": "src/pages/market/market-settings/ui/MarketProfile.tsx:191",
+                              "tag": "input",
+                              "kind": "input",
+                              "classes": "tgui-c3e2e598bd70eee6 tgui-080a44e6ac3f4d27 tgui-5b8bdfbd2af10f59 tgui-65c206f0fd891b6b tgui-c4863cd4c893a047",
+                              "rect": {
+                                "x": 50,
+                                "y": 378,
+                                "w": 290,
+                                "h": 22
+                              },
+                              "styles": {}
+                            }
+                          ]
+                        }
+                      ]
+                    },
+                    {
+                      "id": "n33",
+                      "name": "SettingsField",
+                      "component": "SettingsField",
+                      "componentPath": [
+                        "RenderErrorBoundary",
+                        "MarketProfile",
+                        "SettingsSection",
+                        "SettingsField"
+                      ],
+                      "sourceFile": "src/pages/market/market-settings/ui/MarketProfile.tsx:204",
+                      "tag": "div",
+                      "kind": "component",
+                      "classes": "flex flex-col gap-1.5",
+                      "rect": {
+                        "x": 33,
+                        "y": 429,
+                        "w": 324,
+                        "h": 236
+                      },
+                      "styles": {
+                        "gap": "6px"
+                      },
+                      "children": [
+                        {
+                          "id": "n13",
+                          "name": "Tavsif",
+                          "component": "SettingsField",
+                          "componentPath": [
+                            "RenderErrorBoundary",
+                            "MarketProfile",
+                            "SettingsSection",
+                            "SettingsField"
+                          ],
+                          "sourceFile": "src/pages/market/market-settings/ui/MarketProfile.tsx:204",
+                          "tag": "span",
+                          "kind": "text",
+                          "text": "Tavsif",
+                          "classes": "text-sm font-medium text-text",
+                          "rect": {
+                            "x": 33,
+                            "y": 429,
+                            "w": 40,
+                            "h": 20
+                          },
+                          "styles": {
+                            "fontFamily": "Inter",
+                            "fontSize": "14px",
+                            "fontWeight": "500",
+                            "lineHeight": "20px",
+                            "color": "#132f61"
+                          }
+                        },
+                        {
+                          "id": "n32",
+                          "name": "DescriptionEditor",
+                          "component": "DescriptionEditor",
+                          "componentPath": [
+                            "MarketProfile",
+                            "SettingsSection",
+                            "SettingsField",
+                            "DescriptionEditor"
+                          ],
+                          "sourceFile": "src/shared/ui/description-editor/index.tsx:21",
+                          "tag": "div",
+                          "kind": "component",
+                          "classes": "flex flex-col gap-1.5",
+                          "rect": {
+                            "x": 33,
+                            "y": 455,
+                            "w": 324,
+                            "h": 210
+                          },
+                          "styles": {
+                            "gap": "6px"
+                          },
+                          "children": [
+                            {
+                              "id": "n28",
+                              "name": "div",
+                              "component": "DescriptionEditor",
+                              "componentPath": [
+                                "MarketProfile",
+                                "SettingsSection",
+                                "SettingsField",
+                                "DescriptionEditor"
+                              ],
+                              "sourceFile": "src/shared/ui/description-editor/index.tsx:21",
+                              "tag": "div",
+                              "kind": "section",
+                              "classes": "flex items-center gap-0.5 overflow-x-auto rounded-xl bg-bg-subtle p-0.5",
+                              "rect": {
+                                "x": 33,
+                                "y": 455,
+                                "w": 324,
+                                "h": 40
+                              },
+                              "styles": {
+                                "background": "#f3ede4",
+                                "borderRadius": "24px",
+                                "padding": "2px",
+                                "gap": "2px"
+                              },
+                              "children": [
+                                {
+                                  "id": "n15",
+                                  "name": "ToolButton",
+                                  "component": "ToolButton",
+                                  "componentPath": [
+                                    "SettingsSection",
+                                    "SettingsField",
+                                    "DescriptionEditor",
+                                    "ToolButton"
+                                  ],
+                                  "sourceFile": "src/shared/ui/description-editor/DescriptionEditor.tsx:318",
+                                  "tag": "button",
+                                  "kind": "button",
+                                  "classes": "rd-md-tool grid size-9 flex-none place-items-center rounded-lg text-text",
+                                  "rect": {
+                                    "x": 35,
+                                    "y": 457,
+                                    "w": 36,
+                                    "h": 36
+                                  },
+                                  "styles": {
+                                    "fontFamily": "Inter",
+                                    "fontSize": "16px",
+                                    "fontWeight": "400",
+                                    "lineHeight": "24px",
+                                    "color": "#132f61",
+                                    "borderRadius": "20px"
+                                  },
+                                  "children": [
+                                    {
+                                      "id": "n14",
+                                      "name": "Bold",
+                                      "component": "Bold",
+                                      "componentPath": [
+                                        "SettingsField",
+                                        "DescriptionEditor",
+                                        "ToolButton",
+                                        "Bold"
+                                      ],
+                                      "sourceFile": "src/shared/ui/description-editor/DescriptionEditor.tsx:323",
+                                      "tag": "svg",
+                                      "kind": "component",
+                                      "rect": {
+                                        "x": 45,
+                                        "y": 466,
+                                        "w": 17,
+                                        "h": 17
+                                      },
+                                      "styles": {}
+                                    }
+                                  ]
+                                },
+                                {
+                                  "id": "n17",
+                                  "name": "ToolButton",
+                                  "component": "ToolButton",
+                                  "componentPath": [
+                                    "SettingsSection",
+                                    "SettingsField",
+                                    "DescriptionEditor",
+                                    "ToolButton"
+                                  ],
+                                  "sourceFile": "src/shared/ui/description-editor/DescriptionEditor.tsx:328",
+                                  "tag": "button",
+                                  "kind": "button",
+                                  "classes": "rd-md-tool grid size-9 flex-none place-items-center rounded-lg text-text",
+                                  "rect": {
+                                    "x": 73,
+                                    "y": 457,
+                                    "w": 36,
+                                    "h": 36
+                                  },
+                                  "styles": {
+                                    "fontFamily": "Inter",
+                                    "fontSize": "16px",
+                                    "fontWeight": "400",
+                                    "lineHeight": "24px",
+                                    "color": "#132f61",
+                                    "borderRadius": "20px"
+                                  },
+                                  "children": [
+                                    {
+                                      "id": "n16",
+                                      "name": "Italic",
+                                      "component": "Italic",
+                                      "componentPath": [
+                                        "SettingsField",
+                                        "DescriptionEditor",
+                                        "ToolButton",
+                                        "Italic"
+                                      ],
+                                      "sourceFile": "src/shared/ui/description-editor/DescriptionEditor.tsx:333",
+                                      "tag": "svg",
+                                      "kind": "component",
+                                      "rect": {
+                                        "x": 83,
+                                        "y": 466,
+                                        "w": 17,
+                                        "h": 17
+                                      },
+                                      "styles": {}
+                                    }
+                                  ]
+                                },
+                                {
+                                  "id": "n19",
+                                  "name": "ToolButton",
+                                  "component": "ToolButton",
+                                  "componentPath": [
+                                    "SettingsSection",
+                                    "SettingsField",
+                                    "DescriptionEditor",
+                                    "ToolButton"
+                                  ],
+                                  "sourceFile": "src/shared/ui/description-editor/DescriptionEditor.tsx:335",
+                                  "tag": "button",
+                                  "kind": "button",
+                                  "classes": "rd-md-tool grid size-9 flex-none place-items-center rounded-lg text-text",
+                                  "rect": {
+                                    "x": 111,
+                                    "y": 457,
+                                    "w": 36,
+                                    "h": 36
+                                  },
+                                  "styles": {
+                                    "fontFamily": "Inter",
+                                    "fontSize": "16px",
+                                    "fontWeight": "400",
+                                    "lineHeight": "24px",
+                                    "color": "#132f61",
+                                    "borderRadius": "20px"
+                                  },
+                                  "children": [
+                                    {
+                                      "id": "n18",
+                                      "name": "Strikethrough",
+                                      "component": "Strikethrough",
+                                      "componentPath": [
+                                        "SettingsField",
+                                        "DescriptionEditor",
+                                        "ToolButton",
+                                        "Strikethrough"
+                                      ],
+                                      "sourceFile": "src/shared/ui/description-editor/DescriptionEditor.tsx:340",
+                                      "tag": "svg",
+                                      "kind": "component",
+                                      "rect": {
+                                        "x": 121,
+                                        "y": 466,
+                                        "w": 17,
+                                        "h": 17
+                                      },
+                                      "styles": {}
+                                    }
+                                  ]
+                                },
+                                {
+                                  "id": "n21",
+                                  "name": "ToolButton",
+                                  "component": "ToolButton",
+                                  "componentPath": [
+                                    "SettingsSection",
+                                    "SettingsField",
+                                    "DescriptionEditor",
+                                    "ToolButton"
+                                  ],
+                                  "sourceFile": "src/shared/ui/description-editor/DescriptionEditor.tsx:342",
+                                  "tag": "button",
+                                  "kind": "button",
+                                  "classes": "rd-md-tool grid size-9 flex-none place-items-center rounded-lg text-text",
+                                  "rect": {
+                                    "x": 149,
+                                    "y": 457,
+                                    "w": 36,
+                                    "h": 36
+                                  },
+                                  "styles": {
+                                    "fontFamily": "Inter",
+                                    "fontSize": "16px",
+                                    "fontWeight": "400",
+                                    "lineHeight": "24px",
+                                    "color": "#132f61",
+                                    "borderRadius": "20px"
+                                  },
+                                  "children": [
+                                    {
+                                      "id": "n20",
+                                      "name": "Heading",
+                                      "component": "Heading",
+                                      "componentPath": [
+                                        "SettingsField",
+                                        "DescriptionEditor",
+                                        "ToolButton",
+                                        "Heading"
+                                      ],
+                                      "sourceFile": "src/shared/ui/description-editor/DescriptionEditor.tsx:347",
+                                      "tag": "svg",
+                                      "kind": "component",
+                                      "rect": {
+                                        "x": 159,
+                                        "y": 466,
+                                        "w": 17,
+                                        "h": 17
+                                      },
+                                      "styles": {}
+                                    }
+                                  ]
+                                },
+                                {
+                                  "id": "n23",
+                                  "name": "ToolButton",
+                                  "component": "ToolButton",
+                                  "componentPath": [
+                                    "SettingsSection",
+                                    "SettingsField",
+                                    "DescriptionEditor",
+                                    "ToolButton"
+                                  ],
+                                  "sourceFile": "src/shared/ui/description-editor/DescriptionEditor.tsx:349",
+                                  "tag": "button",
+                                  "kind": "button",
+                                  "classes": "rd-md-tool grid size-9 flex-none place-items-center rounded-lg text-text",
+                                  "rect": {
+                                    "x": 187,
+                                    "y": 457,
+                                    "w": 36,
+                                    "h": 36
+                                  },
+                                  "styles": {
+                                    "fontFamily": "Inter",
+                                    "fontSize": "16px",
+                                    "fontWeight": "400",
+                                    "lineHeight": "24px",
+                                    "color": "#132f61",
+                                    "borderRadius": "20px"
+                                  },
+                                  "children": [
+                                    {
+                                      "id": "n22",
+                                      "name": "List",
+                                      "component": "List",
+                                      "componentPath": [
+                                        "SettingsField",
+                                        "DescriptionEditor",
+                                        "ToolButton",
+                                        "List"
+                                      ],
+                                      "sourceFile": "src/shared/ui/description-editor/DescriptionEditor.tsx:354",
+                                      "tag": "svg",
+                                      "kind": "component",
+                                      "rect": {
+                                        "x": 197,
+                                        "y": 466,
+                                        "w": 17,
+                                        "h": 17
+                                      },
+                                      "styles": {}
+                                    }
+                                  ]
+                                },
+                                {
+                                  "id": "n25",
+                                  "name": "ToolButton",
+                                  "component": "ToolButton",
+                                  "componentPath": [
+                                    "SettingsSection",
+                                    "SettingsField",
+                                    "DescriptionEditor",
+                                    "ToolButton"
+                                  ],
+                                  "sourceFile": "src/shared/ui/description-editor/DescriptionEditor.tsx:356",
+                                  "tag": "button",
+                                  "kind": "button",
+                                  "classes": "rd-md-tool grid size-9 flex-none place-items-center rounded-lg text-text",
+                                  "rect": {
+                                    "x": 225,
+                                    "y": 457,
+                                    "w": 36,
+                                    "h": 36
+                                  },
+                                  "styles": {
+                                    "fontFamily": "Inter",
+                                    "fontSize": "16px",
+                                    "fontWeight": "400",
+                                    "lineHeight": "24px",
+                                    "color": "#132f61",
+                                    "borderRadius": "20px"
+                                  },
+                                  "children": [
+                                    {
+                                      "id": "n24",
+                                      "name": "ListOrdered",
+                                      "component": "ListOrdered",
+                                      "componentPath": [
+                                        "SettingsField",
+                                        "DescriptionEditor",
+                                        "ToolButton",
+                                        "ListOrdered"
+                                      ],
+                                      "sourceFile": "src/shared/ui/description-editor/DescriptionEditor.tsx:361",
+                                      "tag": "svg",
+                                      "kind": "component",
+                                      "rect": {
+                                        "x": 235,
+                                        "y": 466,
+                                        "w": 17,
+                                        "h": 17
+                                      },
+                                      "styles": {}
+                                    }
+                                  ]
+                                },
+                                {
+                                  "id": "n27",
+                                  "name": "ToolButton",
+                                  "component": "ToolButton",
+                                  "componentPath": [
+                                    "SettingsSection",
+                                    "SettingsField",
+                                    "DescriptionEditor",
+                                    "ToolButton"
+                                  ],
+                                  "sourceFile": "src/shared/ui/description-editor/DescriptionEditor.tsx:363",
+                                  "tag": "button",
+                                  "kind": "button",
+                                  "classes": "rd-md-tool grid size-9 flex-none place-items-center rounded-lg text-text",
+                                  "rect": {
+                                    "x": 263,
+                                    "y": 457,
+                                    "w": 36,
+                                    "h": 36
+                                  },
+                                  "styles": {
+                                    "fontFamily": "Inter",
+                                    "fontSize": "16px",
+                                    "fontWeight": "400",
+                                    "lineHeight": "24px",
+                                    "color": "#132f61",
+                                    "borderRadius": "20px"
+                                  },
+                                  "children": [
+                                    {
+                                      "id": "n26",
+                                      "name": "Link2",
+                                      "component": "Link2",
+                                      "componentPath": [
+                                        "SettingsField",
+                                        "DescriptionEditor",
+                                        "ToolButton",
+                                        "Link2"
+                                      ],
+                                      "sourceFile": "src/shared/ui/description-editor/DescriptionEditor.tsx:372",
+                                      "tag": "svg",
+                                      "kind": "component",
+                                      "rect": {
+                                        "x": 273,
+                                        "y": 466,
+                                        "w": 17,
+                                        "h": 17
+                                      },
+                                      "styles": {}
+                                    }
+                                  ]
+                                }
+                              ]
+                            },
+                            {
+                              "id": "n31",
+                              "name": "PureEditorContent",
+                              "component": "PureEditorContent",
+                              "componentPath": [
+                                "SettingsSection",
+                                "SettingsField",
+                                "DescriptionEditor",
+                                "PureEditorContent"
+                              ],
+                              "sourceFile": "src/shared/ui/description-editor/DescriptionEditor.tsx:381",
+                              "tag": "div",
+                              "kind": "component",
+                              "rect": {
+                                "x": 33,
+                                "y": 501,
+                                "w": 324,
+                                "h": 164
+                              },
+                              "styles": {},
+                              "children": [
+                                {
+                                  "id": "n29",
+                                  "name": "Bolalar tarbiyasi, o'qish odatlari va ota-on",
+                                  "tag": "p",
+                                  "kind": "text",
+                                  "text": "Bolalar tarbiyasi, o'qish odatlari va ota-on",
+                                  "rect": {
+                                    "x": 47,
+                                    "y": 513,
+                                    "w": 296,
+                                    "h": 65
+                                  },
+                                  "styles": {
+                                    "fontFamily": "Inter",
+                                    "fontSize": "15px",
+                                    "fontWeight": "400",
+                                    "lineHeight": "22px",
+                                    "color": "#132f61"
+                                  }
+                                },
+                                {
+                                  "id": "n30",
+                                  "name": "Har bir kursda *amaliy vazifalar* va yopiq T",
+                                  "tag": "p",
+                                  "kind": "text",
+                                  "text": "Har bir kursda *amaliy vazifalar* va yopiq T",
+                                  "rect": {
+                                    "x": 47,
+                                    "y": 587,
+                                    "w": 296,
+                                    "h": 65
+                                  },
+                                  "styles": {
+                                    "fontFamily": "Inter",
+                                    "fontSize": "15px",
+                                    "fontWeight": "400",
+                                    "lineHeight": "22px",
+                                    "color": "#132f61"
+                                  }
+                                }
+                              ]
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "n46",
+              "name": "SettingsSection",
+              "component": "SettingsSection",
+              "componentPath": [
+                "DataRoutes",
+                "RenderErrorBoundary",
+                "MarketProfile",
+                "SettingsSection"
+              ],
+              "sourceFile": "src/pages/market/market-settings/ui/MarketProfile.tsx:218",
+              "tag": "section",
+              "kind": "component",
+              "classes": "rd-reveal flex flex-col gap-2",
+              "rect": {
+                "x": 16,
+                "y": 695,
+                "w": 358,
+                "h": 222
+              },
+              "styles": {
+                "gap": "8px"
+              },
+              "children": [
+                {
+                  "id": "n36",
+                  "name": "Aloqa va havolalar",
+                  "component": "SettingsSection",
+                  "componentPath": [
+                    "DataRoutes",
+                    "RenderErrorBoundary",
+                    "MarketProfile",
+                    "SettingsSection"
+                  ],
+                  "sourceFile": "src/pages/market/market-settings/ui/MarketProfile.tsx:218",
+                  "tag": "span",
+                  "kind": "text",
+                  "text": "Aloqa va havolalar",
+                  "classes": "tgui-c3e2e598bd70eee6 tgui-080a44e6ac3f4d27 tgui-809f1f8a3f64154d tgui-c602097b30e4ede9 tgui-2916d621b0ea5857 text-text-secondary px-1 block",
+                  "rect": {
+                    "x": 16,
+                    "y": 695,
+                    "w": 358,
+                    "h": 16
+                  },
+                  "styles": {
+                    "fontFamily": "system-ui",
+                    "fontSize": "13px",
+                    "fontWeight": "600",
+                    "lineHeight": "16px",
+                    "color": "#4e5f7e",
+                    "padding": "0px 4px"
+                  }
+                },
+                {
+                  "id": "n45",
+                  "name": "div",
+                  "component": "SettingsSection",
+                  "componentPath": [
+                    "DataRoutes",
+                    "RenderErrorBoundary",
+                    "MarketProfile",
+                    "SettingsSection"
+                  ],
+                  "sourceFile": "src/pages/market/market-settings/ui/MarketProfile.tsx:218",
+                  "tag": "div",
+                  "kind": "section",
+                  "classes": "flex flex-col gap-4 rounded-2xl border border-border bg-surface p-4",
+                  "rect": {
+                    "x": 16,
+                    "y": 719,
+                    "w": 358,
+                    "h": 198
+                  },
+                  "styles": {
+                    "background": "#ffffff",
+                    "borderRadius": "16px",
+                    "padding": "16px",
+                    "gap": "16px",
+                    "border": "1px solid #132f6117"
+                  },
+                  "children": [
+                    {
+                      "id": "n40",
+                      "name": "SettingsField",
+                      "component": "SettingsField",
+                      "componentPath": [
+                        "RenderErrorBoundary",
+                        "MarketProfile",
+                        "SettingsSection",
+                        "SettingsField"
+                      ],
+                      "sourceFile": "src/pages/market/market-settings/ui/MarketProfile.tsx:222",
+                      "tag": "div",
+                      "kind": "component",
+                      "classes": "flex flex-col gap-1.5",
+                      "rect": {
+                        "x": 33,
+                        "y": 736,
+                        "w": 324,
+                        "h": 74
+                      },
+                      "styles": {
+                        "gap": "6px"
+                      },
+                      "children": [
+                        {
+                          "id": "n37",
+                          "name": "Aloqa uchun Telegram",
+                          "component": "SettingsField",
+                          "componentPath": [
+                            "RenderErrorBoundary",
+                            "MarketProfile",
+                            "SettingsSection",
+                            "SettingsField"
+                          ],
+                          "sourceFile": "src/pages/market/market-settings/ui/MarketProfile.tsx:222",
+                          "tag": "span",
+                          "kind": "text",
+                          "text": "Aloqa uchun Telegram",
+                          "classes": "text-sm font-medium text-text",
+                          "rect": {
+                            "x": 33,
+                            "y": 736,
+                            "w": 150,
+                            "h": 20
+                          },
+                          "styles": {
+                            "fontFamily": "Inter",
+                            "fontSize": "14px",
+                            "fontWeight": "500",
+                            "lineHeight": "20px",
+                            "color": "#132f61"
+                          }
+                        },
+                        {
+                          "id": "n39",
+                          "name": "label",
+                          "component": "SettingsField",
+                          "componentPath": [
+                            "RenderErrorBoundary",
+                            "MarketProfile",
+                            "SettingsSection",
+                            "SettingsField"
+                          ],
+                          "sourceFile": "src/pages/market/market-settings/ui/MarketProfile.tsx:222",
+                          "tag": "label",
+                          "kind": "section",
+                          "classes": "tgui-0f5050defacbf813 tgui-d9de1f32aee12a15 tgui-9b2ad13855aef059 rounded-xl border transition-colors duration-150 border-border",
+                          "rect": {
+                            "x": 33,
+                            "y": 762,
+                            "w": 324,
+                            "h": 48
+                          },
+                          "styles": {
+                            "background": "#f8f4ee",
+                            "borderRadius": "12px",
+                            "padding": "12px 16px",
+                            "gap": "12px",
+                            "border": "1px solid #132f6117"
+                          },
+                          "children": [
+                            {
+                              "id": "n38",
+                              "name": "input",
+                              "component": "SettingsField",
+                              "componentPath": [
+                                "RenderErrorBoundary",
+                                "MarketProfile",
+                                "SettingsSection",
+                                "SettingsField"
+                              ],
+                              "sourceFile": "src/pages/market/market-settings/ui/MarketProfile.tsx:222",
+                              "tag": "input",
+                              "kind": "input",
+                              "classes": "tgui-c3e2e598bd70eee6 tgui-080a44e6ac3f4d27 tgui-5b8bdfbd2af10f59 tgui-65c206f0fd891b6b tgui-c4863cd4c893a047",
+                              "rect": {
+                                "x": 50,
+                                "y": 775,
+                                "w": 290,
+                                "h": 22
+                              },
+                              "styles": {}
+                            }
+                          ]
+                        }
+                      ]
+                    },
+                    {
+                      "id": "n44",
+                      "name": "SettingsField",
+                      "component": "SettingsField",
+                      "componentPath": [
+                        "RenderErrorBoundary",
+                        "MarketProfile",
+                        "SettingsSection",
+                        "SettingsField"
+                      ],
+                      "sourceFile": "src/pages/market/market-settings/ui/MarketProfile.tsx:234",
+                      "tag": "div",
+                      "kind": "component",
+                      "classes": "flex flex-col gap-1.5",
+                      "rect": {
+                        "x": 33,
+                        "y": 826,
+                        "w": 324,
+                        "h": 74
+                      },
+                      "styles": {
+                        "gap": "6px"
+                      },
+                      "children": [
+                        {
+                          "id": "n41",
+                          "name": "Telegram kanal (ixtiyoriy)",
+                          "component": "SettingsField",
+                          "componentPath": [
+                            "RenderErrorBoundary",
+                            "MarketProfile",
+                            "SettingsSection",
+                            "SettingsField"
+                          ],
+                          "sourceFile": "src/pages/market/market-settings/ui/MarketProfile.tsx:234",
+                          "tag": "span",
+                          "kind": "text",
+                          "text": "Telegram kanal (ixtiyoriy)",
+                          "classes": "text-sm font-medium text-text",
+                          "rect": {
+                            "x": 33,
+                            "y": 826,
+                            "w": 169,
+                            "h": 20
+                          },
+                          "styles": {
+                            "fontFamily": "Inter",
+                            "fontSize": "14px",
+                            "fontWeight": "500",
+                            "lineHeight": "20px",
+                            "color": "#132f61"
+                          }
+                        },
+                        {
+                          "id": "n43",
+                          "name": "label",
+                          "component": "SettingsField",
+                          "componentPath": [
+                            "RenderErrorBoundary",
+                            "MarketProfile",
+                            "SettingsSection",
+                            "SettingsField"
+                          ],
+                          "sourceFile": "src/pages/market/market-settings/ui/MarketProfile.tsx:234",
+                          "tag": "label",
+                          "kind": "section",
+                          "classes": "tgui-0f5050defacbf813 tgui-d9de1f32aee12a15 tgui-9b2ad13855aef059 rounded-xl border transition-colors duration-150 border-border",
+                          "rect": {
+                            "x": 33,
+                            "y": 852,
+                            "w": 324,
+                            "h": 48
+                          },
+                          "styles": {
+                            "background": "#f8f4ee",
+                            "borderRadius": "12px",
+                            "padding": "12px 16px",
+                            "gap": "12px",
+                            "border": "1px solid #132f6117"
+                          },
+                          "children": [
+                            {
+                              "id": "n42",
+                              "name": "input",
+                              "component": "SettingsField",
+                              "componentPath": [
+                                "RenderErrorBoundary",
+                                "MarketProfile",
+                                "SettingsSection",
+                                "SettingsField"
+                              ],
+                              "sourceFile": "src/pages/market/market-settings/ui/MarketProfile.tsx:234",
+                              "tag": "input",
+                              "kind": "input",
+                              "classes": "tgui-c3e2e598bd70eee6 tgui-080a44e6ac3f4d27 tgui-5b8bdfbd2af10f59 tgui-65c206f0fd891b6b tgui-c4863cd4c893a047",
+                              "rect": {
+                                "x": 50,
+                                "y": 865,
+                                "w": 290,
+                                "h": 22
+                              },
+                              "styles": {}
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "n50",
+          "name": "MarketProfile",
+          "component": "MarketProfile",
+          "componentPath": [
+            "DataRoutes",
+            "RenderErrorBoundary",
+            "MarketProfile"
+          ],
+          "sourceFile": "src/shared/layouts/base-layout/BaseLayout.tsx:65",
+          "tag": "div",
+          "kind": "component",
+          "classes": "tgui-7a5facec9dc28fae tgui-01790b7e59088ea5 border-t border-border bg-bg transition-transform duration-200 ease-out",
+          "rect": {
+            "x": 0,
+            "y": 1013,
+            "w": 390,
+            "h": 67
+          },
+          "styles": {
+            "background": "#f8f4eee0",
+            "border": "1px solid #132f6117"
+          },
+          "children": [
+            {
+              "id": "n48",
+              "name": "Button · Bekor qilish",
+              "component": "MarketProfile",
+              "componentPath": [
+                "DataRoutes",
+                "RenderErrorBoundary",
+                "MarketProfile"
+              ],
+              "sourceFile": "src/shared/layouts/base-layout/BaseLayout.tsx:65",
+              "tag": "button",
+              "kind": "button",
+              "text": "Bekor qilish",
+              "classes": "tgui-b5d680db78c4cc2e tgui-34eb6f8b96874d40 tgui-117e77cd385a9c8d tgui-48956537c34690db tgui-1a16a49d89076ff4 tgui-55e8aa7f5cea2280",
+              "rect": {
+                "x": 16,
+                "y": 1026,
+                "w": 87,
+                "h": 42
+              },
+              "styles": {
+                "fontFamily": "Inter",
+                "fontSize": "16px",
+                "fontWeight": "400",
+                "lineHeight": "24px",
+                "color": "#ee5128",
+                "borderRadius": "12px",
+                "padding": "8px 14px",
+                "gap": "8px"
+              }
+            },
+            {
+              "id": "n49",
+              "name": "Button · Saqlash",
+              "component": "MarketProfile",
+              "componentPath": [
+                "DataRoutes",
+                "RenderErrorBoundary",
+                "MarketProfile"
+              ],
+              "sourceFile": "src/shared/layouts/base-layout/BaseLayout.tsx:65",
+              "tag": "button",
+              "kind": "button",
+              "text": "Saqlash",
+              "classes": "tgui-b5d680db78c4cc2e tgui-34eb6f8b96874d40 tgui-117e77cd385a9c8d tgui-8a1ca9efa24f4809 tgui-1a16a49d89076ff4 tgui-55e8aa7f5cea2280 tgui-726846958fe7f4a0",
+              "rect": {
+                "x": 115,
+                "y": 1026,
+                "w": 259,
+                "h": 42
+              },
+              "styles": {
+                "fontFamily": "Inter",
+                "fontSize": "16px",
+                "fontWeight": "400",
+                "lineHeight": "24px",
+                "color": "#ffffff",
+                "background": "#ee5128",
+                "borderRadius": "12px",
+                "padding": "8px 14px",
+                "gap": "8px"
+              }
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

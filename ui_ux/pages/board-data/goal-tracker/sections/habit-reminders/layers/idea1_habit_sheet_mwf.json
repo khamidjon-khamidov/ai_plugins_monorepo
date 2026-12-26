@@ -1,0 +1,872 @@
+{
+  "version": 1,
+  "screenId": "idea1_habit_sheet_mwf",
+  "width": 390,
+  "height": 844,
+  "capturedAt": "2026-12-26 16:21",
+  "nodeCount": 40,
+  "nodes": [
+    {
+      "id": "n1",
+      "name": "ModalBarrier",
+      "component": "ModalBarrier",
+      "componentPath": [
+        "ModalBarrier"
+      ],
+      "tag": "ModalBarrier",
+      "kind": "component",
+      "rect": {
+        "x": 0,
+        "y": 0,
+        "w": 390,
+        "h": 844
+      },
+      "styles": {}
+    },
+    {
+      "id": "n2",
+      "name": "SheetHandle",
+      "component": "SheetHandle",
+      "componentPath": [
+        "SheetHandle"
+      ],
+      "tag": "SheetHandle",
+      "kind": "component",
+      "rect": {
+        "x": 24,
+        "y": 225,
+        "w": 342,
+        "h": 25
+      },
+      "styles": {}
+    },
+    {
+      "id": "n3",
+      "name": "SvgPicture",
+      "component": "SvgPicture",
+      "componentPath": [
+        "SvgPicture"
+      ],
+      "tag": "SvgPicture",
+      "kind": "image",
+      "rect": {
+        "x": 36,
+        "y": 273,
+        "w": 20,
+        "h": 20
+      },
+      "styles": {}
+    },
+    {
+      "id": "n4",
+      "name": "Morning run",
+      "component": "Text",
+      "componentPath": [
+        "Text"
+      ],
+      "tag": "Text",
+      "kind": "text",
+      "text": "Morning run",
+      "rect": {
+        "x": 80,
+        "y": 258,
+        "w": 127,
+        "h": 30
+      },
+      "styles": {
+        "fontSize": "21px",
+        "fontWeight": "700",
+        "color": "#1d1d1f",
+        "fontFamily": "Inter"
+      }
+    },
+    {
+      "id": "n5",
+      "name": "Add a note",
+      "component": "Text",
+      "componentPath": [
+        "Text"
+      ],
+      "tag": "Text",
+      "kind": "text",
+      "text": "Add a note",
+      "rect": {
+        "x": 80,
+        "y": 288,
+        "w": 74,
+        "h": 20
+      },
+      "styles": {
+        "fontSize": "14px",
+        "color": "#6e6e73",
+        "fontFamily": "Inter"
+      }
+    },
+    {
+      "id": "n6",
+      "name": "SvgPicture",
+      "component": "SvgPicture",
+      "componentPath": [
+        "SvgPicture"
+      ],
+      "tag": "SvgPicture",
+      "kind": "image",
+      "rect": {
+        "x": 24,
+        "y": 336,
+        "w": 18,
+        "h": 18
+      },
+      "styles": {}
+    },
+    {
+      "id": "n7",
+      "name": "Make it a habit",
+      "component": "Text",
+      "componentPath": [
+        "Text"
+      ],
+      "tag": "Text",
+      "kind": "text",
+      "text": "Make it a habit",
+      "rect": {
+        "x": 56,
+        "y": 334,
+        "w": 145,
+        "h": 22
+      },
+      "styles": {
+        "fontSize": "16px",
+        "fontWeight": "500",
+        "color": "#1d1d1f",
+        "fontFamily": "Inter"
+      }
+    },
+    {
+      "id": "n8",
+      "name": "Mon, Wed, Fri",
+      "component": "Text",
+      "componentPath": [
+        "Text"
+      ],
+      "tag": "Text",
+      "kind": "text",
+      "text": "Mon, Wed, Fri",
+      "rect": {
+        "x": 201,
+        "y": 335,
+        "w": 100,
+        "h": 21
+      },
+      "styles": {
+        "fontSize": "15px",
+        "fontWeight": "600",
+        "color": "#1e47a8",
+        "fontFamily": "Inter"
+      }
+    },
+    {
+      "id": "n9",
+      "name": "SvgPicture",
+      "component": "SvgPicture",
+      "componentPath": [
+        "SvgPicture"
+      ],
+      "tag": "SvgPicture",
+      "kind": "image",
+      "rect": {
+        "x": 305,
+        "y": 337,
+        "w": 16,
+        "h": 16
+      },
+      "styles": {}
+    },
+    {
+      "id": "n10",
+      "name": "M",
+      "component": "Text",
+      "componentPath": [
+        "Text"
+      ],
+      "tag": "Text",
+      "kind": "text",
+      "text": "M",
+      "rect": {
+        "x": 39,
+        "y": 376,
+        "w": 13,
+        "h": 20
+      },
+      "styles": {
+        "fontSize": "14px",
+        "fontWeight": "600",
+        "color": "#ffffff",
+        "fontFamily": "Inter"
+      }
+    },
+    {
+      "id": "n11",
+      "name": "T",
+      "component": "Text",
+      "componentPath": [
+        "Text"
+      ],
+      "tag": "Text",
+      "kind": "text",
+      "text": "T",
+      "rect": {
+        "x": 91,
+        "y": 376,
+        "w": 9,
+        "h": 20
+      },
+      "styles": {
+        "fontSize": "14px",
+        "fontWeight": "600",
+        "color": "#1d1d1f",
+        "fontFamily": "Inter"
+      }
+    },
+    {
+      "id": "n12",
+      "name": "W",
+      "component": "Text",
+      "componentPath": [
+        "Text"
+      ],
+      "tag": "Text",
+      "kind": "text",
+      "text": "W",
+      "rect": {
+        "x": 138,
+        "y": 376,
+        "w": 15,
+        "h": 20
+      },
+      "styles": {
+        "fontSize": "14px",
+        "fontWeight": "600",
+        "color": "#ffffff",
+        "fontFamily": "Inter"
+      }
+    },
+    {
+      "id": "n13",
+      "name": "T",
+      "component": "Text",
+      "componentPath": [
+        "Text"
+      ],
+      "tag": "Text",
+      "kind": "text",
+      "text": "T",
+      "rect": {
+        "x": 190,
+        "y": 376,
+        "w": 9,
+        "h": 20
+      },
+      "styles": {
+        "fontSize": "14px",
+        "fontWeight": "600",
+        "color": "#1d1d1f",
+        "fontFamily": "Inter"
+      }
+    },
+    {
+      "id": "n14",
+      "name": "F",
+      "component": "Text",
+      "componentPath": [
+        "Text"
+      ],
+      "tag": "Text",
+      "kind": "text",
+      "text": "F",
+      "rect": {
+        "x": 240,
+        "y": 376,
+        "w": 8,
+        "h": 20
+      },
+      "styles": {
+        "fontSize": "14px",
+        "fontWeight": "600",
+        "color": "#ffffff",
+        "fontFamily": "Inter"
+      }
+    },
+    {
+      "id": "n15",
+      "name": "S",
+      "component": "Text",
+      "componentPath": [
+        "Text"
+      ],
+      "tag": "Text",
+      "kind": "text",
+      "text": "S",
+      "rect": {
+        "x": 290,
+        "y": 376,
+        "w": 9,
+        "h": 20
+      },
+      "styles": {
+        "fontSize": "14px",
+        "fontWeight": "600",
+        "color": "#1d1d1f",
+        "fontFamily": "Inter"
+      }
+    },
+    {
+      "id": "n16",
+      "name": "S",
+      "component": "Text",
+      "componentPath": [
+        "Text"
+      ],
+      "tag": "Text",
+      "kind": "text",
+      "text": "S",
+      "rect": {
+        "x": 339,
+        "y": 376,
+        "w": 9,
+        "h": 20
+      },
+      "styles": {
+        "fontSize": "14px",
+        "fontWeight": "600",
+        "color": "#1d1d1f",
+        "fontFamily": "Inter"
+      }
+    },
+    {
+      "id": "n17",
+      "name": "Mon, Wed, Fri",
+      "component": "Text",
+      "componentPath": [
+        "Text"
+      ],
+      "tag": "Text",
+      "kind": "text",
+      "text": "Mon, Wed, Fri",
+      "rect": {
+        "x": 24,
+        "y": 412,
+        "w": 88,
+        "h": 19
+      },
+      "styles": {
+        "fontSize": "13px",
+        "color": "#6e6e73",
+        "fontFamily": "Inter"
+      }
+    },
+    {
+      "id": "n18",
+      "name": "SvgPicture",
+      "component": "SvgPicture",
+      "componentPath": [
+        "SvgPicture"
+      ],
+      "tag": "SvgPicture",
+      "kind": "image",
+      "rect": {
+        "x": 24,
+        "y": 458,
+        "w": 18,
+        "h": 18
+      },
+      "styles": {}
+    },
+    {
+      "id": "n19",
+      "name": "Reminder",
+      "component": "Text",
+      "componentPath": [
+        "Text"
+      ],
+      "tag": "Text",
+      "kind": "text",
+      "text": "Reminder",
+      "rect": {
+        "x": 56,
+        "y": 456,
+        "w": 97,
+        "h": 22
+      },
+      "styles": {
+        "fontSize": "16px",
+        "fontWeight": "500",
+        "color": "#1d1d1f",
+        "fontFamily": "Inter"
+      }
+    },
+    {
+      "id": "n20",
+      "name": "Mon, Wed, Fri · 09:00",
+      "component": "Text",
+      "componentPath": [
+        "Text"
+      ],
+      "tag": "Text",
+      "kind": "text",
+      "text": "Mon, Wed, Fri · 09:00",
+      "rect": {
+        "x": 153,
+        "y": 457,
+        "w": 151,
+        "h": 20
+      },
+      "styles": {
+        "fontSize": "14px",
+        "fontWeight": "600",
+        "color": "#1e47a8",
+        "fontFamily": "Inter"
+      }
+    },
+    {
+      "id": "n21",
+      "name": "SvgPicture",
+      "component": "SvgPicture",
+      "componentPath": [
+        "SvgPicture"
+      ],
+      "tag": "SvgPicture",
+      "kind": "image",
+      "rect": {
+        "x": 308,
+        "y": 459,
+        "w": 16,
+        "h": 16
+      },
+      "styles": {}
+    },
+    {
+      "id": "n22",
+      "name": "Remind with",
+      "component": "Text",
+      "componentPath": [
+        "Text"
+      ],
+      "tag": "Text",
+      "kind": "text",
+      "text": "Remind with",
+      "rect": {
+        "x": 56,
+        "y": 499,
+        "w": 100,
+        "h": 21
+      },
+      "styles": {
+        "fontSize": "15px",
+        "color": "#6e6e73",
+        "fontFamily": "Inter"
+      }
+    },
+    {
+      "id": "n23",
+      "name": "Notification",
+      "component": "Text",
+      "componentPath": [
+        "Text"
+      ],
+      "tag": "Text",
+      "kind": "text",
+      "text": "Notification",
+      "rect": {
+        "x": 172,
+        "y": 500,
+        "w": 76,
+        "h": 19
+      },
+      "styles": {
+        "fontSize": "13px",
+        "fontWeight": "600",
+        "color": "#1e47a8",
+        "fontFamily": "Inter"
+      }
+    },
+    {
+      "id": "n24",
+      "name": "Alarm",
+      "component": "Text",
+      "componentPath": [
+        "Text"
+      ],
+      "tag": "Text",
+      "kind": "text",
+      "text": "Alarm",
+      "rect": {
+        "x": 293,
+        "y": 500,
+        "w": 39,
+        "h": 19
+      },
+      "styles": {
+        "fontSize": "13px",
+        "fontWeight": "600",
+        "color": "#6e6e73",
+        "fontFamily": "Inter"
+      }
+    },
+    {
+      "id": "n25",
+      "name": "SvgPicture",
+      "component": "SvgPicture",
+      "componentPath": [
+        "SvgPicture"
+      ],
+      "tag": "SvgPicture",
+      "kind": "image",
+      "rect": {
+        "x": 68,
+        "y": 551,
+        "w": 14,
+        "h": 14
+      },
+      "styles": {}
+    },
+    {
+      "id": "n26",
+      "name": "Mon, Wed, Fri, 09:00",
+      "component": "Text",
+      "componentPath": [
+        "Text"
+      ],
+      "tag": "Text",
+      "kind": "text",
+      "text": "Mon, Wed, Fri, 09:00",
+      "rect": {
+        "x": 88,
+        "y": 548,
+        "w": 147,
+        "h": 20
+      },
+      "styles": {
+        "fontSize": "14px",
+        "fontWeight": "600",
+        "color": "#ffffff",
+        "fontFamily": "Inter"
+      }
+    },
+    {
+      "id": "n27",
+      "name": "×",
+      "component": "Text",
+      "componentPath": [
+        "Text"
+      ],
+      "tag": "Text",
+      "kind": "text",
+      "text": "×",
+      "rect": {
+        "x": 249,
+        "y": 549,
+        "w": 13,
+        "h": 19
+      },
+      "styles": {
+        "fontSize": "19px",
+        "color": "#ffffff",
+        "fontFamily": "Inter"
+      }
+    },
+    {
+      "id": "n29",
+      "name": "PickChip",
+      "component": "PickChip",
+      "componentPath": [
+        "PickChip"
+      ],
+      "sourceFile": "lib/simple/widgets.dart",
+      "tag": "PickChip",
+      "kind": "component",
+      "rect": {
+        "x": 56,
+        "y": 586,
+        "w": 147,
+        "h": 44
+      },
+      "styles": {},
+      "children": [
+        {
+          "id": "n28",
+          "name": "+ Add reminder",
+          "component": "Text",
+          "componentPath": [
+            "PickChip",
+            "Text"
+          ],
+          "sourceFile": "lib/simple/widgets.dart",
+          "tag": "Text",
+          "kind": "text",
+          "text": "+ Add reminder",
+          "rect": {
+            "x": 72,
+            "y": 598,
+            "w": 115,
+            "h": 21
+          },
+          "styles": {
+            "fontSize": "15px",
+            "fontWeight": "500",
+            "color": "#2b5fd9",
+            "fontFamily": "Inter"
+          }
+        }
+      ]
+    },
+    {
+      "id": "n31",
+      "name": "PickChip",
+      "component": "PickChip",
+      "componentPath": [
+        "PickChip"
+      ],
+      "sourceFile": "lib/simple/widgets.dart",
+      "tag": "PickChip",
+      "kind": "component",
+      "rect": {
+        "x": 56,
+        "y": 640,
+        "w": 79,
+        "h": 32
+      },
+      "styles": {},
+      "children": [
+        {
+          "id": "n30",
+          "name": "+ 08:00",
+          "component": "Text",
+          "componentPath": [
+            "PickChip",
+            "Text"
+          ],
+          "sourceFile": "lib/simple/widgets.dart",
+          "tag": "Text",
+          "kind": "text",
+          "text": "+ 08:00",
+          "rect": {
+            "x": 68,
+            "y": 646,
+            "w": 55,
+            "h": 20
+          },
+          "styles": {
+            "fontSize": "14px",
+            "fontWeight": "500",
+            "color": "#1d1d1f",
+            "fontFamily": "Inter"
+          }
+        }
+      ]
+    },
+    {
+      "id": "n33",
+      "name": "PickChip",
+      "component": "PickChip",
+      "componentPath": [
+        "PickChip"
+      ],
+      "sourceFile": "lib/simple/widgets.dart",
+      "tag": "PickChip",
+      "kind": "component",
+      "rect": {
+        "x": 141,
+        "y": 640,
+        "w": 76,
+        "h": 32
+      },
+      "styles": {},
+      "children": [
+        {
+          "id": "n32",
+          "name": "+ 13:00",
+          "component": "Text",
+          "componentPath": [
+            "PickChip",
+            "Text"
+          ],
+          "sourceFile": "lib/simple/widgets.dart",
+          "tag": "Text",
+          "kind": "text",
+          "text": "+ 13:00",
+          "rect": {
+            "x": 153,
+            "y": 646,
+            "w": 52,
+            "h": 20
+          },
+          "styles": {
+            "fontSize": "14px",
+            "fontWeight": "500",
+            "color": "#1d1d1f",
+            "fontFamily": "Inter"
+          }
+        }
+      ]
+    },
+    {
+      "id": "n35",
+      "name": "PickChip",
+      "component": "PickChip",
+      "componentPath": [
+        "PickChip"
+      ],
+      "sourceFile": "lib/simple/widgets.dart",
+      "tag": "PickChip",
+      "kind": "component",
+      "rect": {
+        "x": 223,
+        "y": 640,
+        "w": 76,
+        "h": 32
+      },
+      "styles": {},
+      "children": [
+        {
+          "id": "n34",
+          "name": "+ 18:00",
+          "component": "Text",
+          "componentPath": [
+            "PickChip",
+            "Text"
+          ],
+          "sourceFile": "lib/simple/widgets.dart",
+          "tag": "Text",
+          "kind": "text",
+          "text": "+ 18:00",
+          "rect": {
+            "x": 235,
+            "y": 646,
+            "w": 52,
+            "h": 20
+          },
+          "styles": {
+            "fontSize": "14px",
+            "fontWeight": "500",
+            "color": "#1d1d1f",
+            "fontFamily": "Inter"
+          }
+        }
+      ]
+    },
+    {
+      "id": "n37",
+      "name": "PickChip",
+      "component": "PickChip",
+      "componentPath": [
+        "PickChip"
+      ],
+      "sourceFile": "lib/simple/widgets.dart",
+      "tag": "PickChip",
+      "kind": "component",
+      "rect": {
+        "x": 56,
+        "y": 678,
+        "w": 76,
+        "h": 32
+      },
+      "styles": {},
+      "children": [
+        {
+          "id": "n36",
+          "name": "+ 21:00",
+          "component": "Text",
+          "componentPath": [
+            "PickChip",
+            "Text"
+          ],
+          "sourceFile": "lib/simple/widgets.dart",
+          "tag": "Text",
+          "kind": "text",
+          "text": "+ 21:00",
+          "rect": {
+            "x": 68,
+            "y": 684,
+            "w": 52,
+            "h": 20
+          },
+          "styles": {
+            "fontSize": "14px",
+            "fontWeight": "500",
+            "color": "#1d1d1f",
+            "fontFamily": "Inter"
+          }
+        }
+      ]
+    },
+    {
+      "id": "n38",
+      "name": "Rings on Mon, Wed, Fri at 09:00",
+      "component": "Text",
+      "componentPath": [
+        "Text"
+      ],
+      "tag": "Text",
+      "kind": "text",
+      "text": "Rings on Mon, Wed, Fri at 09:00",
+      "rect": {
+        "x": 56,
+        "y": 718,
+        "w": 310,
+        "h": 18
+      },
+      "styles": {
+        "fontSize": "13px",
+        "color": "#6e6e73",
+        "fontFamily": "Inter"
+      }
+    },
+    {
+      "id": "n39",
+      "name": "Save",
+      "component": "Text",
+      "componentPath": [
+        "Text"
+      ],
+      "tag": "Text",
+      "kind": "text",
+      "text": "Save",
+      "rect": {
+        "x": 176,
+        "y": 769,
+        "w": 39,
+        "h": 23
+      },
+      "styles": {
+        "fontSize": "16px",
+        "fontWeight": "600",
+        "color": "#ffffff",
+        "fontFamily": "Inter"
+      }
+    },
+    {
+      "id": "n40",
+      "name": "Idea 1 · Habit sheet · Mon, Wed, Fri",
+      "component": "Text",
+      "componentPath": [
+        "Text"
+      ],
+      "tag": "Text",
+      "kind": "text",
+      "text": "Idea 1 · Habit sheet · Mon, Wed, Fri",
+      "rect": {
+        "x": 91,
+        "y": 46,
+        "w": 208,
+        "h": 17
+      },
+      "styles": {
+        "fontSize": "12px",
+        "fontWeight": "600",
+        "color": "#ffffff",
+        "fontFamily": "Inter"
+      }
+    }
+  ]
+}

@@ -1,0 +1,1611 @@
+{
+  "version": 1,
+  "screenId": "ac-a-assign-plan-modal",
+  "width": 390,
+  "height": 844,
+  "capturedAt": "2026-12-19 04:39",
+  "nodeCount": 57,
+  "nodes": [
+    {
+      "id": "n57",
+      "name": "AdminShell",
+      "component": "AdminShell",
+      "componentPath": [
+        "DataRoutes2",
+        "RenderErrorBoundary",
+        "AdminAssignPlanModalConcept",
+        "AdminShell"
+      ],
+      "sourceFile": "src/pages/AdminConcepts.tsx:503",
+      "tag": "div",
+      "kind": "component",
+      "classes": "min-h-screen bg-bg text-text",
+      "rect": {
+        "x": 0,
+        "y": 16,
+        "w": 390,
+        "h": 844
+      },
+      "styles": {
+        "background": "#f0f6ff"
+      },
+      "children": [
+        {
+          "id": "n40",
+          "name": "main",
+          "component": "AdminShell",
+          "componentPath": [
+            "DataRoutes2",
+            "RenderErrorBoundary",
+            "AdminAssignPlanModalConcept",
+            "AdminShell"
+          ],
+          "sourceFile": "src/pages/AdminConcepts.tsx:503",
+          "tag": "main",
+          "kind": "section",
+          "classes": "kk-page",
+          "rect": {
+            "x": 0,
+            "y": 16,
+            "w": 390,
+            "h": 312
+          },
+          "styles": {
+            "padding": "0px 16px 96px 16px"
+          },
+          "children": [
+            {
+              "id": "n3",
+              "name": "PageHeader",
+              "component": "PageHeader",
+              "componentPath": [
+                "RenderErrorBoundary",
+                "AdminAssignPlanModalConcept",
+                "AdminShell",
+                "PageHeader"
+              ],
+              "sourceFile": "src/pages/AdminConcepts.tsx:505",
+              "tag": "header",
+              "kind": "component",
+              "classes": "relative mt-4 text-center",
+              "rect": {
+                "x": 16,
+                "y": 16,
+                "w": 358,
+                "h": 44
+              },
+              "styles": {},
+              "children": [
+                {
+                  "id": "n1",
+                  "name": "Mohira Tursunova",
+                  "component": "PageHeader",
+                  "componentPath": [
+                    "RenderErrorBoundary",
+                    "AdminAssignPlanModalConcept",
+                    "AdminShell",
+                    "PageHeader"
+                  ],
+                  "sourceFile": "src/pages/AdminConcepts.tsx:505",
+                  "tag": "h1",
+                  "kind": "text",
+                  "text": "Mohira Tursunova",
+                  "classes": "text-xl font-extrabold",
+                  "rect": {
+                    "x": 16,
+                    "y": 16,
+                    "w": 358,
+                    "h": 28
+                  },
+                  "styles": {
+                    "fontFamily": "Inter",
+                    "fontSize": "20px",
+                    "fontWeight": "800",
+                    "lineHeight": "28px",
+                    "color": "#303744"
+                  }
+                },
+                {
+                  "id": "n2",
+                  "name": "O‘quv rejasi",
+                  "component": "PageHeader",
+                  "componentPath": [
+                    "RenderErrorBoundary",
+                    "AdminAssignPlanModalConcept",
+                    "AdminShell",
+                    "PageHeader"
+                  ],
+                  "sourceFile": "src/pages/AdminConcepts.tsx:505",
+                  "tag": "p",
+                  "kind": "text",
+                  "text": "O‘quv rejasi",
+                  "classes": "text-xs text-text-secondary",
+                  "rect": {
+                    "x": 16,
+                    "y": 44,
+                    "w": 358,
+                    "h": 16
+                  },
+                  "styles": {
+                    "fontFamily": "Inter",
+                    "fontSize": "12px",
+                    "fontWeight": "400",
+                    "lineHeight": "16px",
+                    "color": "#687386"
+                  }
+                }
+              ]
+            },
+            {
+              "id": "n4",
+              "name": "div",
+              "component": "AdminShell",
+              "componentPath": [
+                "DataRoutes2",
+                "RenderErrorBoundary",
+                "AdminAssignPlanModalConcept",
+                "AdminShell"
+              ],
+              "sourceFile": "src/pages/AdminConcepts.tsx:503",
+              "tag": "div",
+              "kind": "section",
+              "classes": "kk-card mt-3 h-40 p-3",
+              "rect": {
+                "x": 16,
+                "y": 72,
+                "w": 358,
+                "h": 160
+              },
+              "styles": {
+                "background": "#ffffff",
+                "borderRadius": "18px",
+                "padding": "12px",
+                "border": "1px solid #dce5f0"
+              }
+            },
+            {
+              "id": "n39",
+              "name": "Modal",
+              "component": "Modal",
+              "componentPath": [
+                "RenderErrorBoundary",
+                "AdminAssignPlanModalConcept",
+                "AdminShell",
+                "Modal"
+              ],
+              "sourceFile": "src/pages/AdminConcepts.tsx:512",
+              "tag": "div",
+              "kind": "component",
+              "classes": "fixed inset-0 z-50 flex items-end justify-center",
+              "rect": {
+                "x": 0,
+                "y": 0,
+                "w": 390,
+                "h": 844
+              },
+              "styles": {},
+              "children": [
+                {
+                  "id": "n5",
+                  "name": "button",
+                  "component": "Modal",
+                  "componentPath": [
+                    "RenderErrorBoundary",
+                    "AdminAssignPlanModalConcept",
+                    "AdminShell",
+                    "Modal"
+                  ],
+                  "sourceFile": "src/pages/AdminConcepts.tsx:512",
+                  "tag": "button",
+                  "kind": "button",
+                  "classes": "absolute inset-0 bg-[rgba(48,55,68,0.45)]",
+                  "rect": {
+                    "x": 0,
+                    "y": 0,
+                    "w": 390,
+                    "h": 844
+                  },
+                  "styles": {
+                    "fontFamily": "Inter",
+                    "fontSize": "16px",
+                    "fontWeight": "400",
+                    "lineHeight": "24px",
+                    "color": "#303744",
+                    "background": "#30374473"
+                  }
+                },
+                {
+                  "id": "n38",
+                  "name": "div",
+                  "component": "Modal",
+                  "componentPath": [
+                    "RenderErrorBoundary",
+                    "AdminAssignPlanModalConcept",
+                    "AdminShell",
+                    "Modal"
+                  ],
+                  "sourceFile": "src/pages/AdminConcepts.tsx:512",
+                  "tag": "div",
+                  "kind": "section",
+                  "classes": "relative max-h-[88vh] w-full overflow-y-auto rounded-t-[var(--radius-lg)] bg-surface p-4 pb-8",
+                  "rect": {
+                    "x": 0,
+                    "y": 224,
+                    "w": 390,
+                    "h": 620
+                  },
+                  "styles": {
+                    "background": "#ffffff",
+                    "borderRadius": "18px",
+                    "padding": "16px 16px 32px 16px"
+                  },
+                  "children": [
+                    {
+                      "id": "n6",
+                      "name": "O‘quv rejasini biriktirish / uzaytirish",
+                      "component": "Modal",
+                      "componentPath": [
+                        "RenderErrorBoundary",
+                        "AdminAssignPlanModalConcept",
+                        "AdminShell",
+                        "Modal"
+                      ],
+                      "sourceFile": "src/pages/AdminConcepts.tsx:512",
+                      "tag": "h2",
+                      "kind": "text",
+                      "text": "O‘quv rejasini biriktirish / uzaytirish",
+                      "classes": "text-base font-extrabold",
+                      "rect": {
+                        "x": 16,
+                        "y": 240,
+                        "w": 282,
+                        "h": 24
+                      },
+                      "styles": {
+                        "fontFamily": "Inter",
+                        "fontSize": "16px",
+                        "fontWeight": "800",
+                        "lineHeight": "24px",
+                        "color": "#303744"
+                      }
+                    },
+                    {
+                      "id": "n7",
+                      "name": "Mohira Tursunova · Hozir: 1-yil (5-oy, 7-qad",
+                      "component": "Modal",
+                      "componentPath": [
+                        "RenderErrorBoundary",
+                        "AdminAssignPlanModalConcept",
+                        "AdminShell",
+                        "Modal"
+                      ],
+                      "sourceFile": "src/pages/AdminConcepts.tsx:512",
+                      "tag": "p",
+                      "kind": "text",
+                      "text": "Mohira Tursunova · Hozir: 1-yil (5-oy, 7-qad",
+                      "classes": "mt-0.5 text-xs text-text-secondary",
+                      "rect": {
+                        "x": 16,
+                        "y": 266,
+                        "w": 282,
+                        "h": 16
+                      },
+                      "styles": {
+                        "fontFamily": "Inter",
+                        "fontSize": "12px",
+                        "fontWeight": "400",
+                        "lineHeight": "16px",
+                        "color": "#687386"
+                      }
+                    },
+                    {
+                      "id": "n9",
+                      "name": "button",
+                      "component": "Modal",
+                      "componentPath": [
+                        "RenderErrorBoundary",
+                        "AdminAssignPlanModalConcept",
+                        "AdminShell",
+                        "Modal"
+                      ],
+                      "sourceFile": "src/pages/AdminConcepts.tsx:512",
+                      "tag": "button",
+                      "kind": "button",
+                      "classes": "shrink-0 rounded-[var(--radius-full)] p-1 text-text-secondary",
+                      "rect": {
+                        "x": 346,
+                        "y": 240,
+                        "w": 28,
+                        "h": 28
+                      },
+                      "styles": {
+                        "fontFamily": "Inter",
+                        "fontSize": "16px",
+                        "fontWeight": "400",
+                        "lineHeight": "24px",
+                        "color": "#687386",
+                        "borderRadius": "999px",
+                        "padding": "4px"
+                      },
+                      "children": [
+                        {
+                          "id": "n8",
+                          "name": "svg",
+                          "component": "Modal",
+                          "componentPath": [
+                            "RenderErrorBoundary",
+                            "AdminAssignPlanModalConcept",
+                            "AdminShell",
+                            "Modal"
+                          ],
+                          "sourceFile": "src/pages/AdminConcepts.tsx:512",
+                          "tag": "svg",
+                          "kind": "image",
+                          "rect": {
+                            "x": 350,
+                            "y": 244,
+                            "w": 20,
+                            "h": 20
+                          },
+                          "styles": {}
+                        }
+                      ]
+                    },
+                    {
+                      "id": "n10",
+                      "name": "Yillik dasturlar (1 → 2 → 3 yil)",
+                      "component": "Modal",
+                      "componentPath": [
+                        "RenderErrorBoundary",
+                        "AdminAssignPlanModalConcept",
+                        "AdminShell",
+                        "Modal"
+                      ],
+                      "sourceFile": "src/pages/AdminConcepts.tsx:512",
+                      "tag": "p",
+                      "kind": "text",
+                      "text": "Yillik dasturlar (1 → 2 → 3 yil)",
+                      "classes": "kk-label mb-1.5",
+                      "rect": {
+                        "x": 16,
+                        "y": 294,
+                        "w": 358,
+                        "h": 16
+                      },
+                      "styles": {
+                        "fontFamily": "Inter",
+                        "fontSize": "12px",
+                        "fontWeight": "600",
+                        "lineHeight": "16px",
+                        "color": "#687386"
+                      }
+                    },
+                    {
+                      "id": "n12",
+                      "name": "span",
+                      "component": "Modal",
+                      "componentPath": [
+                        "RenderErrorBoundary",
+                        "AdminAssignPlanModalConcept",
+                        "AdminShell",
+                        "Modal"
+                      ],
+                      "sourceFile": "src/pages/AdminConcepts.tsx:512",
+                      "tag": "span",
+                      "kind": "section",
+                      "classes": "flex h-5 w-5 shrink-0 items-center justify-center rounded-md bg-success",
+                      "rect": {
+                        "x": 27,
+                        "y": 333,
+                        "w": 20,
+                        "h": 20
+                      },
+                      "styles": {
+                        "background": "#218653",
+                        "borderRadius": "14px"
+                      },
+                      "children": [
+                        {
+                          "id": "n11",
+                          "name": "Check",
+                          "component": "Check",
+                          "componentPath": [
+                            "AdminAssignPlanModalConcept",
+                            "AdminShell",
+                            "Modal",
+                            "Check"
+                          ],
+                          "sourceFile": "src/pages/AdminConcepts.tsx:524",
+                          "tag": "svg",
+                          "kind": "component",
+                          "rect": {
+                            "x": 31,
+                            "y": 337,
+                            "w": 13,
+                            "h": 13
+                          },
+                          "styles": {}
+                        }
+                      ]
+                    },
+                    {
+                      "id": "n13",
+                      "name": "1-yil · Men va men yashayotgan olam",
+                      "component": "Modal",
+                      "componentPath": [
+                        "RenderErrorBoundary",
+                        "AdminAssignPlanModalConcept",
+                        "AdminShell",
+                        "Modal"
+                      ],
+                      "sourceFile": "src/pages/AdminConcepts.tsx:512",
+                      "tag": "p",
+                      "kind": "text",
+                      "text": "1-yil · Men va men yashayotgan olam",
+                      "classes": "text-xs font-extrabold text-text",
+                      "rect": {
+                        "x": 57,
+                        "y": 327,
+                        "w": 260,
+                        "h": 16
+                      },
+                      "styles": {
+                        "fontFamily": "Inter",
+                        "fontSize": "12px",
+                        "fontWeight": "800",
+                        "lineHeight": "16px",
+                        "color": "#303744"
+                      }
+                    },
+                    {
+                      "id": "n14",
+                      "name": "12 oy · Joriy faol reja (5-oyda)",
+                      "component": "Modal",
+                      "componentPath": [
+                        "RenderErrorBoundary",
+                        "AdminAssignPlanModalConcept",
+                        "AdminShell",
+                        "Modal"
+                      ],
+                      "sourceFile": "src/pages/AdminConcepts.tsx:512",
+                      "tag": "p",
+                      "kind": "text",
+                      "text": "12 oy · Joriy faol reja (5-oyda)",
+                      "classes": "text-[11px] text-text-secondary",
+                      "rect": {
+                        "x": 57,
+                        "y": 343,
+                        "w": 260,
+                        "h": 17
+                      },
+                      "styles": {
+                        "fontFamily": "Inter",
+                        "fontSize": "11px",
+                        "fontWeight": "400",
+                        "lineHeight": "17px",
+                        "color": "#687386"
+                      }
+                    },
+                    {
+                      "id": "n15",
+                      "name": "Faol",
+                      "component": "Modal",
+                      "componentPath": [
+                        "RenderErrorBoundary",
+                        "AdminAssignPlanModalConcept",
+                        "AdminShell",
+                        "Modal"
+                      ],
+                      "sourceFile": "src/pages/AdminConcepts.tsx:512",
+                      "tag": "span",
+                      "kind": "text",
+                      "text": "Faol",
+                      "classes": "rounded-full bg-success-soft px-2 py-0.5 text-[10px] font-bold text-success",
+                      "rect": {
+                        "x": 327,
+                        "y": 334,
+                        "w": 36,
+                        "h": 19
+                      },
+                      "styles": {
+                        "fontFamily": "Inter",
+                        "fontSize": "10px",
+                        "fontWeight": "700",
+                        "lineHeight": "15px",
+                        "color": "#218653",
+                        "background": "#e3f3ea",
+                        "borderRadius": "33554400px",
+                        "padding": "2px 8px"
+                      }
+                    },
+                    {
+                      "id": "n17",
+                      "name": "span",
+                      "component": "Modal",
+                      "componentPath": [
+                        "RenderErrorBoundary",
+                        "AdminAssignPlanModalConcept",
+                        "AdminShell",
+                        "Modal"
+                      ],
+                      "sourceFile": "src/pages/AdminConcepts.tsx:512",
+                      "tag": "span",
+                      "kind": "section",
+                      "classes": "flex h-5 w-5 shrink-0 items-center justify-center rounded-md bg-accent",
+                      "rect": {
+                        "x": 28,
+                        "y": 405,
+                        "w": 20,
+                        "h": 20
+                      },
+                      "styles": {
+                        "background": "#3478d4",
+                        "borderRadius": "14px"
+                      },
+                      "children": [
+                        {
+                          "id": "n16",
+                          "name": "Check",
+                          "component": "Check",
+                          "componentPath": [
+                            "AdminAssignPlanModalConcept",
+                            "AdminShell",
+                            "Modal",
+                            "Check"
+                          ],
+                          "sourceFile": "src/pages/AdminConcepts.tsx:539",
+                          "tag": "svg",
+                          "kind": "component",
+                          "rect": {
+                            "x": 32,
+                            "y": 408,
+                            "w": 13,
+                            "h": 13
+                          },
+                          "styles": {}
+                        }
+                      ]
+                    },
+                    {
+                      "id": "n18",
+                      "name": "2-yil · Tabiat va kashfiyotlar (+12 oy)",
+                      "component": "Modal",
+                      "componentPath": [
+                        "RenderErrorBoundary",
+                        "AdminAssignPlanModalConcept",
+                        "AdminShell",
+                        "Modal"
+                      ],
+                      "sourceFile": "src/pages/AdminConcepts.tsx:512",
+                      "tag": "p",
+                      "kind": "text",
+                      "text": "2-yil · Tabiat va kashfiyotlar (+12 oy)",
+                      "classes": "text-xs font-extrabold text-text",
+                      "rect": {
+                        "x": 58,
+                        "y": 391,
+                        "w": 211,
+                        "h": 32
+                      },
+                      "styles": {
+                        "fontFamily": "Inter",
+                        "fontSize": "12px",
+                        "fontWeight": "800",
+                        "lineHeight": "16px",
+                        "color": "#303744"
+                      }
+                    },
+                    {
+                      "id": "n19",
+                      "name": "1-yil tugashi bilan avtomatik davom etadi",
+                      "component": "Modal",
+                      "componentPath": [
+                        "RenderErrorBoundary",
+                        "AdminAssignPlanModalConcept",
+                        "AdminShell",
+                        "Modal"
+                      ],
+                      "sourceFile": "src/pages/AdminConcepts.tsx:512",
+                      "tag": "p",
+                      "kind": "text",
+                      "text": "1-yil tugashi bilan avtomatik davom etadi",
+                      "classes": "text-[11px] text-accent",
+                      "rect": {
+                        "x": 58,
+                        "y": 423,
+                        "w": 211,
+                        "h": 17
+                      },
+                      "styles": {
+                        "fontFamily": "Inter",
+                        "fontSize": "11px",
+                        "fontWeight": "400",
+                        "lineHeight": "17px",
+                        "color": "#3478d4"
+                      }
+                    },
+                    {
+                      "id": "n20",
+                      "name": "Qo‘shilmoqda",
+                      "component": "Modal",
+                      "componentPath": [
+                        "RenderErrorBoundary",
+                        "AdminAssignPlanModalConcept",
+                        "AdminShell",
+                        "Modal"
+                      ],
+                      "sourceFile": "src/pages/AdminConcepts.tsx:512",
+                      "tag": "span",
+                      "kind": "text",
+                      "text": "Qo‘shilmoqda",
+                      "classes": "rounded-full bg-accent px-2 py-0.5 text-[10px] font-bold text-white",
+                      "rect": {
+                        "x": 279,
+                        "y": 405,
+                        "w": 83,
+                        "h": 19
+                      },
+                      "styles": {
+                        "fontFamily": "Inter",
+                        "fontSize": "10px",
+                        "fontWeight": "700",
+                        "lineHeight": "15px",
+                        "color": "#ffffff",
+                        "background": "#3478d4",
+                        "borderRadius": "33554400px",
+                        "padding": "2px 8px"
+                      }
+                    },
+                    {
+                      "id": "n25",
+                      "name": "div",
+                      "component": "Modal",
+                      "componentPath": [
+                        "RenderErrorBoundary",
+                        "AdminAssignPlanModalConcept",
+                        "AdminShell",
+                        "Modal"
+                      ],
+                      "sourceFile": "src/pages/AdminConcepts.tsx:512",
+                      "tag": "div",
+                      "kind": "section",
+                      "classes": "flex items-center gap-2.5 rounded-[var(--radius-md)] border border-border bg-surface p-2.5",
+                      "rect": {
+                        "x": 16,
+                        "y": 459,
+                        "w": 358,
+                        "h": 55
+                      },
+                      "styles": {
+                        "background": "#ffffff",
+                        "borderRadius": "14px",
+                        "padding": "10px",
+                        "gap": "10px",
+                        "border": "1px solid #dce5f0"
+                      },
+                      "children": [
+                        {
+                          "id": "n22",
+                          "name": "span",
+                          "component": "Modal",
+                          "componentPath": [
+                            "RenderErrorBoundary",
+                            "AdminAssignPlanModalConcept",
+                            "AdminShell",
+                            "Modal"
+                          ],
+                          "sourceFile": "src/pages/AdminConcepts.tsx:512",
+                          "tag": "span",
+                          "kind": "section",
+                          "classes": "flex h-5 w-5 shrink-0 items-center justify-center rounded-md border",
+                          "rect": {
+                            "x": 27,
+                            "y": 476,
+                            "w": 20,
+                            "h": 20
+                          },
+                          "styles": {
+                            "background": "#e7f0fd",
+                            "borderRadius": "14px",
+                            "border": "1px solid #dce5f0"
+                          },
+                          "children": [
+                            {
+                              "id": "n21",
+                              "name": "Lock",
+                              "component": "Lock",
+                              "componentPath": [
+                                "AdminAssignPlanModalConcept",
+                                "AdminShell",
+                                "Modal",
+                                "Lock"
+                              ],
+                              "sourceFile": "src/pages/AdminConcepts.tsx:556",
+                              "tag": "svg",
+                              "kind": "component",
+                              "rect": {
+                                "x": 32,
+                                "y": 481,
+                                "w": 11,
+                                "h": 11
+                              },
+                              "styles": {}
+                            }
+                          ]
+                        },
+                        {
+                          "id": "n23",
+                          "name": "3-yil · Katta olam sari (+12 oy)",
+                          "component": "Modal",
+                          "componentPath": [
+                            "RenderErrorBoundary",
+                            "AdminAssignPlanModalConcept",
+                            "AdminShell",
+                            "Modal"
+                          ],
+                          "sourceFile": "src/pages/AdminConcepts.tsx:512",
+                          "tag": "p",
+                          "kind": "text",
+                          "text": "3-yil · Katta olam sari (+12 oy)",
+                          "classes": "text-xs font-bold text-text",
+                          "rect": {
+                            "x": 57,
+                            "y": 470,
+                            "w": 306,
+                            "h": 16
+                          },
+                          "styles": {
+                            "fontFamily": "Inter",
+                            "fontSize": "12px",
+                            "fontWeight": "700",
+                            "lineHeight": "16px",
+                            "color": "#303744"
+                          }
+                        },
+                        {
+                          "id": "n24",
+                          "name": "Xohlasangiz hozir yoki keyinroq qo‘shish mum",
+                          "component": "Modal",
+                          "componentPath": [
+                            "RenderErrorBoundary",
+                            "AdminAssignPlanModalConcept",
+                            "AdminShell",
+                            "Modal"
+                          ],
+                          "sourceFile": "src/pages/AdminConcepts.tsx:512",
+                          "tag": "p",
+                          "kind": "text",
+                          "text": "Xohlasangiz hozir yoki keyinroq qo‘shish mum",
+                          "classes": "text-[11px] text-text-secondary",
+                          "rect": {
+                            "x": 57,
+                            "y": 486,
+                            "w": 306,
+                            "h": 17
+                          },
+                          "styles": {
+                            "fontFamily": "Inter",
+                            "fontSize": "11px",
+                            "fontWeight": "400",
+                            "lineHeight": "17px",
+                            "color": "#687386"
+                          }
+                        }
+                      ]
+                    },
+                    {
+                      "id": "n26",
+                      "name": "Boshlash / Davom etish qadami",
+                      "component": "Modal",
+                      "componentPath": [
+                        "RenderErrorBoundary",
+                        "AdminAssignPlanModalConcept",
+                        "AdminShell",
+                        "Modal"
+                      ],
+                      "sourceFile": "src/pages/AdminConcepts.tsx:512",
+                      "tag": "p",
+                      "kind": "text",
+                      "text": "Boshlash / Davom etish qadami",
+                      "classes": "kk-label mb-1.5",
+                      "rect": {
+                        "x": 16,
+                        "y": 528,
+                        "w": 358,
+                        "h": 16
+                      },
+                      "styles": {
+                        "fontFamily": "Inter",
+                        "fontSize": "12px",
+                        "fontWeight": "600",
+                        "lineHeight": "16px",
+                        "color": "#687386"
+                      }
+                    },
+                    {
+                      "id": "n28",
+                      "name": "Button · Hozirgi qadamidan",
+                      "component": "Modal",
+                      "componentPath": [
+                        "RenderErrorBoundary",
+                        "AdminAssignPlanModalConcept",
+                        "AdminShell",
+                        "Modal"
+                      ],
+                      "sourceFile": "src/pages/AdminConcepts.tsx:512",
+                      "tag": "button",
+                      "kind": "button",
+                      "text": "Hozirgi qadamidan",
+                      "classes": "rounded-[var(--radius-sm)] border border-accent bg-accent-soft px-2.5 py-2 text-left text-xs",
+                      "rect": {
+                        "x": 16,
+                        "y": 550,
+                        "w": 176,
+                        "h": 47
+                      },
+                      "styles": {
+                        "fontFamily": "Inter",
+                        "fontSize": "12px",
+                        "fontWeight": "700",
+                        "lineHeight": "16px",
+                        "color": "#3478d4",
+                        "background": "#e4eefc",
+                        "borderRadius": "10px",
+                        "padding": "8px 10px",
+                        "border": "1px solid #3478d4"
+                      },
+                      "children": [
+                        {
+                          "id": "n27",
+                          "name": "5-oy · 7-qadam",
+                          "component": "Modal",
+                          "componentPath": [
+                            "RenderErrorBoundary",
+                            "AdminAssignPlanModalConcept",
+                            "AdminShell",
+                            "Modal"
+                          ],
+                          "sourceFile": "src/pages/AdminConcepts.tsx:512",
+                          "tag": "span",
+                          "kind": "text",
+                          "text": "5-oy · 7-qadam",
+                          "classes": "block text-[10px] font-normal text-text-secondary",
+                          "rect": {
+                            "x": 27,
+                            "y": 575,
+                            "w": 154,
+                            "h": 13
+                          },
+                          "styles": {
+                            "fontFamily": "Inter",
+                            "fontSize": "10px",
+                            "fontWeight": "400",
+                            "lineHeight": "13px",
+                            "color": "#687386"
+                          }
+                        }
+                      ]
+                    },
+                    {
+                      "id": "n30",
+                      "name": "Button · Boshqa qadamdan",
+                      "component": "Modal",
+                      "componentPath": [
+                        "RenderErrorBoundary",
+                        "AdminAssignPlanModalConcept",
+                        "AdminShell",
+                        "Modal"
+                      ],
+                      "sourceFile": "src/pages/AdminConcepts.tsx:512",
+                      "tag": "button",
+                      "kind": "button",
+                      "text": "Boshqa qadamdan",
+                      "classes": "rounded-[var(--radius-sm)] border border-border bg-surface px-2.5 py-2 text-left text-xs",
+                      "rect": {
+                        "x": 198,
+                        "y": 550,
+                        "w": 176,
+                        "h": 47
+                      },
+                      "styles": {
+                        "fontFamily": "Inter",
+                        "fontSize": "12px",
+                        "fontWeight": "700",
+                        "lineHeight": "16px",
+                        "color": "#303744",
+                        "background": "#ffffff",
+                        "borderRadius": "10px",
+                        "padding": "8px 10px",
+                        "border": "1px solid #dce5f0"
+                      },
+                      "children": [
+                        {
+                          "id": "n29",
+                          "name": "Qo‘lda tanlash",
+                          "component": "Modal",
+                          "componentPath": [
+                            "RenderErrorBoundary",
+                            "AdminAssignPlanModalConcept",
+                            "AdminShell",
+                            "Modal"
+                          ],
+                          "sourceFile": "src/pages/AdminConcepts.tsx:512",
+                          "tag": "span",
+                          "kind": "text",
+                          "text": "Qo‘lda tanlash",
+                          "classes": "block text-[10px] font-normal text-text-secondary",
+                          "rect": {
+                            "x": 209,
+                            "y": 575,
+                            "w": 154,
+                            "h": 13
+                          },
+                          "styles": {
+                            "fontFamily": "Inter",
+                            "fontSize": "10px",
+                            "fontWeight": "400",
+                            "lineHeight": "13px",
+                            "color": "#687386"
+                          }
+                        }
+                      ]
+                    },
+                    {
+                      "id": "n33",
+                      "name": "div",
+                      "component": "Modal",
+                      "componentPath": [
+                        "RenderErrorBoundary",
+                        "AdminAssignPlanModalConcept",
+                        "AdminShell",
+                        "Modal"
+                      ],
+                      "sourceFile": "src/pages/AdminConcepts.tsx:512",
+                      "tag": "div",
+                      "kind": "section",
+                      "classes": "flex items-center justify-between rounded-[var(--radius-md)] bg-bg-subtle px-3 py-2 text-xs",
+                      "rect": {
+                        "x": 16,
+                        "y": 611,
+                        "w": 358,
+                        "h": 36
+                      },
+                      "styles": {
+                        "background": "#e7f0fd",
+                        "borderRadius": "14px",
+                        "padding": "8px 12px"
+                      },
+                      "children": [
+                        {
+                          "id": "n31",
+                          "name": "Materiallar oldindan ochilsin",
+                          "component": "Modal",
+                          "componentPath": [
+                            "RenderErrorBoundary",
+                            "AdminAssignPlanModalConcept",
+                            "AdminShell",
+                            "Modal"
+                          ],
+                          "sourceFile": "src/pages/AdminConcepts.tsx:512",
+                          "tag": "span",
+                          "kind": "text",
+                          "text": "Materiallar oldindan ochilsin",
+                          "classes": "font-semibold text-text",
+                          "rect": {
+                            "x": 28,
+                            "y": 621,
+                            "w": 163,
+                            "h": 16
+                          },
+                          "styles": {
+                            "fontFamily": "Inter",
+                            "fontSize": "12px",
+                            "fontWeight": "600",
+                            "lineHeight": "16px",
+                            "color": "#303744"
+                          }
+                        },
+                        {
+                          "id": "n32",
+                          "name": "10 kun oldin",
+                          "component": "Modal",
+                          "componentPath": [
+                            "RenderErrorBoundary",
+                            "AdminAssignPlanModalConcept",
+                            "AdminShell",
+                            "Modal"
+                          ],
+                          "sourceFile": "src/pages/AdminConcepts.tsx:512",
+                          "tag": "span",
+                          "kind": "text",
+                          "text": "10 kun oldin",
+                          "classes": "rounded-full bg-warning-soft px-2 py-0.5 font-bold text-warning",
+                          "rect": {
+                            "x": 276,
+                            "y": 619,
+                            "w": 86,
+                            "h": 20
+                          },
+                          "styles": {
+                            "fontFamily": "Inter",
+                            "fontSize": "12px",
+                            "fontWeight": "700",
+                            "lineHeight": "16px",
+                            "color": "#d97706",
+                            "background": "#fdf0dd",
+                            "borderRadius": "33554400px",
+                            "padding": "2px 8px"
+                          }
+                        }
+                      ]
+                    },
+                    {
+                      "id": "n34",
+                      "name": "Sabab / Izoh",
+                      "component": "Modal",
+                      "componentPath": [
+                        "RenderErrorBoundary",
+                        "AdminAssignPlanModalConcept",
+                        "AdminShell",
+                        "Modal"
+                      ],
+                      "sourceFile": "src/pages/AdminConcepts.tsx:512",
+                      "tag": "p",
+                      "kind": "text",
+                      "text": "Sabab / Izoh",
+                      "classes": "kk-label mb-1",
+                      "rect": {
+                        "x": 16,
+                        "y": 661,
+                        "w": 358,
+                        "h": 16
+                      },
+                      "styles": {
+                        "fontFamily": "Inter",
+                        "fontSize": "12px",
+                        "fontWeight": "600",
+                        "lineHeight": "16px",
+                        "color": "#687386"
+                      }
+                    },
+                    {
+                      "id": "n35",
+                      "name": "2-yillik davomiy dasturga o‘tkazildi",
+                      "component": "Modal",
+                      "componentPath": [
+                        "RenderErrorBoundary",
+                        "AdminAssignPlanModalConcept",
+                        "AdminShell",
+                        "Modal"
+                      ],
+                      "sourceFile": "src/pages/AdminConcepts.tsx:512",
+                      "tag": "div",
+                      "kind": "section",
+                      "text": "2-yillik davomiy dasturga o‘tkazildi",
+                      "classes": "rounded-[var(--radius-sm)] border border-border bg-bg-subtle px-3 py-2 text-xs text-text",
+                      "rect": {
+                        "x": 16,
+                        "y": 681,
+                        "w": 358,
+                        "h": 34
+                      },
+                      "styles": {
+                        "fontFamily": "Inter",
+                        "fontSize": "12px",
+                        "fontWeight": "400",
+                        "lineHeight": "16px",
+                        "color": "#303744",
+                        "background": "#e7f0fd",
+                        "borderRadius": "10px",
+                        "padding": "8px 12px",
+                        "border": "1px solid #dce5f0"
+                      }
+                    },
+                    {
+                      "id": "n36",
+                      "name": "Audit jurnaliga yoziladi. A’zoning avvalgi b",
+                      "component": "Modal",
+                      "componentPath": [
+                        "RenderErrorBoundary",
+                        "AdminAssignPlanModalConcept",
+                        "AdminShell",
+                        "Modal"
+                      ],
+                      "sourceFile": "src/pages/AdminConcepts.tsx:512",
+                      "tag": "p",
+                      "kind": "text",
+                      "text": "Audit jurnaliga yoziladi. A’zoning avvalgi b",
+                      "classes": "mt-1.5 text-[11px] text-text-secondary",
+                      "rect": {
+                        "x": 16,
+                        "y": 721,
+                        "w": 358,
+                        "h": 33
+                      },
+                      "styles": {
+                        "fontFamily": "Inter",
+                        "fontSize": "11px",
+                        "fontWeight": "400",
+                        "lineHeight": "17px",
+                        "color": "#687386"
+                      }
+                    },
+                    {
+                      "id": "n37",
+                      "name": "Button · 2-yilgacha uzaytirish (+12 oy)",
+                      "component": "Modal",
+                      "componentPath": [
+                        "RenderErrorBoundary",
+                        "AdminAssignPlanModalConcept",
+                        "AdminShell",
+                        "Modal"
+                      ],
+                      "sourceFile": "src/pages/AdminConcepts.tsx:512",
+                      "tag": "button",
+                      "kind": "button",
+                      "text": "2-yilgacha uzaytirish (+12 oy)",
+                      "classes": "w-full rounded-[var(--radius-md)] bg-accent py-3 text-sm font-extrabold text-on-accent",
+                      "rect": {
+                        "x": 16,
+                        "y": 768,
+                        "w": 358,
+                        "h": 44
+                      },
+                      "styles": {
+                        "fontFamily": "Inter",
+                        "fontSize": "14px",
+                        "fontWeight": "800",
+                        "lineHeight": "20px",
+                        "color": "#ffffff",
+                        "background": "#3478d4",
+                        "borderRadius": "14px",
+                        "padding": "12px 0px"
+                      }
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "n56",
+          "name": "div",
+          "component": "AdminShell",
+          "componentPath": [
+            "DataRoutes2",
+            "RenderErrorBoundary",
+            "AdminAssignPlanModalConcept",
+            "AdminShell"
+          ],
+          "sourceFile": "src/pages/AdminConcepts.tsx:503",
+          "tag": "div",
+          "kind": "section",
+          "classes": "tgui-7a5facec9dc28fae tgui-01790b7e59088ea5 tgui-53cb2ebed0c3b08f kk-tabbar fixed bottom-0 left-0 right-0",
+          "rect": {
+            "x": 0,
+            "y": 776,
+            "w": 390,
+            "h": 68
+          },
+          "styles": {
+            "background": "#e7f0fd",
+            "padding": "0px 4px"
+          },
+          "children": [
+            {
+              "id": "n43",
+              "name": "button",
+              "component": "AdminShell",
+              "componentPath": [
+                "DataRoutes2",
+                "RenderErrorBoundary",
+                "AdminAssignPlanModalConcept",
+                "AdminShell"
+              ],
+              "sourceFile": "src/pages/AdminConcepts.tsx:503",
+              "tag": "button",
+              "kind": "button",
+              "classes": "tgui-b5d680db78c4cc2e tgui-7c5d6c1f6bbe3eaf tgui-64cd0db020a9bacf",
+              "rect": {
+                "x": 4,
+                "y": 776,
+                "w": 76,
+                "h": 68
+              },
+              "styles": {
+                "fontFamily": "Inter",
+                "fontSize": "16px",
+                "fontWeight": "400",
+                "lineHeight": "24px",
+                "color": "#a2acb0",
+                "padding": "12px 2px 16px 2px",
+                "gap": "4px"
+              },
+              "children": [
+                {
+                  "id": "n41",
+                  "name": "LayoutDashboard",
+                  "component": "LayoutDashboard",
+                  "componentPath": [
+                    "RenderErrorBoundary",
+                    "AdminAssignPlanModalConcept",
+                    "AdminShell",
+                    "LayoutDashboard"
+                  ],
+                  "sourceFile": "src/pages/AdminConcepts.tsx:53",
+                  "tag": "svg",
+                  "kind": "component",
+                  "rect": {
+                    "x": 32,
+                    "y": 790,
+                    "w": 20,
+                    "h": 20
+                  },
+                  "styles": {}
+                },
+                {
+                  "id": "n42",
+                  "name": "Panel",
+                  "component": "AdminShell",
+                  "componentPath": [
+                    "DataRoutes2",
+                    "RenderErrorBoundary",
+                    "AdminAssignPlanModalConcept",
+                    "AdminShell"
+                  ],
+                  "sourceFile": "src/pages/AdminConcepts.tsx:503",
+                  "tag": "span",
+                  "kind": "text",
+                  "text": "Panel",
+                  "classes": "tgui-c3e2e598bd70eee6 tgui-080a44e6ac3f4d27 tgui-809f1f8a3f64154d tgui-2916d621b0ea5857 tgui-aeab497081949a15",
+                  "rect": {
+                    "x": 28,
+                    "y": 816,
+                    "w": 28,
+                    "h": 12
+                  },
+                  "styles": {
+                    "fontFamily": "system-ui",
+                    "fontSize": "10px",
+                    "fontWeight": "600",
+                    "lineHeight": "12px",
+                    "color": "#a2acb0"
+                  }
+                }
+              ]
+            },
+            {
+              "id": "n46",
+              "name": "button",
+              "component": "AdminShell",
+              "componentPath": [
+                "DataRoutes2",
+                "RenderErrorBoundary",
+                "AdminAssignPlanModalConcept",
+                "AdminShell"
+              ],
+              "sourceFile": "src/pages/AdminConcepts.tsx:503",
+              "tag": "button",
+              "kind": "button",
+              "classes": "tgui-b5d680db78c4cc2e tgui-7c5d6c1f6bbe3eaf tgui-64cd0db020a9bacf",
+              "rect": {
+                "x": 80,
+                "y": 776,
+                "w": 76,
+                "h": 68
+              },
+              "styles": {
+                "fontFamily": "Inter",
+                "fontSize": "16px",
+                "fontWeight": "400",
+                "lineHeight": "24px",
+                "color": "#a2acb0",
+                "padding": "12px 2px 16px 2px",
+                "gap": "4px"
+              },
+              "children": [
+                {
+                  "id": "n44",
+                  "name": "ChartColumn",
+                  "component": "ChartColumn",
+                  "componentPath": [
+                    "RenderErrorBoundary",
+                    "AdminAssignPlanModalConcept",
+                    "AdminShell",
+                    "ChartColumn"
+                  ],
+                  "sourceFile": "src/pages/AdminConcepts.tsx:53",
+                  "tag": "svg",
+                  "kind": "component",
+                  "rect": {
+                    "x": 109,
+                    "y": 790,
+                    "w": 20,
+                    "h": 20
+                  },
+                  "styles": {}
+                },
+                {
+                  "id": "n45",
+                  "name": "Statistika",
+                  "component": "AdminShell",
+                  "componentPath": [
+                    "DataRoutes2",
+                    "RenderErrorBoundary",
+                    "AdminAssignPlanModalConcept",
+                    "AdminShell"
+                  ],
+                  "sourceFile": "src/pages/AdminConcepts.tsx:503",
+                  "tag": "span",
+                  "kind": "text",
+                  "text": "Statistika",
+                  "classes": "tgui-c3e2e598bd70eee6 tgui-080a44e6ac3f4d27 tgui-809f1f8a3f64154d tgui-2916d621b0ea5857 tgui-aeab497081949a15",
+                  "rect": {
+                    "x": 95,
+                    "y": 816,
+                    "w": 48,
+                    "h": 12
+                  },
+                  "styles": {
+                    "fontFamily": "system-ui",
+                    "fontSize": "10px",
+                    "fontWeight": "600",
+                    "lineHeight": "12px",
+                    "color": "#a2acb0"
+                  }
+                }
+              ]
+            },
+            {
+              "id": "n49",
+              "name": "button",
+              "component": "AdminShell",
+              "componentPath": [
+                "DataRoutes2",
+                "RenderErrorBoundary",
+                "AdminAssignPlanModalConcept",
+                "AdminShell"
+              ],
+              "sourceFile": "src/pages/AdminConcepts.tsx:503",
+              "tag": "button",
+              "kind": "button",
+              "classes": "tgui-b5d680db78c4cc2e tgui-7c5d6c1f6bbe3eaf tgui-64cd0db020a9bacf tgui-e6658d0b8927f95e",
+              "rect": {
+                "x": 157,
+                "y": 776,
+                "w": 76,
+                "h": 68
+              },
+              "styles": {
+                "fontFamily": "Inter",
+                "fontSize": "16px",
+                "fontWeight": "400",
+                "lineHeight": "24px",
+                "color": "#3478d4",
+                "padding": "12px 2px 16px 2px",
+                "gap": "4px"
+              },
+              "children": [
+                {
+                  "id": "n47",
+                  "name": "Users",
+                  "component": "Users",
+                  "componentPath": [
+                    "RenderErrorBoundary",
+                    "AdminAssignPlanModalConcept",
+                    "AdminShell",
+                    "Users"
+                  ],
+                  "sourceFile": "src/pages/AdminConcepts.tsx:53",
+                  "tag": "svg",
+                  "kind": "component",
+                  "rect": {
+                    "x": 185,
+                    "y": 790,
+                    "w": 20,
+                    "h": 20
+                  },
+                  "styles": {}
+                },
+                {
+                  "id": "n48",
+                  "name": "A'zolar",
+                  "component": "AdminShell",
+                  "componentPath": [
+                    "DataRoutes2",
+                    "RenderErrorBoundary",
+                    "AdminAssignPlanModalConcept",
+                    "AdminShell"
+                  ],
+                  "sourceFile": "src/pages/AdminConcepts.tsx:503",
+                  "tag": "span",
+                  "kind": "text",
+                  "text": "A'zolar",
+                  "classes": "tgui-c3e2e598bd70eee6 tgui-080a44e6ac3f4d27 tgui-809f1f8a3f64154d tgui-2916d621b0ea5857 tgui-aeab497081949a15",
+                  "rect": {
+                    "x": 178,
+                    "y": 816,
+                    "w": 35,
+                    "h": 12
+                  },
+                  "styles": {
+                    "fontFamily": "system-ui",
+                    "fontSize": "10px",
+                    "fontWeight": "600",
+                    "lineHeight": "12px",
+                    "color": "#3478d4"
+                  }
+                }
+              ]
+            },
+            {
+              "id": "n52",
+              "name": "button",
+              "component": "AdminShell",
+              "componentPath": [
+                "DataRoutes2",
+                "RenderErrorBoundary",
+                "AdminAssignPlanModalConcept",
+                "AdminShell"
+              ],
+              "sourceFile": "src/pages/AdminConcepts.tsx:503",
+              "tag": "button",
+              "kind": "button",
+              "classes": "tgui-b5d680db78c4cc2e tgui-7c5d6c1f6bbe3eaf tgui-64cd0db020a9bacf",
+              "rect": {
+                "x": 233,
+                "y": 776,
+                "w": 76,
+                "h": 68
+              },
+              "styles": {
+                "fontFamily": "Inter",
+                "fontSize": "16px",
+                "fontWeight": "400",
+                "lineHeight": "24px",
+                "color": "#a2acb0",
+                "padding": "12px 2px 16px 2px",
+                "gap": "4px"
+              },
+              "children": [
+                {
+                  "id": "n50",
+                  "name": "Trophy",
+                  "component": "Trophy",
+                  "componentPath": [
+                    "RenderErrorBoundary",
+                    "AdminAssignPlanModalConcept",
+                    "AdminShell",
+                    "Trophy"
+                  ],
+                  "sourceFile": "src/pages/AdminConcepts.tsx:53",
+                  "tag": "svg",
+                  "kind": "component",
+                  "rect": {
+                    "x": 261,
+                    "y": 790,
+                    "w": 20,
+                    "h": 20
+                  },
+                  "styles": {}
+                },
+                {
+                  "id": "n51",
+                  "name": "Challenge",
+                  "component": "AdminShell",
+                  "componentPath": [
+                    "DataRoutes2",
+                    "RenderErrorBoundary",
+                    "AdminAssignPlanModalConcept",
+                    "AdminShell"
+                  ],
+                  "sourceFile": "src/pages/AdminConcepts.tsx:503",
+                  "tag": "span",
+                  "kind": "text",
+                  "text": "Challenge",
+                  "classes": "tgui-c3e2e598bd70eee6 tgui-080a44e6ac3f4d27 tgui-809f1f8a3f64154d tgui-2916d621b0ea5857 tgui-aeab497081949a15",
+                  "rect": {
+                    "x": 246,
+                    "y": 816,
+                    "w": 50,
+                    "h": 12
+                  },
+                  "styles": {
+                    "fontFamily": "system-ui",
+                    "fontSize": "10px",
+                    "fontWeight": "600",
+                    "lineHeight": "12px",
+                    "color": "#a2acb0"
+                  }
+                }
+              ]
+            },
+            {
+              "id": "n55",
+              "name": "button",
+              "component": "AdminShell",
+              "componentPath": [
+                "DataRoutes2",
+                "RenderErrorBoundary",
+                "AdminAssignPlanModalConcept",
+                "AdminShell"
+              ],
+              "sourceFile": "src/pages/AdminConcepts.tsx:503",
+              "tag": "button",
+              "kind": "button",
+              "classes": "tgui-b5d680db78c4cc2e tgui-7c5d6c1f6bbe3eaf tgui-64cd0db020a9bacf",
+              "rect": {
+                "x": 310,
+                "y": 776,
+                "w": 76,
+                "h": 68
+              },
+              "styles": {
+                "fontFamily": "Inter",
+                "fontSize": "16px",
+                "fontWeight": "400",
+                "lineHeight": "24px",
+                "color": "#a2acb0",
+                "padding": "12px 2px 16px 2px",
+                "gap": "4px"
+              },
+              "children": [
+                {
+                  "id": "n53",
+                  "name": "Settings",
+                  "component": "Settings",
+                  "componentPath": [
+                    "RenderErrorBoundary",
+                    "AdminAssignPlanModalConcept",
+                    "AdminShell",
+                    "Settings"
+                  ],
+                  "sourceFile": "src/pages/AdminConcepts.tsx:53",
+                  "tag": "svg",
+                  "kind": "component",
+                  "rect": {
+                    "x": 338,
+                    "y": 790,
+                    "w": 20,
+                    "h": 20
+                  },
+                  "styles": {}
+                },
+                {
+                  "id": "n54",
+                  "name": "Sozlamalar",
+                  "component": "AdminShell",
+                  "componentPath": [
+                    "DataRoutes2",
+                    "RenderErrorBoundary",
+                    "AdminAssignPlanModalConcept",
+                    "AdminShell"
+                  ],
+                  "sourceFile": "src/pages/AdminConcepts.tsx:503",
+                  "tag": "span",
+                  "kind": "text",
+                  "text": "Sozlamalar",
+                  "classes": "tgui-c3e2e598bd70eee6 tgui-080a44e6ac3f4d27 tgui-809f1f8a3f64154d tgui-2916d621b0ea5857 tgui-aeab497081949a15",
+                  "rect": {
+                    "x": 320,
+                    "y": 816,
+                    "w": 56,
+                    "h": 12
+                  },
+                  "styles": {
+                    "fontFamily": "system-ui",
+                    "fontSize": "10px",
+                    "fontWeight": "600",
+                    "lineHeight": "12px",
+                    "color": "#a2acb0"
+                  }
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
