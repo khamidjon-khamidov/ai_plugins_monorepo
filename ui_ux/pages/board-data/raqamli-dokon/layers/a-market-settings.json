@@ -1,0 +1,2253 @@
+{
+  "version": 1,
+  "screenId": "a-market-settings",
+  "width": 390,
+  "height": 885,
+  "capturedAt": "2026-12-24 20:13",
+  "nodeCount": 83,
+  "nodes": [
+    {
+      "id": "n83",
+      "name": "RenderErrorBoundary",
+      "component": "RenderErrorBoundary",
+      "componentPath": [
+        "DataRoutes",
+        "RenderErrorBoundary"
+      ],
+      "sourceFile": "src/app/App.tsx:8",
+      "tag": "div",
+      "kind": "component",
+      "classes": "min-h-screen",
+      "rect": {
+        "x": 0,
+        "y": 0,
+        "w": 390,
+        "h": 885
+      },
+      "styles": {},
+      "children": [
+        {
+          "id": "n67",
+          "name": "MarketSettings",
+          "component": "MarketSettings",
+          "componentPath": [
+            "DataRoutes",
+            "RenderErrorBoundary",
+            "MarketDetail",
+            "MarketSettings"
+          ],
+          "sourceFile": "src/pages/market/market-detail/ui/MarketDetail.tsx:543",
+          "tag": "div",
+          "kind": "component",
+          "classes": "rd-container-x",
+          "rect": {
+            "x": 0,
+            "y": 0,
+            "w": 390,
+            "h": 885
+          },
+          "styles": {
+            "padding": "16px 16px 104px 16px"
+          },
+          "children": [
+            {
+              "id": "n3",
+              "name": "Header",
+              "component": "MarketSettings",
+              "componentPath": [
+                "DataRoutes",
+                "RenderErrorBoundary",
+                "MarketDetail",
+                "MarketSettings"
+              ],
+              "sourceFile": "src/pages/market/market-detail/ui/MarketDetail.tsx:543",
+              "tag": "header",
+              "kind": "section",
+              "rect": {
+                "x": 16,
+                "y": 16,
+                "w": 358,
+                "h": 49
+              },
+              "styles": {},
+              "children": [
+                {
+                  "id": "n1",
+                  "name": "Sozlamalar",
+                  "component": "MarketSettings",
+                  "componentPath": [
+                    "DataRoutes",
+                    "RenderErrorBoundary",
+                    "MarketDetail",
+                    "MarketSettings"
+                  ],
+                  "sourceFile": "src/pages/market/market-detail/ui/MarketDetail.tsx:543",
+                  "tag": "h1",
+                  "kind": "text",
+                  "text": "Sozlamalar",
+                  "classes": "text-[22px] font-bold tracking-[-0.025em] text-text",
+                  "rect": {
+                    "x": 16,
+                    "y": 16,
+                    "w": 358,
+                    "h": 33
+                  },
+                  "styles": {
+                    "fontFamily": "Inter",
+                    "fontSize": "22px",
+                    "fontWeight": "700",
+                    "lineHeight": "33px",
+                    "color": "#132f61"
+                  }
+                },
+                {
+                  "id": "n2",
+                  "name": "Ziyo Akademiyasi",
+                  "component": "MarketSettings",
+                  "componentPath": [
+                    "DataRoutes",
+                    "RenderErrorBoundary",
+                    "MarketDetail",
+                    "MarketSettings"
+                  ],
+                  "sourceFile": "src/pages/market/market-detail/ui/MarketDetail.tsx:543",
+                  "tag": "p",
+                  "kind": "text",
+                  "text": "Ziyo Akademiyasi",
+                  "classes": "text-xs text-text-tertiary",
+                  "rect": {
+                    "x": 16,
+                    "y": 49,
+                    "w": 358,
+                    "h": 16
+                  },
+                  "styles": {
+                    "fontFamily": "Inter",
+                    "fontSize": "12px",
+                    "fontWeight": "400",
+                    "lineHeight": "16px",
+                    "color": "#64748b"
+                  }
+                }
+              ]
+            },
+            {
+              "id": "n18",
+              "name": "section",
+              "component": "MarketSettings",
+              "componentPath": [
+                "DataRoutes",
+                "RenderErrorBoundary",
+                "MarketDetail",
+                "MarketSettings"
+              ],
+              "sourceFile": "src/pages/market/market-detail/ui/MarketDetail.tsx:543",
+              "tag": "section",
+              "kind": "section",
+              "classes": "mt-4",
+              "rect": {
+                "x": 16,
+                "y": 81,
+                "w": 358,
+                "h": 148
+              },
+              "styles": {},
+              "children": [
+                {
+                  "id": "n17",
+                  "name": "div",
+                  "component": "MarketSettings",
+                  "componentPath": [
+                    "DataRoutes",
+                    "RenderErrorBoundary",
+                    "MarketDetail",
+                    "MarketSettings"
+                  ],
+                  "sourceFile": "src/pages/market/market-detail/ui/MarketDetail.tsx:543",
+                  "tag": "div",
+                  "kind": "section",
+                  "classes": "rd-card overflow-hidden",
+                  "rect": {
+                    "x": 16,
+                    "y": 104,
+                    "w": 358,
+                    "h": 125
+                  },
+                  "styles": {
+                    "background": "#ffffff",
+                    "borderRadius": "20px",
+                    "border": "1px solid #132f6117"
+                  },
+                  "children": [
+                    {
+                      "id": "n9",
+                      "name": "button",
+                      "component": "MarketSettings",
+                      "componentPath": [
+                        "DataRoutes",
+                        "RenderErrorBoundary",
+                        "MarketDetail",
+                        "MarketSettings"
+                      ],
+                      "sourceFile": "src/pages/market/market-detail/ui/MarketDetail.tsx:543",
+                      "tag": "button",
+                      "kind": "button",
+                      "classes": "flex w-full items-center gap-3 px-3.5 py-3 text-left active:bg-bg-subtle",
+                      "rect": {
+                        "x": 17,
+                        "y": 105,
+                        "w": 356,
+                        "h": 61
+                      },
+                      "styles": {
+                        "fontFamily": "Inter",
+                        "fontSize": "16px",
+                        "fontWeight": "400",
+                        "lineHeight": "24px",
+                        "color": "#132f61",
+                        "padding": "12px 14px",
+                        "gap": "12px"
+                      },
+                      "children": [
+                        {
+                          "id": "n5",
+                          "name": "span",
+                          "component": "MarketSettings",
+                          "componentPath": [
+                            "DataRoutes",
+                            "RenderErrorBoundary",
+                            "MarketDetail",
+                            "MarketSettings"
+                          ],
+                          "sourceFile": "src/pages/market/market-detail/ui/MarketDetail.tsx:543",
+                          "tag": "span",
+                          "kind": "section",
+                          "classes": "flex h-9 w-9 shrink-0 items-center justify-center rounded-[11px] bg-bg",
+                          "rect": {
+                            "x": 31,
+                            "y": 117,
+                            "w": 36,
+                            "h": 36
+                          },
+                          "styles": {
+                            "background": "#f8f4ee",
+                            "borderRadius": "11px"
+                          },
+                          "children": [
+                            {
+                              "id": "n4",
+                              "name": "Store",
+                              "component": "Store",
+                              "componentPath": [
+                                "RenderErrorBoundary",
+                                "MarketDetail",
+                                "MarketSettings",
+                                "Store"
+                              ],
+                              "sourceFile": "src/pages/market/market-settings/ui/MarketSettings.tsx:143",
+                              "tag": "svg",
+                              "kind": "component",
+                              "rect": {
+                                "x": 41,
+                                "y": 127,
+                                "w": 17,
+                                "h": 17
+                              },
+                              "styles": {}
+                            }
+                          ]
+                        },
+                        {
+                          "id": "n6",
+                          "name": "Do'kon profili",
+                          "component": "MarketSettings",
+                          "componentPath": [
+                            "DataRoutes",
+                            "RenderErrorBoundary",
+                            "MarketDetail",
+                            "MarketSettings"
+                          ],
+                          "sourceFile": "src/pages/market/market-detail/ui/MarketDetail.tsx:543",
+                          "tag": "span",
+                          "kind": "text",
+                          "text": "Do'kon profili",
+                          "classes": "block text-[14px] font-semibold text-text",
+                          "rect": {
+                            "x": 79,
+                            "y": 117,
+                            "w": 252,
+                            "h": 21
+                          },
+                          "styles": {
+                            "fontFamily": "Inter",
+                            "fontSize": "14px",
+                            "fontWeight": "600",
+                            "lineHeight": "21px",
+                            "color": "#132f61"
+                          }
+                        },
+                        {
+                          "id": "n7",
+                          "name": "Muqova rasmi, nomi, tavsif va aloqa",
+                          "component": "MarketSettings",
+                          "componentPath": [
+                            "DataRoutes",
+                            "RenderErrorBoundary",
+                            "MarketDetail",
+                            "MarketSettings"
+                          ],
+                          "sourceFile": "src/pages/market/market-detail/ui/MarketDetail.tsx:543",
+                          "tag": "span",
+                          "kind": "text",
+                          "text": "Muqova rasmi, nomi, tavsif va aloqa",
+                          "classes": "block truncate text-xs text-text-tertiary",
+                          "rect": {
+                            "x": 79,
+                            "y": 138,
+                            "w": 252,
+                            "h": 16
+                          },
+                          "styles": {
+                            "fontFamily": "Inter",
+                            "fontSize": "12px",
+                            "fontWeight": "400",
+                            "lineHeight": "16px",
+                            "color": "#64748b"
+                          }
+                        },
+                        {
+                          "id": "n8",
+                          "name": "ChevronRight",
+                          "component": "ChevronRight",
+                          "componentPath": [
+                            "RenderErrorBoundary",
+                            "MarketDetail",
+                            "MarketSettings",
+                            "ChevronRight"
+                          ],
+                          "sourceFile": "src/pages/market/market-settings/ui/MarketSettings.tsx:151",
+                          "tag": "svg",
+                          "kind": "component",
+                          "rect": {
+                            "x": 343,
+                            "y": 127,
+                            "w": 16,
+                            "h": 16
+                          },
+                          "styles": {}
+                        }
+                      ]
+                    },
+                    {
+                      "id": "n16",
+                      "name": "button",
+                      "component": "MarketSettings",
+                      "componentPath": [
+                        "DataRoutes",
+                        "RenderErrorBoundary",
+                        "MarketDetail",
+                        "MarketSettings"
+                      ],
+                      "sourceFile": "src/pages/market/market-detail/ui/MarketDetail.tsx:543",
+                      "tag": "button",
+                      "kind": "button",
+                      "classes": "flex w-full items-center gap-3 border-t border-border px-3.5 py-3",
+                      "rect": {
+                        "x": 17,
+                        "y": 166,
+                        "w": 356,
+                        "h": 62
+                      },
+                      "styles": {
+                        "fontFamily": "Inter",
+                        "fontSize": "16px",
+                        "fontWeight": "400",
+                        "lineHeight": "24px",
+                        "color": "#132f61",
+                        "padding": "12px 14px",
+                        "gap": "12px",
+                        "border": "1px solid #132f6117"
+                      },
+                      "children": [
+                        {
+                          "id": "n11",
+                          "name": "span",
+                          "component": "MarketSettings",
+                          "componentPath": [
+                            "DataRoutes",
+                            "RenderErrorBoundary",
+                            "MarketDetail",
+                            "MarketSettings"
+                          ],
+                          "sourceFile": "src/pages/market/market-detail/ui/MarketDetail.tsx:543",
+                          "tag": "span",
+                          "kind": "section",
+                          "classes": "flex h-9 w-9 shrink-0 items-center justify-center rounded-[11px] bg-bg",
+                          "rect": {
+                            "x": 31,
+                            "y": 179,
+                            "w": 36,
+                            "h": 36
+                          },
+                          "styles": {
+                            "background": "#f8f4ee",
+                            "borderRadius": "11px"
+                          },
+                          "children": [
+                            {
+                              "id": "n10",
+                              "name": "CreditCard",
+                              "component": "CreditCard",
+                              "componentPath": [
+                                "RenderErrorBoundary",
+                                "MarketDetail",
+                                "MarketSettings",
+                                "CreditCard"
+                              ],
+                              "sourceFile": "src/pages/market/market-settings/ui/MarketSettings.tsx:167",
+                              "tag": "svg",
+                              "kind": "component",
+                              "rect": {
+                                "x": 41,
+                                "y": 189,
+                                "w": 17,
+                                "h": 17
+                              },
+                              "styles": {}
+                            }
+                          ]
+                        },
+                        {
+                          "id": "n12",
+                          "name": "To'lov kartasi",
+                          "component": "MarketSettings",
+                          "componentPath": [
+                            "DataRoutes",
+                            "RenderErrorBoundary",
+                            "MarketDetail",
+                            "MarketSettings"
+                          ],
+                          "sourceFile": "src/pages/market/market-detail/ui/MarketDetail.tsx:543",
+                          "tag": "span",
+                          "kind": "text",
+                          "text": "To'lov kartasi",
+                          "classes": "block text-[14px] font-semibold text-text",
+                          "rect": {
+                            "x": 79,
+                            "y": 179,
+                            "w": 180,
+                            "h": 21
+                          },
+                          "styles": {
+                            "fontFamily": "Inter",
+                            "fontSize": "14px",
+                            "fontWeight": "600",
+                            "lineHeight": "21px",
+                            "color": "#132f61"
+                          }
+                        },
+                        {
+                          "id": "n13",
+                          "name": "HUMO •••• 4821 · MALIKA KARIMOVA",
+                          "component": "MarketSettings",
+                          "componentPath": [
+                            "DataRoutes",
+                            "RenderErrorBoundary",
+                            "MarketDetail",
+                            "MarketSettings"
+                          ],
+                          "sourceFile": "src/pages/market/market-detail/ui/MarketDetail.tsx:543",
+                          "tag": "span",
+                          "kind": "text",
+                          "text": "HUMO •••• 4821 · MALIKA KARIMOVA",
+                          "classes": "rd-number block truncate text-xs text-text-tertiary",
+                          "rect": {
+                            "x": 79,
+                            "y": 200,
+                            "w": 180,
+                            "h": 16
+                          },
+                          "styles": {
+                            "fontFamily": "Inter",
+                            "fontSize": "12px",
+                            "fontWeight": "400",
+                            "lineHeight": "16px",
+                            "color": "#64748b"
+                          }
+                        },
+                        {
+                          "id": "n14",
+                          "name": "Ulangan",
+                          "component": "MarketSettings",
+                          "componentPath": [
+                            "DataRoutes",
+                            "RenderErrorBoundary",
+                            "MarketDetail",
+                            "MarketSettings"
+                          ],
+                          "sourceFile": "src/pages/market/market-detail/ui/MarketDetail.tsx:543",
+                          "tag": "span",
+                          "kind": "text",
+                          "text": "Ulangan",
+                          "classes": "shrink-0 whitespace-nowrap rounded-full px-2 py-0.5 text-[11px] font-semibold bg-[#edf7f1]",
+                          "rect": {
+                            "x": 271,
+                            "y": 187,
+                            "w": 60,
+                            "h": 21
+                          },
+                          "styles": {
+                            "fontFamily": "Inter",
+                            "fontSize": "11px",
+                            "fontWeight": "600",
+                            "lineHeight": "17px",
+                            "color": "#218653",
+                            "background": "#edf7f1",
+                            "borderRadius": "33554400px",
+                            "padding": "2px 8px"
+                          }
+                        },
+                        {
+                          "id": "n15",
+                          "name": "ChevronRight",
+                          "component": "ChevronRight",
+                          "componentPath": [
+                            "RenderErrorBoundary",
+                            "MarketDetail",
+                            "MarketSettings",
+                            "ChevronRight"
+                          ],
+                          "sourceFile": "src/pages/market/market-settings/ui/MarketSettings.tsx:182",
+                          "tag": "svg",
+                          "kind": "component",
+                          "rect": {
+                            "x": 343,
+                            "y": 189,
+                            "w": 16,
+                            "h": 16
+                          },
+                          "styles": {}
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "n34",
+              "name": "section",
+              "component": "MarketSettings",
+              "componentPath": [
+                "DataRoutes",
+                "RenderErrorBoundary",
+                "MarketDetail",
+                "MarketSettings"
+              ],
+              "sourceFile": "src/pages/market/market-detail/ui/MarketDetail.tsx:543",
+              "tag": "section",
+              "kind": "section",
+              "classes": "mt-4",
+              "rect": {
+                "x": 16,
+                "y": 245,
+                "w": 358,
+                "h": 148
+              },
+              "styles": {},
+              "children": [
+                {
+                  "id": "n33",
+                  "name": "div",
+                  "component": "MarketSettings",
+                  "componentPath": [
+                    "DataRoutes",
+                    "RenderErrorBoundary",
+                    "MarketDetail",
+                    "MarketSettings"
+                  ],
+                  "sourceFile": "src/pages/market/market-detail/ui/MarketDetail.tsx:543",
+                  "tag": "div",
+                  "kind": "section",
+                  "classes": "rd-card overflow-hidden",
+                  "rect": {
+                    "x": 16,
+                    "y": 267,
+                    "w": 358,
+                    "h": 125
+                  },
+                  "styles": {
+                    "background": "#ffffff",
+                    "borderRadius": "20px",
+                    "border": "1px solid #132f6117"
+                  },
+                  "children": [
+                    {
+                      "id": "n25",
+                      "name": "button",
+                      "component": "MarketSettings",
+                      "componentPath": [
+                        "DataRoutes",
+                        "RenderErrorBoundary",
+                        "MarketDetail",
+                        "MarketSettings"
+                      ],
+                      "sourceFile": "src/pages/market/market-detail/ui/MarketDetail.tsx:543",
+                      "tag": "button",
+                      "kind": "button",
+                      "classes": "flex w-full items-center gap-3 px-3.5 py-3 text-left active:bg-bg-subtle",
+                      "rect": {
+                        "x": 17,
+                        "y": 268,
+                        "w": 356,
+                        "h": 61
+                      },
+                      "styles": {
+                        "fontFamily": "Inter",
+                        "fontSize": "16px",
+                        "fontWeight": "400",
+                        "lineHeight": "24px",
+                        "color": "#132f61",
+                        "padding": "12px 14px",
+                        "gap": "12px"
+                      },
+                      "children": [
+                        {
+                          "id": "n20",
+                          "name": "span",
+                          "component": "MarketSettings",
+                          "componentPath": [
+                            "DataRoutes",
+                            "RenderErrorBoundary",
+                            "MarketDetail",
+                            "MarketSettings"
+                          ],
+                          "sourceFile": "src/pages/market/market-detail/ui/MarketDetail.tsx:543",
+                          "tag": "span",
+                          "kind": "section",
+                          "classes": "flex h-9 w-9 shrink-0 items-center justify-center rounded-[11px] bg-[#fef2f2]",
+                          "rect": {
+                            "x": 31,
+                            "y": 281,
+                            "w": 36,
+                            "h": 36
+                          },
+                          "styles": {
+                            "background": "#fef2f2",
+                            "borderRadius": "11px"
+                          },
+                          "children": [
+                            {
+                              "id": "n19",
+                              "name": "Bot",
+                              "component": "Bot",
+                              "componentPath": [
+                                "RenderErrorBoundary",
+                                "MarketDetail",
+                                "MarketSettings",
+                                "Bot"
+                              ],
+                              "sourceFile": "src/pages/market/market-settings/ui/MarketSettings.tsx:206",
+                              "tag": "svg",
+                              "kind": "component",
+                              "rect": {
+                                "x": 41,
+                                "y": 290,
+                                "w": 17,
+                                "h": 17
+                              },
+                              "styles": {}
+                            }
+                          ]
+                        },
+                        {
+                          "id": "n21",
+                          "name": "Kanal tugmasi",
+                          "component": "MarketSettings",
+                          "componentPath": [
+                            "DataRoutes",
+                            "RenderErrorBoundary",
+                            "MarketDetail",
+                            "MarketSettings"
+                          ],
+                          "sourceFile": "src/pages/market/market-detail/ui/MarketDetail.tsx:543",
+                          "tag": "span",
+                          "kind": "text",
+                          "text": "Kanal tugmasi",
+                          "classes": "block text-[14px] font-semibold text-text",
+                          "rect": {
+                            "x": 79,
+                            "y": 280,
+                            "w": 105,
+                            "h": 21
+                          },
+                          "styles": {
+                            "fontFamily": "Inter",
+                            "fontSize": "14px",
+                            "fontWeight": "600",
+                            "lineHeight": "21px",
+                            "color": "#132f61"
+                          }
+                        },
+                        {
+                          "id": "n22",
+                          "name": "Ziyo Onalar Hamjamiyati: Tahrirlash huquqi y",
+                          "component": "MarketSettings",
+                          "componentPath": [
+                            "DataRoutes",
+                            "RenderErrorBoundary",
+                            "MarketDetail",
+                            "MarketSettings"
+                          ],
+                          "sourceFile": "src/pages/market/market-detail/ui/MarketDetail.tsx:543",
+                          "tag": "span",
+                          "kind": "text",
+                          "text": "Ziyo Onalar Hamjamiyati: Tahrirlash huquqi y",
+                          "classes": "block truncate text-xs text-danger",
+                          "rect": {
+                            "x": 79,
+                            "y": 301,
+                            "w": 105,
+                            "h": 16
+                          },
+                          "styles": {
+                            "fontFamily": "Inter",
+                            "fontSize": "12px",
+                            "fontWeight": "400",
+                            "lineHeight": "16px",
+                            "color": "#d4373c"
+                          }
+                        },
+                        {
+                          "id": "n23",
+                          "name": "Tahrirlash huquqi yo'q",
+                          "component": "MarketSettings",
+                          "componentPath": [
+                            "DataRoutes",
+                            "RenderErrorBoundary",
+                            "MarketDetail",
+                            "MarketSettings"
+                          ],
+                          "sourceFile": "src/pages/market/market-detail/ui/MarketDetail.tsx:543",
+                          "tag": "span",
+                          "kind": "text",
+                          "text": "Tahrirlash huquqi yo'q",
+                          "classes": "shrink-0 whitespace-nowrap rounded-full px-2 py-0.5 text-[11px] font-semibold bg-[#fef2f2]",
+                          "rect": {
+                            "x": 196,
+                            "y": 288,
+                            "w": 135,
+                            "h": 21
+                          },
+                          "styles": {
+                            "fontFamily": "Inter",
+                            "fontSize": "11px",
+                            "fontWeight": "600",
+                            "lineHeight": "17px",
+                            "color": "#d4373c",
+                            "background": "#fef2f2",
+                            "borderRadius": "33554400px",
+                            "padding": "2px 8px"
+                          }
+                        },
+                        {
+                          "id": "n24",
+                          "name": "ChevronRight",
+                          "component": "ChevronRight",
+                          "componentPath": [
+                            "RenderErrorBoundary",
+                            "MarketDetail",
+                            "MarketSettings",
+                            "ChevronRight"
+                          ],
+                          "sourceFile": "src/pages/market/market-settings/ui/MarketSettings.tsx:223",
+                          "tag": "svg",
+                          "kind": "component",
+                          "rect": {
+                            "x": 343,
+                            "y": 291,
+                            "w": 16,
+                            "h": 16
+                          },
+                          "styles": {}
+                        }
+                      ]
+                    },
+                    {
+                      "id": "n32",
+                      "name": "button",
+                      "component": "MarketSettings",
+                      "componentPath": [
+                        "DataRoutes",
+                        "RenderErrorBoundary",
+                        "MarketDetail",
+                        "MarketSettings"
+                      ],
+                      "sourceFile": "src/pages/market/market-detail/ui/MarketDetail.tsx:543",
+                      "tag": "button",
+                      "kind": "button",
+                      "classes": "flex w-full items-center gap-3 border-t border-border px-3.5 py-3",
+                      "rect": {
+                        "x": 17,
+                        "y": 329,
+                        "w": 356,
+                        "h": 62
+                      },
+                      "styles": {
+                        "fontFamily": "Inter",
+                        "fontSize": "16px",
+                        "fontWeight": "400",
+                        "lineHeight": "24px",
+                        "color": "#132f61",
+                        "padding": "12px 14px",
+                        "gap": "12px",
+                        "border": "1px solid #132f6117"
+                      },
+                      "children": [
+                        {
+                          "id": "n27",
+                          "name": "span",
+                          "component": "MarketSettings",
+                          "componentPath": [
+                            "DataRoutes",
+                            "RenderErrorBoundary",
+                            "MarketDetail",
+                            "MarketSettings"
+                          ],
+                          "sourceFile": "src/pages/market/market-detail/ui/MarketDetail.tsx:543",
+                          "tag": "span",
+                          "kind": "section",
+                          "classes": "flex h-9 w-9 shrink-0 items-center justify-center rounded-[11px] bg-bg",
+                          "rect": {
+                            "x": 31,
+                            "y": 343,
+                            "w": 36,
+                            "h": 36
+                          },
+                          "styles": {
+                            "background": "#f8f4ee",
+                            "borderRadius": "11px"
+                          },
+                          "children": [
+                            {
+                              "id": "n26",
+                              "name": "MessageSquare",
+                              "component": "MessageSquare",
+                              "componentPath": [
+                                "RenderErrorBoundary",
+                                "MarketDetail",
+                                "MarketSettings",
+                                "MessageSquare"
+                              ],
+                              "sourceFile": "src/pages/market/market-settings/ui/MarketSettings.tsx:235",
+                              "tag": "svg",
+                              "kind": "component",
+                              "rect": {
+                                "x": 41,
+                                "y": 352,
+                                "w": 17,
+                                "h": 17
+                              },
+                              "styles": {}
+                            }
+                          ]
+                        },
+                        {
+                          "id": "n28",
+                          "name": "Tayyor xabarlar",
+                          "component": "MarketSettings",
+                          "componentPath": [
+                            "DataRoutes",
+                            "RenderErrorBoundary",
+                            "MarketDetail",
+                            "MarketSettings"
+                          ],
+                          "sourceFile": "src/pages/market/market-detail/ui/MarketDetail.tsx:543",
+                          "tag": "span",
+                          "kind": "text",
+                          "text": "Tayyor xabarlar",
+                          "classes": "block text-[14px] font-semibold text-text",
+                          "rect": {
+                            "x": 79,
+                            "y": 342,
+                            "w": 200,
+                            "h": 21
+                          },
+                          "styles": {
+                            "fontFamily": "Inter",
+                            "fontSize": "14px",
+                            "fontWeight": "600",
+                            "lineHeight": "21px",
+                            "color": "#132f61"
+                          }
+                        },
+                        {
+                          "id": "n29",
+                          "name": "Tasdiqlash uchun tezkor javoblar",
+                          "component": "MarketSettings",
+                          "componentPath": [
+                            "DataRoutes",
+                            "RenderErrorBoundary",
+                            "MarketDetail",
+                            "MarketSettings"
+                          ],
+                          "sourceFile": "src/pages/market/market-detail/ui/MarketDetail.tsx:543",
+                          "tag": "span",
+                          "kind": "text",
+                          "text": "Tasdiqlash uchun tezkor javoblar",
+                          "classes": "block truncate text-xs text-text-tertiary",
+                          "rect": {
+                            "x": 79,
+                            "y": 363,
+                            "w": 200,
+                            "h": 16
+                          },
+                          "styles": {
+                            "fontFamily": "Inter",
+                            "fontSize": "12px",
+                            "fontWeight": "400",
+                            "lineHeight": "16px",
+                            "color": "#64748b"
+                          }
+                        },
+                        {
+                          "id": "n30",
+                          "name": "3 / 3",
+                          "component": "MarketSettings",
+                          "componentPath": [
+                            "DataRoutes",
+                            "RenderErrorBoundary",
+                            "MarketDetail",
+                            "MarketSettings"
+                          ],
+                          "sourceFile": "src/pages/market/market-detail/ui/MarketDetail.tsx:543",
+                          "tag": "span",
+                          "kind": "text",
+                          "text": "3 / 3",
+                          "classes": "rd-number shrink-0 rounded-full bg-bg-subtle px-2 py-0.5 text-[11px] font-semibold",
+                          "rect": {
+                            "x": 291,
+                            "y": 350,
+                            "w": 40,
+                            "h": 21
+                          },
+                          "styles": {
+                            "fontFamily": "Inter",
+                            "fontSize": "11px",
+                            "fontWeight": "600",
+                            "lineHeight": "17px",
+                            "color": "#4e5f7e",
+                            "background": "#f3ede4",
+                            "borderRadius": "33554400px",
+                            "padding": "2px 8px"
+                          }
+                        },
+                        {
+                          "id": "n31",
+                          "name": "ChevronRight",
+                          "component": "ChevronRight",
+                          "componentPath": [
+                            "RenderErrorBoundary",
+                            "MarketDetail",
+                            "MarketSettings",
+                            "ChevronRight"
+                          ],
+                          "sourceFile": "src/pages/market/market-settings/ui/MarketSettings.tsx:246",
+                          "tag": "svg",
+                          "kind": "component",
+                          "rect": {
+                            "x": 343,
+                            "y": 353,
+                            "w": 16,
+                            "h": 16
+                          },
+                          "styles": {}
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "n42",
+              "name": "section",
+              "component": "MarketSettings",
+              "componentPath": [
+                "DataRoutes",
+                "RenderErrorBoundary",
+                "MarketDetail",
+                "MarketSettings"
+              ],
+              "sourceFile": "src/pages/market/market-detail/ui/MarketDetail.tsx:543",
+              "tag": "section",
+              "kind": "section",
+              "classes": "mt-4",
+              "rect": {
+                "x": 16,
+                "y": 408,
+                "w": 358,
+                "h": 86
+              },
+              "styles": {},
+              "children": [
+                {
+                  "id": "n41",
+                  "name": "button",
+                  "component": "MarketSettings",
+                  "componentPath": [
+                    "DataRoutes",
+                    "RenderErrorBoundary",
+                    "MarketDetail",
+                    "MarketSettings"
+                  ],
+                  "sourceFile": "src/pages/market/market-detail/ui/MarketDetail.tsx:543",
+                  "tag": "button",
+                  "kind": "button",
+                  "classes": "rd-card flex w-full items-center gap-3 px-3.5 py-3 text-left",
+                  "rect": {
+                    "x": 16,
+                    "y": 431,
+                    "w": 358,
+                    "h": 63
+                  },
+                  "styles": {
+                    "fontFamily": "Inter",
+                    "fontSize": "16px",
+                    "fontWeight": "400",
+                    "lineHeight": "24px",
+                    "color": "#132f61",
+                    "background": "#ffffff",
+                    "borderRadius": "20px",
+                    "padding": "12px 14px",
+                    "gap": "12px",
+                    "border": "1px solid #132f6117"
+                  },
+                  "children": [
+                    {
+                      "id": "n36",
+                      "name": "span",
+                      "component": "MarketSettings",
+                      "componentPath": [
+                        "DataRoutes",
+                        "RenderErrorBoundary",
+                        "MarketDetail",
+                        "MarketSettings"
+                      ],
+                      "sourceFile": "src/pages/market/market-detail/ui/MarketDetail.tsx:543",
+                      "tag": "span",
+                      "kind": "section",
+                      "classes": "flex h-9 w-9 shrink-0 items-center justify-center rounded-[11px] bg-[#edf7f1]",
+                      "rect": {
+                        "x": 31,
+                        "y": 444,
+                        "w": 36,
+                        "h": 36
+                      },
+                      "styles": {
+                        "background": "#edf7f1",
+                        "borderRadius": "11px"
+                      },
+                      "children": [
+                        {
+                          "id": "n35",
+                          "name": "Wallet",
+                          "component": "Wallet",
+                          "componentPath": [
+                            "RenderErrorBoundary",
+                            "MarketDetail",
+                            "MarketSettings",
+                            "Wallet"
+                          ],
+                          "sourceFile": "src/pages/market/market-settings/ui/MarketSettings.tsx:265",
+                          "tag": "svg",
+                          "kind": "component",
+                          "rect": {
+                            "x": 41,
+                            "y": 454,
+                            "w": 17,
+                            "h": 17
+                          },
+                          "styles": {}
+                        }
+                      ]
+                    },
+                    {
+                      "id": "n37",
+                      "name": "Do'kon obunasi",
+                      "component": "MarketSettings",
+                      "componentPath": [
+                        "DataRoutes",
+                        "RenderErrorBoundary",
+                        "MarketDetail",
+                        "MarketSettings"
+                      ],
+                      "sourceFile": "src/pages/market/market-detail/ui/MarketDetail.tsx:543",
+                      "tag": "span",
+                      "kind": "text",
+                      "text": "Do'kon obunasi",
+                      "classes": "block text-[14px] font-semibold text-text",
+                      "rect": {
+                        "x": 79,
+                        "y": 444,
+                        "w": 202,
+                        "h": 21
+                      },
+                      "styles": {
+                        "fontFamily": "Inter",
+                        "fontSize": "14px",
+                        "fontWeight": "600",
+                        "lineHeight": "21px",
+                        "color": "#132f61"
+                      }
+                    },
+                    {
+                      "id": "n38",
+                      "name": "2 oy oldindan · 28-fev 2027 gacha",
+                      "component": "MarketSettings",
+                      "componentPath": [
+                        "DataRoutes",
+                        "RenderErrorBoundary",
+                        "MarketDetail",
+                        "MarketSettings"
+                      ],
+                      "sourceFile": "src/pages/market/market-detail/ui/MarketDetail.tsx:543",
+                      "tag": "span",
+                      "kind": "text",
+                      "text": "2 oy oldindan · 28-fev 2027 gacha",
+                      "classes": "block truncate text-xs text-text-tertiary",
+                      "rect": {
+                        "x": 79,
+                        "y": 465,
+                        "w": 202,
+                        "h": 16
+                      },
+                      "styles": {
+                        "fontFamily": "Inter",
+                        "fontSize": "12px",
+                        "fontWeight": "400",
+                        "lineHeight": "16px",
+                        "color": "#64748b"
+                      }
+                    },
+                    {
+                      "id": "n39",
+                      "name": "Faol",
+                      "component": "MarketSettings",
+                      "componentPath": [
+                        "DataRoutes",
+                        "RenderErrorBoundary",
+                        "MarketDetail",
+                        "MarketSettings"
+                      ],
+                      "sourceFile": "src/pages/market/market-detail/ui/MarketDetail.tsx:543",
+                      "tag": "span",
+                      "kind": "text",
+                      "text": "Faol",
+                      "classes": "shrink-0 whitespace-nowrap rounded-full px-2 py-0.5 text-[11px] font-semibold bg-[#edf7f1]",
+                      "rect": {
+                        "x": 293,
+                        "y": 452,
+                        "w": 38,
+                        "h": 21
+                      },
+                      "styles": {
+                        "fontFamily": "Inter",
+                        "fontSize": "11px",
+                        "fontWeight": "600",
+                        "lineHeight": "17px",
+                        "color": "#218653",
+                        "background": "#edf7f1",
+                        "borderRadius": "33554400px",
+                        "padding": "2px 8px"
+                      }
+                    },
+                    {
+                      "id": "n40",
+                      "name": "ChevronRight",
+                      "component": "ChevronRight",
+                      "componentPath": [
+                        "RenderErrorBoundary",
+                        "MarketDetail",
+                        "MarketSettings",
+                        "ChevronRight"
+                      ],
+                      "sourceFile": "src/pages/market/market-settings/ui/MarketSettings.tsx:276",
+                      "tag": "svg",
+                      "kind": "component",
+                      "rect": {
+                        "x": 343,
+                        "y": 454,
+                        "w": 16,
+                        "h": 16
+                      },
+                      "styles": {}
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "n62",
+              "name": "section",
+              "component": "MarketSettings",
+              "componentPath": [
+                "DataRoutes",
+                "RenderErrorBoundary",
+                "MarketDetail",
+                "MarketSettings"
+              ],
+              "sourceFile": "src/pages/market/market-detail/ui/MarketDetail.tsx:543",
+              "tag": "section",
+              "kind": "section",
+              "classes": "mt-4",
+              "rect": {
+                "x": 16,
+                "y": 510,
+                "w": 358,
+                "h": 210
+              },
+              "styles": {},
+              "children": [
+                {
+                  "id": "n61",
+                  "name": "div",
+                  "component": "MarketSettings",
+                  "componentPath": [
+                    "DataRoutes",
+                    "RenderErrorBoundary",
+                    "MarketDetail",
+                    "MarketSettings"
+                  ],
+                  "sourceFile": "src/pages/market/market-detail/ui/MarketDetail.tsx:543",
+                  "tag": "div",
+                  "kind": "section",
+                  "classes": "rd-card overflow-hidden",
+                  "rect": {
+                    "x": 16,
+                    "y": 532,
+                    "w": 358,
+                    "h": 187
+                  },
+                  "styles": {
+                    "background": "#ffffff",
+                    "borderRadius": "20px",
+                    "border": "1px solid #132f6117"
+                  },
+                  "children": [
+                    {
+                      "id": "n48",
+                      "name": "button",
+                      "component": "MarketSettings",
+                      "componentPath": [
+                        "DataRoutes",
+                        "RenderErrorBoundary",
+                        "MarketDetail",
+                        "MarketSettings"
+                      ],
+                      "sourceFile": "src/pages/market/market-detail/ui/MarketDetail.tsx:543",
+                      "tag": "button",
+                      "kind": "button",
+                      "classes": "flex w-full items-center gap-3 border-b border-border px-3.5 py-3",
+                      "rect": {
+                        "x": 17,
+                        "y": 533,
+                        "w": 356,
+                        "h": 62
+                      },
+                      "styles": {
+                        "fontFamily": "Inter",
+                        "fontSize": "16px",
+                        "fontWeight": "400",
+                        "lineHeight": "24px",
+                        "color": "#132f61",
+                        "padding": "12px 14px",
+                        "gap": "12px"
+                      },
+                      "children": [
+                        {
+                          "id": "n44",
+                          "name": "span",
+                          "component": "MarketSettings",
+                          "componentPath": [
+                            "DataRoutes",
+                            "RenderErrorBoundary",
+                            "MarketDetail",
+                            "MarketSettings"
+                          ],
+                          "sourceFile": "src/pages/market/market-detail/ui/MarketDetail.tsx:543",
+                          "tag": "span",
+                          "kind": "section",
+                          "classes": "flex h-9 w-9 shrink-0 items-center justify-center rounded-[11px] bg-bg",
+                          "rect": {
+                            "x": 31,
+                            "y": 546,
+                            "w": 36,
+                            "h": 36
+                          },
+                          "styles": {
+                            "background": "#f8f4ee",
+                            "borderRadius": "11px"
+                          },
+                          "children": [
+                            {
+                              "id": "n43",
+                              "name": "Repeat",
+                              "component": "Repeat",
+                              "componentPath": [
+                                "RenderErrorBoundary",
+                                "MarketDetail",
+                                "MarketSettings",
+                                "Repeat"
+                              ],
+                              "sourceFile": "src/pages/market/market-settings/ui/MarketSettings.tsx:296",
+                              "tag": "svg",
+                              "kind": "component",
+                              "rect": {
+                                "x": 41,
+                                "y": 555,
+                                "w": 17,
+                                "h": 17
+                              },
+                              "styles": {}
+                            }
+                          ]
+                        },
+                        {
+                          "id": "n45",
+                          "name": "Do'konni almashtirish",
+                          "component": "MarketSettings",
+                          "componentPath": [
+                            "DataRoutes",
+                            "RenderErrorBoundary",
+                            "MarketDetail",
+                            "MarketSettings"
+                          ],
+                          "sourceFile": "src/pages/market/market-detail/ui/MarketDetail.tsx:543",
+                          "tag": "span",
+                          "kind": "text",
+                          "text": "Do'konni almashtirish",
+                          "classes": "block text-[14px] font-semibold text-text",
+                          "rect": {
+                            "x": 79,
+                            "y": 545,
+                            "w": 252,
+                            "h": 21
+                          },
+                          "styles": {
+                            "fontFamily": "Inter",
+                            "fontSize": "14px",
+                            "fontWeight": "600",
+                            "lineHeight": "21px",
+                            "color": "#132f61"
+                          }
+                        },
+                        {
+                          "id": "n46",
+                          "name": "Barcha do'konlar ro'yxatiga o'tish",
+                          "component": "MarketSettings",
+                          "componentPath": [
+                            "DataRoutes",
+                            "RenderErrorBoundary",
+                            "MarketDetail",
+                            "MarketSettings"
+                          ],
+                          "sourceFile": "src/pages/market/market-detail/ui/MarketDetail.tsx:543",
+                          "tag": "span",
+                          "kind": "text",
+                          "text": "Barcha do'konlar ro'yxatiga o'tish",
+                          "classes": "block truncate text-xs text-text-tertiary",
+                          "rect": {
+                            "x": 79,
+                            "y": 566,
+                            "w": 252,
+                            "h": 16
+                          },
+                          "styles": {
+                            "fontFamily": "Inter",
+                            "fontSize": "12px",
+                            "fontWeight": "400",
+                            "lineHeight": "16px",
+                            "color": "#64748b"
+                          }
+                        },
+                        {
+                          "id": "n47",
+                          "name": "ChevronRight",
+                          "component": "ChevronRight",
+                          "componentPath": [
+                            "RenderErrorBoundary",
+                            "MarketDetail",
+                            "MarketSettings",
+                            "ChevronRight"
+                          ],
+                          "sourceFile": "src/pages/market/market-settings/ui/MarketSettings.tsx:306",
+                          "tag": "svg",
+                          "kind": "component",
+                          "rect": {
+                            "x": 343,
+                            "y": 556,
+                            "w": 16,
+                            "h": 16
+                          },
+                          "styles": {}
+                        }
+                      ]
+                    },
+                    {
+                      "id": "n54",
+                      "name": "button",
+                      "component": "MarketSettings",
+                      "componentPath": [
+                        "DataRoutes",
+                        "RenderErrorBoundary",
+                        "MarketDetail",
+                        "MarketSettings"
+                      ],
+                      "sourceFile": "src/pages/market/market-detail/ui/MarketDetail.tsx:543",
+                      "tag": "button",
+                      "kind": "button",
+                      "classes": "flex w-full items-center gap-3 px-3.5 py-3 text-left active:bg-bg-subtle",
+                      "rect": {
+                        "x": 17,
+                        "y": 595,
+                        "w": 356,
+                        "h": 61
+                      },
+                      "styles": {
+                        "fontFamily": "Inter",
+                        "fontSize": "16px",
+                        "fontWeight": "400",
+                        "lineHeight": "24px",
+                        "color": "#132f61",
+                        "padding": "12px 14px",
+                        "gap": "12px"
+                      },
+                      "children": [
+                        {
+                          "id": "n50",
+                          "name": "span",
+                          "component": "MarketSettings",
+                          "componentPath": [
+                            "DataRoutes",
+                            "RenderErrorBoundary",
+                            "MarketDetail",
+                            "MarketSettings"
+                          ],
+                          "sourceFile": "src/pages/market/market-detail/ui/MarketDetail.tsx:543",
+                          "tag": "span",
+                          "kind": "section",
+                          "classes": "flex h-9 w-9 shrink-0 items-center justify-center rounded-[11px] bg-accent-soft",
+                          "rect": {
+                            "x": 31,
+                            "y": 608,
+                            "w": 36,
+                            "h": 36
+                          },
+                          "styles": {
+                            "background": "#ee51281f",
+                            "borderRadius": "11px"
+                          },
+                          "children": [
+                            {
+                              "id": "n49",
+                              "name": "CirclePlus",
+                              "component": "CirclePlus",
+                              "componentPath": [
+                                "RenderErrorBoundary",
+                                "MarketDetail",
+                                "MarketSettings",
+                                "CirclePlus"
+                              ],
+                              "sourceFile": "src/pages/market/market-settings/ui/MarketSettings.tsx:319",
+                              "tag": "svg",
+                              "kind": "component",
+                              "rect": {
+                                "x": 41,
+                                "y": 617,
+                                "w": 17,
+                                "h": 17
+                              },
+                              "styles": {}
+                            }
+                          ]
+                        },
+                        {
+                          "id": "n51",
+                          "name": "Yana do'kon ochish",
+                          "component": "MarketSettings",
+                          "componentPath": [
+                            "DataRoutes",
+                            "RenderErrorBoundary",
+                            "MarketDetail",
+                            "MarketSettings"
+                          ],
+                          "sourceFile": "src/pages/market/market-detail/ui/MarketDetail.tsx:543",
+                          "tag": "span",
+                          "kind": "text",
+                          "text": "Yana do'kon ochish",
+                          "classes": "block text-[14px] font-semibold text-text",
+                          "rect": {
+                            "x": 79,
+                            "y": 607,
+                            "w": 252,
+                            "h": 21
+                          },
+                          "styles": {
+                            "fontFamily": "Inter",
+                            "fontSize": "14px",
+                            "fontWeight": "600",
+                            "lineHeight": "21px",
+                            "color": "#132f61"
+                          }
+                        },
+                        {
+                          "id": "n52",
+                          "name": "Yangi loyiha yoki brend uchun",
+                          "component": "MarketSettings",
+                          "componentPath": [
+                            "DataRoutes",
+                            "RenderErrorBoundary",
+                            "MarketDetail",
+                            "MarketSettings"
+                          ],
+                          "sourceFile": "src/pages/market/market-detail/ui/MarketDetail.tsx:543",
+                          "tag": "span",
+                          "kind": "text",
+                          "text": "Yangi loyiha yoki brend uchun",
+                          "classes": "block truncate text-xs text-text-tertiary",
+                          "rect": {
+                            "x": 79,
+                            "y": 628,
+                            "w": 252,
+                            "h": 16
+                          },
+                          "styles": {
+                            "fontFamily": "Inter",
+                            "fontSize": "12px",
+                            "fontWeight": "400",
+                            "lineHeight": "16px",
+                            "color": "#64748b"
+                          }
+                        },
+                        {
+                          "id": "n53",
+                          "name": "ChevronRight",
+                          "component": "ChevronRight",
+                          "componentPath": [
+                            "RenderErrorBoundary",
+                            "MarketDetail",
+                            "MarketSettings",
+                            "ChevronRight"
+                          ],
+                          "sourceFile": "src/pages/market/market-settings/ui/MarketSettings.tsx:329",
+                          "tag": "svg",
+                          "kind": "component",
+                          "rect": {
+                            "x": 343,
+                            "y": 618,
+                            "w": 16,
+                            "h": 16
+                          },
+                          "styles": {}
+                        }
+                      ]
+                    },
+                    {
+                      "id": "n60",
+                      "name": "button",
+                      "component": "MarketSettings",
+                      "componentPath": [
+                        "DataRoutes",
+                        "RenderErrorBoundary",
+                        "MarketDetail",
+                        "MarketSettings"
+                      ],
+                      "sourceFile": "src/pages/market/market-detail/ui/MarketDetail.tsx:543",
+                      "tag": "button",
+                      "kind": "button",
+                      "classes": "flex w-full items-center gap-3 border-t border-border px-3.5 py-3",
+                      "rect": {
+                        "x": 17,
+                        "y": 656,
+                        "w": 356,
+                        "h": 62
+                      },
+                      "styles": {
+                        "fontFamily": "Inter",
+                        "fontSize": "16px",
+                        "fontWeight": "400",
+                        "lineHeight": "24px",
+                        "color": "#132f61",
+                        "padding": "12px 14px",
+                        "gap": "12px",
+                        "border": "1px solid #132f6117"
+                      },
+                      "children": [
+                        {
+                          "id": "n56",
+                          "name": "span",
+                          "component": "MarketSettings",
+                          "componentPath": [
+                            "DataRoutes",
+                            "RenderErrorBoundary",
+                            "MarketDetail",
+                            "MarketSettings"
+                          ],
+                          "sourceFile": "src/pages/market/market-detail/ui/MarketDetail.tsx:543",
+                          "tag": "span",
+                          "kind": "section",
+                          "classes": "flex h-9 w-9 shrink-0 items-center justify-center rounded-[11px] bg-bg",
+                          "rect": {
+                            "x": 31,
+                            "y": 670,
+                            "w": 36,
+                            "h": 36
+                          },
+                          "styles": {
+                            "background": "#f8f4ee",
+                            "borderRadius": "11px"
+                          },
+                          "children": [
+                            {
+                              "id": "n55",
+                              "name": "CircleQuestionMark",
+                              "component": "CircleQuestionMark",
+                              "componentPath": [
+                                "RenderErrorBoundary",
+                                "MarketDetail",
+                                "MarketSettings",
+                                "CircleQuestionMark"
+                              ],
+                              "sourceFile": "src/pages/market/market-settings/ui/MarketSettings.tsx:341",
+                              "tag": "svg",
+                              "kind": "component",
+                              "rect": {
+                                "x": 41,
+                                "y": 679,
+                                "w": 17,
+                                "h": 17
+                              },
+                              "styles": {}
+                            }
+                          ]
+                        },
+                        {
+                          "id": "n57",
+                          "name": "Yordam va hamkorlik",
+                          "component": "MarketSettings",
+                          "componentPath": [
+                            "DataRoutes",
+                            "RenderErrorBoundary",
+                            "MarketDetail",
+                            "MarketSettings"
+                          ],
+                          "sourceFile": "src/pages/market/market-detail/ui/MarketDetail.tsx:543",
+                          "tag": "span",
+                          "kind": "text",
+                          "text": "Yordam va hamkorlik",
+                          "classes": "block text-[14px] font-semibold text-text",
+                          "rect": {
+                            "x": 79,
+                            "y": 669,
+                            "w": 253,
+                            "h": 21
+                          },
+                          "styles": {
+                            "fontFamily": "Inter",
+                            "fontSize": "14px",
+                            "fontWeight": "600",
+                            "lineHeight": "21px",
+                            "color": "#132f61"
+                          }
+                        },
+                        {
+                          "id": "n58",
+                          "name": "@RaqamliDokonAloqa · Savollar uchun",
+                          "component": "MarketSettings",
+                          "componentPath": [
+                            "DataRoutes",
+                            "RenderErrorBoundary",
+                            "MarketDetail",
+                            "MarketSettings"
+                          ],
+                          "sourceFile": "src/pages/market/market-detail/ui/MarketDetail.tsx:543",
+                          "tag": "span",
+                          "kind": "text",
+                          "text": "@RaqamliDokonAloqa · Savollar uchun",
+                          "classes": "block truncate text-xs text-text-tertiary",
+                          "rect": {
+                            "x": 79,
+                            "y": 690,
+                            "w": 253,
+                            "h": 16
+                          },
+                          "styles": {
+                            "fontFamily": "Inter",
+                            "fontSize": "12px",
+                            "fontWeight": "400",
+                            "lineHeight": "16px",
+                            "color": "#64748b"
+                          }
+                        },
+                        {
+                          "id": "n59",
+                          "name": "ArrowUpRight",
+                          "component": "ArrowUpRight",
+                          "componentPath": [
+                            "RenderErrorBoundary",
+                            "MarketDetail",
+                            "MarketSettings",
+                            "ArrowUpRight"
+                          ],
+                          "sourceFile": "src/pages/market/market-settings/ui/MarketSettings.tsx:351",
+                          "tag": "svg",
+                          "kind": "component",
+                          "rect": {
+                            "x": 344,
+                            "y": 680,
+                            "w": 15,
+                            "h": 15
+                          },
+                          "styles": {}
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "n66",
+              "name": "section",
+              "component": "MarketSettings",
+              "componentPath": [
+                "DataRoutes",
+                "RenderErrorBoundary",
+                "MarketDetail",
+                "MarketSettings"
+              ],
+              "sourceFile": "src/pages/market/market-detail/ui/MarketDetail.tsx:543",
+              "tag": "section",
+              "kind": "section",
+              "classes": "rd-card mt-4 overflow-hidden",
+              "rect": {
+                "x": 16,
+                "y": 735,
+                "w": 358,
+                "h": 46
+              },
+              "styles": {
+                "background": "#ffffff",
+                "borderRadius": "20px",
+                "border": "1px solid #132f6117"
+              },
+              "children": [
+                {
+                  "id": "n65",
+                  "name": "button",
+                  "component": "MarketSettings",
+                  "componentPath": [
+                    "DataRoutes",
+                    "RenderErrorBoundary",
+                    "MarketDetail",
+                    "MarketSettings"
+                  ],
+                  "sourceFile": "src/pages/market/market-detail/ui/MarketDetail.tsx:543",
+                  "tag": "button",
+                  "kind": "button",
+                  "classes": "flex w-full items-center justify-between px-3.5 py-3 text-left text-[13px]",
+                  "rect": {
+                    "x": 17,
+                    "y": 736,
+                    "w": 356,
+                    "h": 44
+                  },
+                  "styles": {
+                    "fontFamily": "Inter",
+                    "fontSize": "13px",
+                    "fontWeight": "600",
+                    "lineHeight": "20px",
+                    "color": "#4e5f7e",
+                    "padding": "12px 14px"
+                  },
+                  "children": [
+                    {
+                      "id": "n63",
+                      "name": "Texnik ma'lumot",
+                      "component": "MarketSettings",
+                      "componentPath": [
+                        "DataRoutes",
+                        "RenderErrorBoundary",
+                        "MarketDetail",
+                        "MarketSettings"
+                      ],
+                      "sourceFile": "src/pages/market/market-detail/ui/MarketDetail.tsx:543",
+                      "tag": "span",
+                      "kind": "text",
+                      "text": "Texnik ma'lumot",
+                      "rect": {
+                        "x": 31,
+                        "y": 748,
+                        "w": 103,
+                        "h": 20
+                      },
+                      "styles": {
+                        "fontFamily": "Inter",
+                        "fontSize": "13px",
+                        "fontWeight": "600",
+                        "lineHeight": "20px",
+                        "color": "#4e5f7e"
+                      }
+                    },
+                    {
+                      "id": "n64",
+                      "name": "ChevronDown",
+                      "component": "ChevronDown",
+                      "componentPath": [
+                        "RenderErrorBoundary",
+                        "MarketDetail",
+                        "MarketSettings",
+                        "ChevronDown"
+                      ],
+                      "sourceFile": "src/pages/market/market-settings/ui/MarketSettings.tsx:367",
+                      "tag": "svg",
+                      "kind": "component",
+                      "rect": {
+                        "x": 343,
+                        "y": 750,
+                        "w": 16,
+                        "h": 16
+                      },
+                      "styles": {}
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "n82",
+          "name": "OwnerDock",
+          "component": "OwnerDock",
+          "componentPath": [
+            "DataRoutes",
+            "RenderErrorBoundary",
+            "MarketDetail",
+            "OwnerDock"
+          ],
+          "sourceFile": "src/pages/market/market-detail/ui/MarketDetail.tsx:566",
+          "tag": "nav",
+          "kind": "component",
+          "classes": "rd-dock grid gap-1",
+          "rect": {
+            "x": 12,
+            "y": 815,
+            "w": 366,
+            "h": 62
+          },
+          "styles": {
+            "background": "#ffffffe0",
+            "borderRadius": "22px",
+            "padding": "6px",
+            "gap": "4px",
+            "border": "1px solid #132f6117"
+          },
+          "children": [
+            {
+              "id": "n70",
+              "name": "button",
+              "component": "OwnerDock",
+              "componentPath": [
+                "DataRoutes",
+                "RenderErrorBoundary",
+                "MarketDetail",
+                "OwnerDock"
+              ],
+              "sourceFile": "src/pages/market/market-detail/ui/MarketDetail.tsx:566",
+              "tag": "button",
+              "kind": "button",
+              "classes": "rd-press relative flex h-12 min-w-0 flex-col items-center justify-center",
+              "rect": {
+                "x": 19,
+                "y": 822,
+                "w": 85,
+                "h": 48
+              },
+              "styles": {
+                "fontFamily": "Inter",
+                "fontSize": "11px",
+                "fontWeight": "600",
+                "lineHeight": "16px",
+                "color": "#4e5f7e",
+                "borderRadius": "16px",
+                "gap": "2px"
+              },
+              "children": [
+                {
+                  "id": "n68",
+                  "name": "House",
+                  "component": "House",
+                  "componentPath": [
+                    "RenderErrorBoundary",
+                    "MarketDetail",
+                    "OwnerDock",
+                    "House"
+                  ],
+                  "sourceFile": "src/pages/market/market-detail/ui/MarketDetail.tsx:457",
+                  "tag": "svg",
+                  "kind": "component",
+                  "rect": {
+                    "x": 52,
+                    "y": 830,
+                    "w": 19,
+                    "h": 19
+                  },
+                  "styles": {}
+                },
+                {
+                  "id": "n69",
+                  "name": "Asosiy",
+                  "component": "OwnerDock",
+                  "componentPath": [
+                    "DataRoutes",
+                    "RenderErrorBoundary",
+                    "MarketDetail",
+                    "OwnerDock"
+                  ],
+                  "sourceFile": "src/pages/market/market-detail/ui/MarketDetail.tsx:566",
+                  "tag": "span",
+                  "kind": "text",
+                  "text": "Asosiy",
+                  "classes": "max-w-full truncate px-0.5 leading-none",
+                  "rect": {
+                    "x": 42,
+                    "y": 852,
+                    "w": 38,
+                    "h": 11
+                  },
+                  "styles": {
+                    "fontFamily": "Inter",
+                    "fontSize": "11px",
+                    "fontWeight": "600",
+                    "lineHeight": "11px",
+                    "color": "#4e5f7e",
+                    "padding": "0px 2px"
+                  }
+                }
+              ]
+            },
+            {
+              "id": "n74",
+              "name": "button",
+              "component": "OwnerDock",
+              "componentPath": [
+                "DataRoutes",
+                "RenderErrorBoundary",
+                "MarketDetail",
+                "OwnerDock"
+              ],
+              "sourceFile": "src/pages/market/market-detail/ui/MarketDetail.tsx:566",
+              "tag": "button",
+              "kind": "button",
+              "classes": "rd-press relative flex h-12 min-w-0 flex-col items-center justify-center",
+              "rect": {
+                "x": 108,
+                "y": 822,
+                "w": 85,
+                "h": 48
+              },
+              "styles": {
+                "fontFamily": "Inter",
+                "fontSize": "11px",
+                "fontWeight": "600",
+                "lineHeight": "16px",
+                "color": "#4e5f7e",
+                "borderRadius": "16px",
+                "gap": "2px"
+              },
+              "children": [
+                {
+                  "id": "n71",
+                  "name": "ShoppingBag",
+                  "component": "ShoppingBag",
+                  "componentPath": [
+                    "RenderErrorBoundary",
+                    "MarketDetail",
+                    "OwnerDock",
+                    "ShoppingBag"
+                  ],
+                  "sourceFile": "src/pages/market/market-detail/ui/MarketDetail.tsx:465",
+                  "tag": "svg",
+                  "kind": "component",
+                  "rect": {
+                    "x": 141,
+                    "y": 830,
+                    "w": 19,
+                    "h": 19
+                  },
+                  "styles": {}
+                },
+                {
+                  "id": "n72",
+                  "name": "2",
+                  "component": "OwnerDock",
+                  "componentPath": [
+                    "DataRoutes",
+                    "RenderErrorBoundary",
+                    "MarketDetail",
+                    "OwnerDock"
+                  ],
+                  "sourceFile": "src/pages/market/market-detail/ui/MarketDetail.tsx:566",
+                  "tag": "span",
+                  "kind": "text",
+                  "text": "2",
+                  "classes": "rd-number absolute -right-2.5 -top-1.5 min-w-[16px] rounded-full bg-accent px-1",
+                  "rect": {
+                    "x": 154,
+                    "y": 824,
+                    "w": 16,
+                    "h": 16
+                  },
+                  "styles": {
+                    "fontFamily": "Inter",
+                    "fontSize": "10px",
+                    "fontWeight": "700",
+                    "lineHeight": "16px",
+                    "color": "#ffffff",
+                    "background": "#ee5128",
+                    "borderRadius": "33554400px",
+                    "padding": "0px 4px"
+                  }
+                },
+                {
+                  "id": "n73",
+                  "name": "Buyurtmalar",
+                  "component": "OwnerDock",
+                  "componentPath": [
+                    "DataRoutes",
+                    "RenderErrorBoundary",
+                    "MarketDetail",
+                    "OwnerDock"
+                  ],
+                  "sourceFile": "src/pages/market/market-detail/ui/MarketDetail.tsx:566",
+                  "tag": "span",
+                  "kind": "text",
+                  "text": "Buyurtmalar",
+                  "classes": "max-w-full truncate px-0.5 leading-none",
+                  "rect": {
+                    "x": 117,
+                    "y": 852,
+                    "w": 66,
+                    "h": 11
+                  },
+                  "styles": {
+                    "fontFamily": "Inter",
+                    "fontSize": "11px",
+                    "fontWeight": "600",
+                    "lineHeight": "11px",
+                    "color": "#4e5f7e",
+                    "padding": "0px 2px"
+                  }
+                }
+              ]
+            },
+            {
+              "id": "n77",
+              "name": "button",
+              "component": "OwnerDock",
+              "componentPath": [
+                "DataRoutes",
+                "RenderErrorBoundary",
+                "MarketDetail",
+                "OwnerDock"
+              ],
+              "sourceFile": "src/pages/market/market-detail/ui/MarketDetail.tsx:566",
+              "tag": "button",
+              "kind": "button",
+              "classes": "rd-press relative flex h-12 min-w-0 flex-col items-center justify-center",
+              "rect": {
+                "x": 197,
+                "y": 822,
+                "w": 85,
+                "h": 48
+              },
+              "styles": {
+                "fontFamily": "Inter",
+                "fontSize": "11px",
+                "fontWeight": "600",
+                "lineHeight": "16px",
+                "color": "#4e5f7e",
+                "borderRadius": "16px",
+                "gap": "2px"
+              },
+              "children": [
+                {
+                  "id": "n75",
+                  "name": "Package",
+                  "component": "Package",
+                  "componentPath": [
+                    "RenderErrorBoundary",
+                    "MarketDetail",
+                    "OwnerDock",
+                    "Package"
+                  ],
+                  "sourceFile": "src/pages/market/market-detail/ui/MarketDetail.tsx:474",
+                  "tag": "svg",
+                  "kind": "component",
+                  "rect": {
+                    "x": 230,
+                    "y": 830,
+                    "w": 19,
+                    "h": 19
+                  },
+                  "styles": {}
+                },
+                {
+                  "id": "n76",
+                  "name": "Mahsulotlar",
+                  "component": "OwnerDock",
+                  "componentPath": [
+                    "DataRoutes",
+                    "RenderErrorBoundary",
+                    "MarketDetail",
+                    "OwnerDock"
+                  ],
+                  "sourceFile": "src/pages/market/market-detail/ui/MarketDetail.tsx:566",
+                  "tag": "span",
+                  "kind": "text",
+                  "text": "Mahsulotlar",
+                  "classes": "max-w-full truncate px-0.5 leading-none",
+                  "rect": {
+                    "x": 207,
+                    "y": 852,
+                    "w": 64,
+                    "h": 11
+                  },
+                  "styles": {
+                    "fontFamily": "Inter",
+                    "fontSize": "11px",
+                    "fontWeight": "600",
+                    "lineHeight": "11px",
+                    "color": "#4e5f7e",
+                    "padding": "0px 2px"
+                  }
+                }
+              ]
+            },
+            {
+              "id": "n81",
+              "name": "button",
+              "component": "OwnerDock",
+              "componentPath": [
+                "DataRoutes",
+                "RenderErrorBoundary",
+                "MarketDetail",
+                "OwnerDock"
+              ],
+              "sourceFile": "src/pages/market/market-detail/ui/MarketDetail.tsx:566",
+              "tag": "button",
+              "kind": "button",
+              "classes": "rd-press relative flex h-12 min-w-0 flex-col items-center justify-center",
+              "rect": {
+                "x": 286,
+                "y": 822,
+                "w": 85,
+                "h": 48
+              },
+              "styles": {
+                "fontFamily": "Inter",
+                "fontSize": "11px",
+                "fontWeight": "600",
+                "lineHeight": "16px",
+                "color": "#ffffff",
+                "background": "#132f61",
+                "borderRadius": "16px",
+                "gap": "2px"
+              },
+              "children": [
+                {
+                  "id": "n78",
+                  "name": "Settings",
+                  "component": "Settings",
+                  "componentPath": [
+                    "RenderErrorBoundary",
+                    "MarketDetail",
+                    "OwnerDock",
+                    "Settings"
+                  ],
+                  "sourceFile": "src/pages/market/market-detail/ui/MarketDetail.tsx:481",
+                  "tag": "svg",
+                  "kind": "component",
+                  "rect": {
+                    "x": 319,
+                    "y": 830,
+                    "w": 19,
+                    "h": 19
+                  },
+                  "styles": {}
+                },
+                {
+                  "id": "n79",
+                  "name": "span",
+                  "component": "OwnerDock",
+                  "componentPath": [
+                    "DataRoutes",
+                    "RenderErrorBoundary",
+                    "MarketDetail",
+                    "OwnerDock"
+                  ],
+                  "sourceFile": "src/pages/market/market-detail/ui/MarketDetail.tsx:566",
+                  "tag": "span",
+                  "kind": "section",
+                  "classes": "absolute -right-1 -top-0.5 h-2 w-2 rounded-full bg-accent ring-2",
+                  "rect": {
+                    "x": 334,
+                    "y": 828,
+                    "w": 8,
+                    "h": 8
+                  },
+                  "styles": {
+                    "background": "#ee5128",
+                    "borderRadius": "33554400px"
+                  }
+                },
+                {
+                  "id": "n80",
+                  "name": "Sozlamalar",
+                  "component": "OwnerDock",
+                  "componentPath": [
+                    "DataRoutes",
+                    "RenderErrorBoundary",
+                    "MarketDetail",
+                    "OwnerDock"
+                  ],
+                  "sourceFile": "src/pages/market/market-detail/ui/MarketDetail.tsx:566",
+                  "tag": "span",
+                  "kind": "text",
+                  "text": "Sozlamalar",
+                  "classes": "max-w-full truncate px-0.5 leading-none",
+                  "rect": {
+                    "x": 298,
+                    "y": 852,
+                    "w": 60,
+                    "h": 11
+                  },
+                  "styles": {
+                    "fontFamily": "Inter",
+                    "fontSize": "11px",
+                    "fontWeight": "600",
+                    "lineHeight": "11px",
+                    "color": "#ffffff",
+                    "padding": "0px 2px"
+                  }
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

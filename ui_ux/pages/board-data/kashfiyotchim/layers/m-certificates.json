@@ -2,9 +2,9 @@
   "version": 1,
   "screenId": "m-certificates",
   "width": 390,
-  "height": 1594,
-  "capturedAt": "2026-12-18 05:06",
-  "nodeCount": 79,
+  "height": 2784,
+  "capturedAt": "2026-12-18 06:48",
+  "nodeCount": 116,
   "nodes": [
     {
       "id": "n9",
@@ -21,7 +21,7 @@
         "x": 0,
         "y": 0,
         "w": 390,
-        "h": 1594
+        "h": 2784
       },
       "styles": {},
       "children": [
@@ -38,7 +38,7 @@
           "kind": "component",
           "rect": {
             "x": 269,
-            "y": 159,
+            "y": 278,
             "w": 148,
             "h": 148
           },
@@ -57,7 +57,7 @@
           "kind": "component",
           "rect": {
             "x": -39,
-            "y": 414,
+            "y": 724,
             "w": 125,
             "h": 125
           },
@@ -76,7 +76,7 @@
           "kind": "component",
           "rect": {
             "x": 261,
-            "y": 558,
+            "y": 974,
             "w": 35,
             "h": 35
           },
@@ -95,7 +95,7 @@
           "kind": "component",
           "rect": {
             "x": 156,
-            "y": 717,
+            "y": 1253,
             "w": 55,
             "h": 55
           },
@@ -114,7 +114,7 @@
           "kind": "component",
           "rect": {
             "x": 293,
-            "y": 861,
+            "y": 1503,
             "w": 140,
             "h": 140
           },
@@ -133,7 +133,7 @@
           "kind": "component",
           "rect": {
             "x": 78,
-            "y": 1052,
+            "y": 1837,
             "w": 43,
             "h": 43
           },
@@ -152,7 +152,7 @@
           "kind": "component",
           "rect": {
             "x": -35,
-            "y": 1196,
+            "y": 2088,
             "w": 133,
             "h": 133
           },
@@ -171,7 +171,7 @@
           "kind": "component",
           "rect": {
             "x": 269,
-            "y": 1387,
+            "y": 2422,
             "w": 59,
             "h": 59
           },
@@ -180,7 +180,7 @@
       ]
     },
     {
-      "id": "n79",
+      "id": "n116",
       "name": "RenderErrorBoundary",
       "component": "RenderErrorBoundary",
       "componentPath": [
@@ -195,12 +195,12 @@
         "x": 0,
         "y": 0,
         "w": 390,
-        "h": 1594
+        "h": 2784
       },
       "styles": {},
       "children": [
         {
-          "id": "n58",
+          "id": "n95",
           "name": "Certificates",
           "component": "Certificates",
           "componentPath": [
@@ -216,7 +216,7 @@
             "x": 0,
             "y": 0,
             "w": 390,
-            "h": 1594
+            "h": 2784
           },
           "styles": {
             "padding": "0px 16px 104px 16px"
@@ -330,7 +330,7 @@
               ]
             },
             {
-              "id": "n57",
+              "id": "n94",
               "name": "FullPath",
               "component": "FullPath",
               "componentPath": [
@@ -347,7 +347,7 @@
                 "x": 35,
                 "y": 100,
                 "w": 320,
-                "h": 1390
+                "h": 2580
               },
               "styles": {},
               "children": [
@@ -368,7 +368,7 @@
                     "x": 35,
                     "y": 100,
                     "w": 320,
-                    "h": 1390
+                    "h": 2580
                   },
                   "styles": {}
                 },
@@ -1433,29 +1433,501 @@
                   ]
                 },
                 {
-                  "id": "n53",
-                  "name": "RibbonGlyph",
-                  "component": "RibbonGlyph",
+                  "id": "n54",
+                  "name": "StepNode",
+                  "component": "StepNode",
                   "componentPath": [
                     "RenderErrorBoundary",
                     "Certificates",
                     "FullPath",
-                    "RibbonGlyph"
+                    "StepNode"
                   ],
-                  "sourceFile": "src/pages/certificates/ui/Certificates.tsx:496",
-                  "tag": "svg",
+                  "sourceFile": "src/pages/certificates/ui/Certificates.tsx:467",
+                  "tag": "span",
                   "kind": "component",
+                  "classes": "kk-node-gold grid place-items-center rounded-full h-[3.75rem] w-[3.75rem]",
                   "rect": {
-                    "x": 182,
-                    "y": 1264,
-                    "w": 26,
-                    "h": 26
+                    "x": 253,
+                    "y": 1240,
+                    "w": 60,
+                    "h": 60
                   },
-                  "styles": {}
+                  "styles": {
+                    "borderRadius": "33554400px"
+                  },
+                  "children": [
+                    {
+                      "id": "n53",
+                      "name": "Check",
+                      "component": "Check",
+                      "componentPath": [
+                        "Certificates",
+                        "FullPath",
+                        "StepNode",
+                        "Check"
+                      ],
+                      "sourceFile": "src/pages/certificates/ui/Certificates.tsx:533",
+                      "tag": "svg",
+                      "kind": "component",
+                      "rect": {
+                        "x": 270,
+                        "y": 1257,
+                        "w": 26,
+                        "h": 26
+                      },
+                      "styles": {}
+                    }
+                  ]
                 },
                 {
-                  "id": "n54",
-                  "name": "Yangi sertifikat tez orada e’lon qilinadi",
+                  "id": "n56",
+                  "name": "StepNode",
+                  "component": "StepNode",
+                  "componentPath": [
+                    "RenderErrorBoundary",
+                    "Certificates",
+                    "FullPath",
+                    "StepNode"
+                  ],
+                  "sourceFile": "src/pages/certificates/ui/Certificates.tsx:467",
+                  "tag": "span",
+                  "kind": "component",
+                  "classes": "kk-node-gold grid place-items-center rounded-full h-[3.75rem] w-[3.75rem]",
+                  "rect": {
+                    "x": 223,
+                    "y": 1332,
+                    "w": 60,
+                    "h": 60
+                  },
+                  "styles": {
+                    "borderRadius": "33554400px"
+                  },
+                  "children": [
+                    {
+                      "id": "n55",
+                      "name": "Check",
+                      "component": "Check",
+                      "componentPath": [
+                        "Certificates",
+                        "FullPath",
+                        "StepNode",
+                        "Check"
+                      ],
+                      "sourceFile": "src/pages/certificates/ui/Certificates.tsx:533",
+                      "tag": "svg",
+                      "kind": "component",
+                      "rect": {
+                        "x": 240,
+                        "y": 1349,
+                        "w": 26,
+                        "h": 26
+                      },
+                      "styles": {}
+                    }
+                  ]
+                },
+                {
+                  "id": "n67",
+                  "name": "CurrentStep",
+                  "component": "CurrentStep",
+                  "componentPath": [
+                    "RenderErrorBoundary",
+                    "Certificates",
+                    "FullPath",
+                    "CurrentStep"
+                  ],
+                  "sourceFile": "src/pages/certificates/ui/Certificates.tsx:455",
+                  "tag": "div",
+                  "kind": "component",
+                  "classes": "relative grid h-[6.25rem] w-[6.25rem] place-items-center",
+                  "rect": {
+                    "x": 145,
+                    "y": 1408,
+                    "w": 100,
+                    "h": 100
+                  },
+                  "styles": {},
+                  "children": [
+                    {
+                      "id": "n57",
+                      "name": "svg",
+                      "component": "CurrentStep",
+                      "componentPath": [
+                        "RenderErrorBoundary",
+                        "Certificates",
+                        "FullPath",
+                        "CurrentStep"
+                      ],
+                      "sourceFile": "src/pages/certificates/ui/Certificates.tsx:455",
+                      "tag": "svg",
+                      "kind": "image",
+                      "rect": {
+                        "x": 145,
+                        "y": 1408,
+                        "w": 100,
+                        "h": 100
+                      },
+                      "styles": {}
+                    },
+                    {
+                      "id": "n58",
+                      "name": "3",
+                      "component": "CurrentStep",
+                      "componentPath": [
+                        "RenderErrorBoundary",
+                        "Certificates",
+                        "FullPath",
+                        "CurrentStep"
+                      ],
+                      "sourceFile": "src/pages/certificates/ui/Certificates.tsx:455",
+                      "tag": "span",
+                      "kind": "text",
+                      "text": "3",
+                      "classes": "text-title font-semibold text-white",
+                      "rect": {
+                        "x": 188,
+                        "y": 1445,
+                        "w": 13,
+                        "h": 25
+                      },
+                      "styles": {
+                        "fontFamily": "Inter",
+                        "fontSize": "22px",
+                        "fontWeight": "600",
+                        "lineHeight": "25px",
+                        "color": "#ffffff"
+                      }
+                    },
+                    {
+                      "id": "n59",
+                      "name": "3-qadam",
+                      "component": "CurrentStep",
+                      "componentPath": [
+                        "RenderErrorBoundary",
+                        "Certificates",
+                        "FullPath",
+                        "CurrentStep"
+                      ],
+                      "sourceFile": "src/pages/certificates/ui/Certificates.tsx:455",
+                      "tag": "p",
+                      "kind": "text",
+                      "text": "3-qadam",
+                      "classes": "text-caption font-semibold",
+                      "rect": {
+                        "x": 166,
+                        "y": 1523,
+                        "w": 57,
+                        "h": 17
+                      },
+                      "styles": {
+                        "fontFamily": "Inter",
+                        "fontSize": "13px",
+                        "fontWeight": "600",
+                        "lineHeight": "17px",
+                        "color": "#132f61"
+                      }
+                    },
+                    {
+                      "id": "n62",
+                      "name": "DuoBar",
+                      "component": "DuoBar",
+                      "componentPath": [
+                        "Certificates",
+                        "FullPath",
+                        "CurrentStep",
+                        "DuoBar"
+                      ],
+                      "sourceFile": "src/pages/certificates/ui/Certificates.tsx:651",
+                      "tag": "div",
+                      "kind": "component",
+                      "classes": "kk-duo-track relative overflow-hidden rounded-full mt-1.5 w-full",
+                      "rect": {
+                        "x": 100,
+                        "y": 1546,
+                        "w": 190,
+                        "h": 18
+                      },
+                      "styles": {
+                        "background": "#132f6114",
+                        "borderRadius": "33554400px"
+                      },
+                      "children": [
+                        {
+                          "id": "n60",
+                          "name": "span",
+                          "component": "DuoBar",
+                          "componentPath": [
+                            "Certificates",
+                            "FullPath",
+                            "CurrentStep",
+                            "DuoBar"
+                          ],
+                          "sourceFile": "src/pages/certificates/ui/Certificates.tsx:651",
+                          "tag": "span",
+                          "kind": "section",
+                          "classes": "kk-duo-gloss",
+                          "rect": {
+                            "x": 106,
+                            "y": 1550,
+                            "w": 36,
+                            "h": 5
+                          },
+                          "styles": {
+                            "background": "#ffffff8c",
+                            "borderRadius": "999px"
+                          }
+                        },
+                        {
+                          "id": "n61",
+                          "name": "1 / 4",
+                          "component": "DuoBar",
+                          "componentPath": [
+                            "Certificates",
+                            "FullPath",
+                            "CurrentStep",
+                            "DuoBar"
+                          ],
+                          "sourceFile": "src/pages/certificates/ui/Certificates.tsx:651",
+                          "tag": "span",
+                          "kind": "text",
+                          "text": "1 / 4",
+                          "classes": "absolute inset-0 grid place-items-center text-micro font-semibold tabular-nums text-text",
+                          "rect": {
+                            "x": 100,
+                            "y": 1546,
+                            "w": 190,
+                            "h": 18
+                          },
+                          "styles": {
+                            "fontFamily": "Inter",
+                            "fontSize": "11px",
+                            "fontWeight": "600",
+                            "lineHeight": "14px",
+                            "color": "#132f61"
+                          }
+                        }
+                      ]
+                    },
+                    {
+                      "id": "n63",
+                      "name": "Keyingi qadamga yana 1 mashg‘ulot",
+                      "component": "CurrentStep",
+                      "componentPath": [
+                        "RenderErrorBoundary",
+                        "Certificates",
+                        "FullPath",
+                        "CurrentStep"
+                      ],
+                      "sourceFile": "src/pages/certificates/ui/Certificates.tsx:455",
+                      "tag": "p",
+                      "kind": "text",
+                      "text": "Keyingi qadamga yana 1 mashg‘ulot",
+                      "classes": "mt-1 text-micro font-semibold text-activity",
+                      "rect": {
+                        "x": 100,
+                        "y": 1568,
+                        "w": 190,
+                        "h": 28
+                      },
+                      "styles": {
+                        "fontFamily": "Inter",
+                        "fontSize": "11px",
+                        "fontWeight": "600",
+                        "lineHeight": "14px",
+                        "color": "#f47c20"
+                      }
+                    },
+                    {
+                      "id": "n66",
+                      "name": "ActivityButton",
+                      "component": "ActivityButton",
+                      "componentPath": [
+                        "Certificates",
+                        "FullPath",
+                        "CurrentStep",
+                        "ActivityButton"
+                      ],
+                      "sourceFile": "src/pages/certificates/ui/Certificates.tsx:661",
+                      "tag": "button",
+                      "kind": "button",
+                      "classes": "kk-pressable relative flex items-center overflow-hidden text-left font-semibold kk-glass-button",
+                      "rect": {
+                        "x": 147,
+                        "y": 1604,
+                        "w": 97,
+                        "h": 32
+                      },
+                      "styles": {
+                        "fontFamily": "Inter",
+                        "fontSize": "13px",
+                        "fontWeight": "600",
+                        "lineHeight": "17px",
+                        "color": "#132f61",
+                        "borderRadius": "33554400px",
+                        "padding": "4px 12px 4px 4px",
+                        "gap": "6px"
+                      },
+                      "children": [
+                        {
+                          "id": "n64",
+                          "name": "ArtIcon",
+                          "component": "ArtIcon",
+                          "componentPath": [
+                            "FullPath",
+                            "CurrentStep",
+                            "ActivityButton",
+                            "ArtIcon"
+                          ],
+                          "sourceFile": "src/entities/activity-button/ui/ActivityButton.tsx:94",
+                          "tag": "img",
+                          "kind": "component",
+                          "classes": "block shrink-0",
+                          "rect": {
+                            "x": 157,
+                            "y": 1614,
+                            "w": 12,
+                            "h": 12
+                          },
+                          "styles": {}
+                        },
+                        {
+                          "id": "n65",
+                          "name": "Bajarish",
+                          "component": "ActivityButton",
+                          "componentPath": [
+                            "Certificates",
+                            "FullPath",
+                            "CurrentStep",
+                            "ActivityButton"
+                          ],
+                          "sourceFile": "src/pages/certificates/ui/Certificates.tsx:661",
+                          "tag": "span",
+                          "kind": "text",
+                          "text": "Bajarish",
+                          "classes": "block",
+                          "rect": {
+                            "x": 181,
+                            "y": 1611,
+                            "w": 51,
+                            "h": 17
+                          },
+                          "styles": {
+                            "fontFamily": "Inter",
+                            "fontSize": "13px",
+                            "fontWeight": "600",
+                            "lineHeight": "17px",
+                            "color": "#132f61"
+                          }
+                        }
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "id": "n69",
+                  "name": "StepNode",
+                  "component": "StepNode",
+                  "componentPath": [
+                    "RenderErrorBoundary",
+                    "Certificates",
+                    "FullPath",
+                    "StepNode"
+                  ],
+                  "sourceFile": "src/pages/certificates/ui/Certificates.tsx:467",
+                  "tag": "span",
+                  "kind": "component",
+                  "classes": "kk-node-locked grid place-items-center rounded-full text-[rgba(19,47,97,0.35)] h-[3.5rem] w-[3.5rem]",
+                  "rect": {
+                    "x": 109,
+                    "y": 1668,
+                    "w": 56,
+                    "h": 56
+                  },
+                  "styles": {
+                    "borderRadius": "33554400px"
+                  },
+                  "children": [
+                    {
+                      "id": "n68",
+                      "name": "4",
+                      "component": "StepNode",
+                      "componentPath": [
+                        "RenderErrorBoundary",
+                        "Certificates",
+                        "FullPath",
+                        "StepNode"
+                      ],
+                      "sourceFile": "src/pages/certificates/ui/Certificates.tsx:467",
+                      "tag": "span",
+                      "kind": "text",
+                      "text": "4",
+                      "classes": "text-callout font-semibold",
+                      "rect": {
+                        "x": 131,
+                        "y": 1685,
+                        "w": 11,
+                        "h": 21
+                      },
+                      "styles": {
+                        "fontFamily": "Inter",
+                        "fontSize": "17px",
+                        "fontWeight": "600",
+                        "lineHeight": "21px",
+                        "color": "#132f6159"
+                      }
+                    }
+                  ]
+                },
+                {
+                  "id": "n71",
+                  "name": "StepNode",
+                  "component": "StepNode",
+                  "componentPath": [
+                    "RenderErrorBoundary",
+                    "Certificates",
+                    "FullPath",
+                    "StepNode"
+                  ],
+                  "sourceFile": "src/pages/certificates/ui/Certificates.tsx:467",
+                  "tag": "span",
+                  "kind": "component",
+                  "classes": "kk-node-locked grid place-items-center rounded-full text-[rgba(19,47,97,0.35)] h-[4.25rem] w-[4.25rem]",
+                  "rect": {
+                    "x": 161,
+                    "y": 1754,
+                    "w": 68,
+                    "h": 68
+                  },
+                  "styles": {
+                    "borderRadius": "33554400px"
+                  },
+                  "children": [
+                    {
+                      "id": "n70",
+                      "name": "svg",
+                      "component": "StepNode",
+                      "componentPath": [
+                        "RenderErrorBoundary",
+                        "Certificates",
+                        "FullPath",
+                        "StepNode"
+                      ],
+                      "sourceFile": "src/pages/certificates/ui/Certificates.tsx:467",
+                      "tag": "svg",
+                      "kind": "image",
+                      "rect": {
+                        "x": 183,
+                        "y": 1776,
+                        "w": 24,
+                        "h": 24
+                      },
+                      "styles": {}
+                    }
+                  ]
+                },
+                {
+                  "id": "n72",
+                  "name": "Yarim yo‘l",
                   "component": "FullPath",
                   "componentPath": [
                     "DataRoutes2",
@@ -1464,26 +1936,539 @@
                     "FullPath"
                   ],
                   "sourceFile": "src/pages/certificates/ui/Certificates.tsx:129",
-                  "tag": "p",
+                  "tag": "span",
                   "kind": "text",
-                  "text": "Yangi sertifikat tez orada e’lon qilinadi",
-                  "classes": "mt-2 text-caption font-medium text-text-secondary",
+                  "text": "Yarim yo‘l",
+                  "classes": "absolute top-1/2 w-max max-w-[8.5rem] -translate-y-1/2 truncate text-micro font-semibold",
                   "rect": {
-                    "x": 77,
-                    "y": 1317,
-                    "w": 236,
-                    "h": 17
+                    "x": 237,
+                    "y": 1779,
+                    "w": 68,
+                    "h": 18
                   },
                   "styles": {
                     "fontFamily": "Inter",
-                    "fontSize": "13px",
-                    "fontWeight": "500",
-                    "lineHeight": "17px",
-                    "color": "#132f61c2"
+                    "fontSize": "11px",
+                    "fontWeight": "600",
+                    "lineHeight": "14px",
+                    "color": "#f47c20",
+                    "background": "#ffffff59",
+                    "borderRadius": "33554400px",
+                    "padding": "2px 8px"
                   }
                 },
                 {
-                  "id": "n56",
+                  "id": "n74",
+                  "name": "StepNode",
+                  "component": "StepNode",
+                  "componentPath": [
+                    "RenderErrorBoundary",
+                    "Certificates",
+                    "FullPath",
+                    "StepNode"
+                  ],
+                  "sourceFile": "src/pages/certificates/ui/Certificates.tsx:467",
+                  "tag": "span",
+                  "kind": "component",
+                  "classes": "kk-node-locked grid place-items-center rounded-full text-[rgba(19,47,97,0.35)] h-[3.5rem] w-[3.5rem]",
+                  "rect": {
+                    "x": 167,
+                    "y": 1852,
+                    "w": 56,
+                    "h": 56
+                  },
+                  "styles": {
+                    "borderRadius": "33554400px"
+                  },
+                  "children": [
+                    {
+                      "id": "n73",
+                      "name": "6",
+                      "component": "StepNode",
+                      "componentPath": [
+                        "RenderErrorBoundary",
+                        "Certificates",
+                        "FullPath",
+                        "StepNode"
+                      ],
+                      "sourceFile": "src/pages/certificates/ui/Certificates.tsx:467",
+                      "tag": "span",
+                      "kind": "text",
+                      "text": "6",
+                      "classes": "text-callout font-semibold",
+                      "rect": {
+                        "x": 190,
+                        "y": 1869,
+                        "w": 11,
+                        "h": 21
+                      },
+                      "styles": {
+                        "fontFamily": "Inter",
+                        "fontSize": "17px",
+                        "fontWeight": "600",
+                        "lineHeight": "21px",
+                        "color": "#132f6159"
+                      }
+                    }
+                  ]
+                },
+                {
+                  "id": "n76",
+                  "name": "StepNode",
+                  "component": "StepNode",
+                  "componentPath": [
+                    "RenderErrorBoundary",
+                    "Certificates",
+                    "FullPath",
+                    "StepNode"
+                  ],
+                  "sourceFile": "src/pages/certificates/ui/Certificates.tsx:467",
+                  "tag": "span",
+                  "kind": "component",
+                  "classes": "kk-node-locked grid place-items-center rounded-full text-[rgba(19,47,97,0.35)] h-[3.5rem] w-[3.5rem]",
+                  "rect": {
+                    "x": 109,
+                    "y": 1944,
+                    "w": 56,
+                    "h": 56
+                  },
+                  "styles": {
+                    "borderRadius": "33554400px"
+                  },
+                  "children": [
+                    {
+                      "id": "n75",
+                      "name": "7",
+                      "component": "StepNode",
+                      "componentPath": [
+                        "RenderErrorBoundary",
+                        "Certificates",
+                        "FullPath",
+                        "StepNode"
+                      ],
+                      "sourceFile": "src/pages/certificates/ui/Certificates.tsx:467",
+                      "tag": "span",
+                      "kind": "text",
+                      "text": "7",
+                      "classes": "text-callout font-semibold",
+                      "rect": {
+                        "x": 132,
+                        "y": 1961,
+                        "w": 10,
+                        "h": 21
+                      },
+                      "styles": {
+                        "fontFamily": "Inter",
+                        "fontSize": "17px",
+                        "fontWeight": "600",
+                        "lineHeight": "21px",
+                        "color": "#132f6159"
+                      }
+                    }
+                  ]
+                },
+                {
+                  "id": "n78",
+                  "name": "StepNode",
+                  "component": "StepNode",
+                  "componentPath": [
+                    "RenderErrorBoundary",
+                    "Certificates",
+                    "FullPath",
+                    "StepNode"
+                  ],
+                  "sourceFile": "src/pages/certificates/ui/Certificates.tsx:467",
+                  "tag": "span",
+                  "kind": "component",
+                  "classes": "kk-node-locked grid place-items-center rounded-full text-[rgba(19,47,97,0.35)] h-[3.5rem] w-[3.5rem]",
+                  "rect": {
+                    "x": 79,
+                    "y": 2036,
+                    "w": 56,
+                    "h": 56
+                  },
+                  "styles": {
+                    "borderRadius": "33554400px"
+                  },
+                  "children": [
+                    {
+                      "id": "n77",
+                      "name": "8",
+                      "component": "StepNode",
+                      "componentPath": [
+                        "RenderErrorBoundary",
+                        "Certificates",
+                        "FullPath",
+                        "StepNode"
+                      ],
+                      "sourceFile": "src/pages/certificates/ui/Certificates.tsx:467",
+                      "tag": "span",
+                      "kind": "text",
+                      "text": "8",
+                      "classes": "text-callout font-semibold",
+                      "rect": {
+                        "x": 102,
+                        "y": 2053,
+                        "w": 11,
+                        "h": 21
+                      },
+                      "styles": {
+                        "fontFamily": "Inter",
+                        "fontSize": "17px",
+                        "fontWeight": "600",
+                        "lineHeight": "21px",
+                        "color": "#132f6159"
+                      }
+                    }
+                  ]
+                },
+                {
+                  "id": "n80",
+                  "name": "StepNode",
+                  "component": "StepNode",
+                  "componentPath": [
+                    "RenderErrorBoundary",
+                    "Certificates",
+                    "FullPath",
+                    "StepNode"
+                  ],
+                  "sourceFile": "src/pages/certificates/ui/Certificates.tsx:467",
+                  "tag": "span",
+                  "kind": "component",
+                  "classes": "kk-node-locked grid place-items-center rounded-full text-[rgba(19,47,97,0.35)] h-[3.5rem] w-[3.5rem]",
+                  "rect": {
+                    "x": 109,
+                    "y": 2128,
+                    "w": 56,
+                    "h": 56
+                  },
+                  "styles": {
+                    "borderRadius": "33554400px"
+                  },
+                  "children": [
+                    {
+                      "id": "n79",
+                      "name": "9",
+                      "component": "StepNode",
+                      "componentPath": [
+                        "RenderErrorBoundary",
+                        "Certificates",
+                        "FullPath",
+                        "StepNode"
+                      ],
+                      "sourceFile": "src/pages/certificates/ui/Certificates.tsx:467",
+                      "tag": "span",
+                      "kind": "text",
+                      "text": "9",
+                      "classes": "text-callout font-semibold",
+                      "rect": {
+                        "x": 132,
+                        "y": 2145,
+                        "w": 11,
+                        "h": 21
+                      },
+                      "styles": {
+                        "fontFamily": "Inter",
+                        "fontSize": "17px",
+                        "fontWeight": "600",
+                        "lineHeight": "21px",
+                        "color": "#132f6159"
+                      }
+                    }
+                  ]
+                },
+                {
+                  "id": "n82",
+                  "name": "StepNode",
+                  "component": "StepNode",
+                  "componentPath": [
+                    "RenderErrorBoundary",
+                    "Certificates",
+                    "FullPath",
+                    "StepNode"
+                  ],
+                  "sourceFile": "src/pages/certificates/ui/Certificates.tsx:467",
+                  "tag": "span",
+                  "kind": "component",
+                  "classes": "kk-node-locked grid place-items-center rounded-full text-[rgba(19,47,97,0.35)] h-[3.5rem] w-[3.5rem]",
+                  "rect": {
+                    "x": 167,
+                    "y": 2220,
+                    "w": 56,
+                    "h": 56
+                  },
+                  "styles": {
+                    "borderRadius": "33554400px"
+                  },
+                  "children": [
+                    {
+                      "id": "n81",
+                      "name": "10",
+                      "component": "StepNode",
+                      "componentPath": [
+                        "RenderErrorBoundary",
+                        "Certificates",
+                        "FullPath",
+                        "StepNode"
+                      ],
+                      "sourceFile": "src/pages/certificates/ui/Certificates.tsx:467",
+                      "tag": "span",
+                      "kind": "text",
+                      "text": "10",
+                      "classes": "text-callout font-semibold",
+                      "rect": {
+                        "x": 186,
+                        "y": 2237,
+                        "w": 18,
+                        "h": 21
+                      },
+                      "styles": {
+                        "fontFamily": "Inter",
+                        "fontSize": "17px",
+                        "fontWeight": "600",
+                        "lineHeight": "21px",
+                        "color": "#132f6159"
+                      }
+                    }
+                  ]
+                },
+                {
+                  "id": "n83",
+                  "name": "Oxirgi qadam",
+                  "component": "FullPath",
+                  "componentPath": [
+                    "DataRoutes2",
+                    "RenderErrorBoundary",
+                    "Certificates",
+                    "FullPath"
+                  ],
+                  "sourceFile": "src/pages/certificates/ui/Certificates.tsx:129",
+                  "tag": "span",
+                  "kind": "text",
+                  "text": "Oxirgi qadam",
+                  "classes": "absolute top-1/2 w-max max-w-[8.5rem] -translate-y-1/2 truncate text-micro font-semibold",
+                  "rect": {
+                    "x": 231,
+                    "y": 2239,
+                    "w": 87,
+                    "h": 18
+                  },
+                  "styles": {
+                    "fontFamily": "Inter",
+                    "fontSize": "11px",
+                    "fontWeight": "600",
+                    "lineHeight": "14px",
+                    "color": "#f47c20",
+                    "background": "#ffffff59",
+                    "borderRadius": "33554400px",
+                    "padding": "2px 8px"
+                  }
+                },
+                {
+                  "id": "n91",
+                  "name": "CertificateGoal",
+                  "component": "CertificateGoal",
+                  "componentPath": [
+                    "RenderErrorBoundary",
+                    "Certificates",
+                    "FullPath",
+                    "CertificateGoal"
+                  ],
+                  "sourceFile": "src/pages/certificates/ui/Certificates.tsx:478",
+                  "tag": "div",
+                  "kind": "component",
+                  "classes": "flex w-[17rem] flex-col items-center text-center",
+                  "rect": {
+                    "x": 59,
+                    "y": 2293,
+                    "w": 272,
+                    "h": 252
+                  },
+                  "styles": {},
+                  "children": [
+                    {
+                      "id": "n84",
+                      "name": "svg",
+                      "component": "CertificateGoal",
+                      "componentPath": [
+                        "RenderErrorBoundary",
+                        "Certificates",
+                        "FullPath",
+                        "CertificateGoal"
+                      ],
+                      "sourceFile": "src/pages/certificates/ui/Certificates.tsx:478",
+                      "tag": "svg",
+                      "kind": "image",
+                      "rect": {
+                        "x": 139,
+                        "y": 2333,
+                        "w": 112,
+                        "h": 112
+                      },
+                      "styles": {}
+                    },
+                    {
+                      "id": "n86",
+                      "name": "AmbientMedal",
+                      "component": "AmbientMedal",
+                      "componentPath": [
+                        "Certificates",
+                        "FullPath",
+                        "CertificateGoal",
+                        "AmbientMedal"
+                      ],
+                      "sourceFile": "src/pages/certificates/ui/Certificates.tsx:841",
+                      "tag": "span",
+                      "kind": "component",
+                      "classes": "kk-medal-breathe grid h-[5.25rem] w-[5.25rem] place-items-center rounded-full",
+                      "rect": {
+                        "x": 153,
+                        "y": 2347,
+                        "w": 84,
+                        "h": 84
+                      },
+                      "styles": {
+                        "borderRadius": "33554400px"
+                      },
+                      "children": [
+                        {
+                          "id": "n85",
+                          "name": "RibbonGlyph",
+                          "component": "RibbonGlyph",
+                          "componentPath": [
+                            "FullPath",
+                            "CertificateGoal",
+                            "AmbientMedal",
+                            "RibbonGlyph"
+                          ],
+                          "sourceFile": "src/pages/certificates/ui/Certificates.tsx:707",
+                          "tag": "svg",
+                          "kind": "component",
+                          "rect": {
+                            "x": 177,
+                            "y": 2371,
+                            "w": 36,
+                            "h": 36
+                          },
+                          "styles": {}
+                        }
+                      ]
+                    },
+                    {
+                      "id": "n87",
+                      "name": "Dekabr kashfiyotchisi",
+                      "component": "CertificateGoal",
+                      "componentPath": [
+                        "RenderErrorBoundary",
+                        "Certificates",
+                        "FullPath",
+                        "CertificateGoal"
+                      ],
+                      "sourceFile": "src/pages/certificates/ui/Certificates.tsx:478",
+                      "tag": "p",
+                      "kind": "text",
+                      "text": "Dekabr kashfiyotchisi",
+                      "classes": "max-w-[16rem] truncate text-callout",
+                      "rect": {
+                        "x": 109,
+                        "y": 2485,
+                        "w": 172,
+                        "h": 21
+                      },
+                      "styles": {
+                        "fontFamily": "Inter",
+                        "fontSize": "17px",
+                        "fontWeight": "600",
+                        "lineHeight": "21px",
+                        "color": "#132f61"
+                      }
+                    },
+                    {
+                      "id": "n88",
+                      "name": "Sertifikatgacha yana ~3 mashg‘ulot",
+                      "component": "CertificateGoal",
+                      "componentPath": [
+                        "RenderErrorBoundary",
+                        "Certificates",
+                        "FullPath",
+                        "CertificateGoal"
+                      ],
+                      "sourceFile": "src/pages/certificates/ui/Certificates.tsx:478",
+                      "tag": "p",
+                      "kind": "text",
+                      "text": "Sertifikatgacha yana ~3 mashg‘ulot",
+                      "classes": "mt-0.5 text-caption font-medium text-activity",
+                      "rect": {
+                        "x": 85,
+                        "y": 2508,
+                        "w": 220,
+                        "h": 17
+                      },
+                      "styles": {
+                        "fontFamily": "Inter",
+                        "fontSize": "13px",
+                        "fontWeight": "500",
+                        "lineHeight": "17px",
+                        "color": "#f47c20"
+                      }
+                    },
+                    {
+                      "id": "n90",
+                      "name": "Sertifikat oxirgi qadamda ochiladi",
+                      "component": "CertificateGoal",
+                      "componentPath": [
+                        "RenderErrorBoundary",
+                        "Certificates",
+                        "FullPath",
+                        "CertificateGoal"
+                      ],
+                      "sourceFile": "src/pages/certificates/ui/Certificates.tsx:478",
+                      "tag": "p",
+                      "kind": "container",
+                      "text": "Sertifikat oxirgi qadamda ochiladi",
+                      "classes": "mt-1.5 flex items-center gap-1.5 text-micro font-medium text-text-secondary",
+                      "rect": {
+                        "x": 97,
+                        "y": 2531,
+                        "w": 195,
+                        "h": 14
+                      },
+                      "styles": {
+                        "fontFamily": "Inter",
+                        "fontSize": "11px",
+                        "fontWeight": "500",
+                        "lineHeight": "14px",
+                        "color": "#132f61c2",
+                        "gap": "6px"
+                      },
+                      "children": [
+                        {
+                          "id": "n89",
+                          "name": "Lock",
+                          "component": "Lock",
+                          "componentPath": [
+                            "Certificates",
+                            "FullPath",
+                            "CertificateGoal",
+                            "Lock"
+                          ],
+                          "sourceFile": "src/pages/certificates/ui/Certificates.tsx:847",
+                          "tag": "svg",
+                          "kind": "component",
+                          "rect": {
+                            "x": 97,
+                            "y": 2532,
+                            "w": 12,
+                            "h": 12
+                          },
+                          "styles": {}
+                        }
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "id": "n93",
                   "name": "AheadLine",
                   "component": "AheadLine",
                   "componentPath": [
@@ -1498,7 +2483,7 @@
                   "classes": "flex flex-col items-center gap-2",
                   "rect": {
                     "x": 61,
-                    "y": 1372,
+                    "y": 2562,
                     "w": 269,
                     "h": 83
                   },
@@ -1507,7 +2492,7 @@
                   },
                   "children": [
                     {
-                      "id": "n55",
+                      "id": "n92",
                       "name": "svg",
                       "component": "AheadLine",
                       "componentPath": [
@@ -1521,7 +2506,7 @@
                       "kind": "image",
                       "rect": {
                         "x": 77,
-                        "y": 1425,
+                        "y": 2615,
                         "w": 22,
                         "h": 20
                       },
@@ -1534,7 +2519,7 @@
           ]
         },
         {
-          "id": "n78",
+          "id": "n115",
           "name": "TabBar",
           "component": "TabBar",
           "componentPath": [
@@ -1548,14 +2533,14 @@
           "classes": "fixed inset-x-3 z-10 mx-auto max-w-lg",
           "rect": {
             "x": 12,
-            "y": 1518,
+            "y": 2708,
             "w": 366,
             "h": 68
           },
           "styles": {},
           "children": [
             {
-              "id": "n59",
+              "id": "n96",
               "name": "div",
               "component": "TabBar",
               "componentPath": [
@@ -1569,7 +2554,7 @@
               "classes": "kk-glass-bar absolute inset-0 rounded-[var(--radius-xl)]",
               "rect": {
                 "x": 12,
-                "y": 1518,
+                "y": 2708,
                 "w": 366,
                 "h": 68
               },
@@ -1579,7 +2564,7 @@
               }
             },
             {
-              "id": "n60",
+              "id": "n97",
               "name": "Art",
               "component": "Art",
               "componentPath": [
@@ -1593,14 +2578,14 @@
               "kind": "component",
               "rect": {
                 "x": 8,
-                "y": 1522,
+                "y": 2712,
                 "w": 36,
                 "h": 36
               },
               "styles": {}
             },
             {
-              "id": "n61",
+              "id": "n98",
               "name": "Art",
               "component": "Art",
               "componentPath": [
@@ -1614,14 +2599,14 @@
               "kind": "component",
               "rect": {
                 "x": 122,
-                "y": 1516,
+                "y": 2706,
                 "w": 32,
                 "h": 32
               },
               "styles": {}
             },
             {
-              "id": "n62",
+              "id": "n99",
               "name": "Art",
               "component": "Art",
               "componentPath": [
@@ -1635,14 +2620,14 @@
               "kind": "component",
               "rect": {
                 "x": 144,
-                "y": 1566,
+                "y": 2756,
                 "w": 8,
                 "h": 8
               },
               "styles": {}
             },
             {
-              "id": "n63",
+              "id": "n100",
               "name": "Art",
               "component": "Art",
               "componentPath": [
@@ -1656,14 +2641,14 @@
               "kind": "component",
               "rect": {
                 "x": 239,
-                "y": 1554,
+                "y": 2744,
                 "w": 28,
                 "h": 28
               },
               "styles": {}
             },
             {
-              "id": "n64",
+              "id": "n101",
               "name": "Art",
               "component": "Art",
               "componentPath": [
@@ -1677,14 +2662,14 @@
               "kind": "component",
               "rect": {
                 "x": 265,
-                "y": 1530,
+                "y": 2720,
                 "w": 8,
                 "h": 8
               },
               "styles": {}
             },
             {
-              "id": "n65",
+              "id": "n102",
               "name": "Art",
               "component": "Art",
               "componentPath": [
@@ -1698,14 +2683,14 @@
               "kind": "component",
               "rect": {
                 "x": 342,
-                "y": 1514,
+                "y": 2704,
                 "w": 40,
                 "h": 40
               },
               "styles": {}
             },
             {
-              "id": "n68",
+              "id": "n105",
               "name": "button",
               "component": "TabBar",
               "componentPath": [
@@ -1719,7 +2704,7 @@
               "classes": "kk-pressable relative flex min-w-0 flex-1 flex-col items-center justify-center",
               "rect": {
                 "x": 18,
-                "y": 1518,
+                "y": 2708,
                 "w": 89,
                 "h": 68
               },
@@ -1733,7 +2718,7 @@
               },
               "children": [
                 {
-                  "id": "n66",
+                  "id": "n103",
                   "name": "DiscoveryTabIcon",
                   "component": "DiscoveryTabIcon",
                   "componentPath": [
@@ -1747,14 +2732,14 @@
                   "kind": "component",
                   "rect": {
                     "x": 49,
-                    "y": 1532,
+                    "y": 2722,
                     "w": 26,
                     "h": 26
                   },
                   "styles": {}
                 },
                 {
-                  "id": "n67",
+                  "id": "n104",
                   "name": "Kashfiyot",
                   "component": "TabBar",
                   "componentPath": [
@@ -1769,7 +2754,7 @@
                   "classes": "text-micro leading-none transition-colors duration-200 font-medium text-text-secondary",
                   "rect": {
                     "x": 37,
-                    "y": 1562,
+                    "y": 2752,
                     "w": 50,
                     "h": 11
                   },
@@ -1784,7 +2769,7 @@
               ]
             },
             {
-              "id": "n71",
+              "id": "n108",
               "name": "button",
               "component": "TabBar",
               "componentPath": [
@@ -1798,7 +2783,7 @@
               "classes": "kk-pressable relative flex min-w-0 flex-1 flex-col items-center justify-center",
               "rect": {
                 "x": 107,
-                "y": 1518,
+                "y": 2708,
                 "w": 89,
                 "h": 68
               },
@@ -1812,7 +2797,7 @@
               },
               "children": [
                 {
-                  "id": "n69",
+                  "id": "n106",
                   "name": "CertificateTabIcon",
                   "component": "CertificateTabIcon",
                   "componentPath": [
@@ -1826,14 +2811,14 @@
                   "kind": "component",
                   "rect": {
                     "x": 138,
-                    "y": 1532,
+                    "y": 2722,
                     "w": 26,
                     "h": 26
                   },
                   "styles": {}
                 },
                 {
-                  "id": "n70",
+                  "id": "n107",
                   "name": "Sertifikat",
                   "component": "TabBar",
                   "componentPath": [
@@ -1848,7 +2833,7 @@
                   "classes": "text-micro leading-none transition-colors duration-200 font-semibold text-accent-dark",
                   "rect": {
                     "x": 126,
-                    "y": 1562,
+                    "y": 2752,
                     "w": 49,
                     "h": 11
                   },
@@ -1863,7 +2848,7 @@
               ]
             },
             {
-              "id": "n74",
+              "id": "n111",
               "name": "button",
               "component": "TabBar",
               "componentPath": [
@@ -1877,7 +2862,7 @@
               "classes": "kk-pressable relative flex min-w-0 flex-1 flex-col items-center justify-center",
               "rect": {
                 "x": 195,
-                "y": 1518,
+                "y": 2708,
                 "w": 89,
                 "h": 68
               },
@@ -1891,7 +2876,7 @@
               },
               "children": [
                 {
-                  "id": "n72",
+                  "id": "n109",
                   "name": "TeamTabIcon",
                   "component": "TeamTabIcon",
                   "componentPath": [
@@ -1905,14 +2890,14 @@
                   "kind": "component",
                   "rect": {
                     "x": 226,
-                    "y": 1532,
+                    "y": 2722,
                     "w": 26,
                     "h": 26
                   },
                   "styles": {}
                 },
                 {
-                  "id": "n73",
+                  "id": "n110",
                   "name": "Guruh",
                   "component": "TabBar",
                   "componentPath": [
@@ -1927,7 +2912,7 @@
                   "classes": "text-micro leading-none transition-colors duration-200 font-medium text-text-secondary",
                   "rect": {
                     "x": 223,
-                    "y": 1562,
+                    "y": 2752,
                     "w": 33,
                     "h": 11
                   },
@@ -1942,7 +2927,7 @@
               ]
             },
             {
-              "id": "n77",
+              "id": "n114",
               "name": "button",
               "component": "TabBar",
               "componentPath": [
@@ -1956,7 +2941,7 @@
               "classes": "kk-pressable relative flex min-w-0 flex-1 flex-col items-center justify-center",
               "rect": {
                 "x": 284,
-                "y": 1518,
+                "y": 2708,
                 "w": 89,
                 "h": 68
               },
@@ -1970,7 +2955,7 @@
               },
               "children": [
                 {
-                  "id": "n75",
+                  "id": "n112",
                   "name": "ProfileTabIcon",
                   "component": "ProfileTabIcon",
                   "componentPath": [
@@ -1984,14 +2969,14 @@
                   "kind": "component",
                   "rect": {
                     "x": 315,
-                    "y": 1532,
+                    "y": 2722,
                     "w": 26,
                     "h": 26
                   },
                   "styles": {}
                 },
                 {
-                  "id": "n76",
+                  "id": "n113",
                   "name": "Profil",
                   "component": "TabBar",
                   "componentPath": [
@@ -2006,7 +2991,7 @@
                   "classes": "text-micro leading-none transition-colors duration-200 font-medium text-text-secondary",
                   "rect": {
                     "x": 314,
-                    "y": 1562,
+                    "y": 2752,
                     "w": 28,
                     "h": 11
                   },

@@ -1,0 +1,1138 @@
+{
+  "version": 2,
+  "projectId": "raqamli-dokon",
+  "projectName": "Raqamli Dokon",
+  "updatedAt": "2026-12-24T15:37:41.882Z",
+  "updatedAtLocal": "2026-12-24 20:37",
+  "groups": [
+    {
+      "id": "client",
+      "label": "Client",
+      "color": "#ee5128"
+    },
+    {
+      "id": "admin",
+      "label": "Admin",
+      "color": "#2563eb"
+    }
+  ],
+  "features": [
+    {
+      "id": "c-storefront",
+      "label": "Storefront & Catalog",
+      "group": "client",
+      "color": "#ee5128"
+    },
+    {
+      "id": "c-product",
+      "label": "Product & Combos",
+      "group": "client",
+      "color": "#f97316"
+    },
+    {
+      "id": "c-checkout",
+      "label": "Cart, Checkout & Orders",
+      "group": "client",
+      "color": "#ea580c"
+    },
+    {
+      "id": "a-markets",
+      "label": "Markets & Onboarding",
+      "group": "admin",
+      "color": "#2563eb"
+    },
+    {
+      "id": "a-catalog",
+      "label": "Products, Catalogs & Combos",
+      "group": "admin",
+      "color": "#3b82f6"
+    },
+    {
+      "id": "a-orders",
+      "label": "Orders & Monitoring",
+      "group": "admin",
+      "color": "#7c3aed"
+    },
+    {
+      "id": "a-stats",
+      "label": "Statistics & Sales",
+      "group": "admin",
+      "color": "#0d9488"
+    },
+    {
+      "id": "a-settings-fee",
+      "label": "Settings, Channels & Fees",
+      "group": "admin",
+      "color": "#0284c7"
+    }
+  ],
+  "screens": [
+    {
+      "id": "c-markets-home",
+      "group": "client",
+      "feature": "c-storefront",
+      "app": "client",
+      "name": "Client · Do'konlar ro'yxati",
+      "path": "/markets",
+      "sourceCode": "front/client/src/pages/markets-home/ui/MarketsHome.tsx",
+      "sections": [
+        "Avval kirgan do'konlar",
+        "Barcha do'konlar",
+        "Do'kon ochish havolasi"
+      ],
+      "detectedSections": [
+        "Do'konlar",
+        "Siz kirgan do'konlar",
+        "Barcha do'konlar"
+      ],
+      "capturedAt": "2026-12-24 19:12",
+      "capturedEpochMs": 1798121520157,
+      "width": 390,
+      "height": 876,
+      "parts": [],
+      "hasPrevious": false,
+      "previousParts": [],
+      "hasLayers": true,
+      "layerCount": 39,
+      "hasFrame": true,
+      "hasPreviousFrame": true
+    },
+    {
+      "id": "c-market-main",
+      "group": "client",
+      "feature": "c-storefront",
+      "app": "client",
+      "name": "Client · Do'kon bosh sahifa",
+      "path": "/",
+      "sourceCode": "front/client/src/pages/market-main/ui/MarketMain.tsx",
+      "sections": [
+        "Do'kon muqovasi",
+        "Chegirmalar",
+        "Birga arzonroq",
+        "Katalog",
+        "Sovg'alar",
+        "Mahsulotlar",
+        "Pastki navigatsiya"
+      ],
+      "detectedSections": [
+        "Chegirmalar31% gacha",
+        "Birga arzonroq80 minggacha tejaysiz",
+        "Katalog",
+        "Sovg'alar4 ta",
+        "Mahsulotlar"
+      ],
+      "capturedAt": "2026-12-24 19:12",
+      "capturedEpochMs": 1798121523730,
+      "width": 390,
+      "height": 3124,
+      "parts": [],
+      "hasPrevious": false,
+      "previousParts": [],
+      "hasLayers": true,
+      "layerCount": 256,
+      "hasFrame": true,
+      "hasPreviousFrame": true
+    },
+    {
+      "id": "c-market-closed",
+      "group": "client",
+      "feature": "c-storefront",
+      "app": "client",
+      "name": "Client · Do'kon yopiq",
+      "path": "/ (yopiq holat)",
+      "sourceCode": "front/client/src/pages/market-main/ui/MarketMain.tsx",
+      "sections": [
+        "Do'kon muqovasi",
+        "Vaqtincha yopiq xabari",
+        "Bog'lanish tugmasi"
+      ],
+      "detectedSections": [
+        "Chegirmalar31% gacha",
+        "Katalog",
+        "Sovg'alar4 ta",
+        "Mahsulotlar"
+      ],
+      "capturedAt": "2026-12-24 19:12",
+      "capturedEpochMs": 1798121527100,
+      "width": 390,
+      "height": 2919,
+      "parts": [],
+      "hasPrevious": false,
+      "previousParts": [],
+      "hasLayers": true,
+      "layerCount": 216,
+      "hasFrame": true,
+      "hasPreviousFrame": true
+    },
+    {
+      "id": "c-category-products",
+      "group": "client",
+      "feature": "c-storefront",
+      "app": "client",
+      "name": "Client · Katalog mahsulotlari",
+      "path": "/products?type=catalog&catalog_id=101",
+      "sourceCode": "front/client/src/pages/market-products/ui/MarketProducts.tsx",
+      "sections": [
+        "Katalog sarlavhasi",
+        "Mahsulotlar setkasi",
+        "Savat paneli"
+      ],
+      "detectedSections": [
+        "Onlayn kurslar"
+      ],
+      "capturedAt": "2026-12-24 19:12",
+      "capturedEpochMs": 1798121529696,
+      "width": 390,
+      "height": 844,
+      "parts": [],
+      "hasPrevious": false,
+      "previousParts": [],
+      "hasLayers": true,
+      "layerCount": 52,
+      "hasFrame": true,
+      "hasPreviousFrame": true
+    },
+    {
+      "id": "c-gifts-all",
+      "group": "client",
+      "feature": "c-storefront",
+      "app": "client",
+      "name": "Client · Sovg'alar ro'yxati",
+      "path": "/products?type=gifts",
+      "sourceCode": "front/client/src/pages/market-products/ui/MarketProducts.tsx",
+      "sections": [
+        "Sovg'alar sarlavhasi",
+        "Sovg'alar setkasi",
+        "Savat paneli"
+      ],
+      "detectedSections": [
+        "Sovg'alar"
+      ],
+      "capturedAt": "2026-12-24 19:12",
+      "capturedEpochMs": 1798121532436,
+      "width": 390,
+      "height": 847,
+      "parts": [],
+      "hasPrevious": false,
+      "previousParts": [],
+      "hasLayers": true,
+      "layerCount": 53,
+      "hasFrame": true,
+      "hasPreviousFrame": true
+    },
+    {
+      "id": "c-product-detail",
+      "group": "client",
+      "feature": "c-product",
+      "app": "client",
+      "name": "Client · Mahsulot sahifasi",
+      "path": "/product/201",
+      "sourceCode": "front/client/src/pages/market-product/ui/MarketProduct.tsx",
+      "sections": [
+        "Rasm galereyasi",
+        "Chegirma taymeri",
+        "Narx va tariflar",
+        "Tavsif",
+        "Savatga qo'shish paneli"
+      ],
+      "detectedSections": [],
+      "capturedAt": "2026-12-24 19:12",
+      "capturedEpochMs": 1798121534484,
+      "width": 390,
+      "height": 1182,
+      "parts": [],
+      "hasPrevious": false,
+      "previousParts": [],
+      "hasLayers": true,
+      "layerCount": 58,
+      "hasFrame": true,
+      "hasPreviousFrame": true
+    },
+    {
+      "id": "c-product-gift",
+      "group": "client",
+      "feature": "c-product",
+      "app": "client",
+      "name": "Client · Sovg'a sahifasi",
+      "path": "/product/208",
+      "sourceCode": "front/client/src/pages/market-product/ui/MarketProduct.tsx",
+      "sections": [
+        "Rasm galereyasi",
+        "Sovg'a belgisi",
+        "Tavsif",
+        "Savatga qo'shish paneli"
+      ],
+      "detectedSections": [],
+      "capturedAt": "2026-12-24 19:12",
+      "capturedEpochMs": 1798121536283,
+      "width": 390,
+      "height": 844,
+      "parts": [],
+      "hasPrevious": false,
+      "previousParts": [],
+      "hasLayers": true,
+      "layerCount": 33,
+      "hasFrame": true,
+      "hasPreviousFrame": true
+    },
+    {
+      "id": "c-combo-detail",
+      "group": "client",
+      "feature": "c-product",
+      "app": "client",
+      "name": "Client · Kombo to'plam",
+      "path": "/combo/301",
+      "sourceCode": "front/client/src/pages/combo/ui/ComboPage.tsx",
+      "sections": [
+        "Kombo rasmlari",
+        "Tejash va narx",
+        "To'plam mahsulotlari",
+        "Tarif tanlash",
+        "Sotib olish paneli"
+      ],
+      "detectedSections": [
+        "Ota-ona to'plami"
+      ],
+      "capturedAt": "2026-12-24 19:12",
+      "capturedEpochMs": 1798121538312,
+      "width": 390,
+      "height": 971,
+      "parts": [],
+      "hasPrevious": false,
+      "previousParts": [],
+      "hasLayers": true,
+      "layerCount": 55,
+      "hasFrame": true,
+      "hasPreviousFrame": true
+    },
+    {
+      "id": "c-cart",
+      "group": "client",
+      "feature": "c-checkout",
+      "app": "client",
+      "name": "Client · Savat",
+      "path": "/cart",
+      "sourceCode": "front/client/src/pages/cart/ui/Cart.tsx",
+      "sections": [
+        "Savat mahsulotlari",
+        "Qo'llangan kombo",
+        "Jami summa",
+        "Sotib olish tugmasi"
+      ],
+      "detectedSections": [
+        "Savat"
+      ],
+      "capturedAt": "2026-12-24 19:12",
+      "capturedEpochMs": 1798121541148,
+      "width": 390,
+      "height": 1312,
+      "parts": [],
+      "hasPrevious": false,
+      "previousParts": [],
+      "hasLayers": true,
+      "layerCount": 91,
+      "hasFrame": true,
+      "hasPreviousFrame": true
+    },
+    {
+      "id": "c-checkout",
+      "group": "client",
+      "feature": "c-checkout",
+      "app": "client",
+      "name": "Client · To'lov (Chek)",
+      "path": "/checkout",
+      "sourceCode": "front/client/src/pages/checkout/ui/Checkout.tsx",
+      "sections": [
+        "Yetkazib berish manzili",
+        "To'lov summasi va karta",
+        "Chek yuklash",
+        "Izoh va yuborish"
+      ],
+      "detectedSections": [
+        "To'lov",
+        "Kartaga o'tkazing",
+        "Chekni yuklang"
+      ],
+      "capturedAt": "2026-12-24 19:12",
+      "capturedEpochMs": 1798121544082,
+      "width": 390,
+      "height": 1417,
+      "parts": [],
+      "hasPrevious": false,
+      "previousParts": [],
+      "hasLayers": true,
+      "layerCount": 74,
+      "hasFrame": true,
+      "hasPreviousFrame": true
+    },
+    {
+      "id": "c-address",
+      "group": "client",
+      "feature": "c-checkout",
+      "app": "client",
+      "name": "Client · Manzil kiritish",
+      "path": "/address",
+      "sourceCode": "front/client/src/pages/user-address/ui/UserAddress.tsx",
+      "sections": [
+        "Qabul qiluvchi ismi",
+        "Viloyat va tuman",
+        "Ko'cha va telefon",
+        "Saqlash tugmasi"
+      ],
+      "detectedSections": [
+        "Manzil",
+        "Yetkazib berish manzili",
+        "Yetkazib berish"
+      ],
+      "capturedAt": "2026-12-24 19:12",
+      "capturedEpochMs": 1798121546816,
+      "width": 390,
+      "height": 876,
+      "parts": [],
+      "hasPrevious": false,
+      "previousParts": [],
+      "hasLayers": true,
+      "layerCount": 42,
+      "hasFrame": true,
+      "hasPreviousFrame": true
+    },
+    {
+      "id": "c-orders",
+      "group": "client",
+      "feature": "c-checkout",
+      "app": "client",
+      "name": "Client · Buyurtmalarim",
+      "path": "/orders",
+      "sourceCode": "front/client/src/pages/orders/ui/Orders.tsx",
+      "sections": [
+        "Faol buyurtmalar",
+        "Yakunlangan tarix",
+        "Pastki navigatsiya"
+      ],
+      "detectedSections": [
+        "Buyurtmalarim",
+        "To'lov tekshirilmoqda",
+        "Tayyor",
+        "To'lov rad etildi",
+        "Tugallangan"
+      ],
+      "capturedAt": "2026-12-24 19:12",
+      "capturedEpochMs": 1798121549754,
+      "width": 390,
+      "height": 2141,
+      "parts": [],
+      "hasPrevious": false,
+      "previousParts": [],
+      "hasLayers": true,
+      "layerCount": 150,
+      "hasFrame": true,
+      "hasPreviousFrame": true
+    },
+    {
+      "id": "a-market-list",
+      "group": "admin",
+      "feature": "a-markets",
+      "app": "admin",
+      "name": "Admin · Do'konlarim",
+      "path": "/",
+      "sourceCode": "front/admin/src/pages/market/market-list/ui/MarketList.tsx",
+      "sections": [
+        "Sarlavha",
+        "Do'konlar ro'yxati",
+        "Yana do'kon ochish"
+      ],
+      "detectedSections": [
+        "Platforma"
+      ],
+      "capturedAt": "2026-12-24 20:12",
+      "capturedEpochMs": 1798125149019,
+      "width": 390,
+      "height": 844,
+      "parts": [],
+      "hasPrevious": false,
+      "previousParts": [],
+      "hasLayers": true,
+      "layerCount": 38,
+      "hasFrame": true,
+      "hasPreviousFrame": true
+    },
+    {
+      "id": "a-seller-welcome",
+      "group": "admin",
+      "feature": "a-markets",
+      "app": "admin",
+      "name": "Admin · Xush kelibsiz",
+      "path": "/ (yangi sotuvchi)",
+      "sourceCode": "front/admin/src/widgets/seller-welcome/ui/SellerWelcome.tsx",
+      "sections": [
+        "Kirish qismi",
+        "Narx va shartlar",
+        "3 qadam",
+        "Do'kon ochish tugmasi"
+      ],
+      "detectedSections": [
+        "Telegramda o'z do'koningizni oching",
+        "Savollaringiz bormi?"
+      ],
+      "capturedAt": "2026-12-24 20:12",
+      "capturedEpochMs": 1798125150715,
+      "width": 390,
+      "height": 844,
+      "parts": [],
+      "hasPrevious": false,
+      "previousParts": [],
+      "hasLayers": true,
+      "layerCount": 32,
+      "hasFrame": true,
+      "hasPreviousFrame": true
+    },
+    {
+      "id": "a-market-create",
+      "group": "admin",
+      "feature": "a-markets",
+      "app": "admin",
+      "name": "Admin · Do'kon ochish",
+      "path": "/market/new",
+      "sourceCode": "front/admin/src/pages/market/market-create/ui/MarketCreate.tsx",
+      "sections": [
+        "Do'kon nomi va aloqa",
+        "Kanal havolasi",
+        "Davom etish"
+      ],
+      "detectedSections": [
+        "Yangi do'kon"
+      ],
+      "capturedAt": "2026-12-24 20:12",
+      "capturedEpochMs": 1798125153392,
+      "width": 390,
+      "height": 844,
+      "parts": [],
+      "hasPrevious": false,
+      "previousParts": [],
+      "hasLayers": true,
+      "layerCount": 29,
+      "hasFrame": true,
+      "hasPreviousFrame": true
+    },
+    {
+      "id": "a-home",
+      "group": "admin",
+      "feature": "a-markets",
+      "app": "admin",
+      "name": "Admin · Asosiy (Store Desk)",
+      "path": "/market/1001",
+      "sourceCode": "front/admin/src/widgets/home-desk/ui/HomeDesk.tsx",
+      "sections": [
+        "Do'kon sarlavhasi",
+        "Diqqat holati",
+        "Bugungi holat",
+        "Tezkor amallar",
+        "Faol buyurtmalar",
+        "OwnerDock"
+      ],
+      "detectedSections": [
+        "Ziyo Akademiyasi",
+        "Bugungi holat",
+        "Faol buyurtmalar"
+      ],
+      "capturedAt": "2026-12-24 20:12",
+      "capturedEpochMs": 1798125156540,
+      "width": 390,
+      "height": 911,
+      "parts": [],
+      "hasPrevious": false,
+      "previousParts": [],
+      "hasLayers": true,
+      "layerCount": 85,
+      "hasFrame": true,
+      "hasPreviousFrame": false
+    },
+    {
+      "id": "a-products",
+      "group": "admin",
+      "feature": "a-catalog",
+      "app": "admin",
+      "name": "Admin · Mahsulotlar",
+      "path": "/market/1001 · Mahsulotlar",
+      "sourceCode": "front/admin/src/pages/market/market-detail/ui/MarketDetail.tsx",
+      "sections": [
+        "Mahsulotlar sarlavhasi",
+        "Ichki tablar va qidiruv",
+        "Mahsulotlar setkasi",
+        "OwnerDock"
+      ],
+      "detectedSections": [
+        "Mahsulotlar",
+        "30 kunlik o'qish odati kursi",
+        "Farzand bilan sog'lom muloqot kursi",
+        "Boshlang'ich ingliz tili mashq daftari",
+        "Montessori uy mashg'ulotlari (0-6 yosh)",
+        "Mantiqiy fikrlash o'yin kartalari (50 ta)",
+        "Oila kutubxonasi kitoblar ro'yxati",
+        "30 kunlik o'qish cheklisti (PDF)",
+        "Uy sharoitida 20 ta mantiqiy o'yin",
+        "Bepul tanishuv vebinari: Diqqatni jamlash",
+        "Uxlashdan oldingi 10 ta audio ertak"
+      ],
+      "capturedAt": "2026-12-24 20:12",
+      "capturedEpochMs": 1798125160377,
+      "width": 390,
+      "height": 1653,
+      "parts": [],
+      "hasPrevious": false,
+      "previousParts": [],
+      "hasLayers": true,
+      "layerCount": 138,
+      "hasFrame": true,
+      "hasPreviousFrame": true
+    },
+    {
+      "id": "a-catalogs",
+      "group": "admin",
+      "feature": "a-catalog",
+      "app": "admin",
+      "name": "Admin · Kataloglar",
+      "path": "/market/1001 · Kataloglar",
+      "sourceCode": "front/admin/src/pages/market/market-detail/ui/MarketDetail.tsx",
+      "sections": [
+        "Mahsulotlar sarlavhasi",
+        "Kataloglar ro'yxati",
+        "Katalog qo'shish tugmasi"
+      ],
+      "detectedSections": [
+        "Mahsulotlar"
+      ],
+      "capturedAt": "2026-12-24 20:12",
+      "capturedEpochMs": 1798125164627,
+      "width": 390,
+      "height": 844,
+      "parts": [],
+      "hasPrevious": false,
+      "previousParts": [],
+      "hasLayers": true,
+      "layerCount": 47,
+      "hasFrame": true,
+      "hasPreviousFrame": true
+    },
+    {
+      "id": "a-catalog-detail",
+      "group": "admin",
+      "feature": "a-catalog",
+      "app": "admin",
+      "name": "Admin · Katalog tafsiloti",
+      "path": "/catalog/101",
+      "sourceCode": "front/admin/src/pages/catalog/catalog-detail/ui/CatalogDetail.tsx",
+      "sections": [
+        "Katalog sarlavhasi",
+        "Katalogdagi mahsulotlar",
+        "Qo'shish amallari"
+      ],
+      "detectedSections": [
+        "Onlayn kurslar",
+        "30 kunlik o'qish odati kursi",
+        "Farzand bilan sog'lom muloqot kursi",
+        "Bepul tanishuv vebinari: Diqqatni jamlash"
+      ],
+      "capturedAt": "2026-12-24 20:12",
+      "capturedEpochMs": 1798125168326,
+      "width": 390,
+      "height": 844,
+      "parts": [],
+      "hasPrevious": false,
+      "previousParts": [],
+      "hasLayers": true,
+      "layerCount": 28,
+      "hasFrame": true,
+      "hasPreviousFrame": true
+    },
+    {
+      "id": "a-combos",
+      "group": "admin",
+      "feature": "a-catalog",
+      "app": "admin",
+      "name": "Admin · Kombolar",
+      "path": "/market/1001 · Kombolar",
+      "sourceCode": "front/admin/src/widgets/combos-view/ui/CombosView.tsx",
+      "sections": [
+        "Mahsulotlar sarlavhasi",
+        "Kombolar ro'yxati",
+        "Kombo qo'shish tugmasi"
+      ],
+      "detectedSections": [
+        "Mahsulotlar"
+      ],
+      "capturedAt": "2026-12-24 20:12",
+      "capturedEpochMs": 1798125172649,
+      "width": 390,
+      "height": 844,
+      "parts": [],
+      "hasPrevious": false,
+      "previousParts": [],
+      "hasLayers": true,
+      "layerCount": 57,
+      "hasFrame": true,
+      "hasPreviousFrame": true
+    },
+    {
+      "id": "a-combo-edit",
+      "group": "admin",
+      "feature": "a-catalog",
+      "app": "admin",
+      "name": "Admin · Kombo tahrirlash",
+      "path": "/combo/301",
+      "sourceCode": "front/admin/src/pages/combo/combo-edit/ui/ComboEdit.tsx",
+      "sections": [
+        "Kombo nomi va holati",
+        "Mahsulotlar tanlovi",
+        "Narx va chegirma",
+        "Muddat va saqlash"
+      ],
+      "detectedSections": [
+        "Kombo"
+      ],
+      "capturedAt": "2026-12-24 20:12",
+      "capturedEpochMs": 1798125176603,
+      "width": 390,
+      "height": 2031,
+      "parts": [],
+      "hasPrevious": false,
+      "previousParts": [],
+      "hasLayers": true,
+      "layerCount": 125,
+      "hasFrame": true,
+      "hasPreviousFrame": true
+    },
+    {
+      "id": "a-product-create",
+      "group": "admin",
+      "feature": "a-catalog",
+      "app": "admin",
+      "name": "Admin · Yangi mahsulot",
+      "path": "/product/create",
+      "sourceCode": "front/admin/src/pages/product/product-create/ui/ProductCreate.tsx",
+      "sections": [
+        "Mahsulot turi",
+        "Asosiy ma'lumotlar",
+        "Narx va chegirma",
+        "Variantlar va saqlash"
+      ],
+      "detectedSections": [
+        "Yangi mahsulot"
+      ],
+      "capturedAt": "2026-12-24 20:37",
+      "capturedEpochMs": 1798126661880,
+      "width": 390,
+      "height": 1489,
+      "parts": [],
+      "hasPrevious": false,
+      "previousParts": [],
+      "hasLayers": true,
+      "layerCount": 80,
+      "hasFrame": true,
+      "hasPreviousFrame": true
+    },
+    {
+      "id": "a-product-edit",
+      "group": "admin",
+      "feature": "a-catalog",
+      "app": "admin",
+      "name": "Admin · Mahsulotni tahrirlash",
+      "path": "/product/201",
+      "sourceCode": "front/admin/src/pages/product/product-edit/ui/ProductEdit.tsx",
+      "sections": [
+        "Holat kartasi",
+        "Kurs kanali va darhol kirish",
+        "Narx va muddatlar",
+        "Boshqarish (arxiv/o'chirish)"
+      ],
+      "detectedSections": [
+        "Mahsulotni tahrirlash"
+      ],
+      "capturedAt": "2026-12-24 20:13",
+      "capturedEpochMs": 1798125184504,
+      "width": 390,
+      "height": 2188,
+      "parts": [],
+      "hasPrevious": false,
+      "previousParts": [],
+      "hasLayers": true,
+      "layerCount": 137,
+      "hasFrame": true,
+      "hasPreviousFrame": true
+    },
+    {
+      "id": "a-orders",
+      "group": "admin",
+      "feature": "a-orders",
+      "app": "admin",
+      "name": "Admin · Buyurtmalar",
+      "path": "/market/1001 · Buyurtmalar",
+      "sourceCode": "front/admin/src/widgets/orders-view/ui/OrdersView.tsx",
+      "sections": [
+        "Holat tablari",
+        "Tasdiqlash kutilayotgan buyurtmalar",
+        "OwnerDock"
+      ],
+      "detectedSections": [
+        "Buyurtmalar"
+      ],
+      "capturedAt": "2026-12-24 20:13",
+      "capturedEpochMs": 1798125188232,
+      "width": 390,
+      "height": 844,
+      "parts": [],
+      "hasPrevious": false,
+      "previousParts": [],
+      "hasLayers": true,
+      "layerCount": 62,
+      "hasFrame": true,
+      "hasPreviousFrame": true
+    },
+    {
+      "id": "a-order-detail",
+      "group": "admin",
+      "feature": "a-orders",
+      "app": "admin",
+      "name": "Admin · Buyurtma tafsiloti",
+      "path": "/orders/9001",
+      "sourceCode": "front/admin/src/pages/order/order-detail/ui/OrderDetail.tsx",
+      "sections": [
+        "Kursga kirish holati",
+        "Xaridor kartasi",
+        "To'lov cheki",
+        "Mahsulotlar va kombo",
+        "Tasdiqlash / Rad etish"
+      ],
+      "detectedSections": [
+        "Buyurtma #9001",
+        "Mahsulotlar (2)"
+      ],
+      "capturedAt": "2026-12-24 20:13",
+      "capturedEpochMs": 1798125192238,
+      "width": 390,
+      "height": 1513,
+      "parts": [],
+      "hasPrevious": false,
+      "previousParts": [],
+      "hasLayers": true,
+      "layerCount": 77,
+      "hasFrame": true,
+      "hasPreviousFrame": true
+    },
+    {
+      "id": "a-kuzatuv",
+      "group": "admin",
+      "feature": "a-orders",
+      "app": "admin",
+      "name": "Admin · Kuzatuv",
+      "path": "/market/1001 · Kuzatuv",
+      "sourceCode": "front/admin/src/widgets/admin-order-stats/ui/AdminOrderStats.tsx",
+      "sections": [
+        "30 kunlik KPI",
+        "Ochiq buyurtmalar",
+        "So'nggi yakunlanganlar",
+        "OwnerDock"
+      ],
+      "detectedSections": [
+        "Buyurtmalar",
+        "Kuzatuv",
+        "Ochiq buyurtmalar",
+        "Yaqinda yakunlangan"
+      ],
+      "capturedAt": "2026-12-24 20:13",
+      "capturedEpochMs": 1798125196928,
+      "width": 390,
+      "height": 1103,
+      "parts": [],
+      "hasPrevious": false,
+      "previousParts": [],
+      "hasLayers": true,
+      "layerCount": 123,
+      "hasFrame": true,
+      "hasPreviousFrame": true
+    },
+    {
+      "id": "a-stats",
+      "group": "admin",
+      "feature": "a-stats",
+      "app": "admin",
+      "name": "Admin · Statistika",
+      "path": "/market/1001/stats",
+      "sourceCode": "front/admin/src/widgets/stats-view/ui/StatsView.tsx",
+      "sections": [
+        "KPI ko'rsatkichlar",
+        "Birlashtirilgan grafik",
+        "Top mahsulotlar",
+        "Oxirgi sotuvlar"
+      ],
+      "detectedSections": [
+        "Statistika",
+        "Top mahsulotlar"
+      ],
+      "capturedAt": "2026-12-24 20:13",
+      "capturedEpochMs": 1798125201266,
+      "width": 390,
+      "height": 1820,
+      "parts": [],
+      "hasPrevious": false,
+      "previousParts": [],
+      "hasLayers": true,
+      "layerCount": 125,
+      "hasFrame": true,
+      "hasPreviousFrame": true
+    },
+    {
+      "id": "a-recent-sales",
+      "group": "admin",
+      "feature": "a-stats",
+      "app": "admin",
+      "name": "Admin · Oxirgi sotuvlar",
+      "path": "/stats/recent-sales",
+      "sourceCode": "front/admin/src/pages/stats/recent-sales/ui/RecentSales.tsx",
+      "sections": [
+        "Sarlavha",
+        "Sotuvlar ro'yxati"
+      ],
+      "detectedSections": [
+        "So'nggi sotuvlar"
+      ],
+      "capturedAt": "2026-12-24 20:13",
+      "capturedEpochMs": 1798125205504,
+      "width": 390,
+      "height": 844,
+      "parts": [],
+      "hasPrevious": false,
+      "previousParts": [],
+      "hasLayers": true,
+      "layerCount": 74,
+      "hasFrame": true,
+      "hasPreviousFrame": true
+    },
+    {
+      "id": "a-product-stats",
+      "group": "admin",
+      "feature": "a-stats",
+      "app": "admin",
+      "name": "Admin · Mahsulot statistikasi",
+      "path": "/stats/product/201",
+      "sourceCode": "front/admin/src/pages/stats/product-stats/ui/ProductStats.tsx",
+      "sections": [
+        "Mahsulot sarlavhasi",
+        "Daromad va dona grafigi"
+      ],
+      "detectedSections": [
+        "30 kunlik o'qish odati kursi"
+      ],
+      "capturedAt": "2026-12-24 20:13",
+      "capturedEpochMs": 1798125209587,
+      "width": 390,
+      "height": 844,
+      "parts": [],
+      "hasPrevious": false,
+      "previousParts": [],
+      "hasLayers": true,
+      "layerCount": 14,
+      "hasFrame": true,
+      "hasPreviousFrame": true
+    },
+    {
+      "id": "a-market-settings",
+      "group": "admin",
+      "feature": "a-settings-fee",
+      "app": "admin",
+      "name": "Admin · Sozlamalar Hub",
+      "path": "/market/1001 · Sozlamalar",
+      "sourceCode": "front/admin/src/pages/market/market-settings/ui/MarketSettings.tsx",
+      "sections": [
+        "Do'kon va to'lov",
+        "Avtomatlashtirish va kanallar",
+        "Hisob-kitob va tahlil",
+        "OwnerDock"
+      ],
+      "detectedSections": [
+        "Sozlamalar"
+      ],
+      "capturedAt": "2026-12-24 20:13",
+      "capturedEpochMs": 1798125213516,
+      "width": 390,
+      "height": 885,
+      "parts": [],
+      "hasPrevious": false,
+      "previousParts": [],
+      "hasLayers": true,
+      "layerCount": 83,
+      "hasFrame": true,
+      "hasPreviousFrame": true
+    },
+    {
+      "id": "a-settings-profile",
+      "group": "admin",
+      "feature": "a-settings-fee",
+      "app": "admin",
+      "name": "Admin · Do'kon ma'lumotlari",
+      "path": "/market/1001/settings/profile",
+      "sourceCode": "front/admin/src/pages/market/market-settings/ui/MarketProfile.tsx",
+      "sections": [
+        "Muqova rasmi",
+        "Nom va tavsif",
+        "Aloqa va kanal"
+      ],
+      "detectedSections": [
+        "Do'kon profili"
+      ],
+      "capturedAt": "2026-12-24 20:13",
+      "capturedEpochMs": 1798125217463,
+      "width": 390,
+      "height": 1013,
+      "parts": [],
+      "hasPrevious": false,
+      "previousParts": [],
+      "hasLayers": true,
+      "layerCount": 51,
+      "hasFrame": true,
+      "hasPreviousFrame": false
+    },
+    {
+      "id": "a-settings-card",
+      "group": "admin",
+      "feature": "a-settings-fee",
+      "app": "admin",
+      "name": "Admin · To'lov kartasi",
+      "path": "/market/1001/settings/card",
+      "sourceCode": "front/admin/src/pages/market/market-settings/ui/MarketCard.tsx",
+      "sections": [
+        "Karta ko'rinishi",
+        "Karta raqami va egasi"
+      ],
+      "detectedSections": [
+        "To'lov kartasi"
+      ],
+      "capturedAt": "2026-12-24 20:13",
+      "capturedEpochMs": 1798125221258,
+      "width": 390,
+      "height": 844,
+      "parts": [],
+      "hasPrevious": false,
+      "previousParts": [],
+      "hasLayers": true,
+      "layerCount": 33,
+      "hasFrame": true,
+      "hasPreviousFrame": false
+    },
+    {
+      "id": "a-market-bot",
+      "group": "admin",
+      "feature": "a-settings-fee",
+      "app": "admin",
+      "name": "Admin · Kanal tugmasi",
+      "path": "/market/1001/bot",
+      "sourceCode": "front/admin/src/pages/market/market-bot/ui/MarketBot.tsx",
+      "sections": [
+        "Holat kartasi",
+        "Jonli ko'rinish va tugma nomi",
+        "Ulangan kanallar",
+        "Yordam akkordeonlari"
+      ],
+      "detectedSections": [
+        "Kanal tugmasi"
+      ],
+      "capturedAt": "2026-12-24 20:13",
+      "capturedEpochMs": 1798125225219,
+      "width": 390,
+      "height": 1455,
+      "parts": [],
+      "hasPrevious": false,
+      "previousParts": [],
+      "hasLayers": true,
+      "layerCount": 77,
+      "hasFrame": true,
+      "hasPreviousFrame": true
+    },
+    {
+      "id": "a-market-messages",
+      "group": "admin",
+      "feature": "a-settings-fee",
+      "app": "admin",
+      "name": "Admin · Tayyor javoblar",
+      "path": "/market/1001/messages",
+      "sourceCode": "front/admin/src/pages/market/market-messages/ui/MarketMessages.tsx",
+      "sections": [
+        "Sarlavha",
+        "Avtomatik qo'yish",
+        "Tayyor xabar shablonlari"
+      ],
+      "detectedSections": [
+        "Tayyor xabarlar"
+      ],
+      "capturedAt": "2026-12-24 20:13",
+      "capturedEpochMs": 1798125229023,
+      "width": 390,
+      "height": 844,
+      "parts": [],
+      "hasPrevious": false,
+      "previousParts": [],
+      "hasLayers": true,
+      "layerCount": 32,
+      "hasFrame": true,
+      "hasPreviousFrame": true
+    },
+    {
+      "id": "a-fee",
+      "group": "admin",
+      "feature": "a-settings-fee",
+      "app": "admin",
+      "name": "Admin · Do'kon to'lovi",
+      "path": "/market/1001/subscription",
+      "sourceCode": "front/admin/src/pages/market/market-subscription/ui/MarketSubscription.tsx",
+      "sections": [
+        "Sotuv va oldindan oylar paneli",
+        "Oldindan to'lash tanlovi",
+        "Oylik tarix grafigi"
+      ],
+      "detectedSections": [
+        "Do'kon to'lovi"
+      ],
+      "capturedAt": "2026-12-24 20:13",
+      "capturedEpochMs": 1798125233046,
+      "width": 390,
+      "height": 1483,
+      "parts": [],
+      "hasPrevious": false,
+      "previousParts": [],
+      "hasLayers": true,
+      "layerCount": 81,
+      "hasFrame": true,
+      "hasPreviousFrame": true
+    },
+    {
+      "id": "a-admin-payments",
+      "group": "admin",
+      "feature": "a-settings-fee",
+      "app": "admin",
+      "name": "Admin · To'lovlar (Platforma)",
+      "path": "/ · To'lovlar",
+      "sourceCode": "front/admin/src/widgets/admin-payments/ui/AdminPayments.tsx",
+      "sections": [
+        "Tekshiriladigan cheklar",
+        "Qarzdor do'konlar",
+        "So'nggi qarorlar",
+        "Platforma tariflari"
+      ],
+      "detectedSections": [
+        "Platforma"
+      ],
+      "capturedAt": "2026-12-24 20:14",
+      "capturedEpochMs": 1798125289285,
+      "width": 390,
+      "height": 844,
+      "parts": [],
+      "hasPrevious": false,
+      "previousParts": [],
+      "hasLayers": true,
+      "layerCount": 56,
+      "hasFrame": true,
+      "hasPreviousFrame": true
+    }
+  ],
+  "newFeatures": []
+}

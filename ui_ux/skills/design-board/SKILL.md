@@ -11,7 +11,7 @@ Use this skill when the user invokes `/board`, asks to inspect screens for **Kas
 
 1. **Open the canvas**: Call `design-board_board` MCP tool `open_board` (`{ projectId: "kashfiyotchim" }` or `{ projectId: "goal-tracker" }`).
 2. **Kashfiyotchim capture (`/board refresh`)**: Run `kashfiyotchim/scripts/design-board/capture.sh --all` (or `--screen <id>`), or call `capture_screens` with `{ projectId: "kashfiyotchim", screenId }`.
-3. **Goal Tracker sync**: Run `node ui_ux/scripts/sync-goal-tracker.mjs` (or call `capture_screens` with `{ projectId: "goal-tracker" }`). After changing Goal Tracker Flutter UI, refresh changed screens first with `ONLY=<name> sh dev_tools/screenshots.sh`, then run `sync-goal-tracker.mjs`.
+3. **Goal Tracker sync**: Run `sh goal-tracker/dev_tools/export_design_board.sh` (or `ONLY=<name> sh dev_tools/export_design_board.sh`) to export real Flutter components as vector DOM frames + layer trees, then run `node ui_ux/scripts/sync-goal-tracker.mjs` (or call `capture_screens` with `{ projectId: "goal-tracker" }`, which runs both automatically).
 
 ## Interpreting Pin Comments
 

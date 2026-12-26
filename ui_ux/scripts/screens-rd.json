@@ -1,0 +1,693 @@
+{
+  "version": 1,
+  "projectId": "raqamli-dokon",
+  "projectName": "Raqamli Dokon",
+  "viewport": {
+    "width": 390,
+    "height": 844,
+    "deviceScaleFactor": 1
+  },
+  "groups": [
+    { "id": "client", "label": "Client", "color": "#ee5128" },
+    { "id": "admin", "label": "Admin", "color": "#2563eb" }
+  ],
+  "features": [
+    { "id": "c-storefront", "label": "Storefront & Catalog", "group": "client", "color": "#ee5128" },
+    { "id": "c-product", "label": "Product & Combos", "group": "client", "color": "#f97316" },
+    { "id": "c-checkout", "label": "Cart, Checkout & Orders", "group": "client", "color": "#ea580c" },
+    { "id": "a-markets", "label": "Markets & Onboarding", "group": "admin", "color": "#2563eb" },
+    { "id": "a-catalog", "label": "Products, Catalogs & Combos", "group": "admin", "color": "#3b82f6" },
+    { "id": "a-orders", "label": "Orders & Monitoring", "group": "admin", "color": "#7c3aed" },
+    { "id": "a-stats", "label": "Statistics & Sales", "group": "admin", "color": "#0d9488" },
+    { "id": "a-settings-fee", "label": "Settings, Channels & Fees", "group": "admin", "color": "#0284c7" }
+  ],
+  "screens": [
+    {
+      "id": "c-markets-home",
+      "group": "client",
+      "feature": "c-storefront",
+      "app": "client",
+      "name": "Client · Do'konlar ro'yxati",
+      "path": "/markets",
+      "sourceCode": "front/client/src/pages/markets-home/ui/MarketsHome.tsx",
+      "startParam": "",
+      "waitMs": 1400,
+      "sections": ["Avval kirgan do'konlar", "Barcha do'konlar", "Do'kon ochish havolasi"]
+    },
+    {
+      "id": "c-market-main",
+      "group": "client",
+      "feature": "c-storefront",
+      "app": "client",
+      "name": "Client · Do'kon bosh sahifa",
+      "path": "/",
+      "sourceCode": "front/client/src/pages/market-main/ui/MarketMain.tsx",
+      "startParam": "m1001",
+      "waitMs": 1600,
+      "sections": ["Do'kon muqovasi", "Chegirmalar", "Birga arzonroq", "Katalog", "Sovg'alar", "Mahsulotlar", "Pastki navigatsiya"]
+    },
+    {
+      "id": "c-market-closed",
+      "group": "client",
+      "feature": "c-storefront",
+      "app": "client",
+      "name": "Client · Do'kon yopiq",
+      "path": "/ (yopiq holat)",
+      "sourceCode": "front/client/src/pages/market-main/ui/MarketMain.tsx",
+      "startParam": "m1001",
+      "scenario": "closed-market",
+      "waitMs": 1400,
+      "sections": ["Do'kon muqovasi", "Vaqtincha yopiq xabari", "Bog'lanish tugmasi"]
+    },
+    {
+      "id": "c-category-products",
+      "group": "client",
+      "feature": "c-storefront",
+      "app": "client",
+      "name": "Client · Katalog mahsulotlari",
+      "path": "/products?type=catalog&catalog_id=101",
+      "sourceCode": "front/client/src/pages/market-products/ui/MarketProducts.tsx",
+      "startParam": "m1001",
+      "waitMs": 1400,
+      "steps": [
+        {
+          "js": "window.history.pushState({}, '', '/products?type=catalog&catalog_id=101&title=Onlayn+kurslar'); window.dispatchEvent(new PopStateEvent('popstate'));",
+          "waitMs": 900
+        }
+      ],
+      "sections": ["Katalog sarlavhasi", "Mahsulotlar setkasi", "Savat paneli"]
+    },
+    {
+      "id": "c-gifts-all",
+      "group": "client",
+      "feature": "c-storefront",
+      "app": "client",
+      "name": "Client · Sovg'alar ro'yxati",
+      "path": "/products?type=gifts",
+      "sourceCode": "front/client/src/pages/market-products/ui/MarketProducts.tsx",
+      "startParam": "m1001",
+      "waitMs": 1400,
+      "steps": [
+        {
+          "js": "window.history.pushState({}, '', '/products?type=gifts'); window.dispatchEvent(new PopStateEvent('popstate'));",
+          "waitMs": 900
+        }
+      ],
+      "sections": ["Sovg'alar sarlavhasi", "Sovg'alar setkasi", "Savat paneli"]
+    },
+    {
+      "id": "c-product-detail",
+      "group": "client",
+      "feature": "c-product",
+      "app": "client",
+      "name": "Client · Mahsulot sahifasi",
+      "path": "/product/201",
+      "sourceCode": "front/client/src/pages/market-product/ui/MarketProduct.tsx",
+      "startParam": "m1001-p201",
+      "waitMs": 1600,
+      "sections": ["Rasm galereyasi", "Chegirma taymeri", "Narx va tariflar", "Tavsif", "Savatga qo'shish paneli"]
+    },
+    {
+      "id": "c-product-gift",
+      "group": "client",
+      "feature": "c-product",
+      "app": "client",
+      "name": "Client · Sovg'a sahifasi",
+      "path": "/product/208",
+      "sourceCode": "front/client/src/pages/market-product/ui/MarketProduct.tsx",
+      "startParam": "m1001-p208",
+      "waitMs": 1500,
+      "sections": ["Rasm galereyasi", "Sovg'a belgisi", "Tavsif", "Savatga qo'shish paneli"]
+    },
+    {
+      "id": "c-combo-detail",
+      "group": "client",
+      "feature": "c-product",
+      "app": "client",
+      "name": "Client · Kombo to'plam",
+      "path": "/combo/301",
+      "sourceCode": "front/client/src/pages/combo/ui/ComboPage.tsx",
+      "startParam": "m1001-c301",
+      "waitMs": 1600,
+      "sections": ["Kombo rasmlari", "Tejash va narx", "To'plam mahsulotlari", "Tarif tanlash", "Sotib olish paneli"]
+    },
+    {
+      "id": "c-cart",
+      "group": "client",
+      "feature": "c-checkout",
+      "app": "client",
+      "name": "Client · Savat",
+      "path": "/cart",
+      "sourceCode": "front/client/src/pages/cart/ui/Cart.tsx",
+      "startParam": "m1001",
+      "waitMs": 1400,
+      "steps": [
+        {
+          "js": "window.history.pushState({}, '', '/cart'); window.dispatchEvent(new PopStateEvent('popstate'));",
+          "waitMs": 1000
+        }
+      ],
+      "sections": ["Savat mahsulotlari", "Qo'llangan kombo", "Jami summa", "Sotib olish tugmasi"]
+    },
+    {
+      "id": "c-checkout",
+      "group": "client",
+      "feature": "c-checkout",
+      "app": "client",
+      "name": "Client · To'lov (Chek)",
+      "path": "/checkout",
+      "sourceCode": "front/client/src/pages/checkout/ui/Checkout.tsx",
+      "startParam": "m1001",
+      "waitMs": 1400,
+      "steps": [
+        {
+          "js": "window.history.pushState({}, '', '/checkout'); window.dispatchEvent(new PopStateEvent('popstate'));",
+          "waitMs": 1100
+        }
+      ],
+      "sections": ["Yetkazib berish manzili", "To'lov summasi va karta", "Chek yuklash", "Izoh va yuborish"]
+    },
+    {
+      "id": "c-address",
+      "group": "client",
+      "feature": "c-checkout",
+      "app": "client",
+      "name": "Client · Manzil kiritish",
+      "path": "/address",
+      "sourceCode": "front/client/src/pages/user-address/ui/UserAddress.tsx",
+      "startParam": "m1001",
+      "waitMs": 1400,
+      "steps": [
+        {
+          "js": "window.history.pushState({}, '', '/address'); window.dispatchEvent(new PopStateEvent('popstate'));",
+          "waitMs": 900
+        }
+      ],
+      "sections": ["Qabul qiluvchi ismi", "Viloyat va tuman", "Ko'cha va telefon", "Saqlash tugmasi"]
+    },
+    {
+      "id": "c-orders",
+      "group": "client",
+      "feature": "c-checkout",
+      "app": "client",
+      "name": "Client · Buyurtmalarim",
+      "path": "/orders",
+      "sourceCode": "front/client/src/pages/orders/ui/Orders.tsx",
+      "startParam": "m1001",
+      "waitMs": 1400,
+      "steps": [
+        {
+          "js": "window.history.pushState({}, '', '/orders'); window.dispatchEvent(new PopStateEvent('popstate'));",
+          "waitMs": 1100
+        }
+      ],
+      "sections": ["Faol buyurtmalar", "Yakunlangan tarix", "Pastki navigatsiya"]
+    },
+
+    {
+      "id": "a-market-list",
+      "group": "admin",
+      "feature": "a-markets",
+      "app": "admin",
+      "name": "Admin · Do'konlarim",
+      "path": "/",
+      "sourceCode": "front/admin/src/pages/market/market-list/ui/MarketList.tsx",
+      "waitMs": 1400,
+      "sections": ["Sarlavha", "Do'konlar ro'yxati", "Yana do'kon ochish"]
+    },
+    {
+      "id": "a-seller-welcome",
+      "group": "admin",
+      "feature": "a-markets",
+      "app": "admin",
+      "name": "Admin · Xush kelibsiz",
+      "path": "/ (yangi sotuvchi)",
+      "sourceCode": "front/admin/src/widgets/seller-welcome/ui/SellerWelcome.tsx",
+      "scenario": "empty-markets",
+      "waitMs": 1400,
+      "sections": ["Kirish qismi", "Narx va shartlar", "3 qadam", "Do'kon ochish tugmasi"]
+    },
+    {
+      "id": "a-market-create",
+      "group": "admin",
+      "feature": "a-markets",
+      "app": "admin",
+      "name": "Admin · Do'kon ochish",
+      "path": "/market/new",
+      "sourceCode": "front/admin/src/pages/market/market-create/ui/MarketCreate.tsx",
+      "waitMs": 1400,
+      "steps": [
+        {
+          "js": "window.history.pushState({}, '', '/market/new'); window.dispatchEvent(new PopStateEvent('popstate'));",
+          "waitMs": 1000
+        }
+      ],
+      "sections": ["Do'kon nomi va aloqa", "Kanal havolasi", "Davom etish"]
+    },
+    {
+      "id": "a-home",
+      "group": "admin",
+      "feature": "a-markets",
+      "app": "admin",
+      "name": "Admin · Asosiy (Store Desk)",
+      "path": "/market/1001",
+      "sourceCode": "front/admin/src/widgets/home-desk/ui/HomeDesk.tsx",
+      "waitMs": 1300,
+      "steps": [
+        {
+          "js": "const card = [...document.querySelectorAll('div,button,a')].find(el => el.textContent?.includes('Ziyo Akademiyasi') && el.getBoundingClientRect().height > 50 && el.getBoundingClientRect().height < 260); if (card) card.click();",
+          "waitMs": 1400
+        }
+      ],
+      "sections": ["Do'kon sarlavhasi", "Diqqat holati", "Bugungi holat", "Tezkor amallar", "Faol buyurtmalar", "OwnerDock"]
+    },
+    {
+      "id": "a-products",
+      "group": "admin",
+      "feature": "a-catalog",
+      "app": "admin",
+      "name": "Admin · Mahsulotlar",
+      "path": "/market/1001 · Mahsulotlar",
+      "sourceCode": "front/admin/src/pages/market/market-detail/ui/MarketDetail.tsx",
+      "waitMs": 1300,
+      "steps": [
+        {
+          "js": "const card = [...document.querySelectorAll('div,button,a')].find(el => el.textContent?.includes('Ziyo Akademiyasi') && el.getBoundingClientRect().height > 50 && el.getBoundingClientRect().height < 260); if (card) card.click();",
+          "waitMs": 1200
+        },
+        {
+          "js": "const btn = [...document.querySelectorAll('nav button, footer button, button')].find(b => /Mahsulot/i.test(b.textContent || '') && b.getBoundingClientRect().top > 600); if (btn) btn.click();",
+          "waitMs": 900
+        }
+      ],
+      "sections": ["Mahsulotlar sarlavhasi", "Ichki tablar va qidiruv", "Mahsulotlar setkasi", "OwnerDock"]
+    },
+    {
+      "id": "a-catalogs",
+      "group": "admin",
+      "feature": "a-catalog",
+      "app": "admin",
+      "name": "Admin · Kataloglar",
+      "path": "/market/1001 · Kataloglar",
+      "sourceCode": "front/admin/src/pages/market/market-detail/ui/MarketDetail.tsx",
+      "waitMs": 1300,
+      "steps": [
+        {
+          "js": "const card = [...document.querySelectorAll('div,button,a')].find(el => el.textContent?.includes('Ziyo Akademiyasi') && el.getBoundingClientRect().height > 50 && el.getBoundingClientRect().height < 260); if (card) card.click();",
+          "waitMs": 1200
+        },
+        {
+          "js": "const btn = [...document.querySelectorAll('nav button, footer button, button')].find(b => /Mahsulot/i.test(b.textContent || '') && b.getBoundingClientRect().top > 600); if (btn) btn.click();",
+          "waitMs": 700
+        },
+        {
+          "js": "const btn = [...document.querySelectorAll('button')].find(b => /Kataloglar/i.test(b.textContent || '') && b.getBoundingClientRect().top < 400); if (btn) btn.click();",
+          "waitMs": 700
+        }
+      ],
+      "sections": ["Mahsulotlar sarlavhasi", "Kataloglar ro'yxati", "Katalog qo'shish tugmasi"]
+    },
+    {
+      "id": "a-catalog-detail",
+      "group": "admin",
+      "feature": "a-catalog",
+      "app": "admin",
+      "name": "Admin · Katalog tafsiloti",
+      "path": "/catalog/101",
+      "sourceCode": "front/admin/src/pages/catalog/catalog-detail/ui/CatalogDetail.tsx",
+      "waitMs": 1300,
+      "steps": [
+        {
+          "js": "const card = [...document.querySelectorAll('div,button,a')].find(el => el.textContent?.includes('Ziyo Akademiyasi') && el.getBoundingClientRect().height > 50 && el.getBoundingClientRect().height < 260); if (card) card.click();",
+          "waitMs": 1200
+        },
+        {
+          "js": "window.history.pushState({}, '', '/catalog/101'); window.dispatchEvent(new PopStateEvent('popstate'));",
+          "waitMs": 900
+        }
+      ],
+      "sections": ["Katalog sarlavhasi", "Katalogdagi mahsulotlar", "Qo'shish amallari"]
+    },
+    {
+      "id": "a-combos",
+      "group": "admin",
+      "feature": "a-catalog",
+      "app": "admin",
+      "name": "Admin · Kombolar",
+      "path": "/market/1001 · Kombolar",
+      "sourceCode": "front/admin/src/widgets/combos-view/ui/CombosView.tsx",
+      "waitMs": 1300,
+      "steps": [
+        {
+          "js": "const card = [...document.querySelectorAll('div,button,a')].find(el => el.textContent?.includes('Ziyo Akademiyasi') && el.getBoundingClientRect().height > 50 && el.getBoundingClientRect().height < 260); if (card) card.click();",
+          "waitMs": 1200
+        },
+        {
+          "js": "const btn = [...document.querySelectorAll('nav button, footer button, button')].find(b => /Mahsulot/i.test(b.textContent || '') && b.getBoundingClientRect().top > 600); if (btn) btn.click();",
+          "waitMs": 700
+        },
+        {
+          "js": "const btn = [...document.querySelectorAll('button')].find(b => /Kombolar/i.test(b.textContent || '') && b.getBoundingClientRect().top < 400); if (btn) btn.click();",
+          "waitMs": 800
+        }
+      ],
+      "sections": ["Mahsulotlar sarlavhasi", "Kombolar ro'yxati", "Kombo qo'shish tugmasi"]
+    },
+    {
+      "id": "a-combo-edit",
+      "group": "admin",
+      "feature": "a-catalog",
+      "app": "admin",
+      "name": "Admin · Kombo tahrirlash",
+      "path": "/combo/301",
+      "sourceCode": "front/admin/src/pages/combo/combo-edit/ui/ComboEdit.tsx",
+      "waitMs": 1300,
+      "steps": [
+        {
+          "js": "const card = [...document.querySelectorAll('div,button,a')].find(el => el.textContent?.includes('Ziyo Akademiyasi') && el.getBoundingClientRect().height > 50 && el.getBoundingClientRect().height < 260); if (card) card.click();",
+          "waitMs": 1200
+        },
+        {
+          "js": "window.history.pushState({}, '', '/combo/301'); window.dispatchEvent(new PopStateEvent('popstate'));",
+          "waitMs": 1000
+        }
+      ],
+      "sections": ["Kombo nomi va holati", "Mahsulotlar tanlovi", "Narx va chegirma", "Muddat va saqlash"]
+    },
+    {
+      "id": "a-product-create",
+      "group": "admin",
+      "feature": "a-catalog",
+      "app": "admin",
+      "name": "Admin · Yangi mahsulot",
+      "path": "/product/create",
+      "sourceCode": "front/admin/src/pages/product/product-create/ui/ProductCreate.tsx",
+      "waitMs": 1300,
+      "steps": [
+        {
+          "js": "const card = [...document.querySelectorAll('div,button,a')].find(el => el.textContent?.includes('Ziyo Akademiyasi') && el.getBoundingClientRect().height > 50 && el.getBoundingClientRect().height < 260); if (card) card.click();",
+          "waitMs": 1200
+        },
+        {
+          "js": "window.history.pushState({}, '', '/product/create'); window.dispatchEvent(new PopStateEvent('popstate'));",
+          "waitMs": 1000
+        }
+      ],
+      "sections": ["Mahsulot turi", "Asosiy ma'lumotlar", "Narx va chegirma", "Variantlar va saqlash"]
+    },
+    {
+      "id": "a-product-edit",
+      "group": "admin",
+      "feature": "a-catalog",
+      "app": "admin",
+      "name": "Admin · Mahsulotni tahrirlash",
+      "path": "/product/201",
+      "sourceCode": "front/admin/src/pages/product/product-edit/ui/ProductEdit.tsx",
+      "waitMs": 1300,
+      "steps": [
+        {
+          "js": "const card = [...document.querySelectorAll('div,button,a')].find(el => el.textContent?.includes('Ziyo Akademiyasi') && el.getBoundingClientRect().height > 50 && el.getBoundingClientRect().height < 260); if (card) card.click();",
+          "waitMs": 1200
+        },
+        {
+          "js": "window.history.pushState({}, '', '/product/201'); window.dispatchEvent(new PopStateEvent('popstate'));",
+          "waitMs": 1000
+        }
+      ],
+      "sections": ["Holat kartasi", "Kurs kanali va darhol kirish", "Narx va muddatlar", "Boshqarish (arxiv/o'chirish)"]
+    },
+    {
+      "id": "a-orders",
+      "group": "admin",
+      "feature": "a-orders",
+      "app": "admin",
+      "name": "Admin · Buyurtmalar",
+      "path": "/market/1001 · Buyurtmalar",
+      "sourceCode": "front/admin/src/widgets/orders-view/ui/OrdersView.tsx",
+      "waitMs": 1300,
+      "steps": [
+        {
+          "js": "const card = [...document.querySelectorAll('div,button,a')].find(el => el.textContent?.includes('Ziyo Akademiyasi') && el.getBoundingClientRect().height > 50 && el.getBoundingClientRect().height < 260); if (card) card.click();",
+          "waitMs": 1200
+        },
+        {
+          "js": "const btn = [...document.querySelectorAll('nav button, footer button, button')].find(b => /Buyurtma/i.test(b.textContent || '') && b.getBoundingClientRect().top > 600); if (btn) btn.click();",
+          "waitMs": 900
+        }
+      ],
+      "sections": ["Holat tablari", "Tasdiqlash kutilayotgan buyurtmalar", "OwnerDock"]
+    },
+    {
+      "id": "a-order-detail",
+      "group": "admin",
+      "feature": "a-orders",
+      "app": "admin",
+      "name": "Admin · Buyurtma tafsiloti",
+      "path": "/orders/9001",
+      "sourceCode": "front/admin/src/pages/order/order-detail/ui/OrderDetail.tsx",
+      "waitMs": 1300,
+      "steps": [
+        {
+          "js": "const card = [...document.querySelectorAll('div,button,a')].find(el => el.textContent?.includes('Ziyo Akademiyasi') && el.getBoundingClientRect().height > 50 && el.getBoundingClientRect().height < 260); if (card) card.click();",
+          "waitMs": 1200
+        },
+        {
+          "js": "window.history.pushState({}, '', '/orders/9001'); window.dispatchEvent(new PopStateEvent('popstate'));",
+          "waitMs": 1100
+        }
+      ],
+      "sections": ["Kursga kirish holati", "Xaridor kartasi", "To'lov cheki", "Mahsulotlar va kombo", "Tasdiqlash / Rad etish"]
+    },
+    {
+      "id": "a-kuzatuv",
+      "group": "admin",
+      "feature": "a-orders",
+      "app": "admin",
+      "name": "Admin · Kuzatuv",
+      "path": "/market/1001 · Kuzatuv",
+      "sourceCode": "front/admin/src/widgets/admin-order-stats/ui/AdminOrderStats.tsx",
+      "waitMs": 1300,
+      "steps": [
+        {
+          "js": "const card = [...document.querySelectorAll('div,button,a')].find(el => el.textContent?.includes('Ziyo Akademiyasi') && el.getBoundingClientRect().height > 50 && el.getBoundingClientRect().height < 260); if (card) card.click();",
+          "waitMs": 1200
+        },
+        {
+          "js": "const btn = [...document.querySelectorAll('nav button, footer button, button')].find(b => /Buyurtma/i.test(b.textContent || '') && b.getBoundingClientRect().top > 600); if (btn) btn.click();",
+          "waitMs": 700
+        },
+        {
+          "js": "const btn = [...document.querySelectorAll('button')].find(b => /Kuzatuv/i.test(b.textContent || '') && b.getBoundingClientRect().top < 400); if (btn) btn.click();",
+          "waitMs": 1000
+        }
+      ],
+      "sections": ["30 kunlik KPI", "Ochiq buyurtmalar", "So'nggi yakunlanganlar", "OwnerDock"]
+    },
+    {
+      "id": "a-stats",
+      "group": "admin",
+      "feature": "a-stats",
+      "app": "admin",
+      "name": "Admin · Statistika",
+      "path": "/market/1001/stats",
+      "sourceCode": "front/admin/src/widgets/stats-view/ui/StatsView.tsx",
+      "waitMs": 1300,
+      "steps": [
+        {
+          "js": "const card = [...document.querySelectorAll('div,button,a')].find(el => el.textContent?.includes('Ziyo Akademiyasi') && el.getBoundingClientRect().height > 50 && el.getBoundingClientRect().height < 260); if (card) card.click();",
+          "waitMs": 1200
+        },
+        {
+          "js": "window.history.pushState({}, '', '/market/1001/stats'); window.dispatchEvent(new PopStateEvent('popstate'));",
+          "waitMs": 1400
+        }
+      ],
+      "sections": ["KPI ko'rsatkichlar", "Birlashtirilgan grafik", "Top mahsulotlar", "Oxirgi sotuvlar"]
+    },
+    {
+      "id": "a-recent-sales",
+      "group": "admin",
+      "feature": "a-stats",
+      "app": "admin",
+      "name": "Admin · Oxirgi sotuvlar",
+      "path": "/stats/recent-sales",
+      "sourceCode": "front/admin/src/pages/stats/recent-sales/ui/RecentSales.tsx",
+      "waitMs": 1300,
+      "steps": [
+        {
+          "js": "const card = [...document.querySelectorAll('div,button,a')].find(el => el.textContent?.includes('Ziyo Akademiyasi') && el.getBoundingClientRect().height > 50 && el.getBoundingClientRect().height < 260); if (card) card.click();",
+          "waitMs": 1200
+        },
+        {
+          "js": "window.history.pushState({}, '', '/stats/recent-sales'); window.dispatchEvent(new PopStateEvent('popstate'));",
+          "waitMs": 1200
+        }
+      ],
+      "sections": ["Sarlavha", "Sotuvlar ro'yxati"]
+    },
+    {
+      "id": "a-product-stats",
+      "group": "admin",
+      "feature": "a-stats",
+      "app": "admin",
+      "name": "Admin · Mahsulot statistikasi",
+      "path": "/stats/product/201",
+      "sourceCode": "front/admin/src/pages/stats/product-stats/ui/ProductStats.tsx",
+      "waitMs": 1300,
+      "steps": [
+        {
+          "js": "const card = [...document.querySelectorAll('div,button,a')].find(el => el.textContent?.includes('Ziyo Akademiyasi') && el.getBoundingClientRect().height > 50 && el.getBoundingClientRect().height < 260); if (card) card.click();",
+          "waitMs": 1200
+        },
+        {
+          "js": "window.history.pushState({ usr: { productName: \"30 kunlik o'qish odati kursi\" }, key: 'rd-prod-stats', idx: 2 }, '', '/stats/product/201'); window.dispatchEvent(new PopStateEvent('popstate'));",
+          "waitMs": 1300
+        }
+      ],
+      "sections": ["Mahsulot sarlavhasi", "Daromad va dona grafigi"]
+    },
+    {
+      "id": "a-market-settings",
+      "group": "admin",
+      "feature": "a-settings-fee",
+      "app": "admin",
+      "name": "Admin · Sozlamalar Hub",
+      "path": "/market/1001 · Sozlamalar",
+      "sourceCode": "front/admin/src/pages/market/market-settings/ui/MarketSettings.tsx",
+      "waitMs": 1300,
+      "steps": [
+        {
+          "js": "const card = [...document.querySelectorAll('div,button,a')].find(el => el.textContent?.includes('Ziyo Akademiyasi') && el.getBoundingClientRect().height > 50 && el.getBoundingClientRect().height < 260); if (card) card.click();",
+          "waitMs": 1200
+        },
+        {
+          "js": "const btn = [...document.querySelectorAll('nav button, footer button, button')].find(b => /Sozlama/i.test(b.textContent || '') && b.getBoundingClientRect().top > 600); if (btn) btn.click();",
+          "waitMs": 1000
+        }
+      ],
+      "sections": ["Do'kon va to'lov", "Avtomatlashtirish va kanallar", "Hisob-kitob va tahlil", "OwnerDock"]
+    },
+    {
+      "id": "a-settings-profile",
+      "group": "admin",
+      "feature": "a-settings-fee",
+      "app": "admin",
+      "name": "Admin · Do'kon ma'lumotlari",
+      "path": "/market/1001/settings/profile",
+      "sourceCode": "front/admin/src/pages/market/market-settings/ui/MarketProfile.tsx",
+      "waitMs": 1300,
+      "steps": [
+        {
+          "js": "const card = [...document.querySelectorAll('div,button,a')].find(el => el.textContent?.includes('Ziyo Akademiyasi') && el.getBoundingClientRect().height > 50 && el.getBoundingClientRect().height < 260); if (card) card.click();",
+          "waitMs": 1200
+        },
+        {
+          "js": "window.history.pushState({}, '', '/market/1001/settings/profile'); window.dispatchEvent(new PopStateEvent('popstate'));",
+          "waitMs": 1000
+        }
+      ],
+      "sections": ["Muqova rasmi", "Nom va tavsif", "Aloqa va kanal"]
+    },
+    {
+      "id": "a-settings-card",
+      "group": "admin",
+      "feature": "a-settings-fee",
+      "app": "admin",
+      "name": "Admin · To'lov kartasi",
+      "path": "/market/1001/settings/card",
+      "sourceCode": "front/admin/src/pages/market/market-settings/ui/MarketCard.tsx",
+      "waitMs": 1300,
+      "steps": [
+        {
+          "js": "const card = [...document.querySelectorAll('div,button,a')].find(el => el.textContent?.includes('Ziyo Akademiyasi') && el.getBoundingClientRect().height > 50 && el.getBoundingClientRect().height < 260); if (card) card.click();",
+          "waitMs": 1200
+        },
+        {
+          "js": "window.history.pushState({}, '', '/market/1001/settings/card'); window.dispatchEvent(new PopStateEvent('popstate'));",
+          "waitMs": 1000
+        }
+      ],
+      "sections": ["Karta ko'rinishi", "Karta raqami va egasi"]
+    },
+    {
+      "id": "a-market-bot",
+      "group": "admin",
+      "feature": "a-settings-fee",
+      "app": "admin",
+      "name": "Admin · Kanal tugmasi",
+      "path": "/market/1001/bot",
+      "sourceCode": "front/admin/src/pages/market/market-bot/ui/MarketBot.tsx",
+      "waitMs": 1300,
+      "steps": [
+        {
+          "js": "const card = [...document.querySelectorAll('div,button,a')].find(el => el.textContent?.includes('Ziyo Akademiyasi') && el.getBoundingClientRect().height > 50 && el.getBoundingClientRect().height < 260); if (card) card.click();",
+          "waitMs": 1200
+        },
+        {
+          "js": "window.history.pushState({}, '', '/market/1001/bot'); window.dispatchEvent(new PopStateEvent('popstate'));",
+          "waitMs": 1000
+        }
+      ],
+      "sections": ["Holat kartasi", "Jonli ko'rinish va tugma nomi", "Ulangan kanallar", "Yordam akkordeonlari"]
+    },
+    {
+      "id": "a-market-messages",
+      "group": "admin",
+      "feature": "a-settings-fee",
+      "app": "admin",
+      "name": "Admin · Tayyor javoblar",
+      "path": "/market/1001/messages",
+      "sourceCode": "front/admin/src/pages/market/market-messages/ui/MarketMessages.tsx",
+      "waitMs": 1300,
+      "steps": [
+        {
+          "js": "const card = [...document.querySelectorAll('div,button,a')].find(el => el.textContent?.includes('Ziyo Akademiyasi') && el.getBoundingClientRect().height > 50 && el.getBoundingClientRect().height < 260); if (card) card.click();",
+          "waitMs": 1200
+        },
+        {
+          "js": "window.history.pushState({}, '', '/market/1001/messages'); window.dispatchEvent(new PopStateEvent('popstate'));",
+          "waitMs": 1000
+        }
+      ],
+      "sections": ["Sarlavha", "Avtomatik qo'yish", "Tayyor xabar shablonlari"]
+    },
+    {
+      "id": "a-fee",
+      "group": "admin",
+      "feature": "a-settings-fee",
+      "app": "admin",
+      "name": "Admin · Do'kon to'lovi",
+      "path": "/market/1001/subscription",
+      "sourceCode": "front/admin/src/pages/market/market-subscription/ui/MarketSubscription.tsx",
+      "waitMs": 1300,
+      "steps": [
+        {
+          "js": "const card = [...document.querySelectorAll('div,button,a')].find(el => el.textContent?.includes('Ziyo Akademiyasi') && el.getBoundingClientRect().height > 50 && el.getBoundingClientRect().height < 260); if (card) card.click();",
+          "waitMs": 1200
+        },
+        {
+          "js": "window.history.pushState({}, '', '/market/1001/subscription'); window.dispatchEvent(new PopStateEvent('popstate'));",
+          "waitMs": 1100
+        }
+      ],
+      "sections": ["Sotuv va oldindan oylar paneli", "Oldindan to'lash tanlovi", "Oylik tarix grafigi"]
+    },
+    {
+      "id": "a-admin-payments",
+      "group": "admin",
+      "feature": "a-settings-fee",
+      "app": "admin",
+      "name": "Admin · To'lovlar (Platforma)",
+      "path": "/ · To'lovlar",
+      "sourceCode": "front/admin/src/widgets/admin-payments/ui/AdminPayments.tsx",
+      "waitMs": 1300,
+      "steps": [
+        {
+          "js": "const btn = [...document.querySelectorAll('button')].find(b => /To'lovlar/i.test(b.textContent || '')); if (btn) btn.click();",
+          "waitMs": 1100
+        }
+      ],
+      "sections": ["Tekshiriladigan cheklar", "Qarzdor do'konlar", "So'nggi qarorlar", "Platforma tariflari"]
+    }
+  ]
+}

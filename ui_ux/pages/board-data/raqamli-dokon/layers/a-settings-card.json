@@ -1,0 +1,914 @@
+{
+  "version": 1,
+  "screenId": "a-settings-card",
+  "width": 390,
+  "height": 844,
+  "capturedAt": "2026-12-24 20:13",
+  "nodeCount": 33,
+  "nodes": [
+    {
+      "id": "n33",
+      "name": "RenderErrorBoundary",
+      "component": "RenderErrorBoundary",
+      "componentPath": [
+        "DataRoutes",
+        "RenderErrorBoundary"
+      ],
+      "sourceFile": "src/app/App.tsx:8",
+      "tag": "div",
+      "kind": "component",
+      "classes": "min-h-screen",
+      "rect": {
+        "x": 0,
+        "y": 0,
+        "w": 390,
+        "h": 844
+      },
+      "styles": {},
+      "children": [
+        {
+          "id": "n29",
+          "name": "MarketCard",
+          "component": "MarketCard",
+          "componentPath": [
+            "DataRoutes",
+            "RenderErrorBoundary",
+            "MarketCard"
+          ],
+          "sourceFile": "src/shared/layouts/base-layout/BaseLayout.tsx:65",
+          "tag": "div",
+          "kind": "component",
+          "classes": "rd-container-x flex flex-col gap-3.5",
+          "rect": {
+            "x": 0,
+            "y": 0,
+            "w": 390,
+            "h": 703
+          },
+          "styles": {
+            "padding": "16px 16px 96px 16px",
+            "gap": "14px"
+          },
+          "children": [
+            {
+              "id": "n3",
+              "name": "ScreenTitle",
+              "component": "ScreenTitle",
+              "componentPath": [
+                "DataRoutes",
+                "RenderErrorBoundary",
+                "MarketCard",
+                "ScreenTitle"
+              ],
+              "sourceFile": "src/pages/market/market-settings/ui/MarketCard.tsx:115",
+              "tag": "header",
+              "kind": "component",
+              "classes": "rd-rise flex items-end justify-between gap-3 pb-1",
+              "rect": {
+                "x": 16,
+                "y": 16,
+                "w": 358,
+                "h": 59
+              },
+              "styles": {
+                "padding": "0px 0px 4px 0px",
+                "gap": "12px"
+              },
+              "children": [
+                {
+                  "id": "n1",
+                  "name": "To'lov kartasi",
+                  "component": "ScreenTitle",
+                  "componentPath": [
+                    "DataRoutes",
+                    "RenderErrorBoundary",
+                    "MarketCard",
+                    "ScreenTitle"
+                  ],
+                  "sourceFile": "src/pages/market/market-settings/ui/MarketCard.tsx:115",
+                  "tag": "h1",
+                  "kind": "text",
+                  "text": "To'lov kartasi",
+                  "classes": "text-[1.625rem] font-semibold leading-tight tracking-[-0.025em] text-text",
+                  "rect": {
+                    "x": 16,
+                    "y": 16,
+                    "w": 333,
+                    "h": 33
+                  },
+                  "styles": {
+                    "fontFamily": "Inter",
+                    "fontSize": "26px",
+                    "fontWeight": "600",
+                    "lineHeight": "33px",
+                    "color": "#132f61"
+                  }
+                },
+                {
+                  "id": "n2",
+                  "name": "Xaridorlar buyurtma to'lovini shu kartaga o'",
+                  "component": "ScreenTitle",
+                  "componentPath": [
+                    "DataRoutes",
+                    "RenderErrorBoundary",
+                    "MarketCard",
+                    "ScreenTitle"
+                  ],
+                  "sourceFile": "src/pages/market/market-settings/ui/MarketCard.tsx:115",
+                  "tag": "p",
+                  "kind": "text",
+                  "text": "Xaridorlar buyurtma to'lovini shu kartaga o'",
+                  "classes": "mt-0.5 text-sm text-text-secondary",
+                  "rect": {
+                    "x": 16,
+                    "y": 51,
+                    "w": 333,
+                    "h": 20
+                  },
+                  "styles": {
+                    "fontFamily": "Inter",
+                    "fontSize": "14px",
+                    "fontWeight": "400",
+                    "lineHeight": "20px",
+                    "color": "#4e5f7e"
+                  }
+                }
+              ]
+            },
+            {
+              "id": "n8",
+              "name": "section",
+              "component": "MarketCard",
+              "componentPath": [
+                "DataRoutes",
+                "RenderErrorBoundary",
+                "MarketCard"
+              ],
+              "sourceFile": "src/shared/layouts/base-layout/BaseLayout.tsx:65",
+              "tag": "section",
+              "kind": "section",
+              "classes": "rounded-[20px] p-4 text-white shadow-sm",
+              "rect": {
+                "x": 16,
+                "y": 89,
+                "w": 358,
+                "h": 137
+              },
+              "styles": {
+                "borderRadius": "20px",
+                "padding": "16px"
+              },
+              "children": [
+                {
+                  "id": "n4",
+                  "name": "HUMO",
+                  "component": "MarketCard",
+                  "componentPath": [
+                    "DataRoutes",
+                    "RenderErrorBoundary",
+                    "MarketCard"
+                  ],
+                  "sourceFile": "src/shared/layouts/base-layout/BaseLayout.tsx:65",
+                  "tag": "span",
+                  "kind": "text",
+                  "text": "HUMO",
+                  "classes": "rounded-full bg-white/15 px-2.5 py-0.5 text-[11px] font-semibold tracking-wide",
+                  "rect": {
+                    "x": 32,
+                    "y": 105,
+                    "w": 56,
+                    "h": 21
+                  },
+                  "styles": {
+                    "fontFamily": "Inter",
+                    "fontSize": "11px",
+                    "fontWeight": "600",
+                    "lineHeight": "17px",
+                    "color": "#ffffff",
+                    "borderRadius": "33554400px",
+                    "padding": "2px 10px"
+                  }
+                },
+                {
+                  "id": "n5",
+                  "name": "CreditCard",
+                  "component": "CreditCard",
+                  "componentPath": [
+                    "DataRoutes",
+                    "RenderErrorBoundary",
+                    "MarketCard",
+                    "CreditCard"
+                  ],
+                  "sourceFile": "src/pages/market/market-settings/ui/MarketCard.tsx:129",
+                  "tag": "svg",
+                  "kind": "component",
+                  "rect": {
+                    "x": 340,
+                    "y": 106,
+                    "w": 18,
+                    "h": 18
+                  },
+                  "styles": {}
+                },
+                {
+                  "id": "n6",
+                  "name": "MALIKA KARIMOVA",
+                  "component": "MarketCard",
+                  "componentPath": [
+                    "DataRoutes",
+                    "RenderErrorBoundary",
+                    "MarketCard"
+                  ],
+                  "sourceFile": "src/shared/layouts/base-layout/BaseLayout.tsx:65",
+                  "tag": "span",
+                  "kind": "text",
+                  "text": "MALIKA KARIMOVA",
+                  "classes": "truncate pr-2 font-semibold tracking-wide text-white/90",
+                  "rect": {
+                    "x": 32,
+                    "y": 192,
+                    "w": 127,
+                    "h": 16
+                  },
+                  "styles": {
+                    "fontFamily": "Inter",
+                    "fontSize": "12px",
+                    "fontWeight": "600",
+                    "lineHeight": "16px",
+                    "padding": "0px 8px 0px 0px"
+                  }
+                },
+                {
+                  "id": "n7",
+                  "name": "CircleCheck",
+                  "component": "CircleCheck",
+                  "componentPath": [
+                    "DataRoutes",
+                    "RenderErrorBoundary",
+                    "MarketCard",
+                    "CircleCheck"
+                  ],
+                  "sourceFile": "src/pages/market/market-settings/ui/MarketCard.tsx:143",
+                  "tag": "svg",
+                  "kind": "component",
+                  "rect": {
+                    "x": 314,
+                    "y": 195,
+                    "w": 11,
+                    "h": 11
+                  },
+                  "styles": {}
+                }
+              ]
+            },
+            {
+              "id": "n25",
+              "name": "SettingsSection",
+              "component": "SettingsSection",
+              "componentPath": [
+                "DataRoutes",
+                "RenderErrorBoundary",
+                "MarketCard",
+                "SettingsSection"
+              ],
+              "sourceFile": "src/pages/market/market-settings/ui/MarketCard.tsx:149",
+              "tag": "section",
+              "kind": "component",
+              "classes": "rd-reveal flex flex-col gap-2",
+              "rect": {
+                "x": 16,
+                "y": 239,
+                "w": 358,
+                "h": 300
+              },
+              "styles": {
+                "gap": "8px"
+              },
+              "children": [
+                {
+                  "id": "n9",
+                  "name": "Karta ma'lumotlari",
+                  "component": "SettingsSection",
+                  "componentPath": [
+                    "DataRoutes",
+                    "RenderErrorBoundary",
+                    "MarketCard",
+                    "SettingsSection"
+                  ],
+                  "sourceFile": "src/pages/market/market-settings/ui/MarketCard.tsx:149",
+                  "tag": "span",
+                  "kind": "text",
+                  "text": "Karta ma'lumotlari",
+                  "classes": "tgui-c3e2e598bd70eee6 tgui-080a44e6ac3f4d27 tgui-809f1f8a3f64154d tgui-c602097b30e4ede9 tgui-2916d621b0ea5857 text-text-secondary px-1 block",
+                  "rect": {
+                    "x": 16,
+                    "y": 239,
+                    "w": 358,
+                    "h": 16
+                  },
+                  "styles": {
+                    "fontFamily": "system-ui",
+                    "fontSize": "13px",
+                    "fontWeight": "600",
+                    "lineHeight": "16px",
+                    "color": "#4e5f7e",
+                    "padding": "0px 4px"
+                  }
+                },
+                {
+                  "id": "n24",
+                  "name": "div",
+                  "component": "SettingsSection",
+                  "componentPath": [
+                    "DataRoutes",
+                    "RenderErrorBoundary",
+                    "MarketCard",
+                    "SettingsSection"
+                  ],
+                  "sourceFile": "src/pages/market/market-settings/ui/MarketCard.tsx:149",
+                  "tag": "div",
+                  "kind": "section",
+                  "classes": "flex flex-col gap-4 rounded-2xl border border-border bg-surface p-4",
+                  "rect": {
+                    "x": 16,
+                    "y": 263,
+                    "w": 358,
+                    "h": 276
+                  },
+                  "styles": {
+                    "background": "#ffffff",
+                    "borderRadius": "16px",
+                    "padding": "16px",
+                    "gap": "16px",
+                    "border": "1px solid #132f6117"
+                  },
+                  "children": [
+                    {
+                      "id": "n10",
+                      "name": "Karta turi",
+                      "component": "SettingsSection",
+                      "componentPath": [
+                        "DataRoutes",
+                        "RenderErrorBoundary",
+                        "MarketCard",
+                        "SettingsSection"
+                      ],
+                      "sourceFile": "src/pages/market/market-settings/ui/MarketCard.tsx:149",
+                      "tag": "span",
+                      "kind": "text",
+                      "text": "Karta turi",
+                      "classes": "mb-1.5 block text-xs font-semibold text-text-secondary",
+                      "rect": {
+                        "x": 33,
+                        "y": 280,
+                        "w": 324,
+                        "h": 16
+                      },
+                      "styles": {
+                        "fontFamily": "Inter",
+                        "fontSize": "12px",
+                        "fontWeight": "600",
+                        "lineHeight": "16px",
+                        "color": "#4e5f7e"
+                      }
+                    },
+                    {
+                      "id": "n15",
+                      "name": "div",
+                      "component": "SettingsSection",
+                      "componentPath": [
+                        "DataRoutes",
+                        "RenderErrorBoundary",
+                        "MarketCard",
+                        "SettingsSection"
+                      ],
+                      "sourceFile": "src/pages/market/market-settings/ui/MarketCard.tsx:149",
+                      "tag": "div",
+                      "kind": "section",
+                      "classes": "grid grid-cols-4 gap-1 rounded-[12px] bg-bg-subtle p-1 text-xs font-semibold",
+                      "rect": {
+                        "x": 33,
+                        "y": 302,
+                        "w": 324,
+                        "h": 40
+                      },
+                      "styles": {
+                        "background": "#f3ede4",
+                        "borderRadius": "12px",
+                        "padding": "4px",
+                        "gap": "4px"
+                      },
+                      "children": [
+                        {
+                          "id": "n11",
+                          "name": "Button · UZCARD",
+                          "component": "SettingsSection",
+                          "componentPath": [
+                            "DataRoutes",
+                            "RenderErrorBoundary",
+                            "MarketCard",
+                            "SettingsSection"
+                          ],
+                          "sourceFile": "src/pages/market/market-settings/ui/MarketCard.tsx:149",
+                          "tag": "button",
+                          "kind": "button",
+                          "text": "UZCARD",
+                          "classes": "h-8 rounded-[9px] transition-colors text-text-secondary",
+                          "rect": {
+                            "x": 37,
+                            "y": 306,
+                            "w": 76,
+                            "h": 32
+                          },
+                          "styles": {
+                            "fontFamily": "Inter",
+                            "fontSize": "12px",
+                            "fontWeight": "600",
+                            "lineHeight": "16px",
+                            "color": "#4e5f7e",
+                            "borderRadius": "9px"
+                          }
+                        },
+                        {
+                          "id": "n12",
+                          "name": "Button · HUMO",
+                          "component": "SettingsSection",
+                          "componentPath": [
+                            "DataRoutes",
+                            "RenderErrorBoundary",
+                            "MarketCard",
+                            "SettingsSection"
+                          ],
+                          "sourceFile": "src/pages/market/market-settings/ui/MarketCard.tsx:149",
+                          "tag": "button",
+                          "kind": "button",
+                          "text": "HUMO",
+                          "classes": "h-8 rounded-[9px] transition-colors bg-surface text-text shadow-2xs",
+                          "rect": {
+                            "x": 117,
+                            "y": 306,
+                            "w": 76,
+                            "h": 32
+                          },
+                          "styles": {
+                            "fontFamily": "Inter",
+                            "fontSize": "12px",
+                            "fontWeight": "600",
+                            "lineHeight": "16px",
+                            "color": "#132f61",
+                            "background": "#ffffff",
+                            "borderRadius": "9px"
+                          }
+                        },
+                        {
+                          "id": "n13",
+                          "name": "Button · VISA",
+                          "component": "SettingsSection",
+                          "componentPath": [
+                            "DataRoutes",
+                            "RenderErrorBoundary",
+                            "MarketCard",
+                            "SettingsSection"
+                          ],
+                          "sourceFile": "src/pages/market/market-settings/ui/MarketCard.tsx:149",
+                          "tag": "button",
+                          "kind": "button",
+                          "text": "VISA",
+                          "classes": "h-8 rounded-[9px] transition-colors text-text-secondary",
+                          "rect": {
+                            "x": 197,
+                            "y": 306,
+                            "w": 76,
+                            "h": 32
+                          },
+                          "styles": {
+                            "fontFamily": "Inter",
+                            "fontSize": "12px",
+                            "fontWeight": "600",
+                            "lineHeight": "16px",
+                            "color": "#4e5f7e",
+                            "borderRadius": "9px"
+                          }
+                        },
+                        {
+                          "id": "n14",
+                          "name": "Button · MC",
+                          "component": "SettingsSection",
+                          "componentPath": [
+                            "DataRoutes",
+                            "RenderErrorBoundary",
+                            "MarketCard",
+                            "SettingsSection"
+                          ],
+                          "sourceFile": "src/pages/market/market-settings/ui/MarketCard.tsx:149",
+                          "tag": "button",
+                          "kind": "button",
+                          "text": "MC",
+                          "classes": "h-8 rounded-[9px] transition-colors text-text-secondary",
+                          "rect": {
+                            "x": 277,
+                            "y": 306,
+                            "w": 76,
+                            "h": 32
+                          },
+                          "styles": {
+                            "fontFamily": "Inter",
+                            "fontSize": "12px",
+                            "fontWeight": "600",
+                            "lineHeight": "16px",
+                            "color": "#4e5f7e",
+                            "borderRadius": "9px"
+                          }
+                        }
+                      ]
+                    },
+                    {
+                      "id": "n19",
+                      "name": "SettingsField",
+                      "component": "SettingsField",
+                      "componentPath": [
+                        "RenderErrorBoundary",
+                        "MarketCard",
+                        "SettingsSection",
+                        "SettingsField"
+                      ],
+                      "sourceFile": "src/pages/market/market-settings/ui/MarketCard.tsx:173",
+                      "tag": "div",
+                      "kind": "component",
+                      "classes": "flex flex-col gap-1.5",
+                      "rect": {
+                        "x": 33,
+                        "y": 358,
+                        "w": 324,
+                        "h": 74
+                      },
+                      "styles": {
+                        "gap": "6px"
+                      },
+                      "children": [
+                        {
+                          "id": "n16",
+                          "name": "Karta raqami",
+                          "component": "SettingsField",
+                          "componentPath": [
+                            "RenderErrorBoundary",
+                            "MarketCard",
+                            "SettingsSection",
+                            "SettingsField"
+                          ],
+                          "sourceFile": "src/pages/market/market-settings/ui/MarketCard.tsx:173",
+                          "tag": "span",
+                          "kind": "text",
+                          "text": "Karta raqami",
+                          "classes": "text-sm font-medium text-text",
+                          "rect": {
+                            "x": 33,
+                            "y": 358,
+                            "w": 86,
+                            "h": 20
+                          },
+                          "styles": {
+                            "fontFamily": "Inter",
+                            "fontSize": "14px",
+                            "fontWeight": "500",
+                            "lineHeight": "20px",
+                            "color": "#132f61"
+                          }
+                        },
+                        {
+                          "id": "n18",
+                          "name": "label",
+                          "component": "SettingsField",
+                          "componentPath": [
+                            "RenderErrorBoundary",
+                            "MarketCard",
+                            "SettingsSection",
+                            "SettingsField"
+                          ],
+                          "sourceFile": "src/pages/market/market-settings/ui/MarketCard.tsx:173",
+                          "tag": "label",
+                          "kind": "section",
+                          "classes": "tgui-0f5050defacbf813 tgui-d9de1f32aee12a15 tgui-9b2ad13855aef059 rd-number rounded-xl border border-border focus-within:border-accent",
+                          "rect": {
+                            "x": 33,
+                            "y": 384,
+                            "w": 324,
+                            "h": 48
+                          },
+                          "styles": {
+                            "background": "#f8f4ee",
+                            "borderRadius": "12px",
+                            "padding": "12px 16px",
+                            "gap": "12px",
+                            "border": "1px solid #132f6117"
+                          },
+                          "children": [
+                            {
+                              "id": "n17",
+                              "name": "input",
+                              "component": "SettingsField",
+                              "componentPath": [
+                                "RenderErrorBoundary",
+                                "MarketCard",
+                                "SettingsSection",
+                                "SettingsField"
+                              ],
+                              "sourceFile": "src/pages/market/market-settings/ui/MarketCard.tsx:173",
+                              "tag": "input",
+                              "kind": "input",
+                              "classes": "tgui-c3e2e598bd70eee6 tgui-080a44e6ac3f4d27 tgui-5b8bdfbd2af10f59 tgui-65c206f0fd891b6b tgui-c4863cd4c893a047",
+                              "rect": {
+                                "x": 50,
+                                "y": 397,
+                                "w": 290,
+                                "h": 22
+                              },
+                              "styles": {}
+                            }
+                          ]
+                        }
+                      ]
+                    },
+                    {
+                      "id": "n23",
+                      "name": "SettingsField",
+                      "component": "SettingsField",
+                      "componentPath": [
+                        "RenderErrorBoundary",
+                        "MarketCard",
+                        "SettingsSection",
+                        "SettingsField"
+                      ],
+                      "sourceFile": "src/pages/market/market-settings/ui/MarketCard.tsx:189",
+                      "tag": "div",
+                      "kind": "component",
+                      "classes": "flex flex-col gap-1.5",
+                      "rect": {
+                        "x": 33,
+                        "y": 448,
+                        "w": 324,
+                        "h": 74
+                      },
+                      "styles": {
+                        "gap": "6px"
+                      },
+                      "children": [
+                        {
+                          "id": "n20",
+                          "name": "Karta egasi (F.I.Sh.)",
+                          "component": "SettingsField",
+                          "componentPath": [
+                            "RenderErrorBoundary",
+                            "MarketCard",
+                            "SettingsSection",
+                            "SettingsField"
+                          ],
+                          "sourceFile": "src/pages/market/market-settings/ui/MarketCard.tsx:189",
+                          "tag": "span",
+                          "kind": "text",
+                          "text": "Karta egasi (F.I.Sh.)",
+                          "classes": "text-sm font-medium text-text",
+                          "rect": {
+                            "x": 33,
+                            "y": 448,
+                            "w": 132,
+                            "h": 20
+                          },
+                          "styles": {
+                            "fontFamily": "Inter",
+                            "fontSize": "14px",
+                            "fontWeight": "500",
+                            "lineHeight": "20px",
+                            "color": "#132f61"
+                          }
+                        },
+                        {
+                          "id": "n22",
+                          "name": "label",
+                          "component": "SettingsField",
+                          "componentPath": [
+                            "RenderErrorBoundary",
+                            "MarketCard",
+                            "SettingsSection",
+                            "SettingsField"
+                          ],
+                          "sourceFile": "src/pages/market/market-settings/ui/MarketCard.tsx:189",
+                          "tag": "label",
+                          "kind": "section",
+                          "classes": "tgui-0f5050defacbf813 tgui-d9de1f32aee12a15 tgui-9b2ad13855aef059 rounded-xl border border-border focus-within:border-accent",
+                          "rect": {
+                            "x": 33,
+                            "y": 474,
+                            "w": 324,
+                            "h": 48
+                          },
+                          "styles": {
+                            "background": "#f8f4ee",
+                            "borderRadius": "12px",
+                            "padding": "12px 16px",
+                            "gap": "12px",
+                            "border": "1px solid #132f6117"
+                          },
+                          "children": [
+                            {
+                              "id": "n21",
+                              "name": "input",
+                              "component": "SettingsField",
+                              "componentPath": [
+                                "RenderErrorBoundary",
+                                "MarketCard",
+                                "SettingsSection",
+                                "SettingsField"
+                              ],
+                              "sourceFile": "src/pages/market/market-settings/ui/MarketCard.tsx:189",
+                              "tag": "input",
+                              "kind": "input",
+                              "classes": "tgui-c3e2e598bd70eee6 tgui-080a44e6ac3f4d27 tgui-5b8bdfbd2af10f59 tgui-65c206f0fd891b6b tgui-c4863cd4c893a047",
+                              "rect": {
+                                "x": 50,
+                                "y": 487,
+                                "w": 290,
+                                "h": 22
+                              },
+                              "styles": {}
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "n28",
+              "name": "div",
+              "component": "MarketCard",
+              "componentPath": [
+                "DataRoutes",
+                "RenderErrorBoundary",
+                "MarketCard"
+              ],
+              "sourceFile": "src/shared/layouts/base-layout/BaseLayout.tsx:65",
+              "tag": "div",
+              "kind": "section",
+              "classes": "rd-card flex items-start gap-2.5 px-3.5 py-2.5 text-xs text-text-secondary",
+              "rect": {
+                "x": 16,
+                "y": 553,
+                "w": 358,
+                "h": 54
+              },
+              "styles": {
+                "background": "#ffffff",
+                "borderRadius": "20px",
+                "padding": "10px 14px",
+                "gap": "10px",
+                "border": "1px solid #132f6117"
+              },
+              "children": [
+                {
+                  "id": "n26",
+                  "name": "ShieldCheck",
+                  "component": "ShieldCheck",
+                  "componentPath": [
+                    "DataRoutes",
+                    "RenderErrorBoundary",
+                    "MarketCard",
+                    "ShieldCheck"
+                  ],
+                  "sourceFile": "src/pages/market/market-settings/ui/MarketCard.tsx:207",
+                  "tag": "svg",
+                  "kind": "component",
+                  "rect": {
+                    "x": 31,
+                    "y": 566,
+                    "w": 16,
+                    "h": 16
+                  },
+                  "styles": {}
+                },
+                {
+                  "id": "n27",
+                  "name": "Raqamli Do'kon kartangizdan pul yechmaydi — ",
+                  "component": "MarketCard",
+                  "componentPath": [
+                    "DataRoutes",
+                    "RenderErrorBoundary",
+                    "MarketCard"
+                  ],
+                  "sourceFile": "src/shared/layouts/base-layout/BaseLayout.tsx:65",
+                  "tag": "span",
+                  "kind": "text",
+                  "text": "Raqamli Do'kon kartangizdan pul yechmaydi — ",
+                  "rect": {
+                    "x": 57,
+                    "y": 564,
+                    "w": 302,
+                    "h": 32
+                  },
+                  "styles": {
+                    "fontFamily": "Inter",
+                    "fontSize": "12px",
+                    "fontWeight": "400",
+                    "lineHeight": "16px",
+                    "color": "#4e5f7e"
+                  }
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "n32",
+          "name": "MarketCard",
+          "component": "MarketCard",
+          "componentPath": [
+            "DataRoutes",
+            "RenderErrorBoundary",
+            "MarketCard"
+          ],
+          "sourceFile": "src/shared/layouts/base-layout/BaseLayout.tsx:65",
+          "tag": "div",
+          "kind": "component",
+          "classes": "tgui-7a5facec9dc28fae tgui-01790b7e59088ea5 border-t border-border bg-bg transition-transform duration-200 ease-out",
+          "rect": {
+            "x": 0,
+            "y": 844,
+            "w": 390,
+            "h": 67
+          },
+          "styles": {
+            "background": "#f8f4eee0",
+            "border": "1px solid #132f6117"
+          },
+          "children": [
+            {
+              "id": "n30",
+              "name": "Button · Bekor qilish",
+              "component": "MarketCard",
+              "componentPath": [
+                "DataRoutes",
+                "RenderErrorBoundary",
+                "MarketCard"
+              ],
+              "sourceFile": "src/shared/layouts/base-layout/BaseLayout.tsx:65",
+              "tag": "button",
+              "kind": "button",
+              "text": "Bekor qilish",
+              "classes": "tgui-b5d680db78c4cc2e tgui-34eb6f8b96874d40 tgui-117e77cd385a9c8d tgui-48956537c34690db tgui-1a16a49d89076ff4 tgui-55e8aa7f5cea2280",
+              "rect": {
+                "x": 16,
+                "y": 857,
+                "w": 87,
+                "h": 42
+              },
+              "styles": {
+                "fontFamily": "Inter",
+                "fontSize": "16px",
+                "fontWeight": "400",
+                "lineHeight": "24px",
+                "color": "#ee5128",
+                "borderRadius": "12px",
+                "padding": "8px 14px",
+                "gap": "8px"
+              }
+            },
+            {
+              "id": "n31",
+              "name": "Button · Kartani saqlash",
+              "component": "MarketCard",
+              "componentPath": [
+                "DataRoutes",
+                "RenderErrorBoundary",
+                "MarketCard"
+              ],
+              "sourceFile": "src/shared/layouts/base-layout/BaseLayout.tsx:65",
+              "tag": "button",
+              "kind": "button",
+              "text": "Kartani saqlash",
+              "classes": "tgui-b5d680db78c4cc2e tgui-34eb6f8b96874d40 tgui-117e77cd385a9c8d tgui-8a1ca9efa24f4809 tgui-1a16a49d89076ff4 tgui-55e8aa7f5cea2280 tgui-726846958fe7f4a0",
+              "rect": {
+                "x": 115,
+                "y": 857,
+                "w": 259,
+                "h": 42
+              },
+              "styles": {
+                "fontFamily": "Inter",
+                "fontSize": "16px",
+                "fontWeight": "400",
+                "lineHeight": "24px",
+                "color": "#ffffff",
+                "background": "#ee5128",
+                "borderRadius": "12px",
+                "padding": "8px 14px",
+                "gap": "8px"
+              }
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

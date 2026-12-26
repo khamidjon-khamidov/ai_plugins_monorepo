@@ -1,0 +1,28 @@
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+.db-shadow-body {
+  font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'SF Pro Text', 'Segoe UI', Roboto, sans-serif;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  text-rendering: optimizeLegibility;
+}
+.f-node {
+  position: absolute;
+  box-sizing: border-box;
+  pointer-events: none;
+}
+.f-text {
+  position: absolute;
+  box-sizing: border-box;
+  pointer-events: none;
+  font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'SF Pro Text', 'Segoe UI', Roboto, sans-serif;
+}
+.f-svg {
+  position: absolute;
+  display: block;
+  pointer-events: none;
+  overflow: visible;
+}

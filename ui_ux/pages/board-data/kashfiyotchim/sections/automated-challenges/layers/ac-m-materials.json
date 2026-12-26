@@ -1,0 +1,2351 @@
+{
+  "version": 1,
+  "screenId": "ac-m-materials",
+  "width": 390,
+  "height": 1123,
+  "capturedAt": "2026-12-20 03:00",
+  "nodeCount": 91,
+  "nodes": [
+    {
+      "id": "n9",
+      "name": "SpaceBackdrop",
+      "component": "SpaceBackdrop",
+      "componentPath": [
+        "SpaceBackdrop"
+      ],
+      "sourceFile": "src/app/providers/index.tsx:24",
+      "tag": "div",
+      "kind": "component",
+      "classes": "kk-space",
+      "rect": {
+        "x": 0,
+        "y": 0,
+        "w": 390,
+        "h": 1123
+      },
+      "styles": {},
+      "children": [
+        {
+          "id": "n1",
+          "name": "Planet",
+          "component": "Planet",
+          "componentPath": [
+            "SpaceBackdrop",
+            "Planet"
+          ],
+          "sourceFile": "src/shared/ui/space-backdrop/index.tsx:140",
+          "tag": "svg",
+          "kind": "component",
+          "rect": {
+            "x": 269,
+            "y": 112,
+            "w": 148,
+            "h": 148
+          },
+          "styles": {}
+        },
+        {
+          "id": "n2",
+          "name": "Planet",
+          "component": "Planet",
+          "componentPath": [
+            "SpaceBackdrop",
+            "Planet"
+          ],
+          "sourceFile": "src/shared/ui/space-backdrop/index.tsx:140",
+          "tag": "svg",
+          "kind": "component",
+          "rect": {
+            "x": -39,
+            "y": 292,
+            "w": 125,
+            "h": 125
+          },
+          "styles": {}
+        },
+        {
+          "id": "n3",
+          "name": "Planet",
+          "component": "Planet",
+          "componentPath": [
+            "SpaceBackdrop",
+            "Planet"
+          ],
+          "sourceFile": "src/shared/ui/space-backdrop/index.tsx:140",
+          "tag": "svg",
+          "kind": "component",
+          "rect": {
+            "x": 261,
+            "y": 393,
+            "w": 35,
+            "h": 35
+          },
+          "styles": {}
+        },
+        {
+          "id": "n4",
+          "name": "Planet",
+          "component": "Planet",
+          "componentPath": [
+            "SpaceBackdrop",
+            "Planet"
+          ],
+          "sourceFile": "src/shared/ui/space-backdrop/index.tsx:140",
+          "tag": "svg",
+          "kind": "component",
+          "rect": {
+            "x": 156,
+            "y": 505,
+            "w": 55,
+            "h": 55
+          },
+          "styles": {}
+        },
+        {
+          "id": "n5",
+          "name": "Planet",
+          "component": "Planet",
+          "componentPath": [
+            "SpaceBackdrop",
+            "Planet"
+          ],
+          "sourceFile": "src/shared/ui/space-backdrop/index.tsx:140",
+          "tag": "svg",
+          "kind": "component",
+          "rect": {
+            "x": 293,
+            "y": 606,
+            "w": 140,
+            "h": 140
+          },
+          "styles": {}
+        },
+        {
+          "id": "n6",
+          "name": "Planet",
+          "component": "Planet",
+          "componentPath": [
+            "SpaceBackdrop",
+            "Planet"
+          ],
+          "sourceFile": "src/shared/ui/space-backdrop/index.tsx:140",
+          "tag": "svg",
+          "kind": "component",
+          "rect": {
+            "x": 78,
+            "y": 741,
+            "w": 43,
+            "h": 43
+          },
+          "styles": {}
+        },
+        {
+          "id": "n7",
+          "name": "Planet",
+          "component": "Planet",
+          "componentPath": [
+            "SpaceBackdrop",
+            "Planet"
+          ],
+          "sourceFile": "src/shared/ui/space-backdrop/index.tsx:140",
+          "tag": "svg",
+          "kind": "component",
+          "rect": {
+            "x": -35,
+            "y": 842,
+            "w": 133,
+            "h": 133
+          },
+          "styles": {}
+        },
+        {
+          "id": "n8",
+          "name": "Planet",
+          "component": "Planet",
+          "componentPath": [
+            "SpaceBackdrop",
+            "Planet"
+          ],
+          "sourceFile": "src/shared/ui/space-backdrop/index.tsx:140",
+          "tag": "svg",
+          "kind": "component",
+          "rect": {
+            "x": 269,
+            "y": 977,
+            "w": 59,
+            "h": 59
+          },
+          "styles": {}
+        }
+      ]
+    },
+    {
+      "id": "n91",
+      "name": "MemberShell",
+      "component": "MemberShell",
+      "componentPath": [
+        "DataRoutes2",
+        "RenderErrorBoundary",
+        "MemberMaterialsPrepConcept",
+        "MemberShell"
+      ],
+      "sourceFile": "src/pages/MemberConcepts.tsx:1420",
+      "tag": "div",
+      "kind": "component",
+      "classes": "min-h-screen",
+      "rect": {
+        "x": 0,
+        "y": 0,
+        "w": 390,
+        "h": 1123
+      },
+      "styles": {},
+      "children": [
+        {
+          "id": "n15",
+          "name": "AppHeader",
+          "component": "AppHeader",
+          "componentPath": [
+            "RenderErrorBoundary",
+            "MemberMaterialsPrepConcept",
+            "MemberShell",
+            "AppHeader"
+          ],
+          "sourceFile": "src/pages/MemberConcepts.tsx:1421",
+          "tag": "header",
+          "kind": "component",
+          "classes": "grid grid-cols-[1fr_auto_1fr] items-start gap-2 pt-1 pb-1",
+          "rect": {
+            "x": 16,
+            "y": 0,
+            "w": 358,
+            "h": 92
+          },
+          "styles": {
+            "padding": "4px 0px",
+            "gap": "8px"
+          },
+          "children": [
+            {
+              "id": "n11",
+              "name": "button",
+              "component": "AppHeader",
+              "componentPath": [
+                "RenderErrorBoundary",
+                "MemberMaterialsPrepConcept",
+                "MemberShell",
+                "AppHeader"
+              ],
+              "sourceFile": "src/pages/MemberConcepts.tsx:1421",
+              "tag": "button",
+              "kind": "button",
+              "classes": "kk-pressable flex h-10 w-10 items-center justify-center kk-glass-button rounded-full",
+              "rect": {
+                "x": 16,
+                "y": 36,
+                "w": 40,
+                "h": 40
+              },
+              "styles": {
+                "fontFamily": "Inter",
+                "fontSize": "16px",
+                "fontWeight": "400",
+                "lineHeight": "24px",
+                "color": "#132f61",
+                "borderRadius": "33554400px"
+              },
+              "children": [
+                {
+                  "id": "n10",
+                  "name": "ArtIcon",
+                  "component": "ArtIcon",
+                  "componentPath": [
+                    "MemberMaterialsPrepConcept",
+                    "MemberShell",
+                    "AppHeader",
+                    "ArtIcon"
+                  ],
+                  "sourceFile": "src/shared/ui/app-header/index.tsx:65",
+                  "tag": "span",
+                  "kind": "component",
+                  "classes": "block shrink-0",
+                  "rect": {
+                    "x": 26,
+                    "y": 46,
+                    "w": 20,
+                    "h": 20
+                  },
+                  "styles": {
+                    "background": "#2465bf"
+                  }
+                }
+              ]
+            },
+            {
+              "id": "n12",
+              "name": "ArtIcon",
+              "component": "ArtIcon",
+              "componentPath": [
+                "MemberMaterialsPrepConcept",
+                "MemberShell",
+                "AppHeader",
+                "ArtIcon"
+              ],
+              "sourceFile": "src/shared/ui/app-header/index.tsx:76",
+              "tag": "img",
+              "kind": "component",
+              "classes": "block shrink-0",
+              "rect": {
+                "x": 176,
+                "y": 4,
+                "w": 38,
+                "h": 38
+              },
+              "styles": {}
+            },
+            {
+              "id": "n13",
+              "name": "Kashfiyotchim Klubi",
+              "component": "AppHeader",
+              "componentPath": [
+                "RenderErrorBoundary",
+                "MemberMaterialsPrepConcept",
+                "MemberShell",
+                "AppHeader"
+              ],
+              "sourceFile": "src/pages/MemberConcepts.tsx:1421",
+              "tag": "p",
+              "kind": "text",
+              "text": "Kashfiyotchim Klubi",
+              "classes": "kk-title-gradient mt-0.5 text-title",
+              "rect": {
+                "x": 96,
+                "y": 44,
+                "w": 197,
+                "h": 25
+              },
+              "styles": {
+                "fontFamily": "Inter",
+                "fontSize": "22px",
+                "fontWeight": "600",
+                "lineHeight": "25px",
+                "color": "#1d4f97"
+              }
+            },
+            {
+              "id": "n14",
+              "name": "Materiallar",
+              "component": "AppHeader",
+              "componentPath": [
+                "RenderErrorBoundary",
+                "MemberMaterialsPrepConcept",
+                "MemberShell",
+                "AppHeader"
+              ],
+              "sourceFile": "src/pages/MemberConcepts.tsx:1421",
+              "tag": "p",
+              "kind": "text",
+              "text": "Materiallar",
+              "classes": "mt-0.5 text-caption font-normal text-text",
+              "rect": {
+                "x": 163,
+                "y": 71,
+                "w": 65,
+                "h": 17
+              },
+              "styles": {
+                "fontFamily": "Inter",
+                "fontSize": "13px",
+                "fontWeight": "400",
+                "lineHeight": "17px",
+                "color": "#132f61"
+              }
+            }
+          ]
+        },
+        {
+          "id": "n23",
+          "name": "section",
+          "component": "MemberShell",
+          "componentPath": [
+            "DataRoutes2",
+            "RenderErrorBoundary",
+            "MemberMaterialsPrepConcept",
+            "MemberShell"
+          ],
+          "sourceFile": "src/pages/MemberConcepts.tsx:1420",
+          "tag": "section",
+          "kind": "section",
+          "classes": "kk-card mt-2 p-4",
+          "rect": {
+            "x": 16,
+            "y": 100,
+            "w": 358,
+            "h": 168
+          },
+          "styles": {
+            "background": "#ffffff57",
+            "borderRadius": "24px",
+            "padding": "16px",
+            "border": "1px solid #ffffffd9"
+          },
+          "children": [
+            {
+              "id": "n16",
+              "name": "Oldindan tayyorgarlik",
+              "component": "MemberShell",
+              "componentPath": [
+                "DataRoutes2",
+                "RenderErrorBoundary",
+                "MemberMaterialsPrepConcept",
+                "MemberShell"
+              ],
+              "sourceFile": "src/pages/MemberConcepts.tsx:1420",
+              "tag": "p",
+              "kind": "text",
+              "text": "Oldindan tayyorgarlik",
+              "classes": "kk-label text-warning",
+              "rect": {
+                "x": 33,
+                "y": 117,
+                "w": 217,
+                "h": 17
+              },
+              "styles": {
+                "fontFamily": "Inter",
+                "fontSize": "11px",
+                "fontWeight": "700",
+                "lineHeight": "17px",
+                "color": "#d97706"
+              }
+            },
+            {
+              "id": "n17",
+              "name": "«Qushlar» materiallari",
+              "component": "MemberShell",
+              "componentPath": [
+                "DataRoutes2",
+                "RenderErrorBoundary",
+                "MemberMaterialsPrepConcept",
+                "MemberShell"
+              ],
+              "sourceFile": "src/pages/MemberConcepts.tsx:1420",
+              "tag": "h1",
+              "kind": "text",
+              "text": "«Qushlar» materiallari",
+              "classes": "mt-0.5 text-title text-text",
+              "rect": {
+                "x": 33,
+                "y": 136,
+                "w": 217,
+                "h": 25
+              },
+              "styles": {
+                "fontFamily": "Inter",
+                "fontSize": "22px",
+                "fontWeight": "600",
+                "lineHeight": "25px",
+                "color": "#132f61"
+              }
+            },
+            {
+              "id": "n18",
+              "name": "~8 kun qoldi",
+              "component": "MemberShell",
+              "componentPath": [
+                "DataRoutes2",
+                "RenderErrorBoundary",
+                "MemberMaterialsPrepConcept",
+                "MemberShell"
+              ],
+              "sourceFile": "src/pages/MemberConcepts.tsx:1420",
+              "tag": "span",
+              "kind": "text",
+              "text": "~8 kun qoldi",
+              "classes": "kk-glass-chip shrink-0 whitespace-nowrap rounded-full bg-white/80 px-2.5 py-1 text-micro",
+              "rect": {
+                "x": 270,
+                "y": 117,
+                "w": 87,
+                "h": 22
+              },
+              "styles": {
+                "fontFamily": "Inter",
+                "fontSize": "11px",
+                "fontWeight": "700",
+                "lineHeight": "14px",
+                "color": "#d97706",
+                "borderRadius": "33554400px",
+                "padding": "4px 10px"
+              }
+            },
+            {
+              "id": "n19",
+              "name": "Yangi mavzu boshlanganda shoshilmaslik uchun",
+              "component": "MemberShell",
+              "componentPath": [
+                "DataRoutes2",
+                "RenderErrorBoundary",
+                "MemberMaterialsPrepConcept",
+                "MemberShell"
+              ],
+              "sourceFile": "src/pages/MemberConcepts.tsx:1420",
+              "tag": "p",
+              "kind": "text",
+              "text": "Yangi mavzu boshlanganda shoshilmaslik uchun",
+              "classes": "mt-1.5 text-caption leading-relaxed text-text-secondary",
+              "rect": {
+                "x": 33,
+                "y": 167,
+                "w": 324,
+                "h": 42
+              },
+              "styles": {
+                "fontFamily": "Inter",
+                "fontSize": "13px",
+                "fontWeight": "500",
+                "lineHeight": "21px",
+                "color": "#132f61c2"
+              }
+            },
+            {
+              "id": "n20",
+              "name": "Tayyorgarlik holati",
+              "component": "MemberShell",
+              "componentPath": [
+                "DataRoutes2",
+                "RenderErrorBoundary",
+                "MemberMaterialsPrepConcept",
+                "MemberShell"
+              ],
+              "sourceFile": "src/pages/MemberConcepts.tsx:1420",
+              "tag": "span",
+              "kind": "text",
+              "text": "Tayyorgarlik holati",
+              "classes": "font-medium text-text-secondary",
+              "rect": {
+                "x": 33,
+                "y": 221,
+                "w": 98,
+                "h": 14
+              },
+              "styles": {
+                "fontFamily": "Inter",
+                "fontSize": "11px",
+                "fontWeight": "500",
+                "lineHeight": "14px",
+                "color": "#132f61c2"
+              }
+            },
+            {
+              "id": "n21",
+              "name": "7 / 11 tayyor",
+              "component": "MemberShell",
+              "componentPath": [
+                "DataRoutes2",
+                "RenderErrorBoundary",
+                "MemberMaterialsPrepConcept",
+                "MemberShell"
+              ],
+              "sourceFile": "src/pages/MemberConcepts.tsx:1420",
+              "tag": "span",
+              "kind": "text",
+              "text": "7 / 11 tayyor",
+              "classes": "font-bold text-text tabular-nums",
+              "rect": {
+                "x": 287,
+                "y": 221,
+                "w": 70,
+                "h": 14
+              },
+              "styles": {
+                "fontFamily": "Inter",
+                "fontSize": "11px",
+                "fontWeight": "700",
+                "lineHeight": "14px",
+                "color": "#132f61"
+              }
+            },
+            {
+              "id": "n22",
+              "name": "DuoBar",
+              "component": "DuoBar",
+              "componentPath": [
+                "RenderErrorBoundary",
+                "MemberMaterialsPrepConcept",
+                "MemberShell",
+                "DuoBar"
+              ],
+              "sourceFile": "src/pages/MemberConcepts.tsx:1453",
+              "tag": "div",
+              "kind": "component",
+              "classes": "kk-duo-track relative overflow-hidden rounded-full",
+              "rect": {
+                "x": 33,
+                "y": 239,
+                "w": 324,
+                "h": 12
+              },
+              "styles": {
+                "background": "#132f6114",
+                "borderRadius": "33554400px"
+              }
+            }
+          ]
+        },
+        {
+          "id": "n37",
+          "name": "section",
+          "component": "MemberShell",
+          "componentPath": [
+            "DataRoutes2",
+            "RenderErrorBoundary",
+            "MemberMaterialsPrepConcept",
+            "MemberShell"
+          ],
+          "sourceFile": "src/pages/MemberConcepts.tsx:1420",
+          "tag": "section",
+          "kind": "section",
+          "classes": "kk-card mt-2.5 p-3.5",
+          "rect": {
+            "x": 16,
+            "y": 278,
+            "w": 358,
+            "h": 184
+          },
+          "styles": {
+            "background": "#ffffff57",
+            "borderRadius": "24px",
+            "padding": "14px",
+            "border": "1px solid #ffffffd9"
+          },
+          "children": [
+            {
+              "id": "n24",
+              "name": "FileText",
+              "component": "FileText",
+              "componentPath": [
+                "RenderErrorBoundary",
+                "MemberMaterialsPrepConcept",
+                "MemberShell",
+                "FileText"
+              ],
+              "sourceFile": "src/pages/MemberConcepts.tsx:1464",
+              "tag": "svg",
+              "kind": "component",
+              "rect": {
+                "x": 31,
+                "y": 293,
+                "w": 15,
+                "h": 15
+              },
+              "styles": {}
+            },
+            {
+              "id": "n25",
+              "name": "Chop etiladigan PDF (2)",
+              "component": "MemberShell",
+              "componentPath": [
+                "DataRoutes2",
+                "RenderErrorBoundary",
+                "MemberMaterialsPrepConcept",
+                "MemberShell"
+              ],
+              "sourceFile": "src/pages/MemberConcepts.tsx:1420",
+              "tag": "p",
+              "kind": "text",
+              "text": "Chop etiladigan PDF (2)",
+              "classes": "kk-label text-accent-dark",
+              "rect": {
+                "x": 52,
+                "y": 293,
+                "w": 164,
+                "h": 17
+              },
+              "styles": {
+                "fontFamily": "Inter",
+                "fontSize": "11px",
+                "fontWeight": "700",
+                "lineHeight": "17px",
+                "color": "#1d4f97"
+              }
+            },
+            {
+              "id": "n26",
+              "name": "1 / 2 tayyor",
+              "component": "MemberShell",
+              "componentPath": [
+                "DataRoutes2",
+                "RenderErrorBoundary",
+                "MemberMaterialsPrepConcept",
+                "MemberShell"
+              ],
+              "sourceFile": "src/pages/MemberConcepts.tsx:1420",
+              "tag": "span",
+              "kind": "text",
+              "text": "1 / 2 tayyor",
+              "classes": "text-micro font-semibold text-success",
+              "rect": {
+                "x": 300,
+                "y": 294,
+                "w": 59,
+                "h": 14
+              },
+              "styles": {
+                "fontFamily": "Inter",
+                "fontSize": "11px",
+                "fontWeight": "600",
+                "lineHeight": "14px",
+                "color": "#218653"
+              }
+            },
+            {
+              "id": "n28",
+              "name": "span",
+              "component": "MemberShell",
+              "componentPath": [
+                "DataRoutes2",
+                "RenderErrorBoundary",
+                "MemberMaterialsPrepConcept",
+                "MemberShell"
+              ],
+              "sourceFile": "src/pages/MemberConcepts.tsx:1420",
+              "tag": "span",
+              "kind": "section",
+              "classes": "flex h-8 w-8 shrink-0 items-center justify-center rounded-lg bg-success-soft",
+              "rect": {
+                "x": 41,
+                "y": 329,
+                "w": 32,
+                "h": 32
+              },
+              "styles": {
+                "background": "#e3f3ea",
+                "borderRadius": "20px"
+              },
+              "children": [
+                {
+                  "id": "n27",
+                  "name": "Check",
+                  "component": "Check",
+                  "componentPath": [
+                    "RenderErrorBoundary",
+                    "MemberMaterialsPrepConcept",
+                    "MemberShell",
+                    "Check"
+                  ],
+                  "sourceFile": "src/pages/MemberConcepts.tsx:1477",
+                  "tag": "svg",
+                  "kind": "component",
+                  "rect": {
+                    "x": 49,
+                    "y": 337,
+                    "w": 16,
+                    "h": 16
+                  },
+                  "styles": {}
+                }
+              ]
+            },
+            {
+              "id": "n29",
+              "name": "Qushlar kartochkalari (PDF · 16 bet)",
+              "component": "MemberShell",
+              "componentPath": [
+                "DataRoutes2",
+                "RenderErrorBoundary",
+                "MemberMaterialsPrepConcept",
+                "MemberShell"
+              ],
+              "sourceFile": "src/pages/MemberConcepts.tsx:1420",
+              "tag": "p",
+              "kind": "text",
+              "text": "Qushlar kartochkalari (PDF · 16 bet)",
+              "classes": "text-caption font-semibold text-text line-through opacity-75",
+              "rect": {
+                "x": 83,
+                "y": 330,
+                "w": 222,
+                "h": 17
+              },
+              "styles": {
+                "fontFamily": "Inter",
+                "fontSize": "13px",
+                "fontWeight": "600",
+                "lineHeight": "17px",
+                "color": "#132f61"
+              }
+            },
+            {
+              "id": "n30",
+              "name": "Chop etib tayyorlandi",
+              "component": "MemberShell",
+              "componentPath": [
+                "DataRoutes2",
+                "RenderErrorBoundary",
+                "MemberMaterialsPrepConcept",
+                "MemberShell"
+              ],
+              "sourceFile": "src/pages/MemberConcepts.tsx:1420",
+              "tag": "p",
+              "kind": "text",
+              "text": "Chop etib tayyorlandi",
+              "classes": "text-micro text-text-secondary",
+              "rect": {
+                "x": 83,
+                "y": 347,
+                "w": 222,
+                "h": 14
+              },
+              "styles": {
+                "fontFamily": "Inter",
+                "fontSize": "11px",
+                "fontWeight": "600",
+                "lineHeight": "14px",
+                "color": "#132f61c2"
+              }
+            },
+            {
+              "id": "n31",
+              "name": "Download",
+              "component": "Download",
+              "componentPath": [
+                "RenderErrorBoundary",
+                "MemberMaterialsPrepConcept",
+                "MemberShell",
+                "Download"
+              ],
+              "sourceFile": "src/pages/MemberConcepts.tsx:1486",
+              "tag": "svg",
+              "kind": "component",
+              "rect": {
+                "x": 333,
+                "y": 337,
+                "w": 16,
+                "h": 16
+              },
+              "styles": {}
+            },
+            {
+              "id": "n33",
+              "name": "span",
+              "component": "MemberShell",
+              "componentPath": [
+                "DataRoutes2",
+                "RenderErrorBoundary",
+                "MemberMaterialsPrepConcept",
+                "MemberShell"
+              ],
+              "sourceFile": "src/pages/MemberConcepts.tsx:1420",
+              "tag": "span",
+              "kind": "section",
+              "classes": "flex h-8 w-8 shrink-0 items-center justify-center rounded-lg bg-accent-soft",
+              "rect": {
+                "x": 41,
+                "y": 397,
+                "w": 32,
+                "h": 32
+              },
+              "styles": {
+                "background": "#e2edfb",
+                "borderRadius": "20px"
+              },
+              "children": [
+                {
+                  "id": "n32",
+                  "name": "BookOpen",
+                  "component": "BookOpen",
+                  "componentPath": [
+                    "RenderErrorBoundary",
+                    "MemberMaterialsPrepConcept",
+                    "MemberShell",
+                    "BookOpen"
+                  ],
+                  "sourceFile": "src/pages/MemberConcepts.tsx:1495",
+                  "tag": "svg",
+                  "kind": "component",
+                  "rect": {
+                    "x": 49,
+                    "y": 405,
+                    "w": 16,
+                    "h": 16
+                  },
+                  "styles": {}
+                }
+              ]
+            },
+            {
+              "id": "n34",
+              "name": "«Qush uyasi» kitobchasi (PDF · 8 bet)",
+              "component": "MemberShell",
+              "componentPath": [
+                "DataRoutes2",
+                "RenderErrorBoundary",
+                "MemberMaterialsPrepConcept",
+                "MemberShell"
+              ],
+              "sourceFile": "src/pages/MemberConcepts.tsx:1420",
+              "tag": "p",
+              "kind": "text",
+              "text": "«Qush uyasi» kitobchasi (PDF · 8 bet)",
+              "classes": "text-caption font-semibold text-text",
+              "rect": {
+                "x": 83,
+                "y": 389,
+                "w": 195,
+                "h": 34
+              },
+              "styles": {
+                "fontFamily": "Inter",
+                "fontSize": "13px",
+                "fontWeight": "600",
+                "lineHeight": "17px",
+                "color": "#132f61"
+              }
+            },
+            {
+              "id": "n35",
+              "name": "Printersiz muqobil varianti bor",
+              "component": "MemberShell",
+              "componentPath": [
+                "DataRoutes2",
+                "RenderErrorBoundary",
+                "MemberMaterialsPrepConcept",
+                "MemberShell"
+              ],
+              "sourceFile": "src/pages/MemberConcepts.tsx:1420",
+              "tag": "p",
+              "kind": "text",
+              "text": "Printersiz muqobil varianti bor",
+              "classes": "text-micro text-text-secondary",
+              "rect": {
+                "x": 83,
+                "y": 423,
+                "w": 195,
+                "h": 14
+              },
+              "styles": {
+                "fontFamily": "Inter",
+                "fontSize": "11px",
+                "fontWeight": "600",
+                "lineHeight": "14px",
+                "color": "#132f61c2"
+              }
+            },
+            {
+              "id": "n36",
+              "name": "Button · Yuklash",
+              "component": "MemberShell",
+              "componentPath": [
+                "DataRoutes2",
+                "RenderErrorBoundary",
+                "MemberMaterialsPrepConcept",
+                "MemberShell"
+              ],
+              "sourceFile": "src/pages/MemberConcepts.tsx:1420",
+              "tag": "button",
+              "kind": "button",
+              "text": "Yuklash",
+              "classes": "kk-pressable shrink-0 rounded-full bg-accent px-2.5 py-1 text-micro font-semibold",
+              "rect": {
+                "x": 286,
+                "y": 402,
+                "w": 63,
+                "h": 22
+              },
+              "styles": {
+                "fontFamily": "Inter",
+                "fontSize": "11px",
+                "fontWeight": "600",
+                "lineHeight": "14px",
+                "color": "#ffffff",
+                "background": "#2465bf",
+                "borderRadius": "33554400px",
+                "padding": "4px 10px"
+              }
+            }
+          ]
+        },
+        {
+          "id": "n54",
+          "name": "section",
+          "component": "MemberShell",
+          "componentPath": [
+            "DataRoutes2",
+            "RenderErrorBoundary",
+            "MemberMaterialsPrepConcept",
+            "MemberShell"
+          ],
+          "sourceFile": "src/pages/MemberConcepts.tsx:1420",
+          "tag": "section",
+          "kind": "section",
+          "classes": "kk-card mt-2.5 p-3.5",
+          "rect": {
+            "x": 16,
+            "y": 472,
+            "w": 358,
+            "h": 272
+          },
+          "styles": {
+            "background": "#ffffff57",
+            "borderRadius": "24px",
+            "padding": "14px",
+            "border": "1px solid #ffffffd9"
+          },
+          "children": [
+            {
+              "id": "n38",
+              "name": "Uydagi oddiy buyumlar (5)",
+              "component": "MemberShell",
+              "componentPath": [
+                "DataRoutes2",
+                "RenderErrorBoundary",
+                "MemberMaterialsPrepConcept",
+                "MemberShell"
+              ],
+              "sourceFile": "src/pages/MemberConcepts.tsx:1420",
+              "tag": "p",
+              "kind": "text",
+              "text": "Uydagi oddiy buyumlar (5)",
+              "classes": "kk-label",
+              "rect": {
+                "x": 31,
+                "y": 487,
+                "w": 186,
+                "h": 17
+              },
+              "styles": {
+                "fontFamily": "Inter",
+                "fontSize": "11px",
+                "fontWeight": "700",
+                "lineHeight": "17px",
+                "color": "#132f61c2"
+              }
+            },
+            {
+              "id": "n39",
+              "name": "4 / 5",
+              "component": "MemberShell",
+              "componentPath": [
+                "DataRoutes2",
+                "RenderErrorBoundary",
+                "MemberMaterialsPrepConcept",
+                "MemberShell"
+              ],
+              "sourceFile": "src/pages/MemberConcepts.tsx:1420",
+              "tag": "span",
+              "kind": "text",
+              "text": "4 / 5",
+              "classes": "text-micro font-semibold text-text-secondary",
+              "rect": {
+                "x": 335,
+                "y": 488,
+                "w": 24,
+                "h": 14
+              },
+              "styles": {
+                "fontFamily": "Inter",
+                "fontSize": "11px",
+                "fontWeight": "600",
+                "lineHeight": "14px",
+                "color": "#132f61c2"
+              }
+            },
+            {
+              "id": "n41",
+              "name": "span",
+              "component": "MemberShell",
+              "componentPath": [
+                "DataRoutes2",
+                "RenderErrorBoundary",
+                "MemberMaterialsPrepConcept",
+                "MemberShell"
+              ],
+              "sourceFile": "src/pages/MemberConcepts.tsx:1420",
+              "tag": "span",
+              "kind": "section",
+              "classes": "flex h-5 w-5 shrink-0 items-center justify-center rounded-md border",
+              "rect": {
+                "x": 41,
+                "y": 526,
+                "w": 20,
+                "h": 20
+              },
+              "styles": {
+                "background": "#218653",
+                "borderRadius": "14px",
+                "border": "1px solid #218653"
+              },
+              "children": [
+                {
+                  "id": "n40",
+                  "name": "Check",
+                  "component": "Check",
+                  "componentPath": [
+                    "RenderErrorBoundary",
+                    "MemberMaterialsPrepConcept",
+                    "MemberShell",
+                    "Check"
+                  ],
+                  "sourceFile": "src/pages/MemberConcepts.tsx:1533",
+                  "tag": "svg",
+                  "kind": "component",
+                  "rect": {
+                    "x": 45,
+                    "y": 530,
+                    "w": 13,
+                    "h": 13
+                  },
+                  "styles": {}
+                }
+              ]
+            },
+            {
+              "id": "n42",
+              "name": "Karton quti (poyabzal qutisi yoki qalin kart",
+              "component": "MemberShell",
+              "componentPath": [
+                "DataRoutes2",
+                "RenderErrorBoundary",
+                "MemberMaterialsPrepConcept",
+                "MemberShell"
+              ],
+              "sourceFile": "src/pages/MemberConcepts.tsx:1420",
+              "tag": "span",
+              "kind": "text",
+              "text": "Karton quti (poyabzal qutisi yoki qalin kart",
+              "classes": "text-caption text-text-secondary line-through",
+              "rect": {
+                "x": 71,
+                "y": 519,
+                "w": 278,
+                "h": 34
+              },
+              "styles": {
+                "fontFamily": "Inter",
+                "fontSize": "13px",
+                "fontWeight": "500",
+                "lineHeight": "17px",
+                "color": "#132f61c2"
+              }
+            },
+            {
+              "id": "n44",
+              "name": "span",
+              "component": "MemberShell",
+              "componentPath": [
+                "DataRoutes2",
+                "RenderErrorBoundary",
+                "MemberMaterialsPrepConcept",
+                "MemberShell"
+              ],
+              "sourceFile": "src/pages/MemberConcepts.tsx:1420",
+              "tag": "span",
+              "kind": "section",
+              "classes": "flex h-5 w-5 shrink-0 items-center justify-center rounded-md border",
+              "rect": {
+                "x": 41,
+                "y": 575,
+                "w": 20,
+                "h": 20
+              },
+              "styles": {
+                "background": "#218653",
+                "borderRadius": "14px",
+                "border": "1px solid #218653"
+              },
+              "children": [
+                {
+                  "id": "n43",
+                  "name": "Check",
+                  "component": "Check",
+                  "componentPath": [
+                    "RenderErrorBoundary",
+                    "MemberMaterialsPrepConcept",
+                    "MemberShell",
+                    "Check"
+                  ],
+                  "sourceFile": "src/pages/MemberConcepts.tsx:1533",
+                  "tag": "svg",
+                  "kind": "component",
+                  "rect": {
+                    "x": 45,
+                    "y": 578,
+                    "w": 13,
+                    "h": 13
+                  },
+                  "styles": {}
+                }
+              ]
+            },
+            {
+              "id": "n45",
+              "name": "Rangli qog‘ozlar to‘plami",
+              "component": "MemberShell",
+              "componentPath": [
+                "DataRoutes2",
+                "RenderErrorBoundary",
+                "MemberMaterialsPrepConcept",
+                "MemberShell"
+              ],
+              "sourceFile": "src/pages/MemberConcepts.tsx:1420",
+              "tag": "span",
+              "kind": "text",
+              "text": "Rangli qog‘ozlar to‘plami",
+              "classes": "text-caption text-text-secondary line-through",
+              "rect": {
+                "x": 71,
+                "y": 576,
+                "w": 151,
+                "h": 17
+              },
+              "styles": {
+                "fontFamily": "Inter",
+                "fontSize": "13px",
+                "fontWeight": "500",
+                "lineHeight": "17px",
+                "color": "#132f61c2"
+              }
+            },
+            {
+              "id": "n47",
+              "name": "span",
+              "component": "MemberShell",
+              "componentPath": [
+                "DataRoutes2",
+                "RenderErrorBoundary",
+                "MemberMaterialsPrepConcept",
+                "MemberShell"
+              ],
+              "sourceFile": "src/pages/MemberConcepts.tsx:1420",
+              "tag": "span",
+              "kind": "section",
+              "classes": "flex h-5 w-5 shrink-0 items-center justify-center rounded-md border",
+              "rect": {
+                "x": 41,
+                "y": 617,
+                "w": 20,
+                "h": 20
+              },
+              "styles": {
+                "background": "#218653",
+                "borderRadius": "14px",
+                "border": "1px solid #218653"
+              },
+              "children": [
+                {
+                  "id": "n46",
+                  "name": "Check",
+                  "component": "Check",
+                  "componentPath": [
+                    "RenderErrorBoundary",
+                    "MemberMaterialsPrepConcept",
+                    "MemberShell",
+                    "Check"
+                  ],
+                  "sourceFile": "src/pages/MemberConcepts.tsx:1533",
+                  "tag": "svg",
+                  "kind": "component",
+                  "rect": {
+                    "x": 45,
+                    "y": 620,
+                    "w": 13,
+                    "h": 13
+                  },
+                  "styles": {}
+                }
+              ]
+            },
+            {
+              "id": "n48",
+              "name": "Bolalar qaychisi va qog‘oz yelimi",
+              "component": "MemberShell",
+              "componentPath": [
+                "DataRoutes2",
+                "RenderErrorBoundary",
+                "MemberMaterialsPrepConcept",
+                "MemberShell"
+              ],
+              "sourceFile": "src/pages/MemberConcepts.tsx:1420",
+              "tag": "span",
+              "kind": "text",
+              "text": "Bolalar qaychisi va qog‘oz yelimi",
+              "classes": "text-caption text-text-secondary line-through",
+              "rect": {
+                "x": 71,
+                "y": 618,
+                "w": 201,
+                "h": 17
+              },
+              "styles": {
+                "fontFamily": "Inter",
+                "fontSize": "13px",
+                "fontWeight": "500",
+                "lineHeight": "17px",
+                "color": "#132f61c2"
+              }
+            },
+            {
+              "id": "n50",
+              "name": "span",
+              "component": "MemberShell",
+              "componentPath": [
+                "DataRoutes2",
+                "RenderErrorBoundary",
+                "MemberMaterialsPrepConcept",
+                "MemberShell"
+              ],
+              "sourceFile": "src/pages/MemberConcepts.tsx:1420",
+              "tag": "span",
+              "kind": "section",
+              "classes": "flex h-5 w-5 shrink-0 items-center justify-center rounded-md border",
+              "rect": {
+                "x": 41,
+                "y": 659,
+                "w": 20,
+                "h": 20
+              },
+              "styles": {
+                "background": "#218653",
+                "borderRadius": "14px",
+                "border": "1px solid #218653"
+              },
+              "children": [
+                {
+                  "id": "n49",
+                  "name": "Check",
+                  "component": "Check",
+                  "componentPath": [
+                    "RenderErrorBoundary",
+                    "MemberMaterialsPrepConcept",
+                    "MemberShell",
+                    "Check"
+                  ],
+                  "sourceFile": "src/pages/MemberConcepts.tsx:1533",
+                  "tag": "svg",
+                  "kind": "component",
+                  "rect": {
+                    "x": 45,
+                    "y": 662,
+                    "w": 13,
+                    "h": 13
+                  },
+                  "styles": {}
+                }
+              ]
+            },
+            {
+              "id": "n51",
+              "name": "Qalin ip yoki jun ip",
+              "component": "MemberShell",
+              "componentPath": [
+                "DataRoutes2",
+                "RenderErrorBoundary",
+                "MemberMaterialsPrepConcept",
+                "MemberShell"
+              ],
+              "sourceFile": "src/pages/MemberConcepts.tsx:1420",
+              "tag": "span",
+              "kind": "text",
+              "text": "Qalin ip yoki jun ip",
+              "classes": "text-caption text-text-secondary line-through",
+              "rect": {
+                "x": 71,
+                "y": 660,
+                "w": 113,
+                "h": 17
+              },
+              "styles": {
+                "fontFamily": "Inter",
+                "fontSize": "13px",
+                "fontWeight": "500",
+                "lineHeight": "17px",
+                "color": "#132f61c2"
+              }
+            },
+            {
+              "id": "n52",
+              "name": "span",
+              "component": "MemberShell",
+              "componentPath": [
+                "DataRoutes2",
+                "RenderErrorBoundary",
+                "MemberMaterialsPrepConcept",
+                "MemberShell"
+              ],
+              "sourceFile": "src/pages/MemberConcepts.tsx:1420",
+              "tag": "span",
+              "kind": "section",
+              "classes": "flex h-5 w-5 shrink-0 items-center justify-center rounded-md border",
+              "rect": {
+                "x": 41,
+                "y": 701,
+                "w": 20,
+                "h": 20
+              },
+              "styles": {
+                "background": "#ffffff",
+                "borderRadius": "14px"
+              }
+            },
+            {
+              "id": "n53",
+              "name": "Bo‘sh plastik idish (qushlar donxo‘ragi)",
+              "component": "MemberShell",
+              "componentPath": [
+                "DataRoutes2",
+                "RenderErrorBoundary",
+                "MemberMaterialsPrepConcept",
+                "MemberShell"
+              ],
+              "sourceFile": "src/pages/MemberConcepts.tsx:1420",
+              "tag": "span",
+              "kind": "text",
+              "text": "Bo‘sh plastik idish (qushlar donxo‘ragi)",
+              "classes": "text-caption font-medium text-text",
+              "rect": {
+                "x": 71,
+                "y": 702,
+                "w": 239,
+                "h": 17
+              },
+              "styles": {
+                "fontFamily": "Inter",
+                "fontSize": "13px",
+                "fontWeight": "500",
+                "lineHeight": "17px",
+                "color": "#132f61"
+              }
+            }
+          ]
+        },
+        {
+          "id": "n70",
+          "name": "section",
+          "component": "MemberShell",
+          "componentPath": [
+            "DataRoutes2",
+            "RenderErrorBoundary",
+            "MemberMaterialsPrepConcept",
+            "MemberShell"
+          ],
+          "sourceFile": "src/pages/MemberConcepts.tsx:1420",
+          "tag": "section",
+          "kind": "section",
+          "classes": "kk-card mt-2.5 p-3.5",
+          "rect": {
+            "x": 16,
+            "y": 754,
+            "w": 358,
+            "h": 265
+          },
+          "styles": {
+            "background": "#ffffff57",
+            "borderRadius": "24px",
+            "padding": "14px",
+            "border": "1px solid #ffffffd9"
+          },
+          "children": [
+            {
+              "id": "n55",
+              "name": "ShoppingBag",
+              "component": "ShoppingBag",
+              "componentPath": [
+                "RenderErrorBoundary",
+                "MemberMaterialsPrepConcept",
+                "MemberShell",
+                "ShoppingBag"
+              ],
+              "sourceFile": "src/pages/MemberConcepts.tsx:1551",
+              "tag": "svg",
+              "kind": "component",
+              "rect": {
+                "x": 31,
+                "y": 770,
+                "w": 14,
+                "h": 14
+              },
+              "styles": {}
+            },
+            {
+              "id": "n56",
+              "name": "Do‘kondan olib qo‘yish (4)",
+              "component": "MemberShell",
+              "componentPath": [
+                "DataRoutes2",
+                "RenderErrorBoundary",
+                "MemberMaterialsPrepConcept",
+                "MemberShell"
+              ],
+              "sourceFile": "src/pages/MemberConcepts.tsx:1420",
+              "tag": "p",
+              "kind": "text",
+              "text": "Do‘kondan olib qo‘yish (4)",
+              "classes": "kk-label text-warning",
+              "rect": {
+                "x": 51,
+                "y": 769,
+                "w": 186,
+                "h": 17
+              },
+              "styles": {
+                "fontFamily": "Inter",
+                "fontSize": "11px",
+                "fontWeight": "700",
+                "lineHeight": "17px",
+                "color": "#d97706"
+              }
+            },
+            {
+              "id": "n57",
+              "name": "2 / 4",
+              "component": "MemberShell",
+              "componentPath": [
+                "DataRoutes2",
+                "RenderErrorBoundary",
+                "MemberMaterialsPrepConcept",
+                "MemberShell"
+              ],
+              "sourceFile": "src/pages/MemberConcepts.tsx:1420",
+              "tag": "span",
+              "kind": "text",
+              "text": "2 / 4",
+              "classes": "text-micro font-semibold text-text-secondary",
+              "rect": {
+                "x": 335,
+                "y": 770,
+                "w": 24,
+                "h": 14
+              },
+              "styles": {
+                "fontFamily": "Inter",
+                "fontSize": "11px",
+                "fontWeight": "600",
+                "lineHeight": "14px",
+                "color": "#132f61c2"
+              }
+            },
+            {
+              "id": "n59",
+              "name": "span",
+              "component": "MemberShell",
+              "componentPath": [
+                "DataRoutes2",
+                "RenderErrorBoundary",
+                "MemberMaterialsPrepConcept",
+                "MemberShell"
+              ],
+              "sourceFile": "src/pages/MemberConcepts.tsx:1420",
+              "tag": "span",
+              "kind": "section",
+              "classes": "flex h-5 w-5 shrink-0 items-center justify-center rounded-md border",
+              "rect": {
+                "x": 41,
+                "y": 801,
+                "w": 20,
+                "h": 20
+              },
+              "styles": {
+                "background": "#218653",
+                "borderRadius": "14px",
+                "border": "1px solid #218653"
+              },
+              "children": [
+                {
+                  "id": "n58",
+                  "name": "Check",
+                  "component": "Check",
+                  "componentPath": [
+                    "RenderErrorBoundary",
+                    "MemberMaterialsPrepConcept",
+                    "MemberShell",
+                    "Check"
+                  ],
+                  "sourceFile": "src/pages/MemberConcepts.tsx:1573",
+                  "tag": "svg",
+                  "kind": "component",
+                  "rect": {
+                    "x": 45,
+                    "y": 805,
+                    "w": 13,
+                    "h": 13
+                  },
+                  "styles": {}
+                }
+              ]
+            },
+            {
+              "id": "n60",
+              "name": "Rangli patlar to‘plami (1 paket)",
+              "component": "MemberShell",
+              "componentPath": [
+                "DataRoutes2",
+                "RenderErrorBoundary",
+                "MemberMaterialsPrepConcept",
+                "MemberShell"
+              ],
+              "sourceFile": "src/pages/MemberConcepts.tsx:1420",
+              "tag": "span",
+              "kind": "text",
+              "text": "Rangli patlar to‘plami (1 paket)",
+              "classes": "text-caption text-text-secondary line-through",
+              "rect": {
+                "x": 71,
+                "y": 803,
+                "w": 186,
+                "h": 17
+              },
+              "styles": {
+                "fontFamily": "Inter",
+                "fontSize": "13px",
+                "fontWeight": "500",
+                "lineHeight": "17px",
+                "color": "#132f61c2"
+              }
+            },
+            {
+              "id": "n62",
+              "name": "span",
+              "component": "MemberShell",
+              "componentPath": [
+                "DataRoutes2",
+                "RenderErrorBoundary",
+                "MemberMaterialsPrepConcept",
+                "MemberShell"
+              ],
+              "sourceFile": "src/pages/MemberConcepts.tsx:1420",
+              "tag": "span",
+              "kind": "section",
+              "classes": "flex h-5 w-5 shrink-0 items-center justify-center rounded-md border",
+              "rect": {
+                "x": 41,
+                "y": 843,
+                "w": 20,
+                "h": 20
+              },
+              "styles": {
+                "background": "#218653",
+                "borderRadius": "14px",
+                "border": "1px solid #218653"
+              },
+              "children": [
+                {
+                  "id": "n61",
+                  "name": "Check",
+                  "component": "Check",
+                  "componentPath": [
+                    "RenderErrorBoundary",
+                    "MemberMaterialsPrepConcept",
+                    "MemberShell",
+                    "Check"
+                  ],
+                  "sourceFile": "src/pages/MemberConcepts.tsx:1573",
+                  "tag": "svg",
+                  "kind": "component",
+                  "rect": {
+                    "x": 45,
+                    "y": 847,
+                    "w": 13,
+                    "h": 13
+                  },
+                  "styles": {}
+                }
+              ]
+            },
+            {
+              "id": "n63",
+              "name": "Yumshoq plastilin (6–12 rang)",
+              "component": "MemberShell",
+              "componentPath": [
+                "DataRoutes2",
+                "RenderErrorBoundary",
+                "MemberMaterialsPrepConcept",
+                "MemberShell"
+              ],
+              "sourceFile": "src/pages/MemberConcepts.tsx:1420",
+              "tag": "span",
+              "kind": "text",
+              "text": "Yumshoq plastilin (6–12 rang)",
+              "classes": "text-caption text-text-secondary line-through",
+              "rect": {
+                "x": 71,
+                "y": 845,
+                "w": 183,
+                "h": 17
+              },
+              "styles": {
+                "fontFamily": "Inter",
+                "fontSize": "13px",
+                "fontWeight": "500",
+                "lineHeight": "17px",
+                "color": "#132f61c2"
+              }
+            },
+            {
+              "id": "n64",
+              "name": "span",
+              "component": "MemberShell",
+              "componentPath": [
+                "DataRoutes2",
+                "RenderErrorBoundary",
+                "MemberMaterialsPrepConcept",
+                "MemberShell"
+              ],
+              "sourceFile": "src/pages/MemberConcepts.tsx:1420",
+              "tag": "span",
+              "kind": "section",
+              "classes": "flex h-5 w-5 shrink-0 items-center justify-center rounded-md border",
+              "rect": {
+                "x": 41,
+                "y": 885,
+                "w": 20,
+                "h": 20
+              },
+              "styles": {
+                "background": "#ffffff",
+                "borderRadius": "14px"
+              }
+            },
+            {
+              "id": "n65",
+              "name": "Guash bo‘yoq va cho‘tka",
+              "component": "MemberShell",
+              "componentPath": [
+                "DataRoutes2",
+                "RenderErrorBoundary",
+                "MemberMaterialsPrepConcept",
+                "MemberShell"
+              ],
+              "sourceFile": "src/pages/MemberConcepts.tsx:1420",
+              "tag": "span",
+              "kind": "text",
+              "text": "Guash bo‘yoq va cho‘tka",
+              "classes": "text-caption font-medium text-text",
+              "rect": {
+                "x": 71,
+                "y": 887,
+                "w": 152,
+                "h": 17
+              },
+              "styles": {
+                "fontFamily": "Inter",
+                "fontSize": "13px",
+                "fontWeight": "500",
+                "lineHeight": "17px",
+                "color": "#132f61"
+              }
+            },
+            {
+              "id": "n66",
+              "name": "span",
+              "component": "MemberShell",
+              "componentPath": [
+                "DataRoutes2",
+                "RenderErrorBoundary",
+                "MemberMaterialsPrepConcept",
+                "MemberShell"
+              ],
+              "sourceFile": "src/pages/MemberConcepts.tsx:1420",
+              "tag": "span",
+              "kind": "section",
+              "classes": "flex h-5 w-5 shrink-0 items-center justify-center rounded-md border",
+              "rect": {
+                "x": 41,
+                "y": 927,
+                "w": 20,
+                "h": 20
+              },
+              "styles": {
+                "background": "#ffffff",
+                "borderRadius": "14px"
+              }
+            },
+            {
+              "id": "n67",
+              "name": "Yog‘och muzqaymoq cho‘plari (20 dona)",
+              "component": "MemberShell",
+              "componentPath": [
+                "DataRoutes2",
+                "RenderErrorBoundary",
+                "MemberMaterialsPrepConcept",
+                "MemberShell"
+              ],
+              "sourceFile": "src/pages/MemberConcepts.tsx:1420",
+              "tag": "span",
+              "kind": "text",
+              "text": "Yog‘och muzqaymoq cho‘plari (20 dona)",
+              "classes": "text-caption font-medium text-text",
+              "rect": {
+                "x": 71,
+                "y": 929,
+                "w": 251,
+                "h": 17
+              },
+              "styles": {
+                "fontFamily": "Inter",
+                "fontSize": "13px",
+                "fontWeight": "500",
+                "lineHeight": "17px",
+                "color": "#132f61"
+              }
+            },
+            {
+              "id": "n69",
+              "name": "Button · Qolgan 4 ta buyumni Telegramga yuborish",
+              "component": "MemberShell",
+              "componentPath": [
+                "DataRoutes2",
+                "RenderErrorBoundary",
+                "MemberMaterialsPrepConcept",
+                "MemberShell"
+              ],
+              "sourceFile": "src/pages/MemberConcepts.tsx:1420",
+              "tag": "button",
+              "kind": "button",
+              "text": "Qolgan 4 ta buyumni Telegramga yuborish",
+              "classes": "kk-pressable kk-glass-button mt-3 flex w-full items-center justify-center gap-2",
+              "rect": {
+                "x": 31,
+                "y": 967,
+                "w": 328,
+                "h": 37
+              },
+              "styles": {
+                "fontFamily": "Inter",
+                "fontSize": "13px",
+                "fontWeight": "600",
+                "lineHeight": "17px",
+                "color": "#1d4f97",
+                "borderRadius": "14px",
+                "padding": "10px 0px",
+                "gap": "8px"
+              },
+              "children": [
+                {
+                  "id": "n68",
+                  "name": "Send",
+                  "component": "Send",
+                  "componentPath": [
+                    "RenderErrorBoundary",
+                    "MemberMaterialsPrepConcept",
+                    "MemberShell",
+                    "Send"
+                  ],
+                  "sourceFile": "src/pages/MemberConcepts.tsx:1591",
+                  "tag": "svg",
+                  "kind": "component",
+                  "rect": {
+                    "x": 51,
+                    "y": 979,
+                    "w": 14,
+                    "h": 14
+                  },
+                  "styles": {}
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "n90",
+          "name": "TabBar",
+          "component": "TabBar",
+          "componentPath": [
+            "RenderErrorBoundary",
+            "MemberMaterialsPrepConcept",
+            "MemberShell",
+            "TabBar"
+          ],
+          "sourceFile": "src/pages/MemberConcepts.tsx:218",
+          "tag": "nav",
+          "kind": "component",
+          "classes": "fixed inset-x-3 z-10 mx-auto max-w-lg",
+          "rect": {
+            "x": 12,
+            "y": 1047,
+            "w": 366,
+            "h": 68
+          },
+          "styles": {},
+          "children": [
+            {
+              "id": "n71",
+              "name": "div",
+              "component": "TabBar",
+              "componentPath": [
+                "RenderErrorBoundary",
+                "MemberMaterialsPrepConcept",
+                "MemberShell",
+                "TabBar"
+              ],
+              "sourceFile": "src/pages/MemberConcepts.tsx:218",
+              "tag": "div",
+              "kind": "section",
+              "classes": "kk-glass-bar absolute inset-0 rounded-[var(--radius-xl)]",
+              "rect": {
+                "x": 12,
+                "y": 1047,
+                "w": 366,
+                "h": 68
+              },
+              "styles": {
+                "background": "#ffffff42",
+                "borderRadius": "24px"
+              }
+            },
+            {
+              "id": "n72",
+              "name": "Art",
+              "component": "Art",
+              "componentPath": [
+                "MemberShell",
+                "TabBar",
+                "Comet",
+                "Art"
+              ],
+              "sourceFile": "src/shared/ui/glass-art/index.tsx:103",
+              "tag": "svg",
+              "kind": "component",
+              "rect": {
+                "x": 8,
+                "y": 1051,
+                "w": 36,
+                "h": 36
+              },
+              "styles": {}
+            },
+            {
+              "id": "n73",
+              "name": "Art",
+              "component": "Art",
+              "componentPath": [
+                "MemberShell",
+                "TabBar",
+                "RingedPlanet",
+                "Art"
+              ],
+              "sourceFile": "src/shared/ui/glass-art/index.tsx:31",
+              "tag": "svg",
+              "kind": "component",
+              "rect": {
+                "x": 122,
+                "y": 1045,
+                "w": 32,
+                "h": 32
+              },
+              "styles": {}
+            },
+            {
+              "id": "n74",
+              "name": "Art",
+              "component": "Art",
+              "componentPath": [
+                "MemberShell",
+                "TabBar",
+                "Sparkle",
+                "Art"
+              ],
+              "sourceFile": "src/shared/ui/glass-art/index.tsx:173",
+              "tag": "svg",
+              "kind": "component",
+              "rect": {
+                "x": 144,
+                "y": 1095,
+                "w": 8,
+                "h": 8
+              },
+              "styles": {}
+            },
+            {
+              "id": "n75",
+              "name": "Art",
+              "component": "Art",
+              "componentPath": [
+                "MemberShell",
+                "TabBar",
+                "CrescentMoon",
+                "Art"
+              ],
+              "sourceFile": "src/shared/ui/glass-art/index.tsx:75",
+              "tag": "svg",
+              "kind": "component",
+              "rect": {
+                "x": 239,
+                "y": 1083,
+                "w": 28,
+                "h": 28
+              },
+              "styles": {}
+            },
+            {
+              "id": "n76",
+              "name": "Art",
+              "component": "Art",
+              "componentPath": [
+                "MemberShell",
+                "TabBar",
+                "Sparkle",
+                "Art"
+              ],
+              "sourceFile": "src/shared/ui/glass-art/index.tsx:173",
+              "tag": "svg",
+              "kind": "component",
+              "rect": {
+                "x": 265,
+                "y": 1059,
+                "w": 8,
+                "h": 8
+              },
+              "styles": {}
+            },
+            {
+              "id": "n77",
+              "name": "Art",
+              "component": "Art",
+              "componentPath": [
+                "MemberShell",
+                "TabBar",
+                "DawnSun",
+                "Art"
+              ],
+              "sourceFile": "src/shared/ui/glass-art/index.tsx:138",
+              "tag": "svg",
+              "kind": "component",
+              "rect": {
+                "x": 342,
+                "y": 1043,
+                "w": 40,
+                "h": 40
+              },
+              "styles": {}
+            },
+            {
+              "id": "n80",
+              "name": "button",
+              "component": "TabBar",
+              "componentPath": [
+                "RenderErrorBoundary",
+                "MemberMaterialsPrepConcept",
+                "MemberShell",
+                "TabBar"
+              ],
+              "sourceFile": "src/pages/MemberConcepts.tsx:218",
+              "tag": "button",
+              "kind": "button",
+              "classes": "kk-pressable relative flex min-w-0 flex-1 flex-col items-center justify-center",
+              "rect": {
+                "x": 18,
+                "y": 1047,
+                "w": 89,
+                "h": 68
+              },
+              "styles": {
+                "fontFamily": "Inter",
+                "fontSize": "16px",
+                "fontWeight": "400",
+                "lineHeight": "24px",
+                "color": "#132f61",
+                "gap": "4px"
+              },
+              "children": [
+                {
+                  "id": "n78",
+                  "name": "DiscoveryTabIcon",
+                  "component": "DiscoveryTabIcon",
+                  "componentPath": [
+                    "MemberMaterialsPrepConcept",
+                    "MemberShell",
+                    "TabBar",
+                    "DiscoveryTabIcon"
+                  ],
+                  "sourceFile": "src/pages/MemberConcepts.tsx:189",
+                  "tag": "svg",
+                  "kind": "component",
+                  "rect": {
+                    "x": 49,
+                    "y": 1061,
+                    "w": 26,
+                    "h": 26
+                  },
+                  "styles": {}
+                },
+                {
+                  "id": "n79",
+                  "name": "Kashfiyot",
+                  "component": "TabBar",
+                  "componentPath": [
+                    "RenderErrorBoundary",
+                    "MemberMaterialsPrepConcept",
+                    "MemberShell",
+                    "TabBar"
+                  ],
+                  "sourceFile": "src/pages/MemberConcepts.tsx:218",
+                  "tag": "span",
+                  "kind": "text",
+                  "text": "Kashfiyot",
+                  "classes": "text-micro leading-none transition-colors duration-200 font-medium text-text-secondary",
+                  "rect": {
+                    "x": 37,
+                    "y": 1091,
+                    "w": 50,
+                    "h": 11
+                  },
+                  "styles": {
+                    "fontFamily": "Inter",
+                    "fontSize": "11px",
+                    "fontWeight": "500",
+                    "lineHeight": "11px",
+                    "color": "#132f61c2"
+                  }
+                }
+              ]
+            },
+            {
+              "id": "n83",
+              "name": "button",
+              "component": "TabBar",
+              "componentPath": [
+                "RenderErrorBoundary",
+                "MemberMaterialsPrepConcept",
+                "MemberShell",
+                "TabBar"
+              ],
+              "sourceFile": "src/pages/MemberConcepts.tsx:218",
+              "tag": "button",
+              "kind": "button",
+              "classes": "kk-pressable relative flex min-w-0 flex-1 flex-col items-center justify-center",
+              "rect": {
+                "x": 107,
+                "y": 1047,
+                "w": 89,
+                "h": 68
+              },
+              "styles": {
+                "fontFamily": "Inter",
+                "fontSize": "16px",
+                "fontWeight": "400",
+                "lineHeight": "24px",
+                "color": "#132f61",
+                "gap": "4px"
+              },
+              "children": [
+                {
+                  "id": "n81",
+                  "name": "ActivitiesTabIcon",
+                  "component": "ActivitiesTabIcon",
+                  "componentPath": [
+                    "MemberMaterialsPrepConcept",
+                    "MemberShell",
+                    "TabBar",
+                    "ActivitiesTabIcon"
+                  ],
+                  "sourceFile": "src/pages/MemberConcepts.tsx:194",
+                  "tag": "svg",
+                  "kind": "component",
+                  "rect": {
+                    "x": 138,
+                    "y": 1061,
+                    "w": 26,
+                    "h": 26
+                  },
+                  "styles": {}
+                },
+                {
+                  "id": "n82",
+                  "name": "Mashg‘ulotlar",
+                  "component": "TabBar",
+                  "componentPath": [
+                    "RenderErrorBoundary",
+                    "MemberMaterialsPrepConcept",
+                    "MemberShell",
+                    "TabBar"
+                  ],
+                  "sourceFile": "src/pages/MemberConcepts.tsx:218",
+                  "tag": "span",
+                  "kind": "text",
+                  "text": "Mashg‘ulotlar",
+                  "classes": "text-micro leading-none transition-colors duration-200 font-semibold text-accent-dark",
+                  "rect": {
+                    "x": 114,
+                    "y": 1091,
+                    "w": 74,
+                    "h": 11
+                  },
+                  "styles": {
+                    "fontFamily": "Inter",
+                    "fontSize": "11px",
+                    "fontWeight": "600",
+                    "lineHeight": "11px",
+                    "color": "#1d4f97"
+                  }
+                }
+              ]
+            },
+            {
+              "id": "n86",
+              "name": "button",
+              "component": "TabBar",
+              "componentPath": [
+                "RenderErrorBoundary",
+                "MemberMaterialsPrepConcept",
+                "MemberShell",
+                "TabBar"
+              ],
+              "sourceFile": "src/pages/MemberConcepts.tsx:218",
+              "tag": "button",
+              "kind": "button",
+              "classes": "kk-pressable relative flex min-w-0 flex-1 flex-col items-center justify-center",
+              "rect": {
+                "x": 195,
+                "y": 1047,
+                "w": 89,
+                "h": 68
+              },
+              "styles": {
+                "fontFamily": "Inter",
+                "fontSize": "16px",
+                "fontWeight": "400",
+                "lineHeight": "24px",
+                "color": "#132f61",
+                "gap": "4px"
+              },
+              "children": [
+                {
+                  "id": "n84",
+                  "name": "TeamTabIcon",
+                  "component": "TeamTabIcon",
+                  "componentPath": [
+                    "MemberMaterialsPrepConcept",
+                    "MemberShell",
+                    "TabBar",
+                    "TeamTabIcon"
+                  ],
+                  "sourceFile": "src/pages/MemberConcepts.tsx:199",
+                  "tag": "svg",
+                  "kind": "component",
+                  "rect": {
+                    "x": 226,
+                    "y": 1061,
+                    "w": 26,
+                    "h": 26
+                  },
+                  "styles": {}
+                },
+                {
+                  "id": "n85",
+                  "name": "Guruh",
+                  "component": "TabBar",
+                  "componentPath": [
+                    "RenderErrorBoundary",
+                    "MemberMaterialsPrepConcept",
+                    "MemberShell",
+                    "TabBar"
+                  ],
+                  "sourceFile": "src/pages/MemberConcepts.tsx:218",
+                  "tag": "span",
+                  "kind": "text",
+                  "text": "Guruh",
+                  "classes": "text-micro leading-none transition-colors duration-200 font-medium text-text-secondary",
+                  "rect": {
+                    "x": 223,
+                    "y": 1091,
+                    "w": 33,
+                    "h": 11
+                  },
+                  "styles": {
+                    "fontFamily": "Inter",
+                    "fontSize": "11px",
+                    "fontWeight": "500",
+                    "lineHeight": "11px",
+                    "color": "#132f61c2"
+                  }
+                }
+              ]
+            },
+            {
+              "id": "n89",
+              "name": "button",
+              "component": "TabBar",
+              "componentPath": [
+                "RenderErrorBoundary",
+                "MemberMaterialsPrepConcept",
+                "MemberShell",
+                "TabBar"
+              ],
+              "sourceFile": "src/pages/MemberConcepts.tsx:218",
+              "tag": "button",
+              "kind": "button",
+              "classes": "kk-pressable relative flex min-w-0 flex-1 flex-col items-center justify-center",
+              "rect": {
+                "x": 284,
+                "y": 1047,
+                "w": 89,
+                "h": 68
+              },
+              "styles": {
+                "fontFamily": "Inter",
+                "fontSize": "16px",
+                "fontWeight": "400",
+                "lineHeight": "24px",
+                "color": "#132f61",
+                "gap": "4px"
+              },
+              "children": [
+                {
+                  "id": "n87",
+                  "name": "ProfileTabIcon",
+                  "component": "ProfileTabIcon",
+                  "componentPath": [
+                    "MemberMaterialsPrepConcept",
+                    "MemberShell",
+                    "TabBar",
+                    "ProfileTabIcon"
+                  ],
+                  "sourceFile": "src/pages/MemberConcepts.tsx:204",
+                  "tag": "svg",
+                  "kind": "component",
+                  "rect": {
+                    "x": 315,
+                    "y": 1061,
+                    "w": 26,
+                    "h": 26
+                  },
+                  "styles": {}
+                },
+                {
+                  "id": "n88",
+                  "name": "Profil",
+                  "component": "TabBar",
+                  "componentPath": [
+                    "RenderErrorBoundary",
+                    "MemberMaterialsPrepConcept",
+                    "MemberShell",
+                    "TabBar"
+                  ],
+                  "sourceFile": "src/pages/MemberConcepts.tsx:218",
+                  "tag": "span",
+                  "kind": "text",
+                  "text": "Profil",
+                  "classes": "text-micro leading-none transition-colors duration-200 font-medium text-text-secondary",
+                  "rect": {
+                    "x": 314,
+                    "y": 1091,
+                    "w": 28,
+                    "h": 11
+                  },
+                  "styles": {
+                    "fontFamily": "Inter",
+                    "fontSize": "11px",
+                    "fontWeight": "500",
+                    "lineHeight": "11px",
+                    "color": "#132f61c2"
+                  }
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

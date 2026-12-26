@@ -218,4 +218,13 @@ BEGIN
   -- Ensure mock user id = 1 has a fresh activity record today or yesterday if needed,
   -- and keep role = 'USER' initially for member screen captures.
   UPDATE users SET role = 'USER' WHERE id = 1;
+
+  -- Ensure the open rating round has a certificate configured (mandatory in prod since 2026-12-15)
+  -- so Admin's Challenge board renders the certificate banner & per-member progress bars.
+  UPDATE rating_rounds
+     SET certificate_name        = 'Dekabr kashfiyotchisi',
+         threshold               = COALESCE(NULLIF(threshold, 0), 32),
+         certificate_description = COALESCE(NULLIF(TRIM(certificate_description), ''), 'Farzandi bilan har kuni yangi kashfiyot qilgani uchun')
+   WHERE ended_at IS NULL
+     AND COALESCE(TRIM(certificate_name), '') = '';
 END $$;

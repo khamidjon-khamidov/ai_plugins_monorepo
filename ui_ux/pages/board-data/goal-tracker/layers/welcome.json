@@ -1,0 +1,538 @@
+{
+  "version": 1,
+  "screenId": "welcome",
+  "width": 390,
+  "height": 844,
+  "capturedAt": "2026-12-26 12:48",
+  "nodeCount": 23,
+  "nodes": [
+    {
+      "id": "n1",
+      "name": "ModalBarrier",
+      "component": "ModalBarrier",
+      "componentPath": [
+        "ModalBarrier"
+      ],
+      "tag": "ModalBarrier",
+      "kind": "component",
+      "rect": {
+        "x": 0,
+        "y": 0,
+        "w": 390,
+        "h": 844
+      },
+      "styles": {}
+    },
+    {
+      "id": "n23",
+      "name": "WelcomePage",
+      "component": "WelcomePage",
+      "componentPath": [
+        "WelcomePage"
+      ],
+      "sourceFile": "lib/simple/home_shell.dart",
+      "tag": "WelcomePage",
+      "kind": "component",
+      "rect": {
+        "x": 0,
+        "y": 0,
+        "w": 390,
+        "h": 844
+      },
+      "styles": {},
+      "children": [
+        {
+          "id": "n2",
+          "name": "LineIcon",
+          "component": "LineIcon",
+          "componentPath": [
+            "WelcomePage",
+            "LineIcon"
+          ],
+          "sourceFile": "lib/simple/widgets.dart",
+          "tag": "LineIcon",
+          "kind": "component",
+          "rect": {
+            "x": 44,
+            "y": 92,
+            "w": 40,
+            "h": 40
+          },
+          "styles": {}
+        },
+        {
+          "id": "n3",
+          "name": "Goal Tree",
+          "component": "Text",
+          "componentPath": [
+            "WelcomePage",
+            "Text"
+          ],
+          "sourceFile": "lib/simple/home_shell.dart",
+          "tag": "Text",
+          "kind": "text",
+          "text": "Goal Tree",
+          "rect": {
+            "x": 28,
+            "y": 176,
+            "w": 159,
+            "h": 49
+          },
+          "styles": {
+            "fontSize": "34px",
+            "fontWeight": "600",
+            "color": "#1d1d1f",
+            "fontFamily": "Inter"
+          }
+        },
+        {
+          "id": "n4",
+          "name": "1",
+          "component": "Text",
+          "componentPath": [
+            "WelcomePage",
+            "Text"
+          ],
+          "sourceFile": "lib/simple/home_shell.dart",
+          "tag": "Text",
+          "kind": "text",
+          "text": "1",
+          "rect": {
+            "x": 42,
+            "y": 260,
+            "w": 7,
+            "h": 23
+          },
+          "styles": {
+            "fontSize": "16px",
+            "fontWeight": "600",
+            "color": "#1d1d1f",
+            "fontFamily": "Inter"
+          }
+        },
+        {
+          "id": "n5",
+          "name": "Write your To Dos",
+          "component": "Text",
+          "componentPath": [
+            "WelcomePage",
+            "Text"
+          ],
+          "sourceFile": "lib/simple/home_shell.dart",
+          "tag": "Text",
+          "kind": "text",
+          "text": "Write your To Dos",
+          "rect": {
+            "x": 78,
+            "y": 253,
+            "w": 150,
+            "h": 24
+          },
+          "styles": {
+            "fontSize": "17px",
+            "fontWeight": "600",
+            "color": "#1d1d1f",
+            "fontFamily": "Inter"
+          }
+        },
+        {
+          "id": "n6",
+          "name": "One simple list. Tick them off.",
+          "component": "Text",
+          "componentPath": [
+            "WelcomePage",
+            "Text"
+          ],
+          "sourceFile": "lib/simple/home_shell.dart",
+          "tag": "Text",
+          "kind": "text",
+          "text": "One simple list. Tick them off.",
+          "rect": {
+            "x": 78,
+            "y": 280,
+            "w": 217,
+            "h": 21
+          },
+          "styles": {
+            "fontSize": "15px",
+            "color": "#6e6e73",
+            "fontFamily": "Inter"
+          }
+        },
+        {
+          "id": "n7",
+          "name": "2",
+          "component": "Text",
+          "componentPath": [
+            "WelcomePage",
+            "Text"
+          ],
+          "sourceFile": "lib/simple/home_shell.dart",
+          "tag": "Text",
+          "kind": "text",
+          "text": "2",
+          "rect": {
+            "x": 41,
+            "y": 330,
+            "w": 10,
+            "h": 23
+          },
+          "styles": {
+            "fontSize": "16px",
+            "fontWeight": "600",
+            "color": "#1d1d1f",
+            "fontFamily": "Inter"
+          }
+        },
+        {
+          "id": "n8",
+          "name": "Set your goals",
+          "component": "Text",
+          "componentPath": [
+            "WelcomePage",
+            "Text"
+          ],
+          "sourceFile": "lib/simple/home_shell.dart",
+          "tag": "Text",
+          "kind": "text",
+          "text": "Set your goals",
+          "rect": {
+            "x": 78,
+            "y": 323,
+            "w": 121,
+            "h": 24
+          },
+          "styles": {
+            "fontSize": "17px",
+            "fontWeight": "600",
+            "color": "#1d1d1f",
+            "fontFamily": "Inter"
+          }
+        },
+        {
+          "id": "n9",
+          "name": "Big goals hold smaller goals, To Dos and hab",
+          "component": "Text",
+          "componentPath": [
+            "WelcomePage",
+            "Text"
+          ],
+          "sourceFile": "lib/simple/home_shell.dart",
+          "tag": "Text",
+          "kind": "text",
+          "text": "Big goals hold smaller goals, To Dos and habits.",
+          "rect": {
+            "x": 78,
+            "y": 350,
+            "w": 284,
+            "h": 42
+          },
+          "styles": {
+            "fontSize": "15px",
+            "color": "#6e6e73",
+            "fontFamily": "Inter"
+          }
+        },
+        {
+          "id": "n10",
+          "name": "3",
+          "component": "Text",
+          "componentPath": [
+            "WelcomePage",
+            "Text"
+          ],
+          "sourceFile": "lib/simple/home_shell.dart",
+          "tag": "Text",
+          "kind": "text",
+          "text": "3",
+          "rect": {
+            "x": 41,
+            "y": 421,
+            "w": 10,
+            "h": 23
+          },
+          "styles": {
+            "fontSize": "16px",
+            "fontWeight": "600",
+            "color": "#1d1d1f",
+            "fontFamily": "Inter"
+          }
+        },
+        {
+          "id": "n11",
+          "name": "Watch them grow",
+          "component": "Text",
+          "componentPath": [
+            "WelcomePage",
+            "Text"
+          ],
+          "sourceFile": "lib/simple/home_shell.dart",
+          "tag": "Text",
+          "kind": "text",
+          "text": "Watch them grow",
+          "rect": {
+            "x": 78,
+            "y": 414,
+            "w": 148,
+            "h": 24
+          },
+          "styles": {
+            "fontSize": "17px",
+            "fontWeight": "600",
+            "color": "#1d1d1f",
+            "fontFamily": "Inter"
+          }
+        },
+        {
+          "id": "n12",
+          "name": "Every tick moves its goal forward.",
+          "component": "Text",
+          "componentPath": [
+            "WelcomePage",
+            "Text"
+          ],
+          "sourceFile": "lib/simple/home_shell.dart",
+          "tag": "Text",
+          "kind": "text",
+          "text": "Every tick moves its goal forward.",
+          "rect": {
+            "x": 78,
+            "y": 441,
+            "w": 248,
+            "h": 21
+          },
+          "styles": {
+            "fontSize": "15px",
+            "color": "#6e6e73",
+            "fontFamily": "Inter"
+          }
+        },
+        {
+          "id": "n15",
+          "name": "GoalIconTile",
+          "component": "GoalIconTile",
+          "componentPath": [
+            "WelcomePage",
+            "GoalIconTile"
+          ],
+          "sourceFile": "lib/simple/goal_icons.dart",
+          "tag": "GoalIconTile",
+          "kind": "component",
+          "rect": {
+            "x": 42,
+            "y": 510,
+            "w": 40,
+            "h": 40
+          },
+          "styles": {},
+          "children": [
+            {
+              "id": "n14",
+              "name": "GoalIconView",
+              "component": "GoalIconView",
+              "componentPath": [
+                "WelcomePage",
+                "GoalIconTile",
+                "GoalIconView"
+              ],
+              "sourceFile": "lib/simple/goal_icons.dart",
+              "tag": "GoalIconView",
+              "kind": "component",
+              "rect": {
+                "x": 52,
+                "y": 520,
+                "w": 20,
+                "h": 20
+              },
+              "styles": {},
+              "children": [
+                {
+                  "id": "n13",
+                  "name": "SvgPicture",
+                  "component": "SvgPicture",
+                  "componentPath": [
+                    "WelcomePage",
+                    "GoalIconTile",
+                    "GoalIconView",
+                    "SvgPicture"
+                  ],
+                  "sourceFile": "lib/simple/goal_icons.dart",
+                  "tag": "SvgPicture",
+                  "kind": "image",
+                  "rect": {
+                    "x": 52,
+                    "y": 520,
+                    "w": 20,
+                    "h": 20
+                  },
+                  "styles": {}
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "n16",
+          "name": "See an example",
+          "component": "Text",
+          "componentPath": [
+            "WelcomePage",
+            "Text"
+          ],
+          "sourceFile": "lib/simple/home_shell.dart",
+          "tag": "Text",
+          "kind": "text",
+          "text": "See an example",
+          "rect": {
+            "x": 94,
+            "y": 498,
+            "w": 125,
+            "h": 23
+          },
+          "styles": {
+            "fontSize": "16px",
+            "fontWeight": "600",
+            "color": "#1e47a8",
+            "fontFamily": "Inter"
+          }
+        },
+        {
+          "id": "n17",
+          "name": "Run a half marathon · Steps inside: 11",
+          "component": "Text",
+          "componentPath": [
+            "WelcomePage",
+            "Text"
+          ],
+          "sourceFile": "lib/simple/home_shell.dart",
+          "tag": "Text",
+          "kind": "text",
+          "text": "Run a half marathon · Steps inside: 11",
+          "rect": {
+            "x": 94,
+            "y": 523,
+            "w": 236,
+            "h": 38
+          },
+          "styles": {
+            "fontSize": "13px",
+            "color": "#6e6e73",
+            "fontFamily": "Inter"
+          }
+        },
+        {
+          "id": "n18",
+          "name": "LineIcon",
+          "component": "LineIcon",
+          "componentPath": [
+            "WelcomePage",
+            "LineIcon"
+          ],
+          "sourceFile": "lib/simple/widgets.dart",
+          "tag": "LineIcon",
+          "kind": "component",
+          "rect": {
+            "x": 330,
+            "y": 521,
+            "w": 18,
+            "h": 18
+          },
+          "styles": {}
+        },
+        {
+          "id": "n20",
+          "name": "BigButton",
+          "component": "BigButton",
+          "componentPath": [
+            "WelcomePage",
+            "BigButton"
+          ],
+          "sourceFile": "lib/simple/widgets.dart",
+          "tag": "BigButton",
+          "kind": "button",
+          "rect": {
+            "x": 28,
+            "y": 692,
+            "w": 334,
+            "h": 56
+          },
+          "styles": {},
+          "children": [
+            {
+              "id": "n19",
+              "name": "Start",
+              "component": "Text",
+              "componentPath": [
+                "WelcomePage",
+                "BigButton",
+                "Text"
+              ],
+              "sourceFile": "lib/simple/widgets.dart",
+              "tag": "Text",
+              "kind": "text",
+              "text": "Start",
+              "rect": {
+                "x": 174,
+                "y": 708,
+                "w": 41,
+                "h": 24
+              },
+              "styles": {
+                "fontSize": "17px",
+                "fontWeight": "600",
+                "color": "#ffffff",
+                "fontFamily": "Inter"
+              }
+            }
+          ]
+        },
+        {
+          "id": "n22",
+          "name": "TextButton",
+          "component": "TextButton",
+          "componentPath": [
+            "WelcomePage",
+            "TextButton"
+          ],
+          "sourceFile": "lib/simple/home_shell.dart",
+          "tag": "TextButton",
+          "kind": "button",
+          "rect": {
+            "x": 126,
+            "y": 756,
+            "w": 137,
+            "h": 48
+          },
+          "styles": {},
+          "children": [
+            {
+              "id": "n21",
+              "name": "I have a backup",
+              "component": "Text",
+              "componentPath": [
+                "WelcomePage",
+                "TextButton",
+                "Text"
+              ],
+              "sourceFile": "lib/simple/home_shell.dart",
+              "tag": "Text",
+              "kind": "text",
+              "text": "I have a backup",
+              "rect": {
+                "x": 138,
+                "y": 770,
+                "w": 114,
+                "h": 21
+              },
+              "styles": {
+                "fontSize": "15px",
+                "fontWeight": "600",
+                "fontFamily": "Inter"
+              }
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

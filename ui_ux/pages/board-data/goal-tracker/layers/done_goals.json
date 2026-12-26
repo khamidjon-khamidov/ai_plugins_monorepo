@@ -1,0 +1,251 @@
+{
+  "version": 1,
+  "screenId": "done_goals",
+  "width": 390,
+  "height": 844,
+  "capturedAt": "2026-12-26 12:48",
+  "nodeCount": 11,
+  "nodes": [
+    {
+      "id": "n1",
+      "name": "ModalBarrier",
+      "component": "ModalBarrier",
+      "componentPath": [
+        "ModalBarrier"
+      ],
+      "tag": "ModalBarrier",
+      "kind": "component",
+      "rect": {
+        "x": 0,
+        "y": 0,
+        "w": 390,
+        "h": 844
+      },
+      "styles": {}
+    },
+    {
+      "id": "n11",
+      "name": "DoneGoalsPage",
+      "component": "DoneGoalsPage",
+      "componentPath": [
+        "DoneGoalsPage"
+      ],
+      "sourceFile": "lib/simple/done_goals_page.dart",
+      "tag": "DoneGoalsPage",
+      "kind": "component",
+      "rect": {
+        "x": 0,
+        "y": 0,
+        "w": 390,
+        "h": 844
+      },
+      "styles": {},
+      "children": [
+        {
+          "id": "n3",
+          "name": "RoundIconButton",
+          "component": "RoundIconButton",
+          "componentPath": [
+            "DoneGoalsPage",
+            "RoundIconButton"
+          ],
+          "sourceFile": "lib/simple/done_goals_page.dart",
+          "tag": "RoundIconButton",
+          "kind": "button",
+          "rect": {
+            "x": 12,
+            "y": 36,
+            "w": 44,
+            "h": 44
+          },
+          "styles": {},
+          "children": [
+            {
+              "id": "n2",
+              "name": "LineIcon",
+              "component": "LineIcon",
+              "componentPath": [
+                "DoneGoalsPage",
+                "RoundIconButton",
+                "LineIcon"
+              ],
+              "sourceFile": "lib/simple/widgets.dart",
+              "tag": "LineIcon",
+              "kind": "component",
+              "rect": {
+                "x": 23,
+                "y": 47,
+                "w": 22,
+                "h": 22
+              },
+              "styles": {}
+            }
+          ]
+        },
+        {
+          "id": "n4",
+          "name": "Done goals",
+          "component": "Text",
+          "componentPath": [
+            "DoneGoalsPage",
+            "Text"
+          ],
+          "sourceFile": "lib/simple/done_goals_page.dart",
+          "tag": "Text",
+          "kind": "text",
+          "text": "Done goals",
+          "rect": {
+            "x": 24,
+            "y": 92,
+            "w": 179,
+            "h": 49
+          },
+          "styles": {
+            "fontSize": "34px",
+            "fontWeight": "600",
+            "color": "#1d1d1f",
+            "fontFamily": "Inter"
+          }
+        },
+        {
+          "id": "n5",
+          "name": "Goals you finished. Bring one back if you wa",
+          "component": "Text",
+          "componentPath": [
+            "DoneGoalsPage",
+            "Text"
+          ],
+          "sourceFile": "lib/simple/done_goals_page.dart",
+          "tag": "Text",
+          "kind": "text",
+          "text": "Goals you finished. Bring one back if you want to keep going.",
+          "rect": {
+            "x": 24,
+            "y": 145,
+            "w": 354,
+            "h": 42
+          },
+          "styles": {
+            "fontSize": "15px",
+            "color": "#6e6e73",
+            "fontFamily": "Inter"
+          }
+        },
+        {
+          "id": "n6",
+          "name": "LineIcon",
+          "component": "LineIcon",
+          "componentPath": [
+            "DoneGoalsPage",
+            "LineIcon"
+          ],
+          "sourceFile": "lib/simple/widgets.dart",
+          "tag": "LineIcon",
+          "kind": "component",
+          "rect": {
+            "x": 39,
+            "y": 238,
+            "w": 14,
+            "h": 14
+          },
+          "styles": {}
+        },
+        {
+          "id": "n7",
+          "name": "Read 12 books",
+          "component": "Text",
+          "componentPath": [
+            "DoneGoalsPage",
+            "Text"
+          ],
+          "sourceFile": "lib/simple/done_goals_page.dart",
+          "tag": "Text",
+          "kind": "text",
+          "text": "Read 12 books",
+          "rect": {
+            "x": 72,
+            "y": 223,
+            "w": 114,
+            "h": 23
+          },
+          "styles": {
+            "fontSize": "16px",
+            "fontWeight": "600",
+            "color": "#1d1d1f",
+            "fontFamily": "Inter"
+          }
+        },
+        {
+          "id": "n8",
+          "name": "done Today",
+          "component": "Text",
+          "componentPath": [
+            "DoneGoalsPage",
+            "Text"
+          ],
+          "sourceFile": "lib/simple/done_goals_page.dart",
+          "tag": "Text",
+          "kind": "text",
+          "text": "done Today",
+          "rect": {
+            "x": 72,
+            "y": 248,
+            "w": 75,
+            "h": 19
+          },
+          "styles": {
+            "fontSize": "13px",
+            "color": "#6e6e73",
+            "fontFamily": "Inter"
+          }
+        },
+        {
+          "id": "n10",
+          "name": "TextButton",
+          "component": "TextButton",
+          "componentPath": [
+            "DoneGoalsPage",
+            "TextButton"
+          ],
+          "sourceFile": "lib/simple/done_goals_page.dart",
+          "tag": "TextButton",
+          "kind": "button",
+          "rect": {
+            "x": 266,
+            "y": 221,
+            "w": 96,
+            "h": 48
+          },
+          "styles": {},
+          "children": [
+            {
+              "id": "n9",
+              "name": "Bring back",
+              "component": "Text",
+              "componentPath": [
+                "DoneGoalsPage",
+                "TextButton",
+                "Text"
+              ],
+              "sourceFile": "lib/simple/done_goals_page.dart",
+              "tag": "Text",
+              "kind": "text",
+              "text": "Bring back",
+              "rect": {
+                "x": 277,
+                "y": 235,
+                "w": 73,
+                "h": 20
+              },
+              "styles": {
+                "fontSize": "14px",
+                "fontWeight": "600",
+                "fontFamily": "Inter"
+              }
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

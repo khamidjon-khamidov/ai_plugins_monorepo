@@ -1,0 +1,684 @@
+{
+  "version": 1,
+  "screenId": "language",
+  "width": 390,
+  "height": 844,
+  "capturedAt": "2026-12-26 12:48",
+  "nodeCount": 29,
+  "nodes": [
+    {
+      "id": "n1",
+      "name": "ModalBarrier",
+      "component": "ModalBarrier",
+      "componentPath": [
+        "ModalBarrier"
+      ],
+      "tag": "ModalBarrier",
+      "kind": "component",
+      "rect": {
+        "x": 0,
+        "y": 0,
+        "w": 390,
+        "h": 844
+      },
+      "styles": {}
+    },
+    {
+      "id": "n29",
+      "name": "LanguagePage",
+      "component": "LanguagePage",
+      "componentPath": [
+        "LanguagePage"
+      ],
+      "sourceFile": "lib/simple/language_page.dart",
+      "tag": "LanguagePage",
+      "kind": "component",
+      "rect": {
+        "x": 0,
+        "y": 0,
+        "w": 390,
+        "h": 844
+      },
+      "styles": {},
+      "children": [
+        {
+          "id": "n3",
+          "name": "RoundIconButton",
+          "component": "RoundIconButton",
+          "componentPath": [
+            "LanguagePage",
+            "RoundIconButton"
+          ],
+          "sourceFile": "lib/simple/language_page.dart",
+          "tag": "RoundIconButton",
+          "kind": "button",
+          "rect": {
+            "x": 12,
+            "y": 36,
+            "w": 44,
+            "h": 44
+          },
+          "styles": {},
+          "children": [
+            {
+              "id": "n2",
+              "name": "LineIcon",
+              "component": "LineIcon",
+              "componentPath": [
+                "LanguagePage",
+                "RoundIconButton",
+                "LineIcon"
+              ],
+              "sourceFile": "lib/simple/widgets.dart",
+              "tag": "LineIcon",
+              "kind": "component",
+              "rect": {
+                "x": 23,
+                "y": 47,
+                "w": 22,
+                "h": 22
+              },
+              "styles": {}
+            }
+          ]
+        },
+        {
+          "id": "n4",
+          "name": "Language",
+          "component": "Text",
+          "componentPath": [
+            "LanguagePage",
+            "Text"
+          ],
+          "sourceFile": "lib/simple/language_page.dart",
+          "tag": "Text",
+          "kind": "text",
+          "text": "Language",
+          "rect": {
+            "x": 24,
+            "y": 92,
+            "w": 159,
+            "h": 49
+          },
+          "styles": {
+            "fontSize": "34px",
+            "fontWeight": "600",
+            "color": "#1d1d1f",
+            "fontFamily": "Inter"
+          }
+        },
+        {
+          "id": "n5",
+          "name": "The app changes right away.",
+          "component": "Text",
+          "componentPath": [
+            "LanguagePage",
+            "Text"
+          ],
+          "sourceFile": "lib/simple/language_page.dart",
+          "tag": "Text",
+          "kind": "text",
+          "text": "The app changes right away.",
+          "rect": {
+            "x": 24,
+            "y": 145,
+            "w": 212,
+            "h": 21
+          },
+          "styles": {
+            "fontSize": "15px",
+            "color": "#6e6e73",
+            "fontFamily": "Inter"
+          }
+        },
+        {
+          "id": "n6",
+          "name": "English",
+          "component": "Text",
+          "componentPath": [
+            "LanguagePage",
+            "Text"
+          ],
+          "sourceFile": "lib/simple/language_page.dart",
+          "tag": "Text",
+          "kind": "text",
+          "text": "English",
+          "rect": {
+            "x": 32,
+            "y": 203,
+            "w": 56,
+            "h": 23
+          },
+          "styles": {
+            "fontSize": "16px",
+            "color": "#1d1d1f",
+            "fontFamily": "Inter"
+          }
+        },
+        {
+          "id": "n7",
+          "name": "LineIcon",
+          "component": "LineIcon",
+          "componentPath": [
+            "LanguagePage",
+            "LineIcon"
+          ],
+          "sourceFile": "lib/simple/widgets.dart",
+          "tag": "LineIcon",
+          "kind": "component",
+          "rect": {
+            "x": 338,
+            "y": 204,
+            "w": 20,
+            "h": 20
+          },
+          "styles": {}
+        },
+        {
+          "id": "n8",
+          "name": "Español",
+          "component": "Text",
+          "componentPath": [
+            "LanguagePage",
+            "Text"
+          ],
+          "sourceFile": "lib/simple/language_page.dart",
+          "tag": "Text",
+          "kind": "text",
+          "text": "Español",
+          "rect": {
+            "x": 32,
+            "y": 251,
+            "w": 62,
+            "h": 23
+          },
+          "styles": {
+            "fontSize": "16px",
+            "color": "#1d1d1f",
+            "fontFamily": "Inter"
+          }
+        },
+        {
+          "id": "n9",
+          "name": "Spanish",
+          "component": "Text",
+          "componentPath": [
+            "LanguagePage",
+            "Text"
+          ],
+          "sourceFile": "lib/simple/language_page.dart",
+          "tag": "Text",
+          "kind": "text",
+          "text": "Spanish",
+          "rect": {
+            "x": 32,
+            "y": 274,
+            "w": 51,
+            "h": 19
+          },
+          "styles": {
+            "fontSize": "13px",
+            "color": "#6e6e73",
+            "fontFamily": "Inter"
+          }
+        },
+        {
+          "id": "n10",
+          "name": "Português (Brasil)",
+          "component": "Text",
+          "componentPath": [
+            "LanguagePage",
+            "Text"
+          ],
+          "sourceFile": "lib/simple/language_page.dart",
+          "tag": "Text",
+          "kind": "text",
+          "text": "Português (Brasil)",
+          "rect": {
+            "x": 32,
+            "y": 310,
+            "w": 140,
+            "h": 23
+          },
+          "styles": {
+            "fontSize": "16px",
+            "color": "#1d1d1f",
+            "fontFamily": "Inter"
+          }
+        },
+        {
+          "id": "n11",
+          "name": "Portuguese (Brazil)",
+          "component": "Text",
+          "componentPath": [
+            "LanguagePage",
+            "Text"
+          ],
+          "sourceFile": "lib/simple/language_page.dart",
+          "tag": "Text",
+          "kind": "text",
+          "text": "Portuguese (Brazil)",
+          "rect": {
+            "x": 32,
+            "y": 333,
+            "w": 123,
+            "h": 19
+          },
+          "styles": {
+            "fontSize": "13px",
+            "color": "#6e6e73",
+            "fontFamily": "Inter"
+          }
+        },
+        {
+          "id": "n12",
+          "name": "Deutsch",
+          "component": "Text",
+          "componentPath": [
+            "LanguagePage",
+            "Text"
+          ],
+          "sourceFile": "lib/simple/language_page.dart",
+          "tag": "Text",
+          "kind": "text",
+          "text": "Deutsch",
+          "rect": {
+            "x": 32,
+            "y": 369,
+            "w": 64,
+            "h": 23
+          },
+          "styles": {
+            "fontSize": "16px",
+            "color": "#1d1d1f",
+            "fontFamily": "Inter"
+          }
+        },
+        {
+          "id": "n13",
+          "name": "German",
+          "component": "Text",
+          "componentPath": [
+            "LanguagePage",
+            "Text"
+          ],
+          "sourceFile": "lib/simple/language_page.dart",
+          "tag": "Text",
+          "kind": "text",
+          "text": "German",
+          "rect": {
+            "x": 32,
+            "y": 392,
+            "w": 50,
+            "h": 19
+          },
+          "styles": {
+            "fontSize": "13px",
+            "color": "#6e6e73",
+            "fontFamily": "Inter"
+          }
+        },
+        {
+          "id": "n14",
+          "name": "Français",
+          "component": "Text",
+          "componentPath": [
+            "LanguagePage",
+            "Text"
+          ],
+          "sourceFile": "lib/simple/language_page.dart",
+          "tag": "Text",
+          "kind": "text",
+          "text": "Français",
+          "rect": {
+            "x": 32,
+            "y": 428,
+            "w": 66,
+            "h": 23
+          },
+          "styles": {
+            "fontSize": "16px",
+            "color": "#1d1d1f",
+            "fontFamily": "Inter"
+          }
+        },
+        {
+          "id": "n15",
+          "name": "French",
+          "component": "Text",
+          "componentPath": [
+            "LanguagePage",
+            "Text"
+          ],
+          "sourceFile": "lib/simple/language_page.dart",
+          "tag": "Text",
+          "kind": "text",
+          "text": "French",
+          "rect": {
+            "x": 32,
+            "y": 451,
+            "w": 44,
+            "h": 19
+          },
+          "styles": {
+            "fontSize": "13px",
+            "color": "#6e6e73",
+            "fontFamily": "Inter"
+          }
+        },
+        {
+          "id": "n16",
+          "name": "Italiano",
+          "component": "Text",
+          "componentPath": [
+            "LanguagePage",
+            "Text"
+          ],
+          "sourceFile": "lib/simple/language_page.dart",
+          "tag": "Text",
+          "kind": "text",
+          "text": "Italiano",
+          "rect": {
+            "x": 32,
+            "y": 487,
+            "w": 57,
+            "h": 23
+          },
+          "styles": {
+            "fontSize": "16px",
+            "color": "#1d1d1f",
+            "fontFamily": "Inter"
+          }
+        },
+        {
+          "id": "n17",
+          "name": "Italian",
+          "component": "Text",
+          "componentPath": [
+            "LanguagePage",
+            "Text"
+          ],
+          "sourceFile": "lib/simple/language_page.dart",
+          "tag": "Text",
+          "kind": "text",
+          "text": "Italian",
+          "rect": {
+            "x": 32,
+            "y": 510,
+            "w": 38,
+            "h": 19
+          },
+          "styles": {
+            "fontSize": "13px",
+            "color": "#6e6e73",
+            "fontFamily": "Inter"
+          }
+        },
+        {
+          "id": "n18",
+          "name": "Русский",
+          "component": "Text",
+          "componentPath": [
+            "LanguagePage",
+            "Text"
+          ],
+          "sourceFile": "lib/simple/language_page.dart",
+          "tag": "Text",
+          "kind": "text",
+          "text": "Русский",
+          "rect": {
+            "x": 32,
+            "y": 546,
+            "w": 67,
+            "h": 23
+          },
+          "styles": {
+            "fontSize": "16px",
+            "color": "#1d1d1f",
+            "fontFamily": "Inter"
+          }
+        },
+        {
+          "id": "n19",
+          "name": "Russian",
+          "component": "Text",
+          "componentPath": [
+            "LanguagePage",
+            "Text"
+          ],
+          "sourceFile": "lib/simple/language_page.dart",
+          "tag": "Text",
+          "kind": "text",
+          "text": "Russian",
+          "rect": {
+            "x": 32,
+            "y": 569,
+            "w": 50,
+            "h": 19
+          },
+          "styles": {
+            "fontSize": "13px",
+            "color": "#6e6e73",
+            "fontFamily": "Inter"
+          }
+        },
+        {
+          "id": "n20",
+          "name": "日本語",
+          "component": "Text",
+          "componentPath": [
+            "LanguagePage",
+            "Text"
+          ],
+          "sourceFile": "lib/simple/language_page.dart",
+          "tag": "Text",
+          "kind": "text",
+          "text": "日本語",
+          "rect": {
+            "x": 32,
+            "y": 605,
+            "w": 32,
+            "h": 23
+          },
+          "styles": {
+            "fontSize": "16px",
+            "color": "#1d1d1f",
+            "fontFamily": "Inter"
+          }
+        },
+        {
+          "id": "n21",
+          "name": "Japanese",
+          "component": "Text",
+          "componentPath": [
+            "LanguagePage",
+            "Text"
+          ],
+          "sourceFile": "lib/simple/language_page.dart",
+          "tag": "Text",
+          "kind": "text",
+          "text": "Japanese",
+          "rect": {
+            "x": 32,
+            "y": 628,
+            "w": 62,
+            "h": 19
+          },
+          "styles": {
+            "fontSize": "13px",
+            "color": "#6e6e73",
+            "fontFamily": "Inter"
+          }
+        },
+        {
+          "id": "n22",
+          "name": "한국어",
+          "component": "Text",
+          "componentPath": [
+            "LanguagePage",
+            "Text"
+          ],
+          "sourceFile": "lib/simple/language_page.dart",
+          "tag": "Text",
+          "kind": "text",
+          "text": "한국어",
+          "rect": {
+            "x": 32,
+            "y": 664,
+            "w": 32,
+            "h": 23
+          },
+          "styles": {
+            "fontSize": "16px",
+            "color": "#1d1d1f",
+            "fontFamily": "Inter"
+          }
+        },
+        {
+          "id": "n23",
+          "name": "Korean",
+          "component": "Text",
+          "componentPath": [
+            "LanguagePage",
+            "Text"
+          ],
+          "sourceFile": "lib/simple/language_page.dart",
+          "tag": "Text",
+          "kind": "text",
+          "text": "Korean",
+          "rect": {
+            "x": 32,
+            "y": 687,
+            "w": 45,
+            "h": 19
+          },
+          "styles": {
+            "fontSize": "13px",
+            "color": "#6e6e73",
+            "fontFamily": "Inter"
+          }
+        },
+        {
+          "id": "n24",
+          "name": "العربية",
+          "component": "Text",
+          "componentPath": [
+            "LanguagePage",
+            "Text"
+          ],
+          "sourceFile": "lib/simple/language_page.dart",
+          "tag": "Text",
+          "kind": "text",
+          "text": "العربية",
+          "rect": {
+            "x": 32,
+            "y": 723,
+            "w": 74,
+            "h": 23
+          },
+          "styles": {
+            "fontSize": "16px",
+            "color": "#1d1d1f",
+            "fontFamily": "Inter"
+          }
+        },
+        {
+          "id": "n25",
+          "name": "Arabic",
+          "component": "Text",
+          "componentPath": [
+            "LanguagePage",
+            "Text"
+          ],
+          "sourceFile": "lib/simple/language_page.dart",
+          "tag": "Text",
+          "kind": "text",
+          "text": "Arabic",
+          "rect": {
+            "x": 32,
+            "y": 746,
+            "w": 41,
+            "h": 19
+          },
+          "styles": {
+            "fontSize": "13px",
+            "color": "#6e6e73",
+            "fontFamily": "Inter"
+          }
+        },
+        {
+          "id": "n26",
+          "name": "हिन्दी",
+          "component": "Text",
+          "componentPath": [
+            "LanguagePage",
+            "Text"
+          ],
+          "sourceFile": "lib/simple/language_page.dart",
+          "tag": "Text",
+          "kind": "text",
+          "text": "हिन्दी",
+          "rect": {
+            "x": 32,
+            "y": 782,
+            "w": 65,
+            "h": 23
+          },
+          "styles": {
+            "fontSize": "16px",
+            "color": "#1d1d1f",
+            "fontFamily": "Inter"
+          }
+        },
+        {
+          "id": "n27",
+          "name": "Hindi",
+          "component": "Text",
+          "componentPath": [
+            "LanguagePage",
+            "Text"
+          ],
+          "sourceFile": "lib/simple/language_page.dart",
+          "tag": "Text",
+          "kind": "text",
+          "text": "Hindi",
+          "rect": {
+            "x": 32,
+            "y": 805,
+            "w": 33,
+            "h": 19
+          },
+          "styles": {
+            "fontSize": "13px",
+            "color": "#6e6e73",
+            "fontFamily": "Inter"
+          }
+        },
+        {
+          "id": "n28",
+          "name": "Bahasa Indonesia",
+          "component": "Text",
+          "componentPath": [
+            "LanguagePage",
+            "Text"
+          ],
+          "sourceFile": "lib/simple/language_page.dart",
+          "tag": "Text",
+          "kind": "text",
+          "text": "Bahasa Indonesia",
+          "rect": {
+            "x": 32,
+            "y": 841,
+            "w": 137,
+            "h": 23
+          },
+          "styles": {
+            "fontSize": "16px",
+            "color": "#1d1d1f",
+            "fontFamily": "Inter"
+          }
+        }
+      ]
+    }
+  ]
+}

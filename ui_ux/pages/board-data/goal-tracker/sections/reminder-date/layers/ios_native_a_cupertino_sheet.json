@@ -1,0 +1,936 @@
+{
+  "version": 1,
+  "screenId": "ios_native_a_cupertino_sheet",
+  "width": 390,
+  "height": 844,
+  "capturedAt": "2026-12-26 15:39",
+  "nodeCount": 42,
+  "nodes": [
+    {
+      "id": "n1",
+      "name": "ModalBarrier",
+      "component": "ModalBarrier",
+      "componentPath": [
+        "ModalBarrier"
+      ],
+      "tag": "ModalBarrier",
+      "kind": "component",
+      "rect": {
+        "x": 0,
+        "y": 0,
+        "w": 390,
+        "h": 844
+      },
+      "styles": {}
+    },
+    {
+      "id": "n2",
+      "name": "SheetHandle",
+      "component": "SheetHandle",
+      "componentPath": [
+        "SheetHandle"
+      ],
+      "tag": "SheetHandle",
+      "kind": "component",
+      "rect": {
+        "x": 24,
+        "y": 448,
+        "w": 342,
+        "h": 25
+      },
+      "styles": {}
+    },
+    {
+      "id": "n3",
+      "name": "Cancel",
+      "component": "Text",
+      "componentPath": [
+        "Text"
+      ],
+      "tag": "Text",
+      "kind": "text",
+      "text": "Cancel",
+      "rect": {
+        "x": 24,
+        "y": 484,
+        "w": 51,
+        "h": 21
+      },
+      "styles": {
+        "fontSize": "15px",
+        "color": "#6e6e73",
+        "fontFamily": "Inter"
+      }
+    },
+    {
+      "id": "n4",
+      "name": "New To Do",
+      "component": "Text",
+      "componentPath": [
+        "Text"
+      ],
+      "tag": "Text",
+      "kind": "text",
+      "text": "New To Do",
+      "rect": {
+        "x": 75,
+        "y": 483,
+        "w": 241,
+        "h": 23
+      },
+      "styles": {
+        "fontSize": "16px",
+        "fontWeight": "600",
+        "color": "#1d1d1f",
+        "fontFamily": "Inter"
+      }
+    },
+    {
+      "id": "n5",
+      "name": "Call the dentist",
+      "component": "Text",
+      "componentPath": [
+        "Text"
+      ],
+      "tag": "Text",
+      "kind": "text",
+      "text": "Call the dentist",
+      "rect": {
+        "x": 24,
+        "y": 524,
+        "w": 342,
+        "h": 29
+      },
+      "styles": {
+        "fontSize": "20px",
+        "fontWeight": "600",
+        "color": "#1d1d1f",
+        "fontFamily": "Inter"
+      }
+    },
+    {
+      "id": "n6",
+      "name": "Add a note",
+      "component": "Text",
+      "componentPath": [
+        "Text"
+      ],
+      "tag": "Text",
+      "kind": "text",
+      "text": "Add a note",
+      "rect": {
+        "x": 24,
+        "y": 581,
+        "w": 342,
+        "h": 21
+      },
+      "styles": {
+        "fontSize": "15px",
+        "color": "#6e6e73",
+        "fontFamily": "Inter"
+      }
+    },
+    {
+      "id": "n7",
+      "name": "LineIcon",
+      "component": "LineIcon",
+      "componentPath": [
+        "LineIcon"
+      ],
+      "sourceFile": "lib/simple/widgets.dart",
+      "tag": "LineIcon",
+      "kind": "component",
+      "rect": {
+        "x": 24,
+        "y": 640,
+        "w": 19,
+        "h": 19
+      },
+      "styles": {}
+    },
+    {
+      "id": "n8",
+      "name": "Make it a habit",
+      "component": "Text",
+      "componentPath": [
+        "Text"
+      ],
+      "tag": "Text",
+      "kind": "text",
+      "text": "Make it a habit",
+      "rect": {
+        "x": 55,
+        "y": 639,
+        "w": 110,
+        "h": 22
+      },
+      "styles": {
+        "fontSize": "16px",
+        "color": "#1d1d1f",
+        "fontFamily": "Inter"
+      }
+    },
+    {
+      "id": "n9",
+      "name": "Off",
+      "component": "Text",
+      "componentPath": [
+        "Text"
+      ],
+      "tag": "Text",
+      "kind": "text",
+      "text": "Off",
+      "rect": {
+        "x": 343,
+        "y": 639,
+        "w": 23,
+        "h": 21
+      },
+      "styles": {
+        "fontSize": "15px",
+        "color": "#6e6e73",
+        "fontFamily": "Inter"
+      }
+    },
+    {
+      "id": "n10",
+      "name": "LineIcon",
+      "component": "LineIcon",
+      "componentPath": [
+        "LineIcon"
+      ],
+      "sourceFile": "lib/simple/widgets.dart",
+      "tag": "LineIcon",
+      "kind": "component",
+      "rect": {
+        "x": 24,
+        "y": 691,
+        "w": 19,
+        "h": 19
+      },
+      "styles": {}
+    },
+    {
+      "id": "n11",
+      "name": "Reminder",
+      "component": "Text",
+      "componentPath": [
+        "Text"
+      ],
+      "tag": "Text",
+      "kind": "text",
+      "text": "Reminder",
+      "rect": {
+        "x": 55,
+        "y": 690,
+        "w": 72,
+        "h": 22
+      },
+      "styles": {
+        "fontSize": "16px",
+        "color": "#1d1d1f",
+        "fontFamily": "Inter"
+      }
+    },
+    {
+      "id": "n12",
+      "name": "Mon 28 Dec, 09:00",
+      "component": "Text",
+      "componentPath": [
+        "Text"
+      ],
+      "tag": "Text",
+      "kind": "text",
+      "text": "Mon 28 Dec, 09:00",
+      "rect": {
+        "x": 222,
+        "y": 690,
+        "w": 144,
+        "h": 21
+      },
+      "styles": {
+        "fontSize": "15px",
+        "fontWeight": "600",
+        "color": "#1e47a8",
+        "fontFamily": "Inter"
+      }
+    },
+    {
+      "id": "n14",
+      "name": "BigButton",
+      "component": "BigButton",
+      "componentPath": [
+        "BigButton"
+      ],
+      "sourceFile": "lib/simple/widgets.dart",
+      "tag": "BigButton",
+      "kind": "button",
+      "rect": {
+        "x": 24,
+        "y": 764,
+        "w": 342,
+        "h": 56
+      },
+      "styles": {},
+      "children": [
+        {
+          "id": "n13",
+          "name": "Add To Do",
+          "component": "Text",
+          "componentPath": [
+            "BigButton",
+            "Text"
+          ],
+          "sourceFile": "lib/simple/widgets.dart",
+          "tag": "Text",
+          "kind": "text",
+          "text": "Add To Do",
+          "rect": {
+            "x": 151,
+            "y": 780,
+            "w": 87,
+            "h": 24
+          },
+          "styles": {
+            "fontSize": "17px",
+            "fontWeight": "600",
+            "color": "#ffffff",
+            "fontFamily": "Inter"
+          }
+        }
+      ]
+    },
+    {
+      "id": "n15",
+      "name": "IDEA A · IOS · NATIVE DATE & TIME WHEEL (REC",
+      "component": "Text",
+      "componentPath": [
+        "Text"
+      ],
+      "tag": "Text",
+      "kind": "text",
+      "text": "IDEA A · IOS · NATIVE DATE & TIME WHEEL (RECOMMENDED)",
+      "rect": {
+        "x": 32,
+        "y": 50,
+        "w": 326,
+        "h": 32
+      },
+      "styles": {
+        "fontSize": "11px",
+        "fontWeight": "700",
+        "color": "#9db6ff",
+        "fontFamily": "Inter"
+      }
+    },
+    {
+      "id": "n16",
+      "name": "Single iOS CupertinoDatePicker wheel picks d",
+      "component": "Text",
+      "componentPath": [
+        "Text"
+      ],
+      "tag": "Text",
+      "kind": "text",
+      "text": "Single iOS CupertinoDatePicker wheel picks date + time together in 1 view.",
+      "rect": {
+        "x": 32,
+        "y": 84,
+        "w": 326,
+        "h": 32
+      },
+      "styles": {
+        "fontSize": "13px",
+        "color": "#ffffff",
+        "fontFamily": "Inter"
+      }
+    },
+    {
+      "id": "n17",
+      "name": "SheetHandle",
+      "component": "SheetHandle",
+      "componentPath": [
+        "SheetHandle"
+      ],
+      "tag": "SheetHandle",
+      "kind": "component",
+      "rect": {
+        "x": 20,
+        "y": 484,
+        "w": 350,
+        "h": 25
+      },
+      "styles": {}
+    },
+    {
+      "id": "n18",
+      "name": "Cancel",
+      "component": "Text",
+      "componentPath": [
+        "Text"
+      ],
+      "tag": "Text",
+      "kind": "text",
+      "text": "Cancel",
+      "rect": {
+        "x": 20,
+        "y": 516,
+        "w": 54,
+        "h": 23
+      },
+      "styles": {
+        "fontSize": "16px",
+        "color": "#6e6e73",
+        "fontFamily": "Inter"
+      }
+    },
+    {
+      "id": "n19",
+      "name": "Reminder",
+      "component": "Text",
+      "componentPath": [
+        "Text"
+      ],
+      "tag": "Text",
+      "kind": "text",
+      "text": "Reminder",
+      "rect": {
+        "x": 74,
+        "y": 515,
+        "w": 254,
+        "h": 24
+      },
+      "styles": {
+        "fontSize": "17px",
+        "fontWeight": "600",
+        "color": "#1d1d1f",
+        "fontFamily": "Inter"
+      }
+    },
+    {
+      "id": "n20",
+      "name": "Done",
+      "component": "Text",
+      "componentPath": [
+        "Text"
+      ],
+      "tag": "Text",
+      "kind": "text",
+      "text": "Done",
+      "rect": {
+        "x": 328,
+        "y": 516,
+        "w": 42,
+        "h": 23
+      },
+      "styles": {
+        "fontSize": "16px",
+        "fontWeight": "600",
+        "color": "#1e47a8",
+        "fontFamily": "Inter"
+      }
+    },
+    {
+      "id": "n22",
+      "name": "PickChip",
+      "component": "PickChip",
+      "componentPath": [
+        "PickChip"
+      ],
+      "sourceFile": "lib/simple/widgets.dart",
+      "tag": "PickChip",
+      "kind": "component",
+      "rect": {
+        "x": 20,
+        "y": 553,
+        "w": 66,
+        "h": 32
+      },
+      "styles": {},
+      "children": [
+        {
+          "id": "n21",
+          "name": "Today",
+          "component": "Text",
+          "componentPath": [
+            "PickChip",
+            "Text"
+          ],
+          "sourceFile": "lib/simple/widgets.dart",
+          "tag": "Text",
+          "kind": "text",
+          "text": "Today",
+          "rect": {
+            "x": 32,
+            "y": 559,
+            "w": 42,
+            "h": 20
+          },
+          "styles": {
+            "fontSize": "14px",
+            "fontWeight": "500",
+            "color": "#1d1d1f",
+            "fontFamily": "Inter"
+          }
+        }
+      ]
+    },
+    {
+      "id": "n24",
+      "name": "PickChip",
+      "component": "PickChip",
+      "componentPath": [
+        "PickChip"
+      ],
+      "sourceFile": "lib/simple/widgets.dart",
+      "tag": "PickChip",
+      "kind": "component",
+      "rect": {
+        "x": 94,
+        "y": 553,
+        "w": 94,
+        "h": 32
+      },
+      "styles": {},
+      "children": [
+        {
+          "id": "n23",
+          "name": "Tomorrow",
+          "component": "Text",
+          "componentPath": [
+            "PickChip",
+            "Text"
+          ],
+          "sourceFile": "lib/simple/widgets.dart",
+          "tag": "Text",
+          "kind": "text",
+          "text": "Tomorrow",
+          "rect": {
+            "x": 106,
+            "y": 559,
+            "w": 70,
+            "h": 20
+          },
+          "styles": {
+            "fontSize": "14px",
+            "fontWeight": "500",
+            "color": "#1d1d1f",
+            "fontFamily": "Inter"
+          }
+        }
+      ]
+    },
+    {
+      "id": "n26",
+      "name": "PickChip",
+      "component": "PickChip",
+      "componentPath": [
+        "PickChip"
+      ],
+      "sourceFile": "lib/simple/widgets.dart",
+      "tag": "PickChip",
+      "kind": "component",
+      "rect": {
+        "x": 196,
+        "y": 553,
+        "w": 93,
+        "h": 32
+      },
+      "styles": {},
+      "children": [
+        {
+          "id": "n25",
+          "name": "Every day",
+          "component": "Text",
+          "componentPath": [
+            "PickChip",
+            "Text"
+          ],
+          "sourceFile": "lib/simple/widgets.dart",
+          "tag": "Text",
+          "kind": "text",
+          "text": "Every day",
+          "rect": {
+            "x": 208,
+            "y": 559,
+            "w": 69,
+            "h": 20
+          },
+          "styles": {
+            "fontSize": "14px",
+            "fontWeight": "500",
+            "color": "#1d1d1f",
+            "fontFamily": "Inter"
+          }
+        }
+      ]
+    },
+    {
+      "id": "n27",
+      "name": "Sat Dec 26",
+      "component": "Text",
+      "componentPath": [
+        "Text"
+      ],
+      "tag": "Text",
+      "kind": "text",
+      "text": "Sat Dec 26",
+      "rect": {
+        "x": 44,
+        "y": 607,
+        "w": 218,
+        "h": 24
+      },
+      "styles": {
+        "fontSize": "17px",
+        "fontWeight": "400",
+        "color": "#1d1d1f",
+        "fontFamily": "Inter"
+      }
+    },
+    {
+      "id": "n28",
+      "name": "07",
+      "component": "Text",
+      "componentPath": [
+        "Text"
+      ],
+      "tag": "Text",
+      "kind": "text",
+      "text": "07",
+      "rect": {
+        "x": 262,
+        "y": 607,
+        "w": 44,
+        "h": 24
+      },
+      "styles": {
+        "fontSize": "17px",
+        "fontWeight": "400",
+        "color": "#1d1d1f",
+        "fontFamily": "Inter"
+      }
+    },
+    {
+      "id": "n29",
+      "name": "45",
+      "component": "Text",
+      "componentPath": [
+        "Text"
+      ],
+      "tag": "Text",
+      "kind": "text",
+      "text": "45",
+      "rect": {
+        "x": 306,
+        "y": 607,
+        "w": 44,
+        "h": 24
+      },
+      "styles": {
+        "fontSize": "17px",
+        "fontWeight": "400",
+        "color": "#1d1d1f",
+        "fontFamily": "Inter"
+      }
+    },
+    {
+      "id": "n30",
+      "name": "Sun Dec 27",
+      "component": "Text",
+      "componentPath": [
+        "Text"
+      ],
+      "tag": "Text",
+      "kind": "text",
+      "text": "Sun Dec 27",
+      "rect": {
+        "x": 44,
+        "y": 643,
+        "w": 218,
+        "h": 24
+      },
+      "styles": {
+        "fontSize": "17px",
+        "fontWeight": "400",
+        "color": "#1d1d1f",
+        "fontFamily": "Inter"
+      }
+    },
+    {
+      "id": "n31",
+      "name": "08",
+      "component": "Text",
+      "componentPath": [
+        "Text"
+      ],
+      "tag": "Text",
+      "kind": "text",
+      "text": "08",
+      "rect": {
+        "x": 262,
+        "y": 643,
+        "w": 44,
+        "h": 24
+      },
+      "styles": {
+        "fontSize": "17px",
+        "fontWeight": "400",
+        "color": "#1d1d1f",
+        "fontFamily": "Inter"
+      }
+    },
+    {
+      "id": "n32",
+      "name": "55",
+      "component": "Text",
+      "componentPath": [
+        "Text"
+      ],
+      "tag": "Text",
+      "kind": "text",
+      "text": "55",
+      "rect": {
+        "x": 306,
+        "y": 643,
+        "w": 44,
+        "h": 24
+      },
+      "styles": {
+        "fontSize": "17px",
+        "fontWeight": "400",
+        "color": "#1d1d1f",
+        "fontFamily": "Inter"
+      }
+    },
+    {
+      "id": "n33",
+      "name": "Mon Dec 28",
+      "component": "Text",
+      "componentPath": [
+        "Text"
+      ],
+      "tag": "Text",
+      "kind": "text",
+      "text": "Mon Dec 28",
+      "rect": {
+        "x": 44,
+        "y": 678,
+        "w": 218,
+        "h": 27
+      },
+      "styles": {
+        "fontSize": "19px",
+        "fontWeight": "600",
+        "color": "#1d1d1f",
+        "fontFamily": "Inter"
+      }
+    },
+    {
+      "id": "n34",
+      "name": "09",
+      "component": "Text",
+      "componentPath": [
+        "Text"
+      ],
+      "tag": "Text",
+      "kind": "text",
+      "text": "09",
+      "rect": {
+        "x": 262,
+        "y": 677,
+        "w": 44,
+        "h": 29
+      },
+      "styles": {
+        "fontSize": "20px",
+        "fontWeight": "600",
+        "color": "#1d1d1f",
+        "fontFamily": "Inter"
+      }
+    },
+    {
+      "id": "n35",
+      "name": "00",
+      "component": "Text",
+      "componentPath": [
+        "Text"
+      ],
+      "tag": "Text",
+      "kind": "text",
+      "text": "00",
+      "rect": {
+        "x": 306,
+        "y": 677,
+        "w": 44,
+        "h": 29
+      },
+      "styles": {
+        "fontSize": "20px",
+        "fontWeight": "600",
+        "color": "#1d1d1f",
+        "fontFamily": "Inter"
+      }
+    },
+    {
+      "id": "n36",
+      "name": "Tue Dec 29",
+      "component": "Text",
+      "componentPath": [
+        "Text"
+      ],
+      "tag": "Text",
+      "kind": "text",
+      "text": "Tue Dec 29",
+      "rect": {
+        "x": 44,
+        "y": 715,
+        "w": 218,
+        "h": 24
+      },
+      "styles": {
+        "fontSize": "17px",
+        "fontWeight": "400",
+        "color": "#1d1d1f",
+        "fontFamily": "Inter"
+      }
+    },
+    {
+      "id": "n37",
+      "name": "10",
+      "component": "Text",
+      "componentPath": [
+        "Text"
+      ],
+      "tag": "Text",
+      "kind": "text",
+      "text": "10",
+      "rect": {
+        "x": 262,
+        "y": 715,
+        "w": 44,
+        "h": 24
+      },
+      "styles": {
+        "fontSize": "17px",
+        "fontWeight": "400",
+        "color": "#1d1d1f",
+        "fontFamily": "Inter"
+      }
+    },
+    {
+      "id": "n38",
+      "name": "05",
+      "component": "Text",
+      "componentPath": [
+        "Text"
+      ],
+      "tag": "Text",
+      "kind": "text",
+      "text": "05",
+      "rect": {
+        "x": 306,
+        "y": 715,
+        "w": 44,
+        "h": 24
+      },
+      "styles": {
+        "fontSize": "17px",
+        "fontWeight": "400",
+        "color": "#1d1d1f",
+        "fontFamily": "Inter"
+      }
+    },
+    {
+      "id": "n39",
+      "name": "Wed Dec 30",
+      "component": "Text",
+      "componentPath": [
+        "Text"
+      ],
+      "tag": "Text",
+      "kind": "text",
+      "text": "Wed Dec 30",
+      "rect": {
+        "x": 44,
+        "y": 751,
+        "w": 218,
+        "h": 24
+      },
+      "styles": {
+        "fontSize": "17px",
+        "fontWeight": "400",
+        "color": "#1d1d1f",
+        "fontFamily": "Inter"
+      }
+    },
+    {
+      "id": "n40",
+      "name": "11",
+      "component": "Text",
+      "componentPath": [
+        "Text"
+      ],
+      "tag": "Text",
+      "kind": "text",
+      "text": "11",
+      "rect": {
+        "x": 262,
+        "y": 751,
+        "w": 44,
+        "h": 24
+      },
+      "styles": {
+        "fontSize": "17px",
+        "fontWeight": "400",
+        "color": "#1d1d1f",
+        "fontFamily": "Inter"
+      }
+    },
+    {
+      "id": "n41",
+      "name": "15",
+      "component": "Text",
+      "componentPath": [
+        "Text"
+      ],
+      "tag": "Text",
+      "kind": "text",
+      "text": "15",
+      "rect": {
+        "x": 306,
+        "y": 751,
+        "w": 44,
+        "h": 24
+      },
+      "styles": {
+        "fontSize": "17px",
+        "fontWeight": "400",
+        "color": "#1d1d1f",
+        "fontFamily": "Inter"
+      }
+    },
+    {
+      "id": "n42",
+      "name": "Rings once on Mon 28 Dec at 09:00",
+      "component": "Text",
+      "componentPath": [
+        "Text"
+      ],
+      "tag": "Text",
+      "kind": "text",
+      "text": "Rings once on Mon 28 Dec at 09:00",
+      "rect": {
+        "x": 20,
+        "y": 795,
+        "w": 350,
+        "h": 19
+      },
+      "styles": {
+        "fontSize": "13px",
+        "color": "#6e6e73",
+        "fontFamily": "Inter"
+      }
+    }
+  ]
+}

@@ -1,0 +1,1490 @@
+{
+  "version": 1,
+  "screenId": "c-product-detail",
+  "width": 390,
+  "height": 1182,
+  "capturedAt": "2026-12-24 19:12",
+  "nodeCount": 58,
+  "nodes": [
+    {
+      "id": "n9",
+      "name": "MarketBackdrop",
+      "component": "MarketBackdrop",
+      "componentPath": [
+        "MarketBackdrop"
+      ],
+      "sourceFile": "src/app/providers/index.tsx:33",
+      "tag": "div",
+      "kind": "component",
+      "classes": "rd-backdrop",
+      "rect": {
+        "x": 0,
+        "y": 0,
+        "w": 390,
+        "h": 1182
+      },
+      "styles": {},
+      "children": [
+        {
+          "id": "n1",
+          "name": "BackdropPiece",
+          "component": "BackdropPiece",
+          "componentPath": [
+            "MarketBackdrop",
+            "BackdropPiece"
+          ],
+          "sourceFile": "src/shared/ui/market-backdrop/index.tsx:228",
+          "tag": "svg",
+          "kind": "component",
+          "rect": {
+            "x": 285,
+            "y": 83,
+            "w": 133,
+            "h": 133
+          },
+          "styles": {}
+        },
+        {
+          "id": "n2",
+          "name": "BackdropPiece",
+          "component": "BackdropPiece",
+          "componentPath": [
+            "MarketBackdrop",
+            "BackdropPiece"
+          ],
+          "sourceFile": "src/shared/ui/market-backdrop/index.tsx:228",
+          "tag": "svg",
+          "kind": "component",
+          "rect": {
+            "x": -35,
+            "y": 296,
+            "w": 125,
+            "h": 125
+          },
+          "styles": {}
+        },
+        {
+          "id": "n3",
+          "name": "BackdropPiece",
+          "component": "BackdropPiece",
+          "componentPath": [
+            "MarketBackdrop",
+            "BackdropPiece"
+          ],
+          "sourceFile": "src/shared/ui/market-backdrop/index.tsx:228",
+          "tag": "svg",
+          "kind": "component",
+          "rect": {
+            "x": 269,
+            "y": 437,
+            "w": 43,
+            "h": 43
+          },
+          "styles": {}
+        },
+        {
+          "id": "n4",
+          "name": "BackdropPiece",
+          "component": "BackdropPiece",
+          "componentPath": [
+            "MarketBackdrop",
+            "BackdropPiece"
+          ],
+          "sourceFile": "src/shared/ui/market-backdrop/index.tsx:228",
+          "tag": "svg",
+          "kind": "component",
+          "rect": {
+            "x": 133,
+            "y": 532,
+            "w": 59,
+            "h": 59
+          },
+          "styles": {}
+        },
+        {
+          "id": "n5",
+          "name": "BackdropPiece",
+          "component": "BackdropPiece",
+          "componentPath": [
+            "MarketBackdrop",
+            "BackdropPiece"
+          ],
+          "sourceFile": "src/shared/ui/market-backdrop/index.tsx:228",
+          "tag": "svg",
+          "kind": "component",
+          "rect": {
+            "x": 293,
+            "y": 638,
+            "w": 133,
+            "h": 133
+          },
+          "styles": {}
+        },
+        {
+          "id": "n6",
+          "name": "BackdropPiece",
+          "component": "BackdropPiece",
+          "componentPath": [
+            "MarketBackdrop",
+            "BackdropPiece"
+          ],
+          "sourceFile": "src/shared/ui/market-backdrop/index.tsx:228",
+          "tag": "svg",
+          "kind": "component",
+          "rect": {
+            "x": 74,
+            "y": 792,
+            "w": 47,
+            "h": 47
+          },
+          "styles": {}
+        },
+        {
+          "id": "n7",
+          "name": "BackdropPiece",
+          "component": "BackdropPiece",
+          "componentPath": [
+            "MarketBackdrop",
+            "BackdropPiece"
+          ],
+          "sourceFile": "src/shared/ui/market-backdrop/index.tsx:228",
+          "tag": "svg",
+          "kind": "component",
+          "rect": {
+            "x": -31,
+            "y": 887,
+            "w": 109,
+            "h": 109
+          },
+          "styles": {}
+        },
+        {
+          "id": "n8",
+          "name": "BackdropPiece",
+          "component": "BackdropPiece",
+          "componentPath": [
+            "MarketBackdrop",
+            "BackdropPiece"
+          ],
+          "sourceFile": "src/shared/ui/market-backdrop/index.tsx:228",
+          "tag": "svg",
+          "kind": "component",
+          "rect": {
+            "x": 269,
+            "y": 1028,
+            "w": 66,
+            "h": 66
+          },
+          "styles": {}
+        }
+      ]
+    },
+    {
+      "id": "n58",
+      "name": "RenderErrorBoundary",
+      "component": "RenderErrorBoundary",
+      "componentPath": [
+        "RouterProvider2",
+        "DataRoutes2",
+        "RenderErrorBoundary"
+      ],
+      "sourceFile": "src/app/App.tsx:30",
+      "tag": "div",
+      "kind": "component",
+      "rect": {
+        "x": 0,
+        "y": 0,
+        "w": 390,
+        "h": 1182
+      },
+      "styles": {},
+      "children": [
+        {
+          "id": "n57",
+          "name": "MarketProduct",
+          "component": "MarketProduct",
+          "componentPath": [
+            "RouterProvider2",
+            "DataRoutes2",
+            "RenderErrorBoundary",
+            "MarketProduct"
+          ],
+          "sourceFile": "src/app/routes/routes.tsx:113",
+          "tag": "div",
+          "kind": "component",
+          "classes": "market-product",
+          "rect": {
+            "x": 0,
+            "y": 0,
+            "w": 390,
+            "h": 1182
+          },
+          "styles": {},
+          "children": [
+            {
+              "id": "n19",
+              "name": "Swiper",
+              "component": "Swiper",
+              "componentPath": [
+                "DataRoutes2",
+                "RenderErrorBoundary",
+                "MarketProduct",
+                "Swiper"
+              ],
+              "sourceFile": "src/pages/market-product/ui/MarketProduct.tsx:302",
+              "tag": "div",
+              "kind": "component",
+              "classes": "swiper swiper-initialized swiper-horizontal swiper-backface-hidden market-product__swiper",
+              "rect": {
+                "x": 0,
+                "y": 0,
+                "w": 390,
+                "h": 416
+              },
+              "styles": {},
+              "children": [
+                {
+                  "id": "n12",
+                  "name": "SwiperSlide",
+                  "component": "SwiperSlide",
+                  "componentPath": [
+                    "RenderErrorBoundary",
+                    "MarketProduct",
+                    "Swiper",
+                    "SwiperSlide"
+                  ],
+                  "sourceFile": "src/pages/market-product/ui/MarketProduct.tsx:311",
+                  "tag": "div",
+                  "kind": "component",
+                  "classes": "swiper-slide swiper-slide-active market-product__slide",
+                  "rect": {
+                    "x": 0,
+                    "y": 0,
+                    "w": 390,
+                    "h": 416
+                  },
+                  "styles": {},
+                  "children": [
+                    {
+                      "id": "n11",
+                      "name": "SmartImage",
+                      "component": "SmartImage",
+                      "componentPath": [
+                        "MarketProduct",
+                        "Swiper",
+                        "SwiperSlide",
+                        "SmartImage"
+                      ],
+                      "sourceFile": "src/pages/market-product/ui/MarketProduct.tsx:315",
+                      "tag": "div",
+                      "kind": "component",
+                      "classes": "rd-image market-product__image",
+                      "rect": {
+                        "x": 0,
+                        "y": 0,
+                        "w": 390,
+                        "h": 416
+                      },
+                      "styles": {},
+                      "children": [
+                        {
+                          "id": "n10",
+                          "name": "img",
+                          "component": "SmartImage",
+                          "componentPath": [
+                            "MarketProduct",
+                            "Swiper",
+                            "SwiperSlide",
+                            "SmartImage"
+                          ],
+                          "sourceFile": "src/pages/market-product/ui/MarketProduct.tsx:315",
+                          "tag": "img",
+                          "kind": "image",
+                          "rect": {
+                            "x": 0,
+                            "y": 0,
+                            "w": 390,
+                            "h": 416
+                          },
+                          "styles": {}
+                        }
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "id": "n15",
+                  "name": "SwiperSlide",
+                  "component": "SwiperSlide",
+                  "componentPath": [
+                    "RenderErrorBoundary",
+                    "MarketProduct",
+                    "Swiper",
+                    "SwiperSlide"
+                  ],
+                  "sourceFile": "src/pages/market-product/ui/MarketProduct.tsx:311",
+                  "tag": "div",
+                  "kind": "component",
+                  "classes": "swiper-slide swiper-slide-next market-product__slide",
+                  "rect": {
+                    "x": 390,
+                    "y": 0,
+                    "w": 390,
+                    "h": 416
+                  },
+                  "styles": {},
+                  "children": [
+                    {
+                      "id": "n14",
+                      "name": "SmartImage",
+                      "component": "SmartImage",
+                      "componentPath": [
+                        "MarketProduct",
+                        "Swiper",
+                        "SwiperSlide",
+                        "SmartImage"
+                      ],
+                      "sourceFile": "src/pages/market-product/ui/MarketProduct.tsx:315",
+                      "tag": "div",
+                      "kind": "component",
+                      "classes": "rd-image market-product__image",
+                      "rect": {
+                        "x": 390,
+                        "y": 0,
+                        "w": 390,
+                        "h": 416
+                      },
+                      "styles": {},
+                      "children": [
+                        {
+                          "id": "n13",
+                          "name": "img",
+                          "component": "SmartImage",
+                          "componentPath": [
+                            "MarketProduct",
+                            "Swiper",
+                            "SwiperSlide",
+                            "SmartImage"
+                          ],
+                          "sourceFile": "src/pages/market-product/ui/MarketProduct.tsx:315",
+                          "tag": "img",
+                          "kind": "image",
+                          "rect": {
+                            "x": 390,
+                            "y": 0,
+                            "w": 390,
+                            "h": 416
+                          },
+                          "styles": {}
+                        }
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "id": "n18",
+                  "name": "div",
+                  "component": "Swiper",
+                  "componentPath": [
+                    "DataRoutes2",
+                    "RenderErrorBoundary",
+                    "MarketProduct",
+                    "Swiper"
+                  ],
+                  "sourceFile": "src/pages/market-product/ui/MarketProduct.tsx:302",
+                  "tag": "div",
+                  "kind": "section",
+                  "classes": "swiper-pagination swiper-pagination-clickable swiper-pagination-bullets swiper-pagination-horizontal",
+                  "rect": {
+                    "x": 174,
+                    "y": 364,
+                    "w": 43,
+                    "h": 16
+                  },
+                  "styles": {
+                    "background": "#ffffff47",
+                    "borderRadius": "999px",
+                    "padding": "5px 8px",
+                    "gap": "5px"
+                  },
+                  "children": [
+                    {
+                      "id": "n16",
+                      "name": "span",
+                      "tag": "span",
+                      "kind": "section",
+                      "classes": "swiper-pagination-bullet swiper-pagination-bullet-active",
+                      "rect": {
+                        "x": 182,
+                        "y": 369,
+                        "w": 16,
+                        "h": 6
+                      },
+                      "styles": {
+                        "background": "#ffffff",
+                        "borderRadius": "999px"
+                      }
+                    },
+                    {
+                      "id": "n17",
+                      "name": "span",
+                      "tag": "span",
+                      "kind": "section",
+                      "classes": "swiper-pagination-bullet",
+                      "rect": {
+                        "x": 203,
+                        "y": 369,
+                        "w": 6,
+                        "h": 6
+                      },
+                      "styles": {
+                        "background": "#ffffff",
+                        "borderRadius": "50px"
+                      }
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "n21",
+              "name": "IconButton",
+              "component": "IconButton",
+              "componentPath": [
+                "RenderErrorBoundary",
+                "MarketProduct",
+                "ShareButton",
+                "IconButton"
+              ],
+              "sourceFile": "src/entities/share-button/ui/ShareButton.tsx:35",
+              "tag": "button",
+              "kind": "button",
+              "classes": "icon-button share-button rd-glass-button rd-press",
+              "rect": {
+                "x": 334,
+                "y": 16,
+                "w": 40,
+                "h": 40
+              },
+              "styles": {
+                "fontFamily": "Inter",
+                "fontSize": "16px",
+                "fontWeight": "400",
+                "lineHeight": "16px",
+                "color": "#132f61",
+                "borderRadius": "50px"
+              },
+              "children": [
+                {
+                  "id": "n20",
+                  "name": "Line",
+                  "component": "Line",
+                  "componentPath": [
+                    "ShareButton",
+                    "IconButton",
+                    "ShareIcon",
+                    "Line"
+                  ],
+                  "sourceFile": "src/shared/ui/icons/index.tsx:93",
+                  "tag": "svg",
+                  "kind": "component",
+                  "rect": {
+                    "x": 344,
+                    "y": 26,
+                    "w": 20,
+                    "h": 20
+                  },
+                  "styles": {}
+                }
+              ]
+            },
+            {
+              "id": "n37",
+              "name": "div",
+              "component": "MarketProduct",
+              "componentPath": [
+                "RouterProvider2",
+                "DataRoutes2",
+                "RenderErrorBoundary",
+                "MarketProduct"
+              ],
+              "sourceFile": "src/app/routes/routes.tsx:113",
+              "tag": "div",
+              "kind": "section",
+              "classes": "market-product__card market-product__summary rd-card rd-rise",
+              "rect": {
+                "x": 12,
+                "y": 392,
+                "w": 366,
+                "h": 279
+              },
+              "styles": {
+                "background": "#ffffff66",
+                "borderRadius": "24px",
+                "padding": "16px",
+                "border": "1px solid #ffffffd9"
+              },
+              "children": [
+                {
+                  "id": "n22",
+                  "name": "30 kunlik o'qish odati kursi",
+                  "component": "MarketProduct",
+                  "componentPath": [
+                    "RouterProvider2",
+                    "DataRoutes2",
+                    "RenderErrorBoundary",
+                    "MarketProduct"
+                  ],
+                  "sourceFile": "src/app/routes/routes.tsx:113",
+                  "tag": "p",
+                  "kind": "text",
+                  "text": "30 kunlik o'qish odati kursi",
+                  "classes": "market-product__title",
+                  "rect": {
+                    "x": 29,
+                    "y": 409,
+                    "w": 332,
+                    "h": 25
+                  },
+                  "styles": {
+                    "fontFamily": "Inter",
+                    "fontSize": "21px",
+                    "fontWeight": "600",
+                    "lineHeight": "25px",
+                    "color": "#132f61"
+                  }
+                },
+                {
+                  "id": "n24",
+                  "name": "ProductTypeInfo",
+                  "component": "ProductTypeInfo",
+                  "componentPath": [
+                    "DataRoutes2",
+                    "RenderErrorBoundary",
+                    "MarketProduct",
+                    "ProductTypeInfo"
+                  ],
+                  "sourceFile": "src/pages/market-product/ui/MarketProduct.tsx:339",
+                  "tag": "div",
+                  "kind": "component",
+                  "classes": "product-type-info",
+                  "rect": {
+                    "x": 29,
+                    "y": 442,
+                    "w": 166,
+                    "h": 30
+                  },
+                  "styles": {},
+                  "children": [
+                    {
+                      "id": "n23",
+                      "name": "Primitive.button.Slot",
+                      "component": "Primitive.button.Slot",
+                      "componentPath": [
+                        "DialogProvider",
+                        "DialogTrigger",
+                        "Primitive.button",
+                        "Primitive.button.Slot"
+                      ],
+                      "sourceFile": "src/entities/product-type-info/ui/ProductTypeInfo.tsx:34",
+                      "tag": "button",
+                      "kind": "button",
+                      "text": "Onlayn Kurs/Vebinar",
+                      "classes": "product-type-info__trigger",
+                      "rect": {
+                        "x": 29,
+                        "y": 442,
+                        "w": 166,
+                        "h": 30
+                      },
+                      "styles": {
+                        "fontFamily": "Inter",
+                        "fontSize": "13px",
+                        "fontWeight": "500",
+                        "lineHeight": "16px",
+                        "color": "#132f61",
+                        "background": "#efefef",
+                        "borderRadius": "999px",
+                        "padding": "7px 10px",
+                        "gap": "4px"
+                      }
+                    }
+                  ]
+                },
+                {
+                  "id": "n25",
+                  "name": "RollingNumber",
+                  "component": "RollingNumber",
+                  "componentPath": [
+                    "DataRoutes2",
+                    "RenderErrorBoundary",
+                    "MarketProduct",
+                    "RollingNumber"
+                  ],
+                  "sourceFile": "src/pages/market-product/ui/MarketProduct.tsx:352",
+                  "tag": "span",
+                  "kind": "component",
+                  "text": "130 ming",
+                  "classes": "rd-number",
+                  "rect": {
+                    "x": 29,
+                    "y": 480,
+                    "w": 117,
+                    "h": 33
+                  },
+                  "styles": {
+                    "fontFamily": "Inter",
+                    "fontSize": "27px",
+                    "fontWeight": "600",
+                    "lineHeight": "30px",
+                    "color": "#c93c15"
+                  }
+                },
+                {
+                  "id": "n26",
+                  "name": "UZS",
+                  "component": "MarketProduct",
+                  "componentPath": [
+                    "RouterProvider2",
+                    "DataRoutes2",
+                    "RenderErrorBoundary",
+                    "MarketProduct"
+                  ],
+                  "sourceFile": "src/app/routes/routes.tsx:113",
+                  "tag": "span",
+                  "kind": "text",
+                  "text": "UZS",
+                  "classes": "market-product__currency",
+                  "rect": {
+                    "x": 152,
+                    "y": 493,
+                    "w": 26,
+                    "h": 16
+                  },
+                  "styles": {
+                    "fontFamily": "Inter",
+                    "fontSize": "13px",
+                    "fontWeight": "500",
+                    "lineHeight": "14px",
+                    "color": "#132f61b8"
+                  }
+                },
+                {
+                  "id": "n27",
+                  "name": "-31%",
+                  "component": "MarketProduct",
+                  "componentPath": [
+                    "RouterProvider2",
+                    "DataRoutes2",
+                    "RenderErrorBoundary",
+                    "MarketProduct"
+                  ],
+                  "sourceFile": "src/app/routes/routes.tsx:113",
+                  "tag": "span",
+                  "kind": "text",
+                  "text": "-31%",
+                  "classes": "market-product__discount-rate",
+                  "rect": {
+                    "x": 186,
+                    "y": 486,
+                    "w": 49,
+                    "h": 22
+                  },
+                  "styles": {
+                    "fontFamily": "Inter",
+                    "fontSize": "13px",
+                    "fontWeight": "700",
+                    "lineHeight": "16px",
+                    "color": "#ffffff",
+                    "borderRadius": "999px",
+                    "padding": "3px 8px"
+                  }
+                },
+                {
+                  "id": "n28",
+                  "name": "60 ming UZS tejang",
+                  "component": "MarketProduct",
+                  "componentPath": [
+                    "RouterProvider2",
+                    "DataRoutes2",
+                    "RenderErrorBoundary",
+                    "MarketProduct"
+                  ],
+                  "sourceFile": "src/app/routes/routes.tsx:113",
+                  "tag": "p",
+                  "kind": "text",
+                  "text": "60 ming UZS tejang",
+                  "classes": "market-product__savings",
+                  "rect": {
+                    "x": 29,
+                    "y": 520,
+                    "w": 140,
+                    "h": 23
+                  },
+                  "styles": {
+                    "fontFamily": "Inter",
+                    "fontSize": "13px",
+                    "fontWeight": "600",
+                    "lineHeight": "17px",
+                    "color": "#218653",
+                    "background": "#21865321",
+                    "borderRadius": "10px",
+                    "padding": "3px 8px"
+                  }
+                },
+                {
+                  "id": "n32",
+                  "name": "DiscountDeadlineBanner",
+                  "component": "DiscountDeadlineBanner",
+                  "componentPath": [
+                    "DataRoutes2",
+                    "RenderErrorBoundary",
+                    "MarketProduct",
+                    "DiscountDeadlineBanner"
+                  ],
+                  "sourceFile": "src/pages/market-product/ui/MarketProduct.tsx:391",
+                  "tag": "div",
+                  "kind": "component",
+                  "classes": "discount-deadline discount-deadline--urgent",
+                  "rect": {
+                    "x": 29,
+                    "y": 555,
+                    "w": 332,
+                    "h": 51
+                  },
+                  "styles": {
+                    "borderRadius": "14px",
+                    "padding": "10px 12px",
+                    "gap": "8px"
+                  },
+                  "children": [
+                    {
+                      "id": "n29",
+                      "name": "svg",
+                      "component": "DiscountDeadlineBanner",
+                      "componentPath": [
+                        "DataRoutes2",
+                        "RenderErrorBoundary",
+                        "MarketProduct",
+                        "DiscountDeadlineBanner"
+                      ],
+                      "sourceFile": "src/pages/market-product/ui/MarketProduct.tsx:391",
+                      "tag": "svg",
+                      "kind": "image",
+                      "rect": {
+                        "x": 41,
+                        "y": 570,
+                        "w": 20,
+                        "h": 20
+                      },
+                      "styles": {}
+                    },
+                    {
+                      "id": "n30",
+                      "name": "Shoshiling! Chegirma tugashiga",
+                      "component": "DiscountDeadlineBanner",
+                      "componentPath": [
+                        "DataRoutes2",
+                        "RenderErrorBoundary",
+                        "MarketProduct",
+                        "DiscountDeadlineBanner"
+                      ],
+                      "sourceFile": "src/pages/market-product/ui/MarketProduct.tsx:391",
+                      "tag": "span",
+                      "kind": "text",
+                      "text": "Shoshiling! Chegirma tugashiga",
+                      "classes": "discount-deadline__label",
+                      "rect": {
+                        "x": 69,
+                        "y": 565,
+                        "w": 164,
+                        "h": 31
+                      },
+                      "styles": {
+                        "fontFamily": "Inter",
+                        "fontSize": "13px",
+                        "fontWeight": "600",
+                        "lineHeight": "16px",
+                        "color": "#ffffff"
+                      }
+                    },
+                    {
+                      "id": "n31",
+                      "name": "12:59:40",
+                      "component": "DiscountDeadlineBanner",
+                      "componentPath": [
+                        "DataRoutes2",
+                        "RenderErrorBoundary",
+                        "MarketProduct",
+                        "DiscountDeadlineBanner"
+                      ],
+                      "sourceFile": "src/pages/market-product/ui/MarketProduct.tsx:391",
+                      "tag": "span",
+                      "kind": "text",
+                      "text": "12:59:40",
+                      "classes": "discount-deadline__clock",
+                      "rect": {
+                        "x": 241,
+                        "y": 568,
+                        "w": 108,
+                        "h": 24
+                      },
+                      "styles": {
+                        "fontFamily": "Inter",
+                        "fontSize": "24px",
+                        "fontWeight": "700",
+                        "lineHeight": "24px",
+                        "color": "#ffffff"
+                      }
+                    }
+                  ]
+                },
+                {
+                  "id": "n36",
+                  "name": "SalesDeadlineBanner",
+                  "component": "SalesDeadlineBanner",
+                  "componentPath": [
+                    "DataRoutes2",
+                    "RenderErrorBoundary",
+                    "MarketProduct",
+                    "SalesDeadlineBanner"
+                  ],
+                  "sourceFile": "src/pages/market-product/ui/MarketProduct.tsx:398",
+                  "tag": "div",
+                  "kind": "component",
+                  "classes": "sales-deadline",
+                  "rect": {
+                    "x": 29,
+                    "y": 614,
+                    "w": 332,
+                    "h": 40
+                  },
+                  "styles": {
+                    "borderRadius": "14px",
+                    "padding": "10px 12px",
+                    "gap": "8px"
+                  },
+                  "children": [
+                    {
+                      "id": "n33",
+                      "name": "Line",
+                      "component": "Line",
+                      "componentPath": [
+                        "MarketProduct",
+                        "SalesDeadlineBanner",
+                        "ClockIcon",
+                        "Line"
+                      ],
+                      "sourceFile": "src/shared/ui/icons/index.tsx:153",
+                      "tag": "svg",
+                      "kind": "component",
+                      "rect": {
+                        "x": 41,
+                        "y": 624,
+                        "w": 20,
+                        "h": 20
+                      },
+                      "styles": {}
+                    },
+                    {
+                      "id": "n34",
+                      "name": "Qabul tugashiga",
+                      "component": "SalesDeadlineBanner",
+                      "componentPath": [
+                        "DataRoutes2",
+                        "RenderErrorBoundary",
+                        "MarketProduct",
+                        "SalesDeadlineBanner"
+                      ],
+                      "sourceFile": "src/pages/market-product/ui/MarketProduct.tsx:398",
+                      "tag": "span",
+                      "kind": "text",
+                      "text": "Qabul tugashiga",
+                      "classes": "sales-deadline__label",
+                      "rect": {
+                        "x": 69,
+                        "y": 626,
+                        "w": 187,
+                        "h": 16
+                      },
+                      "styles": {
+                        "fontFamily": "Inter",
+                        "fontSize": "13px",
+                        "fontWeight": "600",
+                        "lineHeight": "16px",
+                        "color": "#ffffff"
+                      }
+                    },
+                    {
+                      "id": "n35",
+                      "name": "8 kun qoldi",
+                      "component": "SalesDeadlineBanner",
+                      "componentPath": [
+                        "DataRoutes2",
+                        "RenderErrorBoundary",
+                        "MarketProduct",
+                        "SalesDeadlineBanner"
+                      ],
+                      "sourceFile": "src/pages/market-product/ui/MarketProduct.tsx:398",
+                      "tag": "span",
+                      "kind": "text",
+                      "text": "8 kun qoldi",
+                      "classes": "sales-deadline__left",
+                      "rect": {
+                        "x": 264,
+                        "y": 626,
+                        "w": 85,
+                        "h": 16
+                      },
+                      "styles": {
+                        "fontFamily": "Inter",
+                        "fontSize": "16px",
+                        "fontWeight": "700",
+                        "lineHeight": "16px",
+                        "color": "#f6b62f"
+                      }
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "n42",
+              "name": "div",
+              "component": "MarketProduct",
+              "componentPath": [
+                "RouterProvider2",
+                "DataRoutes2",
+                "RenderErrorBoundary",
+                "MarketProduct"
+              ],
+              "sourceFile": "src/app/routes/routes.tsx:113",
+              "tag": "div",
+              "kind": "section",
+              "classes": "market-product__card rd-card rd-rise",
+              "rect": {
+                "x": 12,
+                "y": 681,
+                "w": 366,
+                "h": 124
+              },
+              "styles": {
+                "background": "#ffffff66",
+                "borderRadius": "24px",
+                "padding": "16px",
+                "border": "1px solid #ffffffd9"
+              },
+              "children": [
+                {
+                  "id": "n38",
+                  "name": "Tarif",
+                  "component": "MarketProduct",
+                  "componentPath": [
+                    "RouterProvider2",
+                    "DataRoutes2",
+                    "RenderErrorBoundary",
+                    "MarketProduct"
+                  ],
+                  "sourceFile": "src/app/routes/routes.tsx:113",
+                  "tag": "p",
+                  "kind": "text",
+                  "text": "Tarif",
+                  "classes": "market-product__size-title",
+                  "rect": {
+                    "x": 29,
+                    "y": 698,
+                    "w": 332,
+                    "h": 16
+                  },
+                  "styles": {
+                    "fontFamily": "Inter",
+                    "fontSize": "16px",
+                    "fontWeight": "600",
+                    "lineHeight": "16px",
+                    "color": "#132f61"
+                  }
+                },
+                {
+                  "id": "n39",
+                  "name": "Button · Standart",
+                  "component": "MarketProduct",
+                  "componentPath": [
+                    "RouterProvider2",
+                    "DataRoutes2",
+                    "RenderErrorBoundary",
+                    "MarketProduct"
+                  ],
+                  "sourceFile": "src/app/routes/routes.tsx:113",
+                  "tag": "button",
+                  "kind": "button",
+                  "text": "Standart",
+                  "classes": "market-product__size-button rd-press market-product__size-button--active",
+                  "rect": {
+                    "x": 29,
+                    "y": 722,
+                    "w": 90,
+                    "h": 40
+                  },
+                  "styles": {
+                    "fontFamily": "Inter",
+                    "fontSize": "15px",
+                    "fontWeight": "600",
+                    "lineHeight": "15px",
+                    "color": "#c93c15",
+                    "background": "#ffffffb8",
+                    "borderRadius": "14px",
+                    "padding": "4px 14px"
+                  }
+                },
+                {
+                  "id": "n40",
+                  "name": "Button · Kurator bilan",
+                  "component": "MarketProduct",
+                  "componentPath": [
+                    "RouterProvider2",
+                    "DataRoutes2",
+                    "RenderErrorBoundary",
+                    "MarketProduct"
+                  ],
+                  "sourceFile": "src/app/routes/routes.tsx:113",
+                  "tag": "button",
+                  "kind": "button",
+                  "text": "Kurator bilan",
+                  "classes": "market-product__size-button rd-press",
+                  "rect": {
+                    "x": 125,
+                    "y": 722,
+                    "w": 119,
+                    "h": 40
+                  },
+                  "styles": {
+                    "fontFamily": "Inter",
+                    "fontSize": "15px",
+                    "fontWeight": "500",
+                    "lineHeight": "15px",
+                    "color": "#132f61",
+                    "background": "#ffffff6b",
+                    "borderRadius": "14px",
+                    "padding": "4px 14px"
+                  }
+                },
+                {
+                  "id": "n41",
+                  "name": "Barcha video darslar va cheklistlar",
+                  "component": "MarketProduct",
+                  "componentPath": [
+                    "RouterProvider2",
+                    "DataRoutes2",
+                    "RenderErrorBoundary",
+                    "MarketProduct"
+                  ],
+                  "sourceFile": "src/app/routes/routes.tsx:113",
+                  "tag": "p",
+                  "kind": "text",
+                  "text": "Barcha video darslar va cheklistlar",
+                  "classes": "market-product__size-description",
+                  "rect": {
+                    "x": 29,
+                    "y": 770,
+                    "w": 332,
+                    "h": 18
+                  },
+                  "styles": {
+                    "fontFamily": "Inter",
+                    "fontSize": "13px",
+                    "fontWeight": "400",
+                    "lineHeight": "18px",
+                    "color": "#132f61b8"
+                  }
+                }
+              ]
+            },
+            {
+              "id": "n49",
+              "name": "div",
+              "component": "MarketProduct",
+              "componentPath": [
+                "RouterProvider2",
+                "DataRoutes2",
+                "RenderErrorBoundary",
+                "MarketProduct"
+              ],
+              "sourceFile": "src/app/routes/routes.tsx:113",
+              "tag": "div",
+              "kind": "section",
+              "classes": "market-product__card rd-card rd-rise",
+              "rect": {
+                "x": 12,
+                "y": 815,
+                "w": 366,
+                "h": 259
+              },
+              "styles": {
+                "background": "#ffffff66",
+                "borderRadius": "24px",
+                "padding": "16px",
+                "border": "1px solid #ffffffd9"
+              },
+              "children": [
+                {
+                  "id": "n45",
+                  "name": "Markdown",
+                  "component": "Markdown",
+                  "componentPath": [
+                    "DataRoutes2",
+                    "RenderErrorBoundary",
+                    "MarketProduct",
+                    "Markdown"
+                  ],
+                  "sourceFile": "src/pages/market-product/ui/MarketProduct.tsx:454",
+                  "tag": "div",
+                  "kind": "component",
+                  "classes": "rd-md market-product__description_text",
+                  "rect": {
+                    "x": 29,
+                    "y": 832,
+                    "w": 332,
+                    "h": 176
+                  },
+                  "styles": {},
+                  "children": [
+                    {
+                      "id": "n43",
+                      "name": "Farzandingizda telefon o'rniga kitob o'qish ",
+                      "component": "Markdown",
+                      "componentPath": [
+                        "DataRoutes2",
+                        "RenderErrorBoundary",
+                        "MarketProduct",
+                        "Markdown"
+                      ],
+                      "sourceFile": "src/pages/market-product/ui/MarketProduct.tsx:454",
+                      "tag": "p",
+                      "kind": "text",
+                      "text": "Farzandingizda telefon o'rniga kitob o'qish ",
+                      "rect": {
+                        "x": 29,
+                        "y": 832,
+                        "w": 332,
+                        "h": 65
+                      },
+                      "styles": {
+                        "fontFamily": "Inter",
+                        "fontSize": "15px",
+                        "fontWeight": "400",
+                        "lineHeight": "22px",
+                        "color": "#132f61b8"
+                      }
+                    },
+                    {
+                      "id": "n44",
+                      "name": "Kurs tarkibi:",
+                      "component": "Markdown",
+                      "componentPath": [
+                        "DataRoutes2",
+                        "RenderErrorBoundary",
+                        "MarketProduct",
+                        "Markdown"
+                      ],
+                      "sourceFile": "src/pages/market-product/ui/MarketProduct.tsx:454",
+                      "tag": "p",
+                      "kind": "text",
+                      "text": "Kurs tarkibi:",
+                      "rect": {
+                        "x": 29,
+                        "y": 906,
+                        "w": 332,
+                        "h": 22
+                      },
+                      "styles": {
+                        "fontFamily": "Inter",
+                        "fontSize": "15px",
+                        "fontWeight": "400",
+                        "lineHeight": "22px",
+                        "color": "#132f61b8"
+                      }
+                    }
+                  ]
+                },
+                {
+                  "id": "n48",
+                  "name": "button",
+                  "component": "MarketProduct",
+                  "componentPath": [
+                    "RouterProvider2",
+                    "DataRoutes2",
+                    "RenderErrorBoundary",
+                    "MarketProduct"
+                  ],
+                  "sourceFile": "src/app/routes/routes.tsx:113",
+                  "tag": "button",
+                  "kind": "button",
+                  "classes": "market-product__contact rd-glass-button rd-press",
+                  "rect": {
+                    "x": 29,
+                    "y": 1022,
+                    "w": 188,
+                    "h": 35
+                  },
+                  "styles": {
+                    "fontFamily": "Inter",
+                    "fontSize": "13px",
+                    "fontWeight": "600",
+                    "lineHeight": "16px",
+                    "color": "#132f61",
+                    "borderRadius": "999px",
+                    "padding": "9px 14px 9px 12px",
+                    "gap": "6px"
+                  },
+                  "children": [
+                    {
+                      "id": "n46",
+                      "name": "Line",
+                      "component": "Line",
+                      "componentPath": [
+                        "RenderErrorBoundary",
+                        "MarketProduct",
+                        "ChatIcon",
+                        "Line"
+                      ],
+                      "sourceFile": "src/shared/ui/icons/index.tsx:147",
+                      "tag": "svg",
+                      "kind": "component",
+                      "rect": {
+                        "x": 41,
+                        "y": 1031,
+                        "w": 17,
+                        "h": 17
+                      },
+                      "styles": {}
+                    },
+                    {
+                      "id": "n47",
+                      "name": "Ustoz bilan bog'lanish",
+                      "component": "MarketProduct",
+                      "componentPath": [
+                        "RouterProvider2",
+                        "DataRoutes2",
+                        "RenderErrorBoundary",
+                        "MarketProduct"
+                      ],
+                      "sourceFile": "src/app/routes/routes.tsx:113",
+                      "tag": "span",
+                      "kind": "text",
+                      "text": "Ustoz bilan bog'lanish",
+                      "rect": {
+                        "x": 64,
+                        "y": 1032,
+                        "w": 139,
+                        "h": 16
+                      },
+                      "styles": {
+                        "fontFamily": "Inter",
+                        "fontSize": "13px",
+                        "fontWeight": "600",
+                        "lineHeight": "16px",
+                        "color": "#132f61"
+                      }
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "n56",
+              "name": "div",
+              "component": "MarketProduct",
+              "componentPath": [
+                "RouterProvider2",
+                "DataRoutes2",
+                "RenderErrorBoundary",
+                "MarketProduct"
+              ],
+              "sourceFile": "src/app/routes/routes.tsx:113",
+              "tag": "div",
+              "kind": "section",
+              "classes": "market-product__dock rd-dock",
+              "rect": {
+                "x": 10,
+                "y": 1110,
+                "w": 370,
+                "h": 64
+              },
+              "styles": {
+                "background": "#ffffff6b",
+                "borderRadius": "26px",
+                "padding": "8px",
+                "gap": "8px"
+              },
+              "children": [
+                {
+                  "id": "n51",
+                  "name": "button",
+                  "component": "MarketProduct",
+                  "componentPath": [
+                    "RouterProvider2",
+                    "DataRoutes2",
+                    "RenderErrorBoundary",
+                    "MarketProduct"
+                  ],
+                  "sourceFile": "src/app/routes/routes.tsx:113",
+                  "tag": "button",
+                  "kind": "button",
+                  "rect": {
+                    "x": 18,
+                    "y": 1118,
+                    "w": 40,
+                    "h": 48
+                  },
+                  "styles": {
+                    "fontFamily": "Inter",
+                    "fontSize": "16px",
+                    "fontWeight": "400",
+                    "lineHeight": "16px",
+                    "color": "#132f61",
+                    "padding": "1px 6px"
+                  },
+                  "children": [
+                    {
+                      "id": "n50",
+                      "name": "Line",
+                      "component": "Line",
+                      "componentPath": [
+                        "RenderErrorBoundary",
+                        "MarketProduct",
+                        "MinusIcon",
+                        "Line"
+                      ],
+                      "sourceFile": "src/shared/ui/icons/index.tsx:78",
+                      "tag": "svg",
+                      "kind": "component",
+                      "rect": {
+                        "x": 29,
+                        "y": 1133,
+                        "w": 18,
+                        "h": 18
+                      },
+                      "styles": {}
+                    }
+                  ]
+                },
+                {
+                  "id": "n52",
+                  "name": "1",
+                  "component": "MarketProduct",
+                  "componentPath": [
+                    "RouterProvider2",
+                    "DataRoutes2",
+                    "RenderErrorBoundary",
+                    "MarketProduct"
+                  ],
+                  "sourceFile": "src/app/routes/routes.tsx:113",
+                  "tag": "span",
+                  "kind": "text",
+                  "text": "1",
+                  "classes": "market-product__stepper-value rd-pop",
+                  "rect": {
+                    "x": 58,
+                    "y": 1134,
+                    "w": 20,
+                    "h": 16
+                  },
+                  "styles": {
+                    "fontFamily": "Inter",
+                    "fontSize": "16px",
+                    "fontWeight": "600",
+                    "lineHeight": "16px",
+                    "color": "#132f61"
+                  }
+                },
+                {
+                  "id": "n54",
+                  "name": "button",
+                  "component": "MarketProduct",
+                  "componentPath": [
+                    "RouterProvider2",
+                    "DataRoutes2",
+                    "RenderErrorBoundary",
+                    "MarketProduct"
+                  ],
+                  "sourceFile": "src/app/routes/routes.tsx:113",
+                  "tag": "button",
+                  "kind": "button",
+                  "rect": {
+                    "x": 78,
+                    "y": 1118,
+                    "w": 40,
+                    "h": 48
+                  },
+                  "styles": {
+                    "fontFamily": "Inter",
+                    "fontSize": "16px",
+                    "fontWeight": "400",
+                    "lineHeight": "16px",
+                    "color": "#132f61",
+                    "padding": "1px 6px"
+                  },
+                  "children": [
+                    {
+                      "id": "n53",
+                      "name": "Line",
+                      "component": "Line",
+                      "componentPath": [
+                        "RenderErrorBoundary",
+                        "MarketProduct",
+                        "PlusIcon",
+                        "Line"
+                      ],
+                      "sourceFile": "src/shared/ui/icons/index.tsx:73",
+                      "tag": "svg",
+                      "kind": "component",
+                      "rect": {
+                        "x": 89,
+                        "y": 1133,
+                        "w": 18,
+                        "h": 18
+                      },
+                      "styles": {}
+                    }
+                  ]
+                },
+                {
+                  "id": "n55",
+                  "name": "Button · Hoziroq xarid qilish",
+                  "component": "MarketProduct",
+                  "componentPath": [
+                    "RouterProvider2",
+                    "DataRoutes2",
+                    "RenderErrorBoundary",
+                    "MarketProduct"
+                  ],
+                  "sourceFile": "src/app/routes/routes.tsx:113",
+                  "tag": "button",
+                  "kind": "button",
+                  "text": "Hoziroq xarid qilish",
+                  "classes": "market-product__dock-cta rd-cta rd-sheen rd-press",
+                  "rect": {
+                    "x": 126,
+                    "y": 1118,
+                    "w": 246,
+                    "h": 48
+                  },
+                  "styles": {
+                    "fontFamily": "Inter",
+                    "fontSize": "15px",
+                    "fontWeight": "600",
+                    "lineHeight": "15px",
+                    "color": "#ffffff",
+                    "borderRadius": "18px",
+                    "padding": "0px 16px",
+                    "gap": "6px"
+                  }
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

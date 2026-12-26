@@ -1,0 +1,3527 @@
+{
+  "version": 1,
+  "screenId": "a-stats",
+  "width": 390,
+  "height": 1820,
+  "capturedAt": "2026-12-24 20:13",
+  "nodeCount": 125,
+  "nodes": [
+    {
+      "id": "n125",
+      "name": "RenderErrorBoundary",
+      "component": "RenderErrorBoundary",
+      "componentPath": [
+        "DataRoutes",
+        "RenderErrorBoundary"
+      ],
+      "sourceFile": "src/app/App.tsx:8",
+      "tag": "div",
+      "kind": "component",
+      "classes": "min-h-screen",
+      "rect": {
+        "x": 0,
+        "y": 0,
+        "w": 390,
+        "h": 1820
+      },
+      "styles": {},
+      "children": [
+        {
+          "id": "n124",
+          "name": "StatsView",
+          "component": "StatsView",
+          "componentPath": [
+            "DataRoutes",
+            "RenderErrorBoundary",
+            "Component",
+            "StatsView"
+          ],
+          "sourceFile": "src/app/routes/index.tsx:51",
+          "tag": "div",
+          "kind": "component",
+          "classes": "rd-container-x",
+          "rect": {
+            "x": 0,
+            "y": 0,
+            "w": 390,
+            "h": 1820
+          },
+          "styles": {
+            "padding": "16px 16px 32px 16px"
+          },
+          "children": [
+            {
+              "id": "n5",
+              "name": "Header",
+              "component": "StatsView",
+              "componentPath": [
+                "DataRoutes",
+                "RenderErrorBoundary",
+                "Component",
+                "StatsView"
+              ],
+              "sourceFile": "src/app/routes/index.tsx:51",
+              "tag": "header",
+              "kind": "section",
+              "classes": "flex items-start justify-between gap-2",
+              "rect": {
+                "x": 16,
+                "y": 16,
+                "w": 358,
+                "h": 46
+              },
+              "styles": {
+                "gap": "8px"
+              },
+              "children": [
+                {
+                  "id": "n1",
+                  "name": "Statistika",
+                  "component": "StatsView",
+                  "componentPath": [
+                    "DataRoutes",
+                    "RenderErrorBoundary",
+                    "Component",
+                    "StatsView"
+                  ],
+                  "sourceFile": "src/app/routes/index.tsx:51",
+                  "tag": "h1",
+                  "kind": "text",
+                  "text": "Statistika",
+                  "classes": "text-[22px] font-bold leading-tight tracking-[-0.025em] text-text",
+                  "rect": {
+                    "x": 16,
+                    "y": 16,
+                    "w": 278,
+                    "h": 28
+                  },
+                  "styles": {
+                    "fontFamily": "Inter",
+                    "fontSize": "22px",
+                    "fontWeight": "700",
+                    "lineHeight": "28px",
+                    "color": "#132f61"
+                  }
+                },
+                {
+                  "id": "n2",
+                  "name": "Ziyo Akademiyasi · Savdo, tushum va mehmonla",
+                  "component": "StatsView",
+                  "componentPath": [
+                    "DataRoutes",
+                    "RenderErrorBoundary",
+                    "Component",
+                    "StatsView"
+                  ],
+                  "sourceFile": "src/app/routes/index.tsx:51",
+                  "tag": "p",
+                  "kind": "text",
+                  "text": "Ziyo Akademiyasi · Savdo, tushum va mehmonla",
+                  "classes": "mt-0.5 text-xs text-text-tertiary",
+                  "rect": {
+                    "x": 16,
+                    "y": 46,
+                    "w": 278,
+                    "h": 16
+                  },
+                  "styles": {
+                    "fontFamily": "Inter",
+                    "fontSize": "12px",
+                    "fontWeight": "400",
+                    "lineHeight": "16px",
+                    "color": "#64748b"
+                  }
+                },
+                {
+                  "id": "n4",
+                  "name": "button",
+                  "component": "StatsView",
+                  "componentPath": [
+                    "DataRoutes",
+                    "RenderErrorBoundary",
+                    "Component",
+                    "StatsView"
+                  ],
+                  "sourceFile": "src/app/routes/index.tsx:51",
+                  "tag": "button",
+                  "kind": "button",
+                  "classes": "rd-press flex h-9 w-9 shrink-0 items-center justify-center rounded-full",
+                  "rect": {
+                    "x": 338,
+                    "y": 16,
+                    "w": 36,
+                    "h": 36
+                  },
+                  "styles": {
+                    "fontFamily": "Inter",
+                    "fontSize": "16px",
+                    "fontWeight": "400",
+                    "lineHeight": "24px",
+                    "color": "#132f61",
+                    "background": "#ffffff",
+                    "borderRadius": "33554400px",
+                    "border": "1px solid #132f6117"
+                  },
+                  "children": [
+                    {
+                      "id": "n3",
+                      "name": "RefreshCw",
+                      "component": "RefreshCw",
+                      "componentPath": [
+                        "RenderErrorBoundary",
+                        "Component",
+                        "StatsView",
+                        "RefreshCw"
+                      ],
+                      "sourceFile": "src/widgets/stats-view/ui/StatsView.tsx:56",
+                      "tag": "svg",
+                      "kind": "component",
+                      "rect": {
+                        "x": 349,
+                        "y": 27,
+                        "w": 14,
+                        "h": 14
+                      },
+                      "styles": {}
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "n123",
+              "name": "SalesStats",
+              "component": "SalesStats",
+              "componentPath": [
+                "RenderErrorBoundary",
+                "Component",
+                "StatsView",
+                "SalesStats"
+              ],
+              "sourceFile": "src/widgets/stats-view/ui/StatsView.tsx:62",
+              "tag": "div",
+              "kind": "component",
+              "classes": "rd-stats-stack rd-stagger my-3.5 flex flex-col gap-3",
+              "rect": {
+                "x": 16,
+                "y": 76,
+                "w": 358,
+                "h": 1699
+              },
+              "styles": {
+                "gap": "12px"
+              },
+              "children": [
+                {
+                  "id": "n14",
+                  "name": "div",
+                  "component": "SalesStats",
+                  "componentPath": [
+                    "RenderErrorBoundary",
+                    "Component",
+                    "StatsView",
+                    "SalesStats"
+                  ],
+                  "sourceFile": "src/widgets/stats-view/ui/StatsView.tsx:62",
+                  "tag": "div",
+                  "kind": "section",
+                  "classes": "grid grid-cols-2 gap-2.5",
+                  "rect": {
+                    "x": 16,
+                    "y": 76,
+                    "w": 358,
+                    "h": 271
+                  },
+                  "styles": {
+                    "background": "#ffffff75",
+                    "borderRadius": "24px",
+                    "padding": "16px",
+                    "gap": "10px",
+                    "border": "1px solid #ffffffd9"
+                  },
+                  "children": [
+                    {
+                      "id": "n7",
+                      "name": "div",
+                      "component": "SalesStats",
+                      "componentPath": [
+                        "RenderErrorBoundary",
+                        "Component",
+                        "StatsView",
+                        "SalesStats"
+                      ],
+                      "sourceFile": "src/widgets/stats-view/ui/StatsView.tsx:62",
+                      "tag": "div",
+                      "kind": "section",
+                      "classes": "rd-card p-3",
+                      "rect": {
+                        "x": 33,
+                        "y": 93,
+                        "w": 157,
+                        "h": 128
+                      },
+                      "styles": {
+                        "background": "#ffffff",
+                        "borderRadius": "20px",
+                        "padding": "12px",
+                        "border": "1px solid #132f6117"
+                      },
+                      "children": [
+                        {
+                          "id": "n6",
+                          "name": "Oxirgi 1 oy · Tushum",
+                          "component": "SalesStats",
+                          "componentPath": [
+                            "RenderErrorBoundary",
+                            "Component",
+                            "StatsView",
+                            "SalesStats"
+                          ],
+                          "sourceFile": "src/widgets/stats-view/ui/StatsView.tsx:62",
+                          "tag": "span",
+                          "kind": "text",
+                          "text": "Oxirgi 1 oy · Tushum",
+                          "classes": "text-[11.5px] font-medium text-text-secondary",
+                          "rect": {
+                            "x": 46,
+                            "y": 113,
+                            "w": 110,
+                            "h": 14
+                          },
+                          "styles": {
+                            "fontFamily": "Inter",
+                            "fontSize": "12px",
+                            "fontWeight": "500",
+                            "lineHeight": "17px",
+                            "color": "#4e5f7e"
+                          }
+                        }
+                      ]
+                    },
+                    {
+                      "id": "n9",
+                      "name": "div",
+                      "component": "SalesStats",
+                      "componentPath": [
+                        "RenderErrorBoundary",
+                        "Component",
+                        "StatsView",
+                        "SalesStats"
+                      ],
+                      "sourceFile": "src/widgets/stats-view/ui/StatsView.tsx:62",
+                      "tag": "div",
+                      "kind": "section",
+                      "classes": "rd-card p-3",
+                      "rect": {
+                        "x": 200,
+                        "y": 93,
+                        "w": 157,
+                        "h": 128
+                      },
+                      "styles": {
+                        "background": "#ffffff",
+                        "borderRadius": "20px",
+                        "padding": "12px",
+                        "border": "1px solid #132f6117"
+                      },
+                      "children": [
+                        {
+                          "id": "n8",
+                          "name": "Buyurtmalar",
+                          "component": "SalesStats",
+                          "componentPath": [
+                            "RenderErrorBoundary",
+                            "Component",
+                            "StatsView",
+                            "SalesStats"
+                          ],
+                          "sourceFile": "src/widgets/stats-view/ui/StatsView.tsx:62",
+                          "tag": "span",
+                          "kind": "text",
+                          "text": "Buyurtmalar",
+                          "classes": "text-[11.5px] font-medium text-text-secondary",
+                          "rect": {
+                            "x": 213,
+                            "y": 113,
+                            "w": 67,
+                            "h": 14
+                          },
+                          "styles": {
+                            "fontFamily": "Inter",
+                            "fontSize": "12px",
+                            "fontWeight": "500",
+                            "lineHeight": "17px",
+                            "color": "#4e5f7e"
+                          }
+                        }
+                      ]
+                    },
+                    {
+                      "id": "n11",
+                      "name": "div",
+                      "component": "SalesStats",
+                      "componentPath": [
+                        "RenderErrorBoundary",
+                        "Component",
+                        "StatsView",
+                        "SalesStats"
+                      ],
+                      "sourceFile": "src/widgets/stats-view/ui/StatsView.tsx:62",
+                      "tag": "div",
+                      "kind": "section",
+                      "classes": "rd-card p-3",
+                      "rect": {
+                        "x": 33,
+                        "y": 230,
+                        "w": 157,
+                        "h": 99
+                      },
+                      "styles": {
+                        "background": "#ffffff",
+                        "borderRadius": "20px",
+                        "padding": "12px",
+                        "border": "1px solid #132f6117"
+                      },
+                      "children": [
+                        {
+                          "id": "n10",
+                          "name": "O'rtacha chek",
+                          "component": "SalesStats",
+                          "componentPath": [
+                            "RenderErrorBoundary",
+                            "Component",
+                            "StatsView",
+                            "SalesStats"
+                          ],
+                          "sourceFile": "src/widgets/stats-view/ui/StatsView.tsx:62",
+                          "tag": "span",
+                          "kind": "text",
+                          "text": "O'rtacha chek",
+                          "classes": "text-[11.5px] font-medium text-text-secondary",
+                          "rect": {
+                            "x": 46,
+                            "y": 250,
+                            "w": 77,
+                            "h": 14
+                          },
+                          "styles": {
+                            "fontFamily": "Inter",
+                            "fontSize": "12px",
+                            "fontWeight": "500",
+                            "lineHeight": "17px",
+                            "color": "#4e5f7e"
+                          }
+                        }
+                      ]
+                    },
+                    {
+                      "id": "n13",
+                      "name": "div",
+                      "component": "SalesStats",
+                      "componentPath": [
+                        "RenderErrorBoundary",
+                        "Component",
+                        "StatsView",
+                        "SalesStats"
+                      ],
+                      "sourceFile": "src/widgets/stats-view/ui/StatsView.tsx:62",
+                      "tag": "div",
+                      "kind": "section",
+                      "classes": "rd-card p-3",
+                      "rect": {
+                        "x": 200,
+                        "y": 230,
+                        "w": 157,
+                        "h": 99
+                      },
+                      "styles": {
+                        "background": "#ffffff",
+                        "borderRadius": "20px",
+                        "padding": "12px",
+                        "border": "1px solid #132f6117"
+                      },
+                      "children": [
+                        {
+                          "id": "n12",
+                          "name": "Konversiya",
+                          "component": "SalesStats",
+                          "componentPath": [
+                            "RenderErrorBoundary",
+                            "Component",
+                            "StatsView",
+                            "SalesStats"
+                          ],
+                          "sourceFile": "src/widgets/stats-view/ui/StatsView.tsx:62",
+                          "tag": "span",
+                          "kind": "text",
+                          "text": "Konversiya",
+                          "classes": "text-[11.5px] font-medium text-text-secondary",
+                          "rect": {
+                            "x": 213,
+                            "y": 250,
+                            "w": 61,
+                            "h": 14
+                          },
+                          "styles": {
+                            "fontFamily": "Inter",
+                            "fontSize": "12px",
+                            "fontWeight": "500",
+                            "lineHeight": "17px",
+                            "color": "#4e5f7e"
+                          }
+                        }
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "id": "n16",
+                  "name": "div",
+                  "component": "SalesStats",
+                  "componentPath": [
+                    "RenderErrorBoundary",
+                    "Component",
+                    "StatsView",
+                    "SalesStats"
+                  ],
+                  "sourceFile": "src/widgets/stats-view/ui/StatsView.tsx:62",
+                  "tag": "div",
+                  "kind": "section",
+                  "classes": "rd-card flex items-center gap-2 px-3.5 py-2.5 text-xs",
+                  "rect": {
+                    "x": 16,
+                    "y": 358,
+                    "w": 358,
+                    "h": 50
+                  },
+                  "styles": {
+                    "background": "#ffffff75",
+                    "borderRadius": "24px",
+                    "padding": "16px",
+                    "gap": "8px",
+                    "border": "1px solid #ffffffd9"
+                  },
+                  "children": [
+                    {
+                      "id": "n15",
+                      "name": "Sparkles",
+                      "component": "Sparkles",
+                      "componentPath": [
+                        "Component",
+                        "StatsView",
+                        "SalesStats",
+                        "Sparkles"
+                      ],
+                      "sourceFile": "src/widgets/sales-stats/ui/SalesStats.tsx:322",
+                      "tag": "svg",
+                      "kind": "component",
+                      "rect": {
+                        "x": 33,
+                        "y": 376,
+                        "w": 14,
+                        "h": 14
+                      },
+                      "styles": {}
+                    }
+                  ]
+                },
+                {
+                  "id": "n28",
+                  "name": "section",
+                  "component": "SalesStats",
+                  "componentPath": [
+                    "RenderErrorBoundary",
+                    "Component",
+                    "StatsView",
+                    "SalesStats"
+                  ],
+                  "sourceFile": "src/widgets/stats-view/ui/StatsView.tsx:62",
+                  "tag": "section",
+                  "kind": "section",
+                  "classes": "rd-card p-3.5",
+                  "rect": {
+                    "x": 16,
+                    "y": 420,
+                    "w": 358,
+                    "h": 332
+                  },
+                  "styles": {
+                    "background": "#ffffff75",
+                    "borderRadius": "24px",
+                    "padding": "16px",
+                    "border": "1px solid #ffffffd9"
+                  },
+                  "children": [
+                    {
+                      "id": "n20",
+                      "name": "div",
+                      "component": "SalesStats",
+                      "componentPath": [
+                        "RenderErrorBoundary",
+                        "Component",
+                        "StatsView",
+                        "SalesStats"
+                      ],
+                      "sourceFile": "src/widgets/stats-view/ui/StatsView.tsx:62",
+                      "tag": "div",
+                      "kind": "section",
+                      "classes": "mb-3 inline-flex rounded-full bg-bg-subtle p-0.5 text-xs font-semibold",
+                      "rect": {
+                        "x": 33,
+                        "y": 437,
+                        "w": 209,
+                        "h": 28
+                      },
+                      "styles": {
+                        "background": "#f3ede4",
+                        "borderRadius": "33554400px",
+                        "padding": "2px"
+                      },
+                      "children": [
+                        {
+                          "id": "n17",
+                          "name": "Button · Tushum",
+                          "component": "SalesStats",
+                          "componentPath": [
+                            "RenderErrorBoundary",
+                            "Component",
+                            "StatsView",
+                            "SalesStats"
+                          ],
+                          "sourceFile": "src/widgets/stats-view/ui/StatsView.tsx:62",
+                          "tag": "button",
+                          "kind": "button",
+                          "text": "Tushum",
+                          "classes": "rounded-full px-3 py-1 transition-colors bg-owner text-white",
+                          "rect": {
+                            "x": 35,
+                            "y": 439,
+                            "w": 70,
+                            "h": 24
+                          },
+                          "styles": {
+                            "fontFamily": "Inter",
+                            "fontSize": "12px",
+                            "fontWeight": "600",
+                            "lineHeight": "16px",
+                            "color": "#ffffff",
+                            "background": "#132f61",
+                            "borderRadius": "33554400px",
+                            "padding": "4px 12px"
+                          }
+                        },
+                        {
+                          "id": "n18",
+                          "name": "Button · Tashriflar",
+                          "component": "SalesStats",
+                          "componentPath": [
+                            "RenderErrorBoundary",
+                            "Component",
+                            "StatsView",
+                            "SalesStats"
+                          ],
+                          "sourceFile": "src/widgets/stats-view/ui/StatsView.tsx:62",
+                          "tag": "button",
+                          "kind": "button",
+                          "text": "Tashriflar",
+                          "classes": "rounded-full px-3 py-1 transition-colors text-text-secondary",
+                          "rect": {
+                            "x": 105,
+                            "y": 439,
+                            "w": 79,
+                            "h": 24
+                          },
+                          "styles": {
+                            "fontFamily": "Inter",
+                            "fontSize": "12px",
+                            "fontWeight": "600",
+                            "lineHeight": "16px",
+                            "color": "#4e5f7e",
+                            "borderRadius": "33554400px",
+                            "padding": "4px 12px"
+                          }
+                        },
+                        {
+                          "id": "n19",
+                          "name": "Button · Oylar",
+                          "component": "SalesStats",
+                          "componentPath": [
+                            "RenderErrorBoundary",
+                            "Component",
+                            "StatsView",
+                            "SalesStats"
+                          ],
+                          "sourceFile": "src/widgets/stats-view/ui/StatsView.tsx:62",
+                          "tag": "button",
+                          "kind": "button",
+                          "text": "Oylar",
+                          "classes": "rounded-full px-3 py-1 transition-colors text-text-secondary",
+                          "rect": {
+                            "x": 185,
+                            "y": 439,
+                            "w": 55,
+                            "h": 24
+                          },
+                          "styles": {
+                            "fontFamily": "Inter",
+                            "fontSize": "12px",
+                            "fontWeight": "600",
+                            "lineHeight": "16px",
+                            "color": "#4e5f7e",
+                            "borderRadius": "33554400px",
+                            "padding": "4px 12px"
+                          }
+                        }
+                      ]
+                    },
+                    {
+                      "id": "n27",
+                      "name": "RevenueTrendChart",
+                      "component": "RevenueTrendChart",
+                      "componentPath": [
+                        "Component",
+                        "StatsView",
+                        "SalesStats",
+                        "RevenueTrendChart"
+                      ],
+                      "sourceFile": "src/widgets/sales-stats/ui/SalesStats.tsx:353",
+                      "tag": "div",
+                      "kind": "component",
+                      "classes": "flex flex-col gap-2",
+                      "rect": {
+                        "x": 33,
+                        "y": 477,
+                        "w": 324,
+                        "h": 258
+                      },
+                      "styles": {
+                        "gap": "8px"
+                      },
+                      "children": [
+                        {
+                          "id": "n21",
+                          "name": "Zr",
+                          "component": "Zr",
+                          "componentPath": [
+                            "StatsView",
+                            "SalesStats",
+                            "RevenueTrendChart",
+                            "Zr"
+                          ],
+                          "sourceFile": "src/features/revenue-trend-chart/ui/RevenueTrendChart.tsx:104",
+                          "tag": "h4",
+                          "kind": "component",
+                          "text": "Umumiy savdo",
+                          "classes": "tgui-c3e2e598bd70eee6 tgui-080a44e6ac3f4d27 tgui-5b8bdfbd2af10f59 tgui-45c5f45d3e9105f4",
+                          "rect": {
+                            "x": 33,
+                            "y": 479,
+                            "w": 130,
+                            "h": 25
+                          },
+                          "styles": {
+                            "fontFamily": "system-ui",
+                            "fontSize": "20px",
+                            "fontWeight": "400",
+                            "lineHeight": "25px",
+                            "color": "#132f61"
+                          }
+                        },
+                        {
+                          "id": "n24",
+                          "name": "SelectPill",
+                          "component": "SelectPill",
+                          "componentPath": [
+                            "StatsView",
+                            "SalesStats",
+                            "RevenueTrendChart",
+                            "SelectPill"
+                          ],
+                          "sourceFile": "src/features/revenue-trend-chart/ui/RevenueTrendChart.tsx:105",
+                          "tag": "label",
+                          "kind": "component",
+                          "classes": "relative inline-flex items-center gap-1 shrink-0 rounded-full bg-accent-soft text-accent",
+                          "rect": {
+                            "x": 256,
+                            "y": 477,
+                            "w": 101,
+                            "h": 28
+                          },
+                          "styles": {
+                            "background": "#ee51281f",
+                            "borderRadius": "33554400px",
+                            "padding": "6px 8px 6px 12px",
+                            "gap": "4px"
+                          },
+                          "children": [
+                            {
+                              "id": "n22",
+                              "name": "Oxirgi 1 oy",
+                              "component": "SelectPill",
+                              "componentPath": [
+                                "StatsView",
+                                "SalesStats",
+                                "RevenueTrendChart",
+                                "SelectPill"
+                              ],
+                              "sourceFile": "src/features/revenue-trend-chart/ui/RevenueTrendChart.tsx:105",
+                              "tag": "span",
+                              "kind": "text",
+                              "text": "Oxirgi 1 oy",
+                              "classes": "tabular-nums",
+                              "rect": {
+                                "x": 268,
+                                "y": 483,
+                                "w": 63,
+                                "h": 16
+                              },
+                              "styles": {
+                                "fontFamily": "Inter",
+                                "fontSize": "12px",
+                                "fontWeight": "600",
+                                "lineHeight": "16px",
+                                "color": "#ee5128"
+                              }
+                            },
+                            {
+                              "id": "n23",
+                              "name": "ChevronDown",
+                              "component": "ChevronDown",
+                              "componentPath": [
+                                "SalesStats",
+                                "RevenueTrendChart",
+                                "SelectPill",
+                                "ChevronDown"
+                              ],
+                              "sourceFile": "src/shared/ui/select-pill/index.tsx:26",
+                              "tag": "svg",
+                              "kind": "component",
+                              "rect": {
+                                "x": 335,
+                                "y": 484,
+                                "w": 14,
+                                "h": 14
+                              },
+                              "styles": {}
+                            }
+                          ]
+                        },
+                        {
+                          "id": "n25",
+                          "name": "13 mln 270 ming so'm",
+                          "component": "RevenueTrendChart",
+                          "componentPath": [
+                            "Component",
+                            "StatsView",
+                            "SalesStats",
+                            "RevenueTrendChart"
+                          ],
+                          "sourceFile": "src/widgets/sales-stats/ui/SalesStats.tsx:353",
+                          "tag": "span",
+                          "kind": "text",
+                          "text": "13 mln 270 ming so'm",
+                          "classes": "tgui-c3e2e598bd70eee6 tgui-080a44e6ac3f4d27 tgui-809f1f8a3f64154d tgui-65c206f0fd891b6b",
+                          "rect": {
+                            "x": 33,
+                            "y": 513,
+                            "w": 174,
+                            "h": 22
+                          },
+                          "styles": {
+                            "fontFamily": "system-ui",
+                            "fontSize": "17px",
+                            "fontWeight": "600",
+                            "lineHeight": "22px",
+                            "color": "#132f61"
+                          }
+                        },
+                        {
+                          "id": "n26",
+                          "name": "71 ta buyurtma",
+                          "component": "RevenueTrendChart",
+                          "componentPath": [
+                            "Component",
+                            "StatsView",
+                            "SalesStats",
+                            "RevenueTrendChart"
+                          ],
+                          "sourceFile": "src/widgets/sales-stats/ui/SalesStats.tsx:353",
+                          "tag": "span",
+                          "kind": "text",
+                          "text": "71 ta buyurtma",
+                          "classes": "tgui-c3e2e598bd70eee6 tgui-080a44e6ac3f4d27 tgui-5b8bdfbd2af10f59 tgui-2916d621b0ea5857 text-text-secondary",
+                          "rect": {
+                            "x": 215,
+                            "y": 517,
+                            "w": 90,
+                            "h": 16
+                          },
+                          "styles": {
+                            "fontFamily": "system-ui",
+                            "fontSize": "13px",
+                            "fontWeight": "400",
+                            "lineHeight": "16px",
+                            "color": "#4e5f7e"
+                          }
+                        }
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "id": "n78",
+                  "name": "section",
+                  "component": "SalesStats",
+                  "componentPath": [
+                    "RenderErrorBoundary",
+                    "Component",
+                    "StatsView",
+                    "SalesStats"
+                  ],
+                  "sourceFile": "src/widgets/stats-view/ui/StatsView.tsx:62",
+                  "tag": "section",
+                  "kind": "section",
+                  "classes": "rd-card flex flex-col gap-2 p-3.5",
+                  "rect": {
+                    "x": 16,
+                    "y": 764,
+                    "w": 358,
+                    "h": 490
+                  },
+                  "styles": {
+                    "background": "#ffffff75",
+                    "borderRadius": "24px",
+                    "padding": "16px",
+                    "gap": "8px",
+                    "border": "1px solid #ffffffd9"
+                  },
+                  "children": [
+                    {
+                      "id": "n29",
+                      "name": "Top mahsulotlar",
+                      "component": "SalesStats",
+                      "componentPath": [
+                        "RenderErrorBoundary",
+                        "Component",
+                        "StatsView",
+                        "SalesStats"
+                      ],
+                      "sourceFile": "src/widgets/stats-view/ui/StatsView.tsx:62",
+                      "tag": "h2",
+                      "kind": "text",
+                      "text": "Top mahsulotlar",
+                      "classes": "text-[14px] font-semibold text-text",
+                      "rect": {
+                        "x": 33,
+                        "y": 781,
+                        "w": 109,
+                        "h": 21
+                      },
+                      "styles": {
+                        "fontFamily": "Inter",
+                        "fontSize": "14px",
+                        "fontWeight": "600",
+                        "lineHeight": "21px",
+                        "color": "#132f61"
+                      }
+                    },
+                    {
+                      "id": "n30",
+                      "name": "2026 · 5 ta",
+                      "component": "SalesStats",
+                      "componentPath": [
+                        "RenderErrorBoundary",
+                        "Component",
+                        "StatsView",
+                        "SalesStats"
+                      ],
+                      "sourceFile": "src/widgets/stats-view/ui/StatsView.tsx:62",
+                      "tag": "span",
+                      "kind": "text",
+                      "text": "2026 · 5 ta",
+                      "classes": "tgui-c3e2e598bd70eee6 tgui-080a44e6ac3f4d27 tgui-5b8bdfbd2af10f59 tgui-2916d621b0ea5857 text-text-tertiary",
+                      "rect": {
+                        "x": 291,
+                        "y": 784,
+                        "w": 66,
+                        "h": 16
+                      },
+                      "styles": {
+                        "fontFamily": "system-ui",
+                        "fontSize": "13px",
+                        "fontWeight": "400",
+                        "lineHeight": "16px",
+                        "color": "#64748b"
+                      }
+                    },
+                    {
+                      "id": "n76",
+                      "name": "ProductRankList",
+                      "component": "ProductRankList",
+                      "componentPath": [
+                        "Component",
+                        "StatsView",
+                        "SalesStats",
+                        "ProductRankList"
+                      ],
+                      "sourceFile": "src/widgets/sales-stats/ui/SalesStats.tsx:466",
+                      "tag": "div",
+                      "kind": "component",
+                      "classes": "rounded-2xl bg-bg-subtle overflow-hidden",
+                      "rect": {
+                        "x": 33,
+                        "y": 810,
+                        "w": 324,
+                        "h": 403
+                      },
+                      "styles": {
+                        "background": "#f3ede4",
+                        "borderRadius": "16px"
+                      },
+                      "children": [
+                        {
+                          "id": "n39",
+                          "name": "LinkWithRef",
+                          "component": "LinkWithRef",
+                          "componentPath": [
+                            "StatsView",
+                            "SalesStats",
+                            "ProductRankList",
+                            "LinkWithRef"
+                          ],
+                          "sourceFile": "src/widgets/sales-stats/ui/SalesStats.tsx:140",
+                          "tag": "a",
+                          "kind": "button",
+                          "classes": "relative flex items-center gap-3 pl-3 pr-2 py-3 active:bg-border/40",
+                          "rect": {
+                            "x": 33,
+                            "y": 810,
+                            "w": 324,
+                            "h": 81
+                          },
+                          "styles": {
+                            "fontFamily": "Inter",
+                            "fontSize": "16px",
+                            "fontWeight": "400",
+                            "lineHeight": "24px",
+                            "color": "#132f61",
+                            "padding": "12px 8px 12px 12px",
+                            "gap": "12px"
+                          },
+                          "children": [
+                            {
+                              "id": "n31",
+                              "name": "1",
+                              "component": "LinkWithRef",
+                              "componentPath": [
+                                "StatsView",
+                                "SalesStats",
+                                "ProductRankList",
+                                "LinkWithRef"
+                              ],
+                              "sourceFile": "src/widgets/sales-stats/ui/SalesStats.tsx:140",
+                              "tag": "span",
+                              "kind": "text",
+                              "text": "1",
+                              "classes": "flex items-center justify-center shrink-0 w-7 h-7 rounded-full text-xs",
+                              "rect": {
+                                "x": 45,
+                                "y": 836,
+                                "w": 28,
+                                "h": 28
+                              },
+                              "styles": {
+                                "fontFamily": "Inter",
+                                "fontSize": "12px",
+                                "fontWeight": "600",
+                                "lineHeight": "16px",
+                                "color": "#ee5128",
+                                "background": "#ee51281f",
+                                "borderRadius": "33554400px"
+                              }
+                            },
+                            {
+                              "id": "n32",
+                              "name": "30 kunlik o'qish odati kursi",
+                              "component": "LinkWithRef",
+                              "componentPath": [
+                                "StatsView",
+                                "SalesStats",
+                                "ProductRankList",
+                                "LinkWithRef"
+                              ],
+                              "sourceFile": "src/widgets/sales-stats/ui/SalesStats.tsx:140",
+                              "tag": "span",
+                              "kind": "text",
+                              "text": "30 kunlik o'qish odati kursi",
+                              "classes": "text-[15px] text-text font-medium truncate",
+                              "rect": {
+                                "x": 85,
+                                "y": 824,
+                                "w": 84,
+                                "h": 23
+                              },
+                              "styles": {
+                                "fontFamily": "Inter",
+                                "fontSize": "15px",
+                                "fontWeight": "500",
+                                "lineHeight": "23px",
+                                "color": "#132f61"
+                              }
+                            },
+                            {
+                              "id": "n33",
+                              "name": "8 mln 320 ming",
+                              "component": "LinkWithRef",
+                              "componentPath": [
+                                "StatsView",
+                                "SalesStats",
+                                "ProductRankList",
+                                "LinkWithRef"
+                              ],
+                              "sourceFile": "src/widgets/sales-stats/ui/SalesStats.tsx:140",
+                              "tag": "span",
+                              "kind": "text",
+                              "text": "8 mln 320 ming",
+                              "classes": "text-[15px] text-text font-semibold tabular-nums",
+                              "rect": {
+                                "x": 177,
+                                "y": 825,
+                                "w": 113,
+                                "h": 19
+                              },
+                              "styles": {
+                                "fontFamily": "Inter",
+                                "fontSize": "15px",
+                                "fontWeight": "600",
+                                "lineHeight": "23px",
+                                "color": "#132f61"
+                              }
+                            },
+                            {
+                              "id": "n34",
+                              "name": "so'm",
+                              "component": "LinkWithRef",
+                              "componentPath": [
+                                "StatsView",
+                                "SalesStats",
+                                "ProductRankList",
+                                "LinkWithRef"
+                              ],
+                              "sourceFile": "src/widgets/sales-stats/ui/SalesStats.tsx:140",
+                              "tag": "span",
+                              "kind": "text",
+                              "text": "so'm",
+                              "classes": "text-xs text-text-secondary",
+                              "rect": {
+                                "x": 290,
+                                "y": 828,
+                                "w": 31,
+                                "h": 15
+                              },
+                              "styles": {
+                                "fontFamily": "Inter",
+                                "fontSize": "12px",
+                                "fontWeight": "400",
+                                "lineHeight": "16px",
+                                "color": "#4e5f7e"
+                              }
+                            },
+                            {
+                              "id": "n35",
+                              "name": "div",
+                              "component": "LinkWithRef",
+                              "componentPath": [
+                                "StatsView",
+                                "SalesStats",
+                                "ProductRankList",
+                                "LinkWithRef"
+                              ],
+                              "sourceFile": "src/widgets/sales-stats/ui/SalesStats.tsx:140",
+                              "tag": "div",
+                              "kind": "section",
+                              "classes": "h-full rounded-full bg-accent",
+                              "rect": {
+                                "x": 85,
+                                "y": 853,
+                                "w": 80,
+                                "h": 4
+                              },
+                              "styles": {
+                                "background": "#ee5128",
+                                "borderRadius": "33554400px"
+                              }
+                            },
+                            {
+                              "id": "n36",
+                              "name": "64 dona sotildi",
+                              "component": "LinkWithRef",
+                              "componentPath": [
+                                "StatsView",
+                                "SalesStats",
+                                "ProductRankList",
+                                "LinkWithRef"
+                              ],
+                              "sourceFile": "src/widgets/sales-stats/ui/SalesStats.tsx:140",
+                              "tag": "span",
+                              "kind": "text",
+                              "text": "64 dona sotildi",
+                              "rect": {
+                                "x": 85,
+                                "y": 863,
+                                "w": 84,
+                                "h": 16
+                              },
+                              "styles": {
+                                "fontFamily": "Inter",
+                                "fontSize": "12px",
+                                "fontWeight": "400",
+                                "lineHeight": "16px",
+                                "color": "#4e5f7e"
+                              }
+                            },
+                            {
+                              "id": "n37",
+                              "name": "34%",
+                              "component": "LinkWithRef",
+                              "componentPath": [
+                                "StatsView",
+                                "SalesStats",
+                                "ProductRankList",
+                                "LinkWithRef"
+                              ],
+                              "sourceFile": "src/widgets/sales-stats/ui/SalesStats.tsx:140",
+                              "tag": "span",
+                              "kind": "text",
+                              "text": "34%",
+                              "rect": {
+                                "x": 294,
+                                "y": 863,
+                                "w": 27,
+                                "h": 16
+                              },
+                              "styles": {
+                                "fontFamily": "Inter",
+                                "fontSize": "12px",
+                                "fontWeight": "400",
+                                "lineHeight": "16px",
+                                "color": "#4e5f7e"
+                              }
+                            },
+                            {
+                              "id": "n38",
+                              "name": "ChevronRight",
+                              "component": "ChevronRight",
+                              "componentPath": [
+                                "SalesStats",
+                                "ProductRankList",
+                                "LinkWithRef",
+                                "ChevronRight"
+                              ],
+                              "sourceFile": "src/widgets/sales-stats/ui/SalesStats.tsx:127",
+                              "tag": "svg",
+                              "kind": "component",
+                              "rect": {
+                                "x": 333,
+                                "y": 842,
+                                "w": 16,
+                                "h": 16
+                              },
+                              "styles": {}
+                            }
+                          ]
+                        },
+                        {
+                          "id": "n48",
+                          "name": "LinkWithRef",
+                          "component": "LinkWithRef",
+                          "componentPath": [
+                            "StatsView",
+                            "SalesStats",
+                            "ProductRankList",
+                            "LinkWithRef"
+                          ],
+                          "sourceFile": "src/widgets/sales-stats/ui/SalesStats.tsx:140",
+                          "tag": "a",
+                          "kind": "button",
+                          "classes": "relative flex items-center gap-3 pl-3 pr-2 py-3 active:bg-border/40",
+                          "rect": {
+                            "x": 33,
+                            "y": 891,
+                            "w": 324,
+                            "h": 81
+                          },
+                          "styles": {
+                            "fontFamily": "Inter",
+                            "fontSize": "16px",
+                            "fontWeight": "400",
+                            "lineHeight": "24px",
+                            "color": "#132f61",
+                            "padding": "12px 8px 12px 12px",
+                            "gap": "12px"
+                          },
+                          "children": [
+                            {
+                              "id": "n40",
+                              "name": "2",
+                              "component": "LinkWithRef",
+                              "componentPath": [
+                                "StatsView",
+                                "SalesStats",
+                                "ProductRankList",
+                                "LinkWithRef"
+                              ],
+                              "sourceFile": "src/widgets/sales-stats/ui/SalesStats.tsx:140",
+                              "tag": "span",
+                              "kind": "text",
+                              "text": "2",
+                              "classes": "flex items-center justify-center shrink-0 w-7 h-7 rounded-full text-xs",
+                              "rect": {
+                                "x": 45,
+                                "y": 917,
+                                "w": 28,
+                                "h": 28
+                              },
+                              "styles": {
+                                "fontFamily": "Inter",
+                                "fontSize": "12px",
+                                "fontWeight": "600",
+                                "lineHeight": "16px",
+                                "color": "#ee5128",
+                                "background": "#ee51281f",
+                                "borderRadius": "33554400px"
+                              }
+                            },
+                            {
+                              "id": "n41",
+                              "name": "Farzand bilan sog'lom muloqot kursi",
+                              "component": "LinkWithRef",
+                              "componentPath": [
+                                "StatsView",
+                                "SalesStats",
+                                "ProductRankList",
+                                "LinkWithRef"
+                              ],
+                              "sourceFile": "src/widgets/sales-stats/ui/SalesStats.tsx:140",
+                              "tag": "span",
+                              "kind": "text",
+                              "text": "Farzand bilan sog'lom muloqot kursi",
+                              "classes": "text-[15px] text-text font-medium truncate",
+                              "rect": {
+                                "x": 85,
+                                "y": 905,
+                                "w": 84,
+                                "h": 23
+                              },
+                              "styles": {
+                                "fontFamily": "Inter",
+                                "fontSize": "15px",
+                                "fontWeight": "500",
+                                "lineHeight": "23px",
+                                "color": "#132f61"
+                              }
+                            },
+                            {
+                              "id": "n42",
+                              "name": "6 mln 765 ming",
+                              "component": "LinkWithRef",
+                              "componentPath": [
+                                "StatsView",
+                                "SalesStats",
+                                "ProductRankList",
+                                "LinkWithRef"
+                              ],
+                              "sourceFile": "src/widgets/sales-stats/ui/SalesStats.tsx:140",
+                              "tag": "span",
+                              "kind": "text",
+                              "text": "6 mln 765 ming",
+                              "classes": "text-[15px] text-text font-semibold tabular-nums",
+                              "rect": {
+                                "x": 177,
+                                "y": 906,
+                                "w": 113,
+                                "h": 19
+                              },
+                              "styles": {
+                                "fontFamily": "Inter",
+                                "fontSize": "15px",
+                                "fontWeight": "600",
+                                "lineHeight": "23px",
+                                "color": "#132f61"
+                              }
+                            },
+                            {
+                              "id": "n43",
+                              "name": "so'm",
+                              "component": "LinkWithRef",
+                              "componentPath": [
+                                "StatsView",
+                                "SalesStats",
+                                "ProductRankList",
+                                "LinkWithRef"
+                              ],
+                              "sourceFile": "src/widgets/sales-stats/ui/SalesStats.tsx:140",
+                              "tag": "span",
+                              "kind": "text",
+                              "text": "so'm",
+                              "classes": "text-xs text-text-secondary",
+                              "rect": {
+                                "x": 290,
+                                "y": 909,
+                                "w": 31,
+                                "h": 15
+                              },
+                              "styles": {
+                                "fontFamily": "Inter",
+                                "fontSize": "12px",
+                                "fontWeight": "400",
+                                "lineHeight": "16px",
+                                "color": "#4e5f7e"
+                              }
+                            },
+                            {
+                              "id": "n44",
+                              "name": "div",
+                              "component": "LinkWithRef",
+                              "componentPath": [
+                                "StatsView",
+                                "SalesStats",
+                                "ProductRankList",
+                                "LinkWithRef"
+                              ],
+                              "sourceFile": "src/widgets/sales-stats/ui/SalesStats.tsx:140",
+                              "tag": "div",
+                              "kind": "section",
+                              "classes": "h-full rounded-full bg-accent",
+                              "rect": {
+                                "x": 85,
+                                "y": 933,
+                                "w": 65,
+                                "h": 4
+                              },
+                              "styles": {
+                                "background": "#ee5128",
+                                "borderRadius": "33554400px"
+                              }
+                            },
+                            {
+                              "id": "n45",
+                              "name": "41 dona sotildi",
+                              "component": "LinkWithRef",
+                              "componentPath": [
+                                "StatsView",
+                                "SalesStats",
+                                "ProductRankList",
+                                "LinkWithRef"
+                              ],
+                              "sourceFile": "src/widgets/sales-stats/ui/SalesStats.tsx:140",
+                              "tag": "span",
+                              "kind": "text",
+                              "text": "41 dona sotildi",
+                              "rect": {
+                                "x": 85,
+                                "y": 943,
+                                "w": 84,
+                                "h": 16
+                              },
+                              "styles": {
+                                "fontFamily": "Inter",
+                                "fontSize": "12px",
+                                "fontWeight": "400",
+                                "lineHeight": "16px",
+                                "color": "#4e5f7e"
+                              }
+                            },
+                            {
+                              "id": "n46",
+                              "name": "28%",
+                              "component": "LinkWithRef",
+                              "componentPath": [
+                                "StatsView",
+                                "SalesStats",
+                                "ProductRankList",
+                                "LinkWithRef"
+                              ],
+                              "sourceFile": "src/widgets/sales-stats/ui/SalesStats.tsx:140",
+                              "tag": "span",
+                              "kind": "text",
+                              "text": "28%",
+                              "rect": {
+                                "x": 294,
+                                "y": 943,
+                                "w": 27,
+                                "h": 16
+                              },
+                              "styles": {
+                                "fontFamily": "Inter",
+                                "fontSize": "12px",
+                                "fontWeight": "400",
+                                "lineHeight": "16px",
+                                "color": "#4e5f7e"
+                              }
+                            },
+                            {
+                              "id": "n47",
+                              "name": "ChevronRight",
+                              "component": "ChevronRight",
+                              "componentPath": [
+                                "SalesStats",
+                                "ProductRankList",
+                                "LinkWithRef",
+                                "ChevronRight"
+                              ],
+                              "sourceFile": "src/widgets/sales-stats/ui/SalesStats.tsx:127",
+                              "tag": "svg",
+                              "kind": "component",
+                              "rect": {
+                                "x": 333,
+                                "y": 923,
+                                "w": 16,
+                                "h": 16
+                              },
+                              "styles": {}
+                            }
+                          ]
+                        },
+                        {
+                          "id": "n57",
+                          "name": "LinkWithRef",
+                          "component": "LinkWithRef",
+                          "componentPath": [
+                            "StatsView",
+                            "SalesStats",
+                            "ProductRankList",
+                            "LinkWithRef"
+                          ],
+                          "sourceFile": "src/widgets/sales-stats/ui/SalesStats.tsx:140",
+                          "tag": "a",
+                          "kind": "button",
+                          "classes": "relative flex items-center gap-3 pl-3 pr-2 py-3 active:bg-border/40",
+                          "rect": {
+                            "x": 33,
+                            "y": 971,
+                            "w": 324,
+                            "h": 81
+                          },
+                          "styles": {
+                            "fontFamily": "Inter",
+                            "fontSize": "16px",
+                            "fontWeight": "400",
+                            "lineHeight": "24px",
+                            "color": "#132f61",
+                            "padding": "12px 8px 12px 12px",
+                            "gap": "12px"
+                          },
+                          "children": [
+                            {
+                              "id": "n49",
+                              "name": "3",
+                              "component": "LinkWithRef",
+                              "componentPath": [
+                                "StatsView",
+                                "SalesStats",
+                                "ProductRankList",
+                                "LinkWithRef"
+                              ],
+                              "sourceFile": "src/widgets/sales-stats/ui/SalesStats.tsx:140",
+                              "tag": "span",
+                              "kind": "text",
+                              "text": "3",
+                              "classes": "flex items-center justify-center shrink-0 w-7 h-7 rounded-full text-xs",
+                              "rect": {
+                                "x": 45,
+                                "y": 997,
+                                "w": 28,
+                                "h": 28
+                              },
+                              "styles": {
+                                "fontFamily": "Inter",
+                                "fontSize": "12px",
+                                "fontWeight": "600",
+                                "lineHeight": "16px",
+                                "color": "#ee5128",
+                                "background": "#ee51281f",
+                                "borderRadius": "33554400px"
+                              }
+                            },
+                            {
+                              "id": "n50",
+                              "name": "Boshlang'ich ingliz tili mashq daftari",
+                              "component": "LinkWithRef",
+                              "componentPath": [
+                                "StatsView",
+                                "SalesStats",
+                                "ProductRankList",
+                                "LinkWithRef"
+                              ],
+                              "sourceFile": "src/widgets/sales-stats/ui/SalesStats.tsx:140",
+                              "tag": "span",
+                              "kind": "text",
+                              "text": "Boshlang'ich ingliz tili mashq daftari",
+                              "classes": "text-[15px] text-text font-medium truncate",
+                              "rect": {
+                                "x": 85,
+                                "y": 985,
+                                "w": 84,
+                                "h": 23
+                              },
+                              "styles": {
+                                "fontFamily": "Inter",
+                                "fontSize": "15px",
+                                "fontWeight": "500",
+                                "lineHeight": "23px",
+                                "color": "#132f61"
+                              }
+                            },
+                            {
+                              "id": "n51",
+                              "name": "3 mln 445 ming",
+                              "component": "LinkWithRef",
+                              "componentPath": [
+                                "StatsView",
+                                "SalesStats",
+                                "ProductRankList",
+                                "LinkWithRef"
+                              ],
+                              "sourceFile": "src/widgets/sales-stats/ui/SalesStats.tsx:140",
+                              "tag": "span",
+                              "kind": "text",
+                              "text": "3 mln 445 ming",
+                              "classes": "text-[15px] text-text font-semibold tabular-nums",
+                              "rect": {
+                                "x": 177,
+                                "y": 986,
+                                "w": 113,
+                                "h": 19
+                              },
+                              "styles": {
+                                "fontFamily": "Inter",
+                                "fontSize": "15px",
+                                "fontWeight": "600",
+                                "lineHeight": "23px",
+                                "color": "#132f61"
+                              }
+                            },
+                            {
+                              "id": "n52",
+                              "name": "so'm",
+                              "component": "LinkWithRef",
+                              "componentPath": [
+                                "StatsView",
+                                "SalesStats",
+                                "ProductRankList",
+                                "LinkWithRef"
+                              ],
+                              "sourceFile": "src/widgets/sales-stats/ui/SalesStats.tsx:140",
+                              "tag": "span",
+                              "kind": "text",
+                              "text": "so'm",
+                              "classes": "text-xs text-text-secondary",
+                              "rect": {
+                                "x": 290,
+                                "y": 989,
+                                "w": 31,
+                                "h": 15
+                              },
+                              "styles": {
+                                "fontFamily": "Inter",
+                                "fontSize": "12px",
+                                "fontWeight": "400",
+                                "lineHeight": "16px",
+                                "color": "#4e5f7e"
+                              }
+                            },
+                            {
+                              "id": "n53",
+                              "name": "div",
+                              "component": "LinkWithRef",
+                              "componentPath": [
+                                "StatsView",
+                                "SalesStats",
+                                "ProductRankList",
+                                "LinkWithRef"
+                              ],
+                              "sourceFile": "src/widgets/sales-stats/ui/SalesStats.tsx:140",
+                              "tag": "div",
+                              "kind": "section",
+                              "classes": "h-full rounded-full bg-accent",
+                              "rect": {
+                                "x": 85,
+                                "y": 1014,
+                                "w": 33,
+                                "h": 4
+                              },
+                              "styles": {
+                                "background": "#ee5128",
+                                "borderRadius": "33554400px"
+                              }
+                            },
+                            {
+                              "id": "n54",
+                              "name": "53 dona sotildi",
+                              "component": "LinkWithRef",
+                              "componentPath": [
+                                "StatsView",
+                                "SalesStats",
+                                "ProductRankList",
+                                "LinkWithRef"
+                              ],
+                              "sourceFile": "src/widgets/sales-stats/ui/SalesStats.tsx:140",
+                              "tag": "span",
+                              "kind": "text",
+                              "text": "53 dona sotildi",
+                              "rect": {
+                                "x": 85,
+                                "y": 1024,
+                                "w": 84,
+                                "h": 16
+                              },
+                              "styles": {
+                                "fontFamily": "Inter",
+                                "fontSize": "12px",
+                                "fontWeight": "400",
+                                "lineHeight": "16px",
+                                "color": "#4e5f7e"
+                              }
+                            },
+                            {
+                              "id": "n55",
+                              "name": "14%",
+                              "component": "LinkWithRef",
+                              "componentPath": [
+                                "StatsView",
+                                "SalesStats",
+                                "ProductRankList",
+                                "LinkWithRef"
+                              ],
+                              "sourceFile": "src/widgets/sales-stats/ui/SalesStats.tsx:140",
+                              "tag": "span",
+                              "kind": "text",
+                              "text": "14%",
+                              "rect": {
+                                "x": 294,
+                                "y": 1024,
+                                "w": 27,
+                                "h": 16
+                              },
+                              "styles": {
+                                "fontFamily": "Inter",
+                                "fontSize": "12px",
+                                "fontWeight": "400",
+                                "lineHeight": "16px",
+                                "color": "#4e5f7e"
+                              }
+                            },
+                            {
+                              "id": "n56",
+                              "name": "ChevronRight",
+                              "component": "ChevronRight",
+                              "componentPath": [
+                                "SalesStats",
+                                "ProductRankList",
+                                "LinkWithRef",
+                                "ChevronRight"
+                              ],
+                              "sourceFile": "src/widgets/sales-stats/ui/SalesStats.tsx:127",
+                              "tag": "svg",
+                              "kind": "component",
+                              "rect": {
+                                "x": 333,
+                                "y": 1003,
+                                "w": 16,
+                                "h": 16
+                              },
+                              "styles": {}
+                            }
+                          ]
+                        },
+                        {
+                          "id": "n66",
+                          "name": "LinkWithRef",
+                          "component": "LinkWithRef",
+                          "componentPath": [
+                            "StatsView",
+                            "SalesStats",
+                            "ProductRankList",
+                            "LinkWithRef"
+                          ],
+                          "sourceFile": "src/widgets/sales-stats/ui/SalesStats.tsx:140",
+                          "tag": "a",
+                          "kind": "button",
+                          "classes": "relative flex items-center gap-3 pl-3 pr-2 py-3 active:bg-border/40",
+                          "rect": {
+                            "x": 33,
+                            "y": 1052,
+                            "w": 324,
+                            "h": 81
+                          },
+                          "styles": {
+                            "fontFamily": "Inter",
+                            "fontSize": "16px",
+                            "fontWeight": "400",
+                            "lineHeight": "24px",
+                            "color": "#132f61",
+                            "padding": "12px 8px 12px 12px",
+                            "gap": "12px"
+                          },
+                          "children": [
+                            {
+                              "id": "n58",
+                              "name": "4",
+                              "component": "LinkWithRef",
+                              "componentPath": [
+                                "StatsView",
+                                "SalesStats",
+                                "ProductRankList",
+                                "LinkWithRef"
+                              ],
+                              "sourceFile": "src/widgets/sales-stats/ui/SalesStats.tsx:140",
+                              "tag": "span",
+                              "kind": "text",
+                              "text": "4",
+                              "classes": "flex items-center justify-center shrink-0 w-7 h-7 rounded-full text-xs",
+                              "rect": {
+                                "x": 45,
+                                "y": 1078,
+                                "w": 28,
+                                "h": 28
+                              },
+                              "styles": {
+                                "fontFamily": "Inter",
+                                "fontSize": "12px",
+                                "fontWeight": "600",
+                                "lineHeight": "16px",
+                                "color": "#4e5f7e",
+                                "background": "#f8f4ee",
+                                "borderRadius": "33554400px"
+                              }
+                            },
+                            {
+                              "id": "n59",
+                              "name": "Montessori uy mashg'ulotlari (0-6 yosh)",
+                              "component": "LinkWithRef",
+                              "componentPath": [
+                                "StatsView",
+                                "SalesStats",
+                                "ProductRankList",
+                                "LinkWithRef"
+                              ],
+                              "sourceFile": "src/widgets/sales-stats/ui/SalesStats.tsx:140",
+                              "tag": "span",
+                              "kind": "text",
+                              "text": "Montessori uy mashg'ulotlari (0-6 yosh)",
+                              "classes": "text-[15px] text-text font-medium truncate",
+                              "rect": {
+                                "x": 85,
+                                "y": 1066,
+                                "w": 84,
+                                "h": 23
+                              },
+                              "styles": {
+                                "fontFamily": "Inter",
+                                "fontSize": "15px",
+                                "fontWeight": "500",
+                                "lineHeight": "23px",
+                                "color": "#132f61"
+                              }
+                            },
+                            {
+                              "id": "n60",
+                              "name": "3 mln 344 ming",
+                              "component": "LinkWithRef",
+                              "componentPath": [
+                                "StatsView",
+                                "SalesStats",
+                                "ProductRankList",
+                                "LinkWithRef"
+                              ],
+                              "sourceFile": "src/widgets/sales-stats/ui/SalesStats.tsx:140",
+                              "tag": "span",
+                              "kind": "text",
+                              "text": "3 mln 344 ming",
+                              "classes": "text-[15px] text-text font-semibold tabular-nums",
+                              "rect": {
+                                "x": 177,
+                                "y": 1067,
+                                "w": 113,
+                                "h": 19
+                              },
+                              "styles": {
+                                "fontFamily": "Inter",
+                                "fontSize": "15px",
+                                "fontWeight": "600",
+                                "lineHeight": "23px",
+                                "color": "#132f61"
+                              }
+                            },
+                            {
+                              "id": "n61",
+                              "name": "so'm",
+                              "component": "LinkWithRef",
+                              "componentPath": [
+                                "StatsView",
+                                "SalesStats",
+                                "ProductRankList",
+                                "LinkWithRef"
+                              ],
+                              "sourceFile": "src/widgets/sales-stats/ui/SalesStats.tsx:140",
+                              "tag": "span",
+                              "kind": "text",
+                              "text": "so'm",
+                              "classes": "text-xs text-text-secondary",
+                              "rect": {
+                                "x": 290,
+                                "y": 1070,
+                                "w": 31,
+                                "h": 15
+                              },
+                              "styles": {
+                                "fontFamily": "Inter",
+                                "fontSize": "12px",
+                                "fontWeight": "400",
+                                "lineHeight": "16px",
+                                "color": "#4e5f7e"
+                              }
+                            },
+                            {
+                              "id": "n62",
+                              "name": "div",
+                              "component": "LinkWithRef",
+                              "componentPath": [
+                                "StatsView",
+                                "SalesStats",
+                                "ProductRankList",
+                                "LinkWithRef"
+                              ],
+                              "sourceFile": "src/widgets/sales-stats/ui/SalesStats.tsx:140",
+                              "tag": "div",
+                              "kind": "section",
+                              "classes": "h-full rounded-full bg-accent",
+                              "rect": {
+                                "x": 85,
+                                "y": 1094,
+                                "w": 32,
+                                "h": 4
+                              },
+                              "styles": {
+                                "background": "#ee5128",
+                                "borderRadius": "33554400px"
+                              }
+                            },
+                            {
+                              "id": "n63",
+                              "name": "38 dona sotildi",
+                              "component": "LinkWithRef",
+                              "componentPath": [
+                                "StatsView",
+                                "SalesStats",
+                                "ProductRankList",
+                                "LinkWithRef"
+                              ],
+                              "sourceFile": "src/widgets/sales-stats/ui/SalesStats.tsx:140",
+                              "tag": "span",
+                              "kind": "text",
+                              "text": "38 dona sotildi",
+                              "rect": {
+                                "x": 85,
+                                "y": 1104,
+                                "w": 84,
+                                "h": 16
+                              },
+                              "styles": {
+                                "fontFamily": "Inter",
+                                "fontSize": "12px",
+                                "fontWeight": "400",
+                                "lineHeight": "16px",
+                                "color": "#4e5f7e"
+                              }
+                            },
+                            {
+                              "id": "n64",
+                              "name": "14%",
+                              "component": "LinkWithRef",
+                              "componentPath": [
+                                "StatsView",
+                                "SalesStats",
+                                "ProductRankList",
+                                "LinkWithRef"
+                              ],
+                              "sourceFile": "src/widgets/sales-stats/ui/SalesStats.tsx:140",
+                              "tag": "span",
+                              "kind": "text",
+                              "text": "14%",
+                              "rect": {
+                                "x": 294,
+                                "y": 1104,
+                                "w": 27,
+                                "h": 16
+                              },
+                              "styles": {
+                                "fontFamily": "Inter",
+                                "fontSize": "12px",
+                                "fontWeight": "400",
+                                "lineHeight": "16px",
+                                "color": "#4e5f7e"
+                              }
+                            },
+                            {
+                              "id": "n65",
+                              "name": "ChevronRight",
+                              "component": "ChevronRight",
+                              "componentPath": [
+                                "SalesStats",
+                                "ProductRankList",
+                                "LinkWithRef",
+                                "ChevronRight"
+                              ],
+                              "sourceFile": "src/widgets/sales-stats/ui/SalesStats.tsx:127",
+                              "tag": "svg",
+                              "kind": "component",
+                              "rect": {
+                                "x": 333,
+                                "y": 1084,
+                                "w": 16,
+                                "h": 16
+                              },
+                              "styles": {}
+                            }
+                          ]
+                        },
+                        {
+                          "id": "n75",
+                          "name": "LinkWithRef",
+                          "component": "LinkWithRef",
+                          "componentPath": [
+                            "StatsView",
+                            "SalesStats",
+                            "ProductRankList",
+                            "LinkWithRef"
+                          ],
+                          "sourceFile": "src/widgets/sales-stats/ui/SalesStats.tsx:140",
+                          "tag": "a",
+                          "kind": "button",
+                          "classes": "relative flex items-center gap-3 pl-3 pr-2 py-3 active:bg-border/40",
+                          "rect": {
+                            "x": 33,
+                            "y": 1132,
+                            "w": 324,
+                            "h": 81
+                          },
+                          "styles": {
+                            "fontFamily": "Inter",
+                            "fontSize": "16px",
+                            "fontWeight": "400",
+                            "lineHeight": "24px",
+                            "color": "#132f61",
+                            "padding": "12px 8px 12px 12px",
+                            "gap": "12px"
+                          },
+                          "children": [
+                            {
+                              "id": "n67",
+                              "name": "5",
+                              "component": "LinkWithRef",
+                              "componentPath": [
+                                "StatsView",
+                                "SalesStats",
+                                "ProductRankList",
+                                "LinkWithRef"
+                              ],
+                              "sourceFile": "src/widgets/sales-stats/ui/SalesStats.tsx:140",
+                              "tag": "span",
+                              "kind": "text",
+                              "text": "5",
+                              "classes": "flex items-center justify-center shrink-0 w-7 h-7 rounded-full text-xs",
+                              "rect": {
+                                "x": 45,
+                                "y": 1158,
+                                "w": 28,
+                                "h": 28
+                              },
+                              "styles": {
+                                "fontFamily": "Inter",
+                                "fontSize": "12px",
+                                "fontWeight": "600",
+                                "lineHeight": "16px",
+                                "color": "#4e5f7e",
+                                "background": "#f8f4ee",
+                                "borderRadius": "33554400px"
+                              }
+                            },
+                            {
+                              "id": "n68",
+                              "name": "Mantiqiy fikrlash o'yin kartalari (50 ta)",
+                              "component": "LinkWithRef",
+                              "componentPath": [
+                                "StatsView",
+                                "SalesStats",
+                                "ProductRankList",
+                                "LinkWithRef"
+                              ],
+                              "sourceFile": "src/widgets/sales-stats/ui/SalesStats.tsx:140",
+                              "tag": "span",
+                              "kind": "text",
+                              "text": "Mantiqiy fikrlash o'yin kartalari (50 ta)",
+                              "classes": "text-[15px] text-text font-medium truncate",
+                              "rect": {
+                                "x": 85,
+                                "y": 1146,
+                                "w": 84,
+                                "h": 23
+                              },
+                              "styles": {
+                                "fontFamily": "Inter",
+                                "fontSize": "15px",
+                                "fontWeight": "500",
+                                "lineHeight": "23px",
+                                "color": "#132f61"
+                              }
+                            },
+                            {
+                              "id": "n69",
+                              "name": "2 mln 530 ming",
+                              "component": "LinkWithRef",
+                              "componentPath": [
+                                "StatsView",
+                                "SalesStats",
+                                "ProductRankList",
+                                "LinkWithRef"
+                              ],
+                              "sourceFile": "src/widgets/sales-stats/ui/SalesStats.tsx:140",
+                              "tag": "span",
+                              "kind": "text",
+                              "text": "2 mln 530 ming",
+                              "classes": "text-[15px] text-text font-semibold tabular-nums",
+                              "rect": {
+                                "x": 177,
+                                "y": 1147,
+                                "w": 113,
+                                "h": 19
+                              },
+                              "styles": {
+                                "fontFamily": "Inter",
+                                "fontSize": "15px",
+                                "fontWeight": "600",
+                                "lineHeight": "23px",
+                                "color": "#132f61"
+                              }
+                            },
+                            {
+                              "id": "n70",
+                              "name": "so'm",
+                              "component": "LinkWithRef",
+                              "componentPath": [
+                                "StatsView",
+                                "SalesStats",
+                                "ProductRankList",
+                                "LinkWithRef"
+                              ],
+                              "sourceFile": "src/widgets/sales-stats/ui/SalesStats.tsx:140",
+                              "tag": "span",
+                              "kind": "text",
+                              "text": "so'm",
+                              "classes": "text-xs text-text-secondary",
+                              "rect": {
+                                "x": 290,
+                                "y": 1150,
+                                "w": 31,
+                                "h": 15
+                              },
+                              "styles": {
+                                "fontFamily": "Inter",
+                                "fontSize": "12px",
+                                "fontWeight": "400",
+                                "lineHeight": "16px",
+                                "color": "#4e5f7e"
+                              }
+                            },
+                            {
+                              "id": "n71",
+                              "name": "div",
+                              "component": "LinkWithRef",
+                              "componentPath": [
+                                "StatsView",
+                                "SalesStats",
+                                "ProductRankList",
+                                "LinkWithRef"
+                              ],
+                              "sourceFile": "src/widgets/sales-stats/ui/SalesStats.tsx:140",
+                              "tag": "div",
+                              "kind": "section",
+                              "classes": "h-full rounded-full bg-accent",
+                              "rect": {
+                                "x": 85,
+                                "y": 1175,
+                                "w": 24,
+                                "h": 4
+                              },
+                              "styles": {
+                                "background": "#ee5128",
+                                "borderRadius": "33554400px"
+                              }
+                            },
+                            {
+                              "id": "n72",
+                              "name": "22 dona sotildi",
+                              "component": "LinkWithRef",
+                              "componentPath": [
+                                "StatsView",
+                                "SalesStats",
+                                "ProductRankList",
+                                "LinkWithRef"
+                              ],
+                              "sourceFile": "src/widgets/sales-stats/ui/SalesStats.tsx:140",
+                              "tag": "span",
+                              "kind": "text",
+                              "text": "22 dona sotildi",
+                              "rect": {
+                                "x": 85,
+                                "y": 1185,
+                                "w": 84,
+                                "h": 16
+                              },
+                              "styles": {
+                                "fontFamily": "Inter",
+                                "fontSize": "12px",
+                                "fontWeight": "400",
+                                "lineHeight": "16px",
+                                "color": "#4e5f7e"
+                              }
+                            },
+                            {
+                              "id": "n73",
+                              "name": "10%",
+                              "component": "LinkWithRef",
+                              "componentPath": [
+                                "StatsView",
+                                "SalesStats",
+                                "ProductRankList",
+                                "LinkWithRef"
+                              ],
+                              "sourceFile": "src/widgets/sales-stats/ui/SalesStats.tsx:140",
+                              "tag": "span",
+                              "kind": "text",
+                              "text": "10%",
+                              "rect": {
+                                "x": 294,
+                                "y": 1185,
+                                "w": 27,
+                                "h": 16
+                              },
+                              "styles": {
+                                "fontFamily": "Inter",
+                                "fontSize": "12px",
+                                "fontWeight": "400",
+                                "lineHeight": "16px",
+                                "color": "#4e5f7e"
+                              }
+                            },
+                            {
+                              "id": "n74",
+                              "name": "ChevronRight",
+                              "component": "ChevronRight",
+                              "componentPath": [
+                                "SalesStats",
+                                "ProductRankList",
+                                "LinkWithRef",
+                                "ChevronRight"
+                              ],
+                              "sourceFile": "src/widgets/sales-stats/ui/SalesStats.tsx:127",
+                              "tag": "svg",
+                              "kind": "component",
+                              "rect": {
+                                "x": 333,
+                                "y": 1164,
+                                "w": 16,
+                                "h": 16
+                              },
+                              "styles": {}
+                            }
+                          ]
+                        }
+                      ]
+                    },
+                    {
+                      "id": "n77",
+                      "name": "StaleNote",
+                      "component": "StaleNote",
+                      "componentPath": [
+                        "Component",
+                        "StatsView",
+                        "SalesStats",
+                        "StaleNote"
+                      ],
+                      "sourceFile": "src/widgets/sales-stats/ui/SalesStats.tsx:485",
+                      "tag": "span",
+                      "kind": "component",
+                      "text": "Ma'lumot Bugun, 11:12 holatiga",
+                      "classes": "tgui-c3e2e598bd70eee6 tgui-080a44e6ac3f4d27 tgui-5b8bdfbd2af10f59 tgui-2916d621b0ea5857 text-text-secondary",
+                      "rect": {
+                        "x": 33,
+                        "y": 1221,
+                        "w": 324,
+                        "h": 16
+                      },
+                      "styles": {
+                        "fontFamily": "system-ui",
+                        "fontSize": "13px",
+                        "fontWeight": "400",
+                        "lineHeight": "16px",
+                        "color": "#4e5f7e"
+                      }
+                    }
+                  ]
+                },
+                {
+                  "id": "n118",
+                  "name": "RecentSalesPreview",
+                  "component": "RecentSalesPreview",
+                  "componentPath": [
+                    "Component",
+                    "StatsView",
+                    "SalesStats",
+                    "RecentSalesPreview"
+                  ],
+                  "sourceFile": "src/widgets/sales-stats/ui/SalesStats.tsx:488",
+                  "tag": "section",
+                  "kind": "component",
+                  "classes": "flex flex-col gap-2",
+                  "rect": {
+                    "x": 16,
+                    "y": 1266,
+                    "w": 358,
+                    "h": 419
+                  },
+                  "styles": {
+                    "background": "#ffffff75",
+                    "borderRadius": "24px",
+                    "padding": "16px",
+                    "gap": "8px",
+                    "border": "1px solid #ffffffd9"
+                  },
+                  "children": [
+                    {
+                      "id": "n79",
+                      "name": "Zr",
+                      "component": "Zr",
+                      "componentPath": [
+                        "StatsView",
+                        "SalesStats",
+                        "RecentSalesPreview",
+                        "Zr"
+                      ],
+                      "sourceFile": "src/widgets/sales-stats/ui/RecentSalesPreview.tsx:20",
+                      "tag": "h4",
+                      "kind": "component",
+                      "text": "So'nggi sotuvlar",
+                      "classes": "tgui-c3e2e598bd70eee6 tgui-080a44e6ac3f4d27 tgui-5b8bdfbd2af10f59 tgui-45c5f45d3e9105f4",
+                      "rect": {
+                        "x": 33,
+                        "y": 1283,
+                        "w": 324,
+                        "h": 25
+                      },
+                      "styles": {
+                        "fontFamily": "system-ui",
+                        "fontSize": "20px",
+                        "fontWeight": "400",
+                        "lineHeight": "25px",
+                        "color": "#132f61"
+                      }
+                    },
+                    {
+                      "id": "n117",
+                      "name": "div",
+                      "component": "RecentSalesPreview",
+                      "componentPath": [
+                        "Component",
+                        "StatsView",
+                        "SalesStats",
+                        "RecentSalesPreview"
+                      ],
+                      "sourceFile": "src/widgets/sales-stats/ui/SalesStats.tsx:488",
+                      "tag": "div",
+                      "kind": "section",
+                      "classes": "rounded-2xl bg-bg-subtle overflow-hidden divide-y divide-border/70",
+                      "rect": {
+                        "x": 33,
+                        "y": 1316,
+                        "w": 324,
+                        "h": 352
+                      },
+                      "styles": {
+                        "background": "#f3ede4",
+                        "borderRadius": "16px"
+                      },
+                      "children": [
+                        {
+                          "id": "n86",
+                          "name": "LinkWithRef",
+                          "component": "LinkWithRef",
+                          "componentPath": [
+                            "SalesStats",
+                            "RecentSalesPreview",
+                            "RecentSaleRow",
+                            "LinkWithRef"
+                          ],
+                          "sourceFile": "src/entities/recent-sale-row/ui/RecentSaleRow.tsx:15",
+                          "tag": "a",
+                          "kind": "button",
+                          "classes": "flex items-center gap-3 pl-3 pr-2 py-2.5 active:bg-border/40 transition-colors",
+                          "rect": {
+                            "x": 33,
+                            "y": 1316,
+                            "w": 324,
+                            "h": 62
+                          },
+                          "styles": {
+                            "fontFamily": "Inter",
+                            "fontSize": "16px",
+                            "fontWeight": "400",
+                            "lineHeight": "24px",
+                            "color": "#132f61",
+                            "padding": "10px 8px 10px 12px",
+                            "gap": "12px"
+                          },
+                          "children": [
+                            {
+                              "id": "n80",
+                              "name": "1x 30 kunlik o'qish odati kursi, 1x Sog'lom ",
+                              "component": "LinkWithRef",
+                              "componentPath": [
+                                "SalesStats",
+                                "RecentSalesPreview",
+                                "RecentSaleRow",
+                                "LinkWithRef"
+                              ],
+                              "sourceFile": "src/entities/recent-sale-row/ui/RecentSaleRow.tsx:15",
+                              "tag": "span",
+                              "kind": "text",
+                              "text": "1x 30 kunlik o'qish odati kursi, 1x Sog'lom ",
+                              "classes": "text-[15px] text-text font-medium truncate",
+                              "rect": {
+                                "x": 45,
+                                "y": 1328,
+                                "w": 168,
+                                "h": 23
+                              },
+                              "styles": {
+                                "fontFamily": "Inter",
+                                "fontSize": "15px",
+                                "fontWeight": "500",
+                                "lineHeight": "23px",
+                                "color": "#132f61"
+                              }
+                            },
+                            {
+                              "id": "n81",
+                              "name": "250 ming",
+                              "component": "LinkWithRef",
+                              "componentPath": [
+                                "SalesStats",
+                                "RecentSalesPreview",
+                                "RecentSaleRow",
+                                "LinkWithRef"
+                              ],
+                              "sourceFile": "src/entities/recent-sale-row/ui/RecentSaleRow.tsx:15",
+                              "tag": "span",
+                              "kind": "text",
+                              "text": "250 ming",
+                              "classes": "text-[15px] text-text font-semibold tabular-nums",
+                              "rect": {
+                                "x": 221,
+                                "y": 1329,
+                                "w": 69,
+                                "h": 19
+                              },
+                              "styles": {
+                                "fontFamily": "Inter",
+                                "fontSize": "15px",
+                                "fontWeight": "600",
+                                "lineHeight": "23px",
+                                "color": "#132f61"
+                              }
+                            },
+                            {
+                              "id": "n82",
+                              "name": "so'm",
+                              "component": "LinkWithRef",
+                              "componentPath": [
+                                "SalesStats",
+                                "RecentSalesPreview",
+                                "RecentSaleRow",
+                                "LinkWithRef"
+                              ],
+                              "sourceFile": "src/entities/recent-sale-row/ui/RecentSaleRow.tsx:15",
+                              "tag": "span",
+                              "kind": "text",
+                              "text": "so'm",
+                              "classes": "text-xs text-text-secondary",
+                              "rect": {
+                                "x": 290,
+                                "y": 1332,
+                                "w": 31,
+                                "h": 15
+                              },
+                              "styles": {
+                                "fontFamily": "Inter",
+                                "fontSize": "12px",
+                                "fontWeight": "400",
+                                "lineHeight": "16px",
+                                "color": "#4e5f7e"
+                              }
+                            },
+                            {
+                              "id": "n83",
+                              "name": "#9012",
+                              "component": "LinkWithRef",
+                              "componentPath": [
+                                "SalesStats",
+                                "RecentSalesPreview",
+                                "RecentSaleRow",
+                                "LinkWithRef"
+                              ],
+                              "sourceFile": "src/entities/recent-sale-row/ui/RecentSaleRow.tsx:15",
+                              "tag": "span",
+                              "kind": "text",
+                              "text": "#9012",
+                              "classes": "flex items-center gap-1.5 truncate",
+                              "rect": {
+                                "x": 45,
+                                "y": 1350,
+                                "w": 39,
+                                "h": 16
+                              },
+                              "styles": {
+                                "fontFamily": "Inter",
+                                "fontSize": "12px",
+                                "fontWeight": "400",
+                                "lineHeight": "16px",
+                                "color": "#4e5f7e",
+                                "gap": "6px"
+                              }
+                            },
+                            {
+                              "id": "n84",
+                              "name": "Bugun, 14:12",
+                              "component": "LinkWithRef",
+                              "componentPath": [
+                                "SalesStats",
+                                "RecentSalesPreview",
+                                "RecentSaleRow",
+                                "LinkWithRef"
+                              ],
+                              "sourceFile": "src/entities/recent-sale-row/ui/RecentSaleRow.tsx:15",
+                              "tag": "span",
+                              "kind": "text",
+                              "text": "Bugun, 14:12",
+                              "classes": "shrink-0",
+                              "rect": {
+                                "x": 244,
+                                "y": 1350,
+                                "w": 77,
+                                "h": 16
+                              },
+                              "styles": {
+                                "fontFamily": "Inter",
+                                "fontSize": "12px",
+                                "fontWeight": "400",
+                                "lineHeight": "16px",
+                                "color": "#4e5f7e"
+                              }
+                            },
+                            {
+                              "id": "n85",
+                              "name": "ChevronRight",
+                              "component": "ChevronRight",
+                              "componentPath": [
+                                "RecentSalesPreview",
+                                "RecentSaleRow",
+                                "LinkWithRef",
+                                "ChevronRight"
+                              ],
+                              "sourceFile": "src/entities/recent-sale-row/ui/RecentSaleRow.tsx:40",
+                              "tag": "svg",
+                              "kind": "component",
+                              "rect": {
+                                "x": 333,
+                                "y": 1338,
+                                "w": 16,
+                                "h": 16
+                              },
+                              "styles": {}
+                            }
+                          ]
+                        },
+                        {
+                          "id": "n93",
+                          "name": "LinkWithRef",
+                          "component": "LinkWithRef",
+                          "componentPath": [
+                            "SalesStats",
+                            "RecentSalesPreview",
+                            "RecentSaleRow",
+                            "LinkWithRef"
+                          ],
+                          "sourceFile": "src/entities/recent-sale-row/ui/RecentSaleRow.tsx:15",
+                          "tag": "a",
+                          "kind": "button",
+                          "classes": "flex items-center gap-3 pl-3 pr-2 py-2.5 active:bg-border/40 transition-colors",
+                          "rect": {
+                            "x": 33,
+                            "y": 1377,
+                            "w": 324,
+                            "h": 62
+                          },
+                          "styles": {
+                            "fontFamily": "Inter",
+                            "fontSize": "16px",
+                            "fontWeight": "400",
+                            "lineHeight": "24px",
+                            "color": "#132f61",
+                            "padding": "10px 8px 10px 12px",
+                            "gap": "12px"
+                          },
+                          "children": [
+                            {
+                              "id": "n87",
+                              "name": "1x Boshlang'ich ingliz tili mashq daftari",
+                              "component": "LinkWithRef",
+                              "componentPath": [
+                                "SalesStats",
+                                "RecentSalesPreview",
+                                "RecentSaleRow",
+                                "LinkWithRef"
+                              ],
+                              "sourceFile": "src/entities/recent-sale-row/ui/RecentSaleRow.tsx:15",
+                              "tag": "span",
+                              "kind": "text",
+                              "text": "1x Boshlang'ich ingliz tili mashq daftari",
+                              "classes": "text-[15px] text-text font-medium truncate",
+                              "rect": {
+                                "x": 45,
+                                "y": 1389,
+                                "w": 178,
+                                "h": 23
+                              },
+                              "styles": {
+                                "fontFamily": "Inter",
+                                "fontSize": "15px",
+                                "fontWeight": "500",
+                                "lineHeight": "23px",
+                                "color": "#132f61"
+                              }
+                            },
+                            {
+                              "id": "n88",
+                              "name": "65 ming",
+                              "component": "LinkWithRef",
+                              "componentPath": [
+                                "SalesStats",
+                                "RecentSalesPreview",
+                                "RecentSaleRow",
+                                "LinkWithRef"
+                              ],
+                              "sourceFile": "src/entities/recent-sale-row/ui/RecentSaleRow.tsx:15",
+                              "tag": "span",
+                              "kind": "text",
+                              "text": "65 ming",
+                              "classes": "text-[15px] text-text font-semibold tabular-nums",
+                              "rect": {
+                                "x": 231,
+                                "y": 1390,
+                                "w": 59,
+                                "h": 19
+                              },
+                              "styles": {
+                                "fontFamily": "Inter",
+                                "fontSize": "15px",
+                                "fontWeight": "600",
+                                "lineHeight": "23px",
+                                "color": "#132f61"
+                              }
+                            },
+                            {
+                              "id": "n89",
+                              "name": "so'm",
+                              "component": "LinkWithRef",
+                              "componentPath": [
+                                "SalesStats",
+                                "RecentSalesPreview",
+                                "RecentSaleRow",
+                                "LinkWithRef"
+                              ],
+                              "sourceFile": "src/entities/recent-sale-row/ui/RecentSaleRow.tsx:15",
+                              "tag": "span",
+                              "kind": "text",
+                              "text": "so'm",
+                              "classes": "text-xs text-text-secondary",
+                              "rect": {
+                                "x": 290,
+                                "y": 1393,
+                                "w": 31,
+                                "h": 15
+                              },
+                              "styles": {
+                                "fontFamily": "Inter",
+                                "fontSize": "12px",
+                                "fontWeight": "400",
+                                "lineHeight": "16px",
+                                "color": "#4e5f7e"
+                              }
+                            },
+                            {
+                              "id": "n90",
+                              "name": "#9011",
+                              "component": "LinkWithRef",
+                              "componentPath": [
+                                "SalesStats",
+                                "RecentSalesPreview",
+                                "RecentSaleRow",
+                                "LinkWithRef"
+                              ],
+                              "sourceFile": "src/entities/recent-sale-row/ui/RecentSaleRow.tsx:15",
+                              "tag": "span",
+                              "kind": "text",
+                              "text": "#9011",
+                              "classes": "flex items-center gap-1.5 truncate",
+                              "rect": {
+                                "x": 45,
+                                "y": 1412,
+                                "w": 39,
+                                "h": 16
+                              },
+                              "styles": {
+                                "fontFamily": "Inter",
+                                "fontSize": "12px",
+                                "fontWeight": "400",
+                                "lineHeight": "16px",
+                                "color": "#4e5f7e",
+                                "gap": "6px"
+                              }
+                            },
+                            {
+                              "id": "n91",
+                              "name": "Bugun, 11:12",
+                              "component": "LinkWithRef",
+                              "componentPath": [
+                                "SalesStats",
+                                "RecentSalesPreview",
+                                "RecentSaleRow",
+                                "LinkWithRef"
+                              ],
+                              "sourceFile": "src/entities/recent-sale-row/ui/RecentSaleRow.tsx:15",
+                              "tag": "span",
+                              "kind": "text",
+                              "text": "Bugun, 11:12",
+                              "classes": "shrink-0",
+                              "rect": {
+                                "x": 244,
+                                "y": 1412,
+                                "w": 77,
+                                "h": 16
+                              },
+                              "styles": {
+                                "fontFamily": "Inter",
+                                "fontSize": "12px",
+                                "fontWeight": "400",
+                                "lineHeight": "16px",
+                                "color": "#4e5f7e"
+                              }
+                            },
+                            {
+                              "id": "n92",
+                              "name": "ChevronRight",
+                              "component": "ChevronRight",
+                              "componentPath": [
+                                "RecentSalesPreview",
+                                "RecentSaleRow",
+                                "LinkWithRef",
+                                "ChevronRight"
+                              ],
+                              "sourceFile": "src/entities/recent-sale-row/ui/RecentSaleRow.tsx:40",
+                              "tag": "svg",
+                              "kind": "component",
+                              "rect": {
+                                "x": 333,
+                                "y": 1399,
+                                "w": 16,
+                                "h": 16
+                              },
+                              "styles": {}
+                            }
+                          ]
+                        },
+                        {
+                          "id": "n100",
+                          "name": "LinkWithRef",
+                          "component": "LinkWithRef",
+                          "componentPath": [
+                            "SalesStats",
+                            "RecentSalesPreview",
+                            "RecentSaleRow",
+                            "LinkWithRef"
+                          ],
+                          "sourceFile": "src/entities/recent-sale-row/ui/RecentSaleRow.tsx:15",
+                          "tag": "a",
+                          "kind": "button",
+                          "classes": "flex items-center gap-3 pl-3 pr-2 py-2.5 active:bg-border/40 transition-colors",
+                          "rect": {
+                            "x": 33,
+                            "y": 1439,
+                            "w": 324,
+                            "h": 62
+                          },
+                          "styles": {
+                            "fontFamily": "Inter",
+                            "fontSize": "16px",
+                            "fontWeight": "400",
+                            "lineHeight": "24px",
+                            "color": "#132f61",
+                            "padding": "10px 8px 10px 12px",
+                            "gap": "12px"
+                          },
+                          "children": [
+                            {
+                              "id": "n94",
+                              "name": "1x Montessori uy mashg'ulotlari (0-6 yosh)",
+                              "component": "LinkWithRef",
+                              "componentPath": [
+                                "SalesStats",
+                                "RecentSalesPreview",
+                                "RecentSaleRow",
+                                "LinkWithRef"
+                              ],
+                              "sourceFile": "src/entities/recent-sale-row/ui/RecentSaleRow.tsx:15",
+                              "tag": "span",
+                              "kind": "text",
+                              "text": "1x Montessori uy mashg'ulotlari (0-6 yosh)",
+                              "classes": "text-[15px] text-text font-medium truncate",
+                              "rect": {
+                                "x": 45,
+                                "y": 1451,
+                                "w": 178,
+                                "h": 23
+                              },
+                              "styles": {
+                                "fontFamily": "Inter",
+                                "fontSize": "15px",
+                                "fontWeight": "500",
+                                "lineHeight": "23px",
+                                "color": "#132f61"
+                              }
+                            },
+                            {
+                              "id": "n95",
+                              "name": "88 ming",
+                              "component": "LinkWithRef",
+                              "componentPath": [
+                                "SalesStats",
+                                "RecentSalesPreview",
+                                "RecentSaleRow",
+                                "LinkWithRef"
+                              ],
+                              "sourceFile": "src/entities/recent-sale-row/ui/RecentSaleRow.tsx:15",
+                              "tag": "span",
+                              "kind": "text",
+                              "text": "88 ming",
+                              "classes": "text-[15px] text-text font-semibold tabular-nums",
+                              "rect": {
+                                "x": 231,
+                                "y": 1452,
+                                "w": 59,
+                                "h": 19
+                              },
+                              "styles": {
+                                "fontFamily": "Inter",
+                                "fontSize": "15px",
+                                "fontWeight": "600",
+                                "lineHeight": "23px",
+                                "color": "#132f61"
+                              }
+                            },
+                            {
+                              "id": "n96",
+                              "name": "so'm",
+                              "component": "LinkWithRef",
+                              "componentPath": [
+                                "SalesStats",
+                                "RecentSalesPreview",
+                                "RecentSaleRow",
+                                "LinkWithRef"
+                              ],
+                              "sourceFile": "src/entities/recent-sale-row/ui/RecentSaleRow.tsx:15",
+                              "tag": "span",
+                              "kind": "text",
+                              "text": "so'm",
+                              "classes": "text-xs text-text-secondary",
+                              "rect": {
+                                "x": 290,
+                                "y": 1455,
+                                "w": 31,
+                                "h": 15
+                              },
+                              "styles": {
+                                "fontFamily": "Inter",
+                                "fontSize": "12px",
+                                "fontWeight": "400",
+                                "lineHeight": "16px",
+                                "color": "#4e5f7e"
+                              }
+                            },
+                            {
+                              "id": "n97",
+                              "name": "#9010",
+                              "component": "LinkWithRef",
+                              "componentPath": [
+                                "SalesStats",
+                                "RecentSalesPreview",
+                                "RecentSaleRow",
+                                "LinkWithRef"
+                              ],
+                              "sourceFile": "src/entities/recent-sale-row/ui/RecentSaleRow.tsx:15",
+                              "tag": "span",
+                              "kind": "text",
+                              "text": "#9010",
+                              "classes": "flex items-center gap-1.5 truncate",
+                              "rect": {
+                                "x": 45,
+                                "y": 1473,
+                                "w": 39,
+                                "h": 16
+                              },
+                              "styles": {
+                                "fontFamily": "Inter",
+                                "fontSize": "12px",
+                                "fontWeight": "400",
+                                "lineHeight": "16px",
+                                "color": "#4e5f7e",
+                                "gap": "6px"
+                              }
+                            },
+                            {
+                              "id": "n98",
+                              "name": "Bugun, 07:12",
+                              "component": "LinkWithRef",
+                              "componentPath": [
+                                "SalesStats",
+                                "RecentSalesPreview",
+                                "RecentSaleRow",
+                                "LinkWithRef"
+                              ],
+                              "sourceFile": "src/entities/recent-sale-row/ui/RecentSaleRow.tsx:15",
+                              "tag": "span",
+                              "kind": "text",
+                              "text": "Bugun, 07:12",
+                              "classes": "shrink-0",
+                              "rect": {
+                                "x": 244,
+                                "y": 1473,
+                                "w": 77,
+                                "h": 16
+                              },
+                              "styles": {
+                                "fontFamily": "Inter",
+                                "fontSize": "12px",
+                                "fontWeight": "400",
+                                "lineHeight": "16px",
+                                "color": "#4e5f7e"
+                              }
+                            },
+                            {
+                              "id": "n99",
+                              "name": "ChevronRight",
+                              "component": "ChevronRight",
+                              "componentPath": [
+                                "RecentSalesPreview",
+                                "RecentSaleRow",
+                                "LinkWithRef",
+                                "ChevronRight"
+                              ],
+                              "sourceFile": "src/entities/recent-sale-row/ui/RecentSaleRow.tsx:40",
+                              "tag": "svg",
+                              "kind": "component",
+                              "rect": {
+                                "x": 333,
+                                "y": 1461,
+                                "w": 16,
+                                "h": 16
+                              },
+                              "styles": {}
+                            }
+                          ]
+                        },
+                        {
+                          "id": "n107",
+                          "name": "LinkWithRef",
+                          "component": "LinkWithRef",
+                          "componentPath": [
+                            "SalesStats",
+                            "RecentSalesPreview",
+                            "RecentSaleRow",
+                            "LinkWithRef"
+                          ],
+                          "sourceFile": "src/entities/recent-sale-row/ui/RecentSaleRow.tsx:15",
+                          "tag": "a",
+                          "kind": "button",
+                          "classes": "flex items-center gap-3 pl-3 pr-2 py-2.5 active:bg-border/40 transition-colors",
+                          "rect": {
+                            "x": 33,
+                            "y": 1500,
+                            "w": 324,
+                            "h": 62
+                          },
+                          "styles": {
+                            "fontFamily": "Inter",
+                            "fontSize": "16px",
+                            "fontWeight": "400",
+                            "lineHeight": "24px",
+                            "color": "#132f61",
+                            "padding": "10px 8px 10px 12px",
+                            "gap": "12px"
+                          },
+                          "children": [
+                            {
+                              "id": "n101",
+                              "name": "1x 30 kunlik o'qish odati kursi",
+                              "component": "LinkWithRef",
+                              "componentPath": [
+                                "SalesStats",
+                                "RecentSalesPreview",
+                                "RecentSaleRow",
+                                "LinkWithRef"
+                              ],
+                              "sourceFile": "src/entities/recent-sale-row/ui/RecentSaleRow.tsx:15",
+                              "tag": "span",
+                              "kind": "text",
+                              "text": "1x 30 kunlik o'qish odati kursi",
+                              "classes": "text-[15px] text-text font-medium truncate",
+                              "rect": {
+                                "x": 45,
+                                "y": 1512,
+                                "w": 168,
+                                "h": 23
+                              },
+                              "styles": {
+                                "fontFamily": "Inter",
+                                "fontSize": "15px",
+                                "fontWeight": "500",
+                                "lineHeight": "23px",
+                                "color": "#132f61"
+                              }
+                            },
+                            {
+                              "id": "n102",
+                              "name": "130 ming",
+                              "component": "LinkWithRef",
+                              "componentPath": [
+                                "SalesStats",
+                                "RecentSalesPreview",
+                                "RecentSaleRow",
+                                "LinkWithRef"
+                              ],
+                              "sourceFile": "src/entities/recent-sale-row/ui/RecentSaleRow.tsx:15",
+                              "tag": "span",
+                              "kind": "text",
+                              "text": "130 ming",
+                              "classes": "text-[15px] text-text font-semibold tabular-nums",
+                              "rect": {
+                                "x": 221,
+                                "y": 1513,
+                                "w": 69,
+                                "h": 19
+                              },
+                              "styles": {
+                                "fontFamily": "Inter",
+                                "fontSize": "15px",
+                                "fontWeight": "600",
+                                "lineHeight": "23px",
+                                "color": "#132f61"
+                              }
+                            },
+                            {
+                              "id": "n103",
+                              "name": "so'm",
+                              "component": "LinkWithRef",
+                              "componentPath": [
+                                "SalesStats",
+                                "RecentSalesPreview",
+                                "RecentSaleRow",
+                                "LinkWithRef"
+                              ],
+                              "sourceFile": "src/entities/recent-sale-row/ui/RecentSaleRow.tsx:15",
+                              "tag": "span",
+                              "kind": "text",
+                              "text": "so'm",
+                              "classes": "text-xs text-text-secondary",
+                              "rect": {
+                                "x": 290,
+                                "y": 1516,
+                                "w": 31,
+                                "h": 15
+                              },
+                              "styles": {
+                                "fontFamily": "Inter",
+                                "fontSize": "12px",
+                                "fontWeight": "400",
+                                "lineHeight": "16px",
+                                "color": "#4e5f7e"
+                              }
+                            },
+                            {
+                              "id": "n104",
+                              "name": "#9009",
+                              "component": "LinkWithRef",
+                              "componentPath": [
+                                "SalesStats",
+                                "RecentSalesPreview",
+                                "RecentSaleRow",
+                                "LinkWithRef"
+                              ],
+                              "sourceFile": "src/entities/recent-sale-row/ui/RecentSaleRow.tsx:15",
+                              "tag": "span",
+                              "kind": "text",
+                              "text": "#9009",
+                              "classes": "flex items-center gap-1.5 truncate",
+                              "rect": {
+                                "x": 45,
+                                "y": 1535,
+                                "w": 39,
+                                "h": 16
+                              },
+                              "styles": {
+                                "fontFamily": "Inter",
+                                "fontSize": "12px",
+                                "fontWeight": "400",
+                                "lineHeight": "16px",
+                                "color": "#4e5f7e",
+                                "gap": "6px"
+                              }
+                            },
+                            {
+                              "id": "n105",
+                              "name": "Kecha, 16:12",
+                              "component": "LinkWithRef",
+                              "componentPath": [
+                                "SalesStats",
+                                "RecentSalesPreview",
+                                "RecentSaleRow",
+                                "LinkWithRef"
+                              ],
+                              "sourceFile": "src/entities/recent-sale-row/ui/RecentSaleRow.tsx:15",
+                              "tag": "span",
+                              "kind": "text",
+                              "text": "Kecha, 16:12",
+                              "classes": "shrink-0",
+                              "rect": {
+                                "x": 245,
+                                "y": 1535,
+                                "w": 76,
+                                "h": 16
+                              },
+                              "styles": {
+                                "fontFamily": "Inter",
+                                "fontSize": "12px",
+                                "fontWeight": "400",
+                                "lineHeight": "16px",
+                                "color": "#4e5f7e"
+                              }
+                            },
+                            {
+                              "id": "n106",
+                              "name": "ChevronRight",
+                              "component": "ChevronRight",
+                              "componentPath": [
+                                "RecentSalesPreview",
+                                "RecentSaleRow",
+                                "LinkWithRef",
+                                "ChevronRight"
+                              ],
+                              "sourceFile": "src/entities/recent-sale-row/ui/RecentSaleRow.tsx:40",
+                              "tag": "svg",
+                              "kind": "component",
+                              "rect": {
+                                "x": 333,
+                                "y": 1522,
+                                "w": 16,
+                                "h": 16
+                              },
+                              "styles": {}
+                            }
+                          ]
+                        },
+                        {
+                          "id": "n114",
+                          "name": "LinkWithRef",
+                          "component": "LinkWithRef",
+                          "componentPath": [
+                            "SalesStats",
+                            "RecentSalesPreview",
+                            "RecentSaleRow",
+                            "LinkWithRef"
+                          ],
+                          "sourceFile": "src/entities/recent-sale-row/ui/RecentSaleRow.tsx:15",
+                          "tag": "a",
+                          "kind": "button",
+                          "classes": "flex items-center gap-3 pl-3 pr-2 py-2.5 active:bg-border/40 transition-colors",
+                          "rect": {
+                            "x": 33,
+                            "y": 1562,
+                            "w": 324,
+                            "h": 62
+                          },
+                          "styles": {
+                            "fontFamily": "Inter",
+                            "fontSize": "16px",
+                            "fontWeight": "400",
+                            "lineHeight": "24px",
+                            "color": "#132f61",
+                            "padding": "10px 8px 10px 12px",
+                            "gap": "12px"
+                          },
+                          "children": [
+                            {
+                              "id": "n108",
+                              "name": "2x Mantiqiy fikrlash o'yin kartalari (50 ta)",
+                              "component": "LinkWithRef",
+                              "componentPath": [
+                                "SalesStats",
+                                "RecentSalesPreview",
+                                "RecentSaleRow",
+                                "LinkWithRef"
+                              ],
+                              "sourceFile": "src/entities/recent-sale-row/ui/RecentSaleRow.tsx:15",
+                              "tag": "span",
+                              "kind": "text",
+                              "text": "2x Mantiqiy fikrlash o'yin kartalari (50 ta)",
+                              "classes": "text-[15px] text-text font-medium truncate",
+                              "rect": {
+                                "x": 45,
+                                "y": 1574,
+                                "w": 168,
+                                "h": 23
+                              },
+                              "styles": {
+                                "fontFamily": "Inter",
+                                "fontSize": "15px",
+                                "fontWeight": "500",
+                                "lineHeight": "23px",
+                                "color": "#132f61"
+                              }
+                            },
+                            {
+                              "id": "n109",
+                              "name": "230 ming",
+                              "component": "LinkWithRef",
+                              "componentPath": [
+                                "SalesStats",
+                                "RecentSalesPreview",
+                                "RecentSaleRow",
+                                "LinkWithRef"
+                              ],
+                              "sourceFile": "src/entities/recent-sale-row/ui/RecentSaleRow.tsx:15",
+                              "tag": "span",
+                              "kind": "text",
+                              "text": "230 ming",
+                              "classes": "text-[15px] text-text font-semibold tabular-nums",
+                              "rect": {
+                                "x": 221,
+                                "y": 1575,
+                                "w": 69,
+                                "h": 19
+                              },
+                              "styles": {
+                                "fontFamily": "Inter",
+                                "fontSize": "15px",
+                                "fontWeight": "600",
+                                "lineHeight": "23px",
+                                "color": "#132f61"
+                              }
+                            },
+                            {
+                              "id": "n110",
+                              "name": "so'm",
+                              "component": "LinkWithRef",
+                              "componentPath": [
+                                "SalesStats",
+                                "RecentSalesPreview",
+                                "RecentSaleRow",
+                                "LinkWithRef"
+                              ],
+                              "sourceFile": "src/entities/recent-sale-row/ui/RecentSaleRow.tsx:15",
+                              "tag": "span",
+                              "kind": "text",
+                              "text": "so'm",
+                              "classes": "text-xs text-text-secondary",
+                              "rect": {
+                                "x": 290,
+                                "y": 1578,
+                                "w": 31,
+                                "h": 15
+                              },
+                              "styles": {
+                                "fontFamily": "Inter",
+                                "fontSize": "12px",
+                                "fontWeight": "400",
+                                "lineHeight": "16px",
+                                "color": "#4e5f7e"
+                              }
+                            },
+                            {
+                              "id": "n111",
+                              "name": "#9008",
+                              "component": "LinkWithRef",
+                              "componentPath": [
+                                "SalesStats",
+                                "RecentSalesPreview",
+                                "RecentSaleRow",
+                                "LinkWithRef"
+                              ],
+                              "sourceFile": "src/entities/recent-sale-row/ui/RecentSaleRow.tsx:15",
+                              "tag": "span",
+                              "kind": "text",
+                              "text": "#9008",
+                              "classes": "flex items-center gap-1.5 truncate",
+                              "rect": {
+                                "x": 45,
+                                "y": 1596,
+                                "w": 39,
+                                "h": 16
+                              },
+                              "styles": {
+                                "fontFamily": "Inter",
+                                "fontSize": "12px",
+                                "fontWeight": "400",
+                                "lineHeight": "16px",
+                                "color": "#4e5f7e",
+                                "gap": "6px"
+                              }
+                            },
+                            {
+                              "id": "n112",
+                              "name": "22 Dekabr, 16:12",
+                              "component": "LinkWithRef",
+                              "componentPath": [
+                                "SalesStats",
+                                "RecentSalesPreview",
+                                "RecentSaleRow",
+                                "LinkWithRef"
+                              ],
+                              "sourceFile": "src/entities/recent-sale-row/ui/RecentSaleRow.tsx:15",
+                              "tag": "span",
+                              "kind": "text",
+                              "text": "22 Dekabr, 16:12",
+                              "classes": "shrink-0",
+                              "rect": {
+                                "x": 221,
+                                "y": 1596,
+                                "w": 100,
+                                "h": 16
+                              },
+                              "styles": {
+                                "fontFamily": "Inter",
+                                "fontSize": "12px",
+                                "fontWeight": "400",
+                                "lineHeight": "16px",
+                                "color": "#4e5f7e"
+                              }
+                            },
+                            {
+                              "id": "n113",
+                              "name": "ChevronRight",
+                              "component": "ChevronRight",
+                              "componentPath": [
+                                "RecentSalesPreview",
+                                "RecentSaleRow",
+                                "LinkWithRef",
+                                "ChevronRight"
+                              ],
+                              "sourceFile": "src/entities/recent-sale-row/ui/RecentSaleRow.tsx:40",
+                              "tag": "svg",
+                              "kind": "component",
+                              "rect": {
+                                "x": 333,
+                                "y": 1584,
+                                "w": 16,
+                                "h": 16
+                              },
+                              "styles": {}
+                            }
+                          ]
+                        },
+                        {
+                          "id": "n116",
+                          "name": "LinkWithRef",
+                          "component": "LinkWithRef",
+                          "componentPath": [
+                            "StatsView",
+                            "SalesStats",
+                            "RecentSalesPreview",
+                            "LinkWithRef"
+                          ],
+                          "sourceFile": "src/widgets/sales-stats/ui/RecentSalesPreview.tsx:45",
+                          "tag": "a",
+                          "kind": "button",
+                          "text": "Barchasini ko'rish",
+                          "classes": "flex items-center justify-center gap-1 py-3 text-sm font-semibold text-accent",
+                          "rect": {
+                            "x": 33,
+                            "y": 1623,
+                            "w": 324,
+                            "h": 44
+                          },
+                          "styles": {
+                            "fontFamily": "Inter",
+                            "fontSize": "14px",
+                            "fontWeight": "600",
+                            "lineHeight": "20px",
+                            "color": "#ee5128",
+                            "padding": "12px 0px",
+                            "gap": "4px"
+                          },
+                          "children": [
+                            {
+                              "id": "n115",
+                              "name": "ChevronRight",
+                              "component": "ChevronRight",
+                              "componentPath": [
+                                "SalesStats",
+                                "RecentSalesPreview",
+                                "LinkWithRef",
+                                "ChevronRight"
+                              ],
+                              "sourceFile": "src/widgets/sales-stats/ui/RecentSalesPreview.tsx:50",
+                              "tag": "svg",
+                              "kind": "component",
+                              "rect": {
+                                "x": 249,
+                                "y": 1637,
+                                "w": 16,
+                                "h": 16
+                              },
+                              "styles": {}
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "id": "n122",
+                  "name": "section",
+                  "component": "SalesStats",
+                  "componentPath": [
+                    "RenderErrorBoundary",
+                    "Component",
+                    "StatsView",
+                    "SalesStats"
+                  ],
+                  "sourceFile": "src/widgets/stats-view/ui/StatsView.tsx:62",
+                  "tag": "section",
+                  "kind": "section",
+                  "classes": "rd-card overflow-hidden",
+                  "rect": {
+                    "x": 16,
+                    "y": 1696,
+                    "w": 358,
+                    "h": 78
+                  },
+                  "styles": {
+                    "background": "#ffffff75",
+                    "borderRadius": "24px",
+                    "padding": "16px",
+                    "border": "1px solid #ffffffd9"
+                  },
+                  "children": [
+                    {
+                      "id": "n121",
+                      "name": "button",
+                      "component": "SalesStats",
+                      "componentPath": [
+                        "RenderErrorBoundary",
+                        "Component",
+                        "StatsView",
+                        "SalesStats"
+                      ],
+                      "sourceFile": "src/widgets/stats-view/ui/StatsView.tsx:62",
+                      "tag": "button",
+                      "kind": "button",
+                      "classes": "flex w-full items-center justify-between px-3.5 py-3 text-left",
+                      "rect": {
+                        "x": 33,
+                        "y": 1713,
+                        "w": 324,
+                        "h": 44
+                      },
+                      "styles": {
+                        "fontFamily": "Inter",
+                        "fontSize": "16px",
+                        "fontWeight": "400",
+                        "lineHeight": "24px",
+                        "color": "#132f61",
+                        "padding": "12px 14px"
+                      },
+                      "children": [
+                        {
+                          "id": "n119",
+                          "name": "Arxivdagi mahsulotlar (1)",
+                          "component": "SalesStats",
+                          "componentPath": [
+                            "RenderErrorBoundary",
+                            "Component",
+                            "StatsView",
+                            "SalesStats"
+                          ],
+                          "sourceFile": "src/widgets/stats-view/ui/StatsView.tsx:62",
+                          "tag": "span",
+                          "kind": "text",
+                          "text": "Arxivdagi mahsulotlar (1)",
+                          "classes": "text-[13.5px] font-semibold text-text",
+                          "rect": {
+                            "x": 47,
+                            "y": 1725,
+                            "w": 162,
+                            "h": 20
+                          },
+                          "styles": {
+                            "fontFamily": "Inter",
+                            "fontSize": "14px",
+                            "fontWeight": "600",
+                            "lineHeight": "20px",
+                            "color": "#132f61"
+                          }
+                        },
+                        {
+                          "id": "n120",
+                          "name": "ChevronDown",
+                          "component": "ChevronDown",
+                          "componentPath": [
+                            "Component",
+                            "StatsView",
+                            "SalesStats",
+                            "ChevronDown"
+                          ],
+                          "sourceFile": "src/widgets/sales-stats/ui/SalesStats.tsx:500",
+                          "tag": "svg",
+                          "kind": "component",
+                          "rect": {
+                            "x": 327,
+                            "y": 1727,
+                            "w": 16,
+                            "h": 16
+                          },
+                          "styles": {}
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

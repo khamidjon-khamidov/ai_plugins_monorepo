@@ -1,0 +1,1096 @@
+{
+  "version": 1,
+  "screenId": "c-address",
+  "width": 390,
+  "height": 876,
+  "capturedAt": "2026-12-24 19:12",
+  "nodeCount": 42,
+  "nodes": [
+    {
+      "id": "n9",
+      "name": "MarketBackdrop",
+      "component": "MarketBackdrop",
+      "componentPath": [
+        "MarketBackdrop"
+      ],
+      "sourceFile": "src/app/providers/index.tsx:33",
+      "tag": "div",
+      "kind": "component",
+      "classes": "rd-backdrop",
+      "rect": {
+        "x": 0,
+        "y": 0,
+        "w": 390,
+        "h": 876
+      },
+      "styles": {},
+      "children": [
+        {
+          "id": "n1",
+          "name": "BackdropPiece",
+          "component": "BackdropPiece",
+          "componentPath": [
+            "MarketBackdrop",
+            "BackdropPiece"
+          ],
+          "sourceFile": "src/shared/ui/market-backdrop/index.tsx:228",
+          "tag": "svg",
+          "kind": "component",
+          "rect": {
+            "x": 285,
+            "y": 61,
+            "w": 133,
+            "h": 133
+          },
+          "styles": {}
+        },
+        {
+          "id": "n2",
+          "name": "BackdropPiece",
+          "component": "BackdropPiece",
+          "componentPath": [
+            "MarketBackdrop",
+            "BackdropPiece"
+          ],
+          "sourceFile": "src/shared/ui/market-backdrop/index.tsx:228",
+          "tag": "svg",
+          "kind": "component",
+          "rect": {
+            "x": -35,
+            "y": 219,
+            "w": 125,
+            "h": 125
+          },
+          "styles": {}
+        },
+        {
+          "id": "n3",
+          "name": "BackdropPiece",
+          "component": "BackdropPiece",
+          "componentPath": [
+            "MarketBackdrop",
+            "BackdropPiece"
+          ],
+          "sourceFile": "src/shared/ui/market-backdrop/index.tsx:228",
+          "tag": "svg",
+          "kind": "component",
+          "rect": {
+            "x": 269,
+            "y": 324,
+            "w": 43,
+            "h": 43
+          },
+          "styles": {}
+        },
+        {
+          "id": "n4",
+          "name": "BackdropPiece",
+          "component": "BackdropPiece",
+          "componentPath": [
+            "MarketBackdrop",
+            "BackdropPiece"
+          ],
+          "sourceFile": "src/shared/ui/market-backdrop/index.tsx:228",
+          "tag": "svg",
+          "kind": "component",
+          "rect": {
+            "x": 133,
+            "y": 394,
+            "w": 59,
+            "h": 59
+          },
+          "styles": {}
+        },
+        {
+          "id": "n5",
+          "name": "BackdropPiece",
+          "component": "BackdropPiece",
+          "componentPath": [
+            "MarketBackdrop",
+            "BackdropPiece"
+          ],
+          "sourceFile": "src/shared/ui/market-backdrop/index.tsx:228",
+          "tag": "svg",
+          "kind": "component",
+          "rect": {
+            "x": 293,
+            "y": 473,
+            "w": 133,
+            "h": 133
+          },
+          "styles": {}
+        },
+        {
+          "id": "n6",
+          "name": "BackdropPiece",
+          "component": "BackdropPiece",
+          "componentPath": [
+            "MarketBackdrop",
+            "BackdropPiece"
+          ],
+          "sourceFile": "src/shared/ui/market-backdrop/index.tsx:228",
+          "tag": "svg",
+          "kind": "component",
+          "rect": {
+            "x": 74,
+            "y": 587,
+            "w": 47,
+            "h": 47
+          },
+          "styles": {}
+        },
+        {
+          "id": "n7",
+          "name": "BackdropPiece",
+          "component": "BackdropPiece",
+          "componentPath": [
+            "MarketBackdrop",
+            "BackdropPiece"
+          ],
+          "sourceFile": "src/shared/ui/market-backdrop/index.tsx:228",
+          "tag": "svg",
+          "kind": "component",
+          "rect": {
+            "x": -31,
+            "y": 657,
+            "w": 109,
+            "h": 109
+          },
+          "styles": {}
+        },
+        {
+          "id": "n8",
+          "name": "BackdropPiece",
+          "component": "BackdropPiece",
+          "componentPath": [
+            "MarketBackdrop",
+            "BackdropPiece"
+          ],
+          "sourceFile": "src/shared/ui/market-backdrop/index.tsx:228",
+          "tag": "svg",
+          "kind": "component",
+          "rect": {
+            "x": 269,
+            "y": 762,
+            "w": 66,
+            "h": 66
+          },
+          "styles": {}
+        }
+      ]
+    },
+    {
+      "id": "n42",
+      "name": "RenderErrorBoundary",
+      "component": "RenderErrorBoundary",
+      "componentPath": [
+        "RouterProvider2",
+        "DataRoutes2",
+        "RenderErrorBoundary"
+      ],
+      "sourceFile": "src/app/App.tsx:30",
+      "tag": "div",
+      "kind": "component",
+      "rect": {
+        "x": 0,
+        "y": 0,
+        "w": 390,
+        "h": 908
+      },
+      "styles": {},
+      "children": [
+        {
+          "id": "n41",
+          "name": "UserAddress",
+          "component": "UserAddress",
+          "componentPath": [
+            "RouterProvider2",
+            "DataRoutes2",
+            "RenderErrorBoundary",
+            "UserAddress"
+          ],
+          "sourceFile": "src/app/routes/routes.tsx:91",
+          "tag": "div",
+          "kind": "component",
+          "classes": "user-address",
+          "rect": {
+            "x": 0,
+            "y": 0,
+            "w": 390,
+            "h": 908
+          },
+          "styles": {
+            "padding": "16px 12px",
+            "gap": "12px"
+          },
+          "children": [
+            {
+              "id": "n11",
+              "name": "Manzil",
+              "component": "UserAddress",
+              "componentPath": [
+                "RouterProvider2",
+                "DataRoutes2",
+                "RenderErrorBoundary",
+                "UserAddress"
+              ],
+              "sourceFile": "src/app/routes/routes.tsx:91",
+              "tag": "h1",
+              "kind": "container",
+              "text": "Manzil",
+              "classes": "user-address__title rd-rise",
+              "rect": {
+                "x": 16,
+                "y": 16,
+                "w": 358,
+                "h": 30
+              },
+              "styles": {
+                "fontFamily": "Inter",
+                "fontSize": "27px",
+                "fontWeight": "600",
+                "lineHeight": "30px",
+                "color": "#132f61",
+                "gap": "6px"
+              },
+              "children": [
+                {
+                  "id": "n10",
+                  "name": "Line",
+                  "component": "Line",
+                  "componentPath": [
+                    "RenderErrorBoundary",
+                    "UserAddress",
+                    "PinIcon",
+                    "Line"
+                  ],
+                  "sourceFile": "src/shared/ui/icons/index.tsx:227",
+                  "tag": "svg",
+                  "kind": "component",
+                  "rect": {
+                    "x": 16,
+                    "y": 19,
+                    "w": 24,
+                    "h": 24
+                  },
+                  "styles": {}
+                }
+              ]
+            },
+            {
+              "id": "n27",
+              "name": "div",
+              "component": "UserAddress",
+              "componentPath": [
+                "RouterProvider2",
+                "DataRoutes2",
+                "RenderErrorBoundary",
+                "UserAddress"
+              ],
+              "sourceFile": "src/app/routes/routes.tsx:91",
+              "tag": "div",
+              "kind": "section",
+              "classes": "user-address__card rd-card rd-rise",
+              "rect": {
+                "x": 12,
+                "y": 62,
+                "w": 366,
+                "h": 571
+              },
+              "styles": {
+                "background": "#ffffff66",
+                "borderRadius": "24px",
+                "padding": "16px",
+                "border": "1px solid #ffffffd9"
+              },
+              "children": [
+                {
+                  "id": "n12",
+                  "name": "Yetkazib berish manzili",
+                  "component": "UserAddress",
+                  "componentPath": [
+                    "RouterProvider2",
+                    "DataRoutes2",
+                    "RenderErrorBoundary",
+                    "UserAddress"
+                  ],
+                  "sourceFile": "src/app/routes/routes.tsx:91",
+                  "tag": "h2",
+                  "kind": "text",
+                  "text": "Yetkazib berish manzili",
+                  "classes": "user-address__section-title",
+                  "rect": {
+                    "x": 29,
+                    "y": 79,
+                    "w": 332,
+                    "h": 16
+                  },
+                  "styles": {
+                    "fontFamily": "Inter",
+                    "fontSize": "16px",
+                    "fontWeight": "600",
+                    "lineHeight": "16px",
+                    "color": "#132f61"
+                  }
+                },
+                {
+                  "id": "n13",
+                  "name": "F.I.Sh.",
+                  "component": "UserAddress",
+                  "componentPath": [
+                    "RouterProvider2",
+                    "DataRoutes2",
+                    "RenderErrorBoundary",
+                    "UserAddress"
+                  ],
+                  "sourceFile": "src/app/routes/routes.tsx:91",
+                  "tag": "label",
+                  "kind": "text",
+                  "text": "F.I.Sh.",
+                  "classes": "user-address__label",
+                  "rect": {
+                    "x": 29,
+                    "y": 109,
+                    "w": 332,
+                    "h": 17
+                  },
+                  "styles": {
+                    "fontFamily": "Inter",
+                    "fontSize": "13px",
+                    "fontWeight": "500",
+                    "lineHeight": "17px",
+                    "color": "#132f61b8"
+                  }
+                },
+                {
+                  "id": "n14",
+                  "name": "input",
+                  "component": "UserAddress",
+                  "componentPath": [
+                    "RouterProvider2",
+                    "DataRoutes2",
+                    "RenderErrorBoundary",
+                    "UserAddress"
+                  ],
+                  "sourceFile": "src/app/routes/routes.tsx:91",
+                  "tag": "input",
+                  "kind": "input",
+                  "classes": "user-address__input",
+                  "rect": {
+                    "x": 29,
+                    "y": 132,
+                    "w": 332,
+                    "h": 46
+                  },
+                  "styles": {
+                    "background": "#ffffff80",
+                    "borderRadius": "14px",
+                    "padding": "0px 14px"
+                  }
+                },
+                {
+                  "id": "n15",
+                  "name": "Viloyat",
+                  "component": "UserAddress",
+                  "componentPath": [
+                    "RouterProvider2",
+                    "DataRoutes2",
+                    "RenderErrorBoundary",
+                    "UserAddress"
+                  ],
+                  "sourceFile": "src/app/routes/routes.tsx:91",
+                  "tag": "label",
+                  "kind": "text",
+                  "text": "Viloyat",
+                  "classes": "user-address__label",
+                  "rect": {
+                    "x": 29,
+                    "y": 190,
+                    "w": 332,
+                    "h": 17
+                  },
+                  "styles": {
+                    "fontFamily": "Inter",
+                    "fontSize": "13px",
+                    "fontWeight": "500",
+                    "lineHeight": "17px",
+                    "color": "#132f61b8"
+                  }
+                },
+                {
+                  "id": "n16",
+                  "name": "Viloyatni tanlang... Toshkent shahri Toshken",
+                  "component": "UserAddress",
+                  "componentPath": [
+                    "RouterProvider2",
+                    "DataRoutes2",
+                    "RenderErrorBoundary",
+                    "UserAddress"
+                  ],
+                  "sourceFile": "src/app/routes/routes.tsx:91",
+                  "tag": "select",
+                  "kind": "input",
+                  "text": "Viloyatni tanlang... Toshkent shahri Toshken",
+                  "classes": "user-address__input user-address__select",
+                  "rect": {
+                    "x": 29,
+                    "y": 213,
+                    "w": 332,
+                    "h": 46
+                  },
+                  "styles": {
+                    "background": "#ffffff80",
+                    "borderRadius": "14px",
+                    "padding": "0px 40px 0px 14px"
+                  }
+                },
+                {
+                  "id": "n17",
+                  "name": "Tuman / Shahar",
+                  "component": "UserAddress",
+                  "componentPath": [
+                    "RouterProvider2",
+                    "DataRoutes2",
+                    "RenderErrorBoundary",
+                    "UserAddress"
+                  ],
+                  "sourceFile": "src/app/routes/routes.tsx:91",
+                  "tag": "label",
+                  "kind": "text",
+                  "text": "Tuman / Shahar",
+                  "classes": "user-address__label",
+                  "rect": {
+                    "x": 29,
+                    "y": 271,
+                    "w": 332,
+                    "h": 17
+                  },
+                  "styles": {
+                    "fontFamily": "Inter",
+                    "fontSize": "13px",
+                    "fontWeight": "500",
+                    "lineHeight": "17px",
+                    "color": "#132f61b8"
+                  }
+                },
+                {
+                  "id": "n18",
+                  "name": "Tuman / Shaharni tanlang... Bektemir tumani ",
+                  "component": "UserAddress",
+                  "componentPath": [
+                    "RouterProvider2",
+                    "DataRoutes2",
+                    "RenderErrorBoundary",
+                    "UserAddress"
+                  ],
+                  "sourceFile": "src/app/routes/routes.tsx:91",
+                  "tag": "select",
+                  "kind": "input",
+                  "text": "Tuman / Shaharni tanlang... Bektemir tumani ",
+                  "classes": "user-address__input user-address__select",
+                  "rect": {
+                    "x": 29,
+                    "y": 294,
+                    "w": 332,
+                    "h": 46
+                  },
+                  "styles": {
+                    "background": "#ffffff80",
+                    "borderRadius": "14px",
+                    "padding": "0px 40px 0px 14px"
+                  }
+                },
+                {
+                  "id": "n19",
+                  "name": "Button · Ro'yxatda yo'qmi? Qo'lda kiritish",
+                  "component": "UserAddress",
+                  "componentPath": [
+                    "RouterProvider2",
+                    "DataRoutes2",
+                    "RenderErrorBoundary",
+                    "UserAddress"
+                  ],
+                  "sourceFile": "src/app/routes/routes.tsx:91",
+                  "tag": "button",
+                  "kind": "button",
+                  "text": "Ro'yxatda yo'qmi? Qo'lda kiritish",
+                  "classes": "user-address__mode-toggle",
+                  "rect": {
+                    "x": 159,
+                    "y": 348,
+                    "w": 202,
+                    "h": 25
+                  },
+                  "styles": {
+                    "fontFamily": "Inter",
+                    "fontSize": "13px",
+                    "fontWeight": "500",
+                    "lineHeight": "17px",
+                    "color": "#132f61b8",
+                    "padding": "4px 0px"
+                  }
+                },
+                {
+                  "id": "n20",
+                  "name": "Mahalla",
+                  "component": "UserAddress",
+                  "componentPath": [
+                    "RouterProvider2",
+                    "DataRoutes2",
+                    "RenderErrorBoundary",
+                    "UserAddress"
+                  ],
+                  "sourceFile": "src/app/routes/routes.tsx:91",
+                  "tag": "label",
+                  "kind": "text",
+                  "text": "Mahalla",
+                  "classes": "user-address__label",
+                  "rect": {
+                    "x": 29,
+                    "y": 385,
+                    "w": 332,
+                    "h": 17
+                  },
+                  "styles": {
+                    "fontFamily": "Inter",
+                    "fontSize": "13px",
+                    "fontWeight": "500",
+                    "lineHeight": "17px",
+                    "color": "#132f61b8"
+                  }
+                },
+                {
+                  "id": "n21",
+                  "name": "input",
+                  "component": "UserAddress",
+                  "componentPath": [
+                    "RouterProvider2",
+                    "DataRoutes2",
+                    "RenderErrorBoundary",
+                    "UserAddress"
+                  ],
+                  "sourceFile": "src/app/routes/routes.tsx:91",
+                  "tag": "input",
+                  "kind": "input",
+                  "classes": "user-address__input",
+                  "rect": {
+                    "x": 29,
+                    "y": 408,
+                    "w": 332,
+                    "h": 46
+                  },
+                  "styles": {
+                    "background": "#ffffff80",
+                    "borderRadius": "14px",
+                    "padding": "0px 14px"
+                  }
+                },
+                {
+                  "id": "n22",
+                  "name": "Ko'cha manzili",
+                  "component": "UserAddress",
+                  "componentPath": [
+                    "RouterProvider2",
+                    "DataRoutes2",
+                    "RenderErrorBoundary",
+                    "UserAddress"
+                  ],
+                  "sourceFile": "src/app/routes/routes.tsx:91",
+                  "tag": "label",
+                  "kind": "text",
+                  "text": "Ko'cha manzili",
+                  "classes": "user-address__label",
+                  "rect": {
+                    "x": 29,
+                    "y": 466,
+                    "w": 332,
+                    "h": 17
+                  },
+                  "styles": {
+                    "fontFamily": "Inter",
+                    "fontSize": "13px",
+                    "fontWeight": "500",
+                    "lineHeight": "17px",
+                    "color": "#132f61b8"
+                  }
+                },
+                {
+                  "id": "n23",
+                  "name": "input",
+                  "component": "UserAddress",
+                  "componentPath": [
+                    "RouterProvider2",
+                    "DataRoutes2",
+                    "RenderErrorBoundary",
+                    "UserAddress"
+                  ],
+                  "sourceFile": "src/app/routes/routes.tsx:91",
+                  "tag": "input",
+                  "kind": "input",
+                  "classes": "user-address__input",
+                  "rect": {
+                    "x": 29,
+                    "y": 489,
+                    "w": 332,
+                    "h": 46
+                  },
+                  "styles": {
+                    "background": "#ffffff80",
+                    "borderRadius": "14px",
+                    "padding": "0px 14px"
+                  }
+                },
+                {
+                  "id": "n24",
+                  "name": "Telefon raqamingiz",
+                  "component": "UserAddress",
+                  "componentPath": [
+                    "RouterProvider2",
+                    "DataRoutes2",
+                    "RenderErrorBoundary",
+                    "UserAddress"
+                  ],
+                  "sourceFile": "src/app/routes/routes.tsx:91",
+                  "tag": "label",
+                  "kind": "text",
+                  "text": "Telefon raqamingiz",
+                  "classes": "user-address__label",
+                  "rect": {
+                    "x": 29,
+                    "y": 547,
+                    "w": 332,
+                    "h": 17
+                  },
+                  "styles": {
+                    "fontFamily": "Inter",
+                    "fontSize": "13px",
+                    "fontWeight": "500",
+                    "lineHeight": "17px",
+                    "color": "#132f61b8"
+                  }
+                },
+                {
+                  "id": "n25",
+                  "name": "+998",
+                  "component": "UserAddress",
+                  "componentPath": [
+                    "RouterProvider2",
+                    "DataRoutes2",
+                    "RenderErrorBoundary",
+                    "UserAddress"
+                  ],
+                  "sourceFile": "src/app/routes/routes.tsx:91",
+                  "tag": "div",
+                  "kind": "section",
+                  "text": "+998",
+                  "classes": "user-address__phone-prefix",
+                  "rect": {
+                    "x": 29,
+                    "y": 570,
+                    "w": 65,
+                    "h": 46
+                  },
+                  "styles": {
+                    "fontFamily": "Inter",
+                    "fontSize": "16px",
+                    "fontWeight": "500",
+                    "lineHeight": "16px",
+                    "color": "#132f61",
+                    "background": "#ffffff57",
+                    "borderRadius": "14px",
+                    "padding": "0px 12px"
+                  }
+                },
+                {
+                  "id": "n26",
+                  "name": "input",
+                  "component": "UserAddress",
+                  "componentPath": [
+                    "RouterProvider2",
+                    "DataRoutes2",
+                    "RenderErrorBoundary",
+                    "UserAddress"
+                  ],
+                  "sourceFile": "src/app/routes/routes.tsx:91",
+                  "tag": "input",
+                  "kind": "input",
+                  "classes": "user-address__input user-address__phone-input",
+                  "rect": {
+                    "x": 100,
+                    "y": 570,
+                    "w": 261,
+                    "h": 46
+                  },
+                  "styles": {
+                    "background": "#ffffff80",
+                    "borderRadius": "14px",
+                    "padding": "0px 14px"
+                  }
+                }
+              ]
+            },
+            {
+              "id": "n31",
+              "name": "div",
+              "component": "UserAddress",
+              "componentPath": [
+                "RouterProvider2",
+                "DataRoutes2",
+                "RenderErrorBoundary",
+                "UserAddress"
+              ],
+              "sourceFile": "src/app/routes/routes.tsx:91",
+              "tag": "div",
+              "kind": "section",
+              "classes": "user-address__delivery-info rd-card rd-rise",
+              "rect": {
+                "x": 12,
+                "y": 645,
+                "w": 366,
+                "h": 84
+              },
+              "styles": {
+                "background": "#ffffff66",
+                "borderRadius": "24px",
+                "padding": "14px 16px",
+                "gap": "12px",
+                "border": "1px solid #ffffffd9"
+              },
+              "children": [
+                {
+                  "id": "n28",
+                  "name": "Line",
+                  "component": "Line",
+                  "componentPath": [
+                    "RenderErrorBoundary",
+                    "UserAddress",
+                    "TruckIcon",
+                    "Line"
+                  ],
+                  "sourceFile": "src/shared/ui/icons/index.tsx:244",
+                  "tag": "svg",
+                  "kind": "component",
+                  "rect": {
+                    "x": 37,
+                    "y": 668,
+                    "w": 20,
+                    "h": 20
+                  },
+                  "styles": {}
+                },
+                {
+                  "id": "n29",
+                  "name": "Yetkazib berish",
+                  "component": "UserAddress",
+                  "componentPath": [
+                    "RouterProvider2",
+                    "DataRoutes2",
+                    "RenderErrorBoundary",
+                    "UserAddress"
+                  ],
+                  "sourceFile": "src/app/routes/routes.tsx:91",
+                  "tag": "h2",
+                  "kind": "text",
+                  "text": "Yetkazib berish",
+                  "classes": "user-address__delivery-title",
+                  "rect": {
+                    "x": 77,
+                    "y": 660,
+                    "w": 284,
+                    "h": 15
+                  },
+                  "styles": {
+                    "fontFamily": "Inter",
+                    "fontSize": "15px",
+                    "fontWeight": "600",
+                    "lineHeight": "15px",
+                    "color": "#132f61"
+                  }
+                },
+                {
+                  "id": "n30",
+                  "name": "To'lov tasdiqlangandan so'ng, 5-10 kun ichid",
+                  "component": "UserAddress",
+                  "componentPath": [
+                    "RouterProvider2",
+                    "DataRoutes2",
+                    "RenderErrorBoundary",
+                    "UserAddress"
+                  ],
+                  "sourceFile": "src/app/routes/routes.tsx:91",
+                  "tag": "p",
+                  "kind": "text",
+                  "text": "To'lov tasdiqlangandan so'ng, 5-10 kun ichid",
+                  "classes": "user-address__delivery-text",
+                  "rect": {
+                    "x": 77,
+                    "y": 679,
+                    "w": 284,
+                    "h": 35
+                  },
+                  "styles": {
+                    "fontFamily": "Inter",
+                    "fontSize": "13px",
+                    "fontWeight": "400",
+                    "lineHeight": "18px",
+                    "color": "#132f61b8"
+                  }
+                }
+              ]
+            },
+            {
+              "id": "n40",
+              "name": "MarketFooterAction",
+              "component": "MarketFooterAction",
+              "componentPath": [
+                "DataRoutes2",
+                "RenderErrorBoundary",
+                "UserAddress",
+                "MarketFooterAction"
+              ],
+              "sourceFile": "src/pages/user-address/ui/UserAddress.tsx:376",
+              "tag": "div",
+              "kind": "component",
+              "classes": "_market-footer-action_w977u_1 rd-dock",
+              "rect": {
+                "x": 10,
+                "y": 786,
+                "w": 370,
+                "h": 82
+              },
+              "styles": {
+                "background": "#ffffff6b",
+                "borderRadius": "26px",
+                "padding": "8px",
+                "gap": "4px"
+              },
+              "children": [
+                {
+                  "id": "n38",
+                  "name": "button",
+                  "component": "MarketFooterAction",
+                  "componentPath": [
+                    "DataRoutes2",
+                    "RenderErrorBoundary",
+                    "UserAddress",
+                    "MarketFooterAction"
+                  ],
+                  "sourceFile": "src/pages/user-address/ui/UserAddress.tsx:376",
+                  "tag": "button",
+                  "kind": "button",
+                  "classes": "_market-footer-action__row_w977u_6 _market-footer-action__whole_w977u_13 rd-press-lg",
+                  "rect": {
+                    "x": 18,
+                    "y": 794,
+                    "w": 354,
+                    "h": 48
+                  },
+                  "styles": {
+                    "fontFamily": "Inter",
+                    "fontSize": "16px",
+                    "fontWeight": "400",
+                    "lineHeight": "16px",
+                    "color": "#132f61",
+                    "gap": "10px"
+                  },
+                  "children": [
+                    {
+                      "id": "n32",
+                      "name": "Line",
+                      "component": "Line",
+                      "componentPath": [
+                        "UserAddress",
+                        "MarketFooterAction",
+                        "BagIcon",
+                        "Line"
+                      ],
+                      "sourceFile": "src/shared/ui/icons/index.tsx:43",
+                      "tag": "svg",
+                      "kind": "component",
+                      "rect": {
+                        "x": 31,
+                        "y": 807,
+                        "w": 22,
+                        "h": 22
+                      },
+                      "styles": {}
+                    },
+                    {
+                      "id": "n33",
+                      "name": "3",
+                      "component": "MarketFooterAction",
+                      "componentPath": [
+                        "DataRoutes2",
+                        "RenderErrorBoundary",
+                        "UserAddress",
+                        "MarketFooterAction"
+                      ],
+                      "sourceFile": "src/pages/user-address/ui/UserAddress.tsx:376",
+                      "tag": "span",
+                      "kind": "text",
+                      "text": "3",
+                      "classes": "_market-footer-action__badge_w977u_33 rd-pop",
+                      "rect": {
+                        "x": 50,
+                        "y": 790,
+                        "w": 20,
+                        "h": 20
+                      },
+                      "styles": {
+                        "fontFamily": "Inter",
+                        "fontSize": "11px",
+                        "fontWeight": "700",
+                        "lineHeight": "11px",
+                        "color": "#ffffff",
+                        "borderRadius": "999px",
+                        "padding": "0px 5px"
+                      }
+                    },
+                    {
+                      "id": "n34",
+                      "name": "RollingNumber",
+                      "component": "RollingNumber",
+                      "componentPath": [
+                        "RenderErrorBoundary",
+                        "UserAddress",
+                        "MarketFooterAction",
+                        "RollingNumber"
+                      ],
+                      "sourceFile": "src/entities/market-footer-action/ui/MarketFooterAction.tsx:96",
+                      "tag": "span",
+                      "kind": "component",
+                      "text": "315 ming",
+                      "classes": "rd-number",
+                      "rect": {
+                        "x": 76,
+                        "y": 799,
+                        "w": 73,
+                        "h": 20
+                      },
+                      "styles": {
+                        "fontFamily": "Inter",
+                        "fontSize": "16px",
+                        "fontWeight": "600",
+                        "lineHeight": "19px",
+                        "color": "#132f61"
+                      }
+                    },
+                    {
+                      "id": "n35",
+                      "name": "UZS",
+                      "component": "MarketFooterAction",
+                      "componentPath": [
+                        "DataRoutes2",
+                        "RenderErrorBoundary",
+                        "UserAddress",
+                        "MarketFooterAction"
+                      ],
+                      "sourceFile": "src/pages/user-address/ui/UserAddress.tsx:376",
+                      "tag": "span",
+                      "kind": "text",
+                      "text": "UZS",
+                      "classes": "_market-footer-action__total_currency_w977u_67",
+                      "rect": {
+                        "x": 153,
+                        "y": 804,
+                        "w": 22,
+                        "h": 14
+                      },
+                      "styles": {
+                        "fontFamily": "Inter",
+                        "fontSize": "11px",
+                        "fontWeight": "500",
+                        "lineHeight": "13px",
+                        "color": "#132f61b8"
+                      }
+                    },
+                    {
+                      "id": "n36",
+                      "name": "3ta mahsulot",
+                      "component": "MarketFooterAction",
+                      "componentPath": [
+                        "DataRoutes2",
+                        "RenderErrorBoundary",
+                        "UserAddress",
+                        "MarketFooterAction"
+                      ],
+                      "sourceFile": "src/pages/user-address/ui/UserAddress.tsx:376",
+                      "tag": "span",
+                      "kind": "text",
+                      "text": "3ta mahsulot",
+                      "classes": "_market-footer-action__total_label_w977u_74",
+                      "rect": {
+                        "x": 76,
+                        "y": 822,
+                        "w": 164,
+                        "h": 13
+                      },
+                      "styles": {
+                        "fontFamily": "Inter",
+                        "fontSize": "11px",
+                        "fontWeight": "500",
+                        "lineHeight": "13px",
+                        "color": "#132f61b8"
+                      }
+                    },
+                    {
+                      "id": "n37",
+                      "name": "Line",
+                      "component": "Line",
+                      "componentPath": [
+                        "UserAddress",
+                        "MarketFooterAction",
+                        "ChevronIcon",
+                        "Line"
+                      ],
+                      "sourceFile": "src/shared/ui/icons/index.tsx:83",
+                      "tag": "svg",
+                      "kind": "component",
+                      "rect": {
+                        "x": 344,
+                        "y": 810,
+                        "w": 16,
+                        "h": 16
+                      },
+                      "styles": {}
+                    }
+                  ]
+                },
+                {
+                  "id": "n39",
+                  "name": "@RaqamliDokonSotuvchiBot",
+                  "component": "MarketFooterAction",
+                  "componentPath": [
+                    "DataRoutes2",
+                    "RenderErrorBoundary",
+                    "UserAddress",
+                    "MarketFooterAction"
+                  ],
+                  "sourceFile": "src/pages/user-address/ui/UserAddress.tsx:376",
+                  "tag": "p",
+                  "kind": "text",
+                  "text": "@RaqamliDokonSotuvchiBot",
+                  "classes": "_market-footer-action__powered-by_w977u_120",
+                  "rect": {
+                    "x": 127,
+                    "y": 847,
+                    "w": 136,
+                    "h": 13
+                  },
+                  "styles": {
+                    "fontFamily": "Inter",
+                    "fontSize": "10px",
+                    "fontWeight": "500",
+                    "lineHeight": "12px",
+                    "color": "#132f617a",
+                    "padding": "0px 0px 1px 0px"
+                  }
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

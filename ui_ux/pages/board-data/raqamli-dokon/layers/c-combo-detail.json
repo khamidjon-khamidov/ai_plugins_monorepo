@@ -1,0 +1,1421 @@
+{
+  "version": 1,
+  "screenId": "c-combo-detail",
+  "width": 390,
+  "height": 971,
+  "capturedAt": "2026-12-24 19:12",
+  "nodeCount": 55,
+  "nodes": [
+    {
+      "id": "n9",
+      "name": "MarketBackdrop",
+      "component": "MarketBackdrop",
+      "componentPath": [
+        "MarketBackdrop"
+      ],
+      "sourceFile": "src/app/providers/index.tsx:33",
+      "tag": "div",
+      "kind": "component",
+      "classes": "rd-backdrop",
+      "rect": {
+        "x": 0,
+        "y": 0,
+        "w": 390,
+        "h": 971
+      },
+      "styles": {},
+      "children": [
+        {
+          "id": "n1",
+          "name": "BackdropPiece",
+          "component": "BackdropPiece",
+          "componentPath": [
+            "MarketBackdrop",
+            "BackdropPiece"
+          ],
+          "sourceFile": "src/shared/ui/market-backdrop/index.tsx:228",
+          "tag": "svg",
+          "kind": "component",
+          "rect": {
+            "x": 285,
+            "y": 68,
+            "w": 133,
+            "h": 133
+          },
+          "styles": {}
+        },
+        {
+          "id": "n2",
+          "name": "BackdropPiece",
+          "component": "BackdropPiece",
+          "componentPath": [
+            "MarketBackdrop",
+            "BackdropPiece"
+          ],
+          "sourceFile": "src/shared/ui/market-backdrop/index.tsx:228",
+          "tag": "svg",
+          "kind": "component",
+          "rect": {
+            "x": -35,
+            "y": 243,
+            "w": 125,
+            "h": 125
+          },
+          "styles": {}
+        },
+        {
+          "id": "n3",
+          "name": "BackdropPiece",
+          "component": "BackdropPiece",
+          "componentPath": [
+            "MarketBackdrop",
+            "BackdropPiece"
+          ],
+          "sourceFile": "src/shared/ui/market-backdrop/index.tsx:228",
+          "tag": "svg",
+          "kind": "component",
+          "rect": {
+            "x": 269,
+            "y": 359,
+            "w": 43,
+            "h": 43
+          },
+          "styles": {}
+        },
+        {
+          "id": "n4",
+          "name": "BackdropPiece",
+          "component": "BackdropPiece",
+          "componentPath": [
+            "MarketBackdrop",
+            "BackdropPiece"
+          ],
+          "sourceFile": "src/shared/ui/market-backdrop/index.tsx:228",
+          "tag": "svg",
+          "kind": "component",
+          "rect": {
+            "x": 133,
+            "y": 437,
+            "w": 59,
+            "h": 59
+          },
+          "styles": {}
+        },
+        {
+          "id": "n5",
+          "name": "BackdropPiece",
+          "component": "BackdropPiece",
+          "componentPath": [
+            "MarketBackdrop",
+            "BackdropPiece"
+          ],
+          "sourceFile": "src/shared/ui/market-backdrop/index.tsx:228",
+          "tag": "svg",
+          "kind": "component",
+          "rect": {
+            "x": 293,
+            "y": 524,
+            "w": 133,
+            "h": 133
+          },
+          "styles": {}
+        },
+        {
+          "id": "n6",
+          "name": "BackdropPiece",
+          "component": "BackdropPiece",
+          "componentPath": [
+            "MarketBackdrop",
+            "BackdropPiece"
+          ],
+          "sourceFile": "src/shared/ui/market-backdrop/index.tsx:228",
+          "tag": "svg",
+          "kind": "component",
+          "rect": {
+            "x": 74,
+            "y": 651,
+            "w": 47,
+            "h": 47
+          },
+          "styles": {}
+        },
+        {
+          "id": "n7",
+          "name": "BackdropPiece",
+          "component": "BackdropPiece",
+          "componentPath": [
+            "MarketBackdrop",
+            "BackdropPiece"
+          ],
+          "sourceFile": "src/shared/ui/market-backdrop/index.tsx:228",
+          "tag": "svg",
+          "kind": "component",
+          "rect": {
+            "x": -31,
+            "y": 728,
+            "w": 109,
+            "h": 109
+          },
+          "styles": {}
+        },
+        {
+          "id": "n8",
+          "name": "BackdropPiece",
+          "component": "BackdropPiece",
+          "componentPath": [
+            "MarketBackdrop",
+            "BackdropPiece"
+          ],
+          "sourceFile": "src/shared/ui/market-backdrop/index.tsx:228",
+          "tag": "svg",
+          "kind": "component",
+          "rect": {
+            "x": 269,
+            "y": 845,
+            "w": 66,
+            "h": 66
+          },
+          "styles": {}
+        }
+      ]
+    },
+    {
+      "id": "n55",
+      "name": "RenderErrorBoundary",
+      "component": "RenderErrorBoundary",
+      "componentPath": [
+        "RouterProvider2",
+        "DataRoutes2",
+        "RenderErrorBoundary"
+      ],
+      "sourceFile": "src/app/App.tsx:30",
+      "tag": "div",
+      "kind": "component",
+      "rect": {
+        "x": 0,
+        "y": 0,
+        "w": 390,
+        "h": 971
+      },
+      "styles": {},
+      "children": [
+        {
+          "id": "n54",
+          "name": "ComboPage",
+          "component": "ComboPage",
+          "componentPath": [
+            "RouterProvider2",
+            "DataRoutes2",
+            "RenderErrorBoundary",
+            "ComboPage"
+          ],
+          "sourceFile": "src/app/routes/routes.tsx:105",
+          "tag": "div",
+          "kind": "component",
+          "classes": "combo-page",
+          "rect": {
+            "x": 0,
+            "y": 0,
+            "w": 390,
+            "h": 971
+          },
+          "styles": {},
+          "children": [
+            {
+              "id": "n14",
+              "name": "ComboStack",
+              "component": "ComboStack",
+              "componentPath": [
+                "DataRoutes2",
+                "RenderErrorBoundary",
+                "ComboPage",
+                "ComboStack"
+              ],
+              "sourceFile": "src/pages/combo/ui/ComboPage.tsx:214",
+              "tag": "div",
+              "kind": "component",
+              "classes": "combo-stack combo-page__stack",
+              "rect": {
+                "x": 0,
+                "y": 48,
+                "w": 390,
+                "h": 176
+              },
+              "styles": {},
+              "children": [
+                {
+                  "id": "n11",
+                  "name": "SmartImage",
+                  "component": "SmartImage",
+                  "componentPath": [
+                    "RenderErrorBoundary",
+                    "ComboPage",
+                    "ComboStack",
+                    "SmartImage"
+                  ],
+                  "sourceFile": "src/entities/combo-card/ui/ComboCard.tsx:47",
+                  "tag": "div",
+                  "kind": "component",
+                  "classes": "rd-image combo-stack__image",
+                  "rect": {
+                    "x": 76,
+                    "y": 61,
+                    "w": 149,
+                    "h": 149
+                  },
+                  "styles": {
+                    "borderRadius": "20px"
+                  },
+                  "children": [
+                    {
+                      "id": "n10",
+                      "name": "img",
+                      "component": "SmartImage",
+                      "componentPath": [
+                        "RenderErrorBoundary",
+                        "ComboPage",
+                        "ComboStack",
+                        "SmartImage"
+                      ],
+                      "sourceFile": "src/entities/combo-card/ui/ComboCard.tsx:47",
+                      "tag": "img",
+                      "kind": "image",
+                      "rect": {
+                        "x": 76,
+                        "y": 61,
+                        "w": 149,
+                        "h": 149
+                      },
+                      "styles": {}
+                    }
+                  ]
+                },
+                {
+                  "id": "n13",
+                  "name": "SmartImage",
+                  "component": "SmartImage",
+                  "componentPath": [
+                    "RenderErrorBoundary",
+                    "ComboPage",
+                    "ComboStack",
+                    "SmartImage"
+                  ],
+                  "sourceFile": "src/entities/combo-card/ui/ComboCard.tsx:47",
+                  "tag": "div",
+                  "kind": "component",
+                  "classes": "rd-image combo-stack__image",
+                  "rect": {
+                    "x": 164,
+                    "y": 61,
+                    "w": 149,
+                    "h": 149
+                  },
+                  "styles": {
+                    "borderRadius": "20px"
+                  },
+                  "children": [
+                    {
+                      "id": "n12",
+                      "name": "img",
+                      "component": "SmartImage",
+                      "componentPath": [
+                        "RenderErrorBoundary",
+                        "ComboPage",
+                        "ComboStack",
+                        "SmartImage"
+                      ],
+                      "sourceFile": "src/entities/combo-card/ui/ComboCard.tsx:47",
+                      "tag": "img",
+                      "kind": "image",
+                      "rect": {
+                        "x": 164,
+                        "y": 61,
+                        "w": 149,
+                        "h": 149
+                      },
+                      "styles": {}
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "n16",
+              "name": "IconButton",
+              "component": "IconButton",
+              "componentPath": [
+                "RenderErrorBoundary",
+                "ComboPage",
+                "ShareButton",
+                "IconButton"
+              ],
+              "sourceFile": "src/entities/share-button/ui/ShareButton.tsx:35",
+              "tag": "button",
+              "kind": "button",
+              "classes": "icon-button share-button rd-glass-button rd-press",
+              "rect": {
+                "x": 334,
+                "y": 16,
+                "w": 40,
+                "h": 40
+              },
+              "styles": {
+                "fontFamily": "Inter",
+                "fontSize": "16px",
+                "fontWeight": "400",
+                "lineHeight": "16px",
+                "color": "#132f61",
+                "borderRadius": "50px"
+              },
+              "children": [
+                {
+                  "id": "n15",
+                  "name": "Line",
+                  "component": "Line",
+                  "componentPath": [
+                    "ShareButton",
+                    "IconButton",
+                    "ShareIcon",
+                    "Line"
+                  ],
+                  "sourceFile": "src/shared/ui/icons/index.tsx:93",
+                  "tag": "svg",
+                  "kind": "component",
+                  "rect": {
+                    "x": 344,
+                    "y": 26,
+                    "w": 20,
+                    "h": 20
+                  },
+                  "styles": {}
+                }
+              ]
+            },
+            {
+              "id": "n26",
+              "name": "section",
+              "component": "ComboPage",
+              "componentPath": [
+                "RouterProvider2",
+                "DataRoutes2",
+                "RenderErrorBoundary",
+                "ComboPage"
+              ],
+              "sourceFile": "src/app/routes/routes.tsx:105",
+              "tag": "section",
+              "kind": "section",
+              "classes": "combo-page__card rd-card rd-rise",
+              "rect": {
+                "x": 12,
+                "y": 260,
+                "w": 366,
+                "h": 197
+              },
+              "styles": {
+                "background": "#ffffff66",
+                "borderRadius": "24px",
+                "padding": "16px",
+                "border": "1px solid #ffffffd9"
+              },
+              "children": [
+                {
+                  "id": "n17",
+                  "name": "Line",
+                  "component": "Line",
+                  "componentPath": [
+                    "RenderErrorBoundary",
+                    "ComboPage",
+                    "GiftIcon",
+                    "Line"
+                  ],
+                  "sourceFile": "src/shared/ui/icons/index.tsx:49",
+                  "tag": "svg",
+                  "kind": "component",
+                  "rect": {
+                    "x": 37,
+                    "y": 281,
+                    "w": 14,
+                    "h": 14
+                  },
+                  "styles": {}
+                },
+                {
+                  "id": "n18",
+                  "name": "Ota-ona to'plami",
+                  "component": "ComboPage",
+                  "componentPath": [
+                    "RouterProvider2",
+                    "DataRoutes2",
+                    "RenderErrorBoundary",
+                    "ComboPage"
+                  ],
+                  "sourceFile": "src/app/routes/routes.tsx:105",
+                  "tag": "h1",
+                  "kind": "text",
+                  "text": "Ota-ona to'plami",
+                  "classes": "combo-page__title",
+                  "rect": {
+                    "x": 29,
+                    "y": 307,
+                    "w": 332,
+                    "h": 25
+                  },
+                  "styles": {
+                    "fontFamily": "Inter",
+                    "fontSize": "21px",
+                    "fontWeight": "600",
+                    "lineHeight": "25px",
+                    "color": "#132f61"
+                  }
+                },
+                {
+                  "id": "n19",
+                  "name": "2 ta mahsulot",
+                  "component": "ComboPage",
+                  "componentPath": [
+                    "RouterProvider2",
+                    "DataRoutes2",
+                    "RenderErrorBoundary",
+                    "ComboPage"
+                  ],
+                  "sourceFile": "src/app/routes/routes.tsx:105",
+                  "tag": "p",
+                  "kind": "text",
+                  "text": "2 ta mahsulot",
+                  "classes": "combo-page__count",
+                  "rect": {
+                    "x": 29,
+                    "y": 334,
+                    "w": 332,
+                    "h": 13
+                  },
+                  "styles": {
+                    "fontFamily": "Inter",
+                    "fontSize": "13px",
+                    "fontWeight": "400",
+                    "lineHeight": "13px",
+                    "color": "#132f61b8"
+                  }
+                },
+                {
+                  "id": "n20",
+                  "name": "RollingNumber",
+                  "component": "RollingNumber",
+                  "componentPath": [
+                    "DataRoutes2",
+                    "RenderErrorBoundary",
+                    "ComboPage",
+                    "RollingNumber"
+                  ],
+                  "sourceFile": "src/pages/combo/ui/ComboPage.tsx:247",
+                  "tag": "span",
+                  "kind": "component",
+                  "text": "250 ming",
+                  "classes": "rd-number",
+                  "rect": {
+                    "x": 29,
+                    "y": 355,
+                    "w": 117,
+                    "h": 33
+                  },
+                  "styles": {
+                    "fontFamily": "Inter",
+                    "fontSize": "27px",
+                    "fontWeight": "600",
+                    "lineHeight": "30px",
+                    "color": "#c93c15"
+                  }
+                },
+                {
+                  "id": "n21",
+                  "name": "UZS",
+                  "component": "ComboPage",
+                  "componentPath": [
+                    "RouterProvider2",
+                    "DataRoutes2",
+                    "RenderErrorBoundary",
+                    "ComboPage"
+                  ],
+                  "sourceFile": "src/app/routes/routes.tsx:105",
+                  "tag": "span",
+                  "kind": "text",
+                  "text": "UZS",
+                  "classes": "combo-page__currency",
+                  "rect": {
+                    "x": 152,
+                    "y": 368,
+                    "w": 26,
+                    "h": 16
+                  },
+                  "styles": {
+                    "fontFamily": "Inter",
+                    "fontSize": "13px",
+                    "fontWeight": "500",
+                    "lineHeight": "14px",
+                    "color": "#132f61b8"
+                  }
+                },
+                {
+                  "id": "n22",
+                  "name": "−15%",
+                  "component": "ComboPage",
+                  "componentPath": [
+                    "RouterProvider2",
+                    "DataRoutes2",
+                    "RenderErrorBoundary",
+                    "ComboPage"
+                  ],
+                  "sourceFile": "src/app/routes/routes.tsx:105",
+                  "tag": "span",
+                  "kind": "text",
+                  "text": "−15%",
+                  "classes": "combo-page__off",
+                  "rect": {
+                    "x": 186,
+                    "y": 361,
+                    "w": 52,
+                    "h": 22
+                  },
+                  "styles": {
+                    "fontFamily": "Inter",
+                    "fontSize": "13px",
+                    "fontWeight": "700",
+                    "lineHeight": "16px",
+                    "color": "#ffffff",
+                    "borderRadius": "999px",
+                    "padding": "3px 8px"
+                  }
+                },
+                {
+                  "id": "n23",
+                  "name": "45 ming UZS tejaysiz",
+                  "component": "ComboPage",
+                  "componentPath": [
+                    "RouterProvider2",
+                    "DataRoutes2",
+                    "RenderErrorBoundary",
+                    "ComboPage"
+                  ],
+                  "sourceFile": "src/app/routes/routes.tsx:105",
+                  "tag": "p",
+                  "kind": "text",
+                  "text": "45 ming UZS tejaysiz",
+                  "classes": "combo-page__save",
+                  "rect": {
+                    "x": 29,
+                    "y": 395,
+                    "w": 149,
+                    "h": 23
+                  },
+                  "styles": {
+                    "fontFamily": "Inter",
+                    "fontSize": "13px",
+                    "fontWeight": "600",
+                    "lineHeight": "17px",
+                    "color": "#218653",
+                    "background": "#21865321",
+                    "borderRadius": "10px",
+                    "padding": "3px 8px"
+                  }
+                },
+                {
+                  "id": "n25",
+                  "name": "Taklif tugashiga 2 kun qoldi",
+                  "component": "ComboPage",
+                  "componentPath": [
+                    "RouterProvider2",
+                    "DataRoutes2",
+                    "RenderErrorBoundary",
+                    "ComboPage"
+                  ],
+                  "sourceFile": "src/app/routes/routes.tsx:105",
+                  "tag": "p",
+                  "kind": "container",
+                  "text": "Taklif tugashiga 2 kun qoldi",
+                  "classes": "combo-page__deadline",
+                  "rect": {
+                    "x": 29,
+                    "y": 426,
+                    "w": 332,
+                    "h": 14
+                  },
+                  "styles": {
+                    "fontFamily": "Inter",
+                    "fontSize": "13px",
+                    "fontWeight": "600",
+                    "lineHeight": "13px",
+                    "color": "#132f61b8",
+                    "gap": "5px"
+                  },
+                  "children": [
+                    {
+                      "id": "n24",
+                      "name": "Line",
+                      "component": "Line",
+                      "componentPath": [
+                        "RenderErrorBoundary",
+                        "ComboPage",
+                        "ClockIcon",
+                        "Line"
+                      ],
+                      "sourceFile": "src/shared/ui/icons/index.tsx:153",
+                      "tag": "svg",
+                      "kind": "component",
+                      "rect": {
+                        "x": 29,
+                        "y": 426,
+                        "w": 14,
+                        "h": 14
+                      },
+                      "styles": {}
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "n43",
+              "name": "section",
+              "component": "ComboPage",
+              "componentPath": [
+                "RouterProvider2",
+                "DataRoutes2",
+                "RenderErrorBoundary",
+                "ComboPage"
+              ],
+              "sourceFile": "src/app/routes/routes.tsx:105",
+              "tag": "section",
+              "kind": "section",
+              "classes": "combo-page__card rd-card rd-rise",
+              "rect": {
+                "x": 12,
+                "y": 467,
+                "w": 366,
+                "h": 245
+              },
+              "styles": {
+                "background": "#ffffff66",
+                "borderRadius": "24px",
+                "padding": "16px",
+                "border": "1px solid #ffffffd9"
+              },
+              "children": [
+                {
+                  "id": "n27",
+                  "name": "Komboda nimalar bor",
+                  "component": "ComboPage",
+                  "componentPath": [
+                    "RouterProvider2",
+                    "DataRoutes2",
+                    "RenderErrorBoundary",
+                    "ComboPage"
+                  ],
+                  "sourceFile": "src/app/routes/routes.tsx:105",
+                  "tag": "p",
+                  "kind": "text",
+                  "text": "Komboda nimalar bor",
+                  "classes": "combo-page__section-title",
+                  "rect": {
+                    "x": 29,
+                    "y": 484,
+                    "w": 332,
+                    "h": 16
+                  },
+                  "styles": {
+                    "fontFamily": "Inter",
+                    "fontSize": "16px",
+                    "fontWeight": "600",
+                    "lineHeight": "16px",
+                    "color": "#132f61"
+                  }
+                },
+                {
+                  "id": "n33",
+                  "name": "button",
+                  "component": "ComboPage",
+                  "componentPath": [
+                    "RouterProvider2",
+                    "DataRoutes2",
+                    "RenderErrorBoundary",
+                    "ComboPage"
+                  ],
+                  "sourceFile": "src/app/routes/routes.tsx:105",
+                  "tag": "button",
+                  "kind": "button",
+                  "classes": "combo-page__item rd-press",
+                  "rect": {
+                    "x": 23,
+                    "y": 509,
+                    "w": 344,
+                    "h": 64
+                  },
+                  "styles": {
+                    "fontFamily": "Inter",
+                    "fontSize": "16px",
+                    "fontWeight": "400",
+                    "lineHeight": "16px",
+                    "color": "#132f61",
+                    "borderRadius": "14px",
+                    "padding": "6px",
+                    "gap": "12px"
+                  },
+                  "children": [
+                    {
+                      "id": "n29",
+                      "name": "SmartImage",
+                      "component": "SmartImage",
+                      "componentPath": [
+                        "DataRoutes2",
+                        "RenderErrorBoundary",
+                        "ComboPage",
+                        "SmartImage"
+                      ],
+                      "sourceFile": "src/pages/combo/ui/ComboPage.tsx:299",
+                      "tag": "div",
+                      "kind": "component",
+                      "classes": "rd-image combo-page__item-image",
+                      "rect": {
+                        "x": 29,
+                        "y": 515,
+                        "w": 52,
+                        "h": 52
+                      },
+                      "styles": {
+                        "borderRadius": "10px"
+                      },
+                      "children": [
+                        {
+                          "id": "n28",
+                          "name": "img",
+                          "component": "SmartImage",
+                          "componentPath": [
+                            "DataRoutes2",
+                            "RenderErrorBoundary",
+                            "ComboPage",
+                            "SmartImage"
+                          ],
+                          "sourceFile": "src/pages/combo/ui/ComboPage.tsx:299",
+                          "tag": "img",
+                          "kind": "image",
+                          "rect": {
+                            "x": 29,
+                            "y": 515,
+                            "w": 52,
+                            "h": 52
+                          },
+                          "styles": {}
+                        }
+                      ]
+                    },
+                    {
+                      "id": "n30",
+                      "name": "Farzand bilan sog'lom muloqot kursi",
+                      "component": "ComboPage",
+                      "componentPath": [
+                        "RouterProvider2",
+                        "DataRoutes2",
+                        "RenderErrorBoundary",
+                        "ComboPage"
+                      ],
+                      "sourceFile": "src/app/routes/routes.tsx:105",
+                      "tag": "span",
+                      "kind": "text",
+                      "text": "Farzand bilan sog'lom muloqot kursi",
+                      "classes": "combo-page__item-title",
+                      "rect": {
+                        "x": 93,
+                        "y": 526,
+                        "w": 240,
+                        "h": 15
+                      },
+                      "styles": {
+                        "fontFamily": "Inter",
+                        "fontSize": "15px",
+                        "fontWeight": "500",
+                        "lineHeight": "15px",
+                        "color": "#132f61"
+                      }
+                    },
+                    {
+                      "id": "n31",
+                      "name": "Line",
+                      "component": "Line",
+                      "componentPath": [
+                        "RenderErrorBoundary",
+                        "ComboPage",
+                        "CheckIcon",
+                        "Line"
+                      ],
+                      "sourceFile": "src/shared/ui/icons/index.tsx:68",
+                      "tag": "svg",
+                      "kind": "component",
+                      "rect": {
+                        "x": 190,
+                        "y": 543,
+                        "w": 12,
+                        "h": 12
+                      },
+                      "styles": {}
+                    },
+                    {
+                      "id": "n32",
+                      "name": "Line",
+                      "component": "Line",
+                      "componentPath": [
+                        "RenderErrorBoundary",
+                        "ComboPage",
+                        "ChevronIcon",
+                        "Line"
+                      ],
+                      "sourceFile": "src/shared/ui/icons/index.tsx:83",
+                      "tag": "svg",
+                      "kind": "component",
+                      "rect": {
+                        "x": 345,
+                        "y": 533,
+                        "w": 16,
+                        "h": 16
+                      },
+                      "styles": {}
+                    }
+                  ]
+                },
+                {
+                  "id": "n39",
+                  "name": "button",
+                  "component": "ComboPage",
+                  "componentPath": [
+                    "RouterProvider2",
+                    "DataRoutes2",
+                    "RenderErrorBoundary",
+                    "ComboPage"
+                  ],
+                  "sourceFile": "src/app/routes/routes.tsx:105",
+                  "tag": "button",
+                  "kind": "button",
+                  "classes": "combo-page__item rd-press",
+                  "rect": {
+                    "x": 23,
+                    "y": 577,
+                    "w": 344,
+                    "h": 64
+                  },
+                  "styles": {
+                    "fontFamily": "Inter",
+                    "fontSize": "16px",
+                    "fontWeight": "400",
+                    "lineHeight": "16px",
+                    "color": "#132f61",
+                    "borderRadius": "14px",
+                    "padding": "6px",
+                    "gap": "12px"
+                  },
+                  "children": [
+                    {
+                      "id": "n35",
+                      "name": "SmartImage",
+                      "component": "SmartImage",
+                      "componentPath": [
+                        "DataRoutes2",
+                        "RenderErrorBoundary",
+                        "ComboPage",
+                        "SmartImage"
+                      ],
+                      "sourceFile": "src/pages/combo/ui/ComboPage.tsx:299",
+                      "tag": "div",
+                      "kind": "component",
+                      "classes": "rd-image combo-page__item-image",
+                      "rect": {
+                        "x": 29,
+                        "y": 583,
+                        "w": 52,
+                        "h": 52
+                      },
+                      "styles": {
+                        "borderRadius": "10px"
+                      },
+                      "children": [
+                        {
+                          "id": "n34",
+                          "name": "img",
+                          "component": "SmartImage",
+                          "componentPath": [
+                            "DataRoutes2",
+                            "RenderErrorBoundary",
+                            "ComboPage",
+                            "SmartImage"
+                          ],
+                          "sourceFile": "src/pages/combo/ui/ComboPage.tsx:299",
+                          "tag": "img",
+                          "kind": "image",
+                          "rect": {
+                            "x": 29,
+                            "y": 583,
+                            "w": 52,
+                            "h": 52
+                          },
+                          "styles": {}
+                        }
+                      ]
+                    },
+                    {
+                      "id": "n36",
+                      "name": "30 kunlik o'qish odati kursi",
+                      "component": "ComboPage",
+                      "componentPath": [
+                        "RouterProvider2",
+                        "DataRoutes2",
+                        "RenderErrorBoundary",
+                        "ComboPage"
+                      ],
+                      "sourceFile": "src/app/routes/routes.tsx:105",
+                      "tag": "span",
+                      "kind": "text",
+                      "text": "30 kunlik o'qish odati kursi",
+                      "classes": "combo-page__item-title",
+                      "rect": {
+                        "x": 93,
+                        "y": 594,
+                        "w": 240,
+                        "h": 15
+                      },
+                      "styles": {
+                        "fontFamily": "Inter",
+                        "fontSize": "15px",
+                        "fontWeight": "500",
+                        "lineHeight": "15px",
+                        "color": "#132f61"
+                      }
+                    },
+                    {
+                      "id": "n37",
+                      "name": "Line",
+                      "component": "Line",
+                      "componentPath": [
+                        "RenderErrorBoundary",
+                        "ComboPage",
+                        "CheckIcon",
+                        "Line"
+                      ],
+                      "sourceFile": "src/shared/ui/icons/index.tsx:68",
+                      "tag": "svg",
+                      "kind": "component",
+                      "rect": {
+                        "x": 190,
+                        "y": 611,
+                        "w": 12,
+                        "h": 12
+                      },
+                      "styles": {}
+                    },
+                    {
+                      "id": "n38",
+                      "name": "Line",
+                      "component": "Line",
+                      "componentPath": [
+                        "RenderErrorBoundary",
+                        "ComboPage",
+                        "ChevronIcon",
+                        "Line"
+                      ],
+                      "sourceFile": "src/shared/ui/icons/index.tsx:83",
+                      "tag": "svg",
+                      "kind": "component",
+                      "rect": {
+                        "x": 345,
+                        "y": 601,
+                        "w": 16,
+                        "h": 16
+                      },
+                      "styles": {}
+                    }
+                  ]
+                },
+                {
+                  "id": "n40",
+                  "name": "Alohida olsangiz",
+                  "component": "ComboPage",
+                  "componentPath": [
+                    "RouterProvider2",
+                    "DataRoutes2",
+                    "RenderErrorBoundary",
+                    "ComboPage"
+                  ],
+                  "sourceFile": "src/app/routes/routes.tsx:105",
+                  "tag": "span",
+                  "kind": "text",
+                  "text": "Alohida olsangiz",
+                  "rect": {
+                    "x": 29,
+                    "y": 662,
+                    "w": 101,
+                    "h": 13
+                  },
+                  "styles": {
+                    "fontFamily": "Inter",
+                    "fontSize": "13px",
+                    "fontWeight": "400",
+                    "lineHeight": "13px",
+                    "color": "#132f61b8"
+                  }
+                },
+                {
+                  "id": "n41",
+                  "name": "Kombo narxi",
+                  "component": "ComboPage",
+                  "componentPath": [
+                    "RouterProvider2",
+                    "DataRoutes2",
+                    "RenderErrorBoundary",
+                    "ComboPage"
+                  ],
+                  "sourceFile": "src/app/routes/routes.tsx:105",
+                  "tag": "span",
+                  "kind": "text",
+                  "text": "Kombo narxi",
+                  "rect": {
+                    "x": 29,
+                    "y": 681,
+                    "w": 93,
+                    "h": 15
+                  },
+                  "styles": {
+                    "fontFamily": "Inter",
+                    "fontSize": "15px",
+                    "fontWeight": "700",
+                    "lineHeight": "15px",
+                    "color": "#132f61"
+                  }
+                },
+                {
+                  "id": "n42",
+                  "name": "250 ming UZS",
+                  "component": "ComboPage",
+                  "componentPath": [
+                    "RouterProvider2",
+                    "DataRoutes2",
+                    "RenderErrorBoundary",
+                    "ComboPage"
+                  ],
+                  "sourceFile": "src/app/routes/routes.tsx:105",
+                  "tag": "span",
+                  "kind": "text",
+                  "text": "250 ming UZS",
+                  "rect": {
+                    "x": 257,
+                    "y": 681,
+                    "w": 104,
+                    "h": 15
+                  },
+                  "styles": {
+                    "fontFamily": "Inter",
+                    "fontSize": "15px",
+                    "fontWeight": "700",
+                    "lineHeight": "15px",
+                    "color": "#132f61"
+                  }
+                }
+              ]
+            },
+            {
+              "id": "n49",
+              "name": "section",
+              "component": "ComboPage",
+              "componentPath": [
+                "RouterProvider2",
+                "DataRoutes2",
+                "RenderErrorBoundary",
+                "ComboPage"
+              ],
+              "sourceFile": "src/app/routes/routes.tsx:105",
+              "tag": "section",
+              "kind": "section",
+              "classes": "combo-page__card rd-card rd-rise",
+              "rect": {
+                "x": 12,
+                "y": 723,
+                "w": 366,
+                "h": 140
+              },
+              "styles": {
+                "background": "#ffffff66",
+                "borderRadius": "24px",
+                "padding": "16px",
+                "border": "1px solid #ffffffd9"
+              },
+              "children": [
+                {
+                  "id": "n44",
+                  "name": "Variantlarni tanlang",
+                  "component": "ComboPage",
+                  "componentPath": [
+                    "RouterProvider2",
+                    "DataRoutes2",
+                    "RenderErrorBoundary",
+                    "ComboPage"
+                  ],
+                  "sourceFile": "src/app/routes/routes.tsx:105",
+                  "tag": "p",
+                  "kind": "text",
+                  "text": "Variantlarni tanlang",
+                  "classes": "combo-page__section-title",
+                  "rect": {
+                    "x": 29,
+                    "y": 740,
+                    "w": 332,
+                    "h": 16
+                  },
+                  "styles": {
+                    "fontFamily": "Inter",
+                    "fontSize": "16px",
+                    "fontWeight": "600",
+                    "lineHeight": "16px",
+                    "color": "#132f61"
+                  }
+                },
+                {
+                  "id": "n45",
+                  "name": "30 kunlik o'qish odati kursi",
+                  "component": "ComboPage",
+                  "componentPath": [
+                    "RouterProvider2",
+                    "DataRoutes2",
+                    "RenderErrorBoundary",
+                    "ComboPage"
+                  ],
+                  "sourceFile": "src/app/routes/routes.tsx:105",
+                  "tag": "p",
+                  "kind": "text",
+                  "text": "30 kunlik o'qish odati kursi",
+                  "classes": "combo-page__option-product-title",
+                  "rect": {
+                    "x": 29,
+                    "y": 764,
+                    "w": 332,
+                    "h": 15
+                  },
+                  "styles": {
+                    "fontFamily": "Inter",
+                    "fontSize": "15px",
+                    "fontWeight": "600",
+                    "lineHeight": "15px",
+                    "color": "#132f61"
+                  }
+                },
+                {
+                  "id": "n46",
+                  "name": "Tarif",
+                  "component": "ComboPage",
+                  "componentPath": [
+                    "RouterProvider2",
+                    "DataRoutes2",
+                    "RenderErrorBoundary",
+                    "ComboPage"
+                  ],
+                  "sourceFile": "src/app/routes/routes.tsx:105",
+                  "tag": "p",
+                  "kind": "text",
+                  "text": "Tarif",
+                  "classes": "combo-page__option-title",
+                  "rect": {
+                    "x": 29,
+                    "y": 787,
+                    "w": 332,
+                    "h": 13
+                  },
+                  "styles": {
+                    "fontFamily": "Inter",
+                    "fontSize": "13px",
+                    "fontWeight": "500",
+                    "lineHeight": "13px",
+                    "color": "#132f61b8"
+                  }
+                },
+                {
+                  "id": "n47",
+                  "name": "Button · Standart",
+                  "component": "ComboPage",
+                  "componentPath": [
+                    "RouterProvider2",
+                    "DataRoutes2",
+                    "RenderErrorBoundary",
+                    "ComboPage"
+                  ],
+                  "sourceFile": "src/app/routes/routes.tsx:105",
+                  "tag": "button",
+                  "kind": "button",
+                  "text": "Standart",
+                  "classes": "combo-page__option rd-press",
+                  "rect": {
+                    "x": 29,
+                    "y": 806,
+                    "w": 90,
+                    "h": 40
+                  },
+                  "styles": {
+                    "fontFamily": "Inter",
+                    "fontSize": "15px",
+                    "fontWeight": "600",
+                    "lineHeight": "15px",
+                    "color": "#c93c15",
+                    "background": "#ffffffb8",
+                    "borderRadius": "14px",
+                    "padding": "4px 14px"
+                  }
+                },
+                {
+                  "id": "n48",
+                  "name": "Button · Kurator bilan",
+                  "component": "ComboPage",
+                  "componentPath": [
+                    "RouterProvider2",
+                    "DataRoutes2",
+                    "RenderErrorBoundary",
+                    "ComboPage"
+                  ],
+                  "sourceFile": "src/app/routes/routes.tsx:105",
+                  "tag": "button",
+                  "kind": "button",
+                  "text": "Kurator bilan",
+                  "classes": "combo-page__option rd-press",
+                  "rect": {
+                    "x": 125,
+                    "y": 806,
+                    "w": 119,
+                    "h": 40
+                  },
+                  "styles": {
+                    "fontFamily": "Inter",
+                    "fontSize": "15px",
+                    "fontWeight": "500",
+                    "lineHeight": "15px",
+                    "color": "#132f61",
+                    "background": "#ffffff6b",
+                    "borderRadius": "14px",
+                    "padding": "4px 14px"
+                  }
+                }
+              ]
+            },
+            {
+              "id": "n53",
+              "name": "div",
+              "component": "ComboPage",
+              "componentPath": [
+                "RouterProvider2",
+                "DataRoutes2",
+                "RenderErrorBoundary",
+                "ComboPage"
+              ],
+              "sourceFile": "src/app/routes/routes.tsx:105",
+              "tag": "div",
+              "kind": "section",
+              "classes": "combo-page__dock rd-dock",
+              "rect": {
+                "x": 10,
+                "y": 899,
+                "w": 370,
+                "h": 64
+              },
+              "styles": {
+                "background": "#ffffff6b",
+                "borderRadius": "26px",
+                "padding": "8px",
+                "gap": "8px"
+              },
+              "children": [
+                {
+                  "id": "n51",
+                  "name": "Button · Savatga",
+                  "component": "ComboPage",
+                  "componentPath": [
+                    "RouterProvider2",
+                    "DataRoutes2",
+                    "RenderErrorBoundary",
+                    "ComboPage"
+                  ],
+                  "sourceFile": "src/app/routes/routes.tsx:105",
+                  "tag": "button",
+                  "kind": "button",
+                  "text": "Savatga",
+                  "classes": "combo-page__cart rd-glass-button rd-press",
+                  "rect": {
+                    "x": 18,
+                    "y": 907,
+                    "w": 114,
+                    "h": 48
+                  },
+                  "styles": {
+                    "fontFamily": "Inter",
+                    "fontSize": "15px",
+                    "fontWeight": "600",
+                    "lineHeight": "15px",
+                    "color": "#132f61",
+                    "borderRadius": "18px",
+                    "padding": "0px 16px",
+                    "gap": "6px"
+                  },
+                  "children": [
+                    {
+                      "id": "n50",
+                      "name": "Line",
+                      "component": "Line",
+                      "componentPath": [
+                        "RenderErrorBoundary",
+                        "ComboPage",
+                        "BagIcon",
+                        "Line"
+                      ],
+                      "sourceFile": "src/shared/ui/icons/index.tsx:43",
+                      "tag": "svg",
+                      "kind": "component",
+                      "rect": {
+                        "x": 34,
+                        "y": 922,
+                        "w": 18,
+                        "h": 18
+                      },
+                      "styles": {}
+                    }
+                  ]
+                },
+                {
+                  "id": "n52",
+                  "name": "Button · Sotib olish · 250 ming",
+                  "component": "ComboPage",
+                  "componentPath": [
+                    "RouterProvider2",
+                    "DataRoutes2",
+                    "RenderErrorBoundary",
+                    "ComboPage"
+                  ],
+                  "sourceFile": "src/app/routes/routes.tsx:105",
+                  "tag": "button",
+                  "kind": "button",
+                  "text": "Sotib olish · 250 ming",
+                  "classes": "combo-page__cta rd-cta rd-sheen rd-press",
+                  "rect": {
+                    "x": 140,
+                    "y": 907,
+                    "w": 232,
+                    "h": 48
+                  },
+                  "styles": {
+                    "fontFamily": "Inter",
+                    "fontSize": "15px",
+                    "fontWeight": "600",
+                    "lineHeight": "15px",
+                    "color": "#ffffff",
+                    "borderRadius": "18px",
+                    "padding": "0px 16px",
+                    "gap": "6px"
+                  }
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

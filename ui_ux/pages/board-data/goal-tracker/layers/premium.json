@@ -1,0 +1,1004 @@
+{
+  "version": 1,
+  "screenId": "premium",
+  "width": 390,
+  "height": 844,
+  "capturedAt": "2026-12-26 12:48",
+  "nodeCount": 42,
+  "nodes": [
+    {
+      "id": "n1",
+      "name": "ModalBarrier",
+      "component": "ModalBarrier",
+      "componentPath": [
+        "ModalBarrier"
+      ],
+      "tag": "ModalBarrier",
+      "kind": "component",
+      "rect": {
+        "x": 0,
+        "y": 0,
+        "w": 390,
+        "h": 844
+      },
+      "styles": {}
+    },
+    {
+      "id": "n42",
+      "name": "PremiumPage",
+      "component": "PremiumPage",
+      "componentPath": [
+        "PremiumPage"
+      ],
+      "sourceFile": "lib/simple/premium_page.dart",
+      "tag": "PremiumPage",
+      "kind": "component",
+      "rect": {
+        "x": 0,
+        "y": 0,
+        "w": 390,
+        "h": 844
+      },
+      "styles": {},
+      "children": [
+        {
+          "id": "n3",
+          "name": "RoundIconButton",
+          "component": "RoundIconButton",
+          "componentPath": [
+            "PremiumPage",
+            "RoundIconButton"
+          ],
+          "sourceFile": "lib/simple/premium_page.dart",
+          "tag": "RoundIconButton",
+          "kind": "button",
+          "rect": {
+            "x": 12,
+            "y": 36,
+            "w": 44,
+            "h": 44
+          },
+          "styles": {},
+          "children": [
+            {
+              "id": "n2",
+              "name": "LineIcon",
+              "component": "LineIcon",
+              "componentPath": [
+                "PremiumPage",
+                "RoundIconButton",
+                "LineIcon"
+              ],
+              "sourceFile": "lib/simple/widgets.dart",
+              "tag": "LineIcon",
+              "kind": "component",
+              "rect": {
+                "x": 23,
+                "y": 47,
+                "w": 22,
+                "h": 22
+              },
+              "styles": {}
+            }
+          ]
+        },
+        {
+          "id": "n4",
+          "name": "Premium",
+          "component": "Text",
+          "componentPath": [
+            "PremiumPage",
+            "Text"
+          ],
+          "sourceFile": "lib/simple/premium_page.dart",
+          "tag": "Text",
+          "kind": "text",
+          "text": "Premium",
+          "rect": {
+            "x": 24,
+            "y": 92,
+            "w": 142,
+            "h": 49
+          },
+          "styles": {
+            "fontSize": "34px",
+            "fontWeight": "600",
+            "color": "#1d1d1f",
+            "fontFamily": "Inter"
+          }
+        },
+        {
+          "id": "n5",
+          "name": "The free app has everything. Premium removes",
+          "component": "Text",
+          "componentPath": [
+            "PremiumPage",
+            "Text"
+          ],
+          "sourceFile": "lib/simple/premium_page.dart",
+          "tag": "Text",
+          "kind": "text",
+          "text": "The free app has everything. Premium removes the limits and the ads.",
+          "rect": {
+            "x": 24,
+            "y": 157,
+            "w": 342,
+            "h": 52
+          },
+          "styles": {
+            "fontSize": "17px",
+            "color": "#1d1d1f",
+            "fontFamily": "Inter"
+          }
+        },
+        {
+          "id": "n6",
+          "name": "Text",
+          "component": "Text",
+          "componentPath": [
+            "PremiumPage",
+            "Text"
+          ],
+          "sourceFile": "lib/simple/premium_page.dart",
+          "tag": "Text",
+          "kind": "text",
+          "rect": {
+            "x": 32,
+            "y": 243,
+            "w": 156,
+            "h": 22
+          },
+          "styles": {
+            "fontSize": "15px",
+            "color": "#1d1d1f",
+            "fontFamily": "Inter"
+          }
+        },
+        {
+          "id": "n7",
+          "name": "Free",
+          "component": "Text",
+          "componentPath": [
+            "PremiumPage",
+            "Text"
+          ],
+          "sourceFile": "lib/simple/premium_page.dart",
+          "tag": "Text",
+          "kind": "text",
+          "text": "Free",
+          "rect": {
+            "x": 188,
+            "y": 245,
+            "w": 80,
+            "h": 19
+          },
+          "styles": {
+            "fontSize": "13px",
+            "fontWeight": "600",
+            "color": "#6e6e73",
+            "fontFamily": "Inter"
+          }
+        },
+        {
+          "id": "n8",
+          "name": "Premium",
+          "component": "Text",
+          "componentPath": [
+            "PremiumPage",
+            "Text"
+          ],
+          "sourceFile": "lib/simple/premium_page.dart",
+          "tag": "Text",
+          "kind": "text",
+          "text": "Premium",
+          "rect": {
+            "x": 268,
+            "y": 245,
+            "w": 90,
+            "h": 19
+          },
+          "styles": {
+            "fontSize": "13px",
+            "fontWeight": "600",
+            "color": "#6e6e73",
+            "fontFamily": "Inter"
+          }
+        },
+        {
+          "id": "n9",
+          "name": "Main goals",
+          "component": "Text",
+          "componentPath": [
+            "PremiumPage",
+            "Text"
+          ],
+          "sourceFile": "lib/simple/premium_page.dart",
+          "tag": "Text",
+          "kind": "text",
+          "text": "Main goals",
+          "rect": {
+            "x": 32,
+            "y": 294,
+            "w": 156,
+            "h": 21
+          },
+          "styles": {
+            "fontSize": "15px",
+            "color": "#1d1d1f",
+            "fontFamily": "Inter"
+          }
+        },
+        {
+          "id": "n10",
+          "name": "5",
+          "component": "Text",
+          "componentPath": [
+            "PremiumPage",
+            "Text"
+          ],
+          "sourceFile": "lib/simple/premium_page.dart",
+          "tag": "Text",
+          "kind": "text",
+          "text": "5",
+          "rect": {
+            "x": 188,
+            "y": 294,
+            "w": 80,
+            "h": 21
+          },
+          "styles": {
+            "fontSize": "15px",
+            "color": "#6e6e73",
+            "fontFamily": "Inter"
+          }
+        },
+        {
+          "id": "n11",
+          "name": "Unlimited",
+          "component": "Text",
+          "componentPath": [
+            "PremiumPage",
+            "Text"
+          ],
+          "sourceFile": "lib/simple/premium_page.dart",
+          "tag": "Text",
+          "kind": "text",
+          "text": "Unlimited",
+          "rect": {
+            "x": 268,
+            "y": 294,
+            "w": 90,
+            "h": 21
+          },
+          "styles": {
+            "fontSize": "15px",
+            "fontWeight": "600",
+            "color": "#2b5fd9",
+            "fontFamily": "Inter"
+          }
+        },
+        {
+          "id": "n12",
+          "name": "Steps inside goals",
+          "component": "Text",
+          "componentPath": [
+            "PremiumPage",
+            "Text"
+          ],
+          "sourceFile": "lib/simple/premium_page.dart",
+          "tag": "Text",
+          "kind": "text",
+          "text": "Steps inside goals",
+          "rect": {
+            "x": 32,
+            "y": 344,
+            "w": 156,
+            "h": 21
+          },
+          "styles": {
+            "fontSize": "15px",
+            "color": "#1d1d1f",
+            "fontFamily": "Inter"
+          }
+        },
+        {
+          "id": "n13",
+          "name": "Unlimited",
+          "component": "Text",
+          "componentPath": [
+            "PremiumPage",
+            "Text"
+          ],
+          "sourceFile": "lib/simple/premium_page.dart",
+          "tag": "Text",
+          "kind": "text",
+          "text": "Unlimited",
+          "rect": {
+            "x": 188,
+            "y": 344,
+            "w": 80,
+            "h": 21
+          },
+          "styles": {
+            "fontSize": "15px",
+            "color": "#6e6e73",
+            "fontFamily": "Inter"
+          }
+        },
+        {
+          "id": "n14",
+          "name": "Unlimited",
+          "component": "Text",
+          "componentPath": [
+            "PremiumPage",
+            "Text"
+          ],
+          "sourceFile": "lib/simple/premium_page.dart",
+          "tag": "Text",
+          "kind": "text",
+          "text": "Unlimited",
+          "rect": {
+            "x": 268,
+            "y": 344,
+            "w": 90,
+            "h": 21
+          },
+          "styles": {
+            "fontSize": "15px",
+            "fontWeight": "600",
+            "color": "#2b5fd9",
+            "fontFamily": "Inter"
+          }
+        },
+        {
+          "id": "n15",
+          "name": "Open To Dos",
+          "component": "Text",
+          "componentPath": [
+            "PremiumPage",
+            "Text"
+          ],
+          "sourceFile": "lib/simple/premium_page.dart",
+          "tag": "Text",
+          "kind": "text",
+          "text": "Open To Dos",
+          "rect": {
+            "x": 32,
+            "y": 394,
+            "w": 156,
+            "h": 21
+          },
+          "styles": {
+            "fontSize": "15px",
+            "color": "#1d1d1f",
+            "fontFamily": "Inter"
+          }
+        },
+        {
+          "id": "n16",
+          "name": "20",
+          "component": "Text",
+          "componentPath": [
+            "PremiumPage",
+            "Text"
+          ],
+          "sourceFile": "lib/simple/premium_page.dart",
+          "tag": "Text",
+          "kind": "text",
+          "text": "20",
+          "rect": {
+            "x": 188,
+            "y": 394,
+            "w": 80,
+            "h": 21
+          },
+          "styles": {
+            "fontSize": "15px",
+            "color": "#6e6e73",
+            "fontFamily": "Inter"
+          }
+        },
+        {
+          "id": "n17",
+          "name": "Unlimited",
+          "component": "Text",
+          "componentPath": [
+            "PremiumPage",
+            "Text"
+          ],
+          "sourceFile": "lib/simple/premium_page.dart",
+          "tag": "Text",
+          "kind": "text",
+          "text": "Unlimited",
+          "rect": {
+            "x": 268,
+            "y": 394,
+            "w": 90,
+            "h": 21
+          },
+          "styles": {
+            "fontSize": "15px",
+            "fontWeight": "600",
+            "color": "#2b5fd9",
+            "fontFamily": "Inter"
+          }
+        },
+        {
+          "id": "n18",
+          "name": "Ads",
+          "component": "Text",
+          "componentPath": [
+            "PremiumPage",
+            "Text"
+          ],
+          "sourceFile": "lib/simple/premium_page.dart",
+          "tag": "Text",
+          "kind": "text",
+          "text": "Ads",
+          "rect": {
+            "x": 32,
+            "y": 444,
+            "w": 156,
+            "h": 21
+          },
+          "styles": {
+            "fontSize": "15px",
+            "color": "#1d1d1f",
+            "fontFamily": "Inter"
+          }
+        },
+        {
+          "id": "n19",
+          "name": "Yes",
+          "component": "Text",
+          "componentPath": [
+            "PremiumPage",
+            "Text"
+          ],
+          "sourceFile": "lib/simple/premium_page.dart",
+          "tag": "Text",
+          "kind": "text",
+          "text": "Yes",
+          "rect": {
+            "x": 188,
+            "y": 444,
+            "w": 80,
+            "h": 21
+          },
+          "styles": {
+            "fontSize": "15px",
+            "color": "#6e6e73",
+            "fontFamily": "Inter"
+          }
+        },
+        {
+          "id": "n20",
+          "name": "None",
+          "component": "Text",
+          "componentPath": [
+            "PremiumPage",
+            "Text"
+          ],
+          "sourceFile": "lib/simple/premium_page.dart",
+          "tag": "Text",
+          "kind": "text",
+          "text": "None",
+          "rect": {
+            "x": 268,
+            "y": 444,
+            "w": 90,
+            "h": 21
+          },
+          "styles": {
+            "fontSize": "15px",
+            "fontWeight": "600",
+            "color": "#2b5fd9",
+            "fontFamily": "Inter"
+          }
+        },
+        {
+          "id": "n21",
+          "name": "Habits",
+          "component": "Text",
+          "componentPath": [
+            "PremiumPage",
+            "Text"
+          ],
+          "sourceFile": "lib/simple/premium_page.dart",
+          "tag": "Text",
+          "kind": "text",
+          "text": "Habits",
+          "rect": {
+            "x": 32,
+            "y": 494,
+            "w": 156,
+            "h": 21
+          },
+          "styles": {
+            "fontSize": "15px",
+            "color": "#1d1d1f",
+            "fontFamily": "Inter"
+          }
+        },
+        {
+          "id": "n22",
+          "name": "Unlimited",
+          "component": "Text",
+          "componentPath": [
+            "PremiumPage",
+            "Text"
+          ],
+          "sourceFile": "lib/simple/premium_page.dart",
+          "tag": "Text",
+          "kind": "text",
+          "text": "Unlimited",
+          "rect": {
+            "x": 188,
+            "y": 494,
+            "w": 80,
+            "h": 21
+          },
+          "styles": {
+            "fontSize": "15px",
+            "color": "#6e6e73",
+            "fontFamily": "Inter"
+          }
+        },
+        {
+          "id": "n23",
+          "name": "Unlimited",
+          "component": "Text",
+          "componentPath": [
+            "PremiumPage",
+            "Text"
+          ],
+          "sourceFile": "lib/simple/premium_page.dart",
+          "tag": "Text",
+          "kind": "text",
+          "text": "Unlimited",
+          "rect": {
+            "x": 268,
+            "y": 494,
+            "w": 90,
+            "h": 21
+          },
+          "styles": {
+            "fontSize": "15px",
+            "fontWeight": "600",
+            "color": "#2b5fd9",
+            "fontFamily": "Inter"
+          }
+        },
+        {
+          "id": "n24",
+          "name": "Monthly",
+          "component": "Text",
+          "componentPath": [
+            "PremiumPage",
+            "Text"
+          ],
+          "sourceFile": "lib/simple/premium_page.dart",
+          "tag": "Text",
+          "kind": "text",
+          "text": "Monthly",
+          "rect": {
+            "x": 32,
+            "y": 561,
+            "w": 65,
+            "h": 23
+          },
+          "styles": {
+            "fontSize": "16px",
+            "fontWeight": "600",
+            "color": "#1d1d1f",
+            "fontFamily": "Inter"
+          }
+        },
+        {
+          "id": "n25",
+          "name": "Renews every month",
+          "component": "Text",
+          "componentPath": [
+            "PremiumPage",
+            "Text"
+          ],
+          "sourceFile": "lib/simple/premium_page.dart",
+          "tag": "Text",
+          "kind": "text",
+          "text": "Renews every month",
+          "rect": {
+            "x": 32,
+            "y": 586,
+            "w": 133,
+            "h": 19
+          },
+          "styles": {
+            "fontSize": "13px",
+            "color": "#6e6e73",
+            "fontFamily": "Inter"
+          }
+        },
+        {
+          "id": "n26",
+          "name": "$2.99 / Month",
+          "component": "Text",
+          "componentPath": [
+            "PremiumPage",
+            "Text"
+          ],
+          "sourceFile": "lib/simple/premium_page.dart",
+          "tag": "Text",
+          "kind": "text",
+          "text": "$2.99 / Month",
+          "rect": {
+            "x": 245,
+            "y": 572,
+            "w": 113,
+            "h": 23
+          },
+          "styles": {
+            "fontSize": "16px",
+            "fontWeight": "600",
+            "color": "#1d1d1f",
+            "fontFamily": "Inter"
+          }
+        },
+        {
+          "id": "n27",
+          "name": "Yearly",
+          "component": "Text",
+          "componentPath": [
+            "PremiumPage",
+            "Text"
+          ],
+          "sourceFile": "lib/simple/premium_page.dart",
+          "tag": "Text",
+          "kind": "text",
+          "text": "Yearly",
+          "rect": {
+            "x": 32,
+            "y": 643,
+            "w": 50,
+            "h": 23
+          },
+          "styles": {
+            "fontSize": "16px",
+            "fontWeight": "600",
+            "color": "#1d1d1f",
+            "fontFamily": "Inter"
+          }
+        },
+        {
+          "id": "n28",
+          "name": "Billed once a year",
+          "component": "Text",
+          "componentPath": [
+            "PremiumPage",
+            "Text"
+          ],
+          "sourceFile": "lib/simple/premium_page.dart",
+          "tag": "Text",
+          "kind": "text",
+          "text": "Billed once a year",
+          "rect": {
+            "x": 32,
+            "y": 668,
+            "w": 114,
+            "h": 19
+          },
+          "styles": {
+            "fontSize": "13px",
+            "color": "#6e6e73",
+            "fontFamily": "Inter"
+          }
+        },
+        {
+          "id": "n29",
+          "name": "$19.99 / year",
+          "component": "Text",
+          "componentPath": [
+            "PremiumPage",
+            "Text"
+          ],
+          "sourceFile": "lib/simple/premium_page.dart",
+          "tag": "Text",
+          "kind": "text",
+          "text": "$19.99 / year",
+          "rect": {
+            "x": 254,
+            "y": 654,
+            "w": 104,
+            "h": 23
+          },
+          "styles": {
+            "fontSize": "16px",
+            "fontWeight": "600",
+            "color": "#1d1d1f",
+            "fontFamily": "Inter"
+          }
+        },
+        {
+          "id": "n30",
+          "name": "lifetime",
+          "component": "Text",
+          "componentPath": [
+            "PremiumPage",
+            "Text"
+          ],
+          "sourceFile": "lib/simple/premium_page.dart",
+          "tag": "Text",
+          "kind": "text",
+          "text": "lifetime",
+          "rect": {
+            "x": 32,
+            "y": 725,
+            "w": 59,
+            "h": 23
+          },
+          "styles": {
+            "fontSize": "16px",
+            "fontWeight": "600",
+            "color": "#1d1d1f",
+            "fontFamily": "Inter"
+          }
+        },
+        {
+          "id": "n31",
+          "name": "Enjoy all the features forever",
+          "component": "Text",
+          "componentPath": [
+            "PremiumPage",
+            "Text"
+          ],
+          "sourceFile": "lib/simple/premium_page.dart",
+          "tag": "Text",
+          "kind": "text",
+          "text": "Enjoy all the features forever",
+          "rect": {
+            "x": 32,
+            "y": 750,
+            "w": 183,
+            "h": 19
+          },
+          "styles": {
+            "fontSize": "13px",
+            "color": "#6e6e73",
+            "fontFamily": "Inter"
+          }
+        },
+        {
+          "id": "n32",
+          "name": "$49.99",
+          "component": "Text",
+          "componentPath": [
+            "PremiumPage",
+            "Text"
+          ],
+          "sourceFile": "lib/simple/premium_page.dart",
+          "tag": "Text",
+          "kind": "text",
+          "text": "$49.99",
+          "rect": {
+            "x": 300,
+            "y": 736,
+            "w": 58,
+            "h": 23
+          },
+          "styles": {
+            "fontSize": "16px",
+            "fontWeight": "600",
+            "color": "#1d1d1f",
+            "fontFamily": "Inter"
+          }
+        },
+        {
+          "id": "n34",
+          "name": "BigButton",
+          "component": "BigButton",
+          "componentPath": [
+            "PremiumPage",
+            "BigButton"
+          ],
+          "sourceFile": "lib/simple/widgets.dart",
+          "tag": "BigButton",
+          "kind": "button",
+          "rect": {
+            "x": 16,
+            "y": 626,
+            "w": 358,
+            "h": 56
+          },
+          "styles": {},
+          "children": [
+            {
+              "id": "n33",
+              "name": "Continue",
+              "component": "Text",
+              "componentPath": [
+                "PremiumPage",
+                "BigButton",
+                "Text"
+              ],
+              "sourceFile": "lib/simple/widgets.dart",
+              "tag": "Text",
+              "kind": "text",
+              "text": "Continue",
+              "rect": {
+                "x": 157,
+                "y": 642,
+                "w": 77,
+                "h": 24
+              },
+              "styles": {
+                "fontSize": "17px",
+                "fontWeight": "600",
+                "color": "#ffffff",
+                "fontFamily": "Inter"
+              }
+            }
+          ]
+        },
+        {
+          "id": "n36",
+          "name": "TextButton",
+          "component": "TextButton",
+          "componentPath": [
+            "PremiumPage",
+            "TextButton"
+          ],
+          "sourceFile": "lib/simple/premium_page.dart",
+          "tag": "TextButton",
+          "kind": "button",
+          "rect": {
+            "x": 119,
+            "y": 690,
+            "w": 152,
+            "h": 48
+          },
+          "styles": {},
+          "children": [
+            {
+              "id": "n35",
+              "name": "Restore purchase",
+              "component": "Text",
+              "componentPath": [
+                "PremiumPage",
+                "TextButton",
+                "Text"
+              ],
+              "sourceFile": "lib/simple/premium_page.dart",
+              "tag": "Text",
+              "kind": "text",
+              "text": "Restore purchase",
+              "rect": {
+                "x": 131,
+                "y": 704,
+                "w": 129,
+                "h": 21
+              },
+              "styles": {
+                "fontSize": "15px",
+                "fontWeight": "600",
+                "fontFamily": "Inter"
+              }
+            }
+          ]
+        },
+        {
+          "id": "n37",
+          "name": "Subscriptions auto-renew unless canceled at ",
+          "component": "Text",
+          "componentPath": [
+            "PremiumPage",
+            "Text"
+          ],
+          "sourceFile": "lib/simple/premium_page.dart",
+          "tag": "Text",
+          "kind": "text",
+          "text": "Subscriptions auto-renew unless canceled at least 24 hours before the end of the",
+          "rect": {
+            "x": 20,
+            "y": 738,
+            "w": 350,
+            "h": 45
+          },
+          "styles": {
+            "fontSize": "11px",
+            "color": "#6e6e73",
+            "fontFamily": "Inter"
+          }
+        },
+        {
+          "id": "n39",
+          "name": "TextButton",
+          "component": "TextButton",
+          "componentPath": [
+            "PremiumPage",
+            "TextButton"
+          ],
+          "sourceFile": "lib/simple/premium_page.dart",
+          "tag": "TextButton",
+          "kind": "button",
+          "rect": {
+            "x": 90,
+            "y": 789,
+            "w": 106,
+            "h": 27
+          },
+          "styles": {},
+          "children": [
+            {
+              "id": "n38",
+              "name": "Privacy Policy",
+              "component": "Text",
+              "componentPath": [
+                "PremiumPage",
+                "TextButton",
+                "Text"
+              ],
+              "sourceFile": "lib/simple/premium_page.dart",
+              "tag": "Text",
+              "kind": "text",
+              "text": "Privacy Policy",
+              "rect": {
+                "x": 98,
+                "y": 793,
+                "w": 90,
+                "h": 19
+              },
+              "styles": {
+                "fontSize": "13px",
+                "fontFamily": "Inter"
+              }
+            }
+          ]
+        },
+        {
+          "id": "n41",
+          "name": "TextButton",
+          "component": "TextButton",
+          "componentPath": [
+            "PremiumPage",
+            "TextButton"
+          ],
+          "sourceFile": "lib/simple/premium_page.dart",
+          "tag": "TextButton",
+          "kind": "button",
+          "rect": {
+            "x": 200,
+            "y": 789,
+            "w": 101,
+            "h": 27
+          },
+          "styles": {},
+          "children": [
+            {
+              "id": "n40",
+              "name": "Terms of Use",
+              "component": "Text",
+              "componentPath": [
+                "PremiumPage",
+                "TextButton",
+                "Text"
+              ],
+              "sourceFile": "lib/simple/premium_page.dart",
+              "tag": "Text",
+              "kind": "text",
+              "text": "Terms of Use",
+              "rect": {
+                "x": 208,
+                "y": 793,
+                "w": 85,
+                "h": 19
+              },
+              "styles": {
+                "fontSize": "13px",
+                "fontFamily": "Inter"
+              }
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

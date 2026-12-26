@@ -1,0 +1,2457 @@
+{
+  "version": 1,
+  "screenId": "ac-a-plans",
+  "width": 390,
+  "height": 860,
+  "capturedAt": "2026-12-19 04:39",
+  "nodeCount": 92,
+  "nodes": [
+    {
+      "id": "n92",
+      "name": "AdminShell",
+      "component": "AdminShell",
+      "componentPath": [
+        "DataRoutes2",
+        "RenderErrorBoundary",
+        "AdminPlansConcept",
+        "AdminShell"
+      ],
+      "sourceFile": "src/pages/AdminConcepts.tsx:76",
+      "tag": "div",
+      "kind": "component",
+      "classes": "min-h-screen bg-bg text-text",
+      "rect": {
+        "x": 0,
+        "y": 16,
+        "w": 390,
+        "h": 860
+      },
+      "styles": {
+        "background": "#f0f6ff"
+      },
+      "children": [
+        {
+          "id": "n75",
+          "name": "main",
+          "component": "AdminShell",
+          "componentPath": [
+            "DataRoutes2",
+            "RenderErrorBoundary",
+            "AdminPlansConcept",
+            "AdminShell"
+          ],
+          "sourceFile": "src/pages/AdminConcepts.tsx:76",
+          "tag": "main",
+          "kind": "section",
+          "classes": "kk-page",
+          "rect": {
+            "x": 0,
+            "y": 16,
+            "w": 390,
+            "h": 789
+          },
+          "styles": {
+            "padding": "0px 16px 96px 16px"
+          },
+          "children": [
+            {
+              "id": "n5",
+              "name": "PageHeader",
+              "component": "PageHeader",
+              "componentPath": [
+                "RenderErrorBoundary",
+                "AdminPlansConcept",
+                "AdminShell",
+                "PageHeader"
+              ],
+              "sourceFile": "src/pages/AdminConcepts.tsx:77",
+              "tag": "header",
+              "kind": "component",
+              "classes": "relative mt-4 text-center",
+              "rect": {
+                "x": 16,
+                "y": 16,
+                "w": 358,
+                "h": 44
+              },
+              "styles": {},
+              "children": [
+                {
+                  "id": "n1",
+                  "name": "Yillik dasturlar",
+                  "component": "PageHeader",
+                  "componentPath": [
+                    "RenderErrorBoundary",
+                    "AdminPlansConcept",
+                    "AdminShell",
+                    "PageHeader"
+                  ],
+                  "sourceFile": "src/pages/AdminConcepts.tsx:77",
+                  "tag": "h1",
+                  "kind": "text",
+                  "text": "Yillik dasturlar",
+                  "classes": "text-xl font-extrabold",
+                  "rect": {
+                    "x": 16,
+                    "y": 16,
+                    "w": 358,
+                    "h": 28
+                  },
+                  "styles": {
+                    "fontFamily": "Inter",
+                    "fontSize": "20px",
+                    "fontWeight": "800",
+                    "lineHeight": "28px",
+                    "color": "#303744"
+                  }
+                },
+                {
+                  "id": "n2",
+                  "name": "1–3 yil · Oylik kurslar",
+                  "component": "PageHeader",
+                  "componentPath": [
+                    "RenderErrorBoundary",
+                    "AdminPlansConcept",
+                    "AdminShell",
+                    "PageHeader"
+                  ],
+                  "sourceFile": "src/pages/AdminConcepts.tsx:77",
+                  "tag": "p",
+                  "kind": "text",
+                  "text": "1–3 yil · Oylik kurslar",
+                  "classes": "text-xs text-text-secondary",
+                  "rect": {
+                    "x": 16,
+                    "y": 44,
+                    "w": 358,
+                    "h": 16
+                  },
+                  "styles": {
+                    "fontFamily": "Inter",
+                    "fontSize": "12px",
+                    "fontWeight": "400",
+                    "lineHeight": "16px",
+                    "color": "#687386"
+                  }
+                },
+                {
+                  "id": "n4",
+                  "name": "Button · Yangi oy",
+                  "component": "PageHeader",
+                  "componentPath": [
+                    "RenderErrorBoundary",
+                    "AdminPlansConcept",
+                    "AdminShell",
+                    "PageHeader"
+                  ],
+                  "sourceFile": "src/pages/AdminConcepts.tsx:77",
+                  "tag": "button",
+                  "kind": "button",
+                  "text": "Yangi oy",
+                  "classes": "inline-flex items-center gap-1 rounded-[var(--radius-md)] bg-accent px-2.5 py-1.5 text-xs",
+                  "rect": {
+                    "x": 286,
+                    "y": 24,
+                    "w": 88,
+                    "h": 28
+                  },
+                  "styles": {
+                    "fontFamily": "Inter",
+                    "fontSize": "12px",
+                    "fontWeight": "700",
+                    "lineHeight": "16px",
+                    "color": "#ffffff",
+                    "background": "#3478d4",
+                    "borderRadius": "14px",
+                    "padding": "6px 10px",
+                    "gap": "4px"
+                  },
+                  "children": [
+                    {
+                      "id": "n3",
+                      "name": "Plus",
+                      "component": "Plus",
+                      "componentPath": [
+                        "AdminPlansConcept",
+                        "AdminShell",
+                        "PageHeader",
+                        "Plus"
+                      ],
+                      "sourceFile": "src/pages/AdminConcepts.tsx:85",
+                      "tag": "svg",
+                      "kind": "component",
+                      "rect": {
+                        "x": 296,
+                        "y": 31,
+                        "w": 14,
+                        "h": 14
+                      },
+                      "styles": {}
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "n12",
+              "name": "section",
+              "component": "AdminShell",
+              "componentPath": [
+                "DataRoutes2",
+                "RenderErrorBoundary",
+                "AdminPlansConcept",
+                "AdminShell"
+              ],
+              "sourceFile": "src/pages/AdminConcepts.tsx:76",
+              "tag": "section",
+              "kind": "section",
+              "classes": "kk-card mt-3 p-1.5",
+              "rect": {
+                "x": 16,
+                "y": 72,
+                "w": 358,
+                "h": 61
+              },
+              "styles": {
+                "background": "#ffffff",
+                "borderRadius": "18px",
+                "padding": "6px",
+                "border": "1px solid #dce5f0"
+              },
+              "children": [
+                {
+                  "id": "n7",
+                  "name": "Button · 1-yil · 2027",
+                  "component": "AdminShell",
+                  "componentPath": [
+                    "DataRoutes2",
+                    "RenderErrorBoundary",
+                    "AdminPlansConcept",
+                    "AdminShell"
+                  ],
+                  "sourceFile": "src/pages/AdminConcepts.tsx:76",
+                  "tag": "button",
+                  "kind": "button",
+                  "text": "1-yil · 2027",
+                  "classes": "rounded-[var(--radius-sm)] bg-accent px-2 py-2 text-center text-xs font-bold text-on-accent",
+                  "rect": {
+                    "x": 23,
+                    "y": 79,
+                    "w": 112,
+                    "h": 47
+                  },
+                  "styles": {
+                    "fontFamily": "Inter",
+                    "fontSize": "12px",
+                    "fontWeight": "700",
+                    "lineHeight": "16px",
+                    "color": "#ffffff",
+                    "background": "#3478d4",
+                    "borderRadius": "10px",
+                    "padding": "8px"
+                  },
+                  "children": [
+                    {
+                      "id": "n6",
+                      "name": "12 oy · Asosiy",
+                      "component": "AdminShell",
+                      "componentPath": [
+                        "DataRoutes2",
+                        "RenderErrorBoundary",
+                        "AdminPlansConcept",
+                        "AdminShell"
+                      ],
+                      "sourceFile": "src/pages/AdminConcepts.tsx:76",
+                      "tag": "span",
+                      "kind": "text",
+                      "text": "12 oy · Asosiy",
+                      "classes": "mt-0.5 block text-[10px] font-medium opacity-90",
+                      "rect": {
+                        "x": 31,
+                        "y": 105,
+                        "w": 96,
+                        "h": 13
+                      },
+                      "styles": {
+                        "fontFamily": "Inter",
+                        "fontSize": "10px",
+                        "fontWeight": "500",
+                        "lineHeight": "13px",
+                        "color": "#ffffff"
+                      }
+                    }
+                  ]
+                },
+                {
+                  "id": "n9",
+                  "name": "Button · 2-yil",
+                  "component": "AdminShell",
+                  "componentPath": [
+                    "DataRoutes2",
+                    "RenderErrorBoundary",
+                    "AdminPlansConcept",
+                    "AdminShell"
+                  ],
+                  "sourceFile": "src/pages/AdminConcepts.tsx:76",
+                  "tag": "button",
+                  "kind": "button",
+                  "text": "2-yil",
+                  "classes": "rounded-[var(--radius-sm)] bg-bg-subtle px-2 py-2 text-center text-xs font-bold text-text",
+                  "rect": {
+                    "x": 139,
+                    "y": 79,
+                    "w": 112,
+                    "h": 47
+                  },
+                  "styles": {
+                    "fontFamily": "Inter",
+                    "fontSize": "12px",
+                    "fontWeight": "700",
+                    "lineHeight": "16px",
+                    "color": "#303744",
+                    "background": "#e7f0fd",
+                    "borderRadius": "10px",
+                    "padding": "8px"
+                  },
+                  "children": [
+                    {
+                      "id": "n8",
+                      "name": "6 oy tayyor",
+                      "component": "AdminShell",
+                      "componentPath": [
+                        "DataRoutes2",
+                        "RenderErrorBoundary",
+                        "AdminPlansConcept",
+                        "AdminShell"
+                      ],
+                      "sourceFile": "src/pages/AdminConcepts.tsx:76",
+                      "tag": "span",
+                      "kind": "text",
+                      "text": "6 oy tayyor",
+                      "classes": "mt-0.5 block text-[10px] font-normal text-text-secondary",
+                      "rect": {
+                        "x": 147,
+                        "y": 105,
+                        "w": 96,
+                        "h": 13
+                      },
+                      "styles": {
+                        "fontFamily": "Inter",
+                        "fontSize": "10px",
+                        "fontWeight": "400",
+                        "lineHeight": "13px",
+                        "color": "#687386"
+                      }
+                    }
+                  ]
+                },
+                {
+                  "id": "n11",
+                  "name": "Button · 3-yil",
+                  "component": "AdminShell",
+                  "componentPath": [
+                    "DataRoutes2",
+                    "RenderErrorBoundary",
+                    "AdminPlansConcept",
+                    "AdminShell"
+                  ],
+                  "sourceFile": "src/pages/AdminConcepts.tsx:76",
+                  "tag": "button",
+                  "kind": "button",
+                  "text": "3-yil",
+                  "classes": "rounded-[var(--radius-sm)] bg-bg-subtle px-2 py-2 text-center text-xs font-bold text-text-secondary",
+                  "rect": {
+                    "x": 255,
+                    "y": 79,
+                    "w": 112,
+                    "h": 47
+                  },
+                  "styles": {
+                    "fontFamily": "Inter",
+                    "fontSize": "12px",
+                    "fontWeight": "700",
+                    "lineHeight": "16px",
+                    "color": "#687386",
+                    "background": "#e7f0fd",
+                    "borderRadius": "10px",
+                    "padding": "8px"
+                  },
+                  "children": [
+                    {
+                      "id": "n10",
+                      "name": "Rejada",
+                      "component": "AdminShell",
+                      "componentPath": [
+                        "DataRoutes2",
+                        "RenderErrorBoundary",
+                        "AdminPlansConcept",
+                        "AdminShell"
+                      ],
+                      "sourceFile": "src/pages/AdminConcepts.tsx:76",
+                      "tag": "span",
+                      "kind": "text",
+                      "text": "Rejada",
+                      "classes": "mt-0.5 block text-[10px] font-normal",
+                      "rect": {
+                        "x": 263,
+                        "y": 105,
+                        "w": 96,
+                        "h": 13
+                      },
+                      "styles": {
+                        "fontFamily": "Inter",
+                        "fontSize": "10px",
+                        "fontWeight": "400",
+                        "lineHeight": "13px",
+                        "color": "#687386"
+                      }
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "n22",
+              "name": "section",
+              "component": "AdminShell",
+              "componentPath": [
+                "DataRoutes2",
+                "RenderErrorBoundary",
+                "AdminPlansConcept",
+                "AdminShell"
+              ],
+              "sourceFile": "src/pages/AdminConcepts.tsx:76",
+              "tag": "section",
+              "kind": "section",
+              "classes": "mt-3 grid grid-cols-3 gap-2",
+              "rect": {
+                "x": 16,
+                "y": 145,
+                "w": 358,
+                "h": 67
+              },
+              "styles": {
+                "gap": "8px"
+              },
+              "children": [
+                {
+                  "id": "n15",
+                  "name": "div",
+                  "component": "AdminShell",
+                  "componentPath": [
+                    "DataRoutes2",
+                    "RenderErrorBoundary",
+                    "AdminPlansConcept",
+                    "AdminShell"
+                  ],
+                  "sourceFile": "src/pages/AdminConcepts.tsx:76",
+                  "tag": "div",
+                  "kind": "section",
+                  "classes": "kk-card p-2.5 text-center",
+                  "rect": {
+                    "x": 16,
+                    "y": 145,
+                    "w": 114,
+                    "h": 67
+                  },
+                  "styles": {
+                    "background": "#ffffff",
+                    "borderRadius": "18px",
+                    "padding": "10px",
+                    "border": "1px solid #dce5f0"
+                  },
+                  "children": [
+                    {
+                      "id": "n13",
+                      "name": "12",
+                      "component": "AdminShell",
+                      "componentPath": [
+                        "DataRoutes2",
+                        "RenderErrorBoundary",
+                        "AdminPlansConcept",
+                        "AdminShell"
+                      ],
+                      "sourceFile": "src/pages/AdminConcepts.tsx:76",
+                      "tag": "p",
+                      "kind": "text",
+                      "text": "12",
+                      "classes": "text-lg font-extrabold text-text tabular-nums",
+                      "rect": {
+                        "x": 27,
+                        "y": 156,
+                        "w": 92,
+                        "h": 28
+                      },
+                      "styles": {
+                        "fontFamily": "Inter",
+                        "fontSize": "18px",
+                        "fontWeight": "800",
+                        "lineHeight": "28px",
+                        "color": "#303744"
+                      }
+                    },
+                    {
+                      "id": "n14",
+                      "name": "Oylik kurs",
+                      "component": "AdminShell",
+                      "componentPath": [
+                        "DataRoutes2",
+                        "RenderErrorBoundary",
+                        "AdminPlansConcept",
+                        "AdminShell"
+                      ],
+                      "sourceFile": "src/pages/AdminConcepts.tsx:76",
+                      "tag": "p",
+                      "kind": "text",
+                      "text": "Oylik kurs",
+                      "classes": "text-[11px] text-text-secondary",
+                      "rect": {
+                        "x": 27,
+                        "y": 184,
+                        "w": 92,
+                        "h": 17
+                      },
+                      "styles": {
+                        "fontFamily": "Inter",
+                        "fontSize": "11px",
+                        "fontWeight": "400",
+                        "lineHeight": "17px",
+                        "color": "#687386"
+                      }
+                    }
+                  ]
+                },
+                {
+                  "id": "n18",
+                  "name": "div",
+                  "component": "AdminShell",
+                  "componentPath": [
+                    "DataRoutes2",
+                    "RenderErrorBoundary",
+                    "AdminPlansConcept",
+                    "AdminShell"
+                  ],
+                  "sourceFile": "src/pages/AdminConcepts.tsx:76",
+                  "tag": "div",
+                  "kind": "section",
+                  "classes": "kk-card p-2.5 text-center",
+                  "rect": {
+                    "x": 138,
+                    "y": 145,
+                    "w": 114,
+                    "h": 67
+                  },
+                  "styles": {
+                    "background": "#ffffff",
+                    "borderRadius": "18px",
+                    "padding": "10px",
+                    "border": "1px solid #dce5f0"
+                  },
+                  "children": [
+                    {
+                      "id": "n16",
+                      "name": "118",
+                      "component": "AdminShell",
+                      "componentPath": [
+                        "DataRoutes2",
+                        "RenderErrorBoundary",
+                        "AdminPlansConcept",
+                        "AdminShell"
+                      ],
+                      "sourceFile": "src/pages/AdminConcepts.tsx:76",
+                      "tag": "p",
+                      "kind": "text",
+                      "text": "118",
+                      "classes": "text-lg font-extrabold text-accent tabular-nums",
+                      "rect": {
+                        "x": 149,
+                        "y": 156,
+                        "w": 92,
+                        "h": 28
+                      },
+                      "styles": {
+                        "fontFamily": "Inter",
+                        "fontSize": "18px",
+                        "fontWeight": "800",
+                        "lineHeight": "28px",
+                        "color": "#3478d4"
+                      }
+                    },
+                    {
+                      "id": "n17",
+                      "name": "Faol a’zo",
+                      "component": "AdminShell",
+                      "componentPath": [
+                        "DataRoutes2",
+                        "RenderErrorBoundary",
+                        "AdminPlansConcept",
+                        "AdminShell"
+                      ],
+                      "sourceFile": "src/pages/AdminConcepts.tsx:76",
+                      "tag": "p",
+                      "kind": "text",
+                      "text": "Faol a’zo",
+                      "classes": "text-[11px] text-text-secondary",
+                      "rect": {
+                        "x": 149,
+                        "y": 184,
+                        "w": 92,
+                        "h": 17
+                      },
+                      "styles": {
+                        "fontFamily": "Inter",
+                        "fontSize": "11px",
+                        "fontWeight": "400",
+                        "lineHeight": "17px",
+                        "color": "#687386"
+                      }
+                    }
+                  ]
+                },
+                {
+                  "id": "n21",
+                  "name": "div",
+                  "component": "AdminShell",
+                  "componentPath": [
+                    "DataRoutes2",
+                    "RenderErrorBoundary",
+                    "AdminPlansConcept",
+                    "AdminShell"
+                  ],
+                  "sourceFile": "src/pages/AdminConcepts.tsx:76",
+                  "tag": "div",
+                  "kind": "section",
+                  "classes": "kk-card p-2.5 text-center",
+                  "rect": {
+                    "x": 260,
+                    "y": 145,
+                    "w": 114,
+                    "h": 67
+                  },
+                  "styles": {
+                    "background": "#ffffff",
+                    "borderRadius": "18px",
+                    "padding": "10px",
+                    "border": "1px solid #dce5f0"
+                  },
+                  "children": [
+                    {
+                      "id": "n19",
+                      "name": "10 kun",
+                      "component": "AdminShell",
+                      "componentPath": [
+                        "DataRoutes2",
+                        "RenderErrorBoundary",
+                        "AdminPlansConcept",
+                        "AdminShell"
+                      ],
+                      "sourceFile": "src/pages/AdminConcepts.tsx:76",
+                      "tag": "p",
+                      "kind": "text",
+                      "text": "10 kun",
+                      "classes": "text-lg font-extrabold text-warning tabular-nums",
+                      "rect": {
+                        "x": 271,
+                        "y": 156,
+                        "w": 92,
+                        "h": 28
+                      },
+                      "styles": {
+                        "fontFamily": "Inter",
+                        "fontSize": "18px",
+                        "fontWeight": "800",
+                        "lineHeight": "28px",
+                        "color": "#d97706"
+                      }
+                    },
+                    {
+                      "id": "n20",
+                      "name": "Oldin material",
+                      "component": "AdminShell",
+                      "componentPath": [
+                        "DataRoutes2",
+                        "RenderErrorBoundary",
+                        "AdminPlansConcept",
+                        "AdminShell"
+                      ],
+                      "sourceFile": "src/pages/AdminConcepts.tsx:76",
+                      "tag": "p",
+                      "kind": "text",
+                      "text": "Oldin material",
+                      "classes": "text-[11px] text-text-secondary",
+                      "rect": {
+                        "x": 271,
+                        "y": 184,
+                        "w": 92,
+                        "h": 17
+                      },
+                      "styles": {
+                        "fontFamily": "Inter",
+                        "fontSize": "11px",
+                        "fontWeight": "400",
+                        "lineHeight": "17px",
+                        "color": "#687386"
+                      }
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "n74",
+              "name": "section",
+              "component": "AdminShell",
+              "componentPath": [
+                "DataRoutes2",
+                "RenderErrorBoundary",
+                "AdminPlansConcept",
+                "AdminShell"
+              ],
+              "sourceFile": "src/pages/AdminConcepts.tsx:76",
+              "tag": "section",
+              "kind": "section",
+              "classes": "kk-card mt-3 overflow-hidden",
+              "rect": {
+                "x": 16,
+                "y": 224,
+                "w": 358,
+                "h": 486
+              },
+              "styles": {
+                "background": "#ffffff",
+                "borderRadius": "18px",
+                "border": "1px solid #dce5f0"
+              },
+              "children": [
+                {
+                  "id": "n24",
+                  "name": "SectionHeader",
+                  "component": "SectionHeader",
+                  "componentPath": [
+                    "RenderErrorBoundary",
+                    "AdminPlansConcept",
+                    "AdminShell",
+                    "SectionHeader"
+                  ],
+                  "sourceFile": "src/pages/AdminConcepts.tsx:137",
+                  "tag": "div",
+                  "kind": "component",
+                  "classes": "mb-2 flex items-center justify-between gap-2",
+                  "rect": {
+                    "x": 29,
+                    "y": 237,
+                    "w": 332,
+                    "h": 20
+                  },
+                  "styles": {
+                    "gap": "8px"
+                  },
+                  "children": [
+                    {
+                      "id": "n23",
+                      "name": "1-yil · Men va men yashayotgan olam",
+                      "component": "SectionHeader",
+                      "componentPath": [
+                        "RenderErrorBoundary",
+                        "AdminPlansConcept",
+                        "AdminShell",
+                        "SectionHeader"
+                      ],
+                      "sourceFile": "src/pages/AdminConcepts.tsx:137",
+                      "tag": "h2",
+                      "kind": "text",
+                      "text": "1-yil · Men va men yashayotgan olam",
+                      "classes": "text-sm font-extrabold",
+                      "rect": {
+                        "x": 29,
+                        "y": 237,
+                        "w": 254,
+                        "h": 20
+                      },
+                      "styles": {
+                        "fontFamily": "Inter",
+                        "fontSize": "14px",
+                        "fontWeight": "800",
+                        "lineHeight": "20px",
+                        "color": "#303744"
+                      }
+                    }
+                  ]
+                },
+                {
+                  "id": "n25",
+                  "name": "1-oy",
+                  "component": "AdminShell",
+                  "componentPath": [
+                    "DataRoutes2",
+                    "RenderErrorBoundary",
+                    "AdminPlansConcept",
+                    "AdminShell"
+                  ],
+                  "sourceFile": "src/pages/AdminConcepts.tsx:76",
+                  "tag": "span",
+                  "kind": "text",
+                  "text": "1-oy",
+                  "classes": "flex h-9 w-9 shrink-0 items-center justify-center rounded-full bg-accent-soft",
+                  "rect": {
+                    "x": 29,
+                    "y": 278,
+                    "w": 36,
+                    "h": 36
+                  },
+                  "styles": {
+                    "fontFamily": "Inter",
+                    "fontSize": "12px",
+                    "fontWeight": "800",
+                    "lineHeight": "16px",
+                    "color": "#3478d4",
+                    "background": "#e4eefc",
+                    "borderRadius": "33554400px"
+                  }
+                },
+                {
+                  "id": "n26",
+                  "name": "Oy",
+                  "component": "AdminShell",
+                  "componentPath": [
+                    "DataRoutes2",
+                    "RenderErrorBoundary",
+                    "AdminPlansConcept",
+                    "AdminShell"
+                  ],
+                  "sourceFile": "src/pages/AdminConcepts.tsx:76",
+                  "tag": "p",
+                  "kind": "text",
+                  "text": "Oy",
+                  "classes": "truncate text-sm font-bold text-text",
+                  "rect": {
+                    "x": 77,
+                    "y": 277,
+                    "w": 19,
+                    "h": 20
+                  },
+                  "styles": {
+                    "fontFamily": "Inter",
+                    "fontSize": "14px",
+                    "fontWeight": "700",
+                    "lineHeight": "20px",
+                    "color": "#303744"
+                  }
+                },
+                {
+                  "id": "n27",
+                  "name": "Tayyor",
+                  "component": "AdminShell",
+                  "componentPath": [
+                    "DataRoutes2",
+                    "RenderErrorBoundary",
+                    "AdminPlansConcept",
+                    "AdminShell"
+                  ],
+                  "sourceFile": "src/pages/AdminConcepts.tsx:76",
+                  "tag": "span",
+                  "kind": "text",
+                  "text": "Tayyor",
+                  "classes": "rounded-full px-2 py-0.5 text-[10px] font-bold bg-success-soft text-success",
+                  "rect": {
+                    "x": 104,
+                    "y": 277,
+                    "w": 50,
+                    "h": 19
+                  },
+                  "styles": {
+                    "fontFamily": "Inter",
+                    "fontSize": "10px",
+                    "fontWeight": "700",
+                    "lineHeight": "15px",
+                    "color": "#218653",
+                    "background": "#e3f3ea",
+                    "borderRadius": "33554400px",
+                    "padding": "2px 8px"
+                  }
+                },
+                {
+                  "id": "n28",
+                  "name": "BookOpen",
+                  "component": "BookOpen",
+                  "componentPath": [
+                    "RenderErrorBoundary",
+                    "AdminPlansConcept",
+                    "AdminShell",
+                    "BookOpen"
+                  ],
+                  "sourceFile": "src/pages/AdminConcepts.tsx:164",
+                  "tag": "svg",
+                  "kind": "component",
+                  "rect": {
+                    "x": 77,
+                    "y": 302,
+                    "w": 11,
+                    "h": 11
+                  },
+                  "styles": {}
+                },
+                {
+                  "id": "n29",
+                  "name": "Package",
+                  "component": "Package",
+                  "componentPath": [
+                    "RenderErrorBoundary",
+                    "AdminPlansConcept",
+                    "AdminShell",
+                    "Package"
+                  ],
+                  "sourceFile": "src/pages/AdminConcepts.tsx:168",
+                  "tag": "svg",
+                  "kind": "component",
+                  "rect": {
+                    "x": 152,
+                    "y": 302,
+                    "w": 11,
+                    "h": 11
+                  },
+                  "styles": {}
+                },
+                {
+                  "id": "n30",
+                  "name": "Users",
+                  "component": "Users",
+                  "componentPath": [
+                    "RenderErrorBoundary",
+                    "AdminPlansConcept",
+                    "AdminShell",
+                    "Users"
+                  ],
+                  "sourceFile": "src/pages/AdminConcepts.tsx:172",
+                  "tag": "svg",
+                  "kind": "component",
+                  "rect": {
+                    "x": 259,
+                    "y": 302,
+                    "w": 11,
+                    "h": 11
+                  },
+                  "styles": {}
+                },
+                {
+                  "id": "n31",
+                  "name": "ChevronRight",
+                  "component": "ChevronRight",
+                  "componentPath": [
+                    "RenderErrorBoundary",
+                    "AdminPlansConcept",
+                    "AdminShell",
+                    "ChevronRight"
+                  ],
+                  "sourceFile": "src/pages/AdminConcepts.tsx:177",
+                  "tag": "svg",
+                  "kind": "component",
+                  "rect": {
+                    "x": 345,
+                    "y": 288,
+                    "w": 16,
+                    "h": 16
+                  },
+                  "styles": {}
+                },
+                {
+                  "id": "n32",
+                  "name": "2-oy",
+                  "component": "AdminShell",
+                  "componentPath": [
+                    "DataRoutes2",
+                    "RenderErrorBoundary",
+                    "AdminPlansConcept",
+                    "AdminShell"
+                  ],
+                  "sourceFile": "src/pages/AdminConcepts.tsx:76",
+                  "tag": "span",
+                  "kind": "text",
+                  "text": "2-oy",
+                  "classes": "flex h-9 w-9 shrink-0 items-center justify-center rounded-full bg-accent-soft",
+                  "rect": {
+                    "x": 29,
+                    "y": 342,
+                    "w": 36,
+                    "h": 36
+                  },
+                  "styles": {
+                    "fontFamily": "Inter",
+                    "fontSize": "12px",
+                    "fontWeight": "800",
+                    "lineHeight": "16px",
+                    "color": "#3478d4",
+                    "background": "#e4eefc",
+                    "borderRadius": "33554400px"
+                  }
+                },
+                {
+                  "id": "n33",
+                  "name": "Ramazon",
+                  "component": "AdminShell",
+                  "componentPath": [
+                    "DataRoutes2",
+                    "RenderErrorBoundary",
+                    "AdminPlansConcept",
+                    "AdminShell"
+                  ],
+                  "sourceFile": "src/pages/AdminConcepts.tsx:76",
+                  "tag": "p",
+                  "kind": "text",
+                  "text": "Ramazon",
+                  "classes": "truncate text-sm font-bold text-text",
+                  "rect": {
+                    "x": 77,
+                    "y": 340,
+                    "w": 63,
+                    "h": 20
+                  },
+                  "styles": {
+                    "fontFamily": "Inter",
+                    "fontSize": "14px",
+                    "fontWeight": "700",
+                    "lineHeight": "20px",
+                    "color": "#303744"
+                  }
+                },
+                {
+                  "id": "n34",
+                  "name": "Tayyor",
+                  "component": "AdminShell",
+                  "componentPath": [
+                    "DataRoutes2",
+                    "RenderErrorBoundary",
+                    "AdminPlansConcept",
+                    "AdminShell"
+                  ],
+                  "sourceFile": "src/pages/AdminConcepts.tsx:76",
+                  "tag": "span",
+                  "kind": "text",
+                  "text": "Tayyor",
+                  "classes": "rounded-full px-2 py-0.5 text-[10px] font-bold bg-success-soft text-success",
+                  "rect": {
+                    "x": 148,
+                    "y": 341,
+                    "w": 50,
+                    "h": 19
+                  },
+                  "styles": {
+                    "fontFamily": "Inter",
+                    "fontSize": "10px",
+                    "fontWeight": "700",
+                    "lineHeight": "15px",
+                    "color": "#218653",
+                    "background": "#e3f3ea",
+                    "borderRadius": "33554400px",
+                    "padding": "2px 8px"
+                  }
+                },
+                {
+                  "id": "n35",
+                  "name": "BookOpen",
+                  "component": "BookOpen",
+                  "componentPath": [
+                    "RenderErrorBoundary",
+                    "AdminPlansConcept",
+                    "AdminShell",
+                    "BookOpen"
+                  ],
+                  "sourceFile": "src/pages/AdminConcepts.tsx:164",
+                  "tag": "svg",
+                  "kind": "component",
+                  "rect": {
+                    "x": 77,
+                    "y": 365,
+                    "w": 11,
+                    "h": 11
+                  },
+                  "styles": {}
+                },
+                {
+                  "id": "n36",
+                  "name": "Package",
+                  "component": "Package",
+                  "componentPath": [
+                    "RenderErrorBoundary",
+                    "AdminPlansConcept",
+                    "AdminShell",
+                    "Package"
+                  ],
+                  "sourceFile": "src/pages/AdminConcepts.tsx:168",
+                  "tag": "svg",
+                  "kind": "component",
+                  "rect": {
+                    "x": 152,
+                    "y": 365,
+                    "w": 11,
+                    "h": 11
+                  },
+                  "styles": {}
+                },
+                {
+                  "id": "n37",
+                  "name": "Users",
+                  "component": "Users",
+                  "componentPath": [
+                    "RenderErrorBoundary",
+                    "AdminPlansConcept",
+                    "AdminShell",
+                    "Users"
+                  ],
+                  "sourceFile": "src/pages/AdminConcepts.tsx:172",
+                  "tag": "svg",
+                  "kind": "component",
+                  "rect": {
+                    "x": 259,
+                    "y": 365,
+                    "w": 11,
+                    "h": 11
+                  },
+                  "styles": {}
+                },
+                {
+                  "id": "n38",
+                  "name": "ChevronRight",
+                  "component": "ChevronRight",
+                  "componentPath": [
+                    "RenderErrorBoundary",
+                    "AdminPlansConcept",
+                    "AdminShell",
+                    "ChevronRight"
+                  ],
+                  "sourceFile": "src/pages/AdminConcepts.tsx:177",
+                  "tag": "svg",
+                  "kind": "component",
+                  "rect": {
+                    "x": 345,
+                    "y": 352,
+                    "w": 16,
+                    "h": 16
+                  },
+                  "styles": {}
+                },
+                {
+                  "id": "n39",
+                  "name": "3-oy",
+                  "component": "AdminShell",
+                  "componentPath": [
+                    "DataRoutes2",
+                    "RenderErrorBoundary",
+                    "AdminPlansConcept",
+                    "AdminShell"
+                  ],
+                  "sourceFile": "src/pages/AdminConcepts.tsx:76",
+                  "tag": "span",
+                  "kind": "text",
+                  "text": "3-oy",
+                  "classes": "flex h-9 w-9 shrink-0 items-center justify-center rounded-full bg-accent-soft",
+                  "rect": {
+                    "x": 29,
+                    "y": 405,
+                    "w": 36,
+                    "h": 36
+                  },
+                  "styles": {
+                    "fontFamily": "Inter",
+                    "fontSize": "12px",
+                    "fontWeight": "800",
+                    "lineHeight": "16px",
+                    "color": "#3478d4",
+                    "background": "#e4eefc",
+                    "borderRadius": "33554400px"
+                  }
+                },
+                {
+                  "id": "n40",
+                  "name": "Suv",
+                  "component": "AdminShell",
+                  "componentPath": [
+                    "DataRoutes2",
+                    "RenderErrorBoundary",
+                    "AdminPlansConcept",
+                    "AdminShell"
+                  ],
+                  "sourceFile": "src/pages/AdminConcepts.tsx:76",
+                  "tag": "p",
+                  "kind": "text",
+                  "text": "Suv",
+                  "classes": "truncate text-sm font-bold text-text",
+                  "rect": {
+                    "x": 77,
+                    "y": 404,
+                    "w": 26,
+                    "h": 20
+                  },
+                  "styles": {
+                    "fontFamily": "Inter",
+                    "fontSize": "14px",
+                    "fontWeight": "700",
+                    "lineHeight": "20px",
+                    "color": "#303744"
+                  }
+                },
+                {
+                  "id": "n41",
+                  "name": "Tayyor",
+                  "component": "AdminShell",
+                  "componentPath": [
+                    "DataRoutes2",
+                    "RenderErrorBoundary",
+                    "AdminPlansConcept",
+                    "AdminShell"
+                  ],
+                  "sourceFile": "src/pages/AdminConcepts.tsx:76",
+                  "tag": "span",
+                  "kind": "text",
+                  "text": "Tayyor",
+                  "classes": "rounded-full px-2 py-0.5 text-[10px] font-bold bg-success-soft text-success",
+                  "rect": {
+                    "x": 111,
+                    "y": 404,
+                    "w": 50,
+                    "h": 19
+                  },
+                  "styles": {
+                    "fontFamily": "Inter",
+                    "fontSize": "10px",
+                    "fontWeight": "700",
+                    "lineHeight": "15px",
+                    "color": "#218653",
+                    "background": "#e3f3ea",
+                    "borderRadius": "33554400px",
+                    "padding": "2px 8px"
+                  }
+                },
+                {
+                  "id": "n42",
+                  "name": "BookOpen",
+                  "component": "BookOpen",
+                  "componentPath": [
+                    "RenderErrorBoundary",
+                    "AdminPlansConcept",
+                    "AdminShell",
+                    "BookOpen"
+                  ],
+                  "sourceFile": "src/pages/AdminConcepts.tsx:164",
+                  "tag": "svg",
+                  "kind": "component",
+                  "rect": {
+                    "x": 77,
+                    "y": 429,
+                    "w": 11,
+                    "h": 11
+                  },
+                  "styles": {}
+                },
+                {
+                  "id": "n43",
+                  "name": "Package",
+                  "component": "Package",
+                  "componentPath": [
+                    "RenderErrorBoundary",
+                    "AdminPlansConcept",
+                    "AdminShell",
+                    "Package"
+                  ],
+                  "sourceFile": "src/pages/AdminConcepts.tsx:168",
+                  "tag": "svg",
+                  "kind": "component",
+                  "rect": {
+                    "x": 152,
+                    "y": 429,
+                    "w": 11,
+                    "h": 11
+                  },
+                  "styles": {}
+                },
+                {
+                  "id": "n44",
+                  "name": "Users",
+                  "component": "Users",
+                  "componentPath": [
+                    "RenderErrorBoundary",
+                    "AdminPlansConcept",
+                    "AdminShell",
+                    "Users"
+                  ],
+                  "sourceFile": "src/pages/AdminConcepts.tsx:172",
+                  "tag": "svg",
+                  "kind": "component",
+                  "rect": {
+                    "x": 264,
+                    "y": 429,
+                    "w": 11,
+                    "h": 11
+                  },
+                  "styles": {}
+                },
+                {
+                  "id": "n45",
+                  "name": "ChevronRight",
+                  "component": "ChevronRight",
+                  "componentPath": [
+                    "RenderErrorBoundary",
+                    "AdminPlansConcept",
+                    "AdminShell",
+                    "ChevronRight"
+                  ],
+                  "sourceFile": "src/pages/AdminConcepts.tsx:177",
+                  "tag": "svg",
+                  "kind": "component",
+                  "rect": {
+                    "x": 345,
+                    "y": 415,
+                    "w": 16,
+                    "h": 16
+                  },
+                  "styles": {}
+                },
+                {
+                  "id": "n46",
+                  "name": "4-oy",
+                  "component": "AdminShell",
+                  "componentPath": [
+                    "DataRoutes2",
+                    "RenderErrorBoundary",
+                    "AdminPlansConcept",
+                    "AdminShell"
+                  ],
+                  "sourceFile": "src/pages/AdminConcepts.tsx:76",
+                  "tag": "span",
+                  "kind": "text",
+                  "text": "4-oy",
+                  "classes": "flex h-9 w-9 shrink-0 items-center justify-center rounded-full bg-accent-soft",
+                  "rect": {
+                    "x": 29,
+                    "y": 469,
+                    "w": 36,
+                    "h": 36
+                  },
+                  "styles": {
+                    "fontFamily": "Inter",
+                    "fontSize": "12px",
+                    "fontWeight": "800",
+                    "lineHeight": "16px",
+                    "color": "#3478d4",
+                    "background": "#e4eefc",
+                    "borderRadius": "33554400px"
+                  }
+                },
+                {
+                  "id": "n47",
+                  "name": "Urug‘",
+                  "component": "AdminShell",
+                  "componentPath": [
+                    "DataRoutes2",
+                    "RenderErrorBoundary",
+                    "AdminPlansConcept",
+                    "AdminShell"
+                  ],
+                  "sourceFile": "src/pages/AdminConcepts.tsx:76",
+                  "tag": "p",
+                  "kind": "text",
+                  "text": "Urug‘",
+                  "classes": "truncate text-sm font-bold text-text",
+                  "rect": {
+                    "x": 77,
+                    "y": 467,
+                    "w": 38,
+                    "h": 20
+                  },
+                  "styles": {
+                    "fontFamily": "Inter",
+                    "fontSize": "14px",
+                    "fontWeight": "700",
+                    "lineHeight": "20px",
+                    "color": "#303744"
+                  }
+                },
+                {
+                  "id": "n48",
+                  "name": "Tayyor",
+                  "component": "AdminShell",
+                  "componentPath": [
+                    "DataRoutes2",
+                    "RenderErrorBoundary",
+                    "AdminPlansConcept",
+                    "AdminShell"
+                  ],
+                  "sourceFile": "src/pages/AdminConcepts.tsx:76",
+                  "tag": "span",
+                  "kind": "text",
+                  "text": "Tayyor",
+                  "classes": "rounded-full px-2 py-0.5 text-[10px] font-bold bg-success-soft text-success",
+                  "rect": {
+                    "x": 123,
+                    "y": 468,
+                    "w": 50,
+                    "h": 19
+                  },
+                  "styles": {
+                    "fontFamily": "Inter",
+                    "fontSize": "10px",
+                    "fontWeight": "700",
+                    "lineHeight": "15px",
+                    "color": "#218653",
+                    "background": "#e3f3ea",
+                    "borderRadius": "33554400px",
+                    "padding": "2px 8px"
+                  }
+                },
+                {
+                  "id": "n49",
+                  "name": "BookOpen",
+                  "component": "BookOpen",
+                  "componentPath": [
+                    "RenderErrorBoundary",
+                    "AdminPlansConcept",
+                    "AdminShell",
+                    "BookOpen"
+                  ],
+                  "sourceFile": "src/pages/AdminConcepts.tsx:164",
+                  "tag": "svg",
+                  "kind": "component",
+                  "rect": {
+                    "x": 77,
+                    "y": 492,
+                    "w": 11,
+                    "h": 11
+                  },
+                  "styles": {}
+                },
+                {
+                  "id": "n50",
+                  "name": "Package",
+                  "component": "Package",
+                  "componentPath": [
+                    "RenderErrorBoundary",
+                    "AdminPlansConcept",
+                    "AdminShell",
+                    "Package"
+                  ],
+                  "sourceFile": "src/pages/AdminConcepts.tsx:168",
+                  "tag": "svg",
+                  "kind": "component",
+                  "rect": {
+                    "x": 152,
+                    "y": 492,
+                    "w": 11,
+                    "h": 11
+                  },
+                  "styles": {}
+                },
+                {
+                  "id": "n51",
+                  "name": "Users",
+                  "component": "Users",
+                  "componentPath": [
+                    "RenderErrorBoundary",
+                    "AdminPlansConcept",
+                    "AdminShell",
+                    "Users"
+                  ],
+                  "sourceFile": "src/pages/AdminConcepts.tsx:172",
+                  "tag": "svg",
+                  "kind": "component",
+                  "rect": {
+                    "x": 259,
+                    "y": 492,
+                    "w": 11,
+                    "h": 11
+                  },
+                  "styles": {}
+                },
+                {
+                  "id": "n52",
+                  "name": "ChevronRight",
+                  "component": "ChevronRight",
+                  "componentPath": [
+                    "RenderErrorBoundary",
+                    "AdminPlansConcept",
+                    "AdminShell",
+                    "ChevronRight"
+                  ],
+                  "sourceFile": "src/pages/AdminConcepts.tsx:177",
+                  "tag": "svg",
+                  "kind": "component",
+                  "rect": {
+                    "x": 345,
+                    "y": 479,
+                    "w": 16,
+                    "h": 16
+                  },
+                  "styles": {}
+                },
+                {
+                  "id": "n53",
+                  "name": "5-oy",
+                  "component": "AdminShell",
+                  "componentPath": [
+                    "DataRoutes2",
+                    "RenderErrorBoundary",
+                    "AdminPlansConcept",
+                    "AdminShell"
+                  ],
+                  "sourceFile": "src/pages/AdminConcepts.tsx:76",
+                  "tag": "span",
+                  "kind": "text",
+                  "text": "5-oy",
+                  "classes": "flex h-9 w-9 shrink-0 items-center justify-center rounded-full bg-accent-soft",
+                  "rect": {
+                    "x": 29,
+                    "y": 532,
+                    "w": 36,
+                    "h": 36
+                  },
+                  "styles": {
+                    "fontFamily": "Inter",
+                    "fontSize": "12px",
+                    "fontWeight": "800",
+                    "lineHeight": "16px",
+                    "color": "#3478d4",
+                    "background": "#e4eefc",
+                    "borderRadius": "33554400px"
+                  }
+                },
+                {
+                  "id": "n54",
+                  "name": "Asalari",
+                  "component": "AdminShell",
+                  "componentPath": [
+                    "DataRoutes2",
+                    "RenderErrorBoundary",
+                    "AdminPlansConcept",
+                    "AdminShell"
+                  ],
+                  "sourceFile": "src/pages/AdminConcepts.tsx:76",
+                  "tag": "p",
+                  "kind": "text",
+                  "text": "Asalari",
+                  "classes": "truncate text-sm font-bold text-text",
+                  "rect": {
+                    "x": 77,
+                    "y": 531,
+                    "w": 48,
+                    "h": 20
+                  },
+                  "styles": {
+                    "fontFamily": "Inter",
+                    "fontSize": "14px",
+                    "fontWeight": "700",
+                    "lineHeight": "20px",
+                    "color": "#303744"
+                  }
+                },
+                {
+                  "id": "n55",
+                  "name": "Tayyor",
+                  "component": "AdminShell",
+                  "componentPath": [
+                    "DataRoutes2",
+                    "RenderErrorBoundary",
+                    "AdminPlansConcept",
+                    "AdminShell"
+                  ],
+                  "sourceFile": "src/pages/AdminConcepts.tsx:76",
+                  "tag": "span",
+                  "kind": "text",
+                  "text": "Tayyor",
+                  "classes": "rounded-full px-2 py-0.5 text-[10px] font-bold bg-success-soft text-success",
+                  "rect": {
+                    "x": 133,
+                    "y": 531,
+                    "w": 50,
+                    "h": 19
+                  },
+                  "styles": {
+                    "fontFamily": "Inter",
+                    "fontSize": "10px",
+                    "fontWeight": "700",
+                    "lineHeight": "15px",
+                    "color": "#218653",
+                    "background": "#e3f3ea",
+                    "borderRadius": "33554400px",
+                    "padding": "2px 8px"
+                  }
+                },
+                {
+                  "id": "n56",
+                  "name": "BookOpen",
+                  "component": "BookOpen",
+                  "componentPath": [
+                    "RenderErrorBoundary",
+                    "AdminPlansConcept",
+                    "AdminShell",
+                    "BookOpen"
+                  ],
+                  "sourceFile": "src/pages/AdminConcepts.tsx:164",
+                  "tag": "svg",
+                  "kind": "component",
+                  "rect": {
+                    "x": 77,
+                    "y": 556,
+                    "w": 11,
+                    "h": 11
+                  },
+                  "styles": {}
+                },
+                {
+                  "id": "n57",
+                  "name": "Package",
+                  "component": "Package",
+                  "componentPath": [
+                    "RenderErrorBoundary",
+                    "AdminPlansConcept",
+                    "AdminShell",
+                    "Package"
+                  ],
+                  "sourceFile": "src/pages/AdminConcepts.tsx:168",
+                  "tag": "svg",
+                  "kind": "component",
+                  "rect": {
+                    "x": 152,
+                    "y": 556,
+                    "w": 11,
+                    "h": 11
+                  },
+                  "styles": {}
+                },
+                {
+                  "id": "n58",
+                  "name": "Users",
+                  "component": "Users",
+                  "componentPath": [
+                    "RenderErrorBoundary",
+                    "AdminPlansConcept",
+                    "AdminShell",
+                    "Users"
+                  ],
+                  "sourceFile": "src/pages/AdminConcepts.tsx:172",
+                  "tag": "svg",
+                  "kind": "component",
+                  "rect": {
+                    "x": 264,
+                    "y": 556,
+                    "w": 11,
+                    "h": 11
+                  },
+                  "styles": {}
+                },
+                {
+                  "id": "n59",
+                  "name": "ChevronRight",
+                  "component": "ChevronRight",
+                  "componentPath": [
+                    "RenderErrorBoundary",
+                    "AdminPlansConcept",
+                    "AdminShell",
+                    "ChevronRight"
+                  ],
+                  "sourceFile": "src/pages/AdminConcepts.tsx:177",
+                  "tag": "svg",
+                  "kind": "component",
+                  "rect": {
+                    "x": 345,
+                    "y": 542,
+                    "w": 16,
+                    "h": 16
+                  },
+                  "styles": {}
+                },
+                {
+                  "id": "n60",
+                  "name": "6-oy",
+                  "component": "AdminShell",
+                  "componentPath": [
+                    "DataRoutes2",
+                    "RenderErrorBoundary",
+                    "AdminPlansConcept",
+                    "AdminShell"
+                  ],
+                  "sourceFile": "src/pages/AdminConcepts.tsx:76",
+                  "tag": "span",
+                  "kind": "text",
+                  "text": "6-oy",
+                  "classes": "flex h-9 w-9 shrink-0 items-center justify-center rounded-full bg-accent-soft",
+                  "rect": {
+                    "x": 29,
+                    "y": 596,
+                    "w": 36,
+                    "h": 36
+                  },
+                  "styles": {
+                    "fontFamily": "Inter",
+                    "fontSize": "12px",
+                    "fontWeight": "800",
+                    "lineHeight": "16px",
+                    "color": "#3478d4",
+                    "background": "#e4eefc",
+                    "borderRadius": "33554400px"
+                  }
+                },
+                {
+                  "id": "n61",
+                  "name": "Qushlar",
+                  "component": "AdminShell",
+                  "componentPath": [
+                    "DataRoutes2",
+                    "RenderErrorBoundary",
+                    "AdminPlansConcept",
+                    "AdminShell"
+                  ],
+                  "sourceFile": "src/pages/AdminConcepts.tsx:76",
+                  "tag": "p",
+                  "kind": "text",
+                  "text": "Qushlar",
+                  "classes": "truncate text-sm font-bold text-text",
+                  "rect": {
+                    "x": 77,
+                    "y": 594,
+                    "w": 54,
+                    "h": 20
+                  },
+                  "styles": {
+                    "fontFamily": "Inter",
+                    "fontSize": "14px",
+                    "fontWeight": "700",
+                    "lineHeight": "20px",
+                    "color": "#303744"
+                  }
+                },
+                {
+                  "id": "n62",
+                  "name": "Tayyor",
+                  "component": "AdminShell",
+                  "componentPath": [
+                    "DataRoutes2",
+                    "RenderErrorBoundary",
+                    "AdminPlansConcept",
+                    "AdminShell"
+                  ],
+                  "sourceFile": "src/pages/AdminConcepts.tsx:76",
+                  "tag": "span",
+                  "kind": "text",
+                  "text": "Tayyor",
+                  "classes": "rounded-full px-2 py-0.5 text-[10px] font-bold bg-success-soft text-success",
+                  "rect": {
+                    "x": 139,
+                    "y": 595,
+                    "w": 50,
+                    "h": 19
+                  },
+                  "styles": {
+                    "fontFamily": "Inter",
+                    "fontSize": "10px",
+                    "fontWeight": "700",
+                    "lineHeight": "15px",
+                    "color": "#218653",
+                    "background": "#e3f3ea",
+                    "borderRadius": "33554400px",
+                    "padding": "2px 8px"
+                  }
+                },
+                {
+                  "id": "n63",
+                  "name": "BookOpen",
+                  "component": "BookOpen",
+                  "componentPath": [
+                    "RenderErrorBoundary",
+                    "AdminPlansConcept",
+                    "AdminShell",
+                    "BookOpen"
+                  ],
+                  "sourceFile": "src/pages/AdminConcepts.tsx:164",
+                  "tag": "svg",
+                  "kind": "component",
+                  "rect": {
+                    "x": 77,
+                    "y": 619,
+                    "w": 11,
+                    "h": 11
+                  },
+                  "styles": {}
+                },
+                {
+                  "id": "n64",
+                  "name": "Package",
+                  "component": "Package",
+                  "componentPath": [
+                    "RenderErrorBoundary",
+                    "AdminPlansConcept",
+                    "AdminShell",
+                    "Package"
+                  ],
+                  "sourceFile": "src/pages/AdminConcepts.tsx:168",
+                  "tag": "svg",
+                  "kind": "component",
+                  "rect": {
+                    "x": 152,
+                    "y": 619,
+                    "w": 11,
+                    "h": 11
+                  },
+                  "styles": {}
+                },
+                {
+                  "id": "n65",
+                  "name": "Users",
+                  "component": "Users",
+                  "componentPath": [
+                    "RenderErrorBoundary",
+                    "AdminPlansConcept",
+                    "AdminShell",
+                    "Users"
+                  ],
+                  "sourceFile": "src/pages/AdminConcepts.tsx:172",
+                  "tag": "svg",
+                  "kind": "component",
+                  "rect": {
+                    "x": 261,
+                    "y": 619,
+                    "w": 11,
+                    "h": 11
+                  },
+                  "styles": {}
+                },
+                {
+                  "id": "n66",
+                  "name": "ChevronRight",
+                  "component": "ChevronRight",
+                  "componentPath": [
+                    "RenderErrorBoundary",
+                    "AdminPlansConcept",
+                    "AdminShell",
+                    "ChevronRight"
+                  ],
+                  "sourceFile": "src/pages/AdminConcepts.tsx:177",
+                  "tag": "svg",
+                  "kind": "component",
+                  "rect": {
+                    "x": 345,
+                    "y": 606,
+                    "w": 16,
+                    "h": 16
+                  },
+                  "styles": {}
+                },
+                {
+                  "id": "n67",
+                  "name": "7-oy",
+                  "component": "AdminShell",
+                  "componentPath": [
+                    "DataRoutes2",
+                    "RenderErrorBoundary",
+                    "AdminPlansConcept",
+                    "AdminShell"
+                  ],
+                  "sourceFile": "src/pages/AdminConcepts.tsx:76",
+                  "tag": "span",
+                  "kind": "text",
+                  "text": "7-oy",
+                  "classes": "flex h-9 w-9 shrink-0 items-center justify-center rounded-full bg-accent-soft",
+                  "rect": {
+                    "x": 29,
+                    "y": 659,
+                    "w": 36,
+                    "h": 36
+                  },
+                  "styles": {
+                    "fontFamily": "Inter",
+                    "fontSize": "12px",
+                    "fontWeight": "800",
+                    "lineHeight": "16px",
+                    "color": "#3478d4",
+                    "background": "#e4eefc",
+                    "borderRadius": "33554400px"
+                  }
+                },
+                {
+                  "id": "n68",
+                  "name": "Quyosh",
+                  "component": "AdminShell",
+                  "componentPath": [
+                    "DataRoutes2",
+                    "RenderErrorBoundary",
+                    "AdminPlansConcept",
+                    "AdminShell"
+                  ],
+                  "sourceFile": "src/pages/AdminConcepts.tsx:76",
+                  "tag": "p",
+                  "kind": "text",
+                  "text": "Quyosh",
+                  "classes": "truncate text-sm font-bold text-text",
+                  "rect": {
+                    "x": 77,
+                    "y": 658,
+                    "w": 53,
+                    "h": 20
+                  },
+                  "styles": {
+                    "fontFamily": "Inter",
+                    "fontSize": "14px",
+                    "fontWeight": "700",
+                    "lineHeight": "20px",
+                    "color": "#303744"
+                  }
+                },
+                {
+                  "id": "n69",
+                  "name": "Qoralama",
+                  "component": "AdminShell",
+                  "componentPath": [
+                    "DataRoutes2",
+                    "RenderErrorBoundary",
+                    "AdminPlansConcept",
+                    "AdminShell"
+                  ],
+                  "sourceFile": "src/pages/AdminConcepts.tsx:76",
+                  "tag": "span",
+                  "kind": "text",
+                  "text": "Qoralama",
+                  "classes": "rounded-full px-2 py-0.5 text-[10px] font-bold bg-warning-soft text-warning",
+                  "rect": {
+                    "x": 138,
+                    "y": 658,
+                    "w": 63,
+                    "h": 19
+                  },
+                  "styles": {
+                    "fontFamily": "Inter",
+                    "fontSize": "10px",
+                    "fontWeight": "700",
+                    "lineHeight": "15px",
+                    "color": "#d97706",
+                    "background": "#fdf0dd",
+                    "borderRadius": "33554400px",
+                    "padding": "2px 8px"
+                  }
+                },
+                {
+                  "id": "n70",
+                  "name": "BookOpen",
+                  "component": "BookOpen",
+                  "componentPath": [
+                    "RenderErrorBoundary",
+                    "AdminPlansConcept",
+                    "AdminShell",
+                    "BookOpen"
+                  ],
+                  "sourceFile": "src/pages/AdminConcepts.tsx:164",
+                  "tag": "svg",
+                  "kind": "component",
+                  "rect": {
+                    "x": 77,
+                    "y": 683,
+                    "w": 11,
+                    "h": 11
+                  },
+                  "styles": {}
+                },
+                {
+                  "id": "n71",
+                  "name": "Package",
+                  "component": "Package",
+                  "componentPath": [
+                    "RenderErrorBoundary",
+                    "AdminPlansConcept",
+                    "AdminShell",
+                    "Package"
+                  ],
+                  "sourceFile": "src/pages/AdminConcepts.tsx:168",
+                  "tag": "svg",
+                  "kind": "component",
+                  "rect": {
+                    "x": 152,
+                    "y": 683,
+                    "w": 11,
+                    "h": 11
+                  },
+                  "styles": {}
+                },
+                {
+                  "id": "n72",
+                  "name": "Users",
+                  "component": "Users",
+                  "componentPath": [
+                    "RenderErrorBoundary",
+                    "AdminPlansConcept",
+                    "AdminShell",
+                    "Users"
+                  ],
+                  "sourceFile": "src/pages/AdminConcepts.tsx:172",
+                  "tag": "svg",
+                  "kind": "component",
+                  "rect": {
+                    "x": 228,
+                    "y": 683,
+                    "w": 11,
+                    "h": 11
+                  },
+                  "styles": {}
+                },
+                {
+                  "id": "n73",
+                  "name": "ChevronRight",
+                  "component": "ChevronRight",
+                  "componentPath": [
+                    "RenderErrorBoundary",
+                    "AdminPlansConcept",
+                    "AdminShell",
+                    "ChevronRight"
+                  ],
+                  "sourceFile": "src/pages/AdminConcepts.tsx:177",
+                  "tag": "svg",
+                  "kind": "component",
+                  "rect": {
+                    "x": 345,
+                    "y": 669,
+                    "w": 16,
+                    "h": 16
+                  },
+                  "styles": {}
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "n91",
+          "name": "div",
+          "component": "AdminShell",
+          "componentPath": [
+            "DataRoutes2",
+            "RenderErrorBoundary",
+            "AdminPlansConcept",
+            "AdminShell"
+          ],
+          "sourceFile": "src/pages/AdminConcepts.tsx:76",
+          "tag": "div",
+          "kind": "section",
+          "classes": "tgui-7a5facec9dc28fae tgui-01790b7e59088ea5 tgui-53cb2ebed0c3b08f kk-tabbar fixed bottom-0 left-0 right-0",
+          "rect": {
+            "x": 0,
+            "y": 792,
+            "w": 390,
+            "h": 68
+          },
+          "styles": {
+            "background": "#e7f0fd",
+            "padding": "0px 4px"
+          },
+          "children": [
+            {
+              "id": "n78",
+              "name": "button",
+              "component": "AdminShell",
+              "componentPath": [
+                "DataRoutes2",
+                "RenderErrorBoundary",
+                "AdminPlansConcept",
+                "AdminShell"
+              ],
+              "sourceFile": "src/pages/AdminConcepts.tsx:76",
+              "tag": "button",
+              "kind": "button",
+              "classes": "tgui-b5d680db78c4cc2e tgui-7c5d6c1f6bbe3eaf tgui-64cd0db020a9bacf",
+              "rect": {
+                "x": 4,
+                "y": 792,
+                "w": 76,
+                "h": 68
+              },
+              "styles": {
+                "fontFamily": "Inter",
+                "fontSize": "16px",
+                "fontWeight": "400",
+                "lineHeight": "24px",
+                "color": "#a2acb0",
+                "padding": "12px 2px 16px 2px",
+                "gap": "4px"
+              },
+              "children": [
+                {
+                  "id": "n76",
+                  "name": "LayoutDashboard",
+                  "component": "LayoutDashboard",
+                  "componentPath": [
+                    "RenderErrorBoundary",
+                    "AdminPlansConcept",
+                    "AdminShell",
+                    "LayoutDashboard"
+                  ],
+                  "sourceFile": "src/pages/AdminConcepts.tsx:53",
+                  "tag": "svg",
+                  "kind": "component",
+                  "rect": {
+                    "x": 32,
+                    "y": 806,
+                    "w": 20,
+                    "h": 20
+                  },
+                  "styles": {}
+                },
+                {
+                  "id": "n77",
+                  "name": "Panel",
+                  "component": "AdminShell",
+                  "componentPath": [
+                    "DataRoutes2",
+                    "RenderErrorBoundary",
+                    "AdminPlansConcept",
+                    "AdminShell"
+                  ],
+                  "sourceFile": "src/pages/AdminConcepts.tsx:76",
+                  "tag": "span",
+                  "kind": "text",
+                  "text": "Panel",
+                  "classes": "tgui-c3e2e598bd70eee6 tgui-080a44e6ac3f4d27 tgui-809f1f8a3f64154d tgui-2916d621b0ea5857 tgui-aeab497081949a15",
+                  "rect": {
+                    "x": 28,
+                    "y": 832,
+                    "w": 28,
+                    "h": 12
+                  },
+                  "styles": {
+                    "fontFamily": "system-ui",
+                    "fontSize": "10px",
+                    "fontWeight": "600",
+                    "lineHeight": "12px",
+                    "color": "#a2acb0"
+                  }
+                }
+              ]
+            },
+            {
+              "id": "n81",
+              "name": "button",
+              "component": "AdminShell",
+              "componentPath": [
+                "DataRoutes2",
+                "RenderErrorBoundary",
+                "AdminPlansConcept",
+                "AdminShell"
+              ],
+              "sourceFile": "src/pages/AdminConcepts.tsx:76",
+              "tag": "button",
+              "kind": "button",
+              "classes": "tgui-b5d680db78c4cc2e tgui-7c5d6c1f6bbe3eaf tgui-64cd0db020a9bacf",
+              "rect": {
+                "x": 80,
+                "y": 792,
+                "w": 76,
+                "h": 68
+              },
+              "styles": {
+                "fontFamily": "Inter",
+                "fontSize": "16px",
+                "fontWeight": "400",
+                "lineHeight": "24px",
+                "color": "#a2acb0",
+                "padding": "12px 2px 16px 2px",
+                "gap": "4px"
+              },
+              "children": [
+                {
+                  "id": "n79",
+                  "name": "ChartColumn",
+                  "component": "ChartColumn",
+                  "componentPath": [
+                    "RenderErrorBoundary",
+                    "AdminPlansConcept",
+                    "AdminShell",
+                    "ChartColumn"
+                  ],
+                  "sourceFile": "src/pages/AdminConcepts.tsx:53",
+                  "tag": "svg",
+                  "kind": "component",
+                  "rect": {
+                    "x": 109,
+                    "y": 806,
+                    "w": 20,
+                    "h": 20
+                  },
+                  "styles": {}
+                },
+                {
+                  "id": "n80",
+                  "name": "Statistika",
+                  "component": "AdminShell",
+                  "componentPath": [
+                    "DataRoutes2",
+                    "RenderErrorBoundary",
+                    "AdminPlansConcept",
+                    "AdminShell"
+                  ],
+                  "sourceFile": "src/pages/AdminConcepts.tsx:76",
+                  "tag": "span",
+                  "kind": "text",
+                  "text": "Statistika",
+                  "classes": "tgui-c3e2e598bd70eee6 tgui-080a44e6ac3f4d27 tgui-809f1f8a3f64154d tgui-2916d621b0ea5857 tgui-aeab497081949a15",
+                  "rect": {
+                    "x": 95,
+                    "y": 832,
+                    "w": 48,
+                    "h": 12
+                  },
+                  "styles": {
+                    "fontFamily": "system-ui",
+                    "fontSize": "10px",
+                    "fontWeight": "600",
+                    "lineHeight": "12px",
+                    "color": "#a2acb0"
+                  }
+                }
+              ]
+            },
+            {
+              "id": "n84",
+              "name": "button",
+              "component": "AdminShell",
+              "componentPath": [
+                "DataRoutes2",
+                "RenderErrorBoundary",
+                "AdminPlansConcept",
+                "AdminShell"
+              ],
+              "sourceFile": "src/pages/AdminConcepts.tsx:76",
+              "tag": "button",
+              "kind": "button",
+              "classes": "tgui-b5d680db78c4cc2e tgui-7c5d6c1f6bbe3eaf tgui-64cd0db020a9bacf",
+              "rect": {
+                "x": 157,
+                "y": 792,
+                "w": 76,
+                "h": 68
+              },
+              "styles": {
+                "fontFamily": "Inter",
+                "fontSize": "16px",
+                "fontWeight": "400",
+                "lineHeight": "24px",
+                "color": "#a2acb0",
+                "padding": "12px 2px 16px 2px",
+                "gap": "4px"
+              },
+              "children": [
+                {
+                  "id": "n82",
+                  "name": "Users",
+                  "component": "Users",
+                  "componentPath": [
+                    "RenderErrorBoundary",
+                    "AdminPlansConcept",
+                    "AdminShell",
+                    "Users"
+                  ],
+                  "sourceFile": "src/pages/AdminConcepts.tsx:53",
+                  "tag": "svg",
+                  "kind": "component",
+                  "rect": {
+                    "x": 185,
+                    "y": 806,
+                    "w": 20,
+                    "h": 20
+                  },
+                  "styles": {}
+                },
+                {
+                  "id": "n83",
+                  "name": "A'zolar",
+                  "component": "AdminShell",
+                  "componentPath": [
+                    "DataRoutes2",
+                    "RenderErrorBoundary",
+                    "AdminPlansConcept",
+                    "AdminShell"
+                  ],
+                  "sourceFile": "src/pages/AdminConcepts.tsx:76",
+                  "tag": "span",
+                  "kind": "text",
+                  "text": "A'zolar",
+                  "classes": "tgui-c3e2e598bd70eee6 tgui-080a44e6ac3f4d27 tgui-809f1f8a3f64154d tgui-2916d621b0ea5857 tgui-aeab497081949a15",
+                  "rect": {
+                    "x": 178,
+                    "y": 832,
+                    "w": 35,
+                    "h": 12
+                  },
+                  "styles": {
+                    "fontFamily": "system-ui",
+                    "fontSize": "10px",
+                    "fontWeight": "600",
+                    "lineHeight": "12px",
+                    "color": "#a2acb0"
+                  }
+                }
+              ]
+            },
+            {
+              "id": "n87",
+              "name": "button",
+              "component": "AdminShell",
+              "componentPath": [
+                "DataRoutes2",
+                "RenderErrorBoundary",
+                "AdminPlansConcept",
+                "AdminShell"
+              ],
+              "sourceFile": "src/pages/AdminConcepts.tsx:76",
+              "tag": "button",
+              "kind": "button",
+              "classes": "tgui-b5d680db78c4cc2e tgui-7c5d6c1f6bbe3eaf tgui-64cd0db020a9bacf tgui-e6658d0b8927f95e",
+              "rect": {
+                "x": 233,
+                "y": 792,
+                "w": 76,
+                "h": 68
+              },
+              "styles": {
+                "fontFamily": "Inter",
+                "fontSize": "16px",
+                "fontWeight": "400",
+                "lineHeight": "24px",
+                "color": "#3478d4",
+                "padding": "12px 2px 16px 2px",
+                "gap": "4px"
+              },
+              "children": [
+                {
+                  "id": "n85",
+                  "name": "Trophy",
+                  "component": "Trophy",
+                  "componentPath": [
+                    "RenderErrorBoundary",
+                    "AdminPlansConcept",
+                    "AdminShell",
+                    "Trophy"
+                  ],
+                  "sourceFile": "src/pages/AdminConcepts.tsx:53",
+                  "tag": "svg",
+                  "kind": "component",
+                  "rect": {
+                    "x": 261,
+                    "y": 806,
+                    "w": 20,
+                    "h": 20
+                  },
+                  "styles": {}
+                },
+                {
+                  "id": "n86",
+                  "name": "Challenge",
+                  "component": "AdminShell",
+                  "componentPath": [
+                    "DataRoutes2",
+                    "RenderErrorBoundary",
+                    "AdminPlansConcept",
+                    "AdminShell"
+                  ],
+                  "sourceFile": "src/pages/AdminConcepts.tsx:76",
+                  "tag": "span",
+                  "kind": "text",
+                  "text": "Challenge",
+                  "classes": "tgui-c3e2e598bd70eee6 tgui-080a44e6ac3f4d27 tgui-809f1f8a3f64154d tgui-2916d621b0ea5857 tgui-aeab497081949a15",
+                  "rect": {
+                    "x": 246,
+                    "y": 832,
+                    "w": 50,
+                    "h": 12
+                  },
+                  "styles": {
+                    "fontFamily": "system-ui",
+                    "fontSize": "10px",
+                    "fontWeight": "600",
+                    "lineHeight": "12px",
+                    "color": "#3478d4"
+                  }
+                }
+              ]
+            },
+            {
+              "id": "n90",
+              "name": "button",
+              "component": "AdminShell",
+              "componentPath": [
+                "DataRoutes2",
+                "RenderErrorBoundary",
+                "AdminPlansConcept",
+                "AdminShell"
+              ],
+              "sourceFile": "src/pages/AdminConcepts.tsx:76",
+              "tag": "button",
+              "kind": "button",
+              "classes": "tgui-b5d680db78c4cc2e tgui-7c5d6c1f6bbe3eaf tgui-64cd0db020a9bacf",
+              "rect": {
+                "x": 310,
+                "y": 792,
+                "w": 76,
+                "h": 68
+              },
+              "styles": {
+                "fontFamily": "Inter",
+                "fontSize": "16px",
+                "fontWeight": "400",
+                "lineHeight": "24px",
+                "color": "#a2acb0",
+                "padding": "12px 2px 16px 2px",
+                "gap": "4px"
+              },
+              "children": [
+                {
+                  "id": "n88",
+                  "name": "Settings",
+                  "component": "Settings",
+                  "componentPath": [
+                    "RenderErrorBoundary",
+                    "AdminPlansConcept",
+                    "AdminShell",
+                    "Settings"
+                  ],
+                  "sourceFile": "src/pages/AdminConcepts.tsx:53",
+                  "tag": "svg",
+                  "kind": "component",
+                  "rect": {
+                    "x": 338,
+                    "y": 806,
+                    "w": 20,
+                    "h": 20
+                  },
+                  "styles": {}
+                },
+                {
+                  "id": "n89",
+                  "name": "Sozlamalar",
+                  "component": "AdminShell",
+                  "componentPath": [
+                    "DataRoutes2",
+                    "RenderErrorBoundary",
+                    "AdminPlansConcept",
+                    "AdminShell"
+                  ],
+                  "sourceFile": "src/pages/AdminConcepts.tsx:76",
+                  "tag": "span",
+                  "kind": "text",
+                  "text": "Sozlamalar",
+                  "classes": "tgui-c3e2e598bd70eee6 tgui-080a44e6ac3f4d27 tgui-809f1f8a3f64154d tgui-2916d621b0ea5857 tgui-aeab497081949a15",
+                  "rect": {
+                    "x": 320,
+                    "y": 832,
+                    "w": 56,
+                    "h": 12
+                  },
+                  "styles": {
+                    "fontFamily": "system-ui",
+                    "fontSize": "10px",
+                    "fontWeight": "600",
+                    "lineHeight": "12px",
+                    "color": "#a2acb0"
+                  }
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

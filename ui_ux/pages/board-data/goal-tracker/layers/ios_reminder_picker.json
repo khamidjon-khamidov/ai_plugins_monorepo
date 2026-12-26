@@ -1,0 +1,2907 @@
+{
+  "version": 1,
+  "screenId": "ios_reminder_picker",
+  "width": 390,
+  "height": 844,
+  "capturedAt": "2026-12-26 16:05",
+  "nodeCount": 126,
+  "nodes": [
+    {
+      "id": "n1",
+      "name": "ModalBarrier",
+      "component": "ModalBarrier",
+      "componentPath": [
+        "ModalBarrier"
+      ],
+      "tag": "ModalBarrier",
+      "kind": "component",
+      "rect": {
+        "x": 0,
+        "y": 0,
+        "w": 390,
+        "h": 844
+      },
+      "styles": {}
+    },
+    {
+      "id": "n62",
+      "name": "HomeShell",
+      "component": "HomeShell",
+      "componentPath": [
+        "HomeShell"
+      ],
+      "sourceFile": "lib/simple/home_shell.dart",
+      "tag": "HomeShell",
+      "kind": "component",
+      "rect": {
+        "x": 0,
+        "y": 0,
+        "w": 390,
+        "h": 844
+      },
+      "styles": {},
+      "children": [
+        {
+          "id": "n51",
+          "name": "TodoPage",
+          "component": "TodoPage",
+          "componentPath": [
+            "HomeShell",
+            "TodoPage"
+          ],
+          "sourceFile": "lib/simple/todo_page.dart",
+          "tag": "TodoPage",
+          "kind": "component",
+          "rect": {
+            "x": 0,
+            "y": 0,
+            "w": 390,
+            "h": 844
+          },
+          "styles": {},
+          "children": [
+            {
+              "id": "n2",
+              "name": "Sat, 26 December",
+              "component": "Text",
+              "componentPath": [
+                "HomeShell",
+                "TodoPage",
+                "Text"
+              ],
+              "sourceFile": "lib/simple/todo_page.dart",
+              "tag": "Text",
+              "kind": "text",
+              "text": "Sat, 26 December",
+              "rect": {
+                "x": 24,
+                "y": 40,
+                "w": 116,
+                "h": 19
+              },
+              "styles": {
+                "fontSize": "13px",
+                "fontWeight": "600",
+                "color": "#2b5fd9",
+                "fontFamily": "Inter"
+              }
+            },
+            {
+              "id": "n3",
+              "name": "To Do",
+              "component": "Text",
+              "componentPath": [
+                "HomeShell",
+                "TodoPage",
+                "Text"
+              ],
+              "sourceFile": "lib/simple/todo_page.dart",
+              "tag": "Text",
+              "kind": "text",
+              "text": "To Do",
+              "rect": {
+                "x": 24,
+                "y": 59,
+                "w": 306,
+                "h": 49
+              },
+              "styles": {
+                "fontSize": "34px",
+                "fontWeight": "700",
+                "color": "#1d1d1f",
+                "fontFamily": "Inter"
+              }
+            },
+            {
+              "id": "n7",
+              "name": "HeaderActions",
+              "component": "HeaderActions",
+              "componentPath": [
+                "HomeShell",
+                "TodoPage",
+                "HeaderActions"
+              ],
+              "sourceFile": "lib/simple/widgets.dart",
+              "tag": "HeaderActions",
+              "kind": "component",
+              "rect": {
+                "x": 330,
+                "y": 62,
+                "w": 44,
+                "h": 44
+              },
+              "styles": {},
+              "children": [
+                {
+                  "id": "n6",
+                  "name": "SettingsButton",
+                  "component": "SettingsButton",
+                  "componentPath": [
+                    "HomeShell",
+                    "TodoPage",
+                    "HeaderActions",
+                    "SettingsButton"
+                  ],
+                  "sourceFile": "lib/simple/widgets.dart",
+                  "tag": "SettingsButton",
+                  "kind": "button",
+                  "rect": {
+                    "x": 330,
+                    "y": 62,
+                    "w": 44,
+                    "h": 44
+                  },
+                  "styles": {},
+                  "children": [
+                    {
+                      "id": "n5",
+                      "name": "RoundIconButton",
+                      "component": "RoundIconButton",
+                      "componentPath": [
+                        "TodoPage",
+                        "HeaderActions",
+                        "SettingsButton",
+                        "RoundIconButton"
+                      ],
+                      "sourceFile": "lib/simple/widgets.dart",
+                      "tag": "RoundIconButton",
+                      "kind": "button",
+                      "rect": {
+                        "x": 330,
+                        "y": 62,
+                        "w": 44,
+                        "h": 44
+                      },
+                      "styles": {},
+                      "children": [
+                        {
+                          "id": "n4",
+                          "name": "LineIcon",
+                          "component": "LineIcon",
+                          "componentPath": [
+                            "HeaderActions",
+                            "SettingsButton",
+                            "RoundIconButton",
+                            "LineIcon"
+                          ],
+                          "sourceFile": "lib/simple/widgets.dart",
+                          "tag": "LineIcon",
+                          "kind": "component",
+                          "rect": {
+                            "x": 341,
+                            "y": 73,
+                            "w": 22,
+                            "h": 22
+                          },
+                          "styles": {}
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "n12",
+              "name": "ListTabs",
+              "component": "ListTabs",
+              "componentPath": [
+                "HomeShell",
+                "TodoPage",
+                "ListTabs"
+              ],
+              "sourceFile": "lib/simple/widgets.dart",
+              "tag": "ListTabs",
+              "kind": "component",
+              "rect": {
+                "x": 0,
+                "y": 120,
+                "w": 390,
+                "h": 52
+              },
+              "styles": {},
+              "children": [
+                {
+                  "id": "n8",
+                  "name": "All",
+                  "component": "Text",
+                  "componentPath": [
+                    "HomeShell",
+                    "TodoPage",
+                    "ListTabs",
+                    "Text"
+                  ],
+                  "sourceFile": "lib/simple/widgets.dart",
+                  "tag": "Text",
+                  "kind": "text",
+                  "text": "All",
+                  "rect": {
+                    "x": 31,
+                    "y": 136,
+                    "w": 20,
+                    "h": 21
+                  },
+                  "styles": {
+                    "fontSize": "15px",
+                    "fontWeight": "600",
+                    "color": "#1e47a8",
+                    "fontFamily": "Inter"
+                  }
+                },
+                {
+                  "id": "n9",
+                  "name": "4",
+                  "component": "Text",
+                  "componentPath": [
+                    "HomeShell",
+                    "TodoPage",
+                    "ListTabs",
+                    "Text"
+                  ],
+                  "sourceFile": "lib/simple/widgets.dart",
+                  "tag": "Text",
+                  "kind": "text",
+                  "text": "4",
+                  "rect": {
+                    "x": 63,
+                    "y": 138,
+                    "w": 8,
+                    "h": 17
+                  },
+                  "styles": {
+                    "fontSize": "12px",
+                    "fontWeight": "700",
+                    "color": "#ffffff",
+                    "fontFamily": "Inter"
+                  }
+                },
+                {
+                  "id": "n10",
+                  "name": "Work",
+                  "component": "Text",
+                  "componentPath": [
+                    "HomeShell",
+                    "TodoPage",
+                    "ListTabs",
+                    "Text"
+                  ],
+                  "sourceFile": "lib/simple/widgets.dart",
+                  "tag": "Text",
+                  "kind": "text",
+                  "text": "Work",
+                  "rect": {
+                    "x": 110,
+                    "y": 136,
+                    "w": 39,
+                    "h": 21
+                  },
+                  "styles": {
+                    "fontSize": "15px",
+                    "fontWeight": "600",
+                    "color": "#6e6e73",
+                    "fontFamily": "Inter"
+                  }
+                },
+                {
+                  "id": "n11",
+                  "name": "LineIcon",
+                  "component": "LineIcon",
+                  "componentPath": [
+                    "HomeShell",
+                    "TodoPage",
+                    "ListTabs",
+                    "LineIcon"
+                  ],
+                  "sourceFile": "lib/simple/widgets.dart",
+                  "tag": "LineIcon",
+                  "kind": "component",
+                  "rect": {
+                    "x": 203,
+                    "y": 139,
+                    "w": 15,
+                    "h": 15
+                  },
+                  "styles": {}
+                }
+              ]
+            },
+            {
+              "id": "n21",
+              "name": "TodoCard",
+              "component": "TodoCard",
+              "componentPath": [
+                "HomeShell",
+                "TodoPage",
+                "TodoCard"
+              ],
+              "sourceFile": "lib/simple/todo_page.dart",
+              "tag": "TodoCard",
+              "kind": "component",
+              "rect": {
+                "x": 16,
+                "y": 188,
+                "w": 358,
+                "h": 71
+              },
+              "styles": {
+                "background": "#ffffff",
+                "borderRadius": "18px"
+              },
+              "children": [
+                {
+                  "id": "n20",
+                  "name": "CardRow",
+                  "component": "CardRow",
+                  "componentPath": [
+                    "HomeShell",
+                    "TodoPage",
+                    "TodoCard",
+                    "CardRow"
+                  ],
+                  "sourceFile": "lib/simple/todo_page.dart",
+                  "tag": "CardRow",
+                  "kind": "component",
+                  "rect": {
+                    "x": 16,
+                    "y": 188,
+                    "w": 358,
+                    "h": 71
+                  },
+                  "styles": {
+                    "background": "#ffffff",
+                    "borderRadius": "18px"
+                  },
+                  "children": [
+                    {
+                      "id": "n18",
+                      "name": "Tick",
+                      "component": "Tick",
+                      "componentPath": [
+                        "TodoPage",
+                        "TodoCard",
+                        "CardRow",
+                        "Tick"
+                      ],
+                      "sourceFile": "lib/simple/widgets.dart",
+                      "tag": "Tick",
+                      "kind": "button",
+                      "rect": {
+                        "x": 22,
+                        "y": 190,
+                        "w": 308,
+                        "h": 67
+                      },
+                      "styles": {},
+                      "children": [
+                        {
+                          "id": "n13",
+                          "name": "Buy running shoes",
+                          "component": "Text",
+                          "componentPath": [
+                            "TodoCard",
+                            "CardRow",
+                            "Tick",
+                            "Text"
+                          ],
+                          "sourceFile": "lib/simple/widgets.dart",
+                          "tag": "Text",
+                          "kind": "text",
+                          "text": "Buy running shoes",
+                          "rect": {
+                            "x": 66,
+                            "y": 198,
+                            "w": 156,
+                            "h": 24
+                          },
+                          "styles": {
+                            "fontSize": "17px",
+                            "fontWeight": "500",
+                            "color": "#1d1d1f",
+                            "fontFamily": "Inter"
+                          }
+                        },
+                        {
+                          "id": "n17",
+                          "name": "GoalLabel",
+                          "component": "GoalLabel",
+                          "componentPath": [
+                            "TodoCard",
+                            "CardRow",
+                            "Tick",
+                            "GoalLabel"
+                          ],
+                          "sourceFile": "lib/simple/goal_icons.dart",
+                          "tag": "GoalLabel",
+                          "kind": "component",
+                          "rect": {
+                            "x": 66,
+                            "y": 227,
+                            "w": 154,
+                            "h": 22
+                          },
+                          "styles": {},
+                          "children": [
+                            {
+                              "id": "n15",
+                              "name": "GoalIconView",
+                              "component": "GoalIconView",
+                              "componentPath": [
+                                "CardRow",
+                                "Tick",
+                                "GoalLabel",
+                                "GoalIconView"
+                              ],
+                              "sourceFile": "lib/simple/goal_icons.dart",
+                              "tag": "GoalIconView",
+                              "kind": "component",
+                              "rect": {
+                                "x": 74,
+                                "y": 232,
+                                "w": 12,
+                                "h": 12
+                              },
+                              "styles": {},
+                              "children": [
+                                {
+                                  "id": "n14",
+                                  "name": "SvgPicture",
+                                  "component": "SvgPicture",
+                                  "componentPath": [
+                                    "Tick",
+                                    "GoalLabel",
+                                    "GoalIconView",
+                                    "SvgPicture"
+                                  ],
+                                  "sourceFile": "lib/simple/goal_icons.dart",
+                                  "tag": "SvgPicture",
+                                  "kind": "image",
+                                  "rect": {
+                                    "x": 74,
+                                    "y": 232,
+                                    "w": 12,
+                                    "h": 12
+                                  },
+                                  "styles": {}
+                                }
+                              ]
+                            },
+                            {
+                              "id": "n16",
+                              "name": "Run a half marathon",
+                              "component": "Text",
+                              "componentPath": [
+                                "CardRow",
+                                "Tick",
+                                "GoalLabel",
+                                "Text"
+                              ],
+                              "sourceFile": "lib/simple/goal_icons.dart",
+                              "tag": "Text",
+                              "kind": "text",
+                              "text": "Run a half marathon",
+                              "rect": {
+                                "x": 91,
+                                "y": 230,
+                                "w": 121,
+                                "h": 17
+                              },
+                              "styles": {
+                                "fontSize": "12px",
+                                "fontWeight": "600",
+                                "color": "#1d1d1f",
+                                "fontFamily": "Inter"
+                              }
+                            }
+                          ]
+                        }
+                      ]
+                    },
+                    {
+                      "id": "n19",
+                      "name": "LineIcon",
+                      "component": "LineIcon",
+                      "componentPath": [
+                        "TodoPage",
+                        "TodoCard",
+                        "CardRow",
+                        "LineIcon"
+                      ],
+                      "sourceFile": "lib/simple/widgets.dart",
+                      "tag": "LineIcon",
+                      "kind": "component",
+                      "rect": {
+                        "x": 341,
+                        "y": 215,
+                        "w": 18,
+                        "h": 18
+                      },
+                      "styles": {}
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "n31",
+              "name": "TodoCard",
+              "component": "TodoCard",
+              "componentPath": [
+                "HomeShell",
+                "TodoPage",
+                "TodoCard"
+              ],
+              "sourceFile": "lib/simple/todo_page.dart",
+              "tag": "TodoCard",
+              "kind": "component",
+              "rect": {
+                "x": 16,
+                "y": 259,
+                "w": 358,
+                "h": 72
+              },
+              "styles": {
+                "background": "#ffffff"
+              },
+              "children": [
+                {
+                  "id": "n30",
+                  "name": "CardRow",
+                  "component": "CardRow",
+                  "componentPath": [
+                    "HomeShell",
+                    "TodoPage",
+                    "TodoCard",
+                    "CardRow"
+                  ],
+                  "sourceFile": "lib/simple/todo_page.dart",
+                  "tag": "CardRow",
+                  "kind": "component",
+                  "rect": {
+                    "x": 16,
+                    "y": 259,
+                    "w": 358,
+                    "h": 72
+                  },
+                  "styles": {
+                    "background": "#ffffff"
+                  },
+                  "children": [
+                    {
+                      "id": "n28",
+                      "name": "Tick",
+                      "component": "Tick",
+                      "componentPath": [
+                        "TodoPage",
+                        "TodoCard",
+                        "CardRow",
+                        "Tick"
+                      ],
+                      "sourceFile": "lib/simple/widgets.dart",
+                      "tag": "Tick",
+                      "kind": "button",
+                      "rect": {
+                        "x": 22,
+                        "y": 262,
+                        "w": 308,
+                        "h": 67
+                      },
+                      "styles": {},
+                      "children": [
+                        {
+                          "id": "n22",
+                          "name": "Practise 15 minutes",
+                          "component": "Text",
+                          "componentPath": [
+                            "TodoCard",
+                            "CardRow",
+                            "Tick",
+                            "Text"
+                          ],
+                          "sourceFile": "lib/simple/widgets.dart",
+                          "tag": "Text",
+                          "kind": "text",
+                          "text": "Practise 15 minutes",
+                          "rect": {
+                            "x": 66,
+                            "y": 270,
+                            "w": 162,
+                            "h": 24
+                          },
+                          "styles": {
+                            "fontSize": "17px",
+                            "fontWeight": "500",
+                            "color": "#1d1d1f",
+                            "fontFamily": "Inter"
+                          }
+                        },
+                        {
+                          "id": "n26",
+                          "name": "GoalLabel",
+                          "component": "GoalLabel",
+                          "componentPath": [
+                            "TodoCard",
+                            "CardRow",
+                            "Tick",
+                            "GoalLabel"
+                          ],
+                          "sourceFile": "lib/simple/goal_icons.dart",
+                          "tag": "GoalLabel",
+                          "kind": "component",
+                          "rect": {
+                            "x": 66,
+                            "y": 299,
+                            "w": 119,
+                            "h": 22
+                          },
+                          "styles": {},
+                          "children": [
+                            {
+                              "id": "n24",
+                              "name": "GoalIconView",
+                              "component": "GoalIconView",
+                              "componentPath": [
+                                "CardRow",
+                                "Tick",
+                                "GoalLabel",
+                                "GoalIconView"
+                              ],
+                              "sourceFile": "lib/simple/goal_icons.dart",
+                              "tag": "GoalIconView",
+                              "kind": "component",
+                              "rect": {
+                                "x": 74,
+                                "y": 304,
+                                "w": 12,
+                                "h": 12
+                              },
+                              "styles": {},
+                              "children": [
+                                {
+                                  "id": "n23",
+                                  "name": "SvgPicture",
+                                  "component": "SvgPicture",
+                                  "componentPath": [
+                                    "Tick",
+                                    "GoalLabel",
+                                    "GoalIconView",
+                                    "SvgPicture"
+                                  ],
+                                  "sourceFile": "lib/simple/goal_icons.dart",
+                                  "tag": "SvgPicture",
+                                  "kind": "image",
+                                  "rect": {
+                                    "x": 74,
+                                    "y": 304,
+                                    "w": 12,
+                                    "h": 12
+                                  },
+                                  "styles": {}
+                                }
+                              ]
+                            },
+                            {
+                              "id": "n25",
+                              "name": "Learn Spanish",
+                              "component": "Text",
+                              "componentPath": [
+                                "CardRow",
+                                "Tick",
+                                "GoalLabel",
+                                "Text"
+                              ],
+                              "sourceFile": "lib/simple/goal_icons.dart",
+                              "tag": "Text",
+                              "kind": "text",
+                              "text": "Learn Spanish",
+                              "rect": {
+                                "x": 91,
+                                "y": 301,
+                                "w": 86,
+                                "h": 17
+                              },
+                              "styles": {
+                                "fontSize": "12px",
+                                "fontWeight": "600",
+                                "color": "#1d1d1f",
+                                "fontFamily": "Inter"
+                              }
+                            }
+                          ]
+                        },
+                        {
+                          "id": "n27",
+                          "name": "every day",
+                          "component": "Text",
+                          "componentPath": [
+                            "TodoCard",
+                            "CardRow",
+                            "Tick",
+                            "Text"
+                          ],
+                          "sourceFile": "lib/simple/widgets.dart",
+                          "tag": "Text",
+                          "kind": "text",
+                          "text": "every day",
+                          "rect": {
+                            "x": 193,
+                            "y": 300,
+                            "w": 63,
+                            "h": 19
+                          },
+                          "styles": {
+                            "fontSize": "13px",
+                            "color": "#6e6e73",
+                            "fontFamily": "Inter"
+                          }
+                        }
+                      ]
+                    },
+                    {
+                      "id": "n29",
+                      "name": "LineIcon",
+                      "component": "LineIcon",
+                      "componentPath": [
+                        "TodoPage",
+                        "TodoCard",
+                        "CardRow",
+                        "LineIcon"
+                      ],
+                      "sourceFile": "lib/simple/widgets.dart",
+                      "tag": "LineIcon",
+                      "kind": "component",
+                      "rect": {
+                        "x": 341,
+                        "y": 286,
+                        "w": 18,
+                        "h": 18
+                      },
+                      "styles": {}
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "n36",
+              "name": "TodoCard",
+              "component": "TodoCard",
+              "componentPath": [
+                "HomeShell",
+                "TodoPage",
+                "TodoCard"
+              ],
+              "sourceFile": "lib/simple/todo_page.dart",
+              "tag": "TodoCard",
+              "kind": "component",
+              "rect": {
+                "x": 16,
+                "y": 331,
+                "w": 358,
+                "h": 49
+              },
+              "styles": {
+                "background": "#ffffff"
+              },
+              "children": [
+                {
+                  "id": "n35",
+                  "name": "CardRow",
+                  "component": "CardRow",
+                  "componentPath": [
+                    "HomeShell",
+                    "TodoPage",
+                    "TodoCard",
+                    "CardRow"
+                  ],
+                  "sourceFile": "lib/simple/todo_page.dart",
+                  "tag": "CardRow",
+                  "kind": "component",
+                  "rect": {
+                    "x": 16,
+                    "y": 331,
+                    "w": 358,
+                    "h": 49
+                  },
+                  "styles": {
+                    "background": "#ffffff"
+                  },
+                  "children": [
+                    {
+                      "id": "n33",
+                      "name": "Tick",
+                      "component": "Tick",
+                      "componentPath": [
+                        "TodoPage",
+                        "TodoCard",
+                        "CardRow",
+                        "Tick"
+                      ],
+                      "sourceFile": "lib/simple/widgets.dart",
+                      "tag": "Tick",
+                      "kind": "button",
+                      "rect": {
+                        "x": 22,
+                        "y": 333,
+                        "w": 308,
+                        "h": 44
+                      },
+                      "styles": {},
+                      "children": [
+                        {
+                          "id": "n32",
+                          "name": "Buy milk",
+                          "component": "Text",
+                          "componentPath": [
+                            "TodoCard",
+                            "CardRow",
+                            "Tick",
+                            "Text"
+                          ],
+                          "sourceFile": "lib/simple/widgets.dart",
+                          "tag": "Text",
+                          "kind": "text",
+                          "text": "Buy milk",
+                          "rect": {
+                            "x": 66,
+                            "y": 343,
+                            "w": 71,
+                            "h": 24
+                          },
+                          "styles": {
+                            "fontSize": "17px",
+                            "fontWeight": "500",
+                            "color": "#1d1d1f",
+                            "fontFamily": "Inter"
+                          }
+                        }
+                      ]
+                    },
+                    {
+                      "id": "n34",
+                      "name": "LineIcon",
+                      "component": "LineIcon",
+                      "componentPath": [
+                        "TodoPage",
+                        "TodoCard",
+                        "CardRow",
+                        "LineIcon"
+                      ],
+                      "sourceFile": "lib/simple/widgets.dart",
+                      "tag": "LineIcon",
+                      "kind": "component",
+                      "rect": {
+                        "x": 341,
+                        "y": 346,
+                        "w": 18,
+                        "h": 18
+                      },
+                      "styles": {}
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "n42",
+              "name": "TodoCard",
+              "component": "TodoCard",
+              "componentPath": [
+                "HomeShell",
+                "TodoPage",
+                "TodoCard"
+              ],
+              "sourceFile": "lib/simple/todo_page.dart",
+              "tag": "TodoCard",
+              "kind": "component",
+              "rect": {
+                "x": 16,
+                "y": 379,
+                "w": 358,
+                "h": 49
+              },
+              "styles": {
+                "background": "#ffffff"
+              },
+              "children": [
+                {
+                  "id": "n41",
+                  "name": "CardRow",
+                  "component": "CardRow",
+                  "componentPath": [
+                    "HomeShell",
+                    "TodoPage",
+                    "TodoCard",
+                    "CardRow"
+                  ],
+                  "sourceFile": "lib/simple/todo_page.dart",
+                  "tag": "CardRow",
+                  "kind": "component",
+                  "rect": {
+                    "x": 16,
+                    "y": 379,
+                    "w": 358,
+                    "h": 49
+                  },
+                  "styles": {
+                    "background": "#ffffff"
+                  },
+                  "children": [
+                    {
+                      "id": "n39",
+                      "name": "Tick",
+                      "component": "Tick",
+                      "componentPath": [
+                        "TodoPage",
+                        "TodoCard",
+                        "CardRow",
+                        "Tick"
+                      ],
+                      "sourceFile": "lib/simple/widgets.dart",
+                      "tag": "Tick",
+                      "kind": "button",
+                      "rect": {
+                        "x": 22,
+                        "y": 382,
+                        "w": 308,
+                        "h": 44
+                      },
+                      "styles": {},
+                      "children": [
+                        {
+                          "id": "n37",
+                          "name": "LineIcon",
+                          "component": "LineIcon",
+                          "componentPath": [
+                            "TodoCard",
+                            "CardRow",
+                            "Tick",
+                            "LineIcon"
+                          ],
+                          "sourceFile": "lib/simple/widgets.dart",
+                          "tag": "LineIcon",
+                          "kind": "component",
+                          "rect": {
+                            "x": 37,
+                            "y": 397,
+                            "w": 14,
+                            "h": 14
+                          },
+                          "styles": {}
+                        },
+                        {
+                          "id": "n38",
+                          "name": "Call the dentist",
+                          "component": "Text",
+                          "componentPath": [
+                            "TodoCard",
+                            "CardRow",
+                            "Tick",
+                            "Text"
+                          ],
+                          "sourceFile": "lib/simple/widgets.dart",
+                          "tag": "Text",
+                          "kind": "text",
+                          "text": "Call the dentist",
+                          "rect": {
+                            "x": 66,
+                            "y": 392,
+                            "w": 125,
+                            "h": 24
+                          },
+                          "styles": {
+                            "fontSize": "17px",
+                            "fontWeight": "500",
+                            "color": "#6e6e73",
+                            "fontFamily": "Inter"
+                          }
+                        }
+                      ]
+                    },
+                    {
+                      "id": "n40",
+                      "name": "LineIcon",
+                      "component": "LineIcon",
+                      "componentPath": [
+                        "TodoPage",
+                        "TodoCard",
+                        "CardRow",
+                        "LineIcon"
+                      ],
+                      "sourceFile": "lib/simple/widgets.dart",
+                      "tag": "LineIcon",
+                      "kind": "component",
+                      "rect": {
+                        "x": 341,
+                        "y": 395,
+                        "w": 18,
+                        "h": 18
+                      },
+                      "styles": {}
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "n47",
+              "name": "TodoCard",
+              "component": "TodoCard",
+              "componentPath": [
+                "HomeShell",
+                "TodoPage",
+                "TodoCard"
+              ],
+              "sourceFile": "lib/simple/todo_page.dart",
+              "tag": "TodoCard",
+              "kind": "component",
+              "rect": {
+                "x": 16,
+                "y": 428,
+                "w": 358,
+                "h": 49
+              },
+              "styles": {
+                "background": "#ffffff"
+              },
+              "children": [
+                {
+                  "id": "n46",
+                  "name": "CardRow",
+                  "component": "CardRow",
+                  "componentPath": [
+                    "HomeShell",
+                    "TodoPage",
+                    "TodoCard",
+                    "CardRow"
+                  ],
+                  "sourceFile": "lib/simple/todo_page.dart",
+                  "tag": "CardRow",
+                  "kind": "component",
+                  "rect": {
+                    "x": 16,
+                    "y": 428,
+                    "w": 358,
+                    "h": 49
+                  },
+                  "styles": {
+                    "background": "#ffffff"
+                  },
+                  "children": [
+                    {
+                      "id": "n44",
+                      "name": "Tick",
+                      "component": "Tick",
+                      "componentPath": [
+                        "TodoPage",
+                        "TodoCard",
+                        "CardRow",
+                        "Tick"
+                      ],
+                      "sourceFile": "lib/simple/widgets.dart",
+                      "tag": "Tick",
+                      "kind": "button",
+                      "rect": {
+                        "x": 22,
+                        "y": 430,
+                        "w": 308,
+                        "h": 44
+                      },
+                      "styles": {},
+                      "children": [
+                        {
+                          "id": "n43",
+                          "name": "Water the plants",
+                          "component": "Text",
+                          "componentPath": [
+                            "TodoCard",
+                            "CardRow",
+                            "Tick",
+                            "Text"
+                          ],
+                          "sourceFile": "lib/simple/widgets.dart",
+                          "tag": "Text",
+                          "kind": "text",
+                          "text": "Water the plants",
+                          "rect": {
+                            "x": 66,
+                            "y": 440,
+                            "w": 137,
+                            "h": 24
+                          },
+                          "styles": {
+                            "fontSize": "17px",
+                            "fontWeight": "500",
+                            "color": "#1d1d1f",
+                            "fontFamily": "Inter"
+                          }
+                        }
+                      ]
+                    },
+                    {
+                      "id": "n45",
+                      "name": "LineIcon",
+                      "component": "LineIcon",
+                      "componentPath": [
+                        "TodoPage",
+                        "TodoCard",
+                        "CardRow",
+                        "LineIcon"
+                      ],
+                      "sourceFile": "lib/simple/widgets.dart",
+                      "tag": "LineIcon",
+                      "kind": "component",
+                      "rect": {
+                        "x": 341,
+                        "y": 443,
+                        "w": 18,
+                        "h": 18
+                      },
+                      "styles": {}
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "n48",
+              "name": "Hold a To Do item for more options",
+              "component": "Text",
+              "componentPath": [
+                "HomeShell",
+                "TodoPage",
+                "Text"
+              ],
+              "sourceFile": "lib/simple/todo_page.dart",
+              "tag": "Text",
+              "kind": "text",
+              "text": "Hold a To Do item for more options",
+              "rect": {
+                "x": 24,
+                "y": 486,
+                "w": 342,
+                "h": 19
+              },
+              "styles": {
+                "fontSize": "13px",
+                "color": "#6e6e73",
+                "fontFamily": "Inter"
+              }
+            },
+            {
+              "id": "n49",
+              "name": "Coming up",
+              "component": "Text",
+              "componentPath": [
+                "HomeShell",
+                "TodoPage",
+                "Text"
+              ],
+              "sourceFile": "lib/simple/todo_page.dart",
+              "tag": "Text",
+              "kind": "text",
+              "text": "Coming up",
+              "rect": {
+                "x": 24,
+                "y": 533,
+                "w": 81,
+                "h": 21
+              },
+              "styles": {
+                "fontSize": "15px",
+                "fontWeight": "600",
+                "color": "#6e6e73",
+                "fontFamily": "Inter"
+              }
+            },
+            {
+              "id": "n50",
+              "name": "LineIcon",
+              "component": "LineIcon",
+              "componentPath": [
+                "HomeShell",
+                "TodoPage",
+                "LineIcon"
+              ],
+              "sourceFile": "lib/simple/widgets.dart",
+              "tag": "LineIcon",
+              "kind": "component",
+              "rect": {
+                "x": 111,
+                "y": 535,
+                "w": 18,
+                "h": 18
+              },
+              "styles": {}
+            }
+          ]
+        },
+        {
+          "id": "n54",
+          "name": "AddButton",
+          "component": "AddButton",
+          "componentPath": [
+            "HomeShell",
+            "AddButton"
+          ],
+          "sourceFile": "lib/simple/widgets.dart",
+          "tag": "AddButton",
+          "kind": "button",
+          "rect": {
+            "x": 258,
+            "y": 746,
+            "w": 116,
+            "h": 62
+          },
+          "styles": {},
+          "children": [
+            {
+              "id": "n52",
+              "name": "LineIcon",
+              "component": "LineIcon",
+              "componentPath": [
+                "HomeShell",
+                "AddButton",
+                "LineIcon"
+              ],
+              "sourceFile": "lib/simple/widgets.dart",
+              "tag": "LineIcon",
+              "kind": "component",
+              "rect": {
+                "x": 276,
+                "y": 766,
+                "w": 22,
+                "h": 22
+              },
+              "styles": {}
+            },
+            {
+              "id": "n53",
+              "name": "To Do",
+              "component": "Text",
+              "componentPath": [
+                "HomeShell",
+                "AddButton",
+                "Text"
+              ],
+              "sourceFile": "lib/simple/widgets.dart",
+              "tag": "Text",
+              "kind": "text",
+              "text": "To Do",
+              "rect": {
+                "x": 306,
+                "y": 765,
+                "w": 46,
+                "h": 24
+              },
+              "styles": {
+                "fontSize": "17px",
+                "fontWeight": "600",
+                "color": "#ffffff",
+                "fontFamily": "Inter"
+              }
+            }
+          ]
+        },
+        {
+          "id": "n61",
+          "name": "DockBar",
+          "component": "DockBar",
+          "componentPath": [
+            "HomeShell",
+            "DockBar"
+          ],
+          "sourceFile": "lib/simple/dock_bar.dart",
+          "tag": "DockBar",
+          "kind": "component",
+          "rect": {
+            "x": 16,
+            "y": 746,
+            "w": 216,
+            "h": 62
+          },
+          "styles": {},
+          "children": [
+            {
+              "id": "n55",
+              "name": "LineIcon",
+              "component": "LineIcon",
+              "componentPath": [
+                "HomeShell",
+                "DockBar",
+                "LineIcon"
+              ],
+              "sourceFile": "lib/simple/widgets.dart",
+              "tag": "LineIcon",
+              "kind": "component",
+              "rect": {
+                "x": 44,
+                "y": 760,
+                "w": 21,
+                "h": 21
+              },
+              "styles": {}
+            },
+            {
+              "id": "n56",
+              "name": "To Do",
+              "component": "Text",
+              "componentPath": [
+                "HomeShell",
+                "DockBar",
+                "Text"
+              ],
+              "sourceFile": "lib/simple/dock_bar.dart",
+              "tag": "Text",
+              "kind": "text",
+              "text": "To Do",
+              "rect": {
+                "x": 40,
+                "y": 784,
+                "w": 27,
+                "h": 10
+              },
+              "styles": {
+                "fontSize": "10px",
+                "fontWeight": "600",
+                "color": "#2b5fd9",
+                "fontFamily": "Inter"
+              }
+            },
+            {
+              "id": "n57",
+              "name": "LineIcon",
+              "component": "LineIcon",
+              "componentPath": [
+                "HomeShell",
+                "DockBar",
+                "LineIcon"
+              ],
+              "sourceFile": "lib/simple/widgets.dart",
+              "tag": "LineIcon",
+              "kind": "component",
+              "rect": {
+                "x": 114,
+                "y": 760,
+                "w": 21,
+                "h": 21
+              },
+              "styles": {}
+            },
+            {
+              "id": "n58",
+              "name": "Goals",
+              "component": "Text",
+              "componentPath": [
+                "HomeShell",
+                "DockBar",
+                "Text"
+              ],
+              "sourceFile": "lib/simple/dock_bar.dart",
+              "tag": "Text",
+              "kind": "text",
+              "text": "Goals",
+              "rect": {
+                "x": 110,
+                "y": 784,
+                "w": 27,
+                "h": 10
+              },
+              "styles": {
+                "fontSize": "10px",
+                "fontWeight": "600",
+                "color": "#6e6e73",
+                "fontFamily": "Inter"
+              }
+            },
+            {
+              "id": "n59",
+              "name": "LineIcon",
+              "component": "LineIcon",
+              "componentPath": [
+                "HomeShell",
+                "DockBar",
+                "LineIcon"
+              ],
+              "sourceFile": "lib/simple/widgets.dart",
+              "tag": "LineIcon",
+              "kind": "component",
+              "rect": {
+                "x": 184,
+                "y": 760,
+                "w": 21,
+                "h": 21
+              },
+              "styles": {}
+            },
+            {
+              "id": "n60",
+              "name": "Notes",
+              "component": "Text",
+              "componentPath": [
+                "HomeShell",
+                "DockBar",
+                "Text"
+              ],
+              "sourceFile": "lib/simple/dock_bar.dart",
+              "tag": "Text",
+              "kind": "text",
+              "text": "Notes",
+              "rect": {
+                "x": 180,
+                "y": 784,
+                "w": 28,
+                "h": 10
+              },
+              "styles": {
+                "fontSize": "10px",
+                "fontWeight": "600",
+                "color": "#6e6e73",
+                "fontFamily": "Inter"
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "n64",
+      "name": "AnimatedModalBarrier",
+      "component": "AnimatedModalBarrier",
+      "componentPath": [
+        "AnimatedModalBarrier"
+      ],
+      "tag": "AnimatedModalBarrier",
+      "kind": "component",
+      "rect": {
+        "x": 0,
+        "y": 0,
+        "w": 390,
+        "h": 844
+      },
+      "styles": {},
+      "children": [
+        {
+          "id": "n63",
+          "name": "ModalBarrier",
+          "component": "ModalBarrier",
+          "componentPath": [
+            "AnimatedModalBarrier",
+            "ModalBarrier"
+          ],
+          "tag": "ModalBarrier",
+          "kind": "component",
+          "rect": {
+            "x": 0,
+            "y": 0,
+            "w": 390,
+            "h": 844
+          },
+          "styles": {}
+        }
+      ]
+    },
+    {
+      "id": "n91",
+      "name": "BottomSheet",
+      "component": "BottomSheet",
+      "componentPath": [
+        "BottomSheet"
+      ],
+      "tag": "BottomSheet",
+      "kind": "component",
+      "rect": {
+        "x": 0,
+        "y": 458,
+        "w": 390,
+        "h": 387
+      },
+      "styles": {},
+      "children": [
+        {
+          "id": "n90",
+          "name": "ItemSheet",
+          "component": "ItemSheet",
+          "componentPath": [
+            "BottomSheet",
+            "ItemSheet"
+          ],
+          "sourceFile": "lib/simple/add_sheet.dart",
+          "tag": "ItemSheet",
+          "kind": "component",
+          "rect": {
+            "x": 0,
+            "y": 458,
+            "w": 390,
+            "h": 386
+          },
+          "styles": {},
+          "children": [
+            {
+              "id": "n65",
+              "name": "SheetHandle",
+              "component": "SheetHandle",
+              "componentPath": [
+                "BottomSheet",
+                "ItemSheet",
+                "SheetHandle"
+              ],
+              "sourceFile": "lib/simple/add_sheet.dart",
+              "tag": "SheetHandle",
+              "kind": "component",
+              "rect": {
+                "x": 24,
+                "y": 458,
+                "w": 342,
+                "h": 25
+              },
+              "styles": {}
+            },
+            {
+              "id": "n67",
+              "name": "TextButton",
+              "component": "TextButton",
+              "componentPath": [
+                "BottomSheet",
+                "ItemSheet",
+                "TextButton"
+              ],
+              "sourceFile": "lib/simple/add_sheet.dart",
+              "tag": "TextButton",
+              "kind": "button",
+              "rect": {
+                "x": 24,
+                "y": 483,
+                "w": 66,
+                "h": 48
+              },
+              "styles": {},
+              "children": [
+                {
+                  "id": "n66",
+                  "name": "Cancel",
+                  "component": "Text",
+                  "componentPath": [
+                    "BottomSheet",
+                    "ItemSheet",
+                    "TextButton",
+                    "Text"
+                  ],
+                  "sourceFile": "lib/simple/add_sheet.dart",
+                  "tag": "Text",
+                  "kind": "text",
+                  "text": "Cancel",
+                  "rect": {
+                    "x": 24,
+                    "y": 496,
+                    "w": 54,
+                    "h": 23
+                  },
+                  "styles": {
+                    "fontSize": "16px",
+                    "fontWeight": "500",
+                    "fontFamily": "Inter"
+                  }
+                }
+              ]
+            },
+            {
+              "id": "n68",
+              "name": "New To Do",
+              "component": "Text",
+              "componentPath": [
+                "BottomSheet",
+                "ItemSheet",
+                "Text"
+              ],
+              "sourceFile": "lib/simple/add_sheet.dart",
+              "tag": "Text",
+              "kind": "text",
+              "text": "New To Do",
+              "rect": {
+                "x": 90,
+                "y": 495,
+                "w": 216,
+                "h": 24
+              },
+              "styles": {
+                "fontSize": "17px",
+                "fontWeight": "600",
+                "color": "#1d1d1f",
+                "fontFamily": "Inter"
+              }
+            },
+            {
+              "id": "n69",
+              "name": "LineIcon",
+              "component": "LineIcon",
+              "componentPath": [
+                "BottomSheet",
+                "ItemSheet",
+                "LineIcon"
+              ],
+              "sourceFile": "lib/simple/widgets.dart",
+              "tag": "LineIcon",
+              "kind": "component",
+              "rect": {
+                "x": 35,
+                "y": 557,
+                "w": 14,
+                "h": 14
+              },
+              "styles": {}
+            },
+            {
+              "id": "n74",
+              "name": "TextField",
+              "component": "TextField",
+              "componentPath": [
+                "BottomSheet",
+                "ItemSheet",
+                "TextField"
+              ],
+              "sourceFile": "lib/simple/add_sheet.dart",
+              "tag": "TextField",
+              "kind": "input",
+              "rect": {
+                "x": 70,
+                "y": 539,
+                "w": 296,
+                "h": 50
+              },
+              "styles": {},
+              "children": [
+                {
+                  "id": "n70",
+                  "name": "What do you need to do?",
+                  "component": "Text",
+                  "componentPath": [
+                    "BottomSheet",
+                    "ItemSheet",
+                    "TextField",
+                    "Text"
+                  ],
+                  "sourceFile": "lib/simple/add_sheet.dart",
+                  "tag": "Text",
+                  "kind": "text",
+                  "text": "What do you need to do?",
+                  "rect": {
+                    "x": 70,
+                    "y": 553,
+                    "w": 248,
+                    "h": 24
+                  },
+                  "styles": {
+                    "fontSize": "16px",
+                    "fontWeight": "400",
+                    "color": "#6e6e73",
+                    "fontFamily": "Inter"
+                  }
+                },
+                {
+                  "id": "n73",
+                  "name": "IconButtonTheme",
+                  "component": "IconButtonTheme",
+                  "componentPath": [
+                    "BottomSheet",
+                    "ItemSheet",
+                    "TextField",
+                    "IconButtonTheme"
+                  ],
+                  "sourceFile": "lib/simple/add_sheet.dart",
+                  "tag": "IconButtonTheme",
+                  "kind": "button",
+                  "rect": {
+                    "x": 322,
+                    "y": 542,
+                    "w": 44,
+                    "h": 44
+                  },
+                  "styles": {},
+                  "children": [
+                    {
+                      "id": "n72",
+                      "name": "MicButton",
+                      "component": "MicButton",
+                      "componentPath": [
+                        "ItemSheet",
+                        "TextField",
+                        "IconButtonTheme",
+                        "MicButton"
+                      ],
+                      "sourceFile": "lib/simple/voice_input.dart",
+                      "tag": "MicButton",
+                      "kind": "button",
+                      "rect": {
+                        "x": 322,
+                        "y": 542,
+                        "w": 44,
+                        "h": 44
+                      },
+                      "styles": {},
+                      "children": [
+                        {
+                          "id": "n71",
+                          "name": "LineIcon",
+                          "component": "LineIcon",
+                          "componentPath": [
+                            "TextField",
+                            "IconButtonTheme",
+                            "MicButton",
+                            "LineIcon"
+                          ],
+                          "sourceFile": "lib/simple/widgets.dart",
+                          "tag": "LineIcon",
+                          "kind": "component",
+                          "rect": {
+                            "x": 334,
+                            "y": 554,
+                            "w": 20,
+                            "h": 20
+                          },
+                          "styles": {}
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "n79",
+              "name": "TextField",
+              "component": "TextField",
+              "componentPath": [
+                "BottomSheet",
+                "ItemSheet",
+                "TextField"
+              ],
+              "sourceFile": "lib/simple/add_sheet.dart",
+              "tag": "TextField",
+              "kind": "input",
+              "rect": {
+                "x": 24,
+                "y": 589,
+                "w": 342,
+                "h": 47
+              },
+              "styles": {},
+              "children": [
+                {
+                  "id": "n75",
+                  "name": "Add a note",
+                  "component": "Text",
+                  "componentPath": [
+                    "BottomSheet",
+                    "ItemSheet",
+                    "TextField",
+                    "Text"
+                  ],
+                  "sourceFile": "lib/simple/add_sheet.dart",
+                  "tag": "Text",
+                  "kind": "text",
+                  "text": "Add a note",
+                  "rect": {
+                    "x": 24,
+                    "y": 601,
+                    "w": 294,
+                    "h": 23
+                  },
+                  "styles": {
+                    "fontSize": "15px",
+                    "fontWeight": "400",
+                    "color": "#6e6e73",
+                    "fontFamily": "Inter"
+                  }
+                },
+                {
+                  "id": "n78",
+                  "name": "IconButtonTheme",
+                  "component": "IconButtonTheme",
+                  "componentPath": [
+                    "BottomSheet",
+                    "ItemSheet",
+                    "TextField",
+                    "IconButtonTheme"
+                  ],
+                  "sourceFile": "lib/simple/add_sheet.dart",
+                  "tag": "IconButtonTheme",
+                  "kind": "button",
+                  "rect": {
+                    "x": 322,
+                    "y": 591,
+                    "w": 44,
+                    "h": 44
+                  },
+                  "styles": {},
+                  "children": [
+                    {
+                      "id": "n77",
+                      "name": "MicButton",
+                      "component": "MicButton",
+                      "componentPath": [
+                        "ItemSheet",
+                        "TextField",
+                        "IconButtonTheme",
+                        "MicButton"
+                      ],
+                      "sourceFile": "lib/simple/voice_input.dart",
+                      "tag": "MicButton",
+                      "kind": "button",
+                      "rect": {
+                        "x": 322,
+                        "y": 591,
+                        "w": 44,
+                        "h": 44
+                      },
+                      "styles": {},
+                      "children": [
+                        {
+                          "id": "n76",
+                          "name": "LineIcon",
+                          "component": "LineIcon",
+                          "componentPath": [
+                            "TextField",
+                            "IconButtonTheme",
+                            "MicButton",
+                            "LineIcon"
+                          ],
+                          "sourceFile": "lib/simple/widgets.dart",
+                          "tag": "LineIcon",
+                          "kind": "component",
+                          "rect": {
+                            "x": 334,
+                            "y": 602,
+                            "w": 20,
+                            "h": 20
+                          },
+                          "styles": {}
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "n80",
+              "name": "LineIcon",
+              "component": "LineIcon",
+              "componentPath": [
+                "BottomSheet",
+                "ItemSheet",
+                "LineIcon"
+              ],
+              "sourceFile": "lib/simple/widgets.dart",
+              "tag": "LineIcon",
+              "kind": "component",
+              "rect": {
+                "x": 24,
+                "y": 651,
+                "w": 20,
+                "h": 20
+              },
+              "styles": {}
+            },
+            {
+              "id": "n81",
+              "name": "Make it a habit",
+              "component": "Text",
+              "componentPath": [
+                "BottomSheet",
+                "ItemSheet",
+                "Text"
+              ],
+              "sourceFile": "lib/simple/add_sheet.dart",
+              "tag": "Text",
+              "kind": "text",
+              "text": "Make it a habit",
+              "rect": {
+                "x": 56,
+                "y": 649,
+                "w": 114,
+                "h": 23
+              },
+              "styles": {
+                "fontSize": "16px",
+                "color": "#1d1d1f",
+                "fontFamily": "Inter"
+              }
+            },
+            {
+              "id": "n82",
+              "name": "Off",
+              "component": "Text",
+              "componentPath": [
+                "BottomSheet",
+                "ItemSheet",
+                "Text"
+              ],
+              "sourceFile": "lib/simple/add_sheet.dart",
+              "tag": "Text",
+              "kind": "text",
+              "text": "Off",
+              "rect": {
+                "x": 182,
+                "y": 650,
+                "w": 164,
+                "h": 21
+              },
+              "styles": {
+                "fontSize": "15px",
+                "fontWeight": "400",
+                "color": "#6e6e73",
+                "fontFamily": "Inter"
+              }
+            },
+            {
+              "id": "n83",
+              "name": "LineIcon",
+              "component": "LineIcon",
+              "componentPath": [
+                "BottomSheet",
+                "ItemSheet",
+                "LineIcon"
+              ],
+              "sourceFile": "lib/simple/widgets.dart",
+              "tag": "LineIcon",
+              "kind": "component",
+              "rect": {
+                "x": 350,
+                "y": 653,
+                "w": 16,
+                "h": 16
+              },
+              "styles": {}
+            },
+            {
+              "id": "n84",
+              "name": "LineIcon",
+              "component": "LineIcon",
+              "componentPath": [
+                "BottomSheet",
+                "ItemSheet",
+                "LineIcon"
+              ],
+              "sourceFile": "lib/simple/widgets.dart",
+              "tag": "LineIcon",
+              "kind": "component",
+              "rect": {
+                "x": 24,
+                "y": 699,
+                "w": 20,
+                "h": 20
+              },
+              "styles": {}
+            },
+            {
+              "id": "n85",
+              "name": "Reminder",
+              "component": "Text",
+              "componentPath": [
+                "BottomSheet",
+                "ItemSheet",
+                "Text"
+              ],
+              "sourceFile": "lib/simple/add_sheet.dart",
+              "tag": "Text",
+              "kind": "text",
+              "text": "Reminder",
+              "rect": {
+                "x": 56,
+                "y": 697,
+                "w": 74,
+                "h": 23
+              },
+              "styles": {
+                "fontSize": "16px",
+                "color": "#1d1d1f",
+                "fontFamily": "Inter"
+              }
+            },
+            {
+              "id": "n86",
+              "name": "Off",
+              "component": "Text",
+              "componentPath": [
+                "BottomSheet",
+                "ItemSheet",
+                "Text"
+              ],
+              "sourceFile": "lib/simple/add_sheet.dart",
+              "tag": "Text",
+              "kind": "text",
+              "text": "Off",
+              "rect": {
+                "x": 142,
+                "y": 698,
+                "w": 204,
+                "h": 21
+              },
+              "styles": {
+                "fontSize": "15px",
+                "fontWeight": "400",
+                "color": "#6e6e73",
+                "fontFamily": "Inter"
+              }
+            },
+            {
+              "id": "n87",
+              "name": "LineIcon",
+              "component": "LineIcon",
+              "componentPath": [
+                "BottomSheet",
+                "ItemSheet",
+                "LineIcon"
+              ],
+              "sourceFile": "lib/simple/widgets.dart",
+              "tag": "LineIcon",
+              "kind": "component",
+              "rect": {
+                "x": 350,
+                "y": 701,
+                "w": 16,
+                "h": 16
+              },
+              "styles": {}
+            },
+            {
+              "id": "n89",
+              "name": "BigButton",
+              "component": "BigButton",
+              "componentPath": [
+                "BottomSheet",
+                "ItemSheet",
+                "BigButton"
+              ],
+              "sourceFile": "lib/simple/widgets.dart",
+              "tag": "BigButton",
+              "kind": "button",
+              "rect": {
+                "x": 24,
+                "y": 752,
+                "w": 342,
+                "h": 56
+              },
+              "styles": {},
+              "children": [
+                {
+                  "id": "n88",
+                  "name": "Add To Do",
+                  "component": "Text",
+                  "componentPath": [
+                    "BottomSheet",
+                    "ItemSheet",
+                    "BigButton",
+                    "Text"
+                  ],
+                  "sourceFile": "lib/simple/widgets.dart",
+                  "tag": "Text",
+                  "kind": "text",
+                  "text": "Add To Do",
+                  "rect": {
+                    "x": 151,
+                    "y": 768,
+                    "w": 87,
+                    "h": 24
+                  },
+                  "styles": {
+                    "fontSize": "17px",
+                    "fontWeight": "600",
+                    "color": "#ffffff",
+                    "fontFamily": "Inter"
+                  }
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "n93",
+      "name": "AnimatedModalBarrier",
+      "component": "AnimatedModalBarrier",
+      "componentPath": [
+        "AnimatedModalBarrier"
+      ],
+      "tag": "AnimatedModalBarrier",
+      "kind": "component",
+      "rect": {
+        "x": 0,
+        "y": 0,
+        "w": 390,
+        "h": 844
+      },
+      "styles": {},
+      "children": [
+        {
+          "id": "n92",
+          "name": "ModalBarrier",
+          "component": "ModalBarrier",
+          "componentPath": [
+            "AnimatedModalBarrier",
+            "ModalBarrier"
+          ],
+          "tag": "ModalBarrier",
+          "kind": "component",
+          "rect": {
+            "x": 0,
+            "y": 0,
+            "w": 390,
+            "h": 844
+          },
+          "styles": {}
+        }
+      ]
+    },
+    {
+      "id": "n126",
+      "name": "BottomSheet",
+      "component": "BottomSheet",
+      "componentPath": [
+        "BottomSheet"
+      ],
+      "tag": "BottomSheet",
+      "kind": "component",
+      "rect": {
+        "x": 0,
+        "y": 420,
+        "w": 390,
+        "h": 424
+      },
+      "styles": {},
+      "children": [
+        {
+          "id": "n94",
+          "name": "SheetHandle",
+          "component": "SheetHandle",
+          "componentPath": [
+            "BottomSheet",
+            "SheetHandle"
+          ],
+          "tag": "SheetHandle",
+          "kind": "component",
+          "rect": {
+            "x": 20,
+            "y": 426,
+            "w": 350,
+            "h": 25
+          },
+          "styles": {}
+        },
+        {
+          "id": "n96",
+          "name": "TextButton",
+          "component": "TextButton",
+          "componentPath": [
+            "BottomSheet",
+            "TextButton"
+          ],
+          "tag": "TextButton",
+          "kind": "button",
+          "rect": {
+            "x": 20,
+            "y": 455,
+            "w": 66,
+            "h": 48
+          },
+          "styles": {},
+          "children": [
+            {
+              "id": "n95",
+              "name": "Cancel",
+              "component": "Text",
+              "componentPath": [
+                "BottomSheet",
+                "TextButton",
+                "Text"
+              ],
+              "tag": "Text",
+              "kind": "text",
+              "text": "Cancel",
+              "rect": {
+                "x": 26,
+                "y": 468,
+                "w": 54,
+                "h": 23
+              },
+              "styles": {
+                "fontSize": "16px",
+                "fontFamily": "Inter"
+              }
+            }
+          ]
+        },
+        {
+          "id": "n97",
+          "name": "Reminder",
+          "component": "Text",
+          "componentPath": [
+            "BottomSheet",
+            "Text"
+          ],
+          "tag": "Text",
+          "kind": "text",
+          "text": "Reminder",
+          "rect": {
+            "x": 86,
+            "y": 467,
+            "w": 220,
+            "h": 24
+          },
+          "styles": {
+            "fontSize": "17px",
+            "fontWeight": "600",
+            "color": "#1d1d1f",
+            "fontFamily": "Inter"
+          }
+        },
+        {
+          "id": "n99",
+          "name": "TextButton",
+          "component": "TextButton",
+          "componentPath": [
+            "BottomSheet",
+            "TextButton"
+          ],
+          "tag": "TextButton",
+          "kind": "button",
+          "rect": {
+            "x": 306,
+            "y": 455,
+            "w": 64,
+            "h": 48
+          },
+          "styles": {},
+          "children": [
+            {
+              "id": "n98",
+              "name": "Done",
+              "component": "Text",
+              "componentPath": [
+                "BottomSheet",
+                "TextButton",
+                "Text"
+              ],
+              "tag": "Text",
+              "kind": "text",
+              "text": "Done",
+              "rect": {
+                "x": 318,
+                "y": 468,
+                "w": 41,
+                "h": 23
+              },
+              "styles": {
+                "fontSize": "16px",
+                "fontWeight": "600",
+                "fontFamily": "Inter"
+              }
+            }
+          ]
+        },
+        {
+          "id": "n101",
+          "name": "PickChip",
+          "component": "PickChip",
+          "componentPath": [
+            "BottomSheet",
+            "PickChip"
+          ],
+          "sourceFile": "lib/simple/widgets.dart",
+          "tag": "PickChip",
+          "kind": "component",
+          "rect": {
+            "x": 20,
+            "y": 513,
+            "w": 66,
+            "h": 32
+          },
+          "styles": {},
+          "children": [
+            {
+              "id": "n100",
+              "name": "Today",
+              "component": "Text",
+              "componentPath": [
+                "BottomSheet",
+                "PickChip",
+                "Text"
+              ],
+              "sourceFile": "lib/simple/widgets.dart",
+              "tag": "Text",
+              "kind": "text",
+              "text": "Today",
+              "rect": {
+                "x": 32,
+                "y": 519,
+                "w": 42,
+                "h": 20
+              },
+              "styles": {
+                "fontSize": "14px",
+                "fontWeight": "500",
+                "color": "#1d1d1f",
+                "fontFamily": "Inter"
+              }
+            }
+          ]
+        },
+        {
+          "id": "n103",
+          "name": "PickChip",
+          "component": "PickChip",
+          "componentPath": [
+            "BottomSheet",
+            "PickChip"
+          ],
+          "sourceFile": "lib/simple/widgets.dart",
+          "tag": "PickChip",
+          "kind": "component",
+          "rect": {
+            "x": 94,
+            "y": 513,
+            "w": 95,
+            "h": 32
+          },
+          "styles": {},
+          "children": [
+            {
+              "id": "n102",
+              "name": "Tomorrow",
+              "component": "Text",
+              "componentPath": [
+                "BottomSheet",
+                "PickChip",
+                "Text"
+              ],
+              "sourceFile": "lib/simple/widgets.dart",
+              "tag": "Text",
+              "kind": "text",
+              "text": "Tomorrow",
+              "rect": {
+                "x": 106,
+                "y": 519,
+                "w": 71,
+                "h": 20
+              },
+              "styles": {
+                "fontSize": "14px",
+                "fontWeight": "600",
+                "color": "#1e47a8",
+                "fontFamily": "Inter"
+              }
+            }
+          ]
+        },
+        {
+          "id": "n105",
+          "name": "PickChip",
+          "component": "PickChip",
+          "componentPath": [
+            "BottomSheet",
+            "PickChip"
+          ],
+          "sourceFile": "lib/simple/widgets.dart",
+          "tag": "PickChip",
+          "kind": "component",
+          "rect": {
+            "x": 197,
+            "y": 513,
+            "w": 93,
+            "h": 32
+          },
+          "styles": {},
+          "children": [
+            {
+              "id": "n104",
+              "name": "Every day",
+              "component": "Text",
+              "componentPath": [
+                "BottomSheet",
+                "PickChip",
+                "Text"
+              ],
+              "sourceFile": "lib/simple/widgets.dart",
+              "tag": "Text",
+              "kind": "text",
+              "text": "Every day",
+              "rect": {
+                "x": 209,
+                "y": 519,
+                "w": 69,
+                "h": 20
+              },
+              "styles": {
+                "fontSize": "14px",
+                "fontWeight": "500",
+                "color": "#1d1d1f",
+                "fontFamily": "Inter"
+              }
+            }
+          ]
+        },
+        {
+          "id": "n106",
+          "name": "Today",
+          "component": "Text",
+          "componentPath": [
+            "BottomSheet",
+            "Text"
+          ],
+          "tag": "Text",
+          "kind": "text",
+          "text": "Today",
+          "rect": {
+            "x": 146,
+            "y": 624,
+            "w": 91,
+            "h": 17
+          },
+          "styles": {
+            "fontSize": "19px",
+            "color": "#1d1d1f",
+            "fontFamily": "Inter"
+          }
+        },
+        {
+          "id": "n107",
+          "name": "Sun, Dec 27",
+          "component": "Text",
+          "componentPath": [
+            "BottomSheet",
+            "Text"
+          ],
+          "tag": "Text",
+          "kind": "text",
+          "text": "Sun, Dec 27",
+          "rect": {
+            "x": 35,
+            "y": 656,
+            "w": 202,
+            "h": 19
+          },
+          "styles": {
+            "fontSize": "19px",
+            "color": "#1d1d1f",
+            "fontFamily": "Inter"
+          }
+        },
+        {
+          "id": "n108",
+          "name": "Mon, Dec 28",
+          "component": "Text",
+          "componentPath": [
+            "BottomSheet",
+            "Text"
+          ],
+          "tag": "Text",
+          "kind": "text",
+          "text": "Mon, Dec 28",
+          "rect": {
+            "x": 36,
+            "y": 688,
+            "w": 201,
+            "h": 17
+          },
+          "styles": {
+            "fontSize": "19px",
+            "color": "#1d1d1f",
+            "fontFamily": "Inter"
+          }
+        },
+        {
+          "id": "n109",
+          "name": "Tue, Dec 29",
+          "component": "Text",
+          "componentPath": [
+            "BottomSheet",
+            "Text"
+          ],
+          "tag": "Text",
+          "kind": "text",
+          "text": "Tue, Dec 29",
+          "rect": {
+            "x": 43,
+            "y": 718,
+            "w": 195,
+            "h": 13
+          },
+          "styles": {
+            "fontSize": "19px",
+            "color": "#1d1d1f",
+            "fontFamily": "Inter"
+          }
+        },
+        {
+          "id": "n110",
+          "name": "Wed, Dec 30",
+          "component": "Text",
+          "componentPath": [
+            "BottomSheet",
+            "Text"
+          ],
+          "tag": "Text",
+          "kind": "text",
+          "text": "Wed, Dec 30",
+          "rect": {
+            "x": 53,
+            "y": 739,
+            "w": 184,
+            "h": 8
+          },
+          "styles": {
+            "fontSize": "19px",
+            "color": "#1d1d1f",
+            "fontFamily": "Inter"
+          }
+        },
+        {
+          "id": "n111",
+          "name": "06",
+          "component": "Text",
+          "componentPath": [
+            "BottomSheet",
+            "Text"
+          ],
+          "tag": "Text",
+          "kind": "text",
+          "text": "06",
+          "rect": {
+            "x": 264,
+            "y": 583,
+            "w": 34,
+            "h": 8
+          },
+          "styles": {
+            "fontSize": "19px",
+            "color": "#1d1d1f",
+            "fontFamily": "Inter"
+          }
+        },
+        {
+          "id": "n112",
+          "name": "07",
+          "component": "Text",
+          "componentPath": [
+            "BottomSheet",
+            "Text"
+          ],
+          "tag": "Text",
+          "kind": "text",
+          "text": "07",
+          "rect": {
+            "x": 263,
+            "y": 599,
+            "w": 35,
+            "h": 13
+          },
+          "styles": {
+            "fontSize": "19px",
+            "color": "#1d1d1f",
+            "fontFamily": "Inter"
+          }
+        },
+        {
+          "id": "n113",
+          "name": "08",
+          "component": "Text",
+          "componentPath": [
+            "BottomSheet",
+            "Text"
+          ],
+          "tag": "Text",
+          "kind": "text",
+          "text": "08",
+          "rect": {
+            "x": 263,
+            "y": 624,
+            "w": 37,
+            "h": 17
+          },
+          "styles": {
+            "fontSize": "19px",
+            "color": "#1d1d1f",
+            "fontFamily": "Inter"
+          }
+        },
+        {
+          "id": "n114",
+          "name": "09",
+          "component": "Text",
+          "componentPath": [
+            "BottomSheet",
+            "Text"
+          ],
+          "tag": "Text",
+          "kind": "text",
+          "text": "09",
+          "rect": {
+            "x": 263,
+            "y": 656,
+            "w": 37,
+            "h": 19
+          },
+          "styles": {
+            "fontSize": "19px",
+            "color": "#1d1d1f",
+            "fontFamily": "Inter"
+          }
+        },
+        {
+          "id": "n115",
+          "name": "10",
+          "component": "Text",
+          "componentPath": [
+            "BottomSheet",
+            "Text"
+          ],
+          "tag": "Text",
+          "kind": "text",
+          "text": "10",
+          "rect": {
+            "x": 263,
+            "y": 688,
+            "w": 37,
+            "h": 17
+          },
+          "styles": {
+            "fontSize": "19px",
+            "color": "#1d1d1f",
+            "fontFamily": "Inter"
+          }
+        },
+        {
+          "id": "n116",
+          "name": "11",
+          "component": "Text",
+          "componentPath": [
+            "BottomSheet",
+            "Text"
+          ],
+          "tag": "Text",
+          "kind": "text",
+          "text": "11",
+          "rect": {
+            "x": 263,
+            "y": 718,
+            "w": 35,
+            "h": 13
+          },
+          "styles": {
+            "fontSize": "19px",
+            "color": "#1d1d1f",
+            "fontFamily": "Inter"
+          }
+        },
+        {
+          "id": "n117",
+          "name": "12",
+          "component": "Text",
+          "componentPath": [
+            "BottomSheet",
+            "Text"
+          ],
+          "tag": "Text",
+          "kind": "text",
+          "text": "12",
+          "rect": {
+            "x": 264,
+            "y": 739,
+            "w": 34,
+            "h": 8
+          },
+          "styles": {
+            "fontSize": "19px",
+            "color": "#1d1d1f",
+            "fontFamily": "Inter"
+          }
+        },
+        {
+          "id": "n118",
+          "name": "57",
+          "component": "Text",
+          "componentPath": [
+            "BottomSheet",
+            "Text"
+          ],
+          "tag": "Text",
+          "kind": "text",
+          "text": "57",
+          "rect": {
+            "x": 322,
+            "y": 583,
+            "w": 34,
+            "h": 8
+          },
+          "styles": {
+            "fontSize": "19px",
+            "color": "#1d1d1f",
+            "fontFamily": "Inter"
+          }
+        },
+        {
+          "id": "n119",
+          "name": "58",
+          "component": "Text",
+          "componentPath": [
+            "BottomSheet",
+            "Text"
+          ],
+          "tag": "Text",
+          "kind": "text",
+          "text": "58",
+          "rect": {
+            "x": 323,
+            "y": 599,
+            "w": 36,
+            "h": 13
+          },
+          "styles": {
+            "fontSize": "19px",
+            "color": "#1d1d1f",
+            "fontFamily": "Inter"
+          }
+        },
+        {
+          "id": "n120",
+          "name": "59",
+          "component": "Text",
+          "componentPath": [
+            "BottomSheet",
+            "Text"
+          ],
+          "tag": "Text",
+          "kind": "text",
+          "text": "59",
+          "rect": {
+            "x": 323,
+            "y": 624,
+            "w": 37,
+            "h": 17
+          },
+          "styles": {
+            "fontSize": "19px",
+            "color": "#1d1d1f",
+            "fontFamily": "Inter"
+          }
+        },
+        {
+          "id": "n121",
+          "name": "00",
+          "component": "Text",
+          "componentPath": [
+            "BottomSheet",
+            "Text"
+          ],
+          "tag": "Text",
+          "kind": "text",
+          "text": "00",
+          "rect": {
+            "x": 324,
+            "y": 656,
+            "w": 37,
+            "h": 19
+          },
+          "styles": {
+            "fontSize": "19px",
+            "color": "#1d1d1f",
+            "fontFamily": "Inter"
+          }
+        },
+        {
+          "id": "n122",
+          "name": "01",
+          "component": "Text",
+          "componentPath": [
+            "BottomSheet",
+            "Text"
+          ],
+          "tag": "Text",
+          "kind": "text",
+          "text": "01",
+          "rect": {
+            "x": 323,
+            "y": 688,
+            "w": 37,
+            "h": 17
+          },
+          "styles": {
+            "fontSize": "19px",
+            "color": "#1d1d1f",
+            "fontFamily": "Inter"
+          }
+        },
+        {
+          "id": "n123",
+          "name": "02",
+          "component": "Text",
+          "componentPath": [
+            "BottomSheet",
+            "Text"
+          ],
+          "tag": "Text",
+          "kind": "text",
+          "text": "02",
+          "rect": {
+            "x": 323,
+            "y": 718,
+            "w": 36,
+            "h": 13
+          },
+          "styles": {
+            "fontSize": "19px",
+            "color": "#1d1d1f",
+            "fontFamily": "Inter"
+          }
+        },
+        {
+          "id": "n124",
+          "name": "03",
+          "component": "Text",
+          "componentPath": [
+            "BottomSheet",
+            "Text"
+          ],
+          "tag": "Text",
+          "kind": "text",
+          "text": "03",
+          "rect": {
+            "x": 322,
+            "y": 739,
+            "w": 34,
+            "h": 8
+          },
+          "styles": {
+            "fontSize": "19px",
+            "color": "#1d1d1f",
+            "fontFamily": "Inter"
+          }
+        },
+        {
+          "id": "n125",
+          "name": "Rings once on Tomorrow at 09:00",
+          "component": "Text",
+          "componentPath": [
+            "BottomSheet",
+            "Text"
+          ],
+          "tag": "Text",
+          "kind": "text",
+          "text": "Rings once on Tomorrow at 09:00",
+          "rect": {
+            "x": 20,
+            "y": 785,
+            "w": 350,
+            "h": 19
+          },
+          "styles": {
+            "fontSize": "13px",
+            "color": "#6e6e73",
+            "fontFamily": "Inter"
+          }
+        }
+      ]
+    }
+  ]
+}

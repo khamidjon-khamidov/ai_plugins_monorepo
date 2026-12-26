@@ -1,0 +1,3518 @@
+{
+  "version": 1,
+  "screenId": "a-kuzatuv",
+  "width": 390,
+  "height": 1103,
+  "capturedAt": "2026-12-24 20:13",
+  "nodeCount": 123,
+  "nodes": [
+    {
+      "id": "n123",
+      "name": "RenderErrorBoundary",
+      "component": "RenderErrorBoundary",
+      "componentPath": [
+        "DataRoutes",
+        "RenderErrorBoundary"
+      ],
+      "sourceFile": "src/app/App.tsx:8",
+      "tag": "div",
+      "kind": "component",
+      "classes": "min-h-screen",
+      "rect": {
+        "x": 0,
+        "y": 0,
+        "w": 390,
+        "h": 1103
+      },
+      "styles": {},
+      "children": [
+        {
+          "id": "n107",
+          "name": "OrdersView",
+          "component": "OrdersView",
+          "componentPath": [
+            "DataRoutes",
+            "RenderErrorBoundary",
+            "MarketDetail",
+            "OrdersView"
+          ],
+          "sourceFile": "src/pages/market/market-detail/ui/MarketDetail.tsx:541",
+          "tag": "div",
+          "kind": "component",
+          "rect": {
+            "x": 0,
+            "y": 0,
+            "w": 390,
+            "h": 1103
+          },
+          "styles": {
+            "padding": "16px 0px 0px 0px"
+          },
+          "children": [
+            {
+              "id": "n7",
+              "name": "Header",
+              "component": "OrdersView",
+              "componentPath": [
+                "DataRoutes",
+                "RenderErrorBoundary",
+                "MarketDetail",
+                "OrdersView"
+              ],
+              "sourceFile": "src/pages/market/market-detail/ui/MarketDetail.tsx:541",
+              "tag": "header",
+              "kind": "section",
+              "classes": "flex items-center justify-between gap-2",
+              "rect": {
+                "x": 16,
+                "y": 16,
+                "w": 358,
+                "h": 49
+              },
+              "styles": {
+                "gap": "8px"
+              },
+              "children": [
+                {
+                  "id": "n1",
+                  "name": "Buyurtmalar",
+                  "component": "OrdersView",
+                  "componentPath": [
+                    "DataRoutes",
+                    "RenderErrorBoundary",
+                    "MarketDetail",
+                    "OrdersView"
+                  ],
+                  "sourceFile": "src/pages/market/market-detail/ui/MarketDetail.tsx:541",
+                  "tag": "h1",
+                  "kind": "text",
+                  "text": "Buyurtmalar",
+                  "classes": "text-[22px] font-bold tracking-[-0.025em] text-text",
+                  "rect": {
+                    "x": 16,
+                    "y": 16,
+                    "w": 191,
+                    "h": 33
+                  },
+                  "styles": {
+                    "fontFamily": "Inter",
+                    "fontSize": "22px",
+                    "fontWeight": "700",
+                    "lineHeight": "33px",
+                    "color": "#132f61"
+                  }
+                },
+                {
+                  "id": "n2",
+                  "name": "1 ta chek · 1 ta jo'natma kutmoqda",
+                  "component": "OrdersView",
+                  "componentPath": [
+                    "DataRoutes",
+                    "RenderErrorBoundary",
+                    "MarketDetail",
+                    "OrdersView"
+                  ],
+                  "sourceFile": "src/pages/market/market-detail/ui/MarketDetail.tsx:541",
+                  "tag": "p",
+                  "kind": "text",
+                  "text": "1 ta chek · 1 ta jo'natma kutmoqda",
+                  "classes": "text-xs text-text-tertiary",
+                  "rect": {
+                    "x": 16,
+                    "y": 49,
+                    "w": 191,
+                    "h": 16
+                  },
+                  "styles": {
+                    "fontFamily": "Inter",
+                    "fontSize": "12px",
+                    "fontWeight": "400",
+                    "lineHeight": "16px",
+                    "color": "#64748b"
+                  }
+                },
+                {
+                  "id": "n4",
+                  "name": "Button · Xabarlar",
+                  "component": "OrdersView",
+                  "componentPath": [
+                    "DataRoutes",
+                    "RenderErrorBoundary",
+                    "MarketDetail",
+                    "OrdersView"
+                  ],
+                  "sourceFile": "src/pages/market/market-detail/ui/MarketDetail.tsx:541",
+                  "tag": "button",
+                  "kind": "button",
+                  "text": "Xabarlar",
+                  "classes": "rd-press inline-flex h-9 items-center gap-1.5 rounded-full border border-border",
+                  "rect": {
+                    "x": 237,
+                    "y": 23,
+                    "w": 95,
+                    "h": 36
+                  },
+                  "styles": {
+                    "fontFamily": "Inter",
+                    "fontSize": "12px",
+                    "fontWeight": "600",
+                    "lineHeight": "16px",
+                    "color": "#132f61",
+                    "background": "#ffffff",
+                    "borderRadius": "33554400px",
+                    "padding": "0px 12px",
+                    "gap": "6px",
+                    "border": "1px solid #132f6117"
+                  },
+                  "children": [
+                    {
+                      "id": "n3",
+                      "name": "MessageSquare",
+                      "component": "MessageSquare",
+                      "componentPath": [
+                        "RenderErrorBoundary",
+                        "MarketDetail",
+                        "OrdersView",
+                        "MessageSquare"
+                      ],
+                      "sourceFile": "src/widgets/orders-view/ui/OrdersView.tsx:124",
+                      "tag": "svg",
+                      "kind": "component",
+                      "rect": {
+                        "x": 250,
+                        "y": 34,
+                        "w": 14,
+                        "h": 14
+                      },
+                      "styles": {}
+                    }
+                  ]
+                },
+                {
+                  "id": "n6",
+                  "name": "button",
+                  "component": "OrdersView",
+                  "componentPath": [
+                    "DataRoutes",
+                    "RenderErrorBoundary",
+                    "MarketDetail",
+                    "OrdersView"
+                  ],
+                  "sourceFile": "src/pages/market/market-detail/ui/MarketDetail.tsx:541",
+                  "tag": "button",
+                  "kind": "button",
+                  "classes": "rd-press flex h-9 w-9 items-center justify-center rounded-full border",
+                  "rect": {
+                    "x": 338,
+                    "y": 23,
+                    "w": 36,
+                    "h": 36
+                  },
+                  "styles": {
+                    "fontFamily": "Inter",
+                    "fontSize": "16px",
+                    "fontWeight": "400",
+                    "lineHeight": "24px",
+                    "color": "#132f61",
+                    "background": "#ffffff",
+                    "borderRadius": "33554400px",
+                    "border": "1px solid #132f6117"
+                  },
+                  "children": [
+                    {
+                      "id": "n5",
+                      "name": "RefreshCw",
+                      "component": "RefreshCw",
+                      "componentPath": [
+                        "RenderErrorBoundary",
+                        "MarketDetail",
+                        "OrdersView",
+                        "RefreshCw"
+                      ],
+                      "sourceFile": "src/widgets/orders-view/ui/OrdersView.tsx:134",
+                      "tag": "svg",
+                      "kind": "component",
+                      "rect": {
+                        "x": 349,
+                        "y": 34,
+                        "w": 14,
+                        "h": 14
+                      },
+                      "styles": {}
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "n16",
+              "name": "PillTabs",
+              "component": "PillTabs",
+              "componentPath": [
+                "RenderErrorBoundary",
+                "MarketDetail",
+                "OrdersView",
+                "PillTabs"
+              ],
+              "sourceFile": "src/widgets/orders-view/ui/OrdersView.tsx:142",
+              "tag": "div",
+              "kind": "component",
+              "classes": "-mx-4 flex gap-2 overflow-x-auto px-4 pb-1 pt-0.5 [scrollbar-width:none]",
+              "rect": {
+                "x": 0,
+                "y": 77,
+                "w": 390,
+                "h": 42
+              },
+              "styles": {
+                "padding": "2px 16px 4px 16px",
+                "gap": "8px"
+              },
+              "children": [
+                {
+                  "id": "n9",
+                  "name": "Button · Tasdiqlash",
+                  "component": "PillTabs",
+                  "componentPath": [
+                    "RenderErrorBoundary",
+                    "MarketDetail",
+                    "OrdersView",
+                    "PillTabs"
+                  ],
+                  "sourceFile": "src/widgets/orders-view/ui/OrdersView.tsx:142",
+                  "tag": "button",
+                  "kind": "button",
+                  "text": "Tasdiqlash",
+                  "classes": "rd-press flex h-9 shrink-0 items-center gap-1.5 rounded-full px-4",
+                  "rect": {
+                    "x": 16,
+                    "y": 79,
+                    "w": 133,
+                    "h": 36
+                  },
+                  "styles": {
+                    "fontFamily": "Inter",
+                    "fontSize": "14px",
+                    "fontWeight": "600",
+                    "lineHeight": "20px",
+                    "color": "#4e5f7e",
+                    "background": "#ffffff",
+                    "borderRadius": "33554400px",
+                    "padding": "0px 16px",
+                    "gap": "6px",
+                    "border": "1px solid #132f6117"
+                  },
+                  "children": [
+                    {
+                      "id": "n8",
+                      "name": "1",
+                      "component": "PillTabs",
+                      "componentPath": [
+                        "RenderErrorBoundary",
+                        "MarketDetail",
+                        "OrdersView",
+                        "PillTabs"
+                      ],
+                      "sourceFile": "src/widgets/orders-view/ui/OrdersView.tsx:142",
+                      "tag": "span",
+                      "kind": "text",
+                      "text": "1",
+                      "classes": "rd-number min-w-5 rounded-full px-1.5 text-center text-xs leading-5 bg-accent",
+                      "rect": {
+                        "x": 112,
+                        "y": 87,
+                        "w": 20,
+                        "h": 20
+                      },
+                      "styles": {
+                        "fontFamily": "Inter",
+                        "fontSize": "12px",
+                        "fontWeight": "600",
+                        "lineHeight": "20px",
+                        "color": "#ffffff",
+                        "background": "#ee5128",
+                        "borderRadius": "33554400px",
+                        "padding": "0px 6px"
+                      }
+                    }
+                  ]
+                },
+                {
+                  "id": "n11",
+                  "name": "Button · Jo'natish",
+                  "component": "PillTabs",
+                  "componentPath": [
+                    "RenderErrorBoundary",
+                    "MarketDetail",
+                    "OrdersView",
+                    "PillTabs"
+                  ],
+                  "sourceFile": "src/widgets/orders-view/ui/OrdersView.tsx:142",
+                  "tag": "button",
+                  "kind": "button",
+                  "text": "Jo'natish",
+                  "classes": "rd-press flex h-9 shrink-0 items-center gap-1.5 rounded-full px-4",
+                  "rect": {
+                    "x": 157,
+                    "y": 79,
+                    "w": 122,
+                    "h": 36
+                  },
+                  "styles": {
+                    "fontFamily": "Inter",
+                    "fontSize": "14px",
+                    "fontWeight": "600",
+                    "lineHeight": "20px",
+                    "color": "#4e5f7e",
+                    "background": "#ffffff",
+                    "borderRadius": "33554400px",
+                    "padding": "0px 16px",
+                    "gap": "6px",
+                    "border": "1px solid #132f6117"
+                  },
+                  "children": [
+                    {
+                      "id": "n10",
+                      "name": "1",
+                      "component": "PillTabs",
+                      "componentPath": [
+                        "RenderErrorBoundary",
+                        "MarketDetail",
+                        "OrdersView",
+                        "PillTabs"
+                      ],
+                      "sourceFile": "src/widgets/orders-view/ui/OrdersView.tsx:142",
+                      "tag": "span",
+                      "kind": "text",
+                      "text": "1",
+                      "classes": "rd-number min-w-5 rounded-full px-1.5 text-center text-xs leading-5 bg-accent",
+                      "rect": {
+                        "x": 242,
+                        "y": 87,
+                        "w": 20,
+                        "h": 20
+                      },
+                      "styles": {
+                        "fontFamily": "Inter",
+                        "fontSize": "12px",
+                        "fontWeight": "600",
+                        "lineHeight": "20px",
+                        "color": "#ffffff",
+                        "background": "#ee5128",
+                        "borderRadius": "33554400px",
+                        "padding": "0px 6px"
+                      }
+                    }
+                  ]
+                },
+                {
+                  "id": "n13",
+                  "name": "Button · Rad etilgan",
+                  "component": "PillTabs",
+                  "componentPath": [
+                    "RenderErrorBoundary",
+                    "MarketDetail",
+                    "OrdersView",
+                    "PillTabs"
+                  ],
+                  "sourceFile": "src/widgets/orders-view/ui/OrdersView.tsx:142",
+                  "tag": "button",
+                  "kind": "button",
+                  "text": "Rad etilgan",
+                  "classes": "rd-press flex h-9 shrink-0 items-center gap-1.5 rounded-full px-4",
+                  "rect": {
+                    "x": 287,
+                    "y": 79,
+                    "w": 135,
+                    "h": 36
+                  },
+                  "styles": {
+                    "fontFamily": "Inter",
+                    "fontSize": "14px",
+                    "fontWeight": "600",
+                    "lineHeight": "20px",
+                    "color": "#4e5f7e",
+                    "background": "#ffffff",
+                    "borderRadius": "33554400px",
+                    "padding": "0px 16px",
+                    "gap": "6px",
+                    "border": "1px solid #132f6117"
+                  },
+                  "children": [
+                    {
+                      "id": "n12",
+                      "name": "1",
+                      "component": "PillTabs",
+                      "componentPath": [
+                        "RenderErrorBoundary",
+                        "MarketDetail",
+                        "OrdersView",
+                        "PillTabs"
+                      ],
+                      "sourceFile": "src/widgets/orders-view/ui/OrdersView.tsx:142",
+                      "tag": "span",
+                      "kind": "text",
+                      "text": "1",
+                      "classes": "rd-number min-w-5 rounded-full px-1.5 text-center text-xs leading-5 bg-white/70",
+                      "rect": {
+                        "x": 386,
+                        "y": 87,
+                        "w": 20,
+                        "h": 20
+                      },
+                      "styles": {
+                        "fontFamily": "Inter",
+                        "fontSize": "12px",
+                        "fontWeight": "600",
+                        "lineHeight": "20px",
+                        "color": "#132f61",
+                        "borderRadius": "33554400px",
+                        "padding": "0px 6px"
+                      }
+                    }
+                  ]
+                },
+                {
+                  "id": "n14",
+                  "name": "Button · Yakunlangan",
+                  "component": "PillTabs",
+                  "componentPath": [
+                    "RenderErrorBoundary",
+                    "MarketDetail",
+                    "OrdersView",
+                    "PillTabs"
+                  ],
+                  "sourceFile": "src/widgets/orders-view/ui/OrdersView.tsx:142",
+                  "tag": "button",
+                  "kind": "button",
+                  "text": "Yakunlangan",
+                  "classes": "rd-press flex h-9 shrink-0 items-center gap-1.5 rounded-full px-4",
+                  "rect": {
+                    "x": 431,
+                    "y": 79,
+                    "w": 122,
+                    "h": 36
+                  },
+                  "styles": {
+                    "fontFamily": "Inter",
+                    "fontSize": "14px",
+                    "fontWeight": "600",
+                    "lineHeight": "20px",
+                    "color": "#4e5f7e",
+                    "background": "#ffffff",
+                    "borderRadius": "33554400px",
+                    "padding": "0px 16px",
+                    "gap": "6px",
+                    "border": "1px solid #132f6117"
+                  }
+                },
+                {
+                  "id": "n15",
+                  "name": "Button · Kuzatuv",
+                  "component": "PillTabs",
+                  "componentPath": [
+                    "RenderErrorBoundary",
+                    "MarketDetail",
+                    "OrdersView",
+                    "PillTabs"
+                  ],
+                  "sourceFile": "src/widgets/orders-view/ui/OrdersView.tsx:142",
+                  "tag": "button",
+                  "kind": "button",
+                  "text": "Kuzatuv",
+                  "classes": "rd-press flex h-9 shrink-0 items-center gap-1.5 rounded-full px-4",
+                  "rect": {
+                    "x": 560,
+                    "y": 79,
+                    "w": 88,
+                    "h": 36
+                  },
+                  "styles": {
+                    "fontFamily": "Inter",
+                    "fontSize": "14px",
+                    "fontWeight": "600",
+                    "lineHeight": "20px",
+                    "color": "#ffffff",
+                    "background": "#132f61",
+                    "borderRadius": "33554400px",
+                    "padding": "0px 16px",
+                    "gap": "6px"
+                  }
+                }
+              ]
+            },
+            {
+              "id": "n106",
+              "name": "AdminOrderStats",
+              "component": "AdminOrderStats",
+              "componentPath": [
+                "RenderErrorBoundary",
+                "MarketDetail",
+                "OrdersView",
+                "AdminOrderStats"
+              ],
+              "sourceFile": "src/widgets/orders-view/ui/OrdersView.tsx:151",
+              "tag": "div",
+              "kind": "component",
+              "rect": {
+                "x": 0,
+                "y": 127,
+                "w": 390,
+                "h": 872
+              },
+              "styles": {},
+              "children": [
+                {
+                  "id": "n17",
+                  "name": "Kuzatuv",
+                  "component": "AdminOrderStats",
+                  "componentPath": [
+                    "RenderErrorBoundary",
+                    "MarketDetail",
+                    "OrdersView",
+                    "AdminOrderStats"
+                  ],
+                  "sourceFile": "src/widgets/orders-view/ui/OrdersView.tsx:151",
+                  "tag": "h1",
+                  "kind": "text",
+                  "text": "Kuzatuv",
+                  "classes": "rd-rise pr-12 text-[1.625rem] font-semibold leading-tight tracking-[-0.025em] text-text",
+                  "rect": {
+                    "x": 16,
+                    "y": 143,
+                    "w": 358,
+                    "h": 33
+                  },
+                  "styles": {
+                    "fontFamily": "Inter",
+                    "fontSize": "26px",
+                    "fontWeight": "600",
+                    "lineHeight": "33px",
+                    "color": "#132f61",
+                    "padding": "0px 48px 0px 0px"
+                  }
+                },
+                {
+                  "id": "n18",
+                  "name": "Faqat adminlar uchun · sinov buyurtmalarisiz",
+                  "component": "AdminOrderStats",
+                  "componentPath": [
+                    "RenderErrorBoundary",
+                    "MarketDetail",
+                    "OrdersView",
+                    "AdminOrderStats"
+                  ],
+                  "sourceFile": "src/widgets/orders-view/ui/OrdersView.tsx:151",
+                  "tag": "p",
+                  "kind": "text",
+                  "text": "Faqat adminlar uchun · sinov buyurtmalarisiz",
+                  "classes": "mt-0.5 text-sm text-text-secondary",
+                  "rect": {
+                    "x": 16,
+                    "y": 178,
+                    "w": 358,
+                    "h": 20
+                  },
+                  "styles": {
+                    "fontFamily": "Inter",
+                    "fontSize": "14px",
+                    "fontWeight": "400",
+                    "lineHeight": "20px",
+                    "color": "#4e5f7e"
+                  }
+                },
+                {
+                  "id": "n20",
+                  "name": "button",
+                  "component": "AdminOrderStats",
+                  "componentPath": [
+                    "RenderErrorBoundary",
+                    "MarketDetail",
+                    "OrdersView",
+                    "AdminOrderStats"
+                  ],
+                  "sourceFile": "src/widgets/orders-view/ui/OrdersView.tsx:151",
+                  "tag": "button",
+                  "kind": "button",
+                  "classes": "absolute right-0 top-1 flex items-center justify-center w-8 h-8",
+                  "rect": {
+                    "x": 342,
+                    "y": 147,
+                    "w": 32,
+                    "h": 32
+                  },
+                  "styles": {
+                    "fontFamily": "Inter",
+                    "fontSize": "16px",
+                    "fontWeight": "400",
+                    "lineHeight": "24px",
+                    "color": "#ee5128",
+                    "borderRadius": "33554400px"
+                  },
+                  "children": [
+                    {
+                      "id": "n19",
+                      "name": "RotateCw",
+                      "component": "RotateCw",
+                      "componentPath": [
+                        "MarketDetail",
+                        "OrdersView",
+                        "AdminOrderStats",
+                        "RotateCw"
+                      ],
+                      "sourceFile": "src/widgets/admin-order-stats/ui/AdminOrderStats.tsx:81",
+                      "tag": "svg",
+                      "kind": "component",
+                      "rect": {
+                        "x": 350,
+                        "y": 155,
+                        "w": 17,
+                        "h": 17
+                      },
+                      "styles": {}
+                    }
+                  ]
+                },
+                {
+                  "id": "n23",
+                  "name": "button",
+                  "component": "AdminOrderStats",
+                  "componentPath": [
+                    "RenderErrorBoundary",
+                    "MarketDetail",
+                    "OrdersView",
+                    "AdminOrderStats"
+                  ],
+                  "sourceFile": "src/widgets/orders-view/ui/OrdersView.tsx:151",
+                  "tag": "button",
+                  "kind": "button",
+                  "classes": "flex flex-col items-start gap-0.5 rounded-[var(--radius-md)] px-2.5 py-2 text-left",
+                  "rect": {
+                    "x": 16,
+                    "y": 214,
+                    "w": 84,
+                    "h": 62
+                  },
+                  "styles": {
+                    "fontFamily": "Inter",
+                    "fontSize": "16px",
+                    "fontWeight": "400",
+                    "lineHeight": "24px",
+                    "color": "#132f61",
+                    "background": "#ee51281f",
+                    "borderRadius": "14px",
+                    "padding": "8px 10px",
+                    "gap": "2px"
+                  },
+                  "children": [
+                    {
+                      "id": "n21",
+                      "name": "4",
+                      "component": "AdminOrderStats",
+                      "componentPath": [
+                        "RenderErrorBoundary",
+                        "MarketDetail",
+                        "OrdersView",
+                        "AdminOrderStats"
+                      ],
+                      "sourceFile": "src/widgets/orders-view/ui/OrdersView.tsx:151",
+                      "tag": "span",
+                      "kind": "text",
+                      "text": "4",
+                      "classes": "text-xl leading-7 font-semibold tabular-nums text-accent",
+                      "rect": {
+                        "x": 26,
+                        "y": 222,
+                        "w": 13,
+                        "h": 28
+                      },
+                      "styles": {
+                        "fontFamily": "Inter",
+                        "fontSize": "20px",
+                        "fontWeight": "600",
+                        "lineHeight": "28px",
+                        "color": "#ee5128"
+                      }
+                    },
+                    {
+                      "id": "n22",
+                      "name": "Ochiq",
+                      "component": "AdminOrderStats",
+                      "componentPath": [
+                        "RenderErrorBoundary",
+                        "MarketDetail",
+                        "OrdersView",
+                        "AdminOrderStats"
+                      ],
+                      "sourceFile": "src/widgets/orders-view/ui/OrdersView.tsx:151",
+                      "tag": "span",
+                      "kind": "text",
+                      "text": "Ochiq",
+                      "classes": "text-[11px] leading-4 truncate w-full text-accent",
+                      "rect": {
+                        "x": 26,
+                        "y": 252,
+                        "w": 64,
+                        "h": 16
+                      },
+                      "styles": {
+                        "fontFamily": "Inter",
+                        "fontSize": "11px",
+                        "fontWeight": "400",
+                        "lineHeight": "16px",
+                        "color": "#ee5128"
+                      }
+                    }
+                  ]
+                },
+                {
+                  "id": "n26",
+                  "name": "button",
+                  "component": "AdminOrderStats",
+                  "componentPath": [
+                    "RenderErrorBoundary",
+                    "MarketDetail",
+                    "OrdersView",
+                    "AdminOrderStats"
+                  ],
+                  "sourceFile": "src/widgets/orders-view/ui/OrdersView.tsx:151",
+                  "tag": "button",
+                  "kind": "button",
+                  "classes": "flex flex-col items-start gap-0.5 rounded-[var(--radius-md)] px-2.5 py-2 text-left",
+                  "rect": {
+                    "x": 108,
+                    "y": 214,
+                    "w": 84,
+                    "h": 62
+                  },
+                  "styles": {
+                    "fontFamily": "Inter",
+                    "fontSize": "16px",
+                    "fontWeight": "400",
+                    "lineHeight": "24px",
+                    "color": "#132f61",
+                    "background": "#f3ede4",
+                    "borderRadius": "14px",
+                    "padding": "8px 10px",
+                    "gap": "2px"
+                  },
+                  "children": [
+                    {
+                      "id": "n24",
+                      "name": "2",
+                      "component": "AdminOrderStats",
+                      "componentPath": [
+                        "RenderErrorBoundary",
+                        "MarketDetail",
+                        "OrdersView",
+                        "AdminOrderStats"
+                      ],
+                      "sourceFile": "src/widgets/orders-view/ui/OrdersView.tsx:151",
+                      "tag": "span",
+                      "kind": "text",
+                      "text": "2",
+                      "classes": "text-xl leading-7 font-semibold tabular-nums text-text",
+                      "rect": {
+                        "x": 118,
+                        "y": 222,
+                        "w": 13,
+                        "h": 28
+                      },
+                      "styles": {
+                        "fontFamily": "Inter",
+                        "fontSize": "20px",
+                        "fontWeight": "600",
+                        "lineHeight": "28px",
+                        "color": "#132f61"
+                      }
+                    },
+                    {
+                      "id": "n25",
+                      "name": "Tekshiruv",
+                      "component": "AdminOrderStats",
+                      "componentPath": [
+                        "RenderErrorBoundary",
+                        "MarketDetail",
+                        "OrdersView",
+                        "AdminOrderStats"
+                      ],
+                      "sourceFile": "src/widgets/orders-view/ui/OrdersView.tsx:151",
+                      "tag": "span",
+                      "kind": "text",
+                      "text": "Tekshiruv",
+                      "classes": "text-[11px] leading-4 truncate w-full text-text-secondary",
+                      "rect": {
+                        "x": 118,
+                        "y": 252,
+                        "w": 64,
+                        "h": 16
+                      },
+                      "styles": {
+                        "fontFamily": "Inter",
+                        "fontSize": "11px",
+                        "fontWeight": "400",
+                        "lineHeight": "16px",
+                        "color": "#4e5f7e"
+                      }
+                    }
+                  ]
+                },
+                {
+                  "id": "n29",
+                  "name": "button",
+                  "component": "AdminOrderStats",
+                  "componentPath": [
+                    "RenderErrorBoundary",
+                    "MarketDetail",
+                    "OrdersView",
+                    "AdminOrderStats"
+                  ],
+                  "sourceFile": "src/widgets/orders-view/ui/OrdersView.tsx:151",
+                  "tag": "button",
+                  "kind": "button",
+                  "classes": "flex flex-col items-start gap-0.5 rounded-[var(--radius-md)] px-2.5 py-2 text-left",
+                  "rect": {
+                    "x": 199,
+                    "y": 214,
+                    "w": 84,
+                    "h": 62
+                  },
+                  "styles": {
+                    "fontFamily": "Inter",
+                    "fontSize": "16px",
+                    "fontWeight": "400",
+                    "lineHeight": "24px",
+                    "color": "#132f61",
+                    "background": "#f3ede4",
+                    "borderRadius": "14px",
+                    "padding": "8px 10px",
+                    "gap": "2px"
+                  },
+                  "children": [
+                    {
+                      "id": "n27",
+                      "name": "1",
+                      "component": "AdminOrderStats",
+                      "componentPath": [
+                        "RenderErrorBoundary",
+                        "MarketDetail",
+                        "OrdersView",
+                        "AdminOrderStats"
+                      ],
+                      "sourceFile": "src/widgets/orders-view/ui/OrdersView.tsx:151",
+                      "tag": "span",
+                      "kind": "text",
+                      "text": "1",
+                      "classes": "text-xl leading-7 font-semibold tabular-nums text-text",
+                      "rect": {
+                        "x": 209,
+                        "y": 222,
+                        "w": 13,
+                        "h": 28
+                      },
+                      "styles": {
+                        "fontFamily": "Inter",
+                        "fontSize": "20px",
+                        "fontWeight": "600",
+                        "lineHeight": "28px",
+                        "color": "#132f61"
+                      }
+                    },
+                    {
+                      "id": "n28",
+                      "name": "Jo'natish",
+                      "component": "AdminOrderStats",
+                      "componentPath": [
+                        "RenderErrorBoundary",
+                        "MarketDetail",
+                        "OrdersView",
+                        "AdminOrderStats"
+                      ],
+                      "sourceFile": "src/widgets/orders-view/ui/OrdersView.tsx:151",
+                      "tag": "span",
+                      "kind": "text",
+                      "text": "Jo'natish",
+                      "classes": "text-[11px] leading-4 truncate w-full text-text-secondary",
+                      "rect": {
+                        "x": 209,
+                        "y": 252,
+                        "w": 64,
+                        "h": 16
+                      },
+                      "styles": {
+                        "fontFamily": "Inter",
+                        "fontSize": "11px",
+                        "fontWeight": "400",
+                        "lineHeight": "16px",
+                        "color": "#4e5f7e"
+                      }
+                    }
+                  ]
+                },
+                {
+                  "id": "n32",
+                  "name": "button",
+                  "component": "AdminOrderStats",
+                  "componentPath": [
+                    "RenderErrorBoundary",
+                    "MarketDetail",
+                    "OrdersView",
+                    "AdminOrderStats"
+                  ],
+                  "sourceFile": "src/widgets/orders-view/ui/OrdersView.tsx:151",
+                  "tag": "button",
+                  "kind": "button",
+                  "classes": "flex flex-col items-start gap-0.5 rounded-[var(--radius-md)] px-2.5 py-2 text-left",
+                  "rect": {
+                    "x": 291,
+                    "y": 214,
+                    "w": 84,
+                    "h": 62
+                  },
+                  "styles": {
+                    "fontFamily": "Inter",
+                    "fontSize": "16px",
+                    "fontWeight": "400",
+                    "lineHeight": "24px",
+                    "color": "#132f61",
+                    "background": "#f3ede4",
+                    "borderRadius": "14px",
+                    "padding": "8px 10px",
+                    "gap": "2px"
+                  },
+                  "children": [
+                    {
+                      "id": "n30",
+                      "name": "1",
+                      "component": "AdminOrderStats",
+                      "componentPath": [
+                        "RenderErrorBoundary",
+                        "MarketDetail",
+                        "OrdersView",
+                        "AdminOrderStats"
+                      ],
+                      "sourceFile": "src/widgets/orders-view/ui/OrdersView.tsx:151",
+                      "tag": "span",
+                      "kind": "text",
+                      "text": "1",
+                      "classes": "text-xl leading-7 font-semibold tabular-nums text-text",
+                      "rect": {
+                        "x": 301,
+                        "y": 222,
+                        "w": 13,
+                        "h": 28
+                      },
+                      "styles": {
+                        "fontFamily": "Inter",
+                        "fontSize": "20px",
+                        "fontWeight": "600",
+                        "lineHeight": "28px",
+                        "color": "#132f61"
+                      }
+                    },
+                    {
+                      "id": "n31",
+                      "name": "Qayta to'lov",
+                      "component": "AdminOrderStats",
+                      "componentPath": [
+                        "RenderErrorBoundary",
+                        "MarketDetail",
+                        "OrdersView",
+                        "AdminOrderStats"
+                      ],
+                      "sourceFile": "src/widgets/orders-view/ui/OrdersView.tsx:151",
+                      "tag": "span",
+                      "kind": "text",
+                      "text": "Qayta to'lov",
+                      "classes": "text-[11px] leading-4 truncate w-full text-text-secondary",
+                      "rect": {
+                        "x": 301,
+                        "y": 252,
+                        "w": 64,
+                        "h": 16
+                      },
+                      "styles": {
+                        "fontFamily": "Inter",
+                        "fontSize": "11px",
+                        "fontWeight": "400",
+                        "lineHeight": "16px",
+                        "color": "#4e5f7e"
+                      }
+                    }
+                  ]
+                },
+                {
+                  "id": "n42",
+                  "name": "div",
+                  "component": "AdminOrderStats",
+                  "componentPath": [
+                    "RenderErrorBoundary",
+                    "MarketDetail",
+                    "OrdersView",
+                    "AdminOrderStats"
+                  ],
+                  "sourceFile": "src/widgets/orders-view/ui/OrdersView.tsx:151",
+                  "tag": "div",
+                  "kind": "section",
+                  "classes": "grid grid-cols-[1fr_1fr_1.6fr] rounded-[var(--radius-md)] bg-bg-subtle divide-x divide-border/70 py-2",
+                  "rect": {
+                    "x": 16,
+                    "y": 284,
+                    "w": 358,
+                    "h": 52
+                  },
+                  "styles": {
+                    "background": "#f3ede4",
+                    "borderRadius": "14px",
+                    "padding": "8px 0px"
+                  },
+                  "children": [
+                    {
+                      "id": "n35",
+                      "name": "Metric",
+                      "component": "Metric",
+                      "componentPath": [
+                        "MarketDetail",
+                        "OrdersView",
+                        "AdminOrderStats",
+                        "Metric"
+                      ],
+                      "sourceFile": "src/widgets/admin-order-stats/ui/AdminOrderStats.tsx:143",
+                      "tag": "div",
+                      "kind": "component",
+                      "classes": "flex flex-col min-w-0 px-3",
+                      "rect": {
+                        "x": 16,
+                        "y": 292,
+                        "w": 99,
+                        "h": 36
+                      },
+                      "styles": {
+                        "padding": "0px 12px"
+                      },
+                      "children": [
+                        {
+                          "id": "n33",
+                          "name": "7",
+                          "component": "Metric",
+                          "componentPath": [
+                            "MarketDetail",
+                            "OrdersView",
+                            "AdminOrderStats",
+                            "Metric"
+                          ],
+                          "sourceFile": "src/widgets/admin-order-stats/ui/AdminOrderStats.tsx:143",
+                          "tag": "span",
+                          "kind": "text",
+                          "text": "7",
+                          "classes": "text-[15px] leading-5 font-semibold text-text tabular-nums truncate",
+                          "rect": {
+                            "x": 28,
+                            "y": 292,
+                            "w": 74,
+                            "h": 20
+                          },
+                          "styles": {
+                            "fontFamily": "Inter",
+                            "fontSize": "15px",
+                            "fontWeight": "600",
+                            "lineHeight": "20px",
+                            "color": "#132f61"
+                          }
+                        },
+                        {
+                          "id": "n34",
+                          "name": "Savatda",
+                          "component": "Metric",
+                          "componentPath": [
+                            "MarketDetail",
+                            "OrdersView",
+                            "AdminOrderStats",
+                            "Metric"
+                          ],
+                          "sourceFile": "src/widgets/admin-order-stats/ui/AdminOrderStats.tsx:143",
+                          "tag": "span",
+                          "kind": "text",
+                          "text": "Savatda",
+                          "classes": "text-[11px] leading-4 text-text-secondary truncate",
+                          "rect": {
+                            "x": 28,
+                            "y": 312,
+                            "w": 74,
+                            "h": 16
+                          },
+                          "styles": {
+                            "fontFamily": "Inter",
+                            "fontSize": "11px",
+                            "fontWeight": "400",
+                            "lineHeight": "16px",
+                            "color": "#4e5f7e"
+                          }
+                        }
+                      ]
+                    },
+                    {
+                      "id": "n38",
+                      "name": "Metric",
+                      "component": "Metric",
+                      "componentPath": [
+                        "MarketDetail",
+                        "OrdersView",
+                        "AdminOrderStats",
+                        "Metric"
+                      ],
+                      "sourceFile": "src/widgets/admin-order-stats/ui/AdminOrderStats.tsx:147",
+                      "tag": "div",
+                      "kind": "component",
+                      "classes": "flex flex-col min-w-0 px-3",
+                      "rect": {
+                        "x": 115,
+                        "y": 292,
+                        "w": 99,
+                        "h": 36
+                      },
+                      "styles": {
+                        "padding": "0px 12px"
+                      },
+                      "children": [
+                        {
+                          "id": "n36",
+                          "name": "3",
+                          "component": "Metric",
+                          "componentPath": [
+                            "MarketDetail",
+                            "OrdersView",
+                            "AdminOrderStats",
+                            "Metric"
+                          ],
+                          "sourceFile": "src/widgets/admin-order-stats/ui/AdminOrderStats.tsx:147",
+                          "tag": "span",
+                          "kind": "text",
+                          "text": "3",
+                          "classes": "text-[15px] leading-5 font-semibold text-text tabular-nums truncate",
+                          "rect": {
+                            "x": 127,
+                            "y": 292,
+                            "w": 74,
+                            "h": 20
+                          },
+                          "styles": {
+                            "fontFamily": "Inter",
+                            "fontSize": "15px",
+                            "fontWeight": "600",
+                            "lineHeight": "20px",
+                            "color": "#132f61"
+                          }
+                        },
+                        {
+                          "id": "n37",
+                          "name": "Yetkazildi",
+                          "component": "Metric",
+                          "componentPath": [
+                            "MarketDetail",
+                            "OrdersView",
+                            "AdminOrderStats",
+                            "Metric"
+                          ],
+                          "sourceFile": "src/widgets/admin-order-stats/ui/AdminOrderStats.tsx:147",
+                          "tag": "span",
+                          "kind": "text",
+                          "text": "Yetkazildi",
+                          "classes": "text-[11px] leading-4 text-text-secondary truncate",
+                          "rect": {
+                            "x": 127,
+                            "y": 312,
+                            "w": 74,
+                            "h": 16
+                          },
+                          "styles": {
+                            "fontFamily": "Inter",
+                            "fontSize": "11px",
+                            "fontWeight": "400",
+                            "lineHeight": "16px",
+                            "color": "#4e5f7e"
+                          }
+                        }
+                      ]
+                    },
+                    {
+                      "id": "n41",
+                      "name": "Metric",
+                      "component": "Metric",
+                      "componentPath": [
+                        "MarketDetail",
+                        "OrdersView",
+                        "AdminOrderStats",
+                        "Metric"
+                      ],
+                      "sourceFile": "src/widgets/admin-order-stats/ui/AdminOrderStats.tsx:151",
+                      "tag": "div",
+                      "kind": "component",
+                      "classes": "flex flex-col min-w-0 px-3",
+                      "rect": {
+                        "x": 215,
+                        "y": 292,
+                        "w": 159,
+                        "h": 36
+                      },
+                      "styles": {
+                        "padding": "0px 12px"
+                      },
+                      "children": [
+                        {
+                          "id": "n39",
+                          "name": "44 ta · 6 mln 820 ming",
+                          "component": "Metric",
+                          "componentPath": [
+                            "MarketDetail",
+                            "OrdersView",
+                            "AdminOrderStats",
+                            "Metric"
+                          ],
+                          "sourceFile": "src/widgets/admin-order-stats/ui/AdminOrderStats.tsx:151",
+                          "tag": "span",
+                          "kind": "text",
+                          "text": "44 ta · 6 mln 820 ming",
+                          "classes": "text-[15px] leading-5 font-semibold text-text tabular-nums truncate",
+                          "rect": {
+                            "x": 227,
+                            "y": 292,
+                            "w": 135,
+                            "h": 20
+                          },
+                          "styles": {
+                            "fontFamily": "Inter",
+                            "fontSize": "15px",
+                            "fontWeight": "600",
+                            "lineHeight": "20px",
+                            "color": "#132f61"
+                          }
+                        },
+                        {
+                          "id": "n40",
+                          "name": "30 kunlik savdo",
+                          "component": "Metric",
+                          "componentPath": [
+                            "MarketDetail",
+                            "OrdersView",
+                            "AdminOrderStats",
+                            "Metric"
+                          ],
+                          "sourceFile": "src/widgets/admin-order-stats/ui/AdminOrderStats.tsx:151",
+                          "tag": "span",
+                          "kind": "text",
+                          "text": "30 kunlik savdo",
+                          "classes": "text-[11px] leading-4 text-text-secondary truncate",
+                          "rect": {
+                            "x": 227,
+                            "y": 312,
+                            "w": 135,
+                            "h": 16
+                          },
+                          "styles": {
+                            "fontFamily": "Inter",
+                            "fontSize": "11px",
+                            "fontWeight": "400",
+                            "lineHeight": "16px",
+                            "color": "#4e5f7e"
+                          }
+                        }
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "id": "n79",
+                  "name": "Section",
+                  "component": "Section",
+                  "componentPath": [
+                    "MarketDetail",
+                    "OrdersView",
+                    "AdminOrderStats",
+                    "Section"
+                  ],
+                  "sourceFile": "src/widgets/admin-order-stats/ui/AdminOrderStats.tsx:162",
+                  "tag": "div",
+                  "kind": "component",
+                  "classes": "flex flex-col gap-2",
+                  "rect": {
+                    "x": 16,
+                    "y": 356,
+                    "w": 358,
+                    "h": 281
+                  },
+                  "styles": {
+                    "gap": "8px"
+                  },
+                  "children": [
+                    {
+                      "id": "n43",
+                      "name": "Ochiq buyurtmalar",
+                      "component": "Section",
+                      "componentPath": [
+                        "MarketDetail",
+                        "OrdersView",
+                        "AdminOrderStats",
+                        "Section"
+                      ],
+                      "sourceFile": "src/widgets/admin-order-stats/ui/AdminOrderStats.tsx:162",
+                      "tag": "h3",
+                      "kind": "text",
+                      "text": "Ochiq buyurtmalar",
+                      "classes": "text-[17px] font-semibold text-text",
+                      "rect": {
+                        "x": 20,
+                        "y": 356,
+                        "w": 152,
+                        "h": 26
+                      },
+                      "styles": {
+                        "fontFamily": "Inter",
+                        "fontSize": "17px",
+                        "fontWeight": "600",
+                        "lineHeight": "26px",
+                        "color": "#132f61"
+                      }
+                    },
+                    {
+                      "id": "n44",
+                      "name": "4 ta",
+                      "component": "Section",
+                      "componentPath": [
+                        "MarketDetail",
+                        "OrdersView",
+                        "AdminOrderStats",
+                        "Section"
+                      ],
+                      "sourceFile": "src/widgets/admin-order-stats/ui/AdminOrderStats.tsx:162",
+                      "tag": "span",
+                      "kind": "text",
+                      "text": "4 ta",
+                      "classes": "text-xs text-text-secondary tabular-nums",
+                      "rect": {
+                        "x": 348,
+                        "y": 362,
+                        "w": 22,
+                        "h": 16
+                      },
+                      "styles": {
+                        "fontFamily": "Inter",
+                        "fontSize": "12px",
+                        "fontWeight": "400",
+                        "lineHeight": "16px",
+                        "color": "#4e5f7e"
+                      }
+                    },
+                    {
+                      "id": "n78",
+                      "name": "div",
+                      "component": "Section",
+                      "componentPath": [
+                        "MarketDetail",
+                        "OrdersView",
+                        "AdminOrderStats",
+                        "Section"
+                      ],
+                      "sourceFile": "src/widgets/admin-order-stats/ui/AdminOrderStats.tsx:162",
+                      "tag": "div",
+                      "kind": "section",
+                      "classes": "rounded-2xl bg-bg-subtle overflow-hidden",
+                      "rect": {
+                        "x": 16,
+                        "y": 389,
+                        "w": 358,
+                        "h": 248
+                      },
+                      "styles": {
+                        "background": "#f3ede4",
+                        "borderRadius": "16px"
+                      },
+                      "children": [
+                        {
+                          "id": "n55",
+                          "name": "LinkWithRef",
+                          "component": "LinkWithRef",
+                          "componentPath": [
+                            "AdminOrderStats",
+                            "Section",
+                            "AdminOrderRow",
+                            "LinkWithRef"
+                          ],
+                          "sourceFile": "src/entities/admin-order-row/ui/AdminOrderRow.tsx:61",
+                          "tag": "a",
+                          "kind": "button",
+                          "classes": "group relative flex items-start gap-3 pl-3 pr-3 py-2.5",
+                          "rect": {
+                            "x": 16,
+                            "y": 389,
+                            "w": 358,
+                            "h": 83
+                          },
+                          "styles": {
+                            "fontFamily": "Inter",
+                            "fontSize": "16px",
+                            "fontWeight": "400",
+                            "lineHeight": "24px",
+                            "color": "#132f61",
+                            "padding": "10px 12px",
+                            "gap": "12px"
+                          },
+                          "children": [
+                            {
+                              "id": "n46",
+                              "name": "UserAvatar",
+                              "component": "UserAvatar",
+                              "componentPath": [
+                                "Section",
+                                "AdminOrderRow",
+                                "LinkWithRef",
+                                "UserAvatar"
+                              ],
+                              "sourceFile": "src/entities/admin-order-row/ui/AdminOrderRow.tsx:65",
+                              "tag": "span",
+                              "kind": "component",
+                              "classes": "relative shrink-0 inline-flex items-center justify-center rounded-full overflow-hidden text-white",
+                              "rect": {
+                                "x": 28,
+                                "y": 399,
+                                "w": 36,
+                                "h": 36
+                              },
+                              "styles": {
+                                "background": "#f3ede4",
+                                "borderRadius": "33554400px"
+                              },
+                              "children": [
+                                {
+                                  "id": "n45",
+                                  "name": "img",
+                                  "component": "UserAvatar",
+                                  "componentPath": [
+                                    "Section",
+                                    "AdminOrderRow",
+                                    "LinkWithRef",
+                                    "UserAvatar"
+                                  ],
+                                  "sourceFile": "src/entities/admin-order-row/ui/AdminOrderRow.tsx:65",
+                                  "tag": "img",
+                                  "kind": "image",
+                                  "classes": "w-full h-full object-cover",
+                                  "rect": {
+                                    "x": 28,
+                                    "y": 399,
+                                    "w": 36,
+                                    "h": 36
+                                  },
+                                  "styles": {}
+                                }
+                              ]
+                            },
+                            {
+                              "id": "n47",
+                              "name": "Dilnoza Rustamova",
+                              "component": "LinkWithRef",
+                              "componentPath": [
+                                "AdminOrderStats",
+                                "Section",
+                                "AdminOrderRow",
+                                "LinkWithRef"
+                              ],
+                              "sourceFile": "src/entities/admin-order-row/ui/AdminOrderRow.tsx:61",
+                              "tag": "span",
+                              "kind": "text",
+                              "text": "Dilnoza Rustamova",
+                              "classes": "text-[15px] leading-5 text-text font-medium truncate",
+                              "rect": {
+                                "x": 76,
+                                "y": 402,
+                                "w": 136,
+                                "h": 20
+                              },
+                              "styles": {
+                                "fontFamily": "Inter",
+                                "fontSize": "15px",
+                                "fontWeight": "500",
+                                "lineHeight": "20px",
+                                "color": "#132f61"
+                              }
+                            },
+                            {
+                              "id": "n48",
+                              "name": "250 ming",
+                              "component": "LinkWithRef",
+                              "componentPath": [
+                                "AdminOrderStats",
+                                "Section",
+                                "AdminOrderRow",
+                                "LinkWithRef"
+                              ],
+                              "sourceFile": "src/entities/admin-order-row/ui/AdminOrderRow.tsx:61",
+                              "tag": "span",
+                              "kind": "text",
+                              "text": "250 ming",
+                              "classes": "text-[15px] text-text font-semibold tabular-nums",
+                              "rect": {
+                                "x": 262,
+                                "y": 402,
+                                "w": 69,
+                                "h": 19
+                              },
+                              "styles": {
+                                "fontFamily": "Inter",
+                                "fontSize": "15px",
+                                "fontWeight": "600",
+                                "lineHeight": "23px",
+                                "color": "#132f61"
+                              }
+                            },
+                            {
+                              "id": "n49",
+                              "name": "so'm",
+                              "component": "LinkWithRef",
+                              "componentPath": [
+                                "AdminOrderStats",
+                                "Section",
+                                "AdminOrderRow",
+                                "LinkWithRef"
+                              ],
+                              "sourceFile": "src/entities/admin-order-row/ui/AdminOrderRow.tsx:61",
+                              "tag": "span",
+                              "kind": "text",
+                              "text": "so'm",
+                              "classes": "text-xs text-text-secondary",
+                              "rect": {
+                                "x": 331,
+                                "y": 405,
+                                "w": 31,
+                                "h": 15
+                              },
+                              "styles": {
+                                "fontFamily": "Inter",
+                                "fontSize": "12px",
+                                "fontWeight": "400",
+                                "lineHeight": "16px",
+                                "color": "#4e5f7e"
+                              }
+                            },
+                            {
+                              "id": "n50",
+                              "name": "1x 30 kunlik o'qish odati kursi, 1x Sog'lom ",
+                              "component": "LinkWithRef",
+                              "componentPath": [
+                                "AdminOrderStats",
+                                "Section",
+                                "AdminOrderRow",
+                                "LinkWithRef"
+                              ],
+                              "sourceFile": "src/entities/admin-order-row/ui/AdminOrderRow.tsx:61",
+                              "tag": "span",
+                              "kind": "text",
+                              "text": "1x 30 kunlik o'qish odati kursi, 1x Sog'lom ",
+                              "classes": "text-[13px] leading-[18px] text-text-secondary truncate",
+                              "rect": {
+                                "x": 76,
+                                "y": 426,
+                                "w": 286,
+                                "h": 18
+                              },
+                              "styles": {
+                                "fontFamily": "Inter",
+                                "fontSize": "13px",
+                                "fontWeight": "400",
+                                "lineHeight": "18px",
+                                "color": "#4e5f7e"
+                              }
+                            },
+                            {
+                              "id": "n51",
+                              "name": "span",
+                              "component": "LinkWithRef",
+                              "componentPath": [
+                                "AdminOrderStats",
+                                "Section",
+                                "AdminOrderRow",
+                                "LinkWithRef"
+                              ],
+                              "sourceFile": "src/entities/admin-order-row/ui/AdminOrderRow.tsx:61",
+                              "tag": "span",
+                              "kind": "section",
+                              "classes": "shrink-0 size-1.5 rounded-full bg-accent",
+                              "rect": {
+                                "x": 76,
+                                "y": 451,
+                                "w": 6,
+                                "h": 6
+                              },
+                              "styles": {
+                                "background": "#ee5128",
+                                "borderRadius": "33554400px"
+                              }
+                            },
+                            {
+                              "id": "n52",
+                              "name": "Tekshiruvda",
+                              "component": "LinkWithRef",
+                              "componentPath": [
+                                "AdminOrderStats",
+                                "Section",
+                                "AdminOrderRow",
+                                "LinkWithRef"
+                              ],
+                              "sourceFile": "src/entities/admin-order-row/ui/AdminOrderRow.tsx:61",
+                              "tag": "span",
+                              "kind": "text",
+                              "text": "Tekshiruvda",
+                              "classes": "shrink-0 text-text",
+                              "rect": {
+                                "x": 88,
+                                "y": 446,
+                                "w": 69,
+                                "h": 16
+                              },
+                              "styles": {
+                                "fontFamily": "Inter",
+                                "fontSize": "12px",
+                                "fontWeight": "400",
+                                "lineHeight": "16px",
+                                "color": "#132f61"
+                              }
+                            },
+                            {
+                              "id": "n53",
+                              "name": "· @dilnoza_r",
+                              "component": "LinkWithRef",
+                              "componentPath": [
+                                "AdminOrderStats",
+                                "Section",
+                                "AdminOrderRow",
+                                "LinkWithRef"
+                              ],
+                              "sourceFile": "src/entities/admin-order-row/ui/AdminOrderRow.tsx:61",
+                              "tag": "span",
+                              "kind": "text",
+                              "text": "· @dilnoza_r",
+                              "classes": "truncate",
+                              "rect": {
+                                "x": 163,
+                                "y": 446,
+                                "w": 69,
+                                "h": 16
+                              },
+                              "styles": {
+                                "fontFamily": "Inter",
+                                "fontSize": "12px",
+                                "fontWeight": "400",
+                                "lineHeight": "16px",
+                                "color": "#4e5f7e"
+                              }
+                            },
+                            {
+                              "id": "n54",
+                              "name": "3 soat",
+                              "component": "LinkWithRef",
+                              "componentPath": [
+                                "AdminOrderStats",
+                                "Section",
+                                "AdminOrderRow",
+                                "LinkWithRef"
+                              ],
+                              "sourceFile": "src/entities/admin-order-row/ui/AdminOrderRow.tsx:61",
+                              "tag": "span",
+                              "kind": "text",
+                              "text": "3 soat",
+                              "classes": "shrink-0",
+                              "rect": {
+                                "x": 327,
+                                "y": 446,
+                                "w": 35,
+                                "h": 16
+                              },
+                              "styles": {
+                                "fontFamily": "Inter",
+                                "fontSize": "12px",
+                                "fontWeight": "400",
+                                "lineHeight": "16px",
+                                "color": "#4e5f7e"
+                              }
+                            }
+                          ]
+                        },
+                        {
+                          "id": "n66",
+                          "name": "LinkWithRef",
+                          "component": "LinkWithRef",
+                          "componentPath": [
+                            "AdminOrderStats",
+                            "Section",
+                            "AdminOrderRow",
+                            "LinkWithRef"
+                          ],
+                          "sourceFile": "src/entities/admin-order-row/ui/AdminOrderRow.tsx:61",
+                          "tag": "a",
+                          "kind": "button",
+                          "classes": "group relative flex items-start gap-3 pl-3 pr-3 py-2.5",
+                          "rect": {
+                            "x": 16,
+                            "y": 472,
+                            "w": 358,
+                            "h": 83
+                          },
+                          "styles": {
+                            "fontFamily": "Inter",
+                            "fontSize": "16px",
+                            "fontWeight": "400",
+                            "lineHeight": "24px",
+                            "color": "#132f61",
+                            "padding": "10px 12px",
+                            "gap": "12px"
+                          },
+                          "children": [
+                            {
+                              "id": "n57",
+                              "name": "UserAvatar",
+                              "component": "UserAvatar",
+                              "componentPath": [
+                                "Section",
+                                "AdminOrderRow",
+                                "LinkWithRef",
+                                "UserAvatar"
+                              ],
+                              "sourceFile": "src/entities/admin-order-row/ui/AdminOrderRow.tsx:65",
+                              "tag": "span",
+                              "kind": "component",
+                              "classes": "relative shrink-0 inline-flex items-center justify-center rounded-full overflow-hidden text-white",
+                              "rect": {
+                                "x": 28,
+                                "y": 482,
+                                "w": 36,
+                                "h": 36
+                              },
+                              "styles": {
+                                "background": "#f3ede4",
+                                "borderRadius": "33554400px"
+                              },
+                              "children": [
+                                {
+                                  "id": "n56",
+                                  "name": "img",
+                                  "component": "UserAvatar",
+                                  "componentPath": [
+                                    "Section",
+                                    "AdminOrderRow",
+                                    "LinkWithRef",
+                                    "UserAvatar"
+                                  ],
+                                  "sourceFile": "src/entities/admin-order-row/ui/AdminOrderRow.tsx:65",
+                                  "tag": "img",
+                                  "kind": "image",
+                                  "classes": "w-full h-full object-cover",
+                                  "rect": {
+                                    "x": 28,
+                                    "y": 482,
+                                    "w": 36,
+                                    "h": 36
+                                  },
+                                  "styles": {}
+                                }
+                              ]
+                            },
+                            {
+                              "id": "n58",
+                              "name": "Madina Sobirova",
+                              "component": "LinkWithRef",
+                              "componentPath": [
+                                "AdminOrderStats",
+                                "Section",
+                                "AdminOrderRow",
+                                "LinkWithRef"
+                              ],
+                              "sourceFile": "src/entities/admin-order-row/ui/AdminOrderRow.tsx:61",
+                              "tag": "span",
+                              "kind": "text",
+                              "text": "Madina Sobirova",
+                              "classes": "text-[15px] leading-5 text-text font-medium truncate",
+                              "rect": {
+                                "x": 76,
+                                "y": 485,
+                                "w": 119,
+                                "h": 20
+                              },
+                              "styles": {
+                                "fontFamily": "Inter",
+                                "fontSize": "15px",
+                                "fontWeight": "500",
+                                "lineHeight": "20px",
+                                "color": "#132f61"
+                              }
+                            },
+                            {
+                              "id": "n59",
+                              "name": "180 ming",
+                              "component": "LinkWithRef",
+                              "componentPath": [
+                                "AdminOrderStats",
+                                "Section",
+                                "AdminOrderRow",
+                                "LinkWithRef"
+                              ],
+                              "sourceFile": "src/entities/admin-order-row/ui/AdminOrderRow.tsx:61",
+                              "tag": "span",
+                              "kind": "text",
+                              "text": "180 ming",
+                              "classes": "text-[15px] text-text font-semibold tabular-nums",
+                              "rect": {
+                                "x": 262,
+                                "y": 485,
+                                "w": 69,
+                                "h": 19
+                              },
+                              "styles": {
+                                "fontFamily": "Inter",
+                                "fontSize": "15px",
+                                "fontWeight": "600",
+                                "lineHeight": "23px",
+                                "color": "#132f61"
+                              }
+                            },
+                            {
+                              "id": "n60",
+                              "name": "so'm",
+                              "component": "LinkWithRef",
+                              "componentPath": [
+                                "AdminOrderStats",
+                                "Section",
+                                "AdminOrderRow",
+                                "LinkWithRef"
+                              ],
+                              "sourceFile": "src/entities/admin-order-row/ui/AdminOrderRow.tsx:61",
+                              "tag": "span",
+                              "kind": "text",
+                              "text": "so'm",
+                              "classes": "text-xs text-text-secondary",
+                              "rect": {
+                                "x": 331,
+                                "y": 488,
+                                "w": 31,
+                                "h": 15
+                              },
+                              "styles": {
+                                "fontFamily": "Inter",
+                                "fontSize": "12px",
+                                "fontWeight": "400",
+                                "lineHeight": "16px",
+                                "color": "#4e5f7e"
+                              }
+                            },
+                            {
+                              "id": "n61",
+                              "name": "1x Ingliz tili mashq daftari, 1x Mantiqiy o'",
+                              "component": "LinkWithRef",
+                              "componentPath": [
+                                "AdminOrderStats",
+                                "Section",
+                                "AdminOrderRow",
+                                "LinkWithRef"
+                              ],
+                              "sourceFile": "src/entities/admin-order-row/ui/AdminOrderRow.tsx:61",
+                              "tag": "span",
+                              "kind": "text",
+                              "text": "1x Ingliz tili mashq daftari, 1x Mantiqiy o'",
+                              "classes": "text-[13px] leading-[18px] text-text-secondary truncate",
+                              "rect": {
+                                "x": 76,
+                                "y": 508,
+                                "w": 286,
+                                "h": 18
+                              },
+                              "styles": {
+                                "fontFamily": "Inter",
+                                "fontSize": "13px",
+                                "fontWeight": "400",
+                                "lineHeight": "18px",
+                                "color": "#4e5f7e"
+                              }
+                            },
+                            {
+                              "id": "n62",
+                              "name": "span",
+                              "component": "LinkWithRef",
+                              "componentPath": [
+                                "AdminOrderStats",
+                                "Section",
+                                "AdminOrderRow",
+                                "LinkWithRef"
+                              ],
+                              "sourceFile": "src/entities/admin-order-row/ui/AdminOrderRow.tsx:61",
+                              "tag": "span",
+                              "kind": "section",
+                              "classes": "shrink-0 size-1.5 rounded-full bg-warning",
+                              "rect": {
+                                "x": 76,
+                                "y": 533,
+                                "w": 6,
+                                "h": 6
+                              },
+                              "styles": {
+                                "background": "#c27409",
+                                "borderRadius": "33554400px"
+                              }
+                            },
+                            {
+                              "id": "n63",
+                              "name": "Jo'natilmagan",
+                              "component": "LinkWithRef",
+                              "componentPath": [
+                                "AdminOrderStats",
+                                "Section",
+                                "AdminOrderRow",
+                                "LinkWithRef"
+                              ],
+                              "sourceFile": "src/entities/admin-order-row/ui/AdminOrderRow.tsx:61",
+                              "tag": "span",
+                              "kind": "text",
+                              "text": "Jo'natilmagan",
+                              "classes": "shrink-0 text-text",
+                              "rect": {
+                                "x": 88,
+                                "y": 528,
+                                "w": 79,
+                                "h": 16
+                              },
+                              "styles": {
+                                "fontFamily": "Inter",
+                                "fontSize": "12px",
+                                "fontWeight": "400",
+                                "lineHeight": "16px",
+                                "color": "#132f61"
+                              }
+                            },
+                            {
+                              "id": "n64",
+                              "name": "· @madina_s",
+                              "component": "LinkWithRef",
+                              "componentPath": [
+                                "AdminOrderStats",
+                                "Section",
+                                "AdminOrderRow",
+                                "LinkWithRef"
+                              ],
+                              "sourceFile": "src/entities/admin-order-row/ui/AdminOrderRow.tsx:61",
+                              "tag": "span",
+                              "kind": "text",
+                              "text": "· @madina_s",
+                              "classes": "truncate",
+                              "rect": {
+                                "x": 173,
+                                "y": 528,
+                                "w": 71,
+                                "h": 16
+                              },
+                              "styles": {
+                                "fontFamily": "Inter",
+                                "fontSize": "12px",
+                                "fontWeight": "400",
+                                "lineHeight": "16px",
+                                "color": "#4e5f7e"
+                              }
+                            },
+                            {
+                              "id": "n65",
+                              "name": "5 soat",
+                              "component": "LinkWithRef",
+                              "componentPath": [
+                                "AdminOrderStats",
+                                "Section",
+                                "AdminOrderRow",
+                                "LinkWithRef"
+                              ],
+                              "sourceFile": "src/entities/admin-order-row/ui/AdminOrderRow.tsx:61",
+                              "tag": "span",
+                              "kind": "text",
+                              "text": "5 soat",
+                              "classes": "shrink-0",
+                              "rect": {
+                                "x": 327,
+                                "y": 528,
+                                "w": 35,
+                                "h": 16
+                              },
+                              "styles": {
+                                "fontFamily": "Inter",
+                                "fontSize": "12px",
+                                "fontWeight": "400",
+                                "lineHeight": "16px",
+                                "color": "#4e5f7e"
+                              }
+                            }
+                          ]
+                        },
+                        {
+                          "id": "n77",
+                          "name": "LinkWithRef",
+                          "component": "LinkWithRef",
+                          "componentPath": [
+                            "AdminOrderStats",
+                            "Section",
+                            "AdminOrderRow",
+                            "LinkWithRef"
+                          ],
+                          "sourceFile": "src/entities/admin-order-row/ui/AdminOrderRow.tsx:61",
+                          "tag": "a",
+                          "kind": "button",
+                          "classes": "group relative flex items-start gap-3 pl-3 pr-3 py-2.5",
+                          "rect": {
+                            "x": 16,
+                            "y": 554,
+                            "w": 358,
+                            "h": 83
+                          },
+                          "styles": {
+                            "fontFamily": "Inter",
+                            "fontSize": "16px",
+                            "fontWeight": "400",
+                            "lineHeight": "24px",
+                            "color": "#132f61",
+                            "padding": "10px 12px",
+                            "gap": "12px"
+                          },
+                          "children": [
+                            {
+                              "id": "n68",
+                              "name": "UserAvatar",
+                              "component": "UserAvatar",
+                              "componentPath": [
+                                "Section",
+                                "AdminOrderRow",
+                                "LinkWithRef",
+                                "UserAvatar"
+                              ],
+                              "sourceFile": "src/entities/admin-order-row/ui/AdminOrderRow.tsx:65",
+                              "tag": "span",
+                              "kind": "component",
+                              "classes": "relative shrink-0 inline-flex items-center justify-center rounded-full overflow-hidden text-white",
+                              "rect": {
+                                "x": 28,
+                                "y": 564,
+                                "w": 36,
+                                "h": 36
+                              },
+                              "styles": {
+                                "background": "#f3ede4",
+                                "borderRadius": "33554400px"
+                              },
+                              "children": [
+                                {
+                                  "id": "n67",
+                                  "name": "img",
+                                  "component": "UserAvatar",
+                                  "componentPath": [
+                                    "Section",
+                                    "AdminOrderRow",
+                                    "LinkWithRef",
+                                    "UserAvatar"
+                                  ],
+                                  "sourceFile": "src/entities/admin-order-row/ui/AdminOrderRow.tsx:65",
+                                  "tag": "img",
+                                  "kind": "image",
+                                  "classes": "w-full h-full object-cover",
+                                  "rect": {
+                                    "x": 28,
+                                    "y": 564,
+                                    "w": 36,
+                                    "h": 36
+                                  },
+                                  "styles": {}
+                                }
+                              ]
+                            },
+                            {
+                              "id": "n69",
+                              "name": "Sardor Alimov",
+                              "component": "LinkWithRef",
+                              "componentPath": [
+                                "AdminOrderStats",
+                                "Section",
+                                "AdminOrderRow",
+                                "LinkWithRef"
+                              ],
+                              "sourceFile": "src/entities/admin-order-row/ui/AdminOrderRow.tsx:61",
+                              "tag": "span",
+                              "kind": "text",
+                              "text": "Sardor Alimov",
+                              "classes": "text-[15px] leading-5 text-text font-medium truncate",
+                              "rect": {
+                                "x": 76,
+                                "y": 567,
+                                "w": 100,
+                                "h": 20
+                              },
+                              "styles": {
+                                "fontFamily": "Inter",
+                                "fontSize": "15px",
+                                "fontWeight": "500",
+                                "lineHeight": "20px",
+                                "color": "#132f61"
+                              }
+                            },
+                            {
+                              "id": "n70",
+                              "name": "65 ming",
+                              "component": "LinkWithRef",
+                              "componentPath": [
+                                "AdminOrderStats",
+                                "Section",
+                                "AdminOrderRow",
+                                "LinkWithRef"
+                              ],
+                              "sourceFile": "src/entities/admin-order-row/ui/AdminOrderRow.tsx:61",
+                              "tag": "span",
+                              "kind": "text",
+                              "text": "65 ming",
+                              "classes": "text-[15px] text-text font-semibold tabular-nums",
+                              "rect": {
+                                "x": 272,
+                                "y": 567,
+                                "w": 59,
+                                "h": 19
+                              },
+                              "styles": {
+                                "fontFamily": "Inter",
+                                "fontSize": "15px",
+                                "fontWeight": "600",
+                                "lineHeight": "23px",
+                                "color": "#132f61"
+                              }
+                            },
+                            {
+                              "id": "n71",
+                              "name": "so'm",
+                              "component": "LinkWithRef",
+                              "componentPath": [
+                                "AdminOrderStats",
+                                "Section",
+                                "AdminOrderRow",
+                                "LinkWithRef"
+                              ],
+                              "sourceFile": "src/entities/admin-order-row/ui/AdminOrderRow.tsx:61",
+                              "tag": "span",
+                              "kind": "text",
+                              "text": "so'm",
+                              "classes": "text-xs text-text-secondary",
+                              "rect": {
+                                "x": 331,
+                                "y": 570,
+                                "w": 31,
+                                "h": 15
+                              },
+                              "styles": {
+                                "fontFamily": "Inter",
+                                "fontSize": "12px",
+                                "fontWeight": "400",
+                                "lineHeight": "16px",
+                                "color": "#4e5f7e"
+                              }
+                            },
+                            {
+                              "id": "n72",
+                              "name": "1x Boshlang'ich ingliz tili mashq daftari",
+                              "component": "LinkWithRef",
+                              "componentPath": [
+                                "AdminOrderStats",
+                                "Section",
+                                "AdminOrderRow",
+                                "LinkWithRef"
+                              ],
+                              "sourceFile": "src/entities/admin-order-row/ui/AdminOrderRow.tsx:61",
+                              "tag": "span",
+                              "kind": "text",
+                              "text": "1x Boshlang'ich ingliz tili mashq daftari",
+                              "classes": "text-[13px] leading-[18px] text-text-secondary truncate",
+                              "rect": {
+                                "x": 76,
+                                "y": 591,
+                                "w": 286,
+                                "h": 18
+                              },
+                              "styles": {
+                                "fontFamily": "Inter",
+                                "fontSize": "13px",
+                                "fontWeight": "400",
+                                "lineHeight": "18px",
+                                "color": "#4e5f7e"
+                              }
+                            },
+                            {
+                              "id": "n73",
+                              "name": "span",
+                              "component": "LinkWithRef",
+                              "componentPath": [
+                                "AdminOrderStats",
+                                "Section",
+                                "AdminOrderRow",
+                                "LinkWithRef"
+                              ],
+                              "sourceFile": "src/entities/admin-order-row/ui/AdminOrderRow.tsx:61",
+                              "tag": "span",
+                              "kind": "section",
+                              "classes": "shrink-0 size-1.5 rounded-full bg-danger",
+                              "rect": {
+                                "x": 76,
+                                "y": 616,
+                                "w": 6,
+                                "h": 6
+                              },
+                              "styles": {
+                                "background": "#d4373c",
+                                "borderRadius": "33554400px"
+                              }
+                            },
+                            {
+                              "id": "n74",
+                              "name": "Qayta to'lov",
+                              "component": "LinkWithRef",
+                              "componentPath": [
+                                "AdminOrderStats",
+                                "Section",
+                                "AdminOrderRow",
+                                "LinkWithRef"
+                              ],
+                              "sourceFile": "src/entities/admin-order-row/ui/AdminOrderRow.tsx:61",
+                              "tag": "span",
+                              "kind": "text",
+                              "text": "Qayta to'lov",
+                              "classes": "shrink-0 text-text",
+                              "rect": {
+                                "x": 88,
+                                "y": 611,
+                                "w": 68,
+                                "h": 16
+                              },
+                              "styles": {
+                                "fontFamily": "Inter",
+                                "fontSize": "12px",
+                                "fontWeight": "400",
+                                "lineHeight": "16px",
+                                "color": "#132f61"
+                              }
+                            },
+                            {
+                              "id": "n75",
+                              "name": "· @sardor_a",
+                              "component": "LinkWithRef",
+                              "componentPath": [
+                                "AdminOrderStats",
+                                "Section",
+                                "AdminOrderRow",
+                                "LinkWithRef"
+                              ],
+                              "sourceFile": "src/entities/admin-order-row/ui/AdminOrderRow.tsx:61",
+                              "tag": "span",
+                              "kind": "text",
+                              "text": "· @sardor_a",
+                              "classes": "truncate",
+                              "rect": {
+                                "x": 162,
+                                "y": 611,
+                                "w": 67,
+                                "h": 16
+                              },
+                              "styles": {
+                                "fontFamily": "Inter",
+                                "fontSize": "12px",
+                                "fontWeight": "400",
+                                "lineHeight": "16px",
+                                "color": "#4e5f7e"
+                              }
+                            },
+                            {
+                              "id": "n76",
+                              "name": "1 kun",
+                              "component": "LinkWithRef",
+                              "componentPath": [
+                                "AdminOrderStats",
+                                "Section",
+                                "AdminOrderRow",
+                                "LinkWithRef"
+                              ],
+                              "sourceFile": "src/entities/admin-order-row/ui/AdminOrderRow.tsx:61",
+                              "tag": "span",
+                              "kind": "text",
+                              "text": "1 kun",
+                              "classes": "shrink-0",
+                              "rect": {
+                                "x": 330,
+                                "y": 611,
+                                "w": 32,
+                                "h": 16
+                              },
+                              "styles": {
+                                "fontFamily": "Inter",
+                                "fontSize": "12px",
+                                "fontWeight": "400",
+                                "lineHeight": "16px",
+                                "color": "#4e5f7e"
+                              }
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "id": "n105",
+                  "name": "Section",
+                  "component": "Section",
+                  "componentPath": [
+                    "MarketDetail",
+                    "OrdersView",
+                    "AdminOrderStats",
+                    "Section"
+                  ],
+                  "sourceFile": "src/widgets/admin-order-stats/ui/AdminOrderStats.tsx:188",
+                  "tag": "div",
+                  "kind": "component",
+                  "classes": "flex flex-col gap-2",
+                  "rect": {
+                    "x": 16,
+                    "y": 657,
+                    "w": 358,
+                    "h": 199
+                  },
+                  "styles": {
+                    "gap": "8px"
+                  },
+                  "children": [
+                    {
+                      "id": "n80",
+                      "name": "Yaqinda yakunlangan",
+                      "component": "Section",
+                      "componentPath": [
+                        "MarketDetail",
+                        "OrdersView",
+                        "AdminOrderStats",
+                        "Section"
+                      ],
+                      "sourceFile": "src/widgets/admin-order-stats/ui/AdminOrderStats.tsx:188",
+                      "tag": "h3",
+                      "kind": "text",
+                      "text": "Yaqinda yakunlangan",
+                      "classes": "text-[17px] font-semibold text-text",
+                      "rect": {
+                        "x": 20,
+                        "y": 657,
+                        "w": 174,
+                        "h": 26
+                      },
+                      "styles": {
+                        "fontFamily": "Inter",
+                        "fontSize": "17px",
+                        "fontWeight": "600",
+                        "lineHeight": "26px",
+                        "color": "#132f61"
+                      }
+                    },
+                    {
+                      "id": "n81",
+                      "name": "2 ta",
+                      "component": "Section",
+                      "componentPath": [
+                        "MarketDetail",
+                        "OrdersView",
+                        "AdminOrderStats",
+                        "Section"
+                      ],
+                      "sourceFile": "src/widgets/admin-order-stats/ui/AdminOrderStats.tsx:188",
+                      "tag": "span",
+                      "kind": "text",
+                      "text": "2 ta",
+                      "classes": "text-xs text-text-secondary tabular-nums",
+                      "rect": {
+                        "x": 348,
+                        "y": 663,
+                        "w": 22,
+                        "h": 16
+                      },
+                      "styles": {
+                        "fontFamily": "Inter",
+                        "fontSize": "12px",
+                        "fontWeight": "400",
+                        "lineHeight": "16px",
+                        "color": "#4e5f7e"
+                      }
+                    },
+                    {
+                      "id": "n104",
+                      "name": "div",
+                      "component": "Section",
+                      "componentPath": [
+                        "MarketDetail",
+                        "OrdersView",
+                        "AdminOrderStats",
+                        "Section"
+                      ],
+                      "sourceFile": "src/widgets/admin-order-stats/ui/AdminOrderStats.tsx:188",
+                      "tag": "div",
+                      "kind": "section",
+                      "classes": "rounded-2xl bg-bg-subtle overflow-hidden",
+                      "rect": {
+                        "x": 16,
+                        "y": 690,
+                        "w": 358,
+                        "h": 165
+                      },
+                      "styles": {
+                        "background": "#f3ede4",
+                        "borderRadius": "16px"
+                      },
+                      "children": [
+                        {
+                          "id": "n92",
+                          "name": "LinkWithRef",
+                          "component": "LinkWithRef",
+                          "componentPath": [
+                            "AdminOrderStats",
+                            "Section",
+                            "AdminOrderRow",
+                            "LinkWithRef"
+                          ],
+                          "sourceFile": "src/entities/admin-order-row/ui/AdminOrderRow.tsx:61",
+                          "tag": "a",
+                          "kind": "button",
+                          "classes": "group relative flex items-start gap-3 pl-3 pr-3 py-2.5",
+                          "rect": {
+                            "x": 16,
+                            "y": 690,
+                            "w": 358,
+                            "h": 83
+                          },
+                          "styles": {
+                            "fontFamily": "Inter",
+                            "fontSize": "16px",
+                            "fontWeight": "400",
+                            "lineHeight": "24px",
+                            "color": "#132f61",
+                            "padding": "10px 12px",
+                            "gap": "12px"
+                          },
+                          "children": [
+                            {
+                              "id": "n83",
+                              "name": "UserAvatar",
+                              "component": "UserAvatar",
+                              "componentPath": [
+                                "Section",
+                                "AdminOrderRow",
+                                "LinkWithRef",
+                                "UserAvatar"
+                              ],
+                              "sourceFile": "src/entities/admin-order-row/ui/AdminOrderRow.tsx:65",
+                              "tag": "span",
+                              "kind": "component",
+                              "classes": "relative shrink-0 inline-flex items-center justify-center rounded-full overflow-hidden text-white",
+                              "rect": {
+                                "x": 28,
+                                "y": 700,
+                                "w": 36,
+                                "h": 36
+                              },
+                              "styles": {
+                                "background": "#f3ede4",
+                                "borderRadius": "33554400px"
+                              },
+                              "children": [
+                                {
+                                  "id": "n82",
+                                  "name": "img",
+                                  "component": "UserAvatar",
+                                  "componentPath": [
+                                    "Section",
+                                    "AdminOrderRow",
+                                    "LinkWithRef",
+                                    "UserAvatar"
+                                  ],
+                                  "sourceFile": "src/entities/admin-order-row/ui/AdminOrderRow.tsx:65",
+                                  "tag": "img",
+                                  "kind": "image",
+                                  "classes": "w-full h-full object-cover",
+                                  "rect": {
+                                    "x": 28,
+                                    "y": 700,
+                                    "w": 36,
+                                    "h": 36
+                                  },
+                                  "styles": {}
+                                }
+                              ]
+                            },
+                            {
+                              "id": "n84",
+                              "name": "Nilufar Toshmatova",
+                              "component": "LinkWithRef",
+                              "componentPath": [
+                                "AdminOrderStats",
+                                "Section",
+                                "AdminOrderRow",
+                                "LinkWithRef"
+                              ],
+                              "sourceFile": "src/entities/admin-order-row/ui/AdminOrderRow.tsx:61",
+                              "tag": "span",
+                              "kind": "text",
+                              "text": "Nilufar Toshmatova",
+                              "classes": "text-[15px] leading-5 text-text font-medium truncate",
+                              "rect": {
+                                "x": 76,
+                                "y": 703,
+                                "w": 138,
+                                "h": 20
+                              },
+                              "styles": {
+                                "fontFamily": "Inter",
+                                "fontSize": "15px",
+                                "fontWeight": "500",
+                                "lineHeight": "20px",
+                                "color": "#132f61"
+                              }
+                            },
+                            {
+                              "id": "n85",
+                              "name": "250 ming",
+                              "component": "LinkWithRef",
+                              "componentPath": [
+                                "AdminOrderStats",
+                                "Section",
+                                "AdminOrderRow",
+                                "LinkWithRef"
+                              ],
+                              "sourceFile": "src/entities/admin-order-row/ui/AdminOrderRow.tsx:61",
+                              "tag": "span",
+                              "kind": "text",
+                              "text": "250 ming",
+                              "classes": "text-[15px] text-text font-semibold tabular-nums",
+                              "rect": {
+                                "x": 262,
+                                "y": 703,
+                                "w": 69,
+                                "h": 19
+                              },
+                              "styles": {
+                                "fontFamily": "Inter",
+                                "fontSize": "15px",
+                                "fontWeight": "600",
+                                "lineHeight": "23px",
+                                "color": "#132f61"
+                              }
+                            },
+                            {
+                              "id": "n86",
+                              "name": "so'm",
+                              "component": "LinkWithRef",
+                              "componentPath": [
+                                "AdminOrderStats",
+                                "Section",
+                                "AdminOrderRow",
+                                "LinkWithRef"
+                              ],
+                              "sourceFile": "src/entities/admin-order-row/ui/AdminOrderRow.tsx:61",
+                              "tag": "span",
+                              "kind": "text",
+                              "text": "so'm",
+                              "classes": "text-xs text-text-secondary",
+                              "rect": {
+                                "x": 331,
+                                "y": 706,
+                                "w": 31,
+                                "h": 15
+                              },
+                              "styles": {
+                                "fontFamily": "Inter",
+                                "fontSize": "12px",
+                                "fontWeight": "400",
+                                "lineHeight": "16px",
+                                "color": "#4e5f7e"
+                              }
+                            },
+                            {
+                              "id": "n87",
+                              "name": "1x Ota-ona to'plami",
+                              "component": "LinkWithRef",
+                              "componentPath": [
+                                "AdminOrderStats",
+                                "Section",
+                                "AdminOrderRow",
+                                "LinkWithRef"
+                              ],
+                              "sourceFile": "src/entities/admin-order-row/ui/AdminOrderRow.tsx:61",
+                              "tag": "span",
+                              "kind": "text",
+                              "text": "1x Ota-ona to'plami",
+                              "classes": "text-[13px] leading-[18px] text-text-secondary truncate",
+                              "rect": {
+                                "x": 76,
+                                "y": 727,
+                                "w": 286,
+                                "h": 18
+                              },
+                              "styles": {
+                                "fontFamily": "Inter",
+                                "fontSize": "13px",
+                                "fontWeight": "400",
+                                "lineHeight": "18px",
+                                "color": "#4e5f7e"
+                              }
+                            },
+                            {
+                              "id": "n88",
+                              "name": "span",
+                              "component": "LinkWithRef",
+                              "componentPath": [
+                                "AdminOrderStats",
+                                "Section",
+                                "AdminOrderRow",
+                                "LinkWithRef"
+                              ],
+                              "sourceFile": "src/entities/admin-order-row/ui/AdminOrderRow.tsx:61",
+                              "tag": "span",
+                              "kind": "section",
+                              "classes": "shrink-0 size-1.5 rounded-full bg-success",
+                              "rect": {
+                                "x": 76,
+                                "y": 752,
+                                "w": 6,
+                                "h": 6
+                              },
+                              "styles": {
+                                "background": "#218653",
+                                "borderRadius": "33554400px"
+                              }
+                            },
+                            {
+                              "id": "n89",
+                              "name": "Qabul qilindi",
+                              "component": "LinkWithRef",
+                              "componentPath": [
+                                "AdminOrderStats",
+                                "Section",
+                                "AdminOrderRow",
+                                "LinkWithRef"
+                              ],
+                              "sourceFile": "src/entities/admin-order-row/ui/AdminOrderRow.tsx:61",
+                              "tag": "span",
+                              "kind": "text",
+                              "text": "Qabul qilindi",
+                              "classes": "shrink-0 text-text",
+                              "rect": {
+                                "x": 88,
+                                "y": 747,
+                                "w": 70,
+                                "h": 16
+                              },
+                              "styles": {
+                                "fontFamily": "Inter",
+                                "fontSize": "12px",
+                                "fontWeight": "400",
+                                "lineHeight": "16px",
+                                "color": "#132f61"
+                              }
+                            },
+                            {
+                              "id": "n90",
+                              "name": "· @nilufar_t",
+                              "component": "LinkWithRef",
+                              "componentPath": [
+                                "AdminOrderStats",
+                                "Section",
+                                "AdminOrderRow",
+                                "LinkWithRef"
+                              ],
+                              "sourceFile": "src/entities/admin-order-row/ui/AdminOrderRow.tsx:61",
+                              "tag": "span",
+                              "kind": "text",
+                              "text": "· @nilufar_t",
+                              "classes": "truncate",
+                              "rect": {
+                                "x": 164,
+                                "y": 747,
+                                "w": 63,
+                                "h": 16
+                              },
+                              "styles": {
+                                "fontFamily": "Inter",
+                                "fontSize": "12px",
+                                "fontWeight": "400",
+                                "lineHeight": "16px",
+                                "color": "#4e5f7e"
+                              }
+                            },
+                            {
+                              "id": "n91",
+                              "name": "Kecha, 16:12",
+                              "component": "LinkWithRef",
+                              "componentPath": [
+                                "AdminOrderStats",
+                                "Section",
+                                "AdminOrderRow",
+                                "LinkWithRef"
+                              ],
+                              "sourceFile": "src/entities/admin-order-row/ui/AdminOrderRow.tsx:61",
+                              "tag": "span",
+                              "kind": "text",
+                              "text": "Kecha, 16:12",
+                              "classes": "shrink-0",
+                              "rect": {
+                                "x": 286,
+                                "y": 747,
+                                "w": 76,
+                                "h": 16
+                              },
+                              "styles": {
+                                "fontFamily": "Inter",
+                                "fontSize": "12px",
+                                "fontWeight": "400",
+                                "lineHeight": "16px",
+                                "color": "#4e5f7e"
+                              }
+                            }
+                          ]
+                        },
+                        {
+                          "id": "n103",
+                          "name": "LinkWithRef",
+                          "component": "LinkWithRef",
+                          "componentPath": [
+                            "AdminOrderStats",
+                            "Section",
+                            "AdminOrderRow",
+                            "LinkWithRef"
+                          ],
+                          "sourceFile": "src/entities/admin-order-row/ui/AdminOrderRow.tsx:61",
+                          "tag": "a",
+                          "kind": "button",
+                          "classes": "group relative flex items-start gap-3 pl-3 pr-3 py-2.5",
+                          "rect": {
+                            "x": 16,
+                            "y": 773,
+                            "w": 358,
+                            "h": 83
+                          },
+                          "styles": {
+                            "fontFamily": "Inter",
+                            "fontSize": "16px",
+                            "fontWeight": "400",
+                            "lineHeight": "24px",
+                            "color": "#132f61",
+                            "padding": "10px 12px",
+                            "gap": "12px"
+                          },
+                          "children": [
+                            {
+                              "id": "n94",
+                              "name": "UserAvatar",
+                              "component": "UserAvatar",
+                              "componentPath": [
+                                "Section",
+                                "AdminOrderRow",
+                                "LinkWithRef",
+                                "UserAvatar"
+                              ],
+                              "sourceFile": "src/entities/admin-order-row/ui/AdminOrderRow.tsx:65",
+                              "tag": "span",
+                              "kind": "component",
+                              "classes": "relative shrink-0 inline-flex items-center justify-center rounded-full overflow-hidden text-white",
+                              "rect": {
+                                "x": 28,
+                                "y": 783,
+                                "w": 36,
+                                "h": 36
+                              },
+                              "styles": {
+                                "background": "#f3ede4",
+                                "borderRadius": "33554400px"
+                              },
+                              "children": [
+                                {
+                                  "id": "n93",
+                                  "name": "img",
+                                  "component": "UserAvatar",
+                                  "componentPath": [
+                                    "Section",
+                                    "AdminOrderRow",
+                                    "LinkWithRef",
+                                    "UserAvatar"
+                                  ],
+                                  "sourceFile": "src/entities/admin-order-row/ui/AdminOrderRow.tsx:65",
+                                  "tag": "img",
+                                  "kind": "image",
+                                  "classes": "w-full h-full object-cover",
+                                  "rect": {
+                                    "x": 28,
+                                    "y": 783,
+                                    "w": 36,
+                                    "h": 36
+                                  },
+                                  "styles": {}
+                                }
+                              ]
+                            },
+                            {
+                              "id": "n95",
+                              "name": "Dilnoza Rustamova",
+                              "component": "LinkWithRef",
+                              "componentPath": [
+                                "AdminOrderStats",
+                                "Section",
+                                "AdminOrderRow",
+                                "LinkWithRef"
+                              ],
+                              "sourceFile": "src/entities/admin-order-row/ui/AdminOrderRow.tsx:61",
+                              "tag": "span",
+                              "kind": "text",
+                              "text": "Dilnoza Rustamova",
+                              "classes": "text-[15px] leading-5 text-text font-medium truncate",
+                              "rect": {
+                                "x": 76,
+                                "y": 786,
+                                "w": 136,
+                                "h": 20
+                              },
+                              "styles": {
+                                "fontFamily": "Inter",
+                                "fontSize": "15px",
+                                "fontWeight": "500",
+                                "lineHeight": "20px",
+                                "color": "#132f61"
+                              }
+                            },
+                            {
+                              "id": "n96",
+                              "name": "88 ming",
+                              "component": "LinkWithRef",
+                              "componentPath": [
+                                "AdminOrderStats",
+                                "Section",
+                                "AdminOrderRow",
+                                "LinkWithRef"
+                              ],
+                              "sourceFile": "src/entities/admin-order-row/ui/AdminOrderRow.tsx:61",
+                              "tag": "span",
+                              "kind": "text",
+                              "text": "88 ming",
+                              "classes": "text-[15px] text-text font-semibold tabular-nums",
+                              "rect": {
+                                "x": 272,
+                                "y": 786,
+                                "w": 59,
+                                "h": 19
+                              },
+                              "styles": {
+                                "fontFamily": "Inter",
+                                "fontSize": "15px",
+                                "fontWeight": "600",
+                                "lineHeight": "23px",
+                                "color": "#132f61"
+                              }
+                            },
+                            {
+                              "id": "n97",
+                              "name": "so'm",
+                              "component": "LinkWithRef",
+                              "componentPath": [
+                                "AdminOrderStats",
+                                "Section",
+                                "AdminOrderRow",
+                                "LinkWithRef"
+                              ],
+                              "sourceFile": "src/entities/admin-order-row/ui/AdminOrderRow.tsx:61",
+                              "tag": "span",
+                              "kind": "text",
+                              "text": "so'm",
+                              "classes": "text-xs text-text-secondary",
+                              "rect": {
+                                "x": 331,
+                                "y": 789,
+                                "w": 31,
+                                "h": 15
+                              },
+                              "styles": {
+                                "fontFamily": "Inter",
+                                "fontSize": "12px",
+                                "fontWeight": "400",
+                                "lineHeight": "16px",
+                                "color": "#4e5f7e"
+                              }
+                            },
+                            {
+                              "id": "n98",
+                              "name": "1x Montessori uy mashg'ulotlari (0-6 yosh)",
+                              "component": "LinkWithRef",
+                              "componentPath": [
+                                "AdminOrderStats",
+                                "Section",
+                                "AdminOrderRow",
+                                "LinkWithRef"
+                              ],
+                              "sourceFile": "src/entities/admin-order-row/ui/AdminOrderRow.tsx:61",
+                              "tag": "span",
+                              "kind": "text",
+                              "text": "1x Montessori uy mashg'ulotlari (0-6 yosh)",
+                              "classes": "text-[13px] leading-[18px] text-text-secondary truncate",
+                              "rect": {
+                                "x": 76,
+                                "y": 809,
+                                "w": 286,
+                                "h": 18
+                              },
+                              "styles": {
+                                "fontFamily": "Inter",
+                                "fontSize": "13px",
+                                "fontWeight": "400",
+                                "lineHeight": "18px",
+                                "color": "#4e5f7e"
+                              }
+                            },
+                            {
+                              "id": "n99",
+                              "name": "span",
+                              "component": "LinkWithRef",
+                              "componentPath": [
+                                "AdminOrderStats",
+                                "Section",
+                                "AdminOrderRow",
+                                "LinkWithRef"
+                              ],
+                              "sourceFile": "src/entities/admin-order-row/ui/AdminOrderRow.tsx:61",
+                              "tag": "span",
+                              "kind": "section",
+                              "classes": "shrink-0 size-1.5 rounded-full bg-success",
+                              "rect": {
+                                "x": 76,
+                                "y": 834,
+                                "w": 6,
+                                "h": 6
+                              },
+                              "styles": {
+                                "background": "#218653",
+                                "borderRadius": "33554400px"
+                              }
+                            },
+                            {
+                              "id": "n100",
+                              "name": "Yetkazildi",
+                              "component": "LinkWithRef",
+                              "componentPath": [
+                                "AdminOrderStats",
+                                "Section",
+                                "AdminOrderRow",
+                                "LinkWithRef"
+                              ],
+                              "sourceFile": "src/entities/admin-order-row/ui/AdminOrderRow.tsx:61",
+                              "tag": "span",
+                              "kind": "text",
+                              "text": "Yetkazildi",
+                              "classes": "shrink-0 text-text",
+                              "rect": {
+                                "x": 88,
+                                "y": 829,
+                                "w": 54,
+                                "h": 16
+                              },
+                              "styles": {
+                                "fontFamily": "Inter",
+                                "fontSize": "12px",
+                                "fontWeight": "400",
+                                "lineHeight": "16px",
+                                "color": "#132f61"
+                              }
+                            },
+                            {
+                              "id": "n101",
+                              "name": "· @dilnoza_r",
+                              "component": "LinkWithRef",
+                              "componentPath": [
+                                "AdminOrderStats",
+                                "Section",
+                                "AdminOrderRow",
+                                "LinkWithRef"
+                              ],
+                              "sourceFile": "src/entities/admin-order-row/ui/AdminOrderRow.tsx:61",
+                              "tag": "span",
+                              "kind": "text",
+                              "text": "· @dilnoza_r",
+                              "classes": "truncate",
+                              "rect": {
+                                "x": 148,
+                                "y": 829,
+                                "w": 69,
+                                "h": 16
+                              },
+                              "styles": {
+                                "fontFamily": "Inter",
+                                "fontSize": "12px",
+                                "fontWeight": "400",
+                                "lineHeight": "16px",
+                                "color": "#4e5f7e"
+                              }
+                            },
+                            {
+                              "id": "n102",
+                              "name": "22 Dekabr, 16:12",
+                              "component": "LinkWithRef",
+                              "componentPath": [
+                                "AdminOrderStats",
+                                "Section",
+                                "AdminOrderRow",
+                                "LinkWithRef"
+                              ],
+                              "sourceFile": "src/entities/admin-order-row/ui/AdminOrderRow.tsx:61",
+                              "tag": "span",
+                              "kind": "text",
+                              "text": "22 Dekabr, 16:12",
+                              "classes": "shrink-0",
+                              "rect": {
+                                "x": 262,
+                                "y": 829,
+                                "w": 100,
+                                "h": 16
+                              },
+                              "styles": {
+                                "fontFamily": "Inter",
+                                "fontSize": "12px",
+                                "fontWeight": "400",
+                                "lineHeight": "16px",
+                                "color": "#4e5f7e"
+                              }
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "n122",
+          "name": "OwnerDock",
+          "component": "OwnerDock",
+          "componentPath": [
+            "DataRoutes",
+            "RenderErrorBoundary",
+            "MarketDetail",
+            "OwnerDock"
+          ],
+          "sourceFile": "src/pages/market/market-detail/ui/MarketDetail.tsx:566",
+          "tag": "nav",
+          "kind": "component",
+          "classes": "rd-dock grid gap-1",
+          "rect": {
+            "x": 12,
+            "y": 1033,
+            "w": 366,
+            "h": 62
+          },
+          "styles": {
+            "background": "#ffffffe0",
+            "borderRadius": "22px",
+            "padding": "6px",
+            "gap": "4px",
+            "border": "1px solid #132f6117"
+          },
+          "children": [
+            {
+              "id": "n110",
+              "name": "button",
+              "component": "OwnerDock",
+              "componentPath": [
+                "DataRoutes",
+                "RenderErrorBoundary",
+                "MarketDetail",
+                "OwnerDock"
+              ],
+              "sourceFile": "src/pages/market/market-detail/ui/MarketDetail.tsx:566",
+              "tag": "button",
+              "kind": "button",
+              "classes": "rd-press relative flex h-12 min-w-0 flex-col items-center justify-center",
+              "rect": {
+                "x": 19,
+                "y": 1040,
+                "w": 85,
+                "h": 48
+              },
+              "styles": {
+                "fontFamily": "Inter",
+                "fontSize": "11px",
+                "fontWeight": "600",
+                "lineHeight": "16px",
+                "color": "#4e5f7e",
+                "borderRadius": "16px",
+                "gap": "2px"
+              },
+              "children": [
+                {
+                  "id": "n108",
+                  "name": "House",
+                  "component": "House",
+                  "componentPath": [
+                    "RenderErrorBoundary",
+                    "MarketDetail",
+                    "OwnerDock",
+                    "House"
+                  ],
+                  "sourceFile": "src/pages/market/market-detail/ui/MarketDetail.tsx:457",
+                  "tag": "svg",
+                  "kind": "component",
+                  "rect": {
+                    "x": 52,
+                    "y": 1048,
+                    "w": 19,
+                    "h": 19
+                  },
+                  "styles": {}
+                },
+                {
+                  "id": "n109",
+                  "name": "Asosiy",
+                  "component": "OwnerDock",
+                  "componentPath": [
+                    "DataRoutes",
+                    "RenderErrorBoundary",
+                    "MarketDetail",
+                    "OwnerDock"
+                  ],
+                  "sourceFile": "src/pages/market/market-detail/ui/MarketDetail.tsx:566",
+                  "tag": "span",
+                  "kind": "text",
+                  "text": "Asosiy",
+                  "classes": "max-w-full truncate px-0.5 leading-none",
+                  "rect": {
+                    "x": 42,
+                    "y": 1070,
+                    "w": 38,
+                    "h": 11
+                  },
+                  "styles": {
+                    "fontFamily": "Inter",
+                    "fontSize": "11px",
+                    "fontWeight": "600",
+                    "lineHeight": "11px",
+                    "color": "#4e5f7e",
+                    "padding": "0px 2px"
+                  }
+                }
+              ]
+            },
+            {
+              "id": "n114",
+              "name": "button",
+              "component": "OwnerDock",
+              "componentPath": [
+                "DataRoutes",
+                "RenderErrorBoundary",
+                "MarketDetail",
+                "OwnerDock"
+              ],
+              "sourceFile": "src/pages/market/market-detail/ui/MarketDetail.tsx:566",
+              "tag": "button",
+              "kind": "button",
+              "classes": "rd-press relative flex h-12 min-w-0 flex-col items-center justify-center",
+              "rect": {
+                "x": 108,
+                "y": 1040,
+                "w": 85,
+                "h": 48
+              },
+              "styles": {
+                "fontFamily": "Inter",
+                "fontSize": "11px",
+                "fontWeight": "600",
+                "lineHeight": "16px",
+                "color": "#ffffff",
+                "background": "#132f61",
+                "borderRadius": "16px",
+                "gap": "2px"
+              },
+              "children": [
+                {
+                  "id": "n111",
+                  "name": "ShoppingBag",
+                  "component": "ShoppingBag",
+                  "componentPath": [
+                    "RenderErrorBoundary",
+                    "MarketDetail",
+                    "OwnerDock",
+                    "ShoppingBag"
+                  ],
+                  "sourceFile": "src/pages/market/market-detail/ui/MarketDetail.tsx:465",
+                  "tag": "svg",
+                  "kind": "component",
+                  "rect": {
+                    "x": 141,
+                    "y": 1048,
+                    "w": 19,
+                    "h": 19
+                  },
+                  "styles": {}
+                },
+                {
+                  "id": "n112",
+                  "name": "2",
+                  "component": "OwnerDock",
+                  "componentPath": [
+                    "DataRoutes",
+                    "RenderErrorBoundary",
+                    "MarketDetail",
+                    "OwnerDock"
+                  ],
+                  "sourceFile": "src/pages/market/market-detail/ui/MarketDetail.tsx:566",
+                  "tag": "span",
+                  "kind": "text",
+                  "text": "2",
+                  "classes": "rd-number absolute -right-2.5 -top-1.5 min-w-[16px] rounded-full bg-accent px-1",
+                  "rect": {
+                    "x": 154,
+                    "y": 1042,
+                    "w": 16,
+                    "h": 16
+                  },
+                  "styles": {
+                    "fontFamily": "Inter",
+                    "fontSize": "10px",
+                    "fontWeight": "700",
+                    "lineHeight": "16px",
+                    "color": "#ffffff",
+                    "background": "#ee5128",
+                    "borderRadius": "33554400px",
+                    "padding": "0px 4px"
+                  }
+                },
+                {
+                  "id": "n113",
+                  "name": "Buyurtmalar",
+                  "component": "OwnerDock",
+                  "componentPath": [
+                    "DataRoutes",
+                    "RenderErrorBoundary",
+                    "MarketDetail",
+                    "OwnerDock"
+                  ],
+                  "sourceFile": "src/pages/market/market-detail/ui/MarketDetail.tsx:566",
+                  "tag": "span",
+                  "kind": "text",
+                  "text": "Buyurtmalar",
+                  "classes": "max-w-full truncate px-0.5 leading-none",
+                  "rect": {
+                    "x": 117,
+                    "y": 1070,
+                    "w": 66,
+                    "h": 11
+                  },
+                  "styles": {
+                    "fontFamily": "Inter",
+                    "fontSize": "11px",
+                    "fontWeight": "600",
+                    "lineHeight": "11px",
+                    "color": "#ffffff",
+                    "padding": "0px 2px"
+                  }
+                }
+              ]
+            },
+            {
+              "id": "n117",
+              "name": "button",
+              "component": "OwnerDock",
+              "componentPath": [
+                "DataRoutes",
+                "RenderErrorBoundary",
+                "MarketDetail",
+                "OwnerDock"
+              ],
+              "sourceFile": "src/pages/market/market-detail/ui/MarketDetail.tsx:566",
+              "tag": "button",
+              "kind": "button",
+              "classes": "rd-press relative flex h-12 min-w-0 flex-col items-center justify-center",
+              "rect": {
+                "x": 197,
+                "y": 1040,
+                "w": 85,
+                "h": 48
+              },
+              "styles": {
+                "fontFamily": "Inter",
+                "fontSize": "11px",
+                "fontWeight": "600",
+                "lineHeight": "16px",
+                "color": "#4e5f7e",
+                "borderRadius": "16px",
+                "gap": "2px"
+              },
+              "children": [
+                {
+                  "id": "n115",
+                  "name": "Package",
+                  "component": "Package",
+                  "componentPath": [
+                    "RenderErrorBoundary",
+                    "MarketDetail",
+                    "OwnerDock",
+                    "Package"
+                  ],
+                  "sourceFile": "src/pages/market/market-detail/ui/MarketDetail.tsx:474",
+                  "tag": "svg",
+                  "kind": "component",
+                  "rect": {
+                    "x": 230,
+                    "y": 1048,
+                    "w": 19,
+                    "h": 19
+                  },
+                  "styles": {}
+                },
+                {
+                  "id": "n116",
+                  "name": "Mahsulotlar",
+                  "component": "OwnerDock",
+                  "componentPath": [
+                    "DataRoutes",
+                    "RenderErrorBoundary",
+                    "MarketDetail",
+                    "OwnerDock"
+                  ],
+                  "sourceFile": "src/pages/market/market-detail/ui/MarketDetail.tsx:566",
+                  "tag": "span",
+                  "kind": "text",
+                  "text": "Mahsulotlar",
+                  "classes": "max-w-full truncate px-0.5 leading-none",
+                  "rect": {
+                    "x": 207,
+                    "y": 1070,
+                    "w": 64,
+                    "h": 11
+                  },
+                  "styles": {
+                    "fontFamily": "Inter",
+                    "fontSize": "11px",
+                    "fontWeight": "600",
+                    "lineHeight": "11px",
+                    "color": "#4e5f7e",
+                    "padding": "0px 2px"
+                  }
+                }
+              ]
+            },
+            {
+              "id": "n121",
+              "name": "button",
+              "component": "OwnerDock",
+              "componentPath": [
+                "DataRoutes",
+                "RenderErrorBoundary",
+                "MarketDetail",
+                "OwnerDock"
+              ],
+              "sourceFile": "src/pages/market/market-detail/ui/MarketDetail.tsx:566",
+              "tag": "button",
+              "kind": "button",
+              "classes": "rd-press relative flex h-12 min-w-0 flex-col items-center justify-center",
+              "rect": {
+                "x": 286,
+                "y": 1040,
+                "w": 85,
+                "h": 48
+              },
+              "styles": {
+                "fontFamily": "Inter",
+                "fontSize": "11px",
+                "fontWeight": "600",
+                "lineHeight": "16px",
+                "color": "#4e5f7e",
+                "borderRadius": "16px",
+                "gap": "2px"
+              },
+              "children": [
+                {
+                  "id": "n118",
+                  "name": "Settings",
+                  "component": "Settings",
+                  "componentPath": [
+                    "RenderErrorBoundary",
+                    "MarketDetail",
+                    "OwnerDock",
+                    "Settings"
+                  ],
+                  "sourceFile": "src/pages/market/market-detail/ui/MarketDetail.tsx:481",
+                  "tag": "svg",
+                  "kind": "component",
+                  "rect": {
+                    "x": 319,
+                    "y": 1048,
+                    "w": 19,
+                    "h": 19
+                  },
+                  "styles": {}
+                },
+                {
+                  "id": "n119",
+                  "name": "span",
+                  "component": "OwnerDock",
+                  "componentPath": [
+                    "DataRoutes",
+                    "RenderErrorBoundary",
+                    "MarketDetail",
+                    "OwnerDock"
+                  ],
+                  "sourceFile": "src/pages/market/market-detail/ui/MarketDetail.tsx:566",
+                  "tag": "span",
+                  "kind": "section",
+                  "classes": "absolute -right-1 -top-0.5 h-2 w-2 rounded-full bg-accent ring-2",
+                  "rect": {
+                    "x": 334,
+                    "y": 1046,
+                    "w": 8,
+                    "h": 8
+                  },
+                  "styles": {
+                    "background": "#ee5128",
+                    "borderRadius": "33554400px"
+                  }
+                },
+                {
+                  "id": "n120",
+                  "name": "Sozlamalar",
+                  "component": "OwnerDock",
+                  "componentPath": [
+                    "DataRoutes",
+                    "RenderErrorBoundary",
+                    "MarketDetail",
+                    "OwnerDock"
+                  ],
+                  "sourceFile": "src/pages/market/market-detail/ui/MarketDetail.tsx:566",
+                  "tag": "span",
+                  "kind": "text",
+                  "text": "Sozlamalar",
+                  "classes": "max-w-full truncate px-0.5 leading-none",
+                  "rect": {
+                    "x": 298,
+                    "y": 1070,
+                    "w": 60,
+                    "h": 11
+                  },
+                  "styles": {
+                    "fontFamily": "Inter",
+                    "fontSize": "11px",
+                    "fontWeight": "600",
+                    "lineHeight": "11px",
+                    "color": "#4e5f7e",
+                    "padding": "0px 2px"
+                  }
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

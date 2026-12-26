@@ -1,0 +1,2328 @@
+{
+  "version": 1,
+  "screenId": "a-fee",
+  "width": 390,
+  "height": 1483,
+  "capturedAt": "2026-12-24 20:13",
+  "nodeCount": 81,
+  "nodes": [
+    {
+      "id": "n81",
+      "name": "RenderErrorBoundary",
+      "component": "RenderErrorBoundary",
+      "componentPath": [
+        "DataRoutes",
+        "RenderErrorBoundary"
+      ],
+      "sourceFile": "src/app/App.tsx:8",
+      "tag": "div",
+      "kind": "component",
+      "classes": "min-h-screen",
+      "rect": {
+        "x": 0,
+        "y": 0,
+        "w": 390,
+        "h": 1483
+      },
+      "styles": {},
+      "children": [
+        {
+          "id": "n80",
+          "name": "MarketSubscription",
+          "component": "MarketSubscription",
+          "componentPath": [
+            "DataRoutes",
+            "RenderErrorBoundary",
+            "MarketSubscription"
+          ],
+          "sourceFile": "src/shared/layouts/base-layout/BaseLayout.tsx:65",
+          "tag": "div",
+          "kind": "component",
+          "classes": "rd-container flex flex-col gap-4",
+          "rect": {
+            "x": 0,
+            "y": 0,
+            "w": 390,
+            "h": 1483
+          },
+          "styles": {
+            "padding": "16px 16px 32px 16px",
+            "gap": "16px"
+          },
+          "children": [
+            {
+              "id": "n3",
+              "name": "ScreenTitle",
+              "component": "ScreenTitle",
+              "componentPath": [
+                "DataRoutes",
+                "RenderErrorBoundary",
+                "MarketSubscription",
+                "ScreenTitle"
+              ],
+              "sourceFile": "src/pages/market/market-subscription/ui/MarketSubscription.tsx:257",
+              "tag": "header",
+              "kind": "component",
+              "classes": "rd-rise flex items-end justify-between gap-3 pb-1",
+              "rect": {
+                "x": 16,
+                "y": 16,
+                "w": 358,
+                "h": 59
+              },
+              "styles": {
+                "padding": "0px 0px 4px 0px",
+                "gap": "12px"
+              },
+              "children": [
+                {
+                  "id": "n1",
+                  "name": "Do'kon to'lovi",
+                  "component": "ScreenTitle",
+                  "componentPath": [
+                    "DataRoutes",
+                    "RenderErrorBoundary",
+                    "MarketSubscription",
+                    "ScreenTitle"
+                  ],
+                  "sourceFile": "src/pages/market/market-subscription/ui/MarketSubscription.tsx:257",
+                  "tag": "h1",
+                  "kind": "text",
+                  "text": "Do'kon to'lovi",
+                  "classes": "text-[1.625rem] font-semibold leading-tight tracking-[-0.025em] text-text",
+                  "rect": {
+                    "x": 16,
+                    "y": 16,
+                    "w": 203,
+                    "h": 33
+                  },
+                  "styles": {
+                    "fontFamily": "Inter",
+                    "fontSize": "26px",
+                    "fontWeight": "600",
+                    "lineHeight": "33px",
+                    "color": "#132f61"
+                  }
+                },
+                {
+                  "id": "n2",
+                  "name": "Qachon va qancha to'lashingiz",
+                  "component": "ScreenTitle",
+                  "componentPath": [
+                    "DataRoutes",
+                    "RenderErrorBoundary",
+                    "MarketSubscription",
+                    "ScreenTitle"
+                  ],
+                  "sourceFile": "src/pages/market/market-subscription/ui/MarketSubscription.tsx:257",
+                  "tag": "p",
+                  "kind": "text",
+                  "text": "Qachon va qancha to'lashingiz",
+                  "classes": "mt-0.5 text-sm text-text-secondary",
+                  "rect": {
+                    "x": 16,
+                    "y": 51,
+                    "w": 203,
+                    "h": 20
+                  },
+                  "styles": {
+                    "fontFamily": "Inter",
+                    "fontSize": "14px",
+                    "fontWeight": "400",
+                    "lineHeight": "20px",
+                    "color": "#4e5f7e"
+                  }
+                }
+              ]
+            },
+            {
+              "id": "n23",
+              "name": "FeeDashboard",
+              "component": "FeeDashboard",
+              "componentPath": [
+                "DataRoutes",
+                "RenderErrorBoundary",
+                "MarketSubscription",
+                "FeeDashboard"
+              ],
+              "sourceFile": "src/pages/market/market-subscription/ui/MarketSubscription.tsx:325",
+              "tag": "section",
+              "kind": "component",
+              "classes": "rd-reveal overflow-hidden rounded-3xl p-5 text-white shadow-lg",
+              "rect": {
+                "x": 16,
+                "y": 91,
+                "w": 358,
+                "h": 416
+              },
+              "styles": {
+                "borderRadius": "24px",
+                "padding": "20px"
+              },
+              "children": [
+                {
+                  "id": "n4",
+                  "name": "Dekabr savdosi",
+                  "component": "FeeDashboard",
+                  "componentPath": [
+                    "DataRoutes",
+                    "RenderErrorBoundary",
+                    "MarketSubscription",
+                    "FeeDashboard"
+                  ],
+                  "sourceFile": "src/pages/market/market-subscription/ui/MarketSubscription.tsx:325",
+                  "tag": "p",
+                  "kind": "text",
+                  "text": "Dekabr savdosi",
+                  "classes": "text-xs font-semibold uppercase tracking-wide text-white/70",
+                  "rect": {
+                    "x": 36,
+                    "y": 115,
+                    "w": 109,
+                    "h": 16
+                  },
+                  "styles": {
+                    "fontFamily": "Inter",
+                    "fontSize": "12px",
+                    "fontWeight": "600",
+                    "lineHeight": "16px"
+                  }
+                },
+                {
+                  "id": "n5",
+                  "name": "● Do'kon ochiq",
+                  "component": "FeeDashboard",
+                  "componentPath": [
+                    "DataRoutes",
+                    "RenderErrorBoundary",
+                    "MarketSubscription",
+                    "FeeDashboard"
+                  ],
+                  "sourceFile": "src/pages/market/market-subscription/ui/MarketSubscription.tsx:325",
+                  "tag": "span",
+                  "kind": "text",
+                  "text": "● Do'kon ochiq",
+                  "classes": "rounded-full px-2.5 py-1 text-[11px] font-semibold bg-white/15 text-white",
+                  "rect": {
+                    "x": 251,
+                    "y": 111,
+                    "w": 103,
+                    "h": 25
+                  },
+                  "styles": {
+                    "fontFamily": "Inter",
+                    "fontSize": "11px",
+                    "fontWeight": "600",
+                    "lineHeight": "17px",
+                    "color": "#ffffff",
+                    "borderRadius": "33554400px",
+                    "padding": "4px 10px"
+                  }
+                },
+                {
+                  "id": "n6",
+                  "name": "svg",
+                  "component": "FeeDashboard",
+                  "componentPath": [
+                    "DataRoutes",
+                    "RenderErrorBoundary",
+                    "MarketSubscription",
+                    "FeeDashboard"
+                  ],
+                  "sourceFile": "src/pages/market/market-subscription/ui/MarketSubscription.tsx:325",
+                  "tag": "svg",
+                  "kind": "image",
+                  "rect": {
+                    "x": 36,
+                    "y": 147,
+                    "w": 128,
+                    "h": 128
+                  },
+                  "styles": {}
+                },
+                {
+                  "id": "n7",
+                  "name": "136%",
+                  "component": "FeeDashboard",
+                  "componentPath": [
+                    "DataRoutes",
+                    "RenderErrorBoundary",
+                    "MarketSubscription",
+                    "FeeDashboard"
+                  ],
+                  "sourceFile": "src/pages/market/market-subscription/ui/MarketSubscription.tsx:325",
+                  "tag": "span",
+                  "kind": "text",
+                  "text": "136%",
+                  "classes": "text-3xl font-bold tabular-nums leading-none",
+                  "rect": {
+                    "x": 57,
+                    "y": 186,
+                    "w": 86,
+                    "h": 30
+                  },
+                  "styles": {
+                    "fontFamily": "Inter",
+                    "fontSize": "30px",
+                    "fontWeight": "700",
+                    "lineHeight": "30px",
+                    "color": "#ffffff"
+                  }
+                },
+                {
+                  "id": "n8",
+                  "name": "chegaradan",
+                  "component": "FeeDashboard",
+                  "componentPath": [
+                    "DataRoutes",
+                    "RenderErrorBoundary",
+                    "MarketSubscription",
+                    "FeeDashboard"
+                  ],
+                  "sourceFile": "src/pages/market/market-subscription/ui/MarketSubscription.tsx:325",
+                  "tag": "span",
+                  "kind": "text",
+                  "text": "chegaradan",
+                  "classes": "mt-1 text-[11px] text-white/70",
+                  "rect": {
+                    "x": 69,
+                    "y": 220,
+                    "w": 62,
+                    "h": 17
+                  },
+                  "styles": {
+                    "fontFamily": "Inter",
+                    "fontSize": "11px",
+                    "fontWeight": "400",
+                    "lineHeight": "17px"
+                  }
+                },
+                {
+                  "id": "n9",
+                  "name": "6,8 mln",
+                  "component": "FeeDashboard",
+                  "componentPath": [
+                    "DataRoutes",
+                    "RenderErrorBoundary",
+                    "MarketSubscription",
+                    "FeeDashboard"
+                  ],
+                  "sourceFile": "src/pages/market/market-subscription/ui/MarketSubscription.tsx:325",
+                  "tag": "p",
+                  "kind": "text",
+                  "text": "6,8 mln",
+                  "classes": "text-2xl font-semibold tabular-nums leading-tight",
+                  "rect": {
+                    "x": 184,
+                    "y": 153,
+                    "w": 170,
+                    "h": 30
+                  },
+                  "styles": {
+                    "fontFamily": "Inter",
+                    "fontSize": "24px",
+                    "fontWeight": "600",
+                    "lineHeight": "30px",
+                    "color": "#ffffff"
+                  }
+                },
+                {
+                  "id": "n10",
+                  "name": "/ 5 mln chegara",
+                  "component": "FeeDashboard",
+                  "componentPath": [
+                    "DataRoutes",
+                    "RenderErrorBoundary",
+                    "MarketSubscription",
+                    "FeeDashboard"
+                  ],
+                  "sourceFile": "src/pages/market/market-subscription/ui/MarketSubscription.tsx:325",
+                  "tag": "p",
+                  "kind": "text",
+                  "text": "/ 5 mln chegara",
+                  "classes": "text-sm tabular-nums text-white/70",
+                  "rect": {
+                    "x": 184,
+                    "y": 183,
+                    "w": 170,
+                    "h": 20
+                  },
+                  "styles": {
+                    "fontFamily": "Inter",
+                    "fontSize": "14px",
+                    "fontWeight": "400",
+                    "lineHeight": "20px"
+                  }
+                },
+                {
+                  "id": "n11",
+                  "name": "Chegaradan oshdi — bu oy oldindan to'langan ",
+                  "component": "FeeDashboard",
+                  "componentPath": [
+                    "DataRoutes",
+                    "RenderErrorBoundary",
+                    "MarketSubscription",
+                    "FeeDashboard"
+                  ],
+                  "sourceFile": "src/pages/market/market-subscription/ui/MarketSubscription.tsx:325",
+                  "tag": "p",
+                  "kind": "text",
+                  "text": "Chegaradan oshdi — bu oy oldindan to'langan ",
+                  "classes": "mt-2 text-sm font-medium leading-snug",
+                  "rect": {
+                    "x": 184,
+                    "y": 211,
+                    "w": 170,
+                    "h": 58
+                  },
+                  "styles": {
+                    "fontFamily": "Inter",
+                    "fontSize": "14px",
+                    "fontWeight": "500",
+                    "lineHeight": "19px",
+                    "color": "#ffffff"
+                  }
+                },
+                {
+                  "id": "n12",
+                  "name": "TrendingUp",
+                  "component": "TrendingUp",
+                  "componentPath": [
+                    "RenderErrorBoundary",
+                    "MarketSubscription",
+                    "FeeDashboard",
+                    "TrendingUp"
+                  ],
+                  "sourceFile": "src/pages/market/market-subscription/ui/FeeDashboard.tsx:128",
+                  "tag": "svg",
+                  "kind": "component",
+                  "rect": {
+                    "x": 50,
+                    "y": 303,
+                    "w": 16,
+                    "h": 16
+                  },
+                  "styles": {}
+                },
+                {
+                  "id": "n15",
+                  "name": "Shu tezlikda oy oxiriga ≈ .",
+                  "component": "FeeDashboard",
+                  "componentPath": [
+                    "DataRoutes",
+                    "RenderErrorBoundary",
+                    "MarketSubscription",
+                    "FeeDashboard"
+                  ],
+                  "sourceFile": "src/pages/market/market-subscription/ui/MarketSubscription.tsx:325",
+                  "tag": "p",
+                  "kind": "container",
+                  "text": "Shu tezlikda oy oxiriga ≈ .",
+                  "classes": "text-sm text-white/90",
+                  "rect": {
+                    "x": 74,
+                    "y": 301,
+                    "w": 266,
+                    "h": 40
+                  },
+                  "styles": {
+                    "fontFamily": "Inter",
+                    "fontSize": "14px",
+                    "fontWeight": "400",
+                    "lineHeight": "20px"
+                  },
+                  "children": [
+                    {
+                      "id": "n13",
+                      "name": "8,8 mln",
+                      "component": "FeeDashboard",
+                      "componentPath": [
+                        "DataRoutes",
+                        "RenderErrorBoundary",
+                        "MarketSubscription",
+                        "FeeDashboard"
+                      ],
+                      "sourceFile": "src/pages/market/market-subscription/ui/MarketSubscription.tsx:325",
+                      "tag": "span",
+                      "kind": "text",
+                      "text": "8,8 mln",
+                      "classes": "font-semibold",
+                      "rect": {
+                        "x": 239,
+                        "y": 302,
+                        "w": 50,
+                        "h": 17
+                      },
+                      "styles": {
+                        "fontFamily": "Inter",
+                        "fontSize": "14px",
+                        "fontWeight": "600",
+                        "lineHeight": "20px"
+                      }
+                    },
+                    {
+                      "id": "n14",
+                      "name": "Oy tugashiga 7 kun.",
+                      "component": "FeeDashboard",
+                      "componentPath": [
+                        "DataRoutes",
+                        "RenderErrorBoundary",
+                        "MarketSubscription",
+                        "FeeDashboard"
+                      ],
+                      "sourceFile": "src/pages/market/market-subscription/ui/MarketSubscription.tsx:325",
+                      "tag": "span",
+                      "kind": "text",
+                      "text": "Oy tugashiga 7 kun.",
+                      "classes": "text-white/60",
+                      "rect": {
+                        "x": 74,
+                        "y": 302,
+                        "w": 242,
+                        "h": 37
+                      },
+                      "styles": {
+                        "fontFamily": "Inter",
+                        "fontSize": "14px",
+                        "fontWeight": "400",
+                        "lineHeight": "20px"
+                      }
+                    }
+                  ]
+                },
+                {
+                  "id": "n22",
+                  "name": "Wallet",
+                  "component": "Wallet",
+                  "componentPath": [
+                    "RenderErrorBoundary",
+                    "MarketSubscription",
+                    "FeeDashboard",
+                    "Wallet"
+                  ],
+                  "sourceFile": "src/pages/market/market-subscription/ui/FeeDashboard.tsx:144",
+                  "tag": "div",
+                  "kind": "component",
+                  "classes": "mt-4 border-t border-white/15 pt-4",
+                  "rect": {
+                    "x": 36,
+                    "y": 367,
+                    "w": 318,
+                    "h": 119
+                  },
+                  "styles": {
+                    "padding": "16px 0px 0px 0px"
+                  },
+                  "children": [
+                    {
+                      "id": "n17",
+                      "name": "Oldindan to'langan oylar",
+                      "component": "Wallet",
+                      "componentPath": [
+                        "RenderErrorBoundary",
+                        "MarketSubscription",
+                        "FeeDashboard",
+                        "Wallet"
+                      ],
+                      "sourceFile": "src/pages/market/market-subscription/ui/FeeDashboard.tsx:144",
+                      "tag": "p",
+                      "kind": "container",
+                      "text": "Oldindan to'langan oylar",
+                      "classes": "flex items-center gap-1.5 text-sm font-semibold",
+                      "rect": {
+                        "x": 36,
+                        "y": 388,
+                        "w": 187,
+                        "h": 20
+                      },
+                      "styles": {
+                        "fontFamily": "Inter",
+                        "fontSize": "14px",
+                        "fontWeight": "600",
+                        "lineHeight": "20px",
+                        "color": "#ffffff",
+                        "gap": "6px"
+                      },
+                      "children": [
+                        {
+                          "id": "n16",
+                          "name": "PiggyBank",
+                          "component": "PiggyBank",
+                          "componentPath": [
+                            "MarketSubscription",
+                            "FeeDashboard",
+                            "Wallet",
+                            "PiggyBank"
+                          ],
+                          "sourceFile": "src/pages/market/market-subscription/ui/FeeDashboard.tsx:159",
+                          "tag": "svg",
+                          "kind": "component",
+                          "rect": {
+                            "x": 36,
+                            "y": 390,
+                            "w": 16,
+                            "h": 16
+                          },
+                          "styles": {}
+                        }
+                      ]
+                    },
+                    {
+                      "id": "n18",
+                      "name": "2 oy",
+                      "component": "Wallet",
+                      "componentPath": [
+                        "RenderErrorBoundary",
+                        "MarketSubscription",
+                        "FeeDashboard",
+                        "Wallet"
+                      ],
+                      "sourceFile": "src/pages/market/market-subscription/ui/FeeDashboard.tsx:144",
+                      "tag": "p",
+                      "kind": "text",
+                      "text": "2 oy",
+                      "classes": "text-lg font-bold tabular-nums",
+                      "rect": {
+                        "x": 316,
+                        "y": 384,
+                        "w": 38,
+                        "h": 28
+                      },
+                      "styles": {
+                        "fontFamily": "Inter",
+                        "fontSize": "18px",
+                        "fontWeight": "700",
+                        "lineHeight": "28px",
+                        "color": "#ffffff"
+                      }
+                    },
+                    {
+                      "id": "n19",
+                      "name": "1",
+                      "component": "Wallet",
+                      "componentPath": [
+                        "RenderErrorBoundary",
+                        "MarketSubscription",
+                        "FeeDashboard",
+                        "Wallet"
+                      ],
+                      "sourceFile": "src/pages/market/market-subscription/ui/FeeDashboard.tsx:144",
+                      "tag": "span",
+                      "kind": "text",
+                      "text": "1",
+                      "classes": "rd-reveal flex h-6 w-6 items-center justify-center rounded-full bg-[#ffd36e]",
+                      "rect": {
+                        "x": 36,
+                        "y": 422,
+                        "w": 24,
+                        "h": 24
+                      },
+                      "styles": {
+                        "fontFamily": "Inter",
+                        "fontSize": "10px",
+                        "fontWeight": "700",
+                        "lineHeight": "15px",
+                        "color": "#7a4d00",
+                        "background": "#ffd36e",
+                        "borderRadius": "33554400px"
+                      }
+                    },
+                    {
+                      "id": "n20",
+                      "name": "2",
+                      "component": "Wallet",
+                      "componentPath": [
+                        "RenderErrorBoundary",
+                        "MarketSubscription",
+                        "FeeDashboard",
+                        "Wallet"
+                      ],
+                      "sourceFile": "src/pages/market/market-subscription/ui/FeeDashboard.tsx:144",
+                      "tag": "span",
+                      "kind": "text",
+                      "text": "2",
+                      "classes": "rd-reveal flex h-6 w-6 items-center justify-center rounded-full bg-[#ffd36e]",
+                      "rect": {
+                        "x": 66,
+                        "y": 422,
+                        "w": 24,
+                        "h": 24
+                      },
+                      "styles": {
+                        "fontFamily": "Inter",
+                        "fontSize": "10px",
+                        "fontWeight": "700",
+                        "lineHeight": "15px",
+                        "color": "#7a4d00",
+                        "background": "#ffd36e",
+                        "borderRadius": "33554400px"
+                      }
+                    },
+                    {
+                      "id": "n21",
+                      "name": "Faqat chegaradan oshgan oy bittasini ishlata",
+                      "component": "Wallet",
+                      "componentPath": [
+                        "RenderErrorBoundary",
+                        "MarketSubscription",
+                        "FeeDashboard",
+                        "Wallet"
+                      ],
+                      "sourceFile": "src/pages/market/market-subscription/ui/FeeDashboard.tsx:144",
+                      "tag": "p",
+                      "kind": "text",
+                      "text": "Faqat chegaradan oshgan oy bittasini ishlata",
+                      "classes": "mt-2 text-xs text-white/70",
+                      "rect": {
+                        "x": 36,
+                        "y": 454,
+                        "w": 318,
+                        "h": 32
+                      },
+                      "styles": {
+                        "fontFamily": "Inter",
+                        "fontSize": "12px",
+                        "fontWeight": "400",
+                        "lineHeight": "16px"
+                      }
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "n47",
+              "name": "SettingsSection",
+              "component": "SettingsSection",
+              "componentPath": [
+                "DataRoutes",
+                "RenderErrorBoundary",
+                "MarketSubscription",
+                "SettingsSection"
+              ],
+              "sourceFile": "src/pages/market/market-subscription/ui/MarketSubscription.tsx:159",
+              "tag": "section",
+              "kind": "component",
+              "classes": "rd-reveal flex flex-col gap-2",
+              "rect": {
+                "x": 16,
+                "y": 522,
+                "w": 358,
+                "h": 344
+              },
+              "styles": {
+                "gap": "8px"
+              },
+              "children": [
+                {
+                  "id": "n24",
+                  "name": "Oylarni oldindan to'lash",
+                  "component": "SettingsSection",
+                  "componentPath": [
+                    "DataRoutes",
+                    "RenderErrorBoundary",
+                    "MarketSubscription",
+                    "SettingsSection"
+                  ],
+                  "sourceFile": "src/pages/market/market-subscription/ui/MarketSubscription.tsx:159",
+                  "tag": "span",
+                  "kind": "text",
+                  "text": "Oylarni oldindan to'lash",
+                  "classes": "tgui-c3e2e598bd70eee6 tgui-080a44e6ac3f4d27 tgui-809f1f8a3f64154d tgui-c602097b30e4ede9 tgui-2916d621b0ea5857 text-text-secondary px-1 block",
+                  "rect": {
+                    "x": 16,
+                    "y": 522,
+                    "w": 358,
+                    "h": 16
+                  },
+                  "styles": {
+                    "fontFamily": "system-ui",
+                    "fontSize": "13px",
+                    "fontWeight": "600",
+                    "lineHeight": "16px",
+                    "color": "#4e5f7e",
+                    "padding": "0px 4px"
+                  }
+                },
+                {
+                  "id": "n45",
+                  "name": "div",
+                  "component": "SettingsSection",
+                  "componentPath": [
+                    "DataRoutes",
+                    "RenderErrorBoundary",
+                    "MarketSubscription",
+                    "SettingsSection"
+                  ],
+                  "sourceFile": "src/pages/market/market-subscription/ui/MarketSubscription.tsx:159",
+                  "tag": "div",
+                  "kind": "section",
+                  "classes": "flex flex-col gap-4 rounded-2xl border border-border bg-surface p-4",
+                  "rect": {
+                    "x": 16,
+                    "y": 546,
+                    "w": 358,
+                    "h": 264
+                  },
+                  "styles": {
+                    "background": "#ffffff",
+                    "borderRadius": "16px",
+                    "padding": "16px",
+                    "gap": "16px",
+                    "border": "1px solid #132f6117"
+                  },
+                  "children": [
+                    {
+                      "id": "n44",
+                      "name": "PlanPicker",
+                      "component": "PlanPicker",
+                      "componentPath": [
+                        "RenderErrorBoundary",
+                        "MarketSubscription",
+                        "SettingsSection",
+                        "PlanPicker"
+                      ],
+                      "sourceFile": "src/pages/market/market-subscription/ui/MarketSubscription.tsx:168",
+                      "tag": "div",
+                      "kind": "component",
+                      "classes": "flex flex-col gap-2",
+                      "rect": {
+                        "x": 33,
+                        "y": 563,
+                        "w": 324,
+                        "h": 230
+                      },
+                      "styles": {
+                        "gap": "8px"
+                      },
+                      "children": [
+                        {
+                          "id": "n30",
+                          "name": "button",
+                          "component": "PlanPicker",
+                          "componentPath": [
+                            "RenderErrorBoundary",
+                            "MarketSubscription",
+                            "SettingsSection",
+                            "PlanPicker"
+                          ],
+                          "sourceFile": "src/pages/market/market-subscription/ui/MarketSubscription.tsx:168",
+                          "tag": "button",
+                          "kind": "button",
+                          "classes": "relative flex items-center gap-3 rounded-xl border-2 px-3.5 py-3",
+                          "rect": {
+                            "x": 33,
+                            "y": 563,
+                            "w": 324,
+                            "h": 69
+                          },
+                          "styles": {
+                            "fontFamily": "Inter",
+                            "fontSize": "16px",
+                            "fontWeight": "400",
+                            "lineHeight": "24px",
+                            "color": "#132f61",
+                            "background": "#f3ede4",
+                            "borderRadius": "24px",
+                            "padding": "12px 14px",
+                            "gap": "12px",
+                            "border": "2px solid #132f6117"
+                          },
+                          "children": [
+                            {
+                              "id": "n25",
+                              "name": "3 oy",
+                              "component": "PlanPicker",
+                              "componentPath": [
+                                "RenderErrorBoundary",
+                                "MarketSubscription",
+                                "SettingsSection",
+                                "PlanPicker"
+                              ],
+                              "sourceFile": "src/pages/market/market-subscription/ui/MarketSubscription.tsx:168",
+                              "tag": "span",
+                              "kind": "text",
+                              "text": "3 oy",
+                              "classes": "text-[15px] font-semibold text-text",
+                              "rect": {
+                                "x": 81,
+                                "y": 577,
+                                "w": 31,
+                                "h": 23
+                              },
+                              "styles": {
+                                "fontFamily": "Inter",
+                                "fontSize": "15px",
+                                "fontWeight": "600",
+                                "lineHeight": "23px",
+                                "color": "#132f61"
+                              }
+                            },
+                            {
+                              "id": "n26",
+                              "name": "−10%",
+                              "component": "PlanPicker",
+                              "componentPath": [
+                                "RenderErrorBoundary",
+                                "MarketSubscription",
+                                "SettingsSection",
+                                "PlanPicker"
+                              ],
+                              "sourceFile": "src/pages/market/market-subscription/ui/MarketSubscription.tsx:168",
+                              "tag": "span",
+                              "kind": "text",
+                              "text": "−10%",
+                              "classes": "rounded-full bg-[#ecf8f0] px-2 py-0.5 text-[11px] font-semibold tabular-nums text-success",
+                              "rect": {
+                                "x": 118,
+                                "y": 578,
+                                "w": 48,
+                                "h": 21
+                              },
+                              "styles": {
+                                "fontFamily": "Inter",
+                                "fontSize": "11px",
+                                "fontWeight": "600",
+                                "lineHeight": "17px",
+                                "color": "#218653",
+                                "background": "#ecf8f0",
+                                "borderRadius": "33554400px",
+                                "padding": "2px 8px"
+                              }
+                            },
+                            {
+                              "id": "n27",
+                              "name": "jami 405 ming so'm",
+                              "component": "PlanPicker",
+                              "componentPath": [
+                                "RenderErrorBoundary",
+                                "MarketSubscription",
+                                "SettingsSection",
+                                "PlanPicker"
+                              ],
+                              "sourceFile": "src/pages/market/market-subscription/ui/MarketSubscription.tsx:168",
+                              "tag": "span",
+                              "kind": "text",
+                              "text": "jami 405 ming so'm",
+                              "classes": "mt-0.5 block whitespace-nowrap text-xs tabular-nums text-text-secondary",
+                              "rect": {
+                                "x": 81,
+                                "y": 602,
+                                "w": 140,
+                                "h": 16
+                              },
+                              "styles": {
+                                "fontFamily": "Inter",
+                                "fontSize": "12px",
+                                "fontWeight": "400",
+                                "lineHeight": "16px",
+                                "color": "#4e5f7e"
+                              }
+                            },
+                            {
+                              "id": "n28",
+                              "name": "135 ming so'm",
+                              "component": "PlanPicker",
+                              "componentPath": [
+                                "RenderErrorBoundary",
+                                "MarketSubscription",
+                                "SettingsSection",
+                                "PlanPicker"
+                              ],
+                              "sourceFile": "src/pages/market/market-subscription/ui/MarketSubscription.tsx:168",
+                              "tag": "span",
+                              "kind": "text",
+                              "text": "135 ming so'm",
+                              "classes": "block text-[15px] font-semibold tabular-nums text-text",
+                              "rect": {
+                                "x": 233,
+                                "y": 580,
+                                "w": 108,
+                                "h": 19
+                              },
+                              "styles": {
+                                "fontFamily": "Inter",
+                                "fontSize": "15px",
+                                "fontWeight": "600",
+                                "lineHeight": "19px",
+                                "color": "#132f61"
+                              }
+                            },
+                            {
+                              "id": "n29",
+                              "name": "oyiga",
+                              "component": "PlanPicker",
+                              "componentPath": [
+                                "RenderErrorBoundary",
+                                "MarketSubscription",
+                                "SettingsSection",
+                                "PlanPicker"
+                              ],
+                              "sourceFile": "src/pages/market/market-subscription/ui/MarketSubscription.tsx:168",
+                              "tag": "span",
+                              "kind": "text",
+                              "text": "oyiga",
+                              "classes": "block text-xs text-text-secondary",
+                              "rect": {
+                                "x": 233,
+                                "y": 599,
+                                "w": 108,
+                                "h": 16
+                              },
+                              "styles": {
+                                "fontFamily": "Inter",
+                                "fontSize": "12px",
+                                "fontWeight": "400",
+                                "lineHeight": "16px",
+                                "color": "#4e5f7e"
+                              }
+                            }
+                          ]
+                        },
+                        {
+                          "id": "n36",
+                          "name": "button",
+                          "component": "PlanPicker",
+                          "componentPath": [
+                            "RenderErrorBoundary",
+                            "MarketSubscription",
+                            "SettingsSection",
+                            "PlanPicker"
+                          ],
+                          "sourceFile": "src/pages/market/market-subscription/ui/MarketSubscription.tsx:168",
+                          "tag": "button",
+                          "kind": "button",
+                          "classes": "relative flex items-center gap-3 rounded-xl border-2 px-3.5 py-3",
+                          "rect": {
+                            "x": 33,
+                            "y": 640,
+                            "w": 324,
+                            "h": 69
+                          },
+                          "styles": {
+                            "fontFamily": "Inter",
+                            "fontSize": "16px",
+                            "fontWeight": "400",
+                            "lineHeight": "24px",
+                            "color": "#132f61",
+                            "background": "#f3ede4",
+                            "borderRadius": "24px",
+                            "padding": "12px 14px",
+                            "gap": "12px",
+                            "border": "2px solid #132f6117"
+                          },
+                          "children": [
+                            {
+                              "id": "n31",
+                              "name": "6 oy",
+                              "component": "PlanPicker",
+                              "componentPath": [
+                                "RenderErrorBoundary",
+                                "MarketSubscription",
+                                "SettingsSection",
+                                "PlanPicker"
+                              ],
+                              "sourceFile": "src/pages/market/market-subscription/ui/MarketSubscription.tsx:168",
+                              "tag": "span",
+                              "kind": "text",
+                              "text": "6 oy",
+                              "classes": "text-[15px] font-semibold text-text",
+                              "rect": {
+                                "x": 81,
+                                "y": 654,
+                                "w": 31,
+                                "h": 23
+                              },
+                              "styles": {
+                                "fontFamily": "Inter",
+                                "fontSize": "15px",
+                                "fontWeight": "600",
+                                "lineHeight": "23px",
+                                "color": "#132f61"
+                              }
+                            },
+                            {
+                              "id": "n32",
+                              "name": "−15%",
+                              "component": "PlanPicker",
+                              "componentPath": [
+                                "RenderErrorBoundary",
+                                "MarketSubscription",
+                                "SettingsSection",
+                                "PlanPicker"
+                              ],
+                              "sourceFile": "src/pages/market/market-subscription/ui/MarketSubscription.tsx:168",
+                              "tag": "span",
+                              "kind": "text",
+                              "text": "−15%",
+                              "classes": "rounded-full bg-[#ecf8f0] px-2 py-0.5 text-[11px] font-semibold tabular-nums text-success",
+                              "rect": {
+                                "x": 118,
+                                "y": 655,
+                                "w": 48,
+                                "h": 21
+                              },
+                              "styles": {
+                                "fontFamily": "Inter",
+                                "fontSize": "11px",
+                                "fontWeight": "600",
+                                "lineHeight": "17px",
+                                "color": "#218653",
+                                "background": "#ecf8f0",
+                                "borderRadius": "33554400px",
+                                "padding": "2px 8px"
+                              }
+                            },
+                            {
+                              "id": "n33",
+                              "name": "jami 765 ming so'm",
+                              "component": "PlanPicker",
+                              "componentPath": [
+                                "RenderErrorBoundary",
+                                "MarketSubscription",
+                                "SettingsSection",
+                                "PlanPicker"
+                              ],
+                              "sourceFile": "src/pages/market/market-subscription/ui/MarketSubscription.tsx:168",
+                              "tag": "span",
+                              "kind": "text",
+                              "text": "jami 765 ming so'm",
+                              "classes": "mt-0.5 block whitespace-nowrap text-xs tabular-nums text-text-secondary",
+                              "rect": {
+                                "x": 81,
+                                "y": 678,
+                                "w": 140,
+                                "h": 16
+                              },
+                              "styles": {
+                                "fontFamily": "Inter",
+                                "fontSize": "12px",
+                                "fontWeight": "400",
+                                "lineHeight": "16px",
+                                "color": "#4e5f7e"
+                              }
+                            },
+                            {
+                              "id": "n34",
+                              "name": "128 ming so'm",
+                              "component": "PlanPicker",
+                              "componentPath": [
+                                "RenderErrorBoundary",
+                                "MarketSubscription",
+                                "SettingsSection",
+                                "PlanPicker"
+                              ],
+                              "sourceFile": "src/pages/market/market-subscription/ui/MarketSubscription.tsx:168",
+                              "tag": "span",
+                              "kind": "text",
+                              "text": "128 ming so'm",
+                              "classes": "block text-[15px] font-semibold tabular-nums text-text",
+                              "rect": {
+                                "x": 233,
+                                "y": 656,
+                                "w": 108,
+                                "h": 19
+                              },
+                              "styles": {
+                                "fontFamily": "Inter",
+                                "fontSize": "15px",
+                                "fontWeight": "600",
+                                "lineHeight": "19px",
+                                "color": "#132f61"
+                              }
+                            },
+                            {
+                              "id": "n35",
+                              "name": "oyiga",
+                              "component": "PlanPicker",
+                              "componentPath": [
+                                "RenderErrorBoundary",
+                                "MarketSubscription",
+                                "SettingsSection",
+                                "PlanPicker"
+                              ],
+                              "sourceFile": "src/pages/market/market-subscription/ui/MarketSubscription.tsx:168",
+                              "tag": "span",
+                              "kind": "text",
+                              "text": "oyiga",
+                              "classes": "block text-xs text-text-secondary",
+                              "rect": {
+                                "x": 233,
+                                "y": 675,
+                                "w": 108,
+                                "h": 16
+                              },
+                              "styles": {
+                                "fontFamily": "Inter",
+                                "fontSize": "12px",
+                                "fontWeight": "400",
+                                "lineHeight": "16px",
+                                "color": "#4e5f7e"
+                              }
+                            }
+                          ]
+                        },
+                        {
+                          "id": "n43",
+                          "name": "button",
+                          "component": "PlanPicker",
+                          "componentPath": [
+                            "RenderErrorBoundary",
+                            "MarketSubscription",
+                            "SettingsSection",
+                            "PlanPicker"
+                          ],
+                          "sourceFile": "src/pages/market/market-subscription/ui/MarketSubscription.tsx:168",
+                          "tag": "button",
+                          "kind": "button",
+                          "classes": "relative flex items-center gap-3 rounded-xl border-2 px-3.5 py-3",
+                          "rect": {
+                            "x": 33,
+                            "y": 724,
+                            "w": 324,
+                            "h": 69
+                          },
+                          "styles": {
+                            "fontFamily": "Inter",
+                            "fontSize": "16px",
+                            "fontWeight": "400",
+                            "lineHeight": "24px",
+                            "color": "#132f61",
+                            "background": "#f3ede4",
+                            "borderRadius": "24px",
+                            "padding": "12px 14px",
+                            "gap": "12px",
+                            "border": "2px solid #132f6117"
+                          },
+                          "children": [
+                            {
+                              "id": "n37",
+                              "name": "Eng foydali",
+                              "component": "PlanPicker",
+                              "componentPath": [
+                                "RenderErrorBoundary",
+                                "MarketSubscription",
+                                "SettingsSection",
+                                "PlanPicker"
+                              ],
+                              "sourceFile": "src/pages/market/market-subscription/ui/MarketSubscription.tsx:168",
+                              "tag": "span",
+                              "kind": "text",
+                              "text": "Eng foydali",
+                              "classes": "absolute -top-2.5 left-3 rounded-full bg-accent px-2 py-0.5 text-[11px]",
+                              "rect": {
+                                "x": 47,
+                                "y": 716,
+                                "w": 75,
+                                "h": 21
+                              },
+                              "styles": {
+                                "fontFamily": "Inter",
+                                "fontSize": "11px",
+                                "fontWeight": "600",
+                                "lineHeight": "17px",
+                                "color": "#ffffff",
+                                "background": "#ee5128",
+                                "borderRadius": "33554400px",
+                                "padding": "2px 8px"
+                              }
+                            },
+                            {
+                              "id": "n38",
+                              "name": "12 oy",
+                              "component": "PlanPicker",
+                              "componentPath": [
+                                "RenderErrorBoundary",
+                                "MarketSubscription",
+                                "SettingsSection",
+                                "PlanPicker"
+                              ],
+                              "sourceFile": "src/pages/market/market-subscription/ui/MarketSubscription.tsx:168",
+                              "tag": "span",
+                              "kind": "text",
+                              "text": "12 oy",
+                              "classes": "text-[15px] font-semibold text-text",
+                              "rect": {
+                                "x": 81,
+                                "y": 738,
+                                "w": 37,
+                                "h": 23
+                              },
+                              "styles": {
+                                "fontFamily": "Inter",
+                                "fontSize": "15px",
+                                "fontWeight": "600",
+                                "lineHeight": "23px",
+                                "color": "#132f61"
+                              }
+                            },
+                            {
+                              "id": "n39",
+                              "name": "−25%",
+                              "component": "PlanPicker",
+                              "componentPath": [
+                                "RenderErrorBoundary",
+                                "MarketSubscription",
+                                "SettingsSection",
+                                "PlanPicker"
+                              ],
+                              "sourceFile": "src/pages/market/market-subscription/ui/MarketSubscription.tsx:168",
+                              "tag": "span",
+                              "kind": "text",
+                              "text": "−25%",
+                              "classes": "rounded-full bg-[#ecf8f0] px-2 py-0.5 text-[11px] font-semibold tabular-nums text-success",
+                              "rect": {
+                                "x": 124,
+                                "y": 739,
+                                "w": 48,
+                                "h": 21
+                              },
+                              "styles": {
+                                "fontFamily": "Inter",
+                                "fontSize": "11px",
+                                "fontWeight": "600",
+                                "lineHeight": "17px",
+                                "color": "#218653",
+                                "background": "#ecf8f0",
+                                "borderRadius": "33554400px",
+                                "padding": "2px 8px"
+                              }
+                            },
+                            {
+                              "id": "n40",
+                              "name": "jami 1 mln 350 ming so'm",
+                              "component": "PlanPicker",
+                              "componentPath": [
+                                "RenderErrorBoundary",
+                                "MarketSubscription",
+                                "SettingsSection",
+                                "PlanPicker"
+                              ],
+                              "sourceFile": "src/pages/market/market-subscription/ui/MarketSubscription.tsx:168",
+                              "tag": "span",
+                              "kind": "text",
+                              "text": "jami 1 mln 350 ming so'm",
+                              "classes": "mt-0.5 block whitespace-nowrap text-xs tabular-nums text-text-secondary",
+                              "rect": {
+                                "x": 81,
+                                "y": 763,
+                                "w": 140,
+                                "h": 16
+                              },
+                              "styles": {
+                                "fontFamily": "Inter",
+                                "fontSize": "12px",
+                                "fontWeight": "400",
+                                "lineHeight": "16px",
+                                "color": "#4e5f7e"
+                              }
+                            },
+                            {
+                              "id": "n41",
+                              "name": "113 ming so'm",
+                              "component": "PlanPicker",
+                              "componentPath": [
+                                "RenderErrorBoundary",
+                                "MarketSubscription",
+                                "SettingsSection",
+                                "PlanPicker"
+                              ],
+                              "sourceFile": "src/pages/market/market-subscription/ui/MarketSubscription.tsx:168",
+                              "tag": "span",
+                              "kind": "text",
+                              "text": "113 ming so'm",
+                              "classes": "block text-[15px] font-semibold tabular-nums text-text",
+                              "rect": {
+                                "x": 233,
+                                "y": 741,
+                                "w": 108,
+                                "h": 19
+                              },
+                              "styles": {
+                                "fontFamily": "Inter",
+                                "fontSize": "15px",
+                                "fontWeight": "600",
+                                "lineHeight": "19px",
+                                "color": "#132f61"
+                              }
+                            },
+                            {
+                              "id": "n42",
+                              "name": "oyiga",
+                              "component": "PlanPicker",
+                              "componentPath": [
+                                "RenderErrorBoundary",
+                                "MarketSubscription",
+                                "SettingsSection",
+                                "PlanPicker"
+                              ],
+                              "sourceFile": "src/pages/market/market-subscription/ui/MarketSubscription.tsx:168",
+                              "tag": "span",
+                              "kind": "text",
+                              "text": "oyiga",
+                              "classes": "block text-xs text-text-secondary",
+                              "rect": {
+                                "x": 233,
+                                "y": 760,
+                                "w": 108,
+                                "h": 16
+                              },
+                              "styles": {
+                                "fontFamily": "Inter",
+                                "fontSize": "12px",
+                                "fontWeight": "400",
+                                "lineHeight": "16px",
+                                "color": "#4e5f7e"
+                              }
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "id": "n46",
+                  "name": "Ixtiyoriy. Oldindan to'langan oy faqat savdo",
+                  "component": "SettingsSection",
+                  "componentPath": [
+                    "DataRoutes",
+                    "RenderErrorBoundary",
+                    "MarketSubscription",
+                    "SettingsSection"
+                  ],
+                  "sourceFile": "src/pages/market/market-subscription/ui/MarketSubscription.tsx:159",
+                  "tag": "span",
+                  "kind": "text",
+                  "text": "Ixtiyoriy. Oldindan to'langan oy faqat savdo",
+                  "classes": "tgui-c3e2e598bd70eee6 tgui-080a44e6ac3f4d27 tgui-5b8bdfbd2af10f59 tgui-2916d621b0ea5857 text-text-secondary px-1 block",
+                  "rect": {
+                    "x": 16,
+                    "y": 818,
+                    "w": 358,
+                    "h": 48
+                  },
+                  "styles": {
+                    "fontFamily": "system-ui",
+                    "fontSize": "13px",
+                    "fontWeight": "400",
+                    "lineHeight": "16px",
+                    "color": "#4e5f7e",
+                    "padding": "0px 4px"
+                  }
+                }
+              ]
+            },
+            {
+              "id": "n75",
+              "name": "SettingsSection",
+              "component": "SettingsSection",
+              "componentPath": [
+                "RenderErrorBoundary",
+                "MarketSubscription",
+                "MonthsHistory",
+                "SettingsSection"
+              ],
+              "sourceFile": "src/pages/market/market-subscription/ui/MarketSubscription.tsx:587",
+              "tag": "section",
+              "kind": "component",
+              "classes": "rd-reveal flex flex-col gap-2",
+              "rect": {
+                "x": 16,
+                "y": 882,
+                "w": 358,
+                "h": 504
+              },
+              "styles": {
+                "gap": "8px"
+              },
+              "children": [
+                {
+                  "id": "n48",
+                  "name": "Oylar",
+                  "component": "SettingsSection",
+                  "componentPath": [
+                    "RenderErrorBoundary",
+                    "MarketSubscription",
+                    "MonthsHistory",
+                    "SettingsSection"
+                  ],
+                  "sourceFile": "src/pages/market/market-subscription/ui/MarketSubscription.tsx:587",
+                  "tag": "span",
+                  "kind": "text",
+                  "text": "Oylar",
+                  "classes": "tgui-c3e2e598bd70eee6 tgui-080a44e6ac3f4d27 tgui-809f1f8a3f64154d tgui-c602097b30e4ede9 tgui-2916d621b0ea5857 text-text-secondary px-1 block",
+                  "rect": {
+                    "x": 16,
+                    "y": 882,
+                    "w": 358,
+                    "h": 16
+                  },
+                  "styles": {
+                    "fontFamily": "system-ui",
+                    "fontSize": "13px",
+                    "fontWeight": "600",
+                    "lineHeight": "16px",
+                    "color": "#4e5f7e",
+                    "padding": "0px 4px"
+                  }
+                },
+                {
+                  "id": "n74",
+                  "name": "div",
+                  "component": "SettingsSection",
+                  "componentPath": [
+                    "RenderErrorBoundary",
+                    "MarketSubscription",
+                    "MonthsHistory",
+                    "SettingsSection"
+                  ],
+                  "sourceFile": "src/pages/market/market-subscription/ui/MarketSubscription.tsx:587",
+                  "tag": "div",
+                  "kind": "section",
+                  "classes": "flex flex-col gap-4 rounded-2xl border border-border bg-surface p-4",
+                  "rect": {
+                    "x": 16,
+                    "y": 906,
+                    "w": 358,
+                    "h": 480
+                  },
+                  "styles": {
+                    "background": "#ffffff",
+                    "borderRadius": "16px",
+                    "padding": "16px",
+                    "gap": "16px",
+                    "border": "1px solid #132f6117"
+                  },
+                  "children": [
+                    {
+                      "id": "n57",
+                      "name": "MonthsChart",
+                      "component": "MonthsChart",
+                      "componentPath": [
+                        "MarketSubscription",
+                        "MonthsHistory",
+                        "SettingsSection",
+                        "MonthsChart"
+                      ],
+                      "sourceFile": "src/pages/market/market-subscription/ui/MarketSubscription.tsx:591",
+                      "tag": "div",
+                      "kind": "component",
+                      "classes": "flex flex-col gap-2",
+                      "rect": {
+                        "x": 33,
+                        "y": 923,
+                        "w": 324,
+                        "h": 165
+                      },
+                      "styles": {
+                        "gap": "8px"
+                      },
+                      "children": [
+                        {
+                          "id": "n49",
+                          "name": "div",
+                          "component": "MonthsChart",
+                          "componentPath": [
+                            "MarketSubscription",
+                            "MonthsHistory",
+                            "SettingsSection",
+                            "MonthsChart"
+                          ],
+                          "sourceFile": "src/pages/market/market-subscription/ui/MarketSubscription.tsx:591",
+                          "tag": "div",
+                          "kind": "section",
+                          "classes": "w-full max-w-9 rounded-t-lg bg-accent",
+                          "rect": {
+                            "x": 136,
+                            "y": 937,
+                            "w": 36,
+                            "h": 97
+                          },
+                          "styles": {
+                            "background": "#ee5128",
+                            "borderRadius": "20px"
+                          }
+                        },
+                        {
+                          "id": "n50",
+                          "name": "div",
+                          "component": "MonthsChart",
+                          "componentPath": [
+                            "MarketSubscription",
+                            "MonthsHistory",
+                            "SettingsSection",
+                            "MonthsChart"
+                          ],
+                          "sourceFile": "src/pages/market/market-subscription/ui/MarketSubscription.tsx:591",
+                          "tag": "div",
+                          "kind": "section",
+                          "classes": "w-full max-w-9 rounded-t-lg bg-accent",
+                          "rect": {
+                            "x": 302,
+                            "y": 948,
+                            "w": 36,
+                            "h": 87
+                          },
+                          "styles": {
+                            "background": "#ee5128",
+                            "borderRadius": "20px"
+                          }
+                        },
+                        {
+                          "id": "n51",
+                          "name": "avg",
+                          "component": "MonthsChart",
+                          "componentPath": [
+                            "MarketSubscription",
+                            "MonthsHistory",
+                            "SettingsSection",
+                            "MonthsChart"
+                          ],
+                          "sourceFile": "src/pages/market/market-subscription/ui/MarketSubscription.tsx:591",
+                          "tag": "span",
+                          "kind": "text",
+                          "text": "avg",
+                          "classes": "w-full max-w-9 text-center text-[11px] text-text-secondary",
+                          "rect": {
+                            "x": 53,
+                            "y": 1043,
+                            "w": 36,
+                            "h": 17
+                          },
+                          "styles": {
+                            "fontFamily": "Inter",
+                            "fontSize": "11px",
+                            "fontWeight": "400",
+                            "lineHeight": "17px",
+                            "color": "#4e5f7e"
+                          }
+                        },
+                        {
+                          "id": "n52",
+                          "name": "sen",
+                          "component": "MonthsChart",
+                          "componentPath": [
+                            "MarketSubscription",
+                            "MonthsHistory",
+                            "SettingsSection",
+                            "MonthsChart"
+                          ],
+                          "sourceFile": "src/pages/market/market-subscription/ui/MarketSubscription.tsx:591",
+                          "tag": "span",
+                          "kind": "text",
+                          "text": "sen",
+                          "classes": "w-full max-w-9 text-center text-[11px] text-text-secondary",
+                          "rect": {
+                            "x": 136,
+                            "y": 1043,
+                            "w": 36,
+                            "h": 17
+                          },
+                          "styles": {
+                            "fontFamily": "Inter",
+                            "fontSize": "11px",
+                            "fontWeight": "400",
+                            "lineHeight": "17px",
+                            "color": "#4e5f7e"
+                          }
+                        },
+                        {
+                          "id": "n53",
+                          "name": "okt",
+                          "component": "MonthsChart",
+                          "componentPath": [
+                            "MarketSubscription",
+                            "MonthsHistory",
+                            "SettingsSection",
+                            "MonthsChart"
+                          ],
+                          "sourceFile": "src/pages/market/market-subscription/ui/MarketSubscription.tsx:591",
+                          "tag": "span",
+                          "kind": "text",
+                          "text": "okt",
+                          "classes": "w-full max-w-9 text-center text-[11px] text-text-secondary",
+                          "rect": {
+                            "x": 219,
+                            "y": 1043,
+                            "w": 36,
+                            "h": 17
+                          },
+                          "styles": {
+                            "fontFamily": "Inter",
+                            "fontSize": "11px",
+                            "fontWeight": "400",
+                            "lineHeight": "17px",
+                            "color": "#4e5f7e"
+                          }
+                        },
+                        {
+                          "id": "n54",
+                          "name": "noy",
+                          "component": "MonthsChart",
+                          "componentPath": [
+                            "MarketSubscription",
+                            "MonthsHistory",
+                            "SettingsSection",
+                            "MonthsChart"
+                          ],
+                          "sourceFile": "src/pages/market/market-subscription/ui/MarketSubscription.tsx:591",
+                          "tag": "span",
+                          "kind": "text",
+                          "text": "noy",
+                          "classes": "w-full max-w-9 text-center text-[11px] text-text-secondary",
+                          "rect": {
+                            "x": 302,
+                            "y": 1043,
+                            "w": 36,
+                            "h": 17
+                          },
+                          "styles": {
+                            "fontFamily": "Inter",
+                            "fontSize": "11px",
+                            "fontWeight": "400",
+                            "lineHeight": "17px",
+                            "color": "#4e5f7e"
+                          }
+                        },
+                        {
+                          "id": "n56",
+                          "name": "4 oydan 2 tasi bepul bo'ldi.",
+                          "component": "MonthsChart",
+                          "componentPath": [
+                            "MarketSubscription",
+                            "MonthsHistory",
+                            "SettingsSection",
+                            "MonthsChart"
+                          ],
+                          "sourceFile": "src/pages/market/market-subscription/ui/MarketSubscription.tsx:591",
+                          "tag": "p",
+                          "kind": "container",
+                          "text": "4 oydan 2 tasi bepul bo'ldi.",
+                          "classes": "flex items-center gap-1.5 text-sm text-text",
+                          "rect": {
+                            "x": 33,
+                            "y": 1067,
+                            "w": 324,
+                            "h": 20
+                          },
+                          "styles": {
+                            "fontFamily": "Inter",
+                            "fontSize": "14px",
+                            "fontWeight": "400",
+                            "lineHeight": "20px",
+                            "color": "#132f61",
+                            "gap": "6px"
+                          },
+                          "children": [
+                            {
+                              "id": "n55",
+                              "name": "Sparkles",
+                              "component": "Sparkles",
+                              "componentPath": [
+                                "MonthsHistory",
+                                "SettingsSection",
+                                "MonthsChart",
+                                "Sparkles"
+                              ],
+                              "sourceFile": "src/pages/market/market-subscription/ui/FeeDashboard.tsx:243",
+                              "tag": "svg",
+                              "kind": "component",
+                              "rect": {
+                                "x": 33,
+                                "y": 1070,
+                                "w": 14,
+                                "h": 14
+                              },
+                              "styles": {}
+                            }
+                          ]
+                        }
+                      ]
+                    },
+                    {
+                      "id": "n58",
+                      "name": "Noyabr 2026",
+                      "component": "SettingsSection",
+                      "componentPath": [
+                        "RenderErrorBoundary",
+                        "MarketSubscription",
+                        "MonthsHistory",
+                        "SettingsSection"
+                      ],
+                      "sourceFile": "src/pages/market/market-subscription/ui/MarketSubscription.tsx:587",
+                      "tag": "span",
+                      "kind": "text",
+                      "text": "Noyabr 2026",
+                      "classes": "block text-[15px] font-medium text-text",
+                      "rect": {
+                        "x": 33,
+                        "y": 1106,
+                        "w": 211,
+                        "h": 23
+                      },
+                      "styles": {
+                        "fontFamily": "Inter",
+                        "fontSize": "15px",
+                        "fontWeight": "500",
+                        "lineHeight": "23px",
+                        "color": "#132f61"
+                      }
+                    },
+                    {
+                      "id": "n59",
+                      "name": "Savdo 5 mln 480 ming · chegara 5 mln",
+                      "component": "SettingsSection",
+                      "componentPath": [
+                        "RenderErrorBoundary",
+                        "MarketSubscription",
+                        "MonthsHistory",
+                        "SettingsSection"
+                      ],
+                      "sourceFile": "src/pages/market/market-subscription/ui/MarketSubscription.tsx:587",
+                      "tag": "span",
+                      "kind": "text",
+                      "text": "Savdo 5 mln 480 ming · chegara 5 mln",
+                      "classes": "block truncate text-xs tabular-nums text-text-secondary",
+                      "rect": {
+                        "x": 33,
+                        "y": 1129,
+                        "w": 211,
+                        "h": 16
+                      },
+                      "styles": {
+                        "fontFamily": "Inter",
+                        "fontSize": "12px",
+                        "fontWeight": "400",
+                        "lineHeight": "16px",
+                        "color": "#4e5f7e"
+                      }
+                    },
+                    {
+                      "id": "n60",
+                      "name": "150 ming so'm",
+                      "component": "SettingsSection",
+                      "componentPath": [
+                        "RenderErrorBoundary",
+                        "MarketSubscription",
+                        "MonthsHistory",
+                        "SettingsSection"
+                      ],
+                      "sourceFile": "src/pages/market/market-subscription/ui/MarketSubscription.tsx:587",
+                      "tag": "span",
+                      "kind": "text",
+                      "text": "150 ming so'm",
+                      "classes": "text-sm font-semibold tabular-nums text-text",
+                      "rect": {
+                        "x": 256,
+                        "y": 1103,
+                        "w": 101,
+                        "h": 20
+                      },
+                      "styles": {
+                        "fontFamily": "Inter",
+                        "fontSize": "14px",
+                        "fontWeight": "600",
+                        "lineHeight": "20px",
+                        "color": "#132f61"
+                      }
+                    },
+                    {
+                      "id": "n61",
+                      "name": "Oldindan",
+                      "component": "SettingsSection",
+                      "componentPath": [
+                        "RenderErrorBoundary",
+                        "MarketSubscription",
+                        "MonthsHistory",
+                        "SettingsSection"
+                      ],
+                      "sourceFile": "src/pages/market/market-subscription/ui/MarketSubscription.tsx:587",
+                      "tag": "span",
+                      "kind": "text",
+                      "text": "Oldindan",
+                      "classes": "rounded-full px-2 py-0.5 text-[11px] font-semibold bg-[#ecf8f0] text-success",
+                      "rect": {
+                        "x": 293,
+                        "y": 1127,
+                        "w": 64,
+                        "h": 21
+                      },
+                      "styles": {
+                        "fontFamily": "Inter",
+                        "fontSize": "11px",
+                        "fontWeight": "600",
+                        "lineHeight": "17px",
+                        "color": "#218653",
+                        "background": "#ecf8f0",
+                        "borderRadius": "33554400px",
+                        "padding": "2px 8px"
+                      }
+                    },
+                    {
+                      "id": "n62",
+                      "name": "Oktabr 2026",
+                      "component": "SettingsSection",
+                      "componentPath": [
+                        "RenderErrorBoundary",
+                        "MarketSubscription",
+                        "MonthsHistory",
+                        "SettingsSection"
+                      ],
+                      "sourceFile": "src/pages/market/market-subscription/ui/MarketSubscription.tsx:587",
+                      "tag": "span",
+                      "kind": "text",
+                      "text": "Oktabr 2026",
+                      "classes": "block text-[15px] font-medium text-text",
+                      "rect": {
+                        "x": 33,
+                        "y": 1180,
+                        "w": 266,
+                        "h": 23
+                      },
+                      "styles": {
+                        "fontFamily": "Inter",
+                        "fontSize": "15px",
+                        "fontWeight": "500",
+                        "lineHeight": "23px",
+                        "color": "#132f61"
+                      }
+                    },
+                    {
+                      "id": "n63",
+                      "name": "Savdo 4 mln 120 ming · chegara 5 mln",
+                      "component": "SettingsSection",
+                      "componentPath": [
+                        "RenderErrorBoundary",
+                        "MarketSubscription",
+                        "MonthsHistory",
+                        "SettingsSection"
+                      ],
+                      "sourceFile": "src/pages/market/market-subscription/ui/MarketSubscription.tsx:587",
+                      "tag": "span",
+                      "kind": "text",
+                      "text": "Savdo 4 mln 120 ming · chegara 5 mln",
+                      "classes": "block truncate text-xs tabular-nums text-text-secondary",
+                      "rect": {
+                        "x": 33,
+                        "y": 1202,
+                        "w": 266,
+                        "h": 16
+                      },
+                      "styles": {
+                        "fontFamily": "Inter",
+                        "fontSize": "12px",
+                        "fontWeight": "400",
+                        "lineHeight": "16px",
+                        "color": "#4e5f7e"
+                      }
+                    },
+                    {
+                      "id": "n64",
+                      "name": "—",
+                      "component": "SettingsSection",
+                      "componentPath": [
+                        "RenderErrorBoundary",
+                        "MarketSubscription",
+                        "MonthsHistory",
+                        "SettingsSection"
+                      ],
+                      "sourceFile": "src/pages/market/market-subscription/ui/MarketSubscription.tsx:587",
+                      "tag": "span",
+                      "kind": "text",
+                      "text": "—",
+                      "classes": "text-sm font-semibold tabular-nums text-text",
+                      "rect": {
+                        "x": 343,
+                        "y": 1177,
+                        "w": 14,
+                        "h": 20
+                      },
+                      "styles": {
+                        "fontFamily": "Inter",
+                        "fontSize": "14px",
+                        "fontWeight": "600",
+                        "lineHeight": "20px",
+                        "color": "#132f61"
+                      }
+                    },
+                    {
+                      "id": "n65",
+                      "name": "Bepul",
+                      "component": "SettingsSection",
+                      "componentPath": [
+                        "RenderErrorBoundary",
+                        "MarketSubscription",
+                        "MonthsHistory",
+                        "SettingsSection"
+                      ],
+                      "sourceFile": "src/pages/market/market-subscription/ui/MarketSubscription.tsx:587",
+                      "tag": "span",
+                      "kind": "text",
+                      "text": "Bepul",
+                      "classes": "rounded-full px-2 py-0.5 text-[11px] font-semibold bg-bg-subtle text-text-secondary",
+                      "rect": {
+                        "x": 311,
+                        "y": 1201,
+                        "w": 46,
+                        "h": 21
+                      },
+                      "styles": {
+                        "fontFamily": "Inter",
+                        "fontSize": "11px",
+                        "fontWeight": "600",
+                        "lineHeight": "17px",
+                        "color": "#4e5f7e",
+                        "background": "#f3ede4",
+                        "borderRadius": "33554400px",
+                        "padding": "2px 8px"
+                      }
+                    },
+                    {
+                      "id": "n66",
+                      "name": "Sentabr 2026",
+                      "component": "SettingsSection",
+                      "componentPath": [
+                        "RenderErrorBoundary",
+                        "MarketSubscription",
+                        "MonthsHistory",
+                        "SettingsSection"
+                      ],
+                      "sourceFile": "src/pages/market/market-subscription/ui/MarketSubscription.tsx:587",
+                      "tag": "span",
+                      "kind": "text",
+                      "text": "Sentabr 2026",
+                      "classes": "block text-[15px] font-medium text-text",
+                      "rect": {
+                        "x": 33,
+                        "y": 1253,
+                        "w": 211,
+                        "h": 23
+                      },
+                      "styles": {
+                        "fontFamily": "Inter",
+                        "fontSize": "15px",
+                        "fontWeight": "500",
+                        "lineHeight": "23px",
+                        "color": "#132f61"
+                      }
+                    },
+                    {
+                      "id": "n67",
+                      "name": "Savdo 6 mln 150 ming · chegara 5 mln",
+                      "component": "SettingsSection",
+                      "componentPath": [
+                        "RenderErrorBoundary",
+                        "MarketSubscription",
+                        "MonthsHistory",
+                        "SettingsSection"
+                      ],
+                      "sourceFile": "src/pages/market/market-subscription/ui/MarketSubscription.tsx:587",
+                      "tag": "span",
+                      "kind": "text",
+                      "text": "Savdo 6 mln 150 ming · chegara 5 mln",
+                      "classes": "block truncate text-xs tabular-nums text-text-secondary",
+                      "rect": {
+                        "x": 33,
+                        "y": 1276,
+                        "w": 211,
+                        "h": 16
+                      },
+                      "styles": {
+                        "fontFamily": "Inter",
+                        "fontSize": "12px",
+                        "fontWeight": "400",
+                        "lineHeight": "16px",
+                        "color": "#4e5f7e"
+                      }
+                    },
+                    {
+                      "id": "n68",
+                      "name": "150 ming so'm",
+                      "component": "SettingsSection",
+                      "componentPath": [
+                        "RenderErrorBoundary",
+                        "MarketSubscription",
+                        "MonthsHistory",
+                        "SettingsSection"
+                      ],
+                      "sourceFile": "src/pages/market/market-subscription/ui/MarketSubscription.tsx:587",
+                      "tag": "span",
+                      "kind": "text",
+                      "text": "150 ming so'm",
+                      "classes": "text-sm font-semibold tabular-nums text-text",
+                      "rect": {
+                        "x": 256,
+                        "y": 1250,
+                        "w": 101,
+                        "h": 20
+                      },
+                      "styles": {
+                        "fontFamily": "Inter",
+                        "fontSize": "14px",
+                        "fontWeight": "600",
+                        "lineHeight": "20px",
+                        "color": "#132f61"
+                      }
+                    },
+                    {
+                      "id": "n69",
+                      "name": "To'langan",
+                      "component": "SettingsSection",
+                      "componentPath": [
+                        "RenderErrorBoundary",
+                        "MarketSubscription",
+                        "MonthsHistory",
+                        "SettingsSection"
+                      ],
+                      "sourceFile": "src/pages/market/market-subscription/ui/MarketSubscription.tsx:587",
+                      "tag": "span",
+                      "kind": "text",
+                      "text": "To'langan",
+                      "classes": "rounded-full px-2 py-0.5 text-[11px] font-semibold bg-[#ecf8f0] text-success",
+                      "rect": {
+                        "x": 289,
+                        "y": 1274,
+                        "w": 68,
+                        "h": 21
+                      },
+                      "styles": {
+                        "fontFamily": "Inter",
+                        "fontSize": "11px",
+                        "fontWeight": "600",
+                        "lineHeight": "17px",
+                        "color": "#218653",
+                        "background": "#ecf8f0",
+                        "borderRadius": "33554400px",
+                        "padding": "2px 8px"
+                      }
+                    },
+                    {
+                      "id": "n70",
+                      "name": "Avgust 2026",
+                      "component": "SettingsSection",
+                      "componentPath": [
+                        "RenderErrorBoundary",
+                        "MarketSubscription",
+                        "MonthsHistory",
+                        "SettingsSection"
+                      ],
+                      "sourceFile": "src/pages/market/market-subscription/ui/MarketSubscription.tsx:587",
+                      "tag": "span",
+                      "kind": "text",
+                      "text": "Avgust 2026",
+                      "classes": "block text-[15px] font-medium text-text",
+                      "rect": {
+                        "x": 33,
+                        "y": 1327,
+                        "w": 266,
+                        "h": 23
+                      },
+                      "styles": {
+                        "fontFamily": "Inter",
+                        "fontSize": "15px",
+                        "fontWeight": "500",
+                        "lineHeight": "23px",
+                        "color": "#132f61"
+                      }
+                    },
+                    {
+                      "id": "n71",
+                      "name": "Savdo 3 mln 420 ming · chegara 5 mln",
+                      "component": "SettingsSection",
+                      "componentPath": [
+                        "RenderErrorBoundary",
+                        "MarketSubscription",
+                        "MonthsHistory",
+                        "SettingsSection"
+                      ],
+                      "sourceFile": "src/pages/market/market-subscription/ui/MarketSubscription.tsx:587",
+                      "tag": "span",
+                      "kind": "text",
+                      "text": "Savdo 3 mln 420 ming · chegara 5 mln",
+                      "classes": "block truncate text-xs tabular-nums text-text-secondary",
+                      "rect": {
+                        "x": 33,
+                        "y": 1349,
+                        "w": 266,
+                        "h": 16
+                      },
+                      "styles": {
+                        "fontFamily": "Inter",
+                        "fontSize": "12px",
+                        "fontWeight": "400",
+                        "lineHeight": "16px",
+                        "color": "#4e5f7e"
+                      }
+                    },
+                    {
+                      "id": "n72",
+                      "name": "—",
+                      "component": "SettingsSection",
+                      "componentPath": [
+                        "RenderErrorBoundary",
+                        "MarketSubscription",
+                        "MonthsHistory",
+                        "SettingsSection"
+                      ],
+                      "sourceFile": "src/pages/market/market-subscription/ui/MarketSubscription.tsx:587",
+                      "tag": "span",
+                      "kind": "text",
+                      "text": "—",
+                      "classes": "text-sm font-semibold tabular-nums text-text",
+                      "rect": {
+                        "x": 343,
+                        "y": 1324,
+                        "w": 14,
+                        "h": 20
+                      },
+                      "styles": {
+                        "fontFamily": "Inter",
+                        "fontSize": "14px",
+                        "fontWeight": "600",
+                        "lineHeight": "20px",
+                        "color": "#132f61"
+                      }
+                    },
+                    {
+                      "id": "n73",
+                      "name": "Bepul",
+                      "component": "SettingsSection",
+                      "componentPath": [
+                        "RenderErrorBoundary",
+                        "MarketSubscription",
+                        "MonthsHistory",
+                        "SettingsSection"
+                      ],
+                      "sourceFile": "src/pages/market/market-subscription/ui/MarketSubscription.tsx:587",
+                      "tag": "span",
+                      "kind": "text",
+                      "text": "Bepul",
+                      "classes": "rounded-full px-2 py-0.5 text-[11px] font-semibold bg-bg-subtle text-text-secondary",
+                      "rect": {
+                        "x": 311,
+                        "y": 1348,
+                        "w": 46,
+                        "h": 21
+                      },
+                      "styles": {
+                        "fontFamily": "Inter",
+                        "fontSize": "11px",
+                        "fontWeight": "600",
+                        "lineHeight": "17px",
+                        "color": "#4e5f7e",
+                        "background": "#f3ede4",
+                        "borderRadius": "33554400px",
+                        "padding": "2px 8px"
+                      }
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "n79",
+              "name": "section",
+              "component": "MarketSubscription",
+              "componentPath": [
+                "DataRoutes",
+                "RenderErrorBoundary",
+                "MarketSubscription"
+              ],
+              "sourceFile": "src/shared/layouts/base-layout/BaseLayout.tsx:65",
+              "tag": "section",
+              "kind": "section",
+              "classes": "rd-card overflow-hidden",
+              "rect": {
+                "x": 16,
+                "y": 1401,
+                "w": 358,
+                "h": 50
+              },
+              "styles": {
+                "background": "#ffffff",
+                "borderRadius": "20px",
+                "border": "1px solid #132f6117"
+              },
+              "children": [
+                {
+                  "id": "n78",
+                  "name": "button",
+                  "component": "MarketSubscription",
+                  "componentPath": [
+                    "DataRoutes",
+                    "RenderErrorBoundary",
+                    "MarketSubscription"
+                  ],
+                  "sourceFile": "src/shared/layouts/base-layout/BaseLayout.tsx:65",
+                  "tag": "button",
+                  "kind": "button",
+                  "classes": "flex w-full touch-manipulation items-center justify-between gap-3 px-4 py-3.5",
+                  "rect": {
+                    "x": 17,
+                    "y": 1402,
+                    "w": 356,
+                    "h": 48
+                  },
+                  "styles": {
+                    "fontFamily": "Inter",
+                    "fontSize": "16px",
+                    "fontWeight": "400",
+                    "lineHeight": "24px",
+                    "color": "#132f61",
+                    "padding": "14px 16px",
+                    "gap": "12px"
+                  },
+                  "children": [
+                    {
+                      "id": "n76",
+                      "name": "CircleQuestionMark",
+                      "component": "CircleQuestionMark",
+                      "componentPath": [
+                        "DataRoutes",
+                        "RenderErrorBoundary",
+                        "MarketSubscription",
+                        "CircleQuestionMark"
+                      ],
+                      "sourceFile": "src/pages/market/market-subscription/ui/MarketSubscription.tsx:341",
+                      "tag": "svg",
+                      "kind": "component",
+                      "rect": {
+                        "x": 33,
+                        "y": 1418,
+                        "w": 16,
+                        "h": 16
+                      },
+                      "styles": {}
+                    },
+                    {
+                      "id": "n77",
+                      "name": "ChevronDown",
+                      "component": "ChevronDown",
+                      "componentPath": [
+                        "DataRoutes",
+                        "RenderErrorBoundary",
+                        "MarketSubscription",
+                        "ChevronDown"
+                      ],
+                      "sourceFile": "src/pages/market/market-subscription/ui/MarketSubscription.tsx:347",
+                      "tag": "svg",
+                      "kind": "component",
+                      "rect": {
+                        "x": 341,
+                        "y": 1418,
+                        "w": 16,
+                        "h": 16
+                      },
+                      "styles": {}
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

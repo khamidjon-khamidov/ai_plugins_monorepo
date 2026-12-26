@@ -275,10 +275,10 @@ start_bg backend "$BACKEND_DIR" "$LOG_DIR/backend.log" \
   --spring.profiles.active=debug \
   --server.port="$BOARD_BACKEND_PORT" \
   --spring.datasource.url="jdbc:postgresql://${DB_HOST}:${DB_PORT}/${DB_BOARD}" \
+  --spring.flyway.url="jdbc:postgresql://${DB_HOST}:${DB_PORT}/${DB_BOARD}" \
   --telegram.club.bot.token=0:dummy \
   --activity.close.cron=- \
-  --challenge.lifecycle.cron=- \
-  --spring.flyway.enabled=false
+  --challenge.lifecycle.cron=-
 
 # Wait for backend startup banner
 waited=0

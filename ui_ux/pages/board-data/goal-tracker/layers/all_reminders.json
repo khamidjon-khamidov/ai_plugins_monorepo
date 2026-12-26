@@ -1,0 +1,694 @@
+{
+  "version": 1,
+  "screenId": "all_reminders",
+  "width": 390,
+  "height": 844,
+  "capturedAt": "2026-12-26 16:39",
+  "nodeCount": 31,
+  "nodes": [
+    {
+      "id": "n1",
+      "name": "ModalBarrier",
+      "component": "ModalBarrier",
+      "componentPath": [
+        "ModalBarrier"
+      ],
+      "tag": "ModalBarrier",
+      "kind": "component",
+      "rect": {
+        "x": 0,
+        "y": 0,
+        "w": 390,
+        "h": 844
+      },
+      "styles": {}
+    },
+    {
+      "id": "n4",
+      "name": "BackLink",
+      "component": "BackLink",
+      "componentPath": [
+        "BackLink"
+      ],
+      "sourceFile": "lib/simple/widgets.dart",
+      "tag": "BackLink",
+      "kind": "component",
+      "rect": {
+        "x": 12,
+        "y": 36,
+        "w": 104,
+        "h": 44
+      },
+      "styles": {},
+      "children": [
+        {
+          "id": "n2",
+          "name": "LineIcon",
+          "component": "LineIcon",
+          "componentPath": [
+            "BackLink",
+            "LineIcon"
+          ],
+          "sourceFile": "lib/simple/widgets.dart",
+          "tag": "LineIcon",
+          "kind": "component",
+          "rect": {
+            "x": 16,
+            "y": 47,
+            "w": 22,
+            "h": 22
+          },
+          "styles": {}
+        },
+        {
+          "id": "n3",
+          "name": "Settings",
+          "component": "Text",
+          "componentPath": [
+            "BackLink",
+            "Text"
+          ],
+          "sourceFile": "lib/simple/widgets.dart",
+          "tag": "Text",
+          "kind": "text",
+          "text": "Settings",
+          "rect": {
+            "x": 40,
+            "y": 47,
+            "w": 66,
+            "h": 23
+          },
+          "styles": {
+            "fontSize": "16px",
+            "fontWeight": "600",
+            "color": "#1e47a8",
+            "fontFamily": "Inter"
+          }
+        }
+      ]
+    },
+    {
+      "id": "n5",
+      "name": "All reminders",
+      "component": "Text",
+      "componentPath": [
+        "Text"
+      ],
+      "tag": "Text",
+      "kind": "text",
+      "text": "All reminders",
+      "rect": {
+        "x": 24,
+        "y": 92,
+        "w": 211,
+        "h": 49
+      },
+      "styles": {
+        "fontSize": "34px",
+        "fontWeight": "600",
+        "color": "#1d1d1f",
+        "fontFamily": "Inter"
+      }
+    },
+    {
+      "id": "n6",
+      "name": "Tap to update, or × to remove a reminder.",
+      "component": "Text",
+      "componentPath": [
+        "Text"
+      ],
+      "tag": "Text",
+      "kind": "text",
+      "text": "Tap to update, or × to remove a reminder.",
+      "rect": {
+        "x": 24,
+        "y": 145,
+        "w": 304,
+        "h": 21
+      },
+      "styles": {
+        "fontSize": "15px",
+        "color": "#6e6e73",
+        "fontFamily": "Inter"
+      }
+    },
+    {
+      "id": "n7",
+      "name": "LineIcon",
+      "component": "LineIcon",
+      "componentPath": [
+        "LineIcon"
+      ],
+      "sourceFile": "lib/simple/widgets.dart",
+      "tag": "LineIcon",
+      "kind": "component",
+      "rect": {
+        "x": 28,
+        "y": 188,
+        "w": 17,
+        "h": 17
+      },
+      "styles": {}
+    },
+    {
+      "id": "n8",
+      "name": "Allow Notifications",
+      "component": "Text",
+      "componentPath": [
+        "Text"
+      ],
+      "tag": "Text",
+      "kind": "text",
+      "text": "Allow Notifications",
+      "rect": {
+        "x": 53,
+        "y": 188,
+        "w": 264,
+        "h": 17
+      },
+      "styles": {
+        "fontSize": "14px",
+        "color": "#1d1d1f",
+        "fontFamily": "Inter"
+      }
+    },
+    {
+      "id": "n9",
+      "name": "Allow",
+      "component": "Text",
+      "componentPath": [
+        "Text"
+      ],
+      "tag": "Text",
+      "kind": "text",
+      "text": "Allow",
+      "rect": {
+        "x": 325,
+        "y": 187,
+        "w": 37,
+        "h": 19
+      },
+      "styles": {
+        "fontSize": "14px",
+        "fontWeight": "700",
+        "color": "#1e47a8",
+        "fontFamily": "Inter"
+      }
+    },
+    {
+      "id": "n10",
+      "name": "All",
+      "component": "Text",
+      "componentPath": [
+        "Text"
+      ],
+      "tag": "Text",
+      "kind": "text",
+      "text": "All",
+      "rect": {
+        "x": 28,
+        "y": 234,
+        "w": 18,
+        "h": 19
+      },
+      "styles": {
+        "fontSize": "14px",
+        "fontWeight": "600",
+        "color": "#1e47a8",
+        "fontFamily": "Inter"
+      }
+    },
+    {
+      "id": "n11",
+      "name": "3",
+      "component": "Text",
+      "componentPath": [
+        "Text"
+      ],
+      "tag": "Text",
+      "kind": "text",
+      "text": "3",
+      "rect": {
+        "x": 58,
+        "y": 236,
+        "w": 8,
+        "h": 16
+      },
+      "styles": {
+        "fontSize": "12px",
+        "fontWeight": "700",
+        "color": "#ffffff",
+        "fontFamily": "Inter"
+      }
+    },
+    {
+      "id": "n12",
+      "name": "Alarms",
+      "component": "Text",
+      "componentPath": [
+        "Text"
+      ],
+      "tag": "Text",
+      "kind": "text",
+      "text": "Alarms",
+      "rect": {
+        "x": 101,
+        "y": 234,
+        "w": 48,
+        "h": 19
+      },
+      "styles": {
+        "fontSize": "14px",
+        "fontWeight": "600",
+        "color": "#6e6e73",
+        "fontFamily": "Inter"
+      }
+    },
+    {
+      "id": "n13",
+      "name": "Notifications",
+      "component": "Text",
+      "componentPath": [
+        "Text"
+      ],
+      "tag": "Text",
+      "kind": "text",
+      "text": "Notifications",
+      "rect": {
+        "x": 202,
+        "y": 234,
+        "w": 87,
+        "h": 19
+      },
+      "styles": {
+        "fontSize": "14px",
+        "fontWeight": "600",
+        "color": "#6e6e73",
+        "fontFamily": "Inter"
+      }
+    },
+    {
+      "id": "n14",
+      "name": "2",
+      "component": "Text",
+      "componentPath": [
+        "Text"
+      ],
+      "tag": "Text",
+      "kind": "text",
+      "text": "2",
+      "rect": {
+        "x": 301,
+        "y": 236,
+        "w": 7,
+        "h": 16
+      },
+      "styles": {
+        "fontSize": "12px",
+        "fontWeight": "700",
+        "color": "#6e6e73",
+        "fontFamily": "Inter"
+      }
+    },
+    {
+      "id": "n15",
+      "name": "TODAY",
+      "component": "Text",
+      "componentPath": [
+        "Text"
+      ],
+      "tag": "Text",
+      "kind": "text",
+      "text": "TODAY",
+      "rect": {
+        "x": 24,
+        "y": 278,
+        "w": 336,
+        "h": 18
+      },
+      "styles": {
+        "fontSize": "13px",
+        "fontWeight": "600",
+        "color": "#6e6e73",
+        "fontFamily": "Inter"
+      }
+    },
+    {
+      "id": "n16",
+      "name": "21:00",
+      "component": "Text",
+      "componentPath": [
+        "Text"
+      ],
+      "tag": "Text",
+      "kind": "text",
+      "text": "21:00",
+      "rect": {
+        "x": 30,
+        "y": 327,
+        "w": 44,
+        "h": 23
+      },
+      "styles": {
+        "fontSize": "16px",
+        "fontWeight": "700",
+        "color": "#1e47a8",
+        "fontFamily": "Inter"
+      }
+    },
+    {
+      "id": "n17",
+      "name": "Practise 15 minutes",
+      "component": "Text",
+      "componentPath": [
+        "Text"
+      ],
+      "tag": "Text",
+      "kind": "text",
+      "text": "Practise 15 minutes",
+      "rect": {
+        "x": 92,
+        "y": 316,
+        "w": 150,
+        "h": 22
+      },
+      "styles": {
+        "fontSize": "16px",
+        "fontWeight": "600",
+        "color": "#1d1d1f",
+        "fontFamily": "Inter"
+      }
+    },
+    {
+      "id": "n18",
+      "name": "LineIcon",
+      "component": "LineIcon",
+      "componentPath": [
+        "LineIcon"
+      ],
+      "sourceFile": "lib/simple/widgets.dart",
+      "tag": "LineIcon",
+      "kind": "component",
+      "rect": {
+        "x": 99,
+        "y": 345,
+        "w": 12,
+        "h": 12
+      },
+      "styles": {}
+    },
+    {
+      "id": "n19",
+      "name": "Alarm",
+      "component": "Text",
+      "componentPath": [
+        "Text"
+      ],
+      "tag": "Text",
+      "kind": "text",
+      "text": "Alarm",
+      "rect": {
+        "x": 115,
+        "y": 343,
+        "w": 33,
+        "h": 16
+      },
+      "styles": {
+        "fontSize": "11px",
+        "fontWeight": "600",
+        "color": "#1e47a8",
+        "fontFamily": "Inter"
+      }
+    },
+    {
+      "id": "n20",
+      "name": "every day · Learn Spanish",
+      "component": "Text",
+      "componentPath": [
+        "Text"
+      ],
+      "tag": "Text",
+      "kind": "text",
+      "text": "every day · Learn Spanish",
+      "rect": {
+        "x": 160,
+        "y": 342,
+        "w": 159,
+        "h": 18
+      },
+      "styles": {
+        "fontSize": "13px",
+        "color": "#6e6e73",
+        "fontFamily": "Inter"
+      }
+    },
+    {
+      "id": "n21",
+      "name": "×",
+      "component": "Text",
+      "componentPath": [
+        "Text"
+      ],
+      "tag": "Text",
+      "kind": "text",
+      "text": "×",
+      "rect": {
+        "x": 342,
+        "y": 329,
+        "w": 13,
+        "h": 19
+      },
+      "styles": {
+        "fontSize": "19px",
+        "color": "#6e6e73",
+        "fontFamily": "Inter"
+      }
+    },
+    {
+      "id": "n22",
+      "name": "LATER",
+      "component": "Text",
+      "componentPath": [
+        "Text"
+      ],
+      "tag": "Text",
+      "kind": "text",
+      "text": "LATER",
+      "rect": {
+        "x": 24,
+        "y": 393,
+        "w": 334,
+        "h": 18
+      },
+      "styles": {
+        "fontSize": "13px",
+        "fontWeight": "600",
+        "color": "#6e6e73",
+        "fontFamily": "Inter"
+      }
+    },
+    {
+      "id": "n23",
+      "name": "2",
+      "component": "Text",
+      "componentPath": [
+        "Text"
+      ],
+      "tag": "Text",
+      "kind": "text",
+      "text": "2",
+      "rect": {
+        "x": 358,
+        "y": 393,
+        "w": 8,
+        "h": 18
+      },
+      "styles": {
+        "fontSize": "13px",
+        "fontWeight": "600",
+        "color": "#6e6e73",
+        "fontFamily": "Inter"
+      }
+    },
+    {
+      "id": "n24",
+      "name": "18:00",
+      "component": "Text",
+      "componentPath": [
+        "Text"
+      ],
+      "tag": "Text",
+      "kind": "text",
+      "text": "18:00",
+      "rect": {
+        "x": 30,
+        "y": 441,
+        "w": 44,
+        "h": 23
+      },
+      "styles": {
+        "fontSize": "16px",
+        "fontWeight": "700",
+        "color": "#1d1d1f",
+        "fontFamily": "Inter"
+      }
+    },
+    {
+      "id": "n25",
+      "name": "Run 5 km",
+      "component": "Text",
+      "componentPath": [
+        "Text"
+      ],
+      "tag": "Text",
+      "kind": "text",
+      "text": "Run 5 km",
+      "rect": {
+        "x": 92,
+        "y": 431,
+        "w": 71,
+        "h": 22
+      },
+      "styles": {
+        "fontSize": "16px",
+        "fontWeight": "600",
+        "color": "#1d1d1f",
+        "fontFamily": "Inter"
+      }
+    },
+    {
+      "id": "n26",
+      "name": "Mon, Wed, Fri · Run a half marathon",
+      "component": "Text",
+      "componentPath": [
+        "Text"
+      ],
+      "tag": "Text",
+      "kind": "text",
+      "text": "Mon, Wed, Fri · Run a half marathon",
+      "rect": {
+        "x": 92,
+        "y": 456,
+        "w": 220,
+        "h": 18
+      },
+      "styles": {
+        "fontSize": "13px",
+        "color": "#6e6e73",
+        "fontFamily": "Inter"
+      }
+    },
+    {
+      "id": "n27",
+      "name": "×",
+      "component": "Text",
+      "componentPath": [
+        "Text"
+      ],
+      "tag": "Text",
+      "kind": "text",
+      "text": "×",
+      "rect": {
+        "x": 342,
+        "y": 443,
+        "w": 13,
+        "h": 19
+      },
+      "styles": {
+        "fontSize": "19px",
+        "color": "#6e6e73",
+        "fontFamily": "Inter"
+      }
+    },
+    {
+      "id": "n28",
+      "name": "09:30",
+      "component": "Text",
+      "componentPath": [
+        "Text"
+      ],
+      "tag": "Text",
+      "kind": "text",
+      "text": "09:30",
+      "rect": {
+        "x": 30,
+        "y": 509,
+        "w": 44,
+        "h": 23
+      },
+      "styles": {
+        "fontSize": "16px",
+        "fontWeight": "700",
+        "color": "#1d1d1f",
+        "fontFamily": "Inter"
+      }
+    },
+    {
+      "id": "n29",
+      "name": "Sign up for the race",
+      "component": "Text",
+      "componentPath": [
+        "Text"
+      ],
+      "tag": "Text",
+      "kind": "text",
+      "text": "Sign up for the race",
+      "rect": {
+        "x": 92,
+        "y": 499,
+        "w": 152,
+        "h": 22
+      },
+      "styles": {
+        "fontSize": "16px",
+        "fontWeight": "600",
+        "color": "#1d1d1f",
+        "fontFamily": "Inter"
+      }
+    },
+    {
+      "id": "n30",
+      "name": "Tue 29 Dec · Run a half marathon",
+      "component": "Text",
+      "componentPath": [
+        "Text"
+      ],
+      "tag": "Text",
+      "kind": "text",
+      "text": "Tue 29 Dec · Run a half marathon",
+      "rect": {
+        "x": 92,
+        "y": 524,
+        "w": 205,
+        "h": 18
+      },
+      "styles": {
+        "fontSize": "13px",
+        "color": "#6e6e73",
+        "fontFamily": "Inter"
+      }
+    },
+    {
+      "id": "n31",
+      "name": "×",
+      "component": "Text",
+      "componentPath": [
+        "Text"
+      ],
+      "tag": "Text",
+      "kind": "text",
+      "text": "×",
+      "rect": {
+        "x": 342,
+        "y": 511,
+        "w": 13,
+        "h": 19
+      },
+      "styles": {
+        "fontSize": "19px",
+        "color": "#6e6e73",
+        "fontFamily": "Inter"
+      }
+    }
+  ]
+}

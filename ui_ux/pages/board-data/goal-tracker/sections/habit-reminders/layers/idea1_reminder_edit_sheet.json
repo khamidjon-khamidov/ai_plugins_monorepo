@@ -1,0 +1,755 @@
+{
+  "version": 1,
+  "screenId": "idea1_reminder_edit_sheet",
+  "width": 390,
+  "height": 844,
+  "capturedAt": "2026-12-26 16:21",
+  "nodeCount": 34,
+  "nodes": [
+    {
+      "id": "n1",
+      "name": "ModalBarrier",
+      "component": "ModalBarrier",
+      "componentPath": [
+        "ModalBarrier"
+      ],
+      "tag": "ModalBarrier",
+      "kind": "component",
+      "rect": {
+        "x": 0,
+        "y": 0,
+        "w": 390,
+        "h": 844
+      },
+      "styles": {}
+    },
+    {
+      "id": "n2",
+      "name": "SheetHandle",
+      "component": "SheetHandle",
+      "componentPath": [
+        "SheetHandle"
+      ],
+      "tag": "SheetHandle",
+      "kind": "component",
+      "rect": {
+        "x": 24,
+        "y": 348,
+        "w": 342,
+        "h": 25
+      },
+      "styles": {}
+    },
+    {
+      "id": "n3",
+      "name": "Morning run",
+      "component": "Text",
+      "componentPath": [
+        "Text"
+      ],
+      "tag": "Text",
+      "kind": "text",
+      "text": "Morning run",
+      "rect": {
+        "x": 24,
+        "y": 383,
+        "w": 268,
+        "h": 29
+      },
+      "styles": {
+        "fontSize": "20px",
+        "fontWeight": "700",
+        "color": "#1d1d1f",
+        "fontFamily": "Inter"
+      }
+    },
+    {
+      "id": "n4",
+      "name": "Full item",
+      "component": "Text",
+      "componentPath": [
+        "Text"
+      ],
+      "tag": "Text",
+      "kind": "text",
+      "text": "Full item",
+      "rect": {
+        "x": 292,
+        "y": 388,
+        "w": 57,
+        "h": 19
+      },
+      "styles": {
+        "fontSize": "14px",
+        "fontWeight": "600",
+        "color": "#1e47a8",
+        "fontFamily": "Inter"
+      }
+    },
+    {
+      "id": "n5",
+      "name": "SvgPicture",
+      "component": "SvgPicture",
+      "componentPath": [
+        "SvgPicture"
+      ],
+      "tag": "SvgPicture",
+      "kind": "image",
+      "rect": {
+        "x": 351,
+        "y": 390,
+        "w": 15,
+        "h": 15
+      },
+      "styles": {}
+    },
+    {
+      "id": "n6",
+      "name": "Remind with",
+      "component": "Text",
+      "componentPath": [
+        "Text"
+      ],
+      "tag": "Text",
+      "kind": "text",
+      "text": "Remind with",
+      "rect": {
+        "x": 24,
+        "y": 446,
+        "w": 132,
+        "h": 21
+      },
+      "styles": {
+        "fontSize": "15px",
+        "color": "#1d1d1f",
+        "fontFamily": "Inter"
+      }
+    },
+    {
+      "id": "n7",
+      "name": "Notification",
+      "component": "Text",
+      "componentPath": [
+        "Text"
+      ],
+      "tag": "Text",
+      "kind": "text",
+      "text": "Notification",
+      "rect": {
+        "x": 172,
+        "y": 447,
+        "w": 76,
+        "h": 19
+      },
+      "styles": {
+        "fontSize": "13px",
+        "fontWeight": "600",
+        "color": "#1e47a8",
+        "fontFamily": "Inter"
+      }
+    },
+    {
+      "id": "n8",
+      "name": "Alarm",
+      "component": "Text",
+      "componentPath": [
+        "Text"
+      ],
+      "tag": "Text",
+      "kind": "text",
+      "text": "Alarm",
+      "rect": {
+        "x": 293,
+        "y": 447,
+        "w": 39,
+        "h": 19
+      },
+      "styles": {
+        "fontSize": "13px",
+        "fontWeight": "600",
+        "color": "#6e6e73",
+        "fontFamily": "Inter"
+      }
+    },
+    {
+      "id": "n9",
+      "name": "SvgPicture",
+      "component": "SvgPicture",
+      "componentPath": [
+        "SvgPicture"
+      ],
+      "tag": "SvgPicture",
+      "kind": "image",
+      "rect": {
+        "x": 36,
+        "y": 500,
+        "w": 14,
+        "h": 14
+      },
+      "styles": {}
+    },
+    {
+      "id": "n10",
+      "name": "Mon, Wed, Fri, 09:00",
+      "component": "Text",
+      "componentPath": [
+        "Text"
+      ],
+      "tag": "Text",
+      "kind": "text",
+      "text": "Mon, Wed, Fri, 09:00",
+      "rect": {
+        "x": 56,
+        "y": 497,
+        "w": 147,
+        "h": 20
+      },
+      "styles": {
+        "fontSize": "14px",
+        "fontWeight": "600",
+        "color": "#ffffff",
+        "fontFamily": "Inter"
+      }
+    },
+    {
+      "id": "n11",
+      "name": "×",
+      "component": "Text",
+      "componentPath": [
+        "Text"
+      ],
+      "tag": "Text",
+      "kind": "text",
+      "text": "×",
+      "rect": {
+        "x": 217,
+        "y": 498,
+        "w": 13,
+        "h": 19
+      },
+      "styles": {
+        "fontSize": "19px",
+        "color": "#ffffff",
+        "fontFamily": "Inter"
+      }
+    },
+    {
+      "id": "n13",
+      "name": "PickChip",
+      "component": "PickChip",
+      "componentPath": [
+        "PickChip"
+      ],
+      "sourceFile": "lib/simple/widgets.dart",
+      "tag": "PickChip",
+      "kind": "component",
+      "rect": {
+        "x": 24,
+        "y": 535,
+        "w": 147,
+        "h": 44
+      },
+      "styles": {},
+      "children": [
+        {
+          "id": "n12",
+          "name": "+ Add reminder",
+          "component": "Text",
+          "componentPath": [
+            "PickChip",
+            "Text"
+          ],
+          "sourceFile": "lib/simple/widgets.dart",
+          "tag": "Text",
+          "kind": "text",
+          "text": "+ Add reminder",
+          "rect": {
+            "x": 40,
+            "y": 547,
+            "w": 115,
+            "h": 21
+          },
+          "styles": {
+            "fontSize": "15px",
+            "fontWeight": "500",
+            "color": "#2b5fd9",
+            "fontFamily": "Inter"
+          }
+        }
+      ]
+    },
+    {
+      "id": "n15",
+      "name": "PickChip",
+      "component": "PickChip",
+      "componentPath": [
+        "PickChip"
+      ],
+      "sourceFile": "lib/simple/widgets.dart",
+      "tag": "PickChip",
+      "kind": "component",
+      "rect": {
+        "x": 24,
+        "y": 589,
+        "w": 79,
+        "h": 32
+      },
+      "styles": {},
+      "children": [
+        {
+          "id": "n14",
+          "name": "+ 08:00",
+          "component": "Text",
+          "componentPath": [
+            "PickChip",
+            "Text"
+          ],
+          "sourceFile": "lib/simple/widgets.dart",
+          "tag": "Text",
+          "kind": "text",
+          "text": "+ 08:00",
+          "rect": {
+            "x": 36,
+            "y": 595,
+            "w": 55,
+            "h": 20
+          },
+          "styles": {
+            "fontSize": "14px",
+            "fontWeight": "500",
+            "color": "#1d1d1f",
+            "fontFamily": "Inter"
+          }
+        }
+      ]
+    },
+    {
+      "id": "n17",
+      "name": "PickChip",
+      "component": "PickChip",
+      "componentPath": [
+        "PickChip"
+      ],
+      "sourceFile": "lib/simple/widgets.dart",
+      "tag": "PickChip",
+      "kind": "component",
+      "rect": {
+        "x": 109,
+        "y": 589,
+        "w": 76,
+        "h": 32
+      },
+      "styles": {},
+      "children": [
+        {
+          "id": "n16",
+          "name": "+ 13:00",
+          "component": "Text",
+          "componentPath": [
+            "PickChip",
+            "Text"
+          ],
+          "sourceFile": "lib/simple/widgets.dart",
+          "tag": "Text",
+          "kind": "text",
+          "text": "+ 13:00",
+          "rect": {
+            "x": 121,
+            "y": 595,
+            "w": 52,
+            "h": 20
+          },
+          "styles": {
+            "fontSize": "14px",
+            "fontWeight": "500",
+            "color": "#1d1d1f",
+            "fontFamily": "Inter"
+          }
+        }
+      ]
+    },
+    {
+      "id": "n19",
+      "name": "PickChip",
+      "component": "PickChip",
+      "componentPath": [
+        "PickChip"
+      ],
+      "sourceFile": "lib/simple/widgets.dart",
+      "tag": "PickChip",
+      "kind": "component",
+      "rect": {
+        "x": 191,
+        "y": 589,
+        "w": 76,
+        "h": 32
+      },
+      "styles": {},
+      "children": [
+        {
+          "id": "n18",
+          "name": "+ 18:00",
+          "component": "Text",
+          "componentPath": [
+            "PickChip",
+            "Text"
+          ],
+          "sourceFile": "lib/simple/widgets.dart",
+          "tag": "Text",
+          "kind": "text",
+          "text": "+ 18:00",
+          "rect": {
+            "x": 203,
+            "y": 595,
+            "w": 52,
+            "h": 20
+          },
+          "styles": {
+            "fontSize": "14px",
+            "fontWeight": "500",
+            "color": "#1d1d1f",
+            "fontFamily": "Inter"
+          }
+        }
+      ]
+    },
+    {
+      "id": "n21",
+      "name": "PickChip",
+      "component": "PickChip",
+      "componentPath": [
+        "PickChip"
+      ],
+      "sourceFile": "lib/simple/widgets.dart",
+      "tag": "PickChip",
+      "kind": "component",
+      "rect": {
+        "x": 272,
+        "y": 589,
+        "w": 76,
+        "h": 32
+      },
+      "styles": {},
+      "children": [
+        {
+          "id": "n20",
+          "name": "+ 21:00",
+          "component": "Text",
+          "componentPath": [
+            "PickChip",
+            "Text"
+          ],
+          "sourceFile": "lib/simple/widgets.dart",
+          "tag": "Text",
+          "kind": "text",
+          "text": "+ 21:00",
+          "rect": {
+            "x": 284,
+            "y": 595,
+            "w": 52,
+            "h": 20
+          },
+          "styles": {
+            "fontSize": "14px",
+            "fontWeight": "500",
+            "color": "#1d1d1f",
+            "fontFamily": "Inter"
+          }
+        }
+      ]
+    },
+    {
+      "id": "n22",
+      "name": "M",
+      "component": "Text",
+      "componentPath": [
+        "Text"
+      ],
+      "tag": "Text",
+      "kind": "text",
+      "text": "M",
+      "rect": {
+        "x": 39,
+        "y": 658,
+        "w": 13,
+        "h": 20
+      },
+      "styles": {
+        "fontSize": "14px",
+        "fontWeight": "600",
+        "color": "#ffffff",
+        "fontFamily": "Inter"
+      }
+    },
+    {
+      "id": "n23",
+      "name": "T",
+      "component": "Text",
+      "componentPath": [
+        "Text"
+      ],
+      "tag": "Text",
+      "kind": "text",
+      "text": "T",
+      "rect": {
+        "x": 91,
+        "y": 658,
+        "w": 9,
+        "h": 20
+      },
+      "styles": {
+        "fontSize": "14px",
+        "fontWeight": "600",
+        "color": "#1d1d1f",
+        "fontFamily": "Inter"
+      }
+    },
+    {
+      "id": "n24",
+      "name": "W",
+      "component": "Text",
+      "componentPath": [
+        "Text"
+      ],
+      "tag": "Text",
+      "kind": "text",
+      "text": "W",
+      "rect": {
+        "x": 138,
+        "y": 658,
+        "w": 15,
+        "h": 20
+      },
+      "styles": {
+        "fontSize": "14px",
+        "fontWeight": "600",
+        "color": "#ffffff",
+        "fontFamily": "Inter"
+      }
+    },
+    {
+      "id": "n25",
+      "name": "T",
+      "component": "Text",
+      "componentPath": [
+        "Text"
+      ],
+      "tag": "Text",
+      "kind": "text",
+      "text": "T",
+      "rect": {
+        "x": 190,
+        "y": 658,
+        "w": 9,
+        "h": 20
+      },
+      "styles": {
+        "fontSize": "14px",
+        "fontWeight": "600",
+        "color": "#1d1d1f",
+        "fontFamily": "Inter"
+      }
+    },
+    {
+      "id": "n26",
+      "name": "F",
+      "component": "Text",
+      "componentPath": [
+        "Text"
+      ],
+      "tag": "Text",
+      "kind": "text",
+      "text": "F",
+      "rect": {
+        "x": 240,
+        "y": 658,
+        "w": 8,
+        "h": 20
+      },
+      "styles": {
+        "fontSize": "14px",
+        "fontWeight": "600",
+        "color": "#ffffff",
+        "fontFamily": "Inter"
+      }
+    },
+    {
+      "id": "n27",
+      "name": "S",
+      "component": "Text",
+      "componentPath": [
+        "Text"
+      ],
+      "tag": "Text",
+      "kind": "text",
+      "text": "S",
+      "rect": {
+        "x": 290,
+        "y": 658,
+        "w": 9,
+        "h": 20
+      },
+      "styles": {
+        "fontSize": "14px",
+        "fontWeight": "600",
+        "color": "#1d1d1f",
+        "fontFamily": "Inter"
+      }
+    },
+    {
+      "id": "n28",
+      "name": "S",
+      "component": "Text",
+      "componentPath": [
+        "Text"
+      ],
+      "tag": "Text",
+      "kind": "text",
+      "text": "S",
+      "rect": {
+        "x": 339,
+        "y": 658,
+        "w": 9,
+        "h": 20
+      },
+      "styles": {
+        "fontSize": "14px",
+        "fontWeight": "600",
+        "color": "#1d1d1f",
+        "fontFamily": "Inter"
+      }
+    },
+    {
+      "id": "n29",
+      "name": "Mon, Wed, Fri",
+      "component": "Text",
+      "componentPath": [
+        "Text"
+      ],
+      "tag": "Text",
+      "kind": "text",
+      "text": "Mon, Wed, Fri",
+      "rect": {
+        "x": 24,
+        "y": 694,
+        "w": 88,
+        "h": 19
+      },
+      "styles": {
+        "fontSize": "13px",
+        "color": "#6e6e73",
+        "fontFamily": "Inter"
+      }
+    },
+    {
+      "id": "n30",
+      "name": "Changing days updates all reminder times abo",
+      "component": "Text",
+      "componentPath": [
+        "Text"
+      ],
+      "tag": "Text",
+      "kind": "text",
+      "text": "Changing days updates all reminder times above",
+      "rect": {
+        "x": 24,
+        "y": 719,
+        "w": 342,
+        "h": 17
+      },
+      "styles": {
+        "fontSize": "12px",
+        "color": "#6e6e73",
+        "fontFamily": "Inter"
+      }
+    },
+    {
+      "id": "n32",
+      "name": "TextButton",
+      "component": "TextButton",
+      "componentPath": [
+        "TextButton"
+      ],
+      "tag": "TextButton",
+      "kind": "button",
+      "rect": {
+        "x": 24,
+        "y": 754,
+        "w": 133,
+        "h": 52
+      },
+      "styles": {},
+      "children": [
+        {
+          "id": "n31",
+          "name": "Remove",
+          "component": "Text",
+          "componentPath": [
+            "TextButton",
+            "Text"
+          ],
+          "tag": "Text",
+          "kind": "text",
+          "text": "Remove",
+          "rect": {
+            "x": 60,
+            "y": 769,
+            "w": 61,
+            "h": 22
+          },
+          "styles": {
+            "fontSize": "16px",
+            "fontWeight": "600",
+            "fontFamily": "Inter"
+          }
+        }
+      ]
+    },
+    {
+      "id": "n33",
+      "name": "Save",
+      "component": "Text",
+      "componentPath": [
+        "Text"
+      ],
+      "tag": "Text",
+      "kind": "text",
+      "text": "Save",
+      "rect": {
+        "x": 247,
+        "y": 769,
+        "w": 39,
+        "h": 23
+      },
+      "styles": {
+        "fontSize": "16px",
+        "fontWeight": "600",
+        "color": "#ffffff",
+        "fontFamily": "Inter"
+      }
+    },
+    {
+      "id": "n34",
+      "name": "Idea 1 · All Reminders edit sheet",
+      "component": "Text",
+      "componentPath": [
+        "Text"
+      ],
+      "tag": "Text",
+      "kind": "text",
+      "text": "Idea 1 · All Reminders edit sheet",
+      "rect": {
+        "x": 99,
+        "y": 46,
+        "w": 192,
+        "h": 17
+      },
+      "styles": {
+        "fontSize": "12px",
+        "fontWeight": "600",
+        "color": "#ffffff",
+        "fontFamily": "Inter"
+      }
+    }
+  ]
+}

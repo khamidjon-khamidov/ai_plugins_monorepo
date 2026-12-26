@@ -191,6 +191,64 @@
       ]
     },
     {
+      "id": "a-award-bonus",
+      "app": "admin",
+      "name": "Admin · Bonus berish",
+      "path": "/users/{{DETAIL_USER_ID}}",
+      "waitMs": 1600,
+      "postLoadJs": "const btn = [...document.querySelectorAll('button')].find(b => b.textContent && b.textContent.trim() === 'Bonus berish'); if (btn) btn.click();",
+      "postWaitMs": 500,
+      "clipToViewport": true,
+      "sections": [
+        "Modal sarlavhasi",
+        "Challenge va ball",
+        "Sana va izoh"
+      ]
+    },
+    {
+      "id": "a-correct-balance",
+      "app": "admin",
+      "name": "Admin · Balansni to'g'rilash",
+      "path": "/users/{{DETAIL_USER_ID}}",
+      "waitMs": 1600,
+      "postLoadJs": "const btn = [...document.querySelectorAll('button')].find(b => b.textContent && b.textContent.trim().includes('Balansni')); if (btn) btn.click();",
+      "postWaitMs": 500,
+      "clipToViewport": true,
+      "sections": [
+        "Joriy va yangi balans",
+        "Sabab",
+        "Tasdiqlash"
+      ]
+    },
+    {
+      "id": "a-change-role",
+      "app": "admin",
+      "name": "Admin · Rolni o'zgartirish",
+      "path": "/users/{{DETAIL_USER_ID}}",
+      "waitMs": 1600,
+      "postLoadJs": "const btn = [...document.querySelectorAll('button')].find(b => b.textContent && b.textContent.trim().includes('Rolni')); if (btn) btn.click();",
+      "postWaitMs": 500,
+      "clipToViewport": true,
+      "sections": [
+        "Rol tanlash",
+        "Saqlash"
+      ]
+    },
+    {
+      "id": "a-change-activity-date",
+      "app": "admin",
+      "name": "Admin · Sanani o'zgartirish",
+      "path": "/users/{{DETAIL_USER_ID}}",
+      "waitMs": 1600,
+      "postLoadJs": "const btn = document.querySelector('button[aria-label*=\"sanasini\"]'); if (btn) btn.click();",
+      "postWaitMs": 500,
+      "clipToViewport": true,
+      "sections": [
+        "Asl va yangi sana",
+        "Sabab va ogohlantirish"
+      ]
+    },
+    {
       "id": "a-activities",
       "app": "admin",
       "name": "Admin · Kunlik mashg'ulotlar",
@@ -226,6 +284,21 @@
       ]
     },
     {
+      "id": "a-rating-settings",
+      "app": "admin",
+      "name": "Admin · Reyting sozlash",
+      "path": "/challenges",
+      "waitMs": 1400,
+      "postLoadJs": "const btn = [...document.querySelectorAll('button')].find(b => b.textContent && b.textContent.trim() === 'Sozlash'); if (btn) btn.click();",
+      "postWaitMs": 700,
+      "clipToViewport": true,
+      "sections": [
+        "Reyting challenge'lari",
+        "Sertifikat sozlamalari",
+        "Yangi reyting boshlash"
+      ]
+    },
+    {
       "id": "a-challenge-detail",
       "app": "admin",
       "name": "Admin · Challenge tafsiloti",
@@ -236,6 +309,21 @@
         "Challenge ma'lumotlari",
         "Boshqaruv amallari",
         "Ishtirokchilar reytingi"
+      ]
+    },
+    {
+      "id": "a-change-tag",
+      "app": "admin",
+      "name": "Admin · Tegni o'zgartirish",
+      "path": "/challenges/{{RUNNING_CHALLENGE_ID}}",
+      "waitMs": 1400,
+      "postLoadJs": "const btn = [...document.querySelectorAll('button')].find(b => b.textContent && /Tegni o|Teg qo/i.test(b.textContent)); if (btn) btn.click();",
+      "postWaitMs": 500,
+      "clipToViewport": true,
+      "sections": [
+        "Teg kiritish",
+        "Buyruq ko'rinishi",
+        "Saqlash"
       ]
     },
     {

@@ -293,8 +293,8 @@ export function formatBoardCommentMessage(params: {
       `To Do: ${params.comment.trim()}`,
       `Screen id: ${params.screenId}${codeLine} · captured: ${params.capturedAt}`,
       `Fix it in goal-tracker (under lib/simple/), following CLAUDE.md,`,
-      `uncommitted, no deploy. Then refresh the reference screenshot with:`,
-      `ONLY=${onlyKey} sh dev_tools/screenshots.sh`,
+      `uncommitted, no deploy. Then export the real Flutter components with:`,
+      `ONLY=${onlyKey} sh dev_tools/export_design_board.sh`,
       `and run node ui_ux/scripts/sync-goal-tracker.mjs${syncNfFlag}, then say in one line what changed.`,
     ].join('\n');
   }
@@ -408,8 +408,8 @@ export function formatBatchBoardCommentsMessage(params: {
       : '';
     lines.push(
       `Apply all ${items.length} fixes in goal-tracker (under lib/simple/), following CLAUDE.md,`,
-      `uncommitted, no deploy. Then refresh the reference screenshots with:`,
-      `ONLY=${keys.join(',')} sh dev_tools/screenshots.sh`,
+      `uncommitted, no deploy. Then export the real Flutter components with:`,
+      `ONLY=${keys.join(',')} sh dev_tools/export_design_board.sh`,
       `and run node ui_ux/scripts/sync-goal-tracker.mjs${syncNfFlag}, then summarize each change in one line.`
     );
   } else {
@@ -478,8 +478,8 @@ export function formatImplementFeatureSectionMessage(params: {
       new Set(screenList.map((s) => s.captureKey || s.id.replace(/_dark$/, '')))
     );
     lines.push(
-      `Implement and finalize these changes cleanly in goal-tracker following CLAUDE.md, write and run all relevant tests, and if any screen changes further refresh Current with:`,
-      `ONLY=${keys.join(',')} sh dev_tools/screenshots.sh`,
+      `Implement and finalize these changes cleanly in goal-tracker following CLAUDE.md, write and run all relevant tests, and refresh Current with:`,
+      `ONLY=${keys.join(',')} sh dev_tools/export_design_board.sh`,
       `and node ui_ux/scripts/sync-goal-tracker.mjs (without --section). Summarize what was implemented.`
     );
   } else {
